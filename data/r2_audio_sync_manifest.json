@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-15T13:13:39.034Z",
+  "updatedAt": "2026-12-15T13:46:45.483Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -57446,11 +57446,11 @@
       "uploadedAt": "2026-12-03T20:28:43.690Z"
     },
     "audio/source_tours/parallel_cme_1948_haifa_galilee_v8.mp3": {
-      "sha256": "02b3968bf08c24df3a4e9f7f5470d29c63b191156425e9b3f688fa1649e15523",
-      "md5": "dc11294cfe86312722c92c18516590b1",
-      "bytes": 1171052,
-      "mtimeMs": 1796332449725,
-      "uploadedAt": "2026-12-03T21:14:34.064Z"
+      "sha256": "faac3124d3e12611f71b3be9e09a534fa03169d99f9c5bde29fc348452b0e202",
+      "md5": "6267050e754f404c73630f31c707663f",
+      "bytes": 1011116,
+      "mtimeMs": 1797342337869,
+      "uploadedAt": "2026-12-15T13:46:44.824Z"
     },
     "audio/source_tours/parallel_cme_1948_haifa_galilee_v9.mp3": {
       "sha256": "573fff1bcff81f895fc8d3b9d15b352de004cb76ef2d38b37c9a9b3b064ab0e8",
@@ -195442,6 +195442,713 @@
       "bytes": 857324,
       "mtimeMs": 1797340398825,
       "uploadedAt": "2026-12-15T13:13:39.034Z"
+    },
+    "audio/source_tours/masterpiece_declaration_of_rights_1689_v8.mp3": {
+      "sha256": "f0dc2c69f3ae2f5a33dbb3e2cb89d0be4d7197345e008328956b305d8bdd5599",
+      "md5": "43cab4545d3a12a31d548ef1da19567e",
+      "bytes": 890924,
+      "mtimeMs": 1797341358853,
+      "uploadedAt": "2026-12-15T13:29:51.126Z"
+    },
+    "audio/source_tours/masterpiece_cranach_luther_1529_v8.mp3": {
+      "sha256": "bd20329564c95883511229f68c4a81ee9be0fcb426845770d06a0670a4e673df",
+      "md5": "7613b9202f0b917471a7118c25932ef3",
+      "bytes": 806060,
+      "mtimeMs": 1797341360747,
+      "uploadedAt": "2026-12-15T13:29:51.127Z"
+    },
+    "audio/source_tours/masterpiece_charles_i_execution_v8.mp3": {
+      "sha256": "d256aa189677964731881136159bc61adfb5f7f0d7a24f7f57332dccb4f01b8e",
+      "md5": "d9bc5f1261fb7ac9c6ecd913234be884",
+      "bytes": 937772,
+      "mtimeMs": 1797341356810,
+      "uploadedAt": "2026-12-15T13:29:51.129Z"
+    },
+    "audio/source_tours/masterpiece_armada_portrait_v8.mp3": {
+      "sha256": "24c0ef1eb598249dad0bd011c8ddae7165402465b0e077f53582897386d31355",
+      "md5": "96ed47cc322c08c93983d419e4264ba1",
+      "bytes": 779756,
+      "mtimeMs": 1797341354659,
+      "uploadedAt": "2026-12-15T13:29:51.172Z"
+    },
+    "audio/source_tours/masterpiece_holbein_ambassadors_v8.mp3": {
+      "sha256": "0474150c82e99c5f8c62c0f28505b8198b5f7e74021869b7ba819a6f96c5110c",
+      "md5": "e13b601d653a571c17d11fb8458c85a9",
+      "bytes": 943916,
+      "mtimeMs": 1797341352445,
+      "uploadedAt": "2026-12-15T13:29:51.203Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_irish_storm_wrecks.mp3": {
+      "sha256": "20083be0573abd8294a742486191f9569454cc0533389baea8b27ab49ea0489e",
+      "md5": "ea8e18b4c0718d7acfce0c49b42fb1ea",
+      "bytes": 98636,
+      "mtimeMs": 1797341596294,
+      "uploadedAt": "2026-12-15T13:41:38.958Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_calais_fireships.mp3": {
+      "sha256": "a5a3bcd79868801bac6661df4a344dd78045ba918f25400adbee0bfecdf4bada",
+      "md5": "ae17f58221c929ed32c1dcc43ac32d32",
+      "bytes": 113228,
+      "mtimeMs": 1797341594986,
+      "uploadedAt": "2026-12-15T13:41:38.969Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/master_guide.mp3": {
+      "sha256": "865ecefbb1944d9620c4d493b57eb61961b280abd4c20d84e99bf4e08c717c37",
+      "md5": "58397fa3ce760010a20c0bbc233b6a13",
+      "bytes": 802316,
+      "mtimeMs": 1797341593313,
+      "uploadedAt": "2026-12-15T13:41:38.978Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_privy_garden.mp3": {
+      "sha256": "a8adcf0019771e903e8e86da16e23a45a5518b0dbe759d18fd6cd63f31021ae1",
+      "md5": "77491163a1f92ef49e176a4c387c285a",
+      "bytes": 111692,
+      "mtimeMs": 1797342080621,
+      "uploadedAt": "2026-12-15T13:41:38.991Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_leicesters_gatehouse.mp3": {
+      "sha256": "1bbeafd1db200b144952a7cd6905cdf37a28029541fd2a3e76bab1a0c42d04e7",
+      "md5": "e96a9b2790781f82a9bfd42b5ac6aff4",
+      "bytes": 105548,
+      "mtimeMs": 1797342079488,
+      "uploadedAt": "2026-12-15T13:41:38.999Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_crescent_formation.mp3": {
+      "sha256": "c0629fdbfff0548ac05670a60ebfa636d4ba7f035f82c9165c6ca476359421a9",
+      "md5": "9bb671a433acf4fcfef6e0d886155e64",
+      "bytes": 114284,
+      "mtimeMs": 1797341593994,
+      "uploadedAt": "2026-12-15T13:41:39.012Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_dutch_blockade.mp3": {
+      "sha256": "72e1f57e4284242b5c26c7edd31bf308a33e937aef56cc91c75ee62149c98bb3",
+      "md5": "0e4f29fc0da9249859ace1ea5c68061d",
+      "bytes": 115436,
+      "mtimeMs": 1797341595459,
+      "uploadedAt": "2026-12-15T13:41:39.015Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_great_hall.mp3": {
+      "sha256": "70fc032f136bc31a8265c263aad4238d3e1cb7fd5b58a91d70f88fac3d294b62",
+      "md5": "d5cfb839b6ee5d905973022d5d09db2e",
+      "bytes": 89996,
+      "mtimeMs": 1797342080343,
+      "uploadedAt": "2026-12-15T13:41:39.018Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_tilbury_militia.mp3": {
+      "sha256": "e0141537f4535494356853ed4e5e134d203a071af5b26574c3a836338daa65f6",
+      "md5": "e85e71f73966c1b7dedf86f446dd2710",
+      "bytes": 107372,
+      "mtimeMs": 1797341596028,
+      "uploadedAt": "2026-12-15T13:41:39.031Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_isle_of_wight.mp3": {
+      "sha256": "f38f5cd773d0231ed68710361fd3731fcfdb6de683c962ea91802095335a13ff",
+      "md5": "94eb66724dc0ec300fd11dcb3ea34c12",
+      "bytes": 101804,
+      "mtimeMs": 1797341594576,
+      "uploadedAt": "2026-12-15T13:41:39.034Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/master_guide.mp3": {
+      "sha256": "1955f25a69495975e666dfcbcf6b8cac194ddc91249c1bdc7485fef4b14345da",
+      "md5": "06bf3344440d2617ddf327f31051128e",
+      "bytes": 779756,
+      "mtimeMs": 1797341957544,
+      "uploadedAt": "2026-12-15T13:41:39.038Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_plymouth_breakout.mp3": {
+      "sha256": "d9df4030274ce3d5354c99bdd4db277f7099fe9b931464e21204898967aa0e5f",
+      "md5": "34489590e9e8ffec6c872666948eb176",
+      "bytes": 119468,
+      "mtimeMs": 1797341593653,
+      "uploadedAt": "2026-12-15T13:41:39.040Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_great_mere.mp3": {
+      "sha256": "da411592eee06363245c01d63989a8fde0108083017bde440d6741222ae86a26",
+      "md5": "2ad7e8ac887959153e655582f93b8c9b",
+      "bytes": 125420,
+      "mtimeMs": 1797342079805,
+      "uploadedAt": "2026-12-15T13:41:39.050Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_gravelines_broadsides.mp3": {
+      "sha256": "1d8f534624dd0702ba93031f410b967a18ec66b6e620e2ed9be60f69568b4a68",
+      "md5": "3f95fb4a2d67b49813e9330afc2ad101",
+      "bytes": 114668,
+      "mtimeMs": 1797341595772,
+      "uploadedAt": "2026-12-15T13:41:39.063Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_leicesters_building.mp3": {
+      "sha256": "acf2040dd4e0b24bab2614d5210dd02ab377942e03cd97f14b4d1ce2b68d04c3",
+      "md5": "2406cf7a9f4dca5a5e9ef5e991493d85",
+      "bytes": 134732,
+      "mtimeMs": 1797341957866,
+      "uploadedAt": "2026-12-15T13:41:39.072Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_norman_keep.mp3": {
+      "sha256": "8b48e62628211c85cdd5d9d24113594b207003e5be193e2e4318ecac5df091a9",
+      "md5": "32fe12e2e7bf31ff4e539c59d6239b6f",
+      "bytes": 117548,
+      "mtimeMs": 1797342080097,
+      "uploadedAt": "2026-12-15T13:41:39.090Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_almshouse_gabled_end.mp3": {
+      "sha256": "df1ddcc0f353fc877a43430697a517ff6a4cf96b4a54d48ff4e76a660fcdc601",
+      "md5": "f67d5236bc8eb1aedf74538f56cd4584",
+      "bytes": 118604,
+      "mtimeMs": 1797341598206,
+      "uploadedAt": "2026-12-15T13:41:39.142Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_gardens_and_river_meadow.mp3": {
+      "sha256": "845bfe952bb0ad297b12415a97dd71e00108a41a182a08cbe931c81fc65ad6dc",
+      "md5": "e771df738a7f957f85f05bdb49b810c8",
+      "bytes": 107564,
+      "mtimeMs": 1797341793951,
+      "uploadedAt": "2026-12-15T13:41:39.156Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_bedsmen_rooms_row.mp3": {
+      "sha256": "8932bbfdb2ae28d3e32f1eaeeed0e8d6f65b82061f926fbc1626ea94c8c1f169",
+      "md5": "068ab034895149750ca4857ca9eb8224",
+      "bytes": 123884,
+      "mtimeMs": 1797341793669,
+      "uploadedAt": "2026-12-15T13:41:39.171Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_stamford_bridge_site.mp3": {
+      "sha256": "2f6b5a51de18c9b3871e5cdb1b859af2c3f459ca172526c359748d3918590e7d",
+      "md5": "d884a3c4f266408ab2f8f60d44eb49da",
+      "bytes": 127724,
+      "mtimeMs": 1797341597928,
+      "uploadedAt": "2026-12-15T13:41:39.177Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_stone_mullioned_windows.mp3": {
+      "sha256": "342d9d6745e3985effa177ef763b1968333535d8d3a7033e43728be3890700eb",
+      "md5": "fbff9eeefb1b432d2e9c84bd3ef9ec09",
+      "bytes": 101708,
+      "mtimeMs": 1797341793352,
+      "uploadedAt": "2026-12-15T13:41:39.219Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_marshy_flanks.mp3": {
+      "sha256": "230467c1459326e353dcc9e60a2aefb3c87f7d643560b964811c03ee4a2b07f1",
+      "md5": "4f64ce8d3015b9eb0e9788ebf2e347d1",
+      "bytes": 105548,
+      "mtimeMs": 1797341955206,
+      "uploadedAt": "2026-12-15T13:41:39.226Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_tall_stone_chimneys.mp3": {
+      "sha256": "a637b92edfe57d86eb4d87cabe56f174c3897a70e8a7a3c77fd6b5c96824a8a2",
+      "md5": "424c77772eb78df3a5ec5d8696d95453",
+      "bytes": 114956,
+      "mtimeMs": 1797341793090,
+      "uploadedAt": "2026-12-15T13:41:39.236Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_breton_rumour.mp3": {
+      "sha256": "e35fe7b4881ba8b2e91c5b53e9e4886dff3ba28f6d9a5d31696d54f3f76f33e4",
+      "md5": "314ecf90778c8ab7835a576eebea5abd",
+      "bytes": 96908,
+      "mtimeMs": 1797341955474,
+      "uploadedAt": "2026-12-15T13:41:39.239Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/master_guide.mp3": {
+      "sha256": "287095a3b4dcda7a020f0368dacab364740bc9bbd0fa75dc124069648e4c58f2",
+      "md5": "7d5ff6e73bfac42b3efde1372b664420",
+      "bytes": 670028,
+      "mtimeMs": 1797341953841,
+      "uploadedAt": "2026-12-15T13:41:39.245Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_battle_abbey_altar.mp3": {
+      "sha256": "6a84f9cedf6cea417485c1abc5d27796c05bfc911c0bc559f02f41cc74339deb",
+      "md5": "2810421c9f40507440e25b8fd4a9b4e9",
+      "bytes": 97388,
+      "mtimeMs": 1797341956000,
+      "uploadedAt": "2026-12-15T13:41:39.256Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_feigned_retreats.mp3": {
+      "sha256": "466ea4365aac1abc18531c1aa992ab6d25d6589703f59c47129663b5fd8b2603",
+      "md5": "f833d7a65f7cdd6b7c54a8c35365e246",
+      "bytes": 94508,
+      "mtimeMs": 1797341955749,
+      "uploadedAt": "2026-12-15T13:41:39.259Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_pevensey_landing.mp3": {
+      "sha256": "e629969930919a6da504cd1d340da27fd63794ee85260b3d98b14e15baec9874",
+      "md5": "8ef9a4d53d32d55db9b9df9a9b9ab81b",
+      "bytes": 109196,
+      "mtimeMs": 1797341954121,
+      "uploadedAt": "2026-12-15T13:41:39.263Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_bottleneck.mp3": {
+      "sha256": "0e6a3b01568e86a29b35f2106ec744f35519b642a3cd261e286c887ad8d4d9b4",
+      "md5": "0af8dc08e9f44eeabecd7f104ca0713d",
+      "bytes": 97388,
+      "mtimeMs": 1797341954661,
+      "uploadedAt": "2026-12-15T13:41:39.266Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/master_guide.mp3": {
+      "sha256": "d7632e7ddc68f81b27425e180bfc1d9a1a2cd4a9a26959fc034d851dce0fc9bb",
+      "md5": "bbe4343de037e15dfb28b48d890c08be",
+      "bytes": 764876,
+      "mtimeMs": 1797341597615,
+      "uploadedAt": "2026-12-15T13:41:39.269Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_stamford_march.mp3": {
+      "sha256": "d11a71791279a1fab051dc7f6eb780dcfb4f09670b49a68332bf94544dfa3a8d",
+      "md5": "ae47a2ca65832f83f8410b87be598d8a",
+      "bytes": 110636,
+      "mtimeMs": 1797341954395,
+      "uploadedAt": "2026-12-15T13:41:39.301Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_shieldwall.mp3": {
+      "sha256": "da555c92b262045221a5ef128f95f75d07796b506eed13866378d581573876c7",
+      "md5": "b099b8a1a0a31fe29ef24c934ad3b1c3",
+      "bytes": 97580,
+      "mtimeMs": 1797341954924,
+      "uploadedAt": "2026-12-15T13:41:39.307Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_berkhamsted_coronation.mp3": {
+      "sha256": "b4f9d21a33982817623c4157ea6c8f3d0336523fd70a8f28ae1baebd145518c1",
+      "md5": "67df50fdae86dbfb00d38c66315be8e9",
+      "bytes": 97868,
+      "mtimeMs": 1797341956246,
+      "uploadedAt": "2026-12-15T13:41:39.330Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_council_chamber.mp3": {
+      "sha256": "e9982cfd6e3c0937d8e2eb1abf6588d931bd9f686a66c7b73c90180f55045eb6",
+      "md5": "1a5a7b7b9f7c6be5344a2479b1d9220e",
+      "bytes": 126572,
+      "mtimeMs": 1797341795536,
+      "uploadedAt": "2026-12-15T13:41:39.330Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_great_banqueting_hall.mp3": {
+      "sha256": "01532d25ab16dc2ea12ef062aa304ba32bf6cc95b104b1e9c604cd3b23417298",
+      "md5": "92d0f4c6895a5aa8e27b3d47ac724d84",
+      "bytes": 101228,
+      "mtimeMs": 1797341796064,
+      "uploadedAt": "2026-12-15T13:41:39.336Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_spiral_staircases.mp3": {
+      "sha256": "61e84b78eaef83492dd12a1a7cfae27096d095c10562770836a3e19f12072a5f",
+      "md5": "0ec749ed1856c749ecd5d6841d08c8bb",
+      "bytes": 118028,
+      "mtimeMs": 1797341796612,
+      "uploadedAt": "2026-12-15T13:41:39.412Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/master_guide.mp3": {
+      "sha256": "be22e1c8f811ea551d3c738f8f63ecbae041297884df53acef054f548426f5c2",
+      "md5": "90c246af081ec1d7de2dc2f3cb4fa81f",
+      "bytes": 764012,
+      "mtimeMs": 1797341795216,
+      "uploadedAt": "2026-12-15T13:41:39.412Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_st_johns_chapel.mp3": {
+      "sha256": "993e9b493daf699411720e91d28708cb2728fb62fa4e00a03ea8aaf66fcffc04",
+      "md5": "f9edc01fb604ff42541e52d84f55111c",
+      "bytes": 115244,
+      "mtimeMs": 1797341795814,
+      "uploadedAt": "2026-12-15T13:41:39.415Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_castle_priory_link.mp3": {
+      "sha256": "28ae7018347e7ff6fc6a1a50ab0777cf8c63501707163ec0ad9bedc4ab2690fa",
+      "md5": "d0868f0d5bfebd888e6a6337020b9714",
+      "bytes": 109292,
+      "mtimeMs": 1797342083823,
+      "uploadedAt": "2026-12-15T13:41:39.417Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_priors_lodging.mp3": {
+      "sha256": "87976bc60170e22c9357e979de23663a03391760b24ea9c17bba3d0e7c60ea94",
+      "md5": "baa58dae10b609dae45475d3337b428a",
+      "bytes": 105548,
+      "mtimeMs": 1797342082475,
+      "uploadedAt": "2026-12-15T13:41:39.430Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/master_guide.mp3": {
+      "sha256": "09056139fc6b379f7077217cf113803e53326d417ef156a12b87bd2f48b00360",
+      "md5": "8c4c3cd443a572c8b006ab7203c27796",
+      "bytes": 677900,
+      "mtimeMs": 1797342081803,
+      "uploadedAt": "2026-12-15T13:41:39.431Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_well_basement.mp3": {
+      "sha256": "23b28005b6f63d02b2492bef8967fca7cbd41d5c5c49a2e15ebfb3ca146e5ae5",
+      "md5": "64afa508dc46ed9abe890c0ce529fc40",
+      "bytes": 99788,
+      "mtimeMs": 1797341796901,
+      "uploadedAt": "2026-12-15T13:41:39.432Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_thick_caen_walls.mp3": {
+      "sha256": "1ab7d31067abb4ec0c353522b3b63819b49b3f6a84684173033e0bfdb3985d86",
+      "md5": "eacb86dda4cbd10c4d4755c398b84f3f",
+      "bytes": 101900,
+      "mtimeMs": 1797341796325,
+      "uploadedAt": "2026-12-15T13:41:39.447Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_romanesque_west_front.mp3": {
+      "sha256": "78908dc51fe0dd84ad73f383da4f45e6189b071b69c3d3ca34096c946920d2d5",
+      "md5": "0cd9240882781b59a32297e4a0d3ddb2",
+      "bytes": 122156,
+      "mtimeMs": 1797342082123,
+      "uploadedAt": "2026-12-15T13:41:39.456Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_monastic_gatehouse.mp3": {
+      "sha256": "a7318511243c67029085ce82c65b0f157b9f250a2489d1c1108e2830e1c76bb6",
+      "md5": "760fb03763b5dbc53ca1224c9ab5e45e",
+      "bytes": 94604,
+      "mtimeMs": 1797342083385,
+      "uploadedAt": "2026-12-15T13:41:39.466Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_river_nar_drainage.mp3": {
+      "sha256": "bea2c2fc47c11e1fff186c20286f1979c6694c712bed386a95af0d2c3ad98277",
+      "md5": "d05c260364dcae148a2e6433e842994b",
+      "bytes": 99308,
+      "mtimeMs": 1797342083083,
+      "uploadedAt": "2026-12-15T13:41:39.474Z"
+    },
+    "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_cloister_chapter_house.mp3": {
+      "sha256": "a41dd75415c236882c17e6bd34d0b860e74f293a05ebc53e9a809e0842d8a410",
+      "md5": "8c2e03f99abfb2893e16403d23beeede",
+      "bytes": 113324,
+      "mtimeMs": 1797342082808,
+      "uploadedAt": "2026-12-15T13:41:39.647Z"
+    },
+    "audio/source_tours/artefact_cyrus_cylinder_539bce_v8.mp3": {
+      "sha256": "39ec5c890591c5781f883bd39f44756961a4d82bc41c6b2e693e3673682251c7",
+      "md5": "b3d49491175692d0bcab5fb6783ee95c",
+      "bytes": 561836,
+      "mtimeMs": 1797342149393,
+      "uploadedAt": "2026-12-15T13:46:44.010Z"
+    },
+    "audio/source_tours/cartoon_harding_threatening_situation_1914_v8.mp3": {
+      "sha256": "8a19ade2f7b84a65966f7c19ae4cc7cb93db8df5ce3fbc89cb46dc129f0482c9",
+      "md5": "b72dd7e32d35966697c159e0021b4977",
+      "bytes": 597548,
+      "mtimeMs": 1797342367802,
+      "uploadedAt": "2026-12-15T13:46:44.038Z"
+    },
+    "audio/source_tours/artefact_rosetta_stone_196bce_v8.mp3": {
+      "sha256": "48d224c20ecc149105f67d378f7db0f5ec4585cf7c06d37ad835499ee9ed7aa8",
+      "md5": "cdfecd52061547fc09621d63b9d68f98",
+      "bytes": 633068,
+      "mtimeMs": 1797342152917,
+      "uploadedAt": "2026-12-15T13:46:44.058Z"
+    },
+    "audio/source_tours/cartoon_partridge_temporary_triangle_1933_v8.mp3": {
+      "sha256": "ded486516ea9c58d06b39b344fc37864f8780ab6abea9d9e10350f814f218fa8",
+      "md5": "e14dc8937270324dbf2445fd7e8c89cf",
+      "bytes": 561260,
+      "mtimeMs": 1797342364628,
+      "uploadedAt": "2026-12-15T13:46:44.084Z"
+    },
+    "audio/source_tours/cartoon_wallis_mills_suffragette_jiujitsu_1910_v8.mp3": {
+      "sha256": "3276dba1394e4b2c7e2d56e1aaf0f9dbf984bdd65d622b932230520de0b99fc3",
+      "md5": "37e91ffceb2a3a9e2e171ba7739ad186",
+      "bytes": 641516,
+      "mtimeMs": 1797342374418,
+      "uploadedAt": "2026-12-15T13:46:44.097Z"
+    },
+    "audio/source_tours/cartoon_raven_hill_gap_in_the_bridge_1919_v8.mp3": {
+      "sha256": "e4661d67eda4d45e658d057fe26fbe2c8335c0c65a3e2c98ae6ffc77273b56b1",
+      "md5": "f0324d1657fa7f5a51b0c03370d5ec10",
+      "bytes": 519404,
+      "mtimeMs": 1797342366142,
+      "uploadedAt": "2026-12-15T13:46:44.111Z"
+    },
+    "audio/source_tours/cartoon_heath_monster_soup_1828_v8.mp3": {
+      "sha256": "0f07d52e44ab6e5abd2300567fe92ca1469bd9c10a578a6674d935374590a07c",
+      "md5": "5e863ee2c2634ba5db1a822ccf9bc001",
+      "bytes": 636332,
+      "mtimeMs": 1797342361702,
+      "uploadedAt": "2026-12-15T13:46:44.125Z"
+    },
+    "audio/source_tours/cartoon_raven_hill_boiling_point_1912_v8.mp3": {
+      "sha256": "921d6944b5805dd24edbb744724f48892ec6e4e71e21831891a18e934011e31b",
+      "md5": "51370c3d6a97365b02fc63d3ce6bedf4",
+      "bytes": 639596,
+      "mtimeMs": 1797342369414,
+      "uploadedAt": "2026-12-15T13:46:44.139Z"
+    },
+    "audio/source_tours/cartoon_gillray_cow_pock_1802_v8.mp3": {
+      "sha256": "9708311b046e32a6afd395282b440b77ec71c2972c1bd3e2d30b46c19f80a309",
+      "md5": "78ec26b782c9c39d91d016266fdecb70",
+      "bytes": 657644,
+      "mtimeMs": 1797342360118,
+      "uploadedAt": "2026-12-15T13:46:44.166Z"
+    },
+    "audio/source_tours/cartoon_berryman_greek_aid_1947_v8.mp3": {
+      "sha256": "0177d99095bf0a22fddb040ee7ba3f4ab112dc150ec7f9f85368edb898393709",
+      "md5": "cdb5c7e1133c5f498c1278c6a1f89c4c",
+      "bytes": 679916,
+      "mtimeMs": 1797342376192,
+      "uploadedAt": "2026-12-15T13:46:44.182Z"
+    },
+    "audio/source_tours/artefact_vindolanda_tablet_291_v8.mp3": {
+      "sha256": "c70c17b3546935d2e4146763793326aac3f54a6b47558164a651fed921df5e03",
+      "md5": "b23c5f7fc6709281e458c0abb8b9516d",
+      "bytes": 644972,
+      "mtimeMs": 1797342154699,
+      "uploadedAt": "2026-12-15T13:46:44.200Z"
+    },
+    "audio/source_tours/cartoon_leech_father_thames_1858_v8.mp3": {
+      "sha256": "9b75efc182ae5441b7ea18d52e46051c9fde54cc98b94401aacff6281a1d3352",
+      "md5": "fe50a235f6e6acf236869694525e5d12",
+      "bytes": 728876,
+      "mtimeMs": 1797342372681,
+      "uploadedAt": "2026-12-15T13:46:44.207Z"
+    },
+    "audio/source_tours/cartoon_gillray_anti_saccharrites_1792_v8.mp3": {
+      "sha256": "b824b2e465d01bf4eaf17e4ab73beb0aaed34d0568a256ac9bf352ec7f833e1a",
+      "md5": "b91a2d52fada353d2238c6b159a34a7c",
+      "bytes": 624812,
+      "mtimeMs": 1797342371011,
+      "uploadedAt": "2026-12-15T13:46:44.212Z"
+    },
+    "audio/source_tours/artefact_coppergate_helmet_c775_v8.mp3": {
+      "sha256": "f1bca429d0f220361082000e1c0ef012018193044e4b9574937f255f03e0ddf2",
+      "md5": "0e42d07294a976493d0a652c7500f2e0",
+      "bytes": 649580,
+      "mtimeMs": 1797342151137,
+      "uploadedAt": "2026-12-15T13:46:44.219Z"
+    },
+    "audio/source_tours/cartoon_sambourne_rhodes_colossus_1892_v8.mp3": {
+      "sha256": "6e832386f2c297c90c91a54e74fe896489a1a5f1404dc19b900baf2335d6aabe",
+      "md5": "024472e0683555858c0846109c8efaf0",
+      "bytes": 608684,
+      "mtimeMs": 1797342363320,
+      "uploadedAt": "2026-12-15T13:46:44.233Z"
+    },
+    "audio/source_tours/masterpiece_bayeux_tapestry_v8.mp3": {
+      "sha256": "f739228d446001ea8017fcecadb000eeb021cdeb08dbf77db7ad618ab4252585",
+      "md5": "4e33a187a331d882db4966ab55656bd3",
+      "bytes": 718316,
+      "mtimeMs": 1797342104101,
+      "uploadedAt": "2026-12-15T13:46:44.245Z"
+    },
+    "audio/source_tours/masterpiece_brookes_slave_ship_v8.mp3": {
+      "sha256": "0c8209f00581ddffbb56425696a1df8a25b915cfd56f1ea878d41b31bd76205d",
+      "md5": "22179c4b31bac9b057d3407f676ddccf",
+      "bytes": 1026476,
+      "mtimeMs": 1797342130346,
+      "uploadedAt": "2026-12-15T13:46:44.261Z"
+    },
+    "audio/source_tours/masterpiece_butler_scotland_for_ever_v8.mp3": {
+      "sha256": "3806d42f3a663a7d83eca81ec07006b37e26435a0f10108098466245a1636d74",
+      "md5": "aa94ae1d1b26ceca04be8d3ba7dde526",
+      "bytes": 707372,
+      "mtimeMs": 1797342382650,
+      "uploadedAt": "2026-12-15T13:46:44.276Z"
+    },
+    "audio/source_tours/masterpiece_boston_massacre_v8.mp3": {
+      "sha256": "6f4ebce9de0c8ea88a1f43c40800ae53c26fb83b052b98119819fa3a593ae489",
+      "md5": "8dcc291ab971f6b4ad1d7ff30ff4c98e",
+      "bytes": 981740,
+      "mtimeMs": 1797342113819,
+      "uploadedAt": "2026-12-15T13:46:44.304Z"
+    },
+    "audio/source_tours/masterpiece_brueghel_village_lawyer_v8.mp3": {
+      "sha256": "7a97f1de1824de848968324f08897af646e75be3863479fc890ae91eada7bb83",
+      "md5": "7e04b267c4197150637b6d37c2bdd56c",
+      "bytes": 761900,
+      "mtimeMs": 1797342143585,
+      "uploadedAt": "2026-12-15T13:46:44.326Z"
+    },
+    "audio/source_tours/masterpiece_declaration_independence_v8.mp3": {
+      "sha256": "ad933bb6c8df5e1e8341872dcbcd37ac852973d5162066a732cf5a14372652db",
+      "md5": "8f15332759e55f59a0f73754766da1e1",
+      "bytes": 957548,
+      "mtimeMs": 1797342135290,
+      "uploadedAt": "2026-12-15T13:46:44.355Z"
+    },
+    "audio/source_tours/masterpiece_family_of_henry_viii_v8.mp3": {
+      "sha256": "aa963c7a2f48b02b00a64d7a998b7e5b7f38c737b55805a94d5605f5184f80d6",
+      "md5": "3ae1fa92c74123b695036712c902dd89",
+      "bytes": 924716,
+      "mtimeMs": 1797342127951,
+      "uploadedAt": "2026-12-15T13:46:44.376Z"
+    },
+    "audio/source_tours/masterpiece_death_of_marat_v8.mp3": {
+      "sha256": "f63b0c116e2b5fb3b24b006ac890bcba16ead31ee3d7a489c2222b5be17b1e20",
+      "md5": "df9419ae952744a5d41e71e70e584feb",
+      "bytes": 1002476,
+      "mtimeMs": 1797342123262,
+      "uploadedAt": "2026-12-15T13:46:44.389Z"
+    },
+    "audio/source_tours/masterpiece_gentileschi_saint_catherine_v8.mp3": {
+      "sha256": "8dec58046b621d39ca93613a1799e9ddc5f815a8b914359009e052a8e0c0b592",
+      "md5": "b2c2b88c8e988b4c397fb5d0f436a28a",
+      "bytes": 806636,
+      "mtimeMs": 1797342380398,
+      "uploadedAt": "2026-12-15T13:46:44.404Z"
+    },
+    "audio/source_tours/masterpiece_goya_third_of_may_v8.mp3": {
+      "sha256": "9d95dd7d613dae4f13e9898d8949f4d7eebd2cd5146a71a02cd4cc981bab06e6",
+      "md5": "d5e068f756846d0ed553647d955d5274",
+      "bytes": 1012652,
+      "mtimeMs": 1797342132671,
+      "uploadedAt": "2026-12-15T13:46:44.415Z"
+    },
+    "audio/source_tours/masterpiece_loutherbourg_gravelines_1588_v8.mp3": {
+      "sha256": "811f4771be10774ace2df8582cd0a8b1a6bbcf9eeeefa5a47bb52a00f3272d47",
+      "md5": "34f0564d1765b679692f2e995ea9824b",
+      "bytes": 833516,
+      "mtimeMs": 1797342147852,
+      "uploadedAt": "2026-12-15T13:46:44.440Z"
+    },
+    "audio/source_tours/masterpiece_grant_of_diwani_v8.mp3": {
+      "sha256": "157aeb94d4204699f02cf35761b85c16f606d7f0c25989cd888c45acf6a85a61",
+      "md5": "3193e6333ab58dadf7aae1154708818f",
+      "bytes": 962540,
+      "mtimeMs": 1797342116168,
+      "uploadedAt": "2026-12-15T13:46:44.463Z"
+    },
+    "audio/source_tours/masterpiece_magna_carta_1215_v8.mp3": {
+      "sha256": "5040c523429eb2c0b41f6369be798f38312386d77eb5c9056807195f8c1b3f02",
+      "md5": "cfa35af2ce6d55fe392907c5a6801905",
+      "bytes": 953132,
+      "mtimeMs": 1797342120834,
+      "uploadedAt": "2026-12-15T13:46:44.480Z"
+    },
+    "audio/source_tours/masterpiece_sargent_gassed_v8.mp3": {
+      "sha256": "569fa0f87559bfd793b54e8aeaccae8fa0d970a94493386b882f479322e426d1",
+      "md5": "a23ba35e833244ac79c0ed55364b7ad5",
+      "bytes": 830828,
+      "mtimeMs": 1797342099868,
+      "uploadedAt": "2026-12-15T13:46:44.496Z"
+    },
+    "audio/source_tours/masterpiece_madox_brown_work_v8.mp3": {
+      "sha256": "49d64bd94d98122f4431d208e02d81ce9314dafe5a40e2a94b759400bc2373a3",
+      "md5": "a6860d8a39639b1b63778ee094d025df",
+      "bytes": 774764,
+      "mtimeMs": 1797342384703,
+      "uploadedAt": "2026-12-15T13:46:44.515Z"
+    },
+    "audio/source_tours/masterpiece_peake_elizabeth_procession_v8.mp3": {
+      "sha256": "25a3b298820c7387fde710c5d4b838f142b9b2b0e97c7e86ca99c049138e3f4e",
+      "md5": "16fe09d8f70666f63f7c056009a33c18",
+      "bytes": 807980,
+      "mtimeMs": 1797342145771,
+      "uploadedAt": "2026-12-15T13:46:44.546Z"
+    },
+    "audio/source_tours/masterpiece_werner_versailles_1871_v8.mp3": {
+      "sha256": "45ed502724addd169fd0e8cda3ef83a2943d9888d4003c6f8defeb4ab010eac7",
+      "md5": "439490ae8df54fd7cbd71da9ed7cac01",
+      "bytes": 907436,
+      "mtimeMs": 1797342111335,
+      "uploadedAt": "2026-12-15T13:46:44.584Z"
+    },
+    "audio/source_tours/masterpiece_velazquez_meninas_v8.mp3": {
+      "sha256": "cc6cbded580996b8a92c3550326db1ef67132a48e8b29614cd249e79c8b6b8bd",
+      "md5": "8b7c26b969bf51ece7e2ae7703c3043a",
+      "bytes": 916652,
+      "mtimeMs": 1797342141484,
+      "uploadedAt": "2026-12-15T13:46:44.599Z"
+    },
+    "audio/source_tours/masterpiece_versailles_1919_v8.mp3": {
+      "sha256": "83cca6ce3dceb911e02e2a0fc54d245147360b173c751637be0d33b7cf3c8da0",
+      "md5": "bb6bca759e71dfc7649ad8f82b7d80a5",
+      "bytes": 869804,
+      "mtimeMs": 1797342108949,
+      "uploadedAt": "2026-12-15T13:46:44.615Z"
+    },
+    "audio/source_tours/masterpiece_liberty_leading_people_v8.mp3": {
+      "sha256": "1a0393223710919c8e9095ad434818e7d9b87a00a24f60e4b73d6f430ae3696a",
+      "md5": "c92bd59d271119f7f56c4c0a969c9202",
+      "bytes": 984428,
+      "mtimeMs": 1797342125682,
+      "uploadedAt": "2026-12-15T13:46:44.639Z"
+    },
+    "audio/source_tours/masterpiece_turner_rain_steam_speed_v8.mp3": {
+      "sha256": "6e0ce015c07b0ceb66863a7ffd41965f5c31491946552a3a8c66c338f9091f10",
+      "md5": "32e1ad7187dc9d38d03048ca6bc82da1",
+      "bytes": 743084,
+      "mtimeMs": 1797342378296,
+      "uploadedAt": "2026-12-15T13:46:44.646Z"
+    },
+    "audio/source_tours/masterpiece_wright_air_pump_v8.mp3": {
+      "sha256": "b67872aadf8827dd4a8f02f20aebc3757918fb8b073bba1e723bc89d7c1e8606",
+      "md5": "fe694bd3e1ef32d67a9d5ef5e1becbb2",
+      "bytes": 755180,
+      "mtimeMs": 1797342101989,
+      "uploadedAt": "2026-12-15T13:46:44.652Z"
+    },
+    "audio/source_tours/masterpiece_van_eyck_arnolfini_v8.mp3": {
+      "sha256": "d81544cbe9e56d32fd2d4ec53e53b39520d7f2776d50a1c93cf8ebc702bbae3b",
+      "md5": "f6fe78d7222a282b62cb969589da428f",
+      "bytes": 1015916,
+      "mtimeMs": 1797342138326,
+      "uploadedAt": "2026-12-15T13:46:44.704Z"
+    },
+    "audio/source_tours/parallel_cme_1994_oslo_prayer_candles_v8.mp3": {
+      "sha256": "8715256d8e59d6737cb006c542c58fa5ad1174328e7ee7c08c2e33a5a1e9faa2",
+      "md5": "3f9a9b62b43109d16b374dea21b44211",
+      "bytes": 1025708,
+      "mtimeMs": 1797342346796,
+      "uploadedAt": "2026-12-15T13:46:44.711Z"
+    },
+    "audio/source_tours/parallel_cme_1950_two_tent_cities_v8.mp3": {
+      "sha256": "d93e81d8611a1786c4411fb078039e0928b6560ace2a1093a9d6dac0108fd50d",
+      "md5": "8ee13d548f4c0cdd3c81bd6e23a808be",
+      "bytes": 926060,
+      "mtimeMs": 1797342340227,
+      "uploadedAt": "2026-12-15T13:46:44.714Z"
+    },
+    "audio/source_tours/parallel_cme_1967_wall_and_bridge_v8.mp3": {
+      "sha256": "f9c87db855c4a5a68ea1cd3388a4caac6d7af8fd676aea009803c755ce7b6d2f",
+      "md5": "524a430bf84810f9a4c50e761b38ba08",
+      "bytes": 998060,
+      "mtimeMs": 1797342342413,
+      "uploadedAt": "2026-12-15T13:46:44.725Z"
+    },
+    "audio/source_tours/parallel_cme_1982_border_children_v8.mp3": {
+      "sha256": "c86e8df09fb4726543a5373b4fef83c86f1019016419e8bd98e91bd221019585",
+      "md5": "cd11a524b438bd4f72d57988314a0116",
+      "bytes": 940652,
+      "mtimeMs": 1797342344545,
+      "uploadedAt": "2026-12-15T13:46:44.729Z"
+    },
+    "audio/source_tours/parallel_cw_1948_berlin_blockade_v8.mp3": {
+      "sha256": "6f89d5fa2f7f64937d84fc542a8cc8bc46ab24647707ae7ae7495579bc7e1813",
+      "md5": "07755a4527a84d1793c69b0fbd20fc1d",
+      "bytes": 990188,
+      "mtimeMs": 1797342349074,
+      "uploadedAt": "2026-12-15T13:46:44.755Z"
+    },
+    "audio/source_tours/parallel_cw_1956_hungarian_uprising_v8.mp3": {
+      "sha256": "520bbf63c6cd6b2aa68af70187245cbee7952ec1a16b06f994bae3d4937fbc75",
+      "md5": "4800b5c0717b0e19608d0329cfc2fed6",
+      "bytes": 1038572,
+      "mtimeMs": 1797342351539,
+      "uploadedAt": "2026-12-15T13:46:44.805Z"
+    },
+    "audio/source_tours/parallel_cw_1989_fall_of_wall_v8.mp3": {
+      "sha256": "7e39f6c640536603b4fa64962571e8cb5cdbc4ccbc4211932c2dc449e5b0c2aa",
+      "md5": "43e31b55ebabe893ac73480b0c4201c1",
+      "bytes": 998444,
+      "mtimeMs": 1797342358436,
+      "uploadedAt": "2026-12-15T13:46:44.847Z"
+    },
+    "audio/source_tours/parallel_cw_1961_berlin_wall_v8.mp3": {
+      "sha256": "f563e09d7904b70911b45ff304ca81f00c32e5c6cfd058f21a1d7f3d12b70728",
+      "md5": "ba7dc4e2c490adbc6f7fa1eca9539391",
+      "bytes": 964268,
+      "mtimeMs": 1797342353785,
+      "uploadedAt": "2026-12-15T13:46:44.857Z"
+    },
+    "audio/source_tours/masterpiece_hogarth_gin_lane_v8.mp3": {
+      "sha256": "57671007175358a0b4c4f4e0d8a20f43cfcfa4c7dc34c85b4fd6e517d2881816",
+      "md5": "6f0ba0b3060b734de7cc94f3dff42652",
+      "bytes": 838316,
+      "mtimeMs": 1797342106408,
+      "uploadedAt": "2026-12-15T13:46:45.163Z"
+    },
+    "audio/source_tours/masterpiece_kitchener_wants_you_v8.mp3": {
+      "sha256": "df6b6bc0d0c83fa0352bd7ca6423b31625c4b56faf05bf17fe3377741a50df9d",
+      "md5": "3d78f684bf87f67c37300cfc286006b0",
+      "bytes": 914924,
+      "mtimeMs": 1797342118471,
+      "uploadedAt": "2026-12-15T13:46:45.249Z"
+    },
+    "audio/source_tours/parallel_cw_1962_cuban_missile_crisis_v8.mp3": {
+      "sha256": "382a70366c55f281d03ee6918eb20b0cbfec74d845057f0ddb5ee5aaaf01489f",
+      "md5": "52a60213d3ac6dd7a0ea9bef3c46e172",
+      "bytes": 1006124,
+      "mtimeMs": 1797342356056,
+      "uploadedAt": "2026-12-15T13:46:45.483Z"
     }
   }
 }

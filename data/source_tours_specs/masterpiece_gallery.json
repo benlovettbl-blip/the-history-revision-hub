@@ -349,19 +349,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Northern France, 1918",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Northern France, August 1918 — <short pause> hours after a German mustard-gas attack."
-        },
-        {
-          "id": "b1",
           "label": "1. The Floating Boot",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -374,7 +361,7 @@
           "text": "Look at this man’s right boot, frozen six inches up in thin air. <short pause> There is nothing underneath it — just flat grass."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Six Metres Wide",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -386,7 +373,7 @@
           "text": "Someone has called out that there is a wooden boardwalk ahead, and he cannot judge where it starts. <short pause> Across all six metres of Sargent’s canvas, eleven men blinded by mustard gas cling to the shoulder of the stranger in front."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. One Pair of Eyes",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -399,7 +386,7 @@
           "text": "The British government paid Sargent expecting a glorious victory painting. <short pause> Instead, he gives us one exhausted orderly in rolled-up sleeves — the only pair of working eyes in the entire chain."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Beneath Their Boots",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -412,7 +399,7 @@
           "text": "And look down beneath their boots. <short pause> The whole foreground is a solid carpet of blinded soldiers lying shoulder to shoulder — one man reaching blindly in the dark just to find his water bottle."
         },
         {
-          "id": "b5a",
+          "id": "b4",
           "label": "5. Evening Football",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -425,7 +412,7 @@
           "text": "Now look past the standing line into the far-left background. <short pause> Uninjured men in tiny red and blue shirts are casually playing an evening game of football in the sun."
         },
         {
-          "id": "b5b",
+          "id": "b5",
           "label": "6. Sky Dogfight",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -449,7 +436,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step right back and take in all six metres one last time. <short pause> Bathed in that warm, peaceful sunset gold, does Sargent make the horror softer — <short pause> or far harder to confront?"
+          "text": "Take in all six metres of August 1918 one last time. <short pause> Bathed in that warm, peaceful sunset gold, does Sargent make the horror of mustard gas softer — <short pause> or far harder to confront?"
         }
       ]
     },
@@ -574,19 +561,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Derby, 1768",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Georgian England, 1768 — <short pause> a private candlelit demonstration of the new Enlightenment science."
-        },
-        {
-          "id": "b1",
           "label": "1. Wide Shock",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -599,7 +573,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Wait — Look Up",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -612,7 +586,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Showman",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -625,7 +599,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. The Clash",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -638,7 +612,7 @@
           "pauseAfterSec": 1.1
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Zero Interest",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -651,7 +625,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. The Ambiguous Rope",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -664,7 +638,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Unresolved",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -673,7 +647,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "So who wins the argument here — the thrill of modern discovery, or the terrified child? <short pause> Wright refuses to tell us whether the man lets the air back in.",
+          "text": "So who wins the argument here — the thrill of modern discovery, or the terrified child? <short pause> Joseph Wright’s 1768 canvas refuses to tell us whether the man lets the air back in.",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -1013,19 +987,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Hastings, 1066",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Sussex, October 1066 — <short pause> the decisive afternoon of the Battle of Hastings, stitched into linen."
-        },
-        {
-          "id": "b1",
           "label": "1. Rain of Arrows",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1038,7 +999,7 @@
           "pauseAfterSec": 0.7
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Panic at the Line",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1051,7 +1012,7 @@
           "pauseAfterSec": 0.75
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Helmet Off!",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1064,7 +1025,7 @@
           "pauseAfterSec": 0.75
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Look at the Duke",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1077,7 +1038,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. The Charge Locks In",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1090,7 +1051,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Watching Monsters",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1103,7 +1064,7 @@
           "pauseAfterSec": 1.25
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Who Stitched the Myth?",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1112,7 +1073,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Fourteen syllables of Latin, thousands of wool stitches, and one near-disaster turned into an unstoppable triumph. <short pause> Notice how a single helmet lifted in linen still shapes who we think won Hastings easily.",
+          "text": "Fourteen syllables of Latin, thousands of wool stitches, and one near-disaster in October 1066 turned into an unstoppable triumph. <short pause> Notice how a single helmet lifted in linen still shapes who we think won Hastings easily.",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -1454,19 +1415,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London, 1751",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, February 1751 — <short pause> a cheap street print aimed straight at Parliament during the gin crisis."
-        },
-        {
-          "id": "b1",
           "label": "1. The Calm Spire",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1479,7 +1427,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Plunge Into Nightmare",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1492,7 +1440,7 @@
           "pauseAfterSec": 1.05
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Penny Prices",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1505,7 +1453,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Only One Winner",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1518,7 +1466,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Bricks Falling Down",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1531,7 +1479,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Madame Gin’s Downfall",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1544,7 +1492,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Crime, Poverty or Gin?",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1680,19 +1628,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Versailles, 1919",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.9,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "The Palace of Versailles, 28 June 1919 — <short pause> the signing of the peace treaty ending the First World War."
-        },
-        {
-          "id": "b1",
           "label": "1. Where Are the People?",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -1705,7 +1640,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Ghosts of Kings",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1718,7 +1653,7 @@
           "pauseAfterSec": 1.05
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Crushed at the Table",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1731,7 +1666,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Across the Green Baize",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -1744,7 +1679,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Empire in the Shadows",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1757,7 +1692,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Cracked Reflections",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -1770,7 +1705,7 @@
           "pauseAfterSec": 1.35
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Shrunken by History",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1906,19 +1841,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Versailles, 1871",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Occupied France, January 1871 — <short pause> Prussian forces proclaim a united German Empire inside a French palace."
-        },
-        {
-          "id": "b1",
           "label": "1. Follow the White Coat",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1931,7 +1853,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. The Real Kaiser",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1944,7 +1866,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. A Forest of Flags",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1957,7 +1879,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Wrong Country, Right Revenge",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1970,7 +1892,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Not a Voter in Sight",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -1983,7 +1905,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. The 1885 Rewrite",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -1996,7 +1918,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Mirrors Remember",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2132,19 +2054,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Boston, March 1770",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Colonial Boston, March 1770 — <short pause> three weeks after British soldiers opened fire on a crowd in King Street."
-        },
-        {
-          "id": "b1",
           "label": "1. Lie One: The Street Sign",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2157,7 +2066,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Lie Two: Daylight & Moonshine",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2170,7 +2079,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Lie Three: The Firing Squad",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -2183,7 +2092,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Lie Four: Phantom Sniper",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2196,7 +2105,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Lie Five: Who Got Erased?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -2209,7 +2118,7 @@
           "pauseAfterSec": 1.1
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. The Weirdly Calm Spaniel",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2222,7 +2131,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Courtroom vs. Copperplate",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -2231,7 +2140,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Six of the eight soldiers were acquitted in court — <short pause> yet nobody hung a court transcript on their tavern wall. Across thirteen angry colonies, Paul Revere’s brilliant, shameless picture won the revolution before the facts ever caught up.",
+          "text": "Six of the eight soldiers who opened fire in March 1770 were acquitted in court — <short pause> yet nobody hung a court transcript on their tavern wall. Across thirteen angry colonies, Paul Revere’s brilliant, shameless picture won the revolution before the facts ever caught up.",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -2358,19 +2267,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Allahabad, 1765",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.9,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Bengal, August 1765 — <short pause> painted in London thirty years later to celebrate East India Company rule."
-        },
-        {
-          "id": "b1",
           "label": "1. Follow the White Paper",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -2383,7 +2279,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Spot the Staging Lie",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2396,7 +2292,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Two Flags Move In",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -2409,7 +2305,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Polite Takeover",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -2422,7 +2318,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. London’s ‘Oriental’ Backdrop",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2435,7 +2331,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Power Under the Canopy",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2448,7 +2344,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Merchants Turned Kings",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2584,19 +2480,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London, September 1914",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Britain, September 1914 — <short pause> one month into the First World War, as the army scrambled for volunteers."
-        },
-        {
-          "id": "b1",
           "label": "1. Stand Anywhere — He Sees You",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2609,7 +2492,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Breaking the Fourth Wall",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2622,7 +2505,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. You Become the Sentence",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2635,7 +2518,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Tiny Diamond Signature",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -2648,7 +2531,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Wait — Read the Bottom Line!",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -2661,7 +2544,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Famous After the Fact",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -2674,7 +2557,7 @@
           "pauseAfterSec": 1.25
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Two Words and a Finger",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -2810,19 +2693,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Runnymede, 1215",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Runnymede, June 1215 — <short pause> an emergency peace deal forced on King John by rebel English barons."
-        },
-        {
-          "id": "b1",
           "label": "1. Zero Gold, Zero Gaps",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -2835,7 +2705,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Who Counts as ‘Free’?",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2848,7 +2718,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Panic Postscript",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -2861,7 +2731,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Date at Runnymede",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -2874,7 +2744,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Myth of the Pen",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2887,7 +2757,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Scars of Survival",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -2900,7 +2770,7 @@
           "pauseAfterSec": 1.25
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Above the Crown",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3249,19 +3119,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Paris, July 1793",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.95,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Revolutionary Paris, July 1793 — <short pause> hours after radical journalist Jean-Paul Marat was assassinated in his bath."
-        },
-        {
-          "id": "b1",
           "label": "1. Cathedral Silence",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3274,7 +3131,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Airbrushing the Martyr",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3287,7 +3144,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Feather vs. Blade",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3300,7 +3157,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. The Bait Letter",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3313,7 +3170,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Poor Man’s Desk",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3326,7 +3183,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Carved in Stone",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3339,7 +3196,7 @@
           "pauseAfterSec": 1.35
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Saint of the Terror",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3477,19 +3334,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Paris, July 1830",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Paris, July 1830 — <short pause> three days of street barricades that toppled France’s restored Bourbon king."
-        },
-        {
-          "id": "b1",
           "label": "1. Wrong Year, Right Flag",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -3502,7 +3346,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Flesh vs. Symbol",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3515,7 +3359,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Top Hat Meets Sabre",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -3528,7 +3372,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Boy with Two Pistols",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3541,7 +3385,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Smoke Over Notre-Dame",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3554,7 +3398,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Cost Underfoot",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3567,7 +3411,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Too Dangerous to Hang",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -3703,19 +3547,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Whitehall, c. 1545",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Whitehall Palace, around 1545 — <short pause> an ageing Henry the Eighth commissions a dynastic statement."
-        },
-        {
-          "id": "b1",
           "label": "1. The Heavyweight Father",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3728,7 +3559,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Wait — Check the Queen",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3741,7 +3572,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Pure Boy-Heir Spin",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3754,7 +3585,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Behind the Marble Pillars",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3767,7 +3598,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Young Elizabeth Returns",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3780,7 +3611,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Monks, Gardens & Fools",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -3793,7 +3624,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. History Written Backwards",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -3930,19 +3761,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Britain, 1788",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.95,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Liverpool and London, 1788 — <short pause> a measured ship diagram published to confront Parliament with the transatlantic slave trade."
-        },
-        {
-          "id": "b1",
           "label": "1. Dressed as a Blueprint",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3955,7 +3773,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Sixteen Inches Wide",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3968,7 +3786,7 @@
           "pauseAfterSec": 1.05
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Two Feet Seven Inches High",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3981,7 +3799,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Side Cutaway",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3994,7 +3812,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Even Worse Before 1788",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4007,7 +3825,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Hull Cross-Sections",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4020,7 +3838,7 @@
           "pauseAfterSec": 1.35
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Proof From Within",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4158,19 +3976,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Madrid, May 1808",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.95,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Madrid, May 1808 — <short pause> French troops execute Spanish citizens in reprisal for a street uprising."
-        },
-        {
-          "id": "b1",
           "label": "1. The White Target",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -4183,7 +3988,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. The Box of Light",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -4196,7 +4001,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Zero Faces, Pure Machine",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -4209,7 +4014,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Before, During, After",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -4222,7 +4027,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Mud and Paint",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -4235,7 +4040,7 @@
           "pauseAfterSec": 1.05
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Silent City Behind",
           "voiceKey": "male_historian",
           "speaker": "Painter’s Eye",
@@ -4248,7 +4053,7 @@
           "pauseAfterSec": 1.35
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Birth of Modern Protest Art",
           "voiceKey": "female_historian",
           "speaker": "Historian",
@@ -4385,19 +4190,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Philadelphia, 1776",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Philadelphia, summer 1776 — <short pause> painted forty years later to hang in the United States Capitol."
-        },
-        {
-          "id": "b1",
           "label": "1. Wrong Day, Wrong Event",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4410,7 +4202,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Foot-Stamp Myth Busted",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4423,7 +4215,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Phantom War Trophies",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4436,7 +4228,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Never In One Room",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4449,7 +4241,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Whose Voices Are Missing?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4462,7 +4254,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Forty-Three Years Later",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4475,7 +4267,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. History as a Stage Set",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4611,19 +4403,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Bruges, 1434",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Bruges, 1434 — <short pause> Europe’s richest medieval wool and banking crossroads."
-        },
-        {
-          "id": "b1",
           "label": "1. Inside the Mirror",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4636,7 +4415,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Legal Wall Graffiti",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4649,7 +4428,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Green Dress Myth",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4662,7 +4441,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. One Lonely Flame",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4675,7 +4454,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Tropical Fruit Flex",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4688,7 +4467,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Clogs and Fidelity",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4701,7 +4480,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Oath or Status Boast?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4710,7 +4489,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back from the oak panel. <short pause> Did Van Eyck paint a sacred marriage contract, a merchant’s billion-franc boast, or the most convincing optical illusion of the medieval world?",
+          "text": "One small oak panel in Bruges, packed with secrets. <short pause> Did Van Eyck paint a sacred marriage contract, a merchant’s billion-franc boast, or the most convincing optical illusion of the medieval world?",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -5037,19 +4816,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Madrid, 1656",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Madrid’s Royal Alcázar, 1656 — <short pause> the glittering, anxious heart of Habsburg Spain."
-        },
-        {
-          "id": "b1",
           "label": "1. Who Is in the Mirror?",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5062,7 +4828,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Five-Year-Old Star",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5075,7 +4841,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Hidden Canvas",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5088,7 +4854,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. The 1659 Time Glitch",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5101,7 +4867,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Light on the Stairs",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5114,7 +4880,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Unflinching Company",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5127,7 +4893,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Who Owns the Room?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5136,7 +4902,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step right back and notice half the canvas is soaring shadowy ceiling. <short pause> Did Velázquez paint a tender snapshot of the royal princess — or an audacious manifesto proving the painter belongs right beside the crown?",
+          "text": "Notice how half the entire canvas is soaring shadowy ceiling. <short pause> Did Velázquez paint a tender snapshot of the royal princess — or an audacious manifesto proving the painter belongs right beside the crown?",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -5263,19 +5029,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Flanders, c. 1618",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Rural Flanders, around 1618 — <short pause> where peasants who couldn’t read Latin met the grinding gears of early modern law."
-        },
-        {
-          "id": "b1",
           "label": "1. Stuck in the Bag",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5288,7 +5041,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Drowning in Parchment",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5301,7 +5054,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Payment in Poultry",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5314,7 +5067,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Basketfuls of Eggs",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5327,7 +5080,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Buried Alive in Paper",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5340,7 +5093,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Who Is the Joke On?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5349,7 +5102,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across the packed room. <short pause> Wealthy city merchants hung this satire on their parlour walls — so ask yourself: is Brueghel defending exploited country folk, or laughing at both sides at once?",
+          "text": "Wealthy Flemish city merchants around 1618 hung this satire on their parlour walls — <short pause> so ask yourself: is Brueghel defending exploited country folk, or laughing at both sides at once?",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -5476,19 +5229,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London, June 1600",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, June 1600 — <short pause> the final, fragile twilight of Elizabeth the First’s reign."
-        },
-        {
-          "id": "b1",
           "label": "1. The Mask of Youth",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5501,7 +5241,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Carried Like an Idol",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5514,7 +5254,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Knights of the Garter",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5527,7 +5267,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. A Royal Wedding Stage",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5540,7 +5280,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Watching From Above",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5553,7 +5293,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Power or Panic?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5562,7 +5302,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across the whole pageant. <short pause> With succession panic mounting and the Earl of Essex’s rebellion about to erupt in 1601, is this portrait celebrating unshakeable Tudor unity — or desperately hiding a court cracking at the seams?",
+          "text": "With succession panic mounting and the Earl of Essex’s rebellion about to erupt in 1601, <short pause> is this glittering pageant celebrating unshakeable Tudor unity — or desperately hiding a court cracking at the seams?",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -5689,19 +5429,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Off Gravelines, 1588",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Off Gravelines, August 1588 — <short pause> yet pause one second before trusting this blazing scene as an eyewitness Tudor snapshot."
-        },
-        {
-          "id": "b1",
           "label": "1. The 1796 Reveal",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5714,7 +5441,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Calais Fireship Hell",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5727,7 +5454,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Struggling in the Swell",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5740,7 +5467,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Flags of a Crusade",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5753,7 +5480,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Theatre Spotlight",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -5766,7 +5493,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. History or Morale Boost?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -5775,7 +5502,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and admire the lighting. <short pause> Loutherbourg was London’s top theatre designer — so does this canvas show us how Gravelines actually looked in 1588, or how Georgian Britain needed to feel in 1796?",
+          "text": "Loutherbourg was London’s top theatre designer — <short pause> so does this blazing canvas show us how Gravelines actually looked in 1588, or how Georgian Britain needed to feel in 1796?",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -5857,20 +5584,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. 1948–1949",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Palestine and the newly declared State of Israel, 1948 to 1949 — <short pause> one war, lived in two opposite directions."
-        },
-        {
-          "id": "b1",
           "label": "1. Haifa Quay",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -5881,10 +5594,10 @@
           "scale": 2.2,
           "originX": 50,
           "originY": 74,
-          "text": "Start on the left at Haifa harbour in 1949. Hundreds of ordinary Jewish families crowd every metre of the concrete pier, stepping off immigrant ships into a state barely a year old."
+          "text": "Look first at Haifa harbour on the left in 1949. Hundreds of ordinary Jewish families crowd every metre of the concrete pier, stepping off immigrant ships into a state barely a year old."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Hebrew Welcome Banner",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -5898,7 +5611,7 @@
           "text": "Look above the ground-floor windows at the bold Hebrew letters painted across the terminal: ‘Bruchim HaBaim’ — Welcome. Just four years after Bergen-Belsen and British naval blockades, open gates meant survival itself."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Sovereignty & Citizenship",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -5912,7 +5625,7 @@
           "text": "Across the rooftops, crowds wave Israeli flags after a war against five invading Arab armies that killed six thousand Israelis. <short pause> Next year, the 1950 Law of Return gave automatic citizenship to European survivors and hundreds of thousands of Jews uprooted across the Arab world."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Galilee Road",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -5926,7 +5639,7 @@
           "text": "Now cross to the right-hand photograph, taken on a stony Galilee road months earlier in October 1948. <short pause> An abandoned lorry sits wrecked with its cab door flung open while Palestinian villagers file down from the hills."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Carried on Foot",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -5940,7 +5653,7 @@
           "text": "Look closely at what is carried on foot: <short pause> a man bends beneath a rope-tied sack of bedding. Beside him, a woman balances a bundled basket on her head."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Exile & Absentee Law",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -5954,7 +5667,7 @@
           "text": "Ahead walks a barefoot boy, leaving terraced olive groves behind. Over seven hundred thousand Palestinians fled or were expelled amid fighting, atrocities like Deir Yassin, and Haganah and Israeli army expulsions. Israel’s 1950 Absentee Property Law then barred their return, turning UNRWA camps into lasting exile."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Both Roads Together",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -5966,7 +5679,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both roads in view together: ordinary families stepping ashore into citizenship at Haifa, and ordinary families walking away into statelessness in Galilee. <short pause> How did these two opposite journeys of 1948 lock in the core clash of the next fifty years?"
+          "text": "Hold both roads in view together: ordinary families stepping ashore into citizenship at Haifa, and ordinary families walking away into statelessness in Galilee. <short pause> How did these two opposite journeys of 1948 lock in the core clash of the next fifty years?"
         }
       ]
     },
@@ -6046,20 +5759,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. 1948–1950",
-          "targetFrame": "both",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "The Mediterranean coast, 1948 to 1950 — <short pause> two tent cities on the sand, sixty miles apart."
-        },
-        {
-          "id": "b1",
           "label": "1. Khan Yunis Sand",
           "targetFrame": "A",
           "voiceKey": "male_historian",
@@ -6070,10 +5769,10 @@
           "scale": 2.2,
           "originX": 48,
           "originY": 54,
-          "text": "Start on the left at Khan Yunis in southern Gaza in 1948. A displaced Palestinian mother presses her hand to her forehead while her barefoot toddler stands on open sand."
+          "text": "On the left, at Khan Yunis in southern Gaza in 1948, a displaced Palestinian mother presses her hand to her forehead while her barefoot toddler stands on open sand."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Stencilled UN Canvas",
           "targetFrame": "A",
           "voiceKey": "male_historian",
@@ -6087,7 +5786,7 @@
           "text": "Look closely at the sloped canvas beside her shoulder. Faint stencilled letters mark an emergency United Nations relief tent, pitched for families who expected to walk home within weeks."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Statelessness & Borders",
           "targetFrame": "A",
           "voiceKey": "male_historian",
@@ -6101,7 +5800,7 @@
           "text": "Across Gaza’s dunes, tents stretched to the horizon. Israel’s 1950 Absentee Property Law seized refugee land and barred return, while Egypt and most Arab states withheld citizenship to insist on return. Temporary canvas hardened into permanent UNRWA camps and border raids."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Beit Lid Tents",
           "targetFrame": "B",
           "voiceKey": "female_historian",
@@ -6115,7 +5814,7 @@
           "text": "Now cross sixty miles north to Beit Lid transit camp inside Israel in 1950. Caught in rare early colour, rows of brown conical tents line another dusty plain."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Children of the Ma’abara",
           "targetFrame": "B",
           "voiceKey": "female_historian",
@@ -6129,7 +5828,7 @@
           "text": "Two barefoot Jewish immigrant girls walk across the sand clutching freshly cut reeds. Around them lived European Holocaust survivors alongside Mizrahi families uprooted from Iraq, Yemen, and North Africa."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Huts & Law of Return",
           "targetFrame": "B",
           "voiceKey": "female_historian",
@@ -6143,7 +5842,7 @@
           "text": "Life in Israel’s ma’abarot was muddy, cramped, and rationed under strict austerity. Yet spot those white corrugated huts rising on the far right: under the 1950 Law of Return, every newcomer held immediate citizenship and moved into permanent towns."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Same Canvas, Different Law",
           "targetFrame": "both",
           "voiceKey": "male_historian",
@@ -6155,7 +5854,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both tent cities in view together: almost identical canvas pitched on the same Mediterranean sand. <short pause> How did citizenship on one side and statelessness on the other reshape the border conflict before 1956?"
+          "text": "Two almost identical tent cities pitched on the same Mediterranean sand, sixty miles apart. <short pause> How did citizenship on one side and statelessness on the other reshape the border conflict before 1956?"
         }
       ]
     },
@@ -6235,20 +5934,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. June 1967",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Jerusalem and the Jordan Valley, June 1967 — <short pause> six days that redrew the map and reshaped both peoples."
-        },
-        {
-          "id": "b1",
           "label": "1. Shofar at the Wall",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6259,10 +5944,10 @@
           "scale": 2.15,
           "originX": 42,
           "originY": 58,
-          "text": "Begin on the left on 7 June 1967. In the narrow alley of Jerusalem’s Old City, IDF Chief Chaplain Rabbi Shlomo Goren raises a curved ram’s horn — the shofar — to his lips, surrounded by exhausted Israeli paratroopers."
+          "text": "In the narrow alley of Jerusalem’s Old City on the left, on 7 June 1967, IDF Chief Chaplain Rabbi Shlomo Goren raises a curved ram’s horn — the shofar — to his lips, surrounded by exhausted Israeli paratroopers."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Torah & Combat Helmets",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6276,7 +5961,7 @@
           "text": "Look at his left arm cradling a Torah scroll right beside the soldiers’ netted steel helmets. After three weeks of dread as Arab armies mobilised and closed the Straits of Tiran, there is overwhelming relief and religious awe."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Ancient Stone & Euphoria",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6290,7 +5975,7 @@
           "text": "Above them rise the weathered stones of the Western Wall, Judaism’s holiest prayer site, inaccessible to Israelis under Jordanian rule since 1948. Overnight, existential fear turned into euphoria, strategic confidence, and a new movement demanding Jewish settlements across the captured land."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Bombed Allenby Bridge",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6304,7 +5989,7 @@
           "text": "Now cross twenty-five miles east to the Jordan River in that very same month. The steel Allenby Bridge lies snapped in half, plunging straight into the brown water."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Carried Across Planks",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6318,7 +6003,7 @@
           "text": "Look right at the centre of the makeshift wooden walkway. A Palestinian man in a checked keffiyeh bends low, carrying an elderly woman on his back step by careful step above the river."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Al-Naksa & Occupation",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6332,7 +6017,7 @@
           "text": "Behind him, families shoulder bundled sacks and shining tin basins along the rusted girders. Over three hundred thousand Palestinians fled the West Bank in al-Naksa, the Setback. More than a million others came under Israeli military occupation, fuelling independent Palestinian nationalism under the PLO."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. The Wall & The River",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -6344,7 +6029,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both scenes from June 1967 together: stunned relief beneath the ancient Wall, and families edging across a shattered bridge into exile. <short pause> Why did those six days make UN Resolution 242’s promise of land for peace so hard to realise?"
+          "text": "Six days in June 1967 held in one frame: stunned relief beneath the ancient Wall, and families edging across a shattered bridge into exile. <short pause> Why did those six days make UN Resolution 242’s promise of land for peace so hard to realise?"
         }
       ]
     },
@@ -6424,20 +6109,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. 1981–1982",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Southern Lebanon and northern Galilee, 1981 to 1982 — <short pause> ordinary children caught on opposite sides of a widening war."
-        },
-        {
-          "id": "b1",
           "label": "1. Silhouettes in Sidon",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6448,10 +6119,10 @@
           "scale": 2.15,
           "originX": 48,
           "originY": 74,
-          "text": "Start on the left inside Ein el-Hilweh refugee camp near Sidon in summer 1982. Four Palestinian children sit in dark silhouette along the jagged concrete sill of a shattered home."
+          "text": "Inside Ein el-Hilweh refugee camp near Sidon on the left in summer 1982, four Palestinian children sit in dark silhouette along the jagged concrete sill of a shattered home."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Bulldozer & Rising Dust",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6465,7 +6136,7 @@
           "text": "Look straight through the broken wall into the blinding noon glare. An armoured bulldozer churns through mounds of crushed masonry, knocking down the last standing walls of destroyed refugee shelters."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Scale of the 1982 War",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6479,7 +6150,7 @@
           "text": "Operation Peace for Galilee pushed far past its stated border zone to besiege West Beirut. Roughly seventeen to nineteen thousand Lebanese and Palestinians died, culminating in the Sabra and Shatila massacres by Phalangist militias under Israeli watch."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Underground in Galilee",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6493,7 +6164,7 @@
           "text": "Now cross south across the border to Kiryat Shmona in northern Galilee in July 1981. A barefoot Israeli toddler in printed pyjamas sits on bare concrete, clutching a plastic doll."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Shelter Bunk Beds",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6507,7 +6178,7 @@
           "text": "Look behind the child at the iron double-decker bunks lined with floral pillows and packed overnight bags. Whole northern towns repeatedly slept below ground when sirens warned of incoming rockets."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Raids, Ceasefire & Escalation",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6521,7 +6192,7 @@
           "text": "Throughout the 1970s, PLO raids from Lebanon—including massacres at Ma’alot and the Coastal Road—alongside Katyusha rocket fire terrified Galilee families. Even though a July 1981 ceasefire held the border mostly quiet for eleven months, Israel’s cabinet launched full-scale invasion in June 1982."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Children & Escalation",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -6533,7 +6204,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both childhoods together, recognising the far greater destruction in Lebanon alongside genuine fear in Galilee. <short pause> Why did military escalation in 1982 fail to bring lasting security to either side of the border?"
+          "text": "Hold both childhoods together, recognising the far greater destruction in Lebanon alongside genuine fear in Galilee. <short pause> Why did military escalation in 1982 fail to bring lasting security to either side of the border?"
         }
       ]
     },
@@ -6613,20 +6284,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. 1994–1995",
-          "targetFrame": "both",
-          "voiceKey": "female_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Jerusalem and Tel Aviv, 1994 to 1995 — <short pause> two ordinary crowds in mourning as extremists struck at the Oslo peace process."
-        },
-        {
-          "id": "b1",
           "label": "1. Friday Prayer in Shock",
           "targetFrame": "A",
           "voiceKey": "male_historian",
@@ -6637,10 +6294,10 @@
           "scale": 2.25,
           "originX": 42,
           "originY": 76,
-          "text": "Start on the left at Haram al-Sharif in East Jerusalem on 25 February 1994. Hundreds of Palestinian worshippers bow shoulder to shoulder across the pale stone courtyard in tense Friday prayer."
+          "text": "Across the pale stone courtyard of Haram al-Sharif in East Jerusalem on the left, on 25 February 1994, hundreds of Palestinian worshippers bow shoulder to shoulder in tense Friday prayer."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Dome Under Scaffolding",
           "targetFrame": "A",
           "voiceKey": "male_historian",
@@ -6654,7 +6311,7 @@
           "text": "Lift your eyes to the golden Dome of the Rock wrapped in metal scaffolding beneath a green crane. Hours earlier in nearby Hebron, Israeli extremist settler Baruch Goldstein had murdered twenty-nine Palestinians at dawn prayer inside the Ibrahimi Mosque."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Fragile Oslo Promises",
           "targetFrame": "A",
           "voiceKey": "male_historian",
@@ -6668,7 +6325,7 @@
           "text": "Just five months after the hopeful White House handshake, Palestinian faith in Oslo cracked. Settlements kept growing, security closures tightened, and Oslo II in 1995 sliced the West Bank into fragmented Areas A, B, and C while Jerusalem and refugees stayed unresolved."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Shock in Tel Aviv",
           "targetFrame": "B",
           "voiceKey": "female_historian",
@@ -6682,7 +6339,7 @@
           "text": "Now cross twenty months forward to Kings of Israel Square in Tel Aviv in November 1995. Stunned Israeli teenagers huddle on the littered pavement, one young man pulling an Israeli flag across his knees."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Memorial Candles",
           "targetFrame": "B",
           "voiceKey": "female_historian",
@@ -6696,7 +6353,7 @@
           "text": "Drop down to the dozens of tiny tin memorial candles glowing across the concrete. After Hamas suicide bombings shattered Israeli buses in 1994 and 1995, right-wing Israeli extremist Yigal Amir shot Prime Minister Yitzhak Rabin dead right here on 4 November."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. ‘Yes to Peace’ Banner",
           "targetFrame": "B",
           "voiceKey": "female_historian",
@@ -6710,7 +6367,7 @@
           "text": "Now look up past their heads at the white Hebrew banner still hanging from City Hall: ‘Ken LaShalom, Lo LaAlimut’ — Yes to Peace, No to Violence. It was the slogan of the very rally Rabin had just finished addressing minutes before he was murdered."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Extremists Against Peace",
           "targetFrame": "both",
           "voiceKey": "male_historian",
@@ -6722,7 +6379,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both gatherings together: prayer beneath a dome under repair in Jerusalem, and candlelight beneath a peace banner in Tel Aviv. <short pause> Why were extremists on both sides able to derail Oslo so quickly after 1993?"
+          "text": "Prayer beneath a dome under repair in Jerusalem, and candlelight beneath a peace banner in Tel Aviv. <short pause> Why were extremists on both sides able to derail Oslo so quickly after 1993?"
         }
       ]
     },
@@ -6802,20 +6459,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. 1948–1949",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Berlin, June 1948 to May 1949 — <short pause> one ruined capital caught between two competing lifelines."
-        },
-        {
-          "id": "b1",
           "label": "1. Rubble Hillside",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6826,10 +6469,10 @@
           "scale": 2.2,
           "originX": 42,
           "originY": 74,
-          "text": "Begin on the left near Tempelhof airfield in the American sector. Dozens of West Berlin children stand shoulder-to-shoulder atop a pale mound of wartime rubble, still wearing shorts and hand-me-down coats three years after the Second World War."
+          "text": "Near Tempelhof airfield in West Berlin on the left, dozens of children stand shoulder-to-shoulder atop a pale mound of wartime rubble, still wearing shorts and hand-me-down coats three years after the Second World War."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. C-54 Skymaster",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6843,7 +6486,7 @@
           "text": "Look right above their heads: a four-engine United States Air Force C-54 Skymaster drops its landing gear, roaring across damaged rooftops. Stalin had cut every road, rail, and canal route into West Berlin on the twenty-fourth of June 1948."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Operation Vittles",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -6857,7 +6500,7 @@
           "text": "To avoid firing the first shot of a third world war, Truman and Attlee mounted Operation Vittles. For eleven months, Allied planes landed round the clock, hauling over two million tonnes of coal, flour, and medicine to two million trapped West Berliners."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Berliner Stadtkontor",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6871,7 +6514,7 @@
           "text": "Now cross into the Soviet sector on the right, photographed by Otto Donath in June 1948. Above the tall ground-floor windows, scarred stone lettering reads Commerzbank, now overwritten by a wooden signboard: Berliner Stadtkontor."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. The Currency Queue",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6885,7 +6528,7 @@
           "text": "Across the entire pavement, hundreds of East Berliners press together in an anxious queue. When the Western Allies launched the new Deutschmark across Trizonia, Soviet authorities panicked and imposed their own coupon-stamped currency in the East."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Police Supervision",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -6899,7 +6542,7 @@
           "text": "Look into the left foreground: two uniformed officers — one with a rifle slung across his back — stand watch over the queue. Overnight, two rival currencies split Berlin’s economy in half before a single brick wall was ever built."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Two Berlins Emerge",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -6911,7 +6554,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both streets together: Western cargo planes roaring overhead, and Soviet-sector citizens queuing under armed guard for stamped banknotes. <short pause> How did this first battle over Berlin turn a wartime alliance into two rival German states by 1949?"
+          "text": "Western cargo planes roaring overhead, and Soviet-sector citizens queuing under armed guard for stamped banknotes. <short pause> How did this first battle over Berlin turn a wartime alliance into two rival German states by 1949?"
         }
       ]
     },
@@ -6991,20 +6634,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Autumn 1956",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Budapest, autumn 1956 — <short pause> a people’s uprising against Moscow’s grip, photographed in the streets where it was fought and crushed."
-        },
-        {
-          "id": "b1",
           "label": "1. Citizen in a Beret",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7015,10 +6644,10 @@
           "scale": 2.35,
           "originX": 49,
           "originY": 52,
-          "text": "Start on the left in rare colour film shot by Klausz Ádám. No uniform, no helmet: an ordinary Hungarian fighter in a dark beret, wool overcoat, and boots clutches a single bolt-action rifle at his waist."
+          "text": "No uniform, no helmet: in the rare colour photograph on the left, shot by Klausz Ádám in Budapest in 1956, an ordinary Hungarian fighter in a dark beret, wool overcoat, and boots clutches a single bolt-action rifle at his waist."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Beside the IS-3",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7032,7 +6661,7 @@
           "text": "Right beside his shoulder looms the sloped steel hull and heavy cannon barrel of a Soviet IS-3 heavy tank. Across Budapest, workers, teenagers, and defecting soldiers fought tanks like this with rifles and makeshift petrol bombs."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Dohánybolt Ruins",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7046,7 +6675,7 @@
           "text": "Behind the shattered tobacconist kiosk — Dohánybolt — entire apartment walls lie collapsed in brick rubble. When Prime Minister Imre Nagy announced Hungary would leave the Warsaw Pact, Khrushchev refused to let a satellite state break away."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Assault Gun 196",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7060,7 +6689,7 @@
           "text": "Now cross to the right, photographed in November 1956 by Nagy Gyula at Corvin köz, Budapest’s fiercest rebel stronghold. Blocking the tram tracks sits Soviet ISU-152 assault gun number 196, its tracks snapped and mantlet wrapped in canvas."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Knocked-Out Column",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7074,7 +6703,7 @@
           "text": "Behind it stretches a second wrecked assault gun and an abandoned T-34/85 tank. In Operation Whirlwind on the fourth of November, Moscow poured over a thousand armoured vehicles into Hungary, overwhelming fierce street resistance within days."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Shell-Scarred Homes",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7088,7 +6717,7 @@
           "text": "Look up at the multi-storey apartment facades: every window frame is blown dark and pitted by shellfire. Roughly two thousand five hundred Hungarians died, two hundred thousand fled west, and NATO watched from afar while distracted by Suez."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. The Iron Limit",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -7100,7 +6729,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both images together: one civilian fighter beside a giant Soviet hull, and a shattered boulevard strewn with wrecked armour. <short pause> What did the crushing of Budapest prove to every Eastern European nation — and to the West — about the real rules of the Cold War?"
+          "text": "One civilian fighter beside a giant Soviet hull, and a shattered boulevard strewn with wrecked armour. <short pause> What did the crushing of Budapest prove to every Eastern European nation — and to the West — about the real rules of the Cold War?"
         }
       ]
     },
@@ -7180,20 +6809,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. August 1961",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Berlin, August 1961 — <short pause> the same famous monument, photographed from opposite sides of a city suddenly sealed in half."
-        },
-        {
-          "id": "b1",
           "label": "1. Armed Militia Line",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7204,10 +6819,10 @@
           "scale": 2.25,
           "originX": 56,
           "originY": 60,
-          "text": "Begin on the East Berlin side in August 1961. A rigid line of East German Kampfgruppen — armed factory militia — stands shoulder-to-shoulder across the tram tracks, clutching submachine guns with heavy round drum magazines."
+          "text": "On the East Berlin side in August 1961, on the left, a rigid line of East German Kampfgruppen — armed factory militia — stands shoulder-to-shoulder across the tram tracks, clutching submachine guns with heavy round drum magazines."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Water-Cannon Trucks",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7221,7 +6836,7 @@
           "text": "Behind them sit two armoured IFA water-cannon trucks, ready to disperse any protest crowd. Roughly two point seven million East Germans had escaped through Berlin’s open border since 1949, bleeding the East of doctors, teachers, and engineers."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Columns Behind",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7235,7 +6850,7 @@
           "text": "To the far right rise the classical pillars of the Brandenburg Gate and the GDR flag. After Khrushchev’s ultimatum to Kennedy at Vienna failed, East German leader Walter Ulbricht locked his own citizens inside."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Halted at the Gate",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7249,7 +6864,7 @@
           "text": "Now step onto the Western side, photographed for a declassified CIA intelligence file on the fourteenth of August 1961. A dense crowd of West Berliners packs the left-hand pavement, staring helplessly toward the Gate."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Achtung Border Sign",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7263,7 +6878,7 @@
           "text": "Look into the roadway ahead of the Beetles and motorbikes: past the white Achtung sign — warning travellers they are leaving West Berlin — East German army lorries sit parked across the arches, cutting off every route east."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. No Allied Intervention",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7277,7 +6892,7 @@
           "text": "Between the pillars, East and West stood nose to nose — yet Western troops stayed back. President Kennedy privately accepted the barrier rather than risk nuclear war, leaving families divided for twenty-eight years."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Two Sides of One Gate",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -7289,7 +6904,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and compare both views of the Brandenburg Gate: armed militia sealing the east, and stunned crowds stopped on the west. <short pause> Why did the Berlin Wall trap ordinary families in misery while paradoxically reducing the immediate risk of war between the superpowers?"
+          "text": "Compare both views of the Brandenburg Gate: armed militia sealing the east, and stunned crowds stopped on the west. <short pause> Why did the Berlin Wall trap ordinary families in misery while paradoxically reducing the immediate risk of war between the superpowers?"
         }
       ]
     },
@@ -7369,20 +6984,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. October–November 1962",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "October to November 1962 — <short pause> the thirteen days that pushed humanity to the nuclear brink, seen from a London park and the open Atlantic."
-        },
-        {
-          "id": "b1",
           "label": "1. Stay Out Placard",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7393,10 +6994,10 @@
           "scale": 2.5,
           "originX": 54,
           "originY": 24,
-          "text": "Begin on the left in Hyde Park, London, photographed in colour during the tense October standoff. High above the autumn trees, a hand-painted placard with a red pointing hand commands: Yankee imperialists stay out — out!"
+          "text": "Above the autumn trees of Hyde Park in London on the left, photographed during the tense October 1962 standoff, a hand-painted placard with a red pointing hand commands: Yankee imperialists stay out — out!"
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Hands Off Cuba",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7410,7 +7011,7 @@
           "text": "Below it, young demonstrators in woollen scarves and trench coats hoist matching signs reading Hands Off Cuba. Even in Britain — America’s closest Cold War ally — ordinary citizens feared Kennedy’s blockade could ignite a third world war."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Public Brinkmanship",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7424,7 +7025,7 @@
           "text": "Beside the protesters stands a television cameraman filming the crowd. Across both sides of the Atlantic, families followed the crisis minute by minute on radio and television after U-2 spy planes uncovered Soviet nuclear missiles in Cuba."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. US Navy P-3A Orion",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7438,7 +7039,7 @@
           "text": "Now cross to the right on the ninth of November 1962. A four-engine United States Navy P-3A Orion patrol bomber banks metres above the ocean, flying so low its tail number 150497 fills the upper sky."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Metallurg Anosov",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7452,7 +7053,7 @@
           "text": "Directly beneath the aircraft’s belly ploughs the white-hulled Soviet cargo ship Metallurg Anosov. Strapped under canvas tarpaulins along its deck are dismantled missile transporters returning home after Khrushchev backed down on the twenty-eighth of October."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Shadowed by USS Barry",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7466,7 +7067,7 @@
           "text": "And across the foreground cuts the American destroyer USS Barry, foaming through the dark swell to verify every deckload. In return, Washington quietly promised never to invade Cuba and secretly agreed to pull American Jupiter missiles out of Turkey."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Back from the Brink",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -7478,7 +7079,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both frames together: anxious protesters on London grass, and naval power policing a missile withdrawal at sea. <short pause> Why did surviving those thirteen days force Kennedy and Khrushchev to build the Hotline and sign the Limited Test Ban Treaty in 1963?"
+          "text": "Anxious protesters on London grass, and naval power policing a missile withdrawal across the Atlantic. <short pause> Why did surviving those thirteen days force Kennedy and Khrushchev to build the Hotline and sign the Limited Test Ban Treaty in 1963?"
         }
       ]
     },
@@ -7558,20 +7159,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. November 1989",
-          "targetFrame": "both",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.35,
-          "pauseAfterSec": 0.75,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Berlin, November 1989 — <short pause> twenty-eight years after the Wall went up, ordinary citizens turn Cold War checkpoints into open streets."
-        },
-        {
-          "id": "b1",
           "label": "1. Test the West Banner",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7582,10 +7169,10 @@
           "scale": 2.5,
           "originX": 62,
           "originY": 27,
-          "text": "Start on the left at Bornholmer Straße — the very first checkpoint to open on the ninth of November — photographed days later by Hans Peter Lochmann. Above the cheering crowd, someone holds aloft a cheeky white banner: Test the West!"
+          "text": "At Bornholmer Straße on the left — the very first Berlin checkpoint to open on the ninth of November 1989 — someone holds a cheeky white banner above the cheering crowd: Test the West!"
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Trabant Through the Crowd",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7599,7 +7186,7 @@
           "text": "Below it nudges a tiny pale East German Trabant car, surrounded shoulder-to-shoulder by grinning Berliners in denim jackets and parkas. No border police block the lane; no searchlights sweep the tarmac."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Bridge Full of Pedestrians",
           "targetFrame": "A",
           "voiceKey": "female_historian",
@@ -7613,7 +7200,7 @@
           "text": "Even the steel footbridge overhead carries an unbroken river of pedestrians. Once Gorbachev’s Sinatra Doctrine made clear Soviet tanks would not intervene as they had in 1956 and 1968, peaceful mass demonstrations forced the border open."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. American Sector Sign",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7627,7 +7214,7 @@
           "text": "Now cross to the right on the night of the tenth of November 1989 at Checkpoint Charlie, photographed by Klaus Oberst. Lit up in the glare stands the iconic white four-language board: You are entering the American Sector — printed in English, Russian, French, and German."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Allied Guardhouse",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7641,7 +7228,7 @@
           "text": "Opposite it glows the Allied Checkpoint Charlie cabin bearing the American, British, and French flags, with its metal wire gate swung wide open. In October 1961, US and Soviet tanks had aimed live shells across this exact strip of asphalt."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Stepping Over the Line",
           "targetFrame": "B",
           "voiceKey": "male_historian",
@@ -7655,7 +7242,7 @@
           "text": "Yet look at the young man in denim walking casually past the post, hands relaxed, trainers hitting the painted sector stripe. Within a year Germany was reunited, and by December 1991 the Soviet Union itself had dissolved."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Full Circle from 1948",
           "targetFrame": "both",
           "voiceKey": "female_historian",
@@ -7667,7 +7254,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and hold both crossings side by side: Trabants rolling into daylight at Bornholmer Straße, and pedestrians strolling past Checkpoint Charlie by night. <short pause> How did Gorbachev’s New Thinking and ordinary East German protesters together bring down a forty-year Cold War?"
+          "text": "Trabants rolling into daylight at Bornholmer Straße, and pedestrians strolling past Checkpoint Charlie by night. <short pause> How did Gorbachev’s New Thinking and ordinary East German protesters together bring down a forty-year Cold War?"
         }
       ]
     },
@@ -7933,19 +7520,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London Clinic, 1802",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, June 1802 — <short pause> a crowded clinic erupts in chaos as tiny cows burst straight out of vaccinated patients. Yet look twice before deciding whose side this cartoon takes."
-        },
-        {
-          "id": "b1",
           "label": "1. Read the Fine Print",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -7958,7 +7532,7 @@
           "text": "Zoom straight to the bottom-right caption: <short pause> Vide the Publications of the Anti-Vaccine Society. James Gillray isn’t reporting medical fact — he’s quoting the absurd scare stories printed by Jenner’s loudest opponents."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Jenner & the Cowpox Tub",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -7971,7 +7545,7 @@
           "text": "In the brown coat stands a calm Edward Jenner, gripping his lancet beside a boy clutching a tub stamped Vaccine Pock hot from the Cow. Four years after his 1798 breakthrough, many Britons still mistrusted cutting animal matter into human skin."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Horns, Hooves & Hysteria",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -7984,7 +7558,7 @@
           "text": "Sweep right across the room and watch Gillray turn those rumours into slapstick horror: <short pause> a calf sprouts from a woman’s cheek, another erupts from a man’s nose, and horns shoot straight out of a patient’s forehead."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. The Golden Calf Clue",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -7997,7 +7571,7 @@
           "text": "Above their heads hangs a gold-framed painting of the biblical Israelites worshipping the Golden Calf — Gillray’s sly dig at both superstitious panic and rival smallpox doctors protecting their fees."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Double-Edged Evidence",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8008,7 +7582,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across the whole print. <short pause> Even as Gillray mocks anti-vaccine hysteria, he preserves real Georgian fear of Jenner’s new medicine — explaining why Parliament still had to fund vaccination and later make it compulsory."
+          "text": "Even as Gillray mocks anti-vaccine hysteria, <short pause> he preserves real Georgian fear of Jenner’s new medicine — explaining why Parliament still had to fund vaccination and later make it compulsory."
         }
       ]
     },
@@ -8088,19 +7662,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. One Drop Under Glass, 1828",
-          "voiceKey": "female_historian",
-          "speaker": "Cartoonist’s Eye",
-          "style": "clear, engaging British BBC Radio 4 critic speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, 1828 — <short pause> a fashionable lady raises a brass microscope to a single drop of tap water, and freezes in sheer terror."
-        },
-        {
-          "id": "b1",
           "label": "1. The Falling Teacup",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8110,10 +7671,10 @@
           "scale": 2.35,
           "originX": 22,
           "originY": 60,
-          "text": "Her mouth drops open and her porcelain teacup tumbles through mid-air, splashing brown Thames tea down her skirt. Heath makes sure rich and poor alike see the disgust on her face."
+          "text": "A fashionable London lady raises a brass microscope to a single drop of 1828 tap water — <short pause> her mouth drops open, and her porcelain teacup tumbles through mid-air, splashing brown Thames tea down her skirt."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Naming the Culprits",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8126,7 +7687,7 @@
           "text": "Slide up to the top border: <short pause> Dedicated to the London Water Companies. In 1828, private firms pumped untreated water straight from the tidal Thames — right alongside raw cesspit sewage."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Monsters Before Germ Theory",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8139,7 +7700,7 @@
           "text": "Sweep inside the glowing circle of water. <short pause> Thirty-three years before Pasteur’s Germ Theory, nobody knew about microscopic bacteria — so Heath fills the drop with fanged sea serpents, giant shrimps, and a spiked pig-beast."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Doled Out to Us",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8152,7 +7713,7 @@
           "text": "Drop to the bottom line: <short pause> Monster Soup, commonly called Thames Water — that precious stuff doled out to us. Even after this scandal, laissez-faire governments let private companies stall clean water for decades."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. A Warning Ignored",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8163,7 +7724,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across the full etching. <short pause> Four years later, cholera struck London for the first time — proving Heath’s nightmare joke wasn’t an exaggeration at all."
+          "text": "Four years after Heath’s nightmare etching, <short pause> cholera struck London for the first time — proving his bitter joke wasn’t an exaggeration at all."
         }
       ]
     },
@@ -8243,19 +7804,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Punch, December 1892",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, December 1892 — <short pause> one British businessman stands taller than an entire continent, turning a massive landmass into a stepping stone."
-        },
-        {
-          "id": "b1",
           "label": "1. Cape Town to Cairo",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8265,10 +7813,10 @@
           "scale": 2.35,
           "originX": 46,
           "originY": 76,
-          "text": "Follow his colossal leather boots: <short pause> one giant heel plants firmly on Cape Town in the south, while the other stretches five thousand miles north to Cairo, echoing the ancient Colossus of Rhodes."
+          "text": "Follow Cecil Rhodes’s colossal leather boots: <short pause> one giant heel plants firmly on Cape Town in the south, while the other stretches five thousand miles north to Cairo, echoing the ancient Colossus of Rhodes."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Pith Helmet & Rifle",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8281,7 +7829,7 @@
           "text": "Notice the khaki uniform, cartridge belt, and rifle strapped down his leg. Cecil Rhodes was diamond magnate, Cape Prime Minister, and founder of the British South Africa Company — mixing private profit with armed empire."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Telegraph Wire",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8294,7 +7842,7 @@
           "text": "Now trace the thin black line pulled taut from his raised sun-helmet across to Egypt: <short pause> a telegraph wire. In late 1892, Rhodes pitched an unbroken British line linking south to north."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. What the Map Erases",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8307,7 +7855,7 @@
           "text": "Look down at the continent beneath his stride. Africa is drawn as empty black rock — zero kingdoms, zero cities, zero African voices resisting colonial rule."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Satire Inside Empire",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8318,7 +7866,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back to the full Punch page. <short pause> Even while poking fun at Rhodes’s oversized ambition, Sambourne still assumes Britain holds the natural right to stride across Africa."
+          "text": "Even while poking fun at Rhodes’s oversized ambition on this Punch page, <short pause> Sambourne still assumes Britain holds the natural right to stride across Africa."
         }
       ]
     },
@@ -8398,19 +7946,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Nine Days After Appointment",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Berlin, early 1933 — <short pause> Germany’s old conservative elites claimed they had trapped Adolf Hitler in a coalition. One British cartoonist saw straight through the boast."
-        },
-        {
-          "id": "b1",
           "label": "1. Nine Days In",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8423,7 +7958,7 @@
           "text": "Read the tiny print at the top-right corner: <short pause> Punch, February 8, 1933. Hitler had been Chancellor for just nine days — weeks before the Reichstag Fire or the Enabling Act."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Hands on the Steering Wheel",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8436,7 +7971,7 @@
           "text": "Now look at who sits on top. Hitler clamps one boot and palm onto President Hindenburg’s peaked cap, and presses the other straight onto Vice-Chancellor von Papen’s head — steering both men from above."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Papen’s Strained Smile",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8449,7 +7984,7 @@
           "text": "Check Papen’s gritted teeth and bowing top hat. And glance past his shoulder — rows of SA stormtroopers salute beneath a swastika standard, reminding everyone whose street army backs the new Chancellor."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. The Whispered Aside",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8462,7 +7997,7 @@
           "text": "Drop to the caption: The Temporary Triangle. Out loud, Hindenburg and Papen sing For he’s a jolly good fellow. Under their breath: <short pause> Confound him!"
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. A Prophetic Title",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8473,7 +8008,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back to the full page. <short pause> Calling it a Temporary Triangle proved chillingly accurate — within eighteen months, Papen was sidelined, Hindenburg was dead, and Hitler ruled alone."
+          "text": "Calling it a Temporary Triangle proved chillingly accurate — <short pause> within eighteen months, Papen was sidelined, Hindenburg was dead, and Hitler ruled alone."
         }
       ]
     },
@@ -8546,19 +8081,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. One Missing Stone, 1919",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "December 1919 — <short pause> a brand-new bridge is already cracking over a rocky gorge before a single traveller steps onto it."
-        },
-        {
-          "id": "b1",
           "label": "1. Designed in Washington",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8571,7 +8093,7 @@
           "text": "Read the wooden signboard on the left bank: <short pause> This League of Nations Bridge was designed by the President of the U.S.A. Woodrow Wilson himself drew the blueprint for global collective security."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Buckling Under Strain",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8584,7 +8106,7 @@
           "text": "Now trace the heavy stone arch: Belgium, France, England, Italy — leaning dangerously inward across an empty gap. One thin metal tie-rod is all that stops four exhausted European powers from tumbling into the river."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Resting on the Keystone",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8597,7 +8119,7 @@
           "text": "Pan to the right-hand cliff. <short pause> Uncle Sam stretches out his legs, puffs calmly on a cigar, and uses the exact wedge-shaped block that completes the arch — stamped KEYSTONE U.S.A. — as a cosy backrest."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Built to Wobble",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8608,7 +8130,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back to the full cartoon. <short pause> When the US Senate voted down the Treaty of Versailles, it left Britain and France trying to enforce peace without the world’s richest superpower — a gap in the bridge from Day One."
+          "text": "When the US Senate voted down the Treaty of Versailles in late 1919, <short pause> it left Britain and France trying to enforce peace without the world’s richest superpower — a gap in the bridge from Day One."
         }
       ]
     },
@@ -8681,19 +8203,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Buried Beneath Babylon, 539 BCE",
-          "voiceKey": "female_historian",
-          "speaker": "Curator’s Eye",
-          "style": "clear, engaging British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Babylon, 539 BCE — <short pause> no gold crown, no marble statue, just a hollow baked-clay barrel barely longer than a ruler. Yet this modest lump of earth is one of the most argued-over artefacts from the ancient world."
-        },
-        {
-          "id": "b1",
           "label": "1. Microscopic Wedges",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -8706,7 +8215,7 @@
           "text": "Move close to the pale clay surface. Forty-five tightly packed lines of wedge-shaped cuneiform march across the curve — written not in Persian, but in Babylonian Akkadian, the local language of the city Cyrus had just captured."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. The Pickaxe Scar",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8719,7 +8228,7 @@
           "text": "Look right across this jagged triangular gouge — cracked open when excavators unearthed it in 1879. Missing wedges mean historians still have to piece broken lines together with fragments found later."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Marduk’s Chosen King",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -8732,7 +8241,7 @@
           "text": "Buried inside Babylon’s temple walls in an ancient Mesopotamian tradition, its lines declare that Babylon’s own god, Marduk, grew furious with King Nabonidus — and hand-picked Cyrus to march in peacefully and restore neglected shrines."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Toleration or Spin?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8743,7 +8252,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back to the whole cylinder. <short pause> Cyrus genuinely allowed displaced peoples and temple statues to go home — yet this isn’t a modern human-rights charter. It’s brilliant Persian spin, winning over conquered Babylon without a bloody siege."
+          "text": "Cyrus genuinely allowed displaced peoples and temple statues to go home — <short pause> yet this hollow clay barrel isn’t a modern human-rights charter. It’s brilliant Persian spin, winning over conquered Babylon without a bloody siege."
         }
       ]
     },
@@ -8816,19 +8325,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Hidden Down a York Well",
-          "voiceKey": "female_historian",
-          "speaker": "Curator’s Eye",
-          "style": "warm, clear British BBC Radio 4 storyteller speaking clearly for younger learners",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "York, around AD 775 — <short pause> only a handful of Anglo-Saxon helmets have ever survived from early England. This shining survivor lay undisturbed for twelve hundred years at the bottom of a wooden well."
-        },
-        {
-          "id": "b1",
           "label": "1. Animal-Head Eyebrows",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -8841,7 +8337,7 @@
           "text": "Look right above the eye holes. Sweeping golden brass eyebrows end in fierce little animal snouts, framing eight dark iron plates bolted tightly together to turn aside an enemy axe."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Swirling Knotwork",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8854,7 +8350,7 @@
           "text": "Drop down onto the nose guard. An Anglo-Saxon master metalworker engraved tiny twisting creatures biting their own tails. Only a wealthy Northumbrian lord could afford gear like this."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Oshere’s Secret Prayer",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -8867,7 +8363,7 @@
           "text": "Now trace the raised brass strip climbing over the forehead. Embossed Latin letters spell out a Christian prayer for peace and safety — and name the helmet’s owner: Oshere."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Woven Iron Curtain",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8880,7 +8376,7 @@
           "text": "Slide round to the back. Hinged iron cheek-flaps and a curtain of hundreds of tiny linked iron rings protected Oshere’s neck while still letting him turn his head fast in battle."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Packed Away Before Danger",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -8891,7 +8387,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back and imagine its final secret. <short pause> Someone carefully unpinned those cheek-guards, tucked them inside, and lowered Oshere’s helmet down a wet well — perhaps hoping to return for it once Viking raiders sailed away."
+          "text": "Forged in Anglo-Saxon York around AD 775, its final secret is haunting. <short pause> Someone carefully unpinned those cheek-guards, tucked them inside, and lowered Oshere’s helmet down a wet well — perhaps hoping to return for it once Viking raiders sailed away."
         }
       ]
     },
@@ -8971,19 +8467,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. The July Crisis, 1914",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "July 1914 — <short pause> a single newspaper cartoon in Brooklyn turns five weeks of tangled diplomacy into one deadly playground scuffle."
-        },
-        {
-          "id": "b1",
           "label": "1. Tiny Serbia & Austria",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -8996,7 +8479,7 @@
           "text": "Start down on the bottom left. <short pause> Tiny Serbia — spelt Servia in 1914 — raises clenched fists while a towering Austro-Hungarian officer grabs his collar. <short pause> If you touch me, I’ll — If you make a move, I’ll —"
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Russia & Germany",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9009,7 +8492,7 @@
           "text": "Nobody ever finishes a sentence. <short pause> Instantly, fur-capped Russia collars Austria to defend its smaller Slav ally. Behind him, a spiked-helmet Germany grabs Russia’s coat — threatening to strike if Austria is touched."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. France & Bouncing England",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9022,7 +8505,7 @@
           "text": "Now follow the chain up to the far-right hillside. <short pause> France sprints in with fists flying, and stout John Bull — marked England — leaps so hard his top hat bounces clean off his head."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Blind to the Grip Behind",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9035,7 +8518,7 @@
           "text": "Yet notice the sly twist in Nelson Harding’s drawing. Every leader threatens the rival ahead of him, completely blind to the bigger rival gripping his own back."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. The Real Trigger",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9046,7 +8529,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across the full diagonal chain. <short pause> Harding captures how alliances turned a Balkan spark into continental war — even if real treaties didn’t drag Britain in automatically until Germany invaded neutral Belgium."
+          "text": "Harding’s diagonal chain captures how alliances turned a Balkan spark into continental war — <short pause> even if real treaties didn’t drag Britain in automatically until Germany invaded neutral Belgium."
         }
       ]
     },
@@ -9126,19 +8609,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London, 2 October 1912",
-          "voiceKey": "female_historian",
-          "speaker": "Cartoonist’s Eye",
-          "style": "clear, incisive British BBC Radio 4 critic speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, 2 October 1912 — <short pause> six days before war erupts across South-East Europe, Punch magazine pictures the whole continent sitting on a ticking pressure cooker."
-        },
-        {
-          "id": "b1",
           "label": "1. The Bulging Cauldron",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9151,7 +8621,7 @@
           "text": "Look straight at the white capital letters scratched across that bulging black iron pot: <short pause> Balkan Troubles. Underneath, roaring flames lick upward as the Ottoman Empire loses its grip on South-East Europe."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Five Powers on One Lid",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9164,7 +8634,7 @@
           "text": "Now pan up to the lid. Five Great Powers cling nervously together to hold it down. <short pause> Bearded Russia leans left, Britain sits behind, spiked-helmet Germany grips the middle, France balances behind him, and Austria-Hungary braces right."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Escaping Steam",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9177,7 +8647,7 @@
           "text": "Look closely at the white steam already blasting out from beneath the tilted rim. <short pause> Britain and Germany didn’t want a continental war in 1912 — they worked together at London peace talks to stop the lid blowing."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Serbia Doubles in Size",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9190,7 +8660,7 @@
           "text": "Yet within months, Serbia doubled in size across the Balkans — terrifying Austria-Hungary’s rulers, who feared Slav nationalism would tear their own multi-ethnic empire apart."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Before the Explosion",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9201,7 +8671,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back to the full page. <short pause> Raven-Hill captured the paradox of 1912: Great Powers still cooperating to cap the boiling pot — less than two years before their alliances tore Europe wide open."
+          "text": "Raven-Hill captured the paradox of 1912: <short pause> Great Powers still cooperating to cap the boiling pot — less than two years before their alliances tore Europe wide open."
         }
       ]
     },
@@ -9281,19 +8751,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Bond Street, March 1792",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, 27 March 1792 — <short pause> across Britain, three hundred thousand families are boycotting slave-grown sugar. Inside the palace, James Gillray turns high moral protest into savage royal comedy."
-        },
-        {
-          "id": "b1",
           "label": "1. George III in Disguise",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9303,10 +8760,10 @@
           "scale": 2.25,
           "originX": 22,
           "originY": 42,
-          "text": "Start on the left. <short pause> The title calls him John Bull, yet that golden star on his blue coat gives the game away. It’s King George the Third himself, slurping sugarless tea and purring, Oh delicious, delicious!"
+          "text": "Look at the man sitting on the left. <short pause> The title calls him John Bull, yet that golden star on his blue coat gives the game away. It’s King George the Third himself, slurping sugarless tea and purring, Oh delicious, delicious!"
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Queen Charlotte’s Punchline",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9319,7 +8776,7 @@
           "text": "Beside him grins Queen Charlotte, urging their daughters to taste tea without sugar. <short pause> She claims it will spare enslaved workers — before blurting out her punchline: remember how much expense it will save your poor Papa!"
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Five Unconvinced Princesses",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9332,7 +8789,7 @@
           "text": "Now pan right across the five royal princesses. <short pause> Not one of them is fooled: cheeks puff out, eyes narrow in disgust, and mouths twist sourly over their lukewarm cups."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Bond Street Context",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9345,7 +8802,7 @@
           "text": "Published in Hannah Humphrey’s Bond Street print shop just days before Parliament debated abolition, Gillray’s jab at royal stinginess assumes every London buyer already knew what an Anti-Saccharrite was."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Proof of Mass Boycott",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9356,7 +8813,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back to the whole table. <short pause> Even while mocking the sugar boycott as cheap fashion, Gillray accidentally preserves proof of Britain’s first mass consumer protest — led largely by women in ordinary kitchens."
+          "text": "Even while mocking the 1792 sugar boycott as cheap fashion, <short pause> Gillray accidentally preserves proof of Britain’s first mass consumer protest — led largely by women in ordinary kitchens."
         }
       ]
     },
@@ -9436,19 +8893,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. The Great Stink, July 1858",
-          "voiceKey": "female_historian",
-          "speaker": "Cartoonist’s Eye",
-          "style": "clear, incisive British BBC Radio 4 critic speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, 3 July 1858 — <short pause> a blistering summer heatwave turns the River Thames into a steaming soup of human waste. Inside Punch, John Leech draws a polite royal introduction straight from a nightmare."
-        },
-        {
-          "id": "b1",
           "label": "1. Lady London Recoils",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9458,10 +8902,10 @@
           "scale": 2.35,
           "originX": 22,
           "originY": 44,
-          "text": "Begin on the left beneath the dome of St Paul’s. <short pause> The Fair City of London wears a stone castle crown and grips the City’s red-cross shield. She throws a hand to her chest in shock at what climbs onto her banks."
+          "text": "Beneath the distant dome of St Paul’s on the left, <short pause> the Fair City of London wears a stone castle crown and grips the City’s red-cross shield — throwing a hand to her chest in shock at what climbs onto her banks."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Three Deadly Children",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9474,7 +8918,7 @@
           "text": "Out of the swirling scum rises Father Thames, draped in river weeds and sewage. <short pause> Tenderly, he leads forward three skeletal, wide-eyed children labelled right along the mud beneath their feet: Diphtheria, Scrofula, and crouching Cholera."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Filth & Miasma Fear",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9487,7 +8931,7 @@
           "text": "Floating belly-up beside them are dead bloated dogs and pigs, while factory chimneys belch smoke across the far bank. Remember — in 1858, most doctors still blamed deadly smell, or miasma, rather than invisible germs."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Eighteen Days to Act",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9500,7 +8944,7 @@
           "text": "Drop down to the sting in the bottom line: <short pause> A Design for a Fresco in the New Houses of Parliament. Because the Great Stink choked MPs inside riverside Westminster, they soaked their curtains in lime — and passed a massive three-million-pound sewer loan in just eighteen days."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Bazalgette’s Sewers",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9511,7 +8955,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across the whole river. <short pause> For decades, laissez-faire politicians ignored poor neighbourhoods dying of bad water. Only when the stink invaded Parliament itself did London finally build Joseph Bazalgette’s giant brick sewers."
+          "text": "For decades, laissez-faire politicians ignored poor neighbourhoods dying of bad water. <short pause> Only when the stink invaded Parliament itself did London finally build Joseph Bazalgette’s giant brick sewers."
         }
       ]
     },
@@ -9591,19 +9035,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London, 6 July 1910",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, 6 July 1910 — <short pause> a tiny woman in a dark ankle-length skirt stands empty-handed on the pavement, and brings twenty burly London policemen to a trembling halt."
-        },
-        {
-          "id": "b1",
           "label": "1. A Wall of Nerves",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9613,10 +9044,10 @@
           "scale": 2.25,
           "originX": 25,
           "originY": 46,
-          "text": "Start on the left. <short pause> Row after row of giant helmeted constables clutch each other’s sleeves in sheer panic. One officer scrambles up a lamp-post at the corner; another crawls away across the road on hands and knees."
+          "text": "Look at the panicked crowd of police on the left. <short pause> Row after row of giant helmeted constables clutch each other’s sleeves in terror — one scrambles up a lamp-post at the corner, while another crawls away across the road on hands and knees."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Empty-Handed Beside the Fence",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9629,7 +9060,7 @@
           "text": "Now pan right to the woman facing them beside a Votes for Women placard. <short pause> A police helmet and wooden truncheon lie dropped at her feet, while two more officers dangle helplessly across the spiked iron railings behind her."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Edith Garrud’s Bodyguard",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9642,7 +9073,7 @@
           "text": "Arthur Wallis Mills drew this for Punch after real buzz about Edith Garrud. <short pause> She was a small London martial-arts teacher who trained Suffragettes in Japanese jiu-jitsu to shield speakers from baton charges."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Double-Edged Mockery",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9655,7 +9086,7 @@
           "text": "Yet look at the double-edged punchline. By casting one woman as an unstoppable street brawler who terrifies helpless bobbies, the cartoon ridicules police weakness while painting militant women as unnatural."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Before Black Friday",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9666,7 +9097,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across the street. <short pause> Four months after Punch joked about helpless policemen, Black Friday saw real constables assault unarmed women outside Parliament for six brutal hours."
+          "text": "Four months after Punch ran this July 1910 joke about helpless policemen, <short pause> Black Friday saw real constables assault unarmed women outside Parliament for six brutal hours."
         }
       ]
     },
@@ -9746,19 +9177,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Washington, 24 April 1947",
-          "voiceKey": "female_historian",
-          "speaker": "Cartoonist’s Eye",
-          "style": "clear, incisive British BBC Radio 4 critic speaking at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Washington, 24 April 1947 — <short pause> six weeks after Harry Truman launches his Doctrine to contain communism, one inked cartoon captures the exact moment American politics locks into Cold War mode."
-        },
-        {
-          "id": "b1",
           "label": "1. Bipartisan Grip",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9768,10 +9186,10 @@
           "scale": 2.25,
           "originX": 34,
           "originY": 50,
-          "text": "Start on the left. <short pause> Puffing a cigar, Republican Senator Arthur Vandenberg joins Democratic President Harry Truman. Together they grip one fat sack stamped Four Hundred Million for Greece and Turkey, OK, US Senate."
+          "text": "Puffing a cigar on the left, Republican Senator Arthur Vandenberg stands shoulder to shoulder with Democratic President Harry Truman. <short pause> Together they grip one fat sack stamped Four Hundred Million for Greece and Turkey, OK, US Senate."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. End of Isolationism",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9784,7 +9202,7 @@
           "text": "That shared grip mattered hugely. Until 1947, many Republicans wanted America out of European quarrels; now Britain was too broke to keep backing Greece against communist guerrillas, and both parties united behind US intervention."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Henry Wallace Bursts In",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9797,7 +9215,7 @@
           "text": "Then in bursts the ruffled outsider on the right — former Vice-President Henry Wallace, clutching his labelled hat while begging at the desk. Wallace warned that Truman’s aggressive containment would wreck peace with Moscow."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Mocking the Critic",
           "voiceKey": "female_historian",
           "speaker": "Cartoonist’s Eye",
@@ -9810,7 +9228,7 @@
           "text": "Read how Clifford Berryman crushes Wallace in one speech bubble: <short pause> Can’t you fellows spare a little something — maybe seventeen billion dollars — for my Russian friends? Seventeen billion makes critics of containment look absurdly gullible."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Free Press & Consensus",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9821,7 +9239,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across the desk. <short pause> Unlike state propaganda in Moscow, American papers could openly mock sitting leaders — yet Berryman’s ridicule shows how swiftly Cold War consensus hardened across Washington in 1947."
+          "text": "Unlike state propaganda in Moscow, American papers could openly mock sitting leaders — <short pause> yet Berryman’s ridicule shows how swiftly Cold War consensus hardened across Washington in 1947."
         }
       ]
     },
@@ -9894,19 +9312,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Mystery Slab, 196 BC",
-          "voiceKey": "female_historian",
-          "speaker": "Curator’s Eye",
-          "style": "warm, clear British BBC Radio 4 storyteller speaking clearly for younger learners",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Egypt, 196 BC — <short pause> for over fourteen hundred years, nobody alive could read Egyptian hieroglyphs. Then French soldiers digging a mud fort spotted this broken dark stone."
-        },
-        {
-          "id": "b1",
           "label": "1. Sacred Picture Signs",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9919,7 +9324,7 @@
           "text": "Zoom straight to the top edge. <short pause> Fourteen broken lines of tiny carved pictures march across the dark rock. Look for owls, reed leaves, and royal names inside oval cartouche loops."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Speedy Everyday Demotic",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -9932,7 +9337,7 @@
           "text": "Drop down to the middle band. <short pause> Here run thirty-two crowded lines of Demotic. Busy Egyptian scribes used this fast everyday script for letters, tax bills, and market deals."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Readable Greek Key",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9945,7 +9350,7 @@
           "text": "Now look along the bottom third. <short pause> Those neat capital letters are Ancient Greek, because Egypt’s kings spoke Greek! Best of all, scholars in 1799 could still read Greek."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Cracking the Code, 1822",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -9958,7 +9363,7 @@
           "text": "That gave code-breakers a priceless key. In 1822, French scholar Champollion matched the Greek name Ptolemy straight to those oval loops. Picture signs actually spelled real sounds!"
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Three Thousand Years Unlocked",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -9969,7 +9374,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back to the whole chipped slab. <short pause> Carved originally as a tax thank-you for a teenage king, its three scripts unlocked three thousand years of Egyptian voices."
+          "text": "Carved originally as a tax thank-you for a teenage king, <short pause> this one chipped slab’s three scripts finally unlocked three thousand years of Egyptian voices."
         }
       ]
     },
@@ -10042,19 +9447,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Vindolanda Fort, c. AD 100",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "warm, clear British BBC Radio 4 historian speaking at an unhurried pace",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.8,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Northern Britain, around AD 100 — <short pause> two friends near windy frontier forts swapped a birthday invite on thin wood."
-        },
-        {
-          "id": "b1",
           "label": "1. Saved in Wet Mud",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -10067,7 +9459,7 @@
           "text": "Look closely at the pale grain of these four wooden squares. <short pause> No heavy marble here — just a thin shaving of birchwood. Damp, airless mud buried the fort ditches and stopped the wood from rotting."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Folded Like a Card",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -10080,7 +9472,7 @@
           "text": "Spot the neat notches and tiny tie-holes punched along the outer edge. <short pause> Once black ink dried, the sender folded the wood like a greeting card and tied a cord through to keep spies out."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. A September Birthday Invite",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -10093,7 +9485,7 @@
           "text": "A trained army clerk penned these tidy lines on the left. <short pause> Claudia Severa — an officer’s wife — invites her friend Sulpicia Lepidina across the frontier for a September birthday party."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Claudia’s Own Pen",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -10106,7 +9498,7 @@
           "text": "Now look across to the bottom-right corner — watch the handwriting suddenly change. <short pause> Claudia picked up the pen herself to scribble a warm goodbye: I’ll expect you, sister. Farewell, my dearest soul."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Voices on the Frontier",
           "voiceKey": "female_historian",
           "speaker": "Curator’s Eye",
@@ -10117,7 +9509,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back to the whole fragile letter. <short pause> Those four scratched words are the oldest Latin handwriting by a woman — turning cold fort ruins back into living homes."
+          "text": "Written near Britain’s northern frontier around AD 100, <short pause> those four scratched words are the oldest Latin handwriting by a woman — turning cold fort ruins back into living homes."
         }
       ]
     },
@@ -11404,19 +10796,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. England, 1844",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.3,
-          "pauseAfterSec": 0.65,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Britain, 1844 — <short pause> the exact summer Railway Mania began tearing across the English countryside."
-        },
-        {
-          "id": "b1",
           "label": "1. Fire & Rain",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11429,7 +10808,7 @@
           "text": "Look straight down that steep diagonal of wet brick: out of golden mist bursts a black iron chimney and a white-hot firebox charging directly toward us."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Open Carriages",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11442,7 +10821,7 @@
           "text": "That is Brunel’s Great Western Railway racing across Maidenhead Bridge. Behind the tender you can just make out open third-class carriages — soaking passengers in rain and soot at fifty miles an hour."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Fleeing Hare",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11455,7 +10834,7 @@
           "text": "Wait — drop your eye just ahead of the front wheels. Sprinting straight down the rails is a tiny terrified hare, racing Britain’s newest machine for its life."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. The Old Thames",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11468,7 +10847,7 @@
           "text": "Now swing across to the left: an old stone road bridge and a lone wooden rowing boat drifting on the Thames — the slow rhythm of horse and water that railways were replacing overnight."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Riverbank Figures",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11481,7 +10860,7 @@
           "text": "Down by the flooded bank, tiny pale figures even look up in wonder — half-swallowed by Turner’s thick, glistening slabs of yellow and blue oil."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Ghostly Ploughman",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11494,7 +10873,7 @@
           "text": "And over on the far right edge, a horse-drawn ploughman is almost dissolved into mist — as if centuries of quiet farming are fading before steam."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. The Age of Speed",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11505,7 +10884,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across the whole canvas: Turner neither cheered blindly nor looked away — he painted the exact moment Britain left the walking pace of history behind forever."
+          "text": "Painted in 1844 at the height of Railway Mania, Turner neither cheered blindly nor looked away — he caught the exact moment Britain left the walking pace of history behind forever."
         }
       ]
     },
@@ -11623,19 +11002,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Florence, c. 1616",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian setting the time and place cleanly",
-          "pauseBeforeSec": 0.3,
-          "pauseAfterSec": 0.65,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Florence, around 1616 — <short pause> a young woman from Rome stares out of the dark in a golden crown and crimson silk."
-        },
-        {
-          "id": "b1",
           "label": "1. The Unflinching Gaze",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11648,7 +11014,7 @@
           "text": "Forget meek saints looking politely up at heaven. Artemisia Gentileschi turns her own chin sideways and locks eyes directly with the viewer — calm, steady, and unafraid."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Crown & Turban",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11661,7 +11027,7 @@
           "text": "The spiked gold crown and razor-thin halo name her as Saint Catherine of Alexandria — the ancient scholar who out-argued fifty philosophers before an emperor."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. The Breaking Wheel",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11674,7 +11040,7 @@
           "text": "Now follow her forearm down to the left edge: her fingers rest calmly on a jagged wooden wheel fitted with curved steel spikes — the exact torture machine built to break Catherine."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Steadying the Palm",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11687,7 +11053,7 @@
           "text": "And Artemisia knew what physical agony meant firsthand. Three years earlier in Rome, she had endured thumb-screw torture in court to prove her testimony — and refused to recant a single word."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Velvet, Silk & Light",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11700,7 +11066,7 @@
           "text": "Look at that transparent gossamer veil floating over deep red damask, spotlighted straight out of pitch darkness. It is a deliberate masterclass proving nobody out-painted her."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Breaking the Guild",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11713,7 +11079,7 @@
           "text": "In 1616, Florence’s all-male Academy of Drawing bowed to that talent and admitted Artemisia as its first woman member — turning survival into international command."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Painting Herself Whole",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11724,7 +11090,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back from the oak shadow: Artemisia didn’t just paint a survivor — she put her own face on endurance, and made Europe’s galleries remember her name."
+          "text": "Out of the oak shadow, Artemisia didn’t just paint a survivor — she put her own face on endurance, and made Europe’s galleries remember her name."
         }
       ]
     },
@@ -11842,19 +11208,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Waterloo, 1815",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian setting the time and place cleanly",
-          "pauseBeforeSec": 0.3,
-          "pauseAfterSec": 0.65,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Waterloo, afternoon of 18 June 1815 — <short pause> and two thousand pounds of grey warhorse are thundering straight out of the frame."
-        },
-        {
-          "id": "b1",
           "label": "1. Into the Hooves",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11867,7 +11220,7 @@
           "text": "Look where Elizabeth Butler puts you: not safely up on a hill beside Wellington, but kneeling straight in the mud in front of a screaming officer waving his curved steel sabre."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Every Face Different",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11880,7 +11233,7 @@
           "text": "Slide along the line: a trumpeter blows furiously beside him, some troopers roar the regiment’s battle cry, while others clamp their jaws tight with wide-eyed shock."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Mud & Hooves",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11893,7 +11246,7 @@
           "text": "Even the dapple-grey horses have flared nostrils and flying manes — Butler had real troopers gallop straight at her so she wouldn’t paint wooden rocking-horses."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Trampled Evidence",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11906,7 +11259,7 @@
           "text": "Now look down in the mud on the bottom left: a discarded French musket, knapsack, and shako cap. The Scots Greys have just smashed straight through Napoleon’s infantry."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Gunpowder Sky",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11919,7 +11272,7 @@
           "text": "Overhead, white artillery shells burst in ragged puffs against dirty yellow smoke — no neat ceremonial sunshine here."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. The Charge Too Far",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -11932,7 +11285,7 @@
           "text": "And here is history’s dark irony: thrilled by their breakthrough, the Scots Greys couldn’t stop — galloping straight into French lancers and losing nearly half their men."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. A Woman in Leeds",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -11943,7 +11296,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back from the thundering line: donated to Leeds Art Gallery in 1888, Elizabeth Butler’s canvas proved a woman could capture the terror and momentum of war better than any general."
+          "text": "Painted in 1881 and given to the people of Leeds seven years later, Elizabeth Butler’s canvas proved a woman could capture the terror and momentum of war better than any general."
         }
       ]
     },
@@ -12068,19 +11421,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Hampstead, 1852–1865",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian setting the Victorian scene cleanly",
-          "pauseBeforeSec": 0.3,
-          "pauseAfterSec": 0.65,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Hampstead, North London, the 1850s — <short pause> and Ford Madox Brown has packed every rung of Victorian society onto a single sunlit street."
-        },
-        {
-          "id": "b1",
           "label": "1. Heroes in the Pit",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -12093,7 +11433,7 @@
           "text": "Start dead centre in blazing sunlight: muscular navvies swinging spades and sieves inside a water-main trench, painted with the bronze heroism of Michelangelo."
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Tankard & News",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -12106,7 +11446,7 @@
           "text": "Right behind them, one navvy tips back a foaming pewter tankard of beer while a red-waistcoated worker shouts down — Victorian public works were thirsty, loud, and booming."
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Rich Riders Blocked",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -12119,7 +11459,7 @@
           "text": "Now look behind the wooden barrier: a top-hatted gentleman on horseback and two ladies under silk parasols are literally forced to wait while the working men dig."
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Barefoot on the Margin",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -12132,7 +11472,7 @@
           "text": "Squeezed onto the far-left edge stands a ragged barefoot flower-seller, clutching a basket of wild blooms beside a wealthy lady handing out moral pamphlets."
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. The Baby’s Black Ribbon",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -12145,7 +11485,7 @@
           "text": "And look down at the gutter in front: a bare-armed older sister struggles to hold a baby wearing a tiny black mourning ribbon — quiet proof their mother has just died."
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. The Brain-Workers",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -12158,7 +11498,7 @@
           "text": "Over in the right-hand shade lean two real Victorian celebrities: bearded philosopher Thomas Carlyle and reformer F.D. Maurice — the ‘brain-workers’ watching Britain’s labourers build the modern city."
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. One Divided Street",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -12169,7 +11509,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back to the arched frame: Work puts manual labourers, beggars, thinkers, and landlords under one harsh sky — asking who truly earns Britain’s wealth."
+          "text": "Packed onto one sunlit 1850s Hampstead street, Work puts manual labourers, beggars, thinkers, and landlords under one harsh sky — asking who truly earns Britain’s wealth."
         }
       ]
     }

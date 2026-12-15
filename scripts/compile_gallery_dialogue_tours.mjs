@@ -389,6 +389,7 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
 }
 
 const FORCE_BATCH = process.argv.includes('--batch');
+const SKIP_PAINTER = process.argv.includes('--skip-painter');
 const ONLY_ARG = process.argv.find((a) => a.startsWith('--only='));
 const ONLY_TOUR_IDS = ONLY_ARG
   ? new Set(
@@ -428,7 +429,7 @@ async function prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, spec) {
   };
   for (const tour of spec.tours || []) {
     for (const b of tour.beats || []) enqueue(b, tour.voiceKey, tour.styleSuffix);
-    if (tour.painterTrack && Array.isArray(tour.painterTrack.beats)) {
+    if (!SKIP_PAINTER && tour.painterTrack && Array.isArray(tour.painterTrack.beats)) {
       for (const pb of tour.painterTrack.beats) {
         enqueue(pb, tour.painterTrack.voiceKey, tour.painterTrack.styleSuffix);
       }
@@ -475,11 +476,10 @@ async function main() {
     await prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, { tours: targetTours });
   }
 
-  const existingOut =
-    ONLY_TOUR_IDS && fs.existsSync(OUT_JSON_PATH)
-      ? JSON.parse(fs.readFileSync(OUT_JSON_PATH, 'utf8'))
-      : null;
-  const outTours = existingOut?.tours ? { ...existingOut.tours } : {};
+  const existingOut = fs.existsSync(OUT_JSON_PATH)
+    ? JSON.parse(fs.readFileSync(OUT_JSON_PATH, 'utf8'))
+    : null;
+  const outTours = ONLY_TOUR_IDS && existingOut?.tours ? { ...existingOut.tours } : {};
 
   for (const tour of targetTours) {
     console.log(`🎙️  Compiling Main Story: ${tour.id} (${tour.beats.length} beats)...`);
@@ -497,7 +497,10 @@ async function main() {
     console.log(`   ✓ ${tour.id} -> ${mainRes.durFmt}`);
 
     let compiledPainter = null;
-    if (tour.painterTrack && Array.isArray(tour.painterTrack.beats)) {
+    if (SKIP_PAINTER && existingOut?.tours?.[tour.id]?.painterTrack) {
+      compiledPainter = existingOut.tours[tour.id].painterTrack;
+      console.log(`⏭️  Preserving existing Meet the Painter: ${compiledPainter.id}`);
+    } else if (tour.painterTrack && Array.isArray(tour.painterTrack.beats)) {
       console.log(`🎨  Compiling Meet the Painter: ${tour.painterTrack.id}...`);
       const pRes = await compileBeatsToMp3({
         apiKey,
