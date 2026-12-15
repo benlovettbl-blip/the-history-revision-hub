@@ -2205,6 +2205,15 @@ window.openModal = function (src, options = {}) {
   const existing = document.getElementById('global-image-modal');
   if (existing) existing.remove();
 
+  const isTouchScreen =
+    typeof window !== 'undefined' &&
+    window.matchMedia &&
+    window.matchMedia('(pointer: coarse)').matches;
+  const isMobileLightbox = typeof window !== 'undefined' && window.innerWidth <= 768;
+  const isCompactTouch = isTouchScreen || isMobileLightbox;
+  const isSvgSrc = /\.svg(?:[?#]|$)/i.test(src);
+  const maxScale = isCompactTouch ? (isSvgSrc ? 2.5 : 3.5) : 5;
+
   const modal = document.createElement('div');
   modal.id = 'global-image-modal';
   modal.style.position = 'fixed';
@@ -2212,9 +2221,12 @@ window.openModal = function (src, options = {}) {
   modal.style.left = '0';
   modal.style.width = '100vw';
   modal.style.height = '100vh';
-  modal.style.backgroundColor = 'rgba(15, 23, 42, 0.94)';
-  modal.style.backdropFilter = 'blur(6px)';
-  modal.style.webkitBackdropFilter = 'blur(6px)';
+  modal.style.height = '100dvh';
+  modal.style.backgroundColor = isCompactTouch ? 'rgba(15, 23, 42, 0.97)' : 'rgba(15, 23, 42, 0.94)';
+  if (!isCompactTouch) {
+    modal.style.backdropFilter = 'blur(6px)';
+    modal.style.webkitBackdropFilter = 'blur(6px)';
+  }
   modal.style.zIndex = '999999';
   modal.style.display = 'flex';
   modal.style.justifyContent = 'center';
@@ -2225,10 +2237,19 @@ window.openModal = function (src, options = {}) {
 
   let onWinMouseMove = null;
   let onWinMouseUp = null;
+  let transformRafId = 0;
+  let imgRef = null;
   const cleanupAndClose = () => {
+    if (transformRafId) {
+      cancelAnimationFrame(transformRafId);
+      transformRafId = 0;
+    }
     window.removeEventListener('keydown', onKeyDown);
     if (onWinMouseMove) window.removeEventListener('mousemove', onWinMouseMove);
     if (onWinMouseUp) window.removeEventListener('mouseup', onWinMouseUp);
+    if (imgRef) {
+      imgRef.removeAttribute('src');
+    }
     modal.remove();
   };
 
@@ -2240,11 +2261,6 @@ window.openModal = function (src, options = {}) {
   window.addEventListener('keydown', onKeyDown);
 
   // Close Button (Top Right — safe-area aware for iPhone Dynamic Island / notch)
-  const isTouchScreen =
-    typeof window !== 'undefined' &&
-    window.matchMedia &&
-    window.matchMedia('(pointer: coarse)').matches;
-  const isMobileLightbox = typeof window !== 'undefined' && window.innerWidth <= 768;
 
   const closeBtn = document.createElement('button');
   closeBtn.setAttribute('aria-label', 'Close Image');
@@ -2288,9 +2304,11 @@ window.openModal = function (src, options = {}) {
   zoomControls.style.display = 'flex';
   zoomControls.style.alignItems = 'center';
   zoomControls.style.gap = '8px';
-  zoomControls.style.background = 'rgba(15, 23, 42, 0.75)';
-  zoomControls.style.backdropFilter = 'blur(8px)';
-  zoomControls.style.webkitBackdropFilter = 'blur(8px)';
+  zoomControls.style.background = isCompactTouch ? 'rgba(15, 23, 42, 0.94)' : 'rgba(15, 23, 42, 0.75)';
+  if (!isCompactTouch) {
+    zoomControls.style.backdropFilter = 'blur(8px)';
+    zoomControls.style.webkitBackdropFilter = 'blur(8px)';
+  }
   zoomControls.style.border = '1px solid rgba(255, 255, 255, 0.25)';
   zoomControls.style.borderRadius = '24px';
   zoomControls.style.padding = '4px 10px';
@@ -2356,7 +2374,9 @@ window.openModal = function (src, options = {}) {
     captionPlaque = document.createElement('div');
     captionPlaque.id = 'global-image-modal-caption';
     captionPlaque.style.cssText =
-      'position: absolute; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); width: max-content; max-width: min(860px, 92vw); background: rgba(15, 23, 42, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(148, 163, 184, 0.35); border-left: 3.5px solid #fbbf24; border-radius: 10px; padding: 9px 14px; color: #f1f5f9; font-family: "Inter", sans-serif; font-size: 0.84rem; line-height: 1.45; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65); z-index: 1000002; pointer-events: auto; text-align: left;';
+      'position: absolute; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); width: max-content; max-width: min(860px, 92vw); background: rgba(15, 23, 42, 0.96); ' +
+      (isCompactTouch ? '' : 'backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); ') +
+      'border: 1px solid rgba(148, 163, 184, 0.35); border-left: 3.5px solid #fbbf24; border-radius: 10px; padding: 9px 14px; color: #f1f5f9; font-family: "Inter", sans-serif; font-size: 0.84rem; line-height: 1.45; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65); z-index: 1000002; pointer-events: auto; text-align: left;';
     const capMain = document.createElement('div');
     capMain.style.fontWeight = '500';
     if (isMobileLightbox && captionText.length > 120) {
@@ -2421,13 +2441,14 @@ window.openModal = function (src, options = {}) {
   }
 
   const img = document.createElement('img');
+  imgRef = img;
   img.src = src;
   img.style.maxWidth = '90%';
   img.style.maxHeight = captionText ? '78vh' : '88%';
   img.style.objectFit = 'contain';
   img.style.borderRadius = '8px';
-  img.style.boxShadow = '0 10px 30px rgba(0,0,0,0.6)';
-  img.style.transition = 'transform 0.08s ease-out';
+  img.style.boxShadow = isCompactTouch ? 'none' : '0 10px 30px rgba(0,0,0,0.6)';
+  img.style.transition = 'none';
   img.style.userSelect = 'none';
   img.style.webkitUserSelect = 'none';
   img.style.cursor = 'zoom-in';
@@ -2444,7 +2465,7 @@ window.openModal = function (src, options = {}) {
     baseScale = 2;
   }
 
-  let scale = baseScale;
+  let scale = Math.min(baseScale, maxScale);
   let posX = 0;
   let posY = 0;
   let isDragging = false;
@@ -2452,34 +2473,66 @@ window.openModal = function (src, options = {}) {
   let startY = 0;
   let hasDragged = false;
 
-  const updateTransform = () => {
+  const clampPan = () => {
+    if (scale <= 1) {
+      posX = 0;
+      posY = 0;
+      return;
+    }
+    const baseW = img.offsetWidth || window.innerWidth * 0.85;
+    const baseH = img.offsetHeight || window.innerHeight * 0.7;
+    const maxOffsetX = Math.max(40, ((baseW * scale) - window.innerWidth * 0.5) / 2);
+    const maxOffsetY = Math.max(40, ((baseH * scale) - window.innerHeight * 0.5) / 2);
+    posX = Math.max(-maxOffsetX, Math.min(maxOffsetX, posX));
+    posY = Math.max(-maxOffsetY, Math.min(maxOffsetY, posY));
+  };
+
+  const applyTransformNow = (animate = false) => {
+    clampPan();
+    img.style.transition = animate && !isCompactTouch ? 'transform 0.12s ease-out' : 'none';
     if (scale <= 1) {
       scale = 1;
       posX = 0;
       posY = 0;
       img.style.cursor = 'zoom-in';
-      img.style.transform = 'translate(0px, 0px) scale(1)';
+      img.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
     } else {
       img.style.cursor = isDragging ? 'grabbing' : 'grab';
-      img.style.transform = `translate(${posX}px, ${posY}px) scale(${scale})`;
+      img.style.transform = `translate3d(${Math.round(posX)}px, ${Math.round(posY)}px, 0) scale(${scale.toFixed(3)})`;
     }
     zoomLabel.innerText = `${Math.round(scale * 100)}%`;
   };
 
+  const updateTransform = (animate = false) => {
+    if (animate) {
+      if (transformRafId) {
+        cancelAnimationFrame(transformRafId);
+        transformRafId = 0;
+      }
+      applyTransformNow(true);
+      return;
+    }
+    if (transformRafId) return;
+    transformRafId = requestAnimationFrame(() => {
+      transformRafId = 0;
+      applyTransformNow(false);
+    });
+  };
+
   if (scale > 1) {
-    updateTransform();
+    applyTransformNow(false);
   }
 
   zoomInBtn.onclick = (e) => {
     e.stopPropagation();
-    scale = Math.min(scale + 0.4, 5);
-    updateTransform();
+    scale = Math.min(scale + 0.4, maxScale);
+    updateTransform(true);
   };
 
   zoomOutBtn.onclick = (e) => {
     e.stopPropagation();
     scale = Math.max(scale - 0.4, 1);
-    updateTransform();
+    updateTransform(true);
   };
 
   resetBtn.onclick = (e) => {
@@ -2487,7 +2540,7 @@ window.openModal = function (src, options = {}) {
     scale = 1;
     posX = 0;
     posY = 0;
-    updateTransform();
+    updateTransform(true);
   };
 
   // Mouse wheel zoom
@@ -2496,8 +2549,8 @@ window.openModal = function (src, options = {}) {
     (e) => {
       e.preventDefault();
       scale += e.deltaY * -0.004;
-      scale = Math.min(Math.max(1, scale), 5);
-      updateTransform();
+      scale = Math.min(Math.max(1, scale), maxScale);
+      updateTransform(false);
     },
     { passive: false },
   );
@@ -2559,9 +2612,9 @@ window.openModal = function (src, options = {}) {
             posX = 0;
             posY = 0;
           } else {
-            scale = 2.4;
+            scale = Math.min(2, maxScale);
           }
-          updateTransform();
+          updateTransform(true);
           lastTapTime = 0;
         } else {
           lastTapTime = now;
@@ -2581,24 +2634,30 @@ window.openModal = function (src, options = {}) {
           e.touches[0].clientY - e.touches[1].clientY,
         );
         const diff = currentDistance / initialPinchDistance;
-        scale = Math.min(Math.max(1, initialScale * diff), 5);
-        updateTransform();
+        scale = Math.min(Math.max(1, initialScale * diff), maxScale);
+        hasDragged = true;
+        updateTransform(false);
       } else if (e.touches.length === 1 && scale > 1) {
         e.preventDefault();
         hasDragged = true;
         posX = e.touches[0].clientX - touchStartX;
         posY = e.touches[0].clientY - touchStartY;
-        updateTransform();
+        updateTransform(false);
       }
     },
     { passive: false },
   );
 
-  imgContainer.addEventListener('touchend', (e) => {
-    if (e.touches.length < 2) {
+  const resetTouchState = (e) => {
+    if (!e || !e.touches || e.touches.length < 2) {
       initialPinchDistance = null;
     }
-  });
+    if (!e || !e.touches || e.touches.length === 0) {
+      isDragging = false;
+    }
+  };
+  imgContainer.addEventListener('touchend', resetTouchState);
+  imgContainer.addEventListener('touchcancel', resetTouchState);
 
   modal.onclick = (e) => {
     if (
@@ -2612,12 +2671,14 @@ window.openModal = function (src, options = {}) {
       return;
     }
     if (e.target === img) {
+      // On touch devices, double-tap and pinch handle zoom so single-tap never collides with double-tap
+      if (isTouchScreen) return;
       if (scale === 1) {
-        scale = 2.2;
-        updateTransform();
+        scale = Math.min(2.2, maxScale);
+        updateTransform(true);
       } else {
         scale = 1;
-        updateTransform();
+        updateTransform(true);
       }
       return;
     }

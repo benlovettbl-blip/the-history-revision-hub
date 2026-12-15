@@ -213,7 +213,8 @@
         so Safari momentum scroll never hits layout-jump / compositor crashes. */
   *,
   *::before,
-  *::after {
+  *::after,
+  dialog::backdrop {
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
   }

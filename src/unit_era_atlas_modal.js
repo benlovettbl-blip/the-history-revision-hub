@@ -120,6 +120,13 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
       : resolveInitialEraIndex(unitId, eras, opts);
   let currentZoom = 1;
   let stageResizeObserver = null;
+  let recalcRafId = 0;
+  let lastCanvasW = 0;
+  let lastCanvasH = 0;
+  const isTouchViewport =
+    typeof window !== 'undefined' &&
+    ((window.matchMedia && window.matchMedia('(pointer: coarse)').matches) ||
+      window.innerWidth <= 768);
 
   const modal = document.createElement('dialog');
   modal.id = 'unit-era-atlas-modal';
@@ -217,13 +224,26 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
           stageEl.offsetHeight > canvasEl.clientHeight + 2),
     );
 
-  const recalcStageSize = () => {
-    if (!canvasEl || !stageEl || !imgEl) return;
+  const recalcStageSize = (force = false) => {
+    if (!canvasEl || !stageEl || !imgEl || !modal.isConnected) return;
+    const cw = canvasEl.clientWidth;
+    const ch = canvasEl.clientHeight;
+    if (
+      !force &&
+      isTouchViewport &&
+      lastCanvasW > 0 &&
+      Math.abs(cw - lastCanvasW) < 4 &&
+      Math.abs(ch - lastCanvasH) < 90
+    ) {
+      return;
+    }
+    lastCanvasW = cw;
+    lastCanvasH = ch;
     const cs = window.getComputedStyle(canvasEl);
     const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
     const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
-    const availW = Math.max(180, canvasEl.clientWidth - padX);
-    const availH = Math.max(140, canvasEl.clientHeight - padY);
+    const availW = Math.max(180, cw - padX);
+    const availH = Math.max(140, ch - padY);
     const natW = imgEl.naturalWidth || 1400;
     const natH = imgEl.naturalHeight || 840;
     const scale = Math.min(availW / natW, availH / natH);
@@ -231,7 +251,17 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
     const fitH = Math.max(120, Math.floor(natH * scale));
     stageEl.style.width = `${Math.round(fitW * currentZoom)}px`;
     stageEl.style.height = `${Math.round(fitH * currentZoom)}px`;
-    canvasEl.style.cursor = isStageOverflowing() ? 'grab' : 'default';
+    const overflowing = currentZoom > 1 || isStageOverflowing();
+    canvasEl.classList.toggle('is-zoomed', overflowing);
+    canvasEl.style.cursor = overflowing ? 'grab' : 'default';
+  };
+
+  const scheduleRecalcStageSize = (force = false) => {
+    if (recalcRafId) cancelAnimationFrame(recalcRafId);
+    recalcRafId = requestAnimationFrame(() => {
+      recalcRafId = 0;
+      recalcStageSize(force);
+    });
   };
 
   const applyZoom = (zoomVal) => {
@@ -239,9 +269,9 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
     zoomBtns.forEach((btn) => {
       btn.classList.toggle('is-active', Number(btn.dataset.zoom) === zoomVal);
     });
-    recalcStageSize();
+    recalcStageSize(true);
     if (zoomVal === 1 && canvasEl) {
-      canvasEl.scrollTo({ left: 0, top: 0, behavior: 'smooth' });
+      canvasEl.scrollTo({ left: 0, top: 0, behavior: isTouchViewport ? 'auto' : 'smooth' });
     }
   };
 
@@ -272,14 +302,14 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
     if (canvasEl) {
       canvasEl.scrollTo({ left: 0, top: 0 });
     }
-    requestAnimationFrame(recalcStageSize);
+    scheduleRecalcStageSize(true);
   };
 
   if (imgEl) {
-    imgEl.addEventListener('load', recalcStageSize);
+    imgEl.addEventListener('load', () => scheduleRecalcStageSize(true));
   }
   if (typeof ResizeObserver !== 'undefined' && canvasEl) {
-    stageResizeObserver = new ResizeObserver(recalcStageSize);
+    stageResizeObserver = new ResizeObserver(() => scheduleRecalcStageSize(false));
     stageResizeObserver.observe(canvasEl);
   }
 
@@ -325,6 +355,10 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
   }
 
   modal.addEventListener('close', () => {
+    if (recalcRafId) {
+      cancelAnimationFrame(recalcRafId);
+      recalcRafId = 0;
+    }
     if (window._activeUnitEraAtlasKeyHandler) {
       document.removeEventListener('keydown', window._activeUnitEraAtlasKeyHandler);
       window._activeUnitEraAtlasKeyHandler = null;
@@ -332,6 +366,9 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
     if (stageResizeObserver) {
       stageResizeObserver.disconnect();
       stageResizeObserver = null;
+    }
+    if (imgEl) {
+      imgEl.removeAttribute('src');
     }
     modal.remove();
   });
@@ -378,7 +415,7 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
   } else {
     modal.setAttribute('open', 'open');
   }
-  requestAnimationFrame(recalcStageSize);
+  scheduleRecalcStageSize(true);
 }
 
 export function initUnitEraAtlasHotkeys() {

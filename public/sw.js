@@ -1,5 +1,5 @@
-const CACHE_NAME = 'history-hub-cache-v25-mobile-stability';
-const DYNAMIC_CACHE = 'history-hub-dynamic-v25-mobile-stability';
+const CACHE_NAME = 'history-hub-cache-v26-mobile-svg-maps';
+const DYNAMIC_CACHE = 'history-hub-dynamic-v26-mobile-svg-maps';
 
 const CORE_ASSETS = [
   '/',
