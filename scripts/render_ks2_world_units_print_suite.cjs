@@ -26,9 +26,11 @@ const {
   getKs2WorksheetCss,
   renderKs2TwoPageMissionHtml,
   buildKs2SingleWorksheetDocument,
+  buildKs2MasterWorkbookDocument,
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,
 } = require('./components/ks2_worksheet_engine.cjs');
+const { exportUnitTask3Svgs } = require('./components/ks2_task3_svgs.cjs');
 const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -1724,6 +1726,7 @@ function renderTwoPageMissionHtml(spec, lesson, idx, pageNumStart, totalPages, p
   const srcA = (lesson.sources && lesson.sources[0]) || {};
   const srcImg = getBase64Asset(srcA.image || srcA.src || lesson.narrative_blocks?.[0]?.image);
   return renderKs2TwoPageMissionHtml({
+    unitId: spec.unitId,
     unitKickerPrefix: `KS2 ${spec.shortUpper}`,
     lesson,
     idx,
@@ -1760,149 +1763,26 @@ function buildMasterWorkbookHtml(spec, unitData) {
     .map((l, idx) => renderTwoPageMissionHtml(spec, l, idx, 3 + idx * 2, 16, 'wb-page'))
     .join('\n');
 
-  const answerBankShuffled = [spec.finalePairs[2].right, spec.finalePairs[0].right, spec.finalePairs[3].right, spec.finalePairs[1].right].join(' • ');
-
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 ${escapeHtml(spec.shortTitle)} • 16-Page Master Pupil Workbook</title>
-  ${KS2_WORKSHEET_FONT_LINK}
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>${makeWorksheetCss(spec)}</style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 ${escapeHtml(spec.shortTitle)} • 16-Page Master Pupil Workbook</div>
-    <div>
-      <a href="/?view=lessons&unit=${spec.unitId}">← Back to Unit Hub</a>
-      <a href="/pdfs/${spec.unitId}_pupil_workbook.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()" style="background:#f59e0b;color:#0f172a;border-color:#f59e0b;">🖨 Print Workbook</button>
-    </div>
-  </div>
-
-  <!-- PAGE 1: WORKBOOK FRONT COVER -->
-  <div class="wb-page">
-    <div style="background:linear-gradient(135deg,${spec.themeDark} 0%,${spec.themePrimary} 100%); color:#fff; padding:4.5mm 6mm; border-radius:8px; text-align:center; border:2px solid ${spec.themeAccent};">
-      <div style="font-size:7.3pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:18pt; font-weight:900; margin:1.8mm 0;">${escapeHtml(spec.shortUpper)}</h1>
-      <div style="font-family:'Lora',serif; font-style:italic; font-size:9.2pt; color:#fef3c7;">“${escapeHtml(unitData.enquiry)}”</div>
-    </div>
-    <img src="${heroImg}" alt="${escapeHtml(spec.shortTitle)} Cover" style="width:100%; height:54mm; object-fit:cover; object-position:${spec.heroPos}; border-radius:7px; border:1.5px solid #cbd5e1;" />
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4mm; background:#fffbeb; border:1.5px solid #fcd34d; border-radius:6px; padding:3.2mm 4.2mm; font-size:8.8pt; font-weight:700;">
-      <div>Historian's Name: ___________________________</div>
-      <div>Class: _____________________________________</div>
-    </div>
-    <div style="border:1.2px solid #cbd5e1; border-radius:6px; overflow:hidden;">
-      <div style="background:#0f172a; color:#fff; font-size:7.8pt; font-weight:800; padding:2mm 3.5mm; text-transform:uppercase;">Your 6 Detective Missions • ${escapeHtml(spec.coverSubtitle)}</div>
-      ${unitData.lessons
-        .map(
-          (l, i) => `
-        <div style="display:flex; justify-content:space-between; align-items:center; padding:1.9mm 3.2mm; font-size:7.8pt; border-top:1px solid #e2e8f0; gap:8px;">
-          <span><strong>Mission 0${i + 1}:</strong> ${escapeHtml(shortLessonTitle(l.title))}</span>
-          <span style="font-weight:700; color:${spec.themePrimary}; white-space:nowrap;">pp. ${3 + i * 2}–${4 + i * 2}  ☐</span>
-        </div>`
-        )
-        .join('')}
-    </div>
-    <div class="ws-foot">
-      <span>Print Spec: A3 Saddle-Stitch Booklet (4 Sheets) or A4 Stapled</span>
-      <span class="ws-pg">Page 1 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 2: HISTORIAN GUIDE & REFERENCE MAP -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>HOW TO WORK LIKE A HISTORIAN &amp; UNIT REFERENCE MAP</span>
-      <span>KEY STAGE 2</span>
-    </div>
-    <div style="background:#f8fafc; border:1.2px solid #cbd5e1; border-left:4px solid ${spec.themePrimary}; border-radius:6px; padding:2.6mm 3.4mm; margin:1.6mm 0;">
-      <div style="font-size:8.1pt; font-weight:800; color:#0f172a; margin-bottom:0.8mm;">How to Work Like a Key Stage 2 Historian</div>
-      <p style="font-size:7.5pt; line-height:1.34; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the phonetic syllable guide at the top of each mission. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clue:</strong> Look closely at every primary source detail before writing. &nbsp;&bull;&nbsp; <strong>3. Build Strong Sentences:</strong> Use the <em>Sentence Starter</em> and tick off words from the <strong>Historian Word Bank</strong>!</p>
-    </div>
-    <div style="flex:1; display:flex; align-items:center; justify-content:center; border:1.2px solid #cbd5e1; border-radius:6px; padding:2mm; background:#f8fafc;">
-      <img src="${mapImg}" alt="${escapeHtml(spec.mapTitle)}" style="max-height:190mm; max-width:100%; object-fit:contain;" />
-    </div>
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 2 of 16</span>
-    </div>
-  </div>
-
-  ${missionsHtml}
-
-  <!-- PAGE 15: GRAND FINALE SYNOPTIC REVIEW -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>GRAND FINALE • WHOLE-UNIT HISTORICAL DETECTIVE</span>
-      <span>SYNOPTIC REVIEW</span>
-    </div>
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge amber">FINALE A</span> Evidence Decoder • Match Each Clue Pair to Its Theme!</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.4mm; font-size:8pt;">
-        ${spec.finalePairs
-          .map(
-            (fp, idx) =>
-              `<div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">${idx + 1}. <strong>${escapeHtml(fp.left)}</strong> &rarr; _______________</div>`
-          )
-          .join('\n        ')}
-      </div>
-      <div style="font-size:7.4pt; color:#475569; margin-top:1.8mm;"><em>Answer Bank: ${escapeHtml(answerBankShuffled)}</em></div>
-    </div>
-
-    <div class="task-box challenge" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:2.5mm 0;">
-      <div>
-        <div class="task-title"><span class="t-badge purple">FINALE B</span> Your Final Verdict • Answering the Whole-Unit Big Question</div>
-        <p class="q-item"><strong>“${escapeHtml(unitData.enquiry)}”</strong></p>
-        <div class="scaffold-bar">Write your best paragraph bringing together clues from <strong>${escapeHtml(spec.finalePromptClues)}</strong>!</div>
-      </div>
-      <div>
-        ${renderLines(8)}
-      </div>
-    </div>
-
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 15 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 16: BACK COVER CERTIFICATE -->
-  <div class="wb-page">
-    <div style="flex:1; border:4px double ${spec.themePrimary}; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
-      <div>
-        <div style="font-size:8.5pt; font-weight:800; color:${spec.themePrimary}; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
-        <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:${spec.themeDark}; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
-        <div style="font-family:'Lora',serif; font-style:italic; font-size:10.8pt; color:${spec.themePrimary};">${escapeHtml(spec.shortTitle)} — ${escapeHtml(spec.coverSubtitle)}</div>
-      </div>
-
-      <div>
-        <p style="font-size:10pt; color:#334155; margin-bottom:5mm;">This certificate proudly recognises that</p>
-        <div style="border-bottom:2px solid #0f172a; width:80%; margin:0 auto 5mm; height:10mm;"></div>
-        <p style="font-family:'Lora',serif; font-size:9.6pt; line-height:1.58; color:#1e293b; max-width:142mm; margin:0 auto;">
-          has completed all <strong>Six Historical Enquiries</strong> on <strong>${escapeHtml(spec.shortTitle)}</strong>—inspecting primary artefacts, maps, chronology, and historical viewpoints across ${escapeHtml(spec.finalePromptClues)}.
-        </p>
-      </div>
-
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:6mm; font-size:9pt; font-weight:700; color:#334155;">
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Class Teacher Signature</div>
-        </div>
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Date Awarded</div>
-        </div>
-      </div>
-    </div>
-    <div class="ws-foot" style="margin-top:3mm;">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 16 of 16</span>
-    </div>
-  </div>
-</body>
-</html>`;
+  return buildKs2MasterWorkbookDocument({
+    unitId: spec.unitId,
+    shortTitle: spec.shortTitle,
+    subtitle: spec.coverSubtitle,
+    enquiry: unitData.enquiry,
+    heroImg,
+    heroAlt: `${spec.shortTitle} Cover`,
+    heroPos: spec.heroPos,
+    mapImg,
+    mapTitle: spec.mapTitle,
+    accent: spec.themePrimary,
+    accentDark: spec.themeDark,
+    lessons: unitData.lessons,
+    missionsHtml,
+    finaleTitle: 'GRAND FINALE • WHOLE-UNIT HISTORICAL DETECTIVE',
+    finalePairs: spec.finalePairs,
+    finalePromptClues: spec.finalePromptClues,
+    certDesc: `has completed all <strong>Six Historical Enquiries</strong> on <strong>${escapeHtml(spec.shortTitle)}</strong>—inspecting primary artefacts, maps, chronology, and historical viewpoints across ${escapeHtml(spec.finalePromptClues)}.`,
+    css: makeWorksheetCss(spec),
+  });
 }
 
 function buildRetrievalCompanionHtml(spec, unitData) {
@@ -2393,14 +2273,14 @@ async function auditAndPrintPdf(browser, htmlContent, htmlPaths, pdfPaths, pageS
 }
 
 async function main() {
-  const targetFilter = process.argv.slice(2).find((a) => !a.startsWith('--')) || null;
+  const targetFilters = new Set(process.argv.slice(2).filter((a) => !a.startsWith('--')));
   const rightsDb = JSON.parse(fs.readFileSync(RIGHTS_DB_PATH, 'utf8'));
   const CHROME_EXEC_PATH = resolveChromeExecutablePath();
   const browser = await puppeteer.launch({ headless: 'new', ...(CHROME_EXEC_PATH ? { executablePath: CHROME_EXEC_PATH } : {}), args: ['--no-sandbox'] });
 
   try {
     for (const spec of WORLD_PRINT_SPECS) {
-      if (targetFilter && spec.unitId !== targetFilter) continue;
+      if (targetFilters.size > 0 && !targetFilters.has(spec.unitId)) continue;
 
       console.log(`\n======================================================================`);
       console.log(`📚 COMPILING PRINT SUITE FOR: ${spec.unitId}`);
@@ -2418,11 +2298,14 @@ async function main() {
       const textbookOnly = process.argv.includes('--textbook-only');
       const worksheetsOnly = process.argv.includes('--worksheets-only');
       const sowOnly = process.argv.includes('--sow-only');
+      const streamA = process.argv.includes('--stream-a');
       [pubUnitDir, srcUnitDir, pubWsDir, srcWsDir, PUB_PDF_DIR, pubUnitPdfDir].forEach((d) =>
         fs.mkdirSync(d, { recursive: true })
       );
 
-      if (sowOnly) {
+      exportUnitTask3Svgs(spec.unitId);
+
+      if (sowOnly && !streamA) {
         console.log(`🖨️  6-Page Walk-In Primary Teacher Guide & SOW (${spec.unitId})...`);
         await auditAndPrintPdf(
           browser,
@@ -2437,7 +2320,7 @@ async function main() {
         continue;
       }
 
-      if (buildAll || textbookOnly) {
+      if ((buildAll || textbookOnly) && !streamA) {
         if (WORLD_ILLUSTRATED_V4_UNITS.has(spec.unitId)) {
           console.log(`🖨️  [1/6] 16-Page Illustrated Classroom Textbook (${spec.unitId}, v4)...`);
           await compileKs2IllustratedTextbook(spec.unitId);
@@ -2469,13 +2352,15 @@ async function main() {
       if (worksheetsOnly) continue;
 
       console.log(`🖨️  16-Page Master Pupil Workbook (${spec.unitId})...`);
-      await auditAndPrintPdf(
+      await auditAndPrintKs2Pdf(
         browser,
         buildMasterWorkbookHtml(spec, unitData),
-        [path.join(pubUnitDir, 'pupil_workbook.html')],
+        [path.join(pubUnitDir, 'pupil_workbook.html'), path.join(srcUnitDir, 'pupil_workbook.html')],
         [path.join(PUB_PDF_DIR, `${spec.unitId}_pupil_workbook.pdf`), path.join(pubUnitPdfDir, `${spec.unitId}_pupil_workbook.pdf`)],
-        '.wb-page'
+        '.wb-page',
+        16
       );
+      if (streamA) continue;
 
       // Retrieval Companions are owned by the unified Gen-2 engine: node scripts/generate_retrieval_companion.cjs <unit>
     if (buildAll && process.env.ALLOW_LEGACY_COMPANION) {

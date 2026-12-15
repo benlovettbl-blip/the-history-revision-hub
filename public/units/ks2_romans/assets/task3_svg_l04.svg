@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#7c2d12" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c2d12">HADRIAN'S WALL SYSTEM (73 MILES, AD 122)</text>
+  <!-- Cross Section -->
+  <rect x="10" y="27" width="200" height="86" rx="5" fill="#eff6ff" stroke="#1e3a8a"/>
+  <text x="32" y="42" font-size="6.6" font-weight="800" fill="#1e3a8a">NORTH (Caledonia)</text>
+  <!-- Ditch -->
+  <polygon points="22,88 38,104 64,104 80,88" fill="#cbd5e1" stroke="#334155"/>
+  <text x="51" y="83" text-anchor="middle" font-size="6" font-weight="700" fill="#334155">Deep Ditch</text>
+  <!-- Wall & Gate -->
+  <rect x="86" y="46" width="44" height="58" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="101" y="72" width="14" height="32" rx="6" fill="#78350f"/>
+  <text x="108" y="61" text-anchor="middle" font-size="6.5" font-weight="800" fill="#0f172a">15ft WALL</text>
+  <!-- Fort behind -->
+  <rect x="142" y="62" width="58" height="42" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="171" y="79" text-anchor="middle" font-size="6.6" font-weight="800" fill="#991b1b">FORT (1 of 16)</text>
+  <text x="171" y="92" text-anchor="middle" font-size="5.9" fill="#0f172a">Vindolanda, Baths</text>
+  <!-- Three Jobs -->
+  <rect x="10" y="120" width="200" height="115" rx="5" fill="#fff" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="110" y="134" text-anchor="middle" font-size="7.3" font-weight="800" fill="#0f172a">3 REASONS HADRIAN BUILT THIS SYSTEM</text>
+  <text x="18" y="150" font-size="6.6" font-weight="700" fill="#7c2d12">1. Gate Check &amp; Customs Taxes:</text>
+  <text x="18" y="160" font-size="6.3" fill="#334155">Every Milecastle checked traders moving north-south</text>
+  <text x="18" y="176" font-size="6.6" font-weight="700" fill="#1e3a8a">2. Mark Clear Frontier Edge:</text>
+  <text x="18" y="186" font-size="6.3" fill="#334155">Separated peaceful Roman Britain from northern tribes</text>
+  <text x="18" y="202" font-size="6.6" font-weight="700" fill="#065f46">3. Diverse Global Garrison:</text>
+  <text x="18" y="212" font-size="6.3" fill="#334155">Auxiliary soldiers came from North Africa, Syria &amp; Gaul</text>
+  <text x="110" y="228" text-anchor="middle" font-size="6.2" font-weight="700" fill="#475569">(Notice: Wooden letters from Vindolanda show daily life!)</text>
+</svg>

@@ -485,8 +485,11 @@ function buildIllustratedHtml(unitMeta, unitData, tasksData, stageAnswers) {
       (lesson.teacher_notes && lesson.teacher_notes.objectives && lesson.teacher_notes.objectives[0]?.question) ||
       `What is the single most important clue from ${subTitle} to remember for our Page 15 Final Verdict?`;
 
-    // Task 2 Chronology table (printed 4 cards + exact 1->4 rank)
-    const ranks = getChronologyRanks(unitMeta.id, lesson.id, t2.events || []);
+    // Task 2 Chronology table (prefer pre-verified t2.eventOrder so Teacher Copy === Live App 100%)
+    const ranks =
+      Array.isArray(t2.eventOrder) && t2.eventOrder.length === (t2.events || []).length
+        ? t2.eventOrder
+        : getChronologyRanks(unitMeta.id, lesson.id, t2.events || []);
     const chronoRows = (t2.events || [])
       .map((ev, eIdx) => {
         const rank = ranks[eIdx];
@@ -902,23 +905,15 @@ async function run() {
       fs.mkdirSync(unitDir, { recursive: true });
 
       const illHtml = buildIllustratedHtml(unitMeta, unitData, tasksData, stageAnswers);
-      const spHtml = buildSpineHtml(unitMeta, unitData, tasksData, stageAnswers);
 
       const pubIllHtml = path.join(pubDir, 'workbook_markscheme_illustrated.html');
       const unitIllHtml = path.join(unitDir, 'workbook_markscheme_illustrated.html');
       const illPdf = path.join(PDFS_DIR, `${unitMeta.id}_pupil_workbook_markscheme.pdf`);
 
-      const pubSpHtml = path.join(pubDir, 'workbook_markscheme_spine.html');
-      const unitSpHtml = path.join(unitDir, 'workbook_markscheme_spine.html');
-      const spPdf = path.join(PDFS_DIR, `${unitMeta.id}_pupil_workbook_spine_markscheme.pdf`);
-
       fs.writeFileSync(pubIllHtml, illHtml, 'utf8');
       fs.writeFileSync(unitIllHtml, illHtml, 'utf8');
-      fs.writeFileSync(pubSpHtml, spHtml, 'utf8');
-      fs.writeFileSync(unitSpHtml, spHtml, 'utf8');
 
       await compilePdf(browser, pubIllHtml, illPdf, `${unitMeta.id} Illustrated Teacher Copy`);
-      await compilePdf(browser, pubSpHtml, spPdf, `${unitMeta.id} Spine Teacher Copy`);
     }
   } finally {
     await browser.close();

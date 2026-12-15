@@ -513,11 +513,11 @@ function buildStepModelButtonHtml(modelText) {
 }
 
 function buildTaskVisualInlineHtml(task) {
-  if (task.type === 'visual_investigation' && task.visualSvgUrl) {
+  if ((task.type === 'visual_investigation' || task.type === 'investigation') && task.visualSvgUrl) {
     return `
       <div class="ks2-visual-row">
         <div class="ks2-visual-frame ks2-visual-svg">
-          <img src="${escHtml(task.visualSvgUrl)}" alt="${escHtml(task.visualCaption || task.title)}" loading="lazy" data-action="open-modal" data-src="${escHtml(task.visualSvgUrl)}" title="Click to enlarge diagram" />
+          <img src="${escHtml(task.visualSvgUrl)}" alt="${escHtml(task.visualCaption || task.title)}" data-action="open-modal" data-src="${escHtml(task.visualSvgUrl)}" title="Click to enlarge diagram" />
           ${task.visualCaption ? `<div class="ks2-visual-cap"><strong>Diagram Clue:</strong> ${escHtml(task.visualCaption)} <span style="color:#0284c7;font-weight:700;">(Click image to zoom)</span></div>` : ''}
         </div>
       </div>
@@ -530,7 +530,7 @@ function buildTaskVisualInlineHtml(task) {
   if (hasSecondary) {
     cards.push(`
       <div class="ks2-visual-frame">
-        <img src="${escHtml(task.sourceImage2)}" alt="${escHtml(task.sourceAlt2 || task.sourceCaption2 || 'Primary Source A')}" loading="lazy" data-action="open-modal" data-src="${escHtml(task.sourceImage2)}" title="Click to enlarge source" />
+        <img src="${escHtml(task.sourceImage2)}" alt="${escHtml(task.sourceAlt2 || task.sourceCaption2 || 'Primary Source A')}" data-action="open-modal" data-src="${escHtml(task.sourceImage2)}" title="Click to enlarge source" />
         ${task.sourceCaption2 ? `<div class="ks2-visual-cap">${escHtml(task.sourceCaption2)}</div>` : ''}
       </div>
     `);
@@ -538,7 +538,7 @@ function buildTaskVisualInlineHtml(task) {
   if (hasPrimary) {
     cards.push(`
       <div class="ks2-visual-frame">
-        <img src="${escHtml(task.sourceImage)}" alt="${escHtml(task.sourceAlt || task.sourceCaption || task.title)}" loading="lazy" data-action="open-modal" data-src="${escHtml(task.sourceImage)}" title="Click to enlarge source" />
+        <img src="${escHtml(task.sourceImage)}" alt="${escHtml(task.sourceAlt || task.sourceCaption || task.title)}" data-action="open-modal" data-src="${escHtml(task.sourceImage)}" title="Click to enlarge source" />
         ${task.sourceCaption ? `<div class="ks2-visual-cap">${escHtml(task.sourceCaption)}${task.sourceClue ? `<br><span style="color:#78350f;">${escHtml(task.sourceClue)}</span>` : ''}</div>` : ''}
       </div>
     `);
@@ -547,7 +547,7 @@ function buildTaskVisualInlineHtml(task) {
 }
 
 function buildProjectorVisualExtractHtml(task) {
-  if (task.type === 'visual_investigation' && task.visualSvgUrl) {
+  if ((task.type === 'visual_investigation' || task.type === 'investigation') && task.visualSvgUrl) {
     return `
       <div class="proj-ks2-visual" style="display:flex;flex-direction:column;align-items:center;gap:10px;background:#ffffff;border:2px solid #cbd5e1;border-radius:12px;padding:14px;color:#0f172a;">
         <img src="${escHtml(task.visualSvgUrl)}" alt="${escHtml(task.visualCaption || task.title)}" style="max-height:360px;max-width:100%;object-fit:contain;background:#ffffff;" />

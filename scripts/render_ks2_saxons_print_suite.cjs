@@ -21,9 +21,11 @@ const {
   getKs2WorksheetCss,
   renderKs2TwoPageMissionHtml,
   buildKs2SingleWorksheetDocument,
+  buildKs2MasterWorkbookDocument,
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,
 } = require('./components/ks2_worksheet_engine.cjs');
+const { exportUnitTask3Svgs } = require('./components/ks2_task3_svgs.cjs');
 const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -537,6 +539,7 @@ function renderTwoPageMissionHtml(lesson, idx, pageNumStart, totalPages, pageCla
   const srcA = (lesson.sources && lesson.sources[0]) || {};
   const srcImg = getBase64Asset(srcA.image || srcA.src || lesson.narrative_blocks?.[0]?.image);
   return renderKs2TwoPageMissionHtml({
+    unitId: 'ks2_anglo_saxons_vikings',
     unitKickerPrefix: 'KS2 ANGLO-SAXONS & VIKINGS',
     lesson,
     idx,
@@ -577,145 +580,32 @@ function buildMasterWorkbookHtml(unitData) {
     .map((l, idx) => renderTwoPageMissionHtml(l, idx, 3 + idx * 2, 16, 'wb-page'))
     .join('\n');
 
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 Anglo-Saxons &amp; Vikings • 16-Page Master Pupil Workbook (AD 410–1066)</title>
-  ${KS2_WORKSHEET_FONT_LINK}
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>${SHARED_WORKSHEET_CSS}</style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 Anglo-Saxons &amp; Vikings • 16-Page Master Pupil Workbook</div>
-    <div>
-      <a href="/?view=lessons&unit=ks2_anglo_saxons_vikings">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_anglo_saxons_vikings_pupil_workbook.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()" style="background:#f59e0b;color:#0f172a;border-color:#f59e0b;">🖨 Print Workbook</button>
-    </div>
-  </div>
-
-  <!-- PAGE 1: WORKBOOK FRONT COVER -->
-  <div class="wb-page">
-    <div style="background:linear-gradient(135deg,#022c22 0%,#065f46 100%); color:#fff; padding:5mm 6mm; border-radius:8px; text-align:center; border:2px solid #f59e0b;">
-      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:18.5pt; font-weight:900; margin:2mm 0;">ANGLO-SAXONS &amp; VIKINGS</h1>
-      <div style="font-family:'Lora',serif; font-style:italic; font-size:9.8pt; color:#d1fae5;">“How did Anglo-Saxon kingdoms and Viking invaders struggle and unite to create England?”</div>
-    </div>
-    <img src="${heroImg}" alt="Viking longship Draken Harald Hårfagre" style="width:100%; height:56mm; object-fit:cover; object-position:center 42%; border-radius:7px; border:1.5px solid #cbd5e1;" />
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4mm; background:#ecfdf5; border:1.5px solid #6ee7b7; border-radius:6px; padding:3.5mm 4.5mm; font-size:9pt; font-weight:700;">
-      <div>Historian's Name: ___________________________</div>
-      <div>Class: _____________________________________</div>
-    </div>
-    <div style="border:1.2px solid #cbd5e1; border-radius:6px; overflow:hidden;">
-      <div style="background:#0f172a; color:#fff; font-size:8pt; font-weight:800; padding:2mm 3.5mm; text-transform:uppercase;">Your 6 Historical Detective Missions (AD 410–1066)</div>
-      ${unitData.lessons
-        .map(
-          (l, i) => `
-        <div style="display:flex; justify-content:space-between; align-items:center; padding:2.1mm 3.5mm; font-size:8.1pt; border-top:1px solid #e2e8f0;">
-          <span><strong>Mission 0${i + 1}:</strong> ${escapeHtml(l.title.replace(/^Enquiry\s*\d+:\s*/i, ''))}</span>
-          <span style="font-weight:700; color:#065f46;">pp. ${3 + i * 2}–${4 + i * 2}  ☐</span>
-        </div>`
-        )
-        .join('')}
-    </div>
-    <div class="ws-foot">
-      <span>Print Spec: A3 Saddle-Stitch Booklet (4 Sheets) or A4 Stapled</span>
-      <span class="ws-pg">Page 1 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 2: HISTORIAN GUIDE & REFERENCE MAP -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>HOW TO WORK LIKE A HISTORIAN &amp; UNIT REFERENCE MAP</span>
-      <span>KEY STAGE 2</span>
-    </div>
-    <div style="background:#f8fafc; border:1.2px solid #cbd5e1; border-left:4px solid #1e3a8a; border-radius:6px; padding:2.8mm 3.5mm; margin:2mm 0;">
-      <div style="font-size:8.2pt; font-weight:800; color:#0f172a; margin-bottom:1mm;">How to Work Like a Key Stage 2 Historian</div>
-      <p style="font-size:7.6pt; line-height:1.36; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the phonetic syllable guide at the top of each mission. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clue:</strong> Look closely at every primary source detail before writing. &nbsp;&bull;&nbsp; <strong>3. Build Strong Sentences:</strong> Use the <em>Sentence Starter</em> and tick off words from the <strong>Historian Word Bank</strong>!</p>
-    </div>
-    <div style="flex:1; display:flex; align-items:center; justify-content:center; border:1.2px solid #cbd5e1; border-radius:6px; padding:2mm; background:#f8fafc;">
-      <img src="${mapImg}" alt="Map of Anglo-Saxon Kingdoms and the Danelaw" style="max-height:192mm; max-width:100%; object-fit:contain;" />
-    </div>
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 2 of 16</span>
-    </div>
-  </div>
-
-  ${missionsHtml}
-
-  <!-- PAGE 15: GRAND FINALE SYNOPTIC REVIEW -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>GRAND FINALE • SAXON &amp; VIKING PLACE-NAME &amp; WORD DETECTIVE</span>
-      <span>WHOLE-UNIT REVIEW</span>
-    </div>
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge amber">FINALE A</span> Place-Name &amp; Language Decoder • Match Each Clue to Its Historical Meaning!</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.5mm; font-size:8.2pt;">
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">1. <strong>-ham &amp; -ton</strong> (Birmingham) &rarr; _______________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">2. <strong>-by &amp; -thorpe</strong> (Whitby) &rarr; _________________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">3. <strong>Coppergate</strong> (in Jorvik) &rarr; _________________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">4. <strong>Wednesday &amp; Thursday</strong> &rarr; ______________</div>
-      </div>
-      <div style="font-size:7.5pt; color:#475569; margin-top:2mm;"><em>Answer Bank: Viking Danelaw Village • Anglo-Saxon Village • Woden's &amp; Thunor's Days • Street of the Cup-Makers</em></div>
-    </div>
-
-    <div class="task-box challenge" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:3mm 0;">
-      <div>
-        <div class="task-title"><span class="t-badge purple">FINALE B</span> Your Final Verdict • Answering the Whole-Unit Big Question</div>
-        <p class="q-item"><strong>“How did Anglo-Saxon kingdoms and Viking invaders struggle and unite to create the Kingdom of England between AD 410 and 1066?”</strong></p>
-        <div class="scaffold-bar">Write your best paragraph bringing together clues from <strong>Sutton Hoo</strong>, <strong>Lindisfarne (AD 793)</strong>, <strong>King Alfred &amp; the Danelaw</strong>, <strong>Jorvik traders</strong>, <strong>Aethelflaed &amp; Athelstan</strong>, and <strong>1066</strong>!</div>
-      </div>
-      <div>
-        ${Array.from({ length: 8 }, () => '<div class="ruled-line"></div>').join('\n        ')}
-      </div>
-    </div>
-
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 15 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 16: BACK COVER CERTIFICATE -->
-  <div class="wb-page">
-    <div style="flex:1; border:4px double #065f46; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
-      <div>
-        <div style="font-size:8.5pt; font-weight:800; color:#065f46; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
-        <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:#022c22; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
-        <div style="font-family:'Lora',serif; font-style:italic; font-size:11pt; color:#047857;">Anglo-Saxons &amp; Vikings — Struggle for the Kingdom of England (AD 410–1066)</div>
-      </div>
-
-      <div>
-        <p style="font-size:10pt; color:#334155; margin-bottom:5mm;">This certificate proudly recognises that</p>
-        <div style="border-bottom:2px solid #0f172a; width:80%; margin:0 auto 5mm; height:10mm;"></div>
-        <p style="font-family:'Lora',serif; font-size:9.8pt; line-height:1.6; color:#1e293b; max-width:140mm; margin:0 auto;">
-          has completed all <strong>Six Historical Enquiries</strong>—investigating Anglo-Saxon timber halls at West Stow, the Sutton Hoo ship burial and Bede's monastery, Viking longships at Lindisfarne, King Alfred's burhs and the Danelaw, global trade in Jorvik, and Athelstan, Cnut, and the dramatic battles of 1066.
-        </p>
-      </div>
-
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:6mm; font-size:9pt; font-weight:700; color:#334155;">
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Class Teacher Signature</div>
-        </div>
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Date Awarded</div>
-        </div>
-      </div>
-    </div>
-    <div class="ws-foot" style="margin-top:3mm;">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 16 of 16</span>
-    </div>
-  </div>
-</body>
-</html>`;
+  return buildKs2MasterWorkbookDocument({
+    unitId: 'ks2_anglo_saxons_vikings',
+    shortTitle: 'Anglo-Saxons & Vikings',
+    subtitle: 'Struggle for England',
+    dateBadge: 'AD 410–1066',
+    enquiry: 'How did Anglo-Saxon kingdoms and Viking invaders struggle and unite to create England?',
+    heroImg,
+    heroAlt: 'Viking longship Draken Harald Hårfagre',
+    heroPos: 'center 42%',
+    mapImg,
+    mapTitle: 'Map of Anglo-Saxon Kingdoms and the Danelaw',
+    accent: '#065f46',
+    accentDark: '#022c22',
+    lessons: unitData.lessons,
+    missionsHtml,
+    finaleTitle: 'GRAND FINALE • SAXON & VIKING PLACE-NAME & WORD DETECTIVE',
+    finalePairs: [
+      { left: '-ham & -ton (Birmingham)', right: 'Anglo-Saxon Village' },
+      { left: '-by & -thorpe (Whitby)', right: 'Viking Danelaw Village' },
+      { left: 'Coppergate (in Jorvik)', right: 'Street of the Cup-Makers' },
+      { left: 'Wednesday & Thursday', right: "Woden's & Thunor's Days" },
+    ],
+    finalePromptClues: 'Sutton Hoo, Lindisfarne (AD 793), King Alfred & the Danelaw, Jorvik traders, Aethelflaed & Athelstan, and 1066',
+    certDesc: "has completed all <strong>Six Historical Enquiries</strong>—investigating Anglo-Saxon timber halls at West Stow, the Sutton Hoo ship burial and Bede's monastery, Viking longships at Lindisfarne, King Alfred's burhs and the Danelaw, global trade in Jorvik, and Athelstan, Cnut, and the dramatic battles of 1066.",
+    css: SHARED_WORKSHEET_CSS,
+  });
 }
 
 // ============================================================================
@@ -1214,8 +1104,10 @@ async function main() {
   const buildAll = process.argv.includes('--all');
   const textbookOnly = process.argv.includes('--textbook-only');
   const worksheetsOnly = process.argv.includes('--worksheets-only');
+  const streamA = process.argv.includes('--stream-a');
   try {
-    if (buildAll || textbookOnly) {
+    exportUnitTask3Svgs('ks2_anglo_saxons_vikings');
+    if ((buildAll || textbookOnly) && !streamA) {
       console.log('🖨️  1/6 Compiling 16-Page Illustrated Classroom Textbook (v4)...');
       await compileKs2IllustratedTextbook('ks2_anglo_saxons_vikings');
       if (textbookOnly) return;
@@ -1236,13 +1128,15 @@ async function main() {
     if (worksheetsOnly) return;
 
     console.log('🖨️  Compiling 16-Page Master Pupil Workbook (ks2_anglo_saxons_vikings)...');
-    await auditAndPrintPdf(
+    await auditAndPrintKs2Pdf(
       browser,
       buildMasterWorkbookHtml(unitData),
-      [path.join(PUB_UNIT_DIR, 'pupil_workbook.html')],
+      [path.join(PUB_UNIT_DIR, 'pupil_workbook.html'), path.join(SRC_UNIT_DIR, 'pupil_workbook.html')],
       [path.join(PUB_PDF_DIR, 'ks2_anglo_saxons_vikings_pupil_workbook.pdf'), path.join(PUB_SAXONS_PDF_DIR, 'ks2_anglo_saxons_vikings_pupil_workbook.pdf')],
-      '.wb-page'
+      '.wb-page',
+      16
     );
+    if (streamA) return;
 
     // Retrieval Companions are owned by the unified Gen-2 engine: node scripts/generate_retrieval_companion.cjs <unit>
     if (buildAll && process.env.ALLOW_LEGACY_COMPANION) {

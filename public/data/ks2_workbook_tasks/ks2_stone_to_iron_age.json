@@ -15,19 +15,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/palaeolithic_flint_handaxe.jpg",
             "sourceAlt": "Source A: Tear-Drop Chipped Flint Handaxe (c. 400,000 BC)",
             "sourceCaption": "Source A: Tear-Drop Chipped Flint Handaxe (c. 400,000 BC)",
             "sourceClue": "Archaeology Clue: With zero written books in prehistory, flaked flint handaxes prove early humans shaped sharp multi-purpose tools hundreds of thousands of years ago!",
             "prompt": "Look closely at the chipped edges on Source A. How was it made, and what jobs did it do?",
             "starter": "Looking closely at Source A, Palaeolithic hunters chipped sharp teardrop flint handaxes like this so they could...",
-            "wordBank": [
-              "flint knapping",
-              "tear-drop blade",
-              "butcher meat",
-              "scrape hides"
-            ],
+            "wordBank": [],
             "modelAnswer": "The Palaeolithic flint handaxe has sharp, flaked edges all around a teardrop grip that fits neatly in a human palm—knapped by striking flint with a hammerstone to butcher meat, scrape animal hides for warm clothes, and chop wood."
           },
           {
@@ -35,7 +30,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Mesolithic families build wooden huts and carve deer-antler masks at Star Carr (c. 9000 BC)",
@@ -49,7 +44,7 @@
               4,
               2
             ],
-            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
+            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -75,16 +70,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Change, Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_stone_to_iron_age/assets/task3_svg_l01.svg",
+            "visualCaption": "Diagram Clue: Rising sea waters drowned Doggerland (c. 6500 BC)",
             "prompt": "Explain what Doggerland was and why Britain became an island around 6500 BC.",
             "starter": "During the Ice Age and early Mesolithic, Britain was not an island yet because...",
-            "wordBank": [
-              "Doggerland",
-              "land bridge",
-              "6500 BC",
-              "North Sea"
-            ],
+            "wordBank": [],
             "modelAnswer": "When the last Ice Age warmed up, thick ice sheets melted into the sea: forests of birch and hazel spread across Britain for Mesolithic hunters, while rising seawater flooded low-lying Doggerland around 6500 BC, separating Britain from Europe."
           },
           {
@@ -92,16 +84,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Ice Age Mammoth Hunter (Palaeolithic)",
-                "prompt": "How do flint handaxes, animal furs, and caves help your family survive freezing winters?"
+                "name": "Ice Age Mammoth Hunter (Palaeolithic)",
+                "prompt": "How do flint handaxes, animal furs, and caves help your family survive freezing winters?",
+                "starter": "During freezing Ice Age winters, flint handaxes and caves helped my family survive because..."
               },
               {
-                "name": "Person B: Mesolithic Hunter at Star Carr",
-                "prompt": "How has life changed now forests have grown and North Sea waters are rising over Doggerland?"
+                "name": "Mesolithic Hunter at Star Carr",
+                "prompt": "How has life changed now forests have grown and North Sea waters are rising over Doggerland?",
+                "starter": "With thick green forests growing and sea water covering Doggerland, our life at Star Carr has changed because..."
               }
             ],
             "viewpoints": [
@@ -121,14 +115,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Stone Age hunters survive—and how did Britain become an island?",
             "starter": "Between the icy Palaeolithic and the warmer Mesolithic, Stone Age life in Britain changed hugely...",
             "wordBank": [
-              "Palaeolithic",
-              "Creswell Crags",
-              "Mesolithic",
-              "Doggerland"
+              "Palaeolithic Creswell Crags Mesolithic Doggerland"
             ],
             "modelAnswer": "During the Palaeolithic Ice Age, nomadic hunter-gatherers survived freezing weather by flaking sharp flint handaxes, sewing warm animal skins, and following mammoth and reindeer herds. After the ice sheets melted around 9600 BC, Mesolithic families like those at Star Carr hunted woodland deer and fished beside lakes. Melting ice also poured water into the North Sea until around 6500 BC, flooding the grassy land bridge of Doggerland and turning Britain into an island."
           }
@@ -147,19 +138,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
             "sourceAlt": "Source A: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
             "sourceCaption": "Source A: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
             "sourceClue": "Orkney Storm Clue (1850): Buried under sand dunes for over 4,000 years, Skara Brae’s flat sandstone cupboards, beds, and drains survived completely intact.",
             "prompt": "Spot three pieces of indoor stone furniture in Source A. How did families stay warm inside?",
             "starter": "Looking closely at Source A, the stone dresser and walls inside Skara Brae show Neolithic families...",
-            "wordBank": [
-              "stone box beds",
-              "central hearth",
-              "stone dresser",
-              "heather and peat"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A shows a two-shelf stone dresser, stone box-bed frames, and neatly stacked sandstone walls inside Skara Brae—proving Neolithic families organised cosy, permanent homes using flat beach stone because wind-swept Orkney had few tall trees."
           },
           {
@@ -167,7 +153,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "A fierce winter storm blows sand dunes away to reveal Skara Brae (AD 1850)",
@@ -181,7 +167,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
+            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -207,16 +193,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Change, Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_stone_to_iron_age/assets/task3_svg_l02.svg",
+            "visualCaption": "Diagram Clue: Farming transformed seasonal camps into permanent homes",
             "prompt": "Explain how the arrival of farming around 4000 BC changed how Stone Age people got food and shelter.",
             "starter": "When Neolithic farming arrived across the sea around 4000 BC, everyday life changed completely because...",
-            "wordBank": [
-              "Neolithic",
-              "wheat and barley",
-              "sheep and cattle",
-              "permanent villages"
-            ],
+            "wordBank": [],
             "modelAnswer": "Farming changed Britain because wheat and barley crops needed months of weeding, harvesting, and dry storage in clay pots, so families cleared woodland with polished stone axes and built permanent villages instead of moving camp."
           },
           {
@@ -224,16 +207,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Mobile Woodland Forager",
-                "prompt": "Why do you prefer following wild deer, fish, and hazelnuts through the forest?"
+                "name": "Mobile Woodland Forager",
+                "prompt": "Why do you prefer following wild deer, fish, and hazelnuts through the forest?",
+                "starter": "Following wild deer, river fish, and hazelnuts through the forest is better for my group because..."
               },
               {
-                "name": "Person B: Skara Brae Farmer in Orkney",
-                "prompt": "How have stone houses, tame sheep, and clay pots of barley changed your family’s life?"
+                "name": "Skara Brae Farmer in Orkney",
+                "prompt": "How have stone houses, tame sheep, and clay pots of barley changed your family’s life?",
+                "starter": "Living in our Skara Brae stone house with tame sheep and stored barley has changed daily life because..."
               }
             ],
             "viewpoints": [
@@ -253,14 +238,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did farming and stone villages change Stone Age life?",
             "starter": "Historians view the switch to Neolithic farming around 4000 BC as a giant turning point because...",
             "wordBank": [
-              "agriculture",
-              "polished axes",
-              "Skara Brae",
-              "West Kennet Long Barrow"
+              "agriculture polished axes Skara Brae West Kennet Long Barrow"
             ],
             "modelAnswer": "Around 4000 BC, Neolithic farming transformed Britain as families cleared forests with polished stone axes to grow wheat and barley and raise tame cattle, sheep, and pigs. Because crops and herds needed daily care, people built permanent homes and clay storage pots. At Skara Brae in Orkney (uncovered by a storm in 1850), treeless islanders built snug stone houses linked by roofed passages, with central hearths, stone beds, dressers, and drains."
           }
@@ -279,19 +261,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/stonehenge_aerial_henge_ditch_1928.jpg",
-            "sourceAlt": "Source A: 1928 Aeroplane Photograph of Stonehenge's Circular Chalk Henge",
-            "sourceCaption": "Source A: 1928 Aeroplane Photograph of Stonehenge's Circular Chalk Henge (c. 3000 BC earthwork (1928 photograph))",
+            "sourceAlt": "Source A: 1928 Aeroplane Photograph of Stonehenge's Circular Chalk Henge (c. 3000 BC earthwork, 1928 photograph)",
+            "sourceCaption": "Source A: 1928 Aeroplane Photograph of Stonehenge's Circular Chalk Henge (c. 3000 BC earthwork, 1928 photograph)",
             "sourceClue": "Engineering Clue: Without cranes, wheels, or metal tools, Neolithic masons pounded stone mortise holes and tenon pegs to lock 7-tonne lintels safely overhead!",
             "prompt": "Look beyond the centre stones in Source A. What giant outer shape can you spot in the grass?",
             "starter": "Looking closely at Source A, an aerial view of Stonehenge reveals a giant circular henge ditch and bank that...",
-            "wordBank": [
-              "circular ditch",
-              "chalk bank",
-              "henge",
-              "Heel Stone Avenue"
-            ],
+            "wordBank": [],
             "modelAnswer": "From the air, Source A reveals Stonehenge's giant circular outer chalk bank and ditch (a henge dug with deer-antler picks around 3000 BC) plus the straight Avenue leading towards the Heel Stone."
           },
           {
@@ -299,7 +276,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Spotted bluestones arrive 150 miles from Wales and 25-tonne sarsens are raised (c. 2500 BC)",
@@ -313,7 +290,7 @@
               4,
               3
             ],
-            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
+            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -339,16 +316,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Change, Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_stone_to_iron_age/assets/task3_svg_l03.svg",
+            "visualCaption": "Diagram Clue: Long-distance haul + interlocking stone peg joints",
             "prompt": "Explain step by step how Neolithic teams moved and locked Stonehenge’s two types of stones in place.",
             "starter": "Without wheels, horses, or metal cranes, Neolithic engineers raised Stonehenge through clever teamwork...",
-            "wordBank": [
-              "bluestones",
-              "Preseli Hills",
-              "sarsen rollers",
-              "mortise-and-tenon"
-            ],
+            "wordBank": [],
             "modelAnswer": "Without wheels or metal tools, Neolithic communities dug chalk with deer-antler picks, hauled Welsh bluestones and Wiltshire sarsens on greased wooden sledges, tipped uprights into sloped pits using earth ramps, and locked lintels with carved stone pegs."
           },
           {
@@ -356,16 +330,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Stonehenge Sarsen Engineer",
-                "prompt": "How did your team haul 25-tonne stones and lock lintels on top without cranes or wheels?"
+                "name": "Stonehenge Sarsen Engineer",
+                "prompt": "How did your team haul 25-tonne stones and lock lintels on top without cranes or wheels?",
+                "starter": "Without cranes or wheels, our team moved 25-tonne sarsens and locked lintels on top by..."
               },
               {
-                "name": "Person B: Winter Pilgrim at Durrington Walls",
-                "prompt": "Why did your family walk hundreds of miles to Stonehenge for midwinter sunset feasts?"
+                "name": "Winter Pilgrim at Durrington Walls",
+                "prompt": "Why did your family walk hundreds of miles to Stonehenge for midwinter sunset feasts?",
+                "starter": "My family walked hundreds of miles to Durrington Walls for midwinter sunset feasts because..."
               }
             ],
             "viewpoints": [
@@ -385,14 +361,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How and why did Stone Age people build giant Stonehenge?",
             "starter": "Because Neolithic builders left no written records, archaeologists use clues to suggest three main purposes for Stonehenge...",
             "wordBank": [
-              "ancestor cemetery",
-              "Heel Stone",
-              "solar calendar",
-              "Durrington feasts"
+              "ancestor cemetery Heel Stone solar calendar Durrington feasts"
             ],
             "modelAnswer": "Neolithic communities built Stonehenge in stages between 3000 BC and 2200 BC using teamwork rather than metal tools or cranes. Workers dug chalk ditches with deer-antler picks, hauled Welsh bluestones 150 miles from the Preseli Hills, and dragged 25-tonne sarsens on wooden sledges before locking lintels on top with mortise-and-tenon joints. Lined up with the midwinter sunset and midsummer sunrise beside feasts at Durrington Walls, Stonehenge united tribes to honour ancestors and track the seasons."
           }
@@ -411,19 +384,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
-            "sourceAlt": "Source A: Decorated Bell Beaker Clay Pots & Early Bronze Blades (c. 2400–1900 BC)",
-            "sourceCaption": "Source A: Decorated Bell Beaker Clay Pots & Early Bronze Blades (c. 2400–1900 BC)",
+            "sourceAlt": "Source A: Bronze Age Pots, Weapons & Stone Axe in a Museum Case (c. 2400–1000 BC)",
+            "sourceCaption": "Source A: Bronze Age Pots, Weapons & Stone Axe in a Museum Case (c. 2400–1000 BC)",
             "sourceClue": "Science Clue (2002): Oxygen-isotope tests on the Amesbury Archer’s tooth enamel proved he drank icy mountain water near the Alps in central Europe as a boy!",
-            "prompt": "Look closely at Source A. What clues show how skilled Beaker craftworkers were with both clay and metal?",
+            "prompt": "Look at the pinkish pot and bronze weapons in Source A. How skilled were Bronze Age makers with clay and metal?",
             "starter": "Looking closely at Source A, the patterned clay beakers and metal blades prove Beaker craftworkers could...",
-            "wordBank": [
-              "Bell Beaker pots",
-              "geometric patterns",
-              "bronze blades",
-              "smelting"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A shows tall, comb-stamped Bell Beaker clay pots alongside flat cast bronze blades—proving Beaker craftworkers around 2400 BC mastered both fine geometric pottery and metal smelting."
           },
           {
@@ -431,7 +399,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Archaeologists excavate the Amesbury Archer three miles from Stonehenge (AD 2002)",
@@ -445,7 +413,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
+            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -471,16 +439,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Change, Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_stone_to_iron_age/assets/task3_svg_l04.svg",
+            "visualCaption": "Diagram Clue: Copper and tin came from regions 300 miles apart",
             "prompt": "Why did making bronze force communities in North Wales, Cornwall, and mainland Europe to trade with each other?",
             "starter": "Making bronze forced communities to trade across long distances because...",
-            "wordBank": [
-              "Great Orme",
-              "copper",
-              "Cornwall",
-              "tin"
-            ],
+            "wordBank": [],
             "modelAnswer": "Bronze transformed Britain because melting copper with Cornish tin produced tougher, sharper axes and daggers that could be poured into moulds and melted down again if broken, while tin and copper trade linked Britain to Europe."
           },
           {
@@ -488,16 +453,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: The Amesbury Archer (c. 2300 BC)",
-                "prompt": "Where did you grow up, and what metalworking skills and treasures did you bring?"
+                "name": "The Amesbury Archer (c. 2300 BC)",
+                "prompt": "Where did you grow up, and what metalworking skills and treasures did you bring?",
+                "starter": "Originally from central Europe, I travelled across the sea to Britain bringing copper, gold, and..."
               },
               {
-                "name": "Person B: Copper Miner at Great Orme, Wales",
-                "prompt": "How do you dig green copper ore underground, and why do smiths mix it with Cornish tin?"
+                "name": "Copper Miner at Great Orme, Wales",
+                "prompt": "How do you dig green copper ore underground, and why do smiths mix it with Cornish tin?",
+                "starter": "Underground at Great Orme, we dig out green copper ore which smiths must mix with Cornish tin so..."
               }
             ],
             "viewpoints": [
@@ -517,14 +484,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Beaker newcomers and bronze metal change life in Britain?",
             "starter": "Bronze metalworking transformed both everyday work and leadership in Britain because...",
             "wordBank": [
-              "bronze axes",
-              "woodland",
-              "Bush Barrow",
-              "Amesbury Archer"
+              "bronze axes woodland Bush Barrow Amesbury Archer"
             ],
             "modelAnswer": "Discovered three miles from Stonehenge in 2002, the Amesbury Archer (c. 2300 BC) was buried with over 100 treasures including five Beaker pots, copper knives, flint arrowheads, gold hair ornaments, and a metalworker's cushion stone. Tests on his tooth enamel proved he grew up near the Alps in central Europe! Soon smiths melted Welsh copper with Cornish tin to cast strong, recyclable bronze axes and dazzling treasures like the Mold Gold Cape."
           }
@@ -543,19 +507,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
-            "sourceAlt": "Source A: Bronze Axes with Wooden Handles from Must Farm (c. 900 BC)",
-            "sourceCaption": "Source A: Bronze Axes with Wooden Handles from Must Farm (c. 900 BC)",
+            "sourceAlt": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
+            "sourceCaption": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
             "sourceClue": "Fenland Mud Clue: Wet, oxygen-free river silt beneath Must Farm stopped rot bacteria—saving wooden handles, Britain’s oldest wheel, woven cloth, and porridge!",
-            "prompt": "Look closely at Source A. Why was finding wooden handles still attached to bronze blades so exciting?",
+            "prompt": "Look closely at the museum label and bronze shapes in Source A. How did axe blades change across the Bronze Age?",
             "starter": "Looking closely at Source A, finding wooden handles still attached to Must Farm’s bronze axes was exciting because...",
-            "wordBank": [
-              "wooden handles",
-              "bronze sockets",
-              "airless river mud",
-              "Must Farm"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A shows bronze axeheads and spearheads from Must Farm whose hollow sockets fitted onto angled wooden handles—preserved when a sudden fire around 850 BC dropped the stilt houses into wet, oxygen-free Fenland mud."
           },
           {
@@ -563,7 +522,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Archaeologists excavate \"Britain’s Pompeii\" at Must Farm in Cambridgeshire (AD 2015–2016)",
@@ -577,7 +536,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
+            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -603,16 +562,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Change, Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_stone_to_iron_age/assets/task3_svg_l05.svg",
+            "visualCaption": "Diagram Clue: Three finds connecting Must Farm to distant worlds",
             "prompt": "How do Britain's oldest wheel, Mediterranean beads, and the Dover Boat prove Bronze Age Britons were well connected?",
             "starter": "Finds from Must Farm and Dover prove Bronze Age Britons were well connected because...",
-            "wordBank": [
-              "wooden wheel",
-              "Mediterranean",
-              "Dover Bronze Age Boat",
-              "yew"
-            ],
+            "wordBank": [],
             "modelAnswer": "Must Farm is called \"Britain's Pompeii\" because fire and airless river silt preserved objects that usually rot—revealing wooden wheels, woven nettle and flax cloth, wicker eel traps, glass beads from abroad, and porridge still inside bowls!"
           },
           {
@@ -620,16 +576,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Must Farm Villager Escaping the Fire",
-                "prompt": "What everyday tools, clothes, and meals did your family leave behind in your stilt house?"
+                "name": "Must Farm Villager Escaping the Fire",
+                "prompt": "What everyday tools, clothes, and meals did your family leave behind in your stilt house?",
+                "starter": "Escaping the sudden fire in our timber stilt house, my family had to leave behind everyday..."
               },
               {
-                "name": "Person B: Fenland Archaeologist (2016)",
-                "prompt": "Why did wet, oxygen-free mud preserve 3,000-year-old wood, cloth, and porridge so well?"
+                "name": "Fenland Archaeologist (2016)",
+                "prompt": "Why did wet, oxygen-free mud preserve 3,000-year-old wood, cloth, and porridge so well?",
+                "starter": "Digging in wet, oxygen-free Fenland mud preserved Must Farm’s wood, wool, and porridge so well because..."
               }
             ],
             "viewpoints": [
@@ -649,14 +607,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "What did the sunken village at Must Farm reveal about Bronze Age homes?",
             "starter": "Archaeologists call Must Farm \"Britain's Pompeii\" because a sudden disaster...",
             "wordBank": [
-              "sudden fire",
-              "airless wet mud",
-              "wooden wheel",
-              "plant-fibre cloth"
+              "sudden fire airless wet mud wooden wheel plant-fibre cloth"
             ],
             "modelAnswer": "Around 850 BC at Must Farm in Cambridgeshire, families built roundhouses on oak stilts above a quiet Fenland river. When a sudden fire struck, everyone escaped safely, and their homes splashed into wet, oxygen-free mud that stopped bacteria rotting wood or cloth. Nicknamed \"Britain's Pompeii\", Must Farm preserved socketed bronze axes, wicker eel traps, Britain's oldest complete wheel, fine woven cloth, bowls of porridge, and Mediterranean glass beads."
           }
@@ -675,19 +630,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/iron_age_rotary_quern_stone.jpg",
             "sourceAlt": "Source A: Spinning Iron Age Rotary Quern Stone for Grinding Grain (c. 200 BC)",
             "sourceCaption": "Source A: Spinning Iron Age Rotary Quern Stone for Grinding Grain (c. 200 BC)",
             "sourceClue": "Scale Clue: Maiden Castle’s triple chalk ramparts in Dorset enclosed space for 47 football pitches—protecting Celtic roundhouses, workshops, and winter grain.",
             "prompt": "Look closely at the round stone with a hole in Source A. How did families use it?",
             "starter": "Looking closely at Source A, Iron Age families poured grain into the central hole of a rotary quern stone so they could...",
-            "wordBank": [
-              "rotary quern",
-              "central hole",
-              "wooden handle",
-              "bread flour"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A is the heavy round top stone of an Iron Age rotary quern: families poured wheat or barley into the central hole and turned a wooden peg handle to spin the stone and grind bread flour quickly."
           },
           {
@@ -695,7 +645,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Emperor Claudius’s Roman legions invade Britain, ending prehistory (AD 43)",
@@ -709,7 +659,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
+            "quickExplainPrompt": "Which of these four events changed people's lives the most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -735,16 +685,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Change, Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_stone_to_iron_age/assets/task3_svg_l06.svg",
+            "visualCaption": "Diagram Clue: Tough iron tools sparked larger farms and hillforts",
             "prompt": "How did iron ploughshares and rotary querns lead to booming populations and giant hillforts like Maiden Castle?",
             "starter": "Iron tools changed the whole British landscape because widespread iron ore...",
-            "wordBank": [
-              "iron ploughshares",
-              "rotary quern",
-              "Maiden Castle",
-              "ramparts"
-            ],
+            "wordBank": [],
             "modelAnswer": "Iron changed life in Britain because iron ore was much easier to find locally than rare tin for bronze, and red-hot hammered iron made tougher ploughs and axes that cleared heavy clay soils, grew more food, and supported larger Celtic tribes."
           },
           {
@@ -752,16 +699,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Celtic Blacksmith at Maiden Castle",
-                "prompt": "How do red-hot iron ploughs, roundhouses, gold torcs, and giant ramparts make your tribe proud?"
+                "name": "Celtic Blacksmith at Maiden Castle",
+                "prompt": "How do red-hot iron ploughs, roundhouses, gold torcs, and giant ramparts make your tribe proud?",
+                "starter": "With red-hot iron ploughs, deep ramparts, and fine gold torcs, our Celtic hillfort tribe..."
               },
               {
-                "name": "Person B: Roman Scout in AD 43",
-                "prompt": "Why does Rome want Britain’s wheat and metals, and why are divided Celtic tribes vulnerable?"
+                "name": "Roman Scout in AD 43",
+                "prompt": "Why does Rome want Britain’s wheat and metals, and why are divided Celtic tribes vulnerable?",
+                "starter": "Rome wants to conquer Britain for its rich wheat harvests and metals, and we noticed Celtic tribes..."
               }
             ],
             "viewpoints": [
@@ -781,14 +730,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did iron tools and giant hillforts shape Celtic Britain?",
             "starter": "Across more than 800,000 years from the Stone Age to the Iron Age, the greatest transformation was...",
             "wordBank": [
-              "hunter-gatherers",
-              "Skara Brae",
-              "bronze",
-              "hillforts"
+              "hunter-gatherers Skara Brae bronze hillforts"
             ],
             "modelAnswer": "After 800 BC, blacksmiths hammered glowing local iron into tough ploughs and axes that farmed heavy soils and fed growing Celtic tribes. Families lived in warm wattle-and-daub roundhouses, ground flour on rotary querns, and gathered inside giant earthwork hillforts like Maiden Castle to store grain, trade, and shelter from raids. Twisted gold torcs, swirling bronze shields like the Battersea Shield, and gold coins prove Iron Age Britain was skilled and wealthy right before the Romans invaded in AD 43."
           }

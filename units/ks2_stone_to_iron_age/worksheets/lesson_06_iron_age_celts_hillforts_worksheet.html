@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,48 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">How did iron ploughshares and rotary querns lead to booming populations and giant hillforts like Maiden Castle?</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Iron tools changed the whole British landscape because widespread iron ore..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>iron ploughshares</span> <span class="wb-chip"><span class="wb-box"></span>rotary quern</span> <span class="wb-chip"><span class="wb-box"></span>Maiden Castle</span> <span class="wb-chip"><span class="wb-box"></span>ramparts</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#78350f" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">IRON AGE CHAIN OF CHANGE</text>
+  <!-- Box 1 -->
+  <rect x="14" y="27" width="192" height="44" rx="5" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+  <text x="110" y="41" text-anchor="middle" font-size="7.5" font-weight="800" fill="#0f172a">1. IRON PLOUGHSHARES &amp; QUERNS</text>
+  <text x="110" y="53" text-anchor="middle" font-size="6.6" fill="#334155">Hard iron tips cut heavy damp clay soil cleanly;</text>
+  <text x="110" y="63" text-anchor="middle" font-size="6.6" fill="#334155">rotary quern stones grind flour much faster</text>
+  <text x="110" y="81" text-anchor="middle" font-size="10" font-weight="800" fill="#b45309">&darr;</text>
+  <!-- Box 2 -->
+  <rect x="14" y="86" width="192" height="44" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="110" y="100" text-anchor="middle" font-size="7.5" font-weight="800" fill="#065f46">2. EXTRA WHEAT &amp; LARGER TRIBES</text>
+  <text x="110" y="112" text-anchor="middle" font-size="6.6" fill="#0f172a">More food stored in deep grain pits &rarr;</text>
+  <text x="110" y="122" text-anchor="middle" font-size="6.6" fill="#0f172a">British population climbs &rarr; rival tribes form</text>
+  <text x="110" y="140" text-anchor="middle" font-size="10" font-weight="800" fill="#b45309">&darr;</text>
+  <!-- Box 3: Maiden Castle Ramparts -->
+  <rect x="14" y="145" width="192" height="88" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/>
+  <text x="110" y="159" text-anchor="middle" font-size="7.5" font-weight="800" fill="#78350f">3. MAIDEN CASTLE HILLFORT (DORSET)</text>
+  <path d="M24,208 L44,185 L56,208 L76,180 L90,208 L130,208 L144,180 L164,208 L176,185 L196,208 Z" fill="#d97706" fill-opacity="0.28" stroke="#78350f" stroke-width="1.3"/>
+  <polygon points="98,208 110,188 122,208" fill="#78350f"/>
+  <text x="110" y="218" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0f172a">Multiple steep chalk ditches &amp; wooden gates</text>
+  <text x="110" y="228" text-anchor="middle" font-size="6.4" fill="#334155">Protected families, cattle, gold torcs &amp; winter wheat!</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Tough iron tools sparked larger farms and hillforts</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">How did iron ploughshares and rotary querns lead to booming populations and giant hillforts like Maiden Castle?</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Iron tools changed the whole British landscape because widespread iron ore..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>iron ploughshares</span> <span class="wb-chip"><span class="wb-box"></span>rotary quern</span> <span class="wb-chip"><span class="wb-box"></span>Maiden Castle</span> <span class="wb-chip"><span class="wb-box"></span>ramparts</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +451,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Celtic Blacksmith at Maiden Castle</div>
           <div class="head-prompt">How do red-hot iron ploughs, roundhouses, gold torcs, and giant ramparts make your tribe proud?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;With red-hot iron ploughs, deep ramparts, and fine gold torcs, our Celtic hillfort tribe...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Roman Scout in AD 43</div>
           <div class="head-prompt">Why does Rome want Britain’s wheat and metals, and why are divided Celtic tribes vulnerable?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Rome wants to conquer Britain for its rich wheat harvests and metals, and we noticed Celtic tribes...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +492,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

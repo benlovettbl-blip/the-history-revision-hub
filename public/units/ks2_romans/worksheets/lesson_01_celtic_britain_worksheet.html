@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -373,18 +399,50 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Why did Iron Age builders make roundhouse roofs in a tall cone shape WITHOUT a chimney hole at the top?</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Iron Age builders cleverly gave their thatched roundhouses no chimney hole because..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>thatched roof</span> <span class="wb-chip"><span class="wb-box"></span>sparks</span> <span class="wb-chip"><span class="wb-box"></span>hearth fire</span> <span class="wb-chip"><span class="wb-box"></span>cured meat</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#7c2d12" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c2d12">CELTIC ROUNDHOUSE ROOF DESIGN</text>
+  <!-- Cone Roof & Walls -->
+  <polygon points="110,34 28,128 192,128" fill="#fde68a" stroke="#78350f" stroke-width="1.8"/>
+  <rect x="44" y="128" width="132" height="58" fill="#f1f5f9" stroke="#78350f" stroke-width="1.6"/>
+  <!-- Hearth Fire -->
+  <ellipse cx="110" cy="180" rx="18" ry="6" fill="#64748b"/>
+  <path d="M100,178 Q110,154 120,178 Z" fill="#ef4444"/>
+  <path d="M105,178 Q110,164 115,178 Z" fill="#f59e0b"/>
+  <!-- Smoke curling cleanly through thatch -->
+  <path d="M110,152 Q102,135 112,118 Q120,104 108,86" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <!-- Callouts -->
+  <rect x="16" y="42" width="68" height="24" rx="3" fill="#fff" stroke="#047857"/>
+  <text x="50" y="53" text-anchor="middle" font-size="6.4" font-weight="800" fill="#065f46">NO CHIMNEY HOLE!</text>
+  <text x="50" y="62" text-anchor="middle" font-size="5.8" fill="#334155">Stops gale sparks</text>
+  <rect x="136" y="42" width="70" height="24" rx="3" fill="#fff" stroke="#7c2d12"/>
+  <text x="171" y="53" text-anchor="middle" font-size="6.4" font-weight="800" fill="#7c2d12">STEEP THATCH</text>
+  <text x="171" y="62" text-anchor="middle" font-size="5.8" fill="#334155">Rain runs straight off</text>
+  <!-- Bottom summary -->
+  <rect x="12" y="194" width="196" height="41" rx="5" fill="#fff" stroke="#0f172a"/>
+  <text x="110" y="207" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">CLEVER GENTLE SMOKE TRICK:</text>
+  <text x="110" y="218" text-anchor="middle" font-size="6.4" fill="#334155">1. A chimney would fan wind &amp; ignite dry straw roof</text>
+  <text x="110" y="229" text-anchor="middle" font-size="6.4" fill="#065f46">2. Slow smoke preserves rafter meat &amp; chases insects!</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: No chimney hole kept sparks out and smoked meat up above</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Why did Iron Age builders make roundhouse roofs in a tall cone shape WITHOUT a chimney hole at the top?</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Iron Age builders cleverly gave their thatched roundhouses no chimney hole because..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>thatched roof</span> <span class="wb-chip"><span class="wb-box"></span>sparks</span> <span class="wb-chip"><span class="wb-box"></span>hearth fire</span> <span class="wb-chip"><span class="wb-box"></span>cured meat</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +453,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Iron Age Celtic Craftworker</div>
           <div class="head-prompt">Why are you proud of your roundhouse, wheat fields, and gold torcs?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Our Iron Age tribe takes pride in our warm thatched roundhouses, barley fields, and...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Visiting Roman Writer</div>
           <div class="head-prompt">Why does Britain seem strange compared with stone cities in Rome?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Coming from paved stone cities in Rome with aqueducts and baths, rural Britain looks unusual because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>

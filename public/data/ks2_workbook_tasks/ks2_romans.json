@@ -15,19 +15,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Primary Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/images/upgraded/ks2-ancient/romans_l1_src0_maiden_castle_ramparts.jpg",
             "sourceAlt": "Source A: Giant Earth Ramparts of Maiden Castle Hillfort, Dorset (c. 450 BC)",
             "sourceCaption": "Source A: Giant Earth Ramparts of Maiden Castle Hillfort, Dorset (c. 450 BC)",
             "sourceClue": "Archaeology Clue: Triple rings of steep chalk ramparts and deep ditches surrounded Iron Age hillforts like Maiden Castle to slow down raiders and guard families and grain stores inside.",
             "prompt": "Look closely at the steep earth banks in Source A. How did Maiden Castle hillfort protect a Celtic tribe from raiders?",
             "starter": "Looking closely at Source A, the steep earth banks and deep ditches helped protect a Celtic tribe because...",
-            "wordBank": [
-              "earth ramparts",
-              "deep ditches",
-              "wooden palisade",
-              "Maiden Castle"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A shows giant, steep chalk ramparts and deep ditches ringing Maiden Castle hillfort: attackers had to scramble up exhausting slopes while Celtic defenders stood high behind wooden palisades."
           },
           {
@@ -35,7 +30,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Julius Caesar sails across the Channel twice (55 BC & 54 BC) but returns to Gaul",
@@ -49,7 +44,7 @@
               4,
               2
             ],
-            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why?",
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -75,16 +70,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_romans/assets/task3_svg_l01.svg",
+            "visualCaption": "Diagram Clue: No chimney hole kept sparks out and smoked meat up above",
             "prompt": "Why did Iron Age builders make roundhouse roofs in a tall cone shape WITHOUT a chimney hole at the top?",
             "starter": "Iron Age builders cleverly gave their thatched roundhouses no chimney hole because...",
-            "wordBank": [
-              "thatched roof",
-              "sparks",
-              "hearth fire",
-              "cured meat"
-            ],
+            "wordBank": [],
             "modelAnswer": "Roundhouse walls were woven from flexible hazel sticks (wattle) and smeared with wet clay, mud, straw, and animal dung (daub) that dried hard against wind and rain. Inside, a central hearth fire cooked bread and stews in iron cauldrons."
           },
           {
@@ -92,16 +84,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Perspectives",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Iron Age Celtic Craftworker",
-                "prompt": "Why are you proud of your roundhouse, wheat fields, and gold torcs?"
+                "name": "Iron Age Celtic Craftworker",
+                "prompt": "Why are you proud of your roundhouse, wheat fields, and gold torcs?",
+                "starter": "Our Iron Age tribe takes pride in our warm thatched roundhouses, barley fields, and..."
               },
               {
-                "name": "Person B: Visiting Roman Writer",
-                "prompt": "Why does Britain seem strange compared with stone cities in Rome?"
+                "name": "Visiting Roman Writer",
+                "prompt": "Why does Britain seem strange compared with stone cities in Rome?",
+                "starter": "Coming from paved stone cities in Rome with aqueducts and baths, rural Britain looks unusual because..."
               }
             ],
             "viewpoints": [
@@ -121,14 +115,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Iron Age Celts live before the Roman army arrived?",
             "starter": "Before the Roman legions arrived in AD 43, the Iron Age Celts were far from backward because...",
             "wordBank": [
-              "tribes",
-              "hillforts",
-              "torcs",
-              "sea traders"
+              "tribes hillforts torcs sea traders"
             ],
             "modelAnswer": "Before the Romans arrived, Iron Age Celts lived in separate tribes across Britain and farmed fertile fields of wheat and barley. Families slept and cooked around a warm central fire inside roundhouses made from woven wattle-and-daub walls and tall thatched roofs. Far from being uncivilised, Celtic craftworkers hammered beautiful bronze shields like the Battersea Shield, twisted heavy gold torcs, and traded tin across the sea with Gaul."
           }
@@ -147,19 +138,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Primary Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_romans/assets/emperor_claudius_bust.jpg",
             "sourceAlt": "Source A: Roman Marble Bust of Emperor Claudius (Reigned AD 41–54)",
             "sourceCaption": "Source A: Roman Marble Bust of Emperor Claudius (Reigned AD 41–54)",
             "sourceClue": "Museum Clue: Carved first-century marble portrait bust of Emperor Claudius wearing the civic oak-leaf crown (corona civica) to celebrate saving Roman citizens and conquering Britain.",
             "prompt": "Look at the marble statue of Emperor Claudius in Source A. Why did Claudius want Romans to see him as a mighty conqueror?",
             "starter": "Looking closely at Source A, Emperor Claudius wanted Romans to see his marble statue as a mighty conqueror because...",
-            "wordBank": [
-              "Emperor Claudius",
-              "oak-leaf crown",
-              "Roman senators",
-              "AD 43 conquest"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A's marble bust presents Emperor Claudius wearing an oak-leaf crown like a calm, mighty hero—overcoming Roman senators' doubts about his limp, stammer, and lack of battle experience after he conquered Britain in AD 43."
           },
           {
@@ -167,7 +153,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Emperor Claudius arrives with war elephants to enter Camulodunum (Colchester)",
@@ -181,7 +167,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why?",
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -207,16 +193,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_romans/assets/task3_svg_l02.svg",
+            "visualCaption": "Diagram Clue: Why Claudius gambled 40,000 troops on Britain (AD 43)",
             "prompt": "Explain TWO reasons why Emperor Claudius invaded Britain in AD 43: one personal reason, and one reason about Britain's riches.",
             "starter": "Emperor Claudius invaded Britain in AD 43 for two big reasons. First, Claudius personally needed...",
-            "wordBank": [
-              "Roman senators",
-              "military glory",
-              "Cornish tin",
-              "taxes"
-            ],
+            "wordBank": [],
             "modelAnswer": "Claudius invaded for two connected reasons: personally, he needed a famous military victory so Roman senators would respect him; economically, Rome wanted Britain's silver, tin, lead, iron, wheat harvests, and regular tax money."
           },
           {
@@ -224,16 +207,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Perspectives",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Roman Legionary (AD 43)",
-                "prompt": "Why does your armour, training, and tortoise shield wall make you confident?"
+                "name": "Roman Legionary (AD 43)",
+                "prompt": "Why does your armour, training, and tortoise shield wall make you confident?",
+                "starter": "Marching behind our curved scutum shields in a tight tortoise formation gives us confidence because..."
               },
               {
-                "name": "Person B: British Warrior with Caratacus",
-                "prompt": "Why are you determined to defend your tribe from Roman taxes?"
+                "name": "British Warrior with Caratacus",
+                "prompt": "Why are you determined to defend your tribe from Roman taxes?",
+                "starter": "Even facing trained Roman legions, our British warriors are ready to fight beside Caratacus because..."
               }
             ],
             "viewpoints": [
@@ -253,14 +238,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why and how did Emperor Claudius invade Britain in AD 43?",
             "starter": "Emperor Claudius succeeded in conquering southern Britain in AD 43 because Rome arrived prepared with...",
             "wordBank": [
-              "40,000 soldiers",
-              "Richborough",
-              "testudo",
-              "province"
+              "40,000 soldiers Richborough testudo province"
             ],
             "modelAnswer": "Emperor Claudius invaded Britain in AD 43 both to prove himself a strong leader to doubting senators in Rome and to seize Britain's rich silver, tin, lead, and wheat. His 40,000-strong army defeated brave tribal warriors because full-time Roman legionaries wore iron strip armour, locked curved scutum shields into the tortoise formation, and fought in disciplined ranks with short stabbing gladius swords before Claudius marched into Colchester with war elephants."
           }
@@ -279,19 +261,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Primary Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_romans/assets/boudicca_chariot_westminster.jpg",
-            "sourceAlt": "Source A: Statue of Boudicca in Her Chariot & Tacitus's Account of AD 60",
-            "sourceCaption": "Source A: Statue of Boudicca in Her Chariot & Tacitus's Account of AD 60 (Events of AD 60 (Annals written c. AD 115))",
-            "sourceClue": "Tacitus (Annals 14.31): \"Kingdom and household alike were plundered like prizes of war... Boudicca was lashed with whips, and the chief men of the Iceni were stripped of their ancestral estates.\"",
+            "sourceAlt": "Source A: Statue of Boudicca in Her Chariot & Tacitus's Account of AD 60 (Events of AD 60, Annals written c. AD 115)",
+            "sourceCaption": "Source A: Statue of Boudicca in Her Chariot & Tacitus's Account of AD 60 (Events of AD 60, Annals written c. AD 115)",
+            "sourceClue": "Tacitus: \"Prasutagus, king of the Iceni, had named the emperor his heir along with his two daughters... Kingdom and household were alike plundered like prizes of war... Boudicca, with her daughters in a chariot, cried: 'I am avenging lost freedom!'\"",
             "prompt": "Read Tacitus's words in Source A. What had King Prasutagus hoped would happen when he died, and what did Roman officials actually do?",
             "starter": "Looking closely at Source A, Tacitus explains that King Prasutagus hoped to protect his family, yet Roman officials...",
-            "wordBank": [
-              "King Prasutagus",
-              "Emperor Nero",
-              "plundered",
-              "Iceni rebellion"
-            ],
+            "wordBank": [],
             "modelAnswer": "Tacitus explains that King Prasutagus left half his wealth to Emperor Nero hoping to keep his kingdom and family safe, yet Roman officials greedily plundered Iceni homes and mistreated Boudicca—showing even a Roman writer admitted Roman officials behaved unfairly!"
           },
           {
@@ -299,7 +276,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Governor Suetonius defeats Boudicca in a narrow valley at Watling Street (AD 61)",
@@ -313,7 +290,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why?",
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -339,16 +316,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_romans/assets/task3_svg_l03.svg",
+            "visualCaption": "Diagram Clue: How 10,000 legionaries defeated a much larger force",
             "prompt": "Boudicca had a much larger army than Suetonius Paulinus! Why did her rebellion still fail at Watling Street in AD 61?",
             "starter": "Even though Boudicca had far more warriors, her army lost the Battle of Watling Street because...",
-            "wordBank": [
-              "narrow wooded valley",
-              "10,000 legionaries",
-              "tight wedges",
-              "wooden wagons"
-            ],
+            "wordBank": [],
             "modelAnswer": "Deep underground in Colchester, London, and St Albans, archaeologists find a thick band of bright red burnt clay, ash, and melted pottery dating to AD 60–61, proving intense fires destroyed wattle-and-daub buildings across all three towns."
           },
           {
@@ -356,16 +330,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Perspectives",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Iceni Follower of Queen Boudicca",
-                "prompt": "Why did Roman officials leave your tribe no choice except rebellion in AD 60?"
+                "name": "Iceni Follower of Queen Boudicca",
+                "prompt": "Why did Roman officials leave your tribe no choice except rebellion in AD 60?",
+                "starter": "After Roman tax officers seized Iceni land and mistreated our queen, our tribe marched because..."
               },
               {
-                "name": "Person B: Shopkeeper in Londinium",
-                "prompt": "What happened to your wooden home and town when Boudicca’s army arrived?"
+                "name": "Shopkeeper in Londinium",
+                "prompt": "What happened to your wooden home and town when Boudicca’s army arrived?",
+                "starter": "When Boudicca’s rebels reached our timber shops in Londinium, the whole town..."
               }
             ],
             "viewpoints": [
@@ -385,14 +361,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why did Queen Boudicca rebel against Rome—and why did she lose?",
             "starter": "Queen Boudicca's rebellion in AD 60 was caused by cruel Roman greed, and afterwards it changed Roman Britain by...",
             "wordBank": [
-              "Emperor Nero",
-              "Londinium",
-              "Watling Street",
-              "stone walls"
+              "Emperor Nero Londinium Watling Street stone walls"
             ],
             "modelAnswer": "Queen Boudicca led the Iceni rebellion in AD 60 because Roman officials broke King Prasutagus's peaceful will, stole Iceni lands, demanded heavy taxes, and cruelly mistreated her family. Although her huge army burned Camulodunum, Londinium, and Verulamium into a layer of red clay, she lost the Battle of Watling Street because Governor Suetonius picked a narrow wooded valley where 10,000 armoured Roman legionaries stood firm and trapped the Britons against their own baggage wagons."
           }
@@ -411,19 +384,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Primary Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
             "sourceAlt": "Source A: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
             "sourceCaption": "Source A: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
             "sourceClue": "Frontier Clue: Every Roman mile along the 73-mile stone wall stood a guarded gatehouse (Milecastle) controlling travellers, trade taxes, and raiders crossing the northern frontier.",
             "prompt": "Look closely at Source A. How did building Milecastle 39 along steep crags help Roman soldiers control the northern border?",
             "starter": "Looking closely at Source A, guarded stone Milecastles along the high crags helped Roman soldiers...",
-            "wordBank": [
-              "Milecastle 39",
-              "steep crags",
-              "sentries",
-              "border taxes"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A shows thick stone walls at Milecastle 39 built right along steep rocky crags—giving Roman sentries clear views for miles north while forcing travellers and traders through guarded tax gates."
           },
           {
@@ -431,7 +399,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Emperor Hadrian visits Britain and orders a 73-mile stone wall (AD 122)",
@@ -445,7 +413,7 @@
               4,
               3
             ],
-            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why?",
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -471,16 +439,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_romans/assets/task3_svg_l04.svg",
+            "visualCaption": "Diagram Clue: Control border crossings, trade taxes, and frontier patrols",
             "prompt": "Why did Emperor Hadrian order a 73-mile stone wall with milecastle gates and 16 forts across northern Britain in AD 122?",
             "starter": "Emperor Hadrian ordered his legions to build a 73-mile stone wall across northern Britain in AD 122 because...",
-            "wordBank": [
-              "Caledonia",
-              "milecastle",
-              "taxes",
-              "Housesteads"
-            ],
+            "wordBank": [],
             "modelAnswer": "Hadrian's Wall had guarded Milecastle gates every Roman mile, 16 large stone forts like Housesteads, observation turrets, and a deep V-shaped ditch so soldiers could both stop sudden raids and charge taxes on goods crossing the border."
           },
           {
@@ -488,16 +453,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Perspectives",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Auxiliary Soldier on Hadrian’s Wall",
-                "prompt": "What is daily life like guarding Milecastles in cold British wind and rain?"
+                "name": "Auxiliary Soldier on Hadrian’s Wall",
+                "prompt": "What is daily life like guarding Milecastles in cold British wind and rain?",
+                "starter": "Standing watch along a cold, windswept Milecastle far from my home province feels..."
               },
               {
-                "name": "Person B: Northern Farmer Beyond the Wall",
-                "prompt": "How did Hadrian’s stone wall and Milecastle tax gates change your life?"
+                "name": "Northern Farmer Beyond the Wall",
+                "prompt": "How did Hadrian’s stone wall and Milecastle tax gates change your life?",
+                "starter": "When Roman troops built a 15-foot stone wall across our hills with Milecastle customs gates, trading became..."
               }
             ],
             "viewpoints": [
@@ -517,14 +484,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why did Hadrian build a 73-mile wall, and who guarded it?",
             "starter": "Archaeological clues from Vindolanda and Arbeia prove that Rome's northern frontier was home to a remarkably diverse community because...",
             "wordBank": [
-              "three continents",
-              "Aurelian Moors",
-              "Barates",
-              "Regina"
+              "three continents Aurelian Moors Barates Regina"
             ],
             "modelAnswer": "Emperor Hadrian built his 73-mile stone wall across northern Britain in AD 122 to stop raids from Caledonia, show off Rome's mighty engineering, and collect taxes at guarded Milecastle gates. Archaeological clues like the wooden ink letters preserved in wet mud at Vindolanda and carved tombstones at Arbeia prove that the frontier was guarded by diverse soldiers and families from across Europe, Syria, and North Africa who wore extra woollen socks against the cold British rain."
           }
@@ -543,19 +507,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Primary Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_romans/assets/blackstone_edge_roman_road.jpg",
-            "sourceAlt": "Source A: Paved Roman Stone Highway over Blackstone Edge, Pennines",
+            "sourceAlt": "Source A: Paved Roman Stone Highway over Blackstone Edge, Pennines (1st–2nd Century AD)",
             "sourceCaption": "Source A: Paved Roman Stone Highway over Blackstone Edge, Pennines (1st–2nd Century AD)",
             "sourceClue": "Engineering Clue: Roman surveyors stacked gravel and gently curved (cambered) stone slabs between deep side ditches so rainwater drained away and heavy supply carts never sank.",
             "prompt": "Look closely at the stone road in Source A. How was a Roman highway better than muddy Iron Age tracks?",
             "starter": "Looking closely at Source A, gently curved stone highways with side ditches beat muddy tracks because...",
-            "wordBank": [
-              "stone blocks",
-              "straight highway",
-              "cambered slope",
-              "drainage ditches"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A shows tightly fitted stone blocks laid in a straight, gently curved (cambered) surface with side drainage ditches so rainwater ran straight off and armies and carts never sank in mud."
           },
           {
@@ -563,7 +522,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Wealthy Romano-British elites lay colourful dolphin mosaic floors in grand villas",
@@ -577,7 +536,7 @@
               4,
               2
             ],
-            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why?",
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -603,16 +562,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_romans/assets/task3_svg_l05.svg",
+            "visualCaption": "Diagram Clue: Cambered 4-layer roads & fresh aqueduct water",
             "prompt": "How did Roman engineers build roads and water systems that transformed travel and hygiene in British towns?",
             "starter": "Roman engineers transformed travel and town hygiene across Britain by building...",
-            "wordBank": [
-              "groma",
-              "cambered",
-              "aqueducts",
-              "strigil"
-            ],
+            "wordBank": [],
             "modelAnswer": "Roman roads sloped gently downwards from the middle to side ditches (a camber) so heavy British rainwater ran straight off instead of turning the road into deep mud."
           },
           {
@@ -620,16 +576,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Perspectives",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Wealthy Villa Owner",
-                "prompt": "How have hypocaust heating, mosaics, and steam baths changed your life?"
+                "name": "Wealthy Villa Owner",
+                "prompt": "How have hypocaust heating, mosaics, and steam baths changed your life?",
+                "starter": "Living inside a stone country villa with mosaic floors and underfloor hypocaust heating feels..."
               },
               {
-                "name": "Person B: Countryside Roundhouse Farmer",
-                "prompt": "Why has everyday farm life stayed mostly the same for your family?"
+                "name": "Countryside Roundhouse Farmer",
+                "prompt": "Why has everyday farm life stayed mostly the same for your family?",
+                "starter": "Out on our rural farm far from town markets, our daily work still looks much like earlier times because..."
               }
             ],
             "viewpoints": [
@@ -649,14 +607,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Roman roads, baths, and towns change life in Britain?",
             "starter": "Roman rule brought dramatic changes to Britain's towns and wealthy homes, yet everyday life did not change equally for everyone because...",
             "wordBank": [
-              "villas",
-              "Aquae Sulis",
-              "nine out of ten",
-              "roundhouses"
+              "villas Aquae Sulis nine out of ten roundhouses"
             ],
             "modelAnswer": "Roman engineers transformed British towns by building 10,000 miles of straight, cambered stone roads, piping clean water along aqueducts into bathhouses like Aquae Sulis, and heating stone villas with underfloor hypocaust furnaces. Wealthy Romano-British families walked on colourful mosaic floors made from tiny tesserae cubes and shopped at bustling forums. However, life changed much less in the countryside, where nearly nine out of ten people carried on farming around thatched roundhouses."
           }
@@ -675,19 +630,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Primary Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_romans/assets/honorius_gold_solidus_coin.jpg",
-            "sourceAlt": "Source A: Gold Solidus Coin of Emperor Honorius & Zosimus's Account of AD 410",
+            "sourceAlt": "Source A: Gold Solidus Coin of Emperor Honorius & Zosimus's Account of AD 410 (c. AD 395–410)",
             "sourceCaption": "Source A: Gold Solidus Coin of Emperor Honorius & Zosimus's Account of AD 410 (c. AD 395–410)",
-            "sourceClue": "Zosimus (New History 6.10, AD 410): With enemy armies attacking Italy and Gaul, \"Honorius wrote letters to the cities in Britain, bidding them to guard themselves.\"",
+            "sourceClue": "Zosimus on AD 410: \"The barbarians above the Rhine attacked everywhere at once, and Honorius wrote letters to the cities in Britain, bidding them to guard themselves and look to their own safety.\"",
             "prompt": "Read Zosimus's words beside Emperor Honorius's gold coin in Source A. Why couldn't Honorius send legions to Britain in AD 410?",
             "starter": "Looking closely at Source A, Emperor Honorius could not send fresh soldiers to defend Britain in AD 410 because...",
-            "wordBank": [
-              "Emperor Honorius",
-              "AD 410",
-              "Visigoths",
-              "defend themselves"
-            ],
+            "wordBank": [],
             "modelAnswer": "Source A pairs Emperor Honorius's gold coin with Zosimus's AD 410 account explaining that enemy armies like the Visigoths were attacking Italy itself, leaving no spare legions to defend Britain."
           },
           {
@@ -695,7 +645,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Farmers rediscover the buried Hoxne and Mildenhall silver hoards centuries later",
@@ -709,7 +659,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why?",
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -735,16 +685,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause & Consequence",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_romans/assets/task3_svg_l06.svg",
+            "visualCaption": "Diagram Clue: AD 410 collapse of coins vs. lasting Roman legacies today",
             "prompt": "Why did the Roman army leave Britain around AD 410, and what happened to Roman coins and stone bathhouses afterwards?",
             "starter": "The Roman army marched away from Britain around AD 410 because the Roman Empire...",
-            "wordBank": [
-              "Visigoths",
-              "Emperor Honorius",
-              "AD 410",
-              "bathhouses"
-            ],
+            "wordBank": [],
             "modelAnswer": "Town names ending in -chester, -caster, or -cester (such as Manchester, Lancaster, Colchester, Chester, and Cirencester) come from the Latin word castra, meaning a Roman army camp or fort!"
           },
           {
@@ -752,16 +699,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Perspectives",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Romano-British Citizen in AD 410",
-                "prompt": "Why is your family burying silver coins and pepper pots underground?"
+                "name": "Romano-British Citizen in AD 410",
+                "prompt": "Why is your family burying silver coins and pepper pots underground?",
+                "starter": "With Roman troops sailing away in AD 410 and raiders attacking the coast, our family buried silver hoards because..."
               },
               {
-                "name": "Person B: Modern British Schoolchild Today",
-                "prompt": "Which Roman inventions, city names, and words do we still use every day?"
+                "name": "Modern British Schoolchild Today",
+                "prompt": "Which Roman inventions, city names, and words do we still use every day?",
+                "starter": "Looking around a modern British town today, we still use Roman legacies such as..."
               }
             ],
             "viewpoints": [
@@ -781,14 +730,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why did the Romans leave Britain, and what did they leave behind?",
             "starter": "Even though the Roman legions marched away in AD 410, Rome changed Britain forever by leaving behind...",
             "wordBank": [
-              "Londinium",
-              "castra",
-              "Latin",
-              "12-month calendar"
+              "Londinium castra Latin 12-month calendar"
             ],
             "modelAnswer": "The Roman army left Britain around AD 410 because Picts, Scotti, and Saxons were raiding Britain's coasts at the same time enemy armies attacked Italy, forcing Emperor Honorius to tell British towns to defend themselves. Although bathhouses crumbled and anxious families buried treasures like the Hoxne Hoard, Rome left a huge legacy we still use every day—including cities like London and Chester, straight highways, our ABC alphabet, Roman numerals, and the twelve-month calendar."
           }

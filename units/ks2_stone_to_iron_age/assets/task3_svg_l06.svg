@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#78350f" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">IRON AGE CHAIN OF CHANGE</text>
+  <!-- Box 1 -->
+  <rect x="14" y="27" width="192" height="44" rx="5" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+  <text x="110" y="41" text-anchor="middle" font-size="7.5" font-weight="800" fill="#0f172a">1. IRON PLOUGHSHARES &amp; QUERNS</text>
+  <text x="110" y="53" text-anchor="middle" font-size="6.6" fill="#334155">Hard iron tips cut heavy damp clay soil cleanly;</text>
+  <text x="110" y="63" text-anchor="middle" font-size="6.6" fill="#334155">rotary quern stones grind flour much faster</text>
+  <text x="110" y="81" text-anchor="middle" font-size="10" font-weight="800" fill="#b45309">&darr;</text>
+  <!-- Box 2 -->
+  <rect x="14" y="86" width="192" height="44" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="110" y="100" text-anchor="middle" font-size="7.5" font-weight="800" fill="#065f46">2. EXTRA WHEAT &amp; LARGER TRIBES</text>
+  <text x="110" y="112" text-anchor="middle" font-size="6.6" fill="#0f172a">More food stored in deep grain pits &rarr;</text>
+  <text x="110" y="122" text-anchor="middle" font-size="6.6" fill="#0f172a">British population climbs &rarr; rival tribes form</text>
+  <text x="110" y="140" text-anchor="middle" font-size="10" font-weight="800" fill="#b45309">&darr;</text>
+  <!-- Box 3: Maiden Castle Ramparts -->
+  <rect x="14" y="145" width="192" height="88" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/>
+  <text x="110" y="159" text-anchor="middle" font-size="7.5" font-weight="800" fill="#78350f">3. MAIDEN CASTLE HILLFORT (DORSET)</text>
+  <path d="M24,208 L44,185 L56,208 L76,180 L90,208 L130,208 L144,180 L164,208 L176,185 L196,208 Z" fill="#d97706" fill-opacity="0.28" stroke="#78350f" stroke-width="1.3"/>
+  <polygon points="98,208 110,188 122,208" fill="#78350f"/>
+  <text x="110" y="218" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0f172a">Multiple steep chalk ditches &amp; wooden gates</text>
+  <text x="110" y="228" text-anchor="middle" font-size="6.4" fill="#334155">Protected families, cattle, gold torcs &amp; winter wheat!</text>
+</svg>

@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -373,18 +399,49 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Explain what the Rosetta Stone is and how Jean-François Champollion cracked hieroglyphs in 1822.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "For centuries nobody could read Egyptian hieroglyphs, until the Rosetta Stone changed everything because..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>196 BC</span> <span class="wb-chip"><span class="wb-box"></span>1799</span> <span class="wb-chip"><span class="wb-box"></span>Ancient Greek</span> <span class="wb-chip"><span class="wb-box"></span>cartouches</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">CRACKING THE ROSETTA STONE (1822)</text>
+  <!-- Carved Dark Slab -->
+  <path d="M52,27 L172,27 L180,202 L44,202 L40,65 Z" fill="#334155" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Top Band -->
+  <rect x="52" y="34" width="114" height="46" rx="2" fill="#475569" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="109" y="47" text-anchor="middle" font-size="7" font-weight="800" fill="#fde68a">1. HIEROGLYPHS</text>
+  <rect x="73" y="53" width="72" height="19" rx="9" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="109" y="65" text-anchor="middle" font-size="6.8" font-weight="800" fill="#78350f">[ P T O L E M Y ]</text>
+  <!-- Middle Band -->
+  <rect x="50" y="86" width="120" height="48" rx="2" fill="#475569" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="110" y="102" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">2. DEMOTIC SCRIPT</text>
+  <text x="110" y="116" text-anchor="middle" font-size="6.5" fill="#e2e8f0">Everyday cursive ink writing</text>
+  <!-- Bottom Band -->
+  <rect x="48" y="140" width="126" height="54" rx="2" fill="#1e3a8a" stroke="#93c5fd" stroke-width="0.9"/>
+  <text x="111" y="156" text-anchor="middle" font-size="7" font-weight="800" fill="#fde68a">3. ANCIENT GREEK (READABLE!)</text>
+  <text x="111" y="170" text-anchor="middle" font-size="6.6" fill="#fff">Scholars could read the Greek &rarr;</text>
+  <text x="111" y="182" text-anchor="middle" font-size="6.6" font-weight="700" fill="#bbf7d0">Named King Ptolemy &amp; Cleopatra!</text>
+  <!-- Bottom Key -->
+  <rect x="12" y="209" width="196" height="26" rx="4" fill="#fff" stroke="#0f172a"/>
+  <text x="110" y="220" text-anchor="middle" font-size="6.7" font-weight="800" fill="#0f172a">Champollion (1822): Realised glyphs stood for SOUNDS</text>
+  <text x="110" y="230" text-anchor="middle" font-size="6.3" fill="#334155">as well as pictures — unlocking 3,000 years of history!</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: 3 scripts on the Rosetta Stone unlocked royal cartouches</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Explain what the Rosetta Stone is and how Jean-François Champollion cracked hieroglyphs in 1822.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "For centuries nobody could read Egyptian hieroglyphs, until the Rosetta Stone changed everything because..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>196 BC</span> <span class="wb-chip"><span class="wb-box"></span>1799</span> <span class="wb-chip"><span class="wb-box"></span>Ancient Greek</span> <span class="wb-chip"><span class="wb-box"></span>cartouches</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +452,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Temple Scribe in Thebes</div>
           <div class="head-prompt">Why did you train for years to master 700 hieroglyphs, papyrus, and maths?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;After years of training in temple school, mastering 700 hieroglyphs and papyrus rolls lets me...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Jean-François Champollion (1822)</div>
           <div class="head-prompt">How did royal cartouches and Greek on the Rosetta Stone unlock hieroglyphs?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Because the Rosetta Stone carved the same message in Greek, matching the royal cartouches proved...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">KV62 TREASURES &amp; CLEOPATRA VII (30 BC)</text>
+  <!-- KV62 Top -->
+  <rect x="11" y="26" width="198" height="84" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+  <text x="110" y="39" text-anchor="middle" font-size="7.2" font-weight="800" fill="#78350f">1. VALLEY OF THE KINGS: KV62 (1922)</text>
+  <path d="M22,52 L54,52 L54,68 L74,68 L74,84 L196,84 L196,102 L22,102 Z" fill="#e2e8f0" stroke="#475569"/>
+  <rect x="88" y="88" width="100" height="11" fill="#fde68a" stroke="#b45309"/>
+  <text x="138" y="96" text-anchor="middle" font-size="6.2" font-weight="800" fill="#78350f">5,398 Untouched Treasures!</text>
+  <text x="130" y="61" font-size="6.4" font-weight="700" fill="#0f172a">Water Boy Hussein Abd el-Rassul</text>
+  <text x="130" y="72" font-size="6.4" fill="#334155">spotted first stone step under sand</text>
+  <!-- Cleopatra Bottom -->
+  <rect x="11" y="117" width="198" height="118" rx="5" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.2"/>
+  <text x="110" y="130" text-anchor="middle" font-size="7.2" font-weight="800" fill="#1e3a8a">2. QUEEN CLEOPATRA VII &amp; ROME (30 BC)</text>
+  <rect x="20" y="138" width="180" height="40" rx="4" fill="#fff" stroke="#93c5fd"/>
+  <text x="110" y="151" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">Skilled Polyglot Pharaoh</text>
+  <text x="110" y="162" text-anchor="middle" font-size="6.4" fill="#334155">Spoke 9 languages; allied with Caesar &amp; Mark Antony</text>
+  <text x="110" y="172" text-anchor="middle" font-size="6.4" fill="#334155">to keep independent Egypt rich and strong</text>
+  <text x="110" y="191" text-anchor="middle" font-size="8.5" font-weight="800" fill="#991b1b">&darr; 31–30 BC Defeat at Actium</text>
+  <rect x="20" y="197" width="180" height="31" rx="4" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="110" y="210" text-anchor="middle" font-size="6.8" font-weight="800" fill="#991b1b">EGYPT BECOMES ROMAN PROVINCE</text>
+  <text x="110" y="221" text-anchor="middle" font-size="6.3" fill="#0f172a">End of 3,000 years of independent Pharaoh rule</text>
+</svg>

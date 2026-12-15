@@ -11,6 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const crypto = require('crypto');
+const { KS2_TASK3_SVGS, KS2_HEAD_STARTERS } = require('./components/ks2_task3_svgs.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'data', 'ks2_workbook_tasks');
@@ -524,13 +525,21 @@ function buildSixLessonUnit(unitCfg) {
       unitCfg.preferDataT1T3 && dTasks[1] && dTasks[1].model_answer
         ? cleanText(dTasks[1].model_answer)
         : cleanText(g.answers.task3);
+    const padL = String(L).padStart(2, '0');
+    const relSvg = `/units/${unitId}/assets/task3_svg_l${padL}.svg`;
+    const hasSvg = fs.existsSync(path.join(ROOT, 'public', relSvg.replace(/^\/+/, '')));
+    const svgMeta = KS2_TASK3_SVGS[unitId] && KS2_TASK3_SVGS[unitId][L - 1];
+    const headStarters = KS2_HEAD_STARTERS[unitId] && KS2_HEAD_STARTERS[unitId][L - 1];
 
     const t4TitleRaw = (box4.match(/<div class="task-title">([\s\S]*?)<\/div>/) || [, ''])[1];
     const t4Title = stripLeadingBadgeLabel(t4TitleRaw, /^TASK\s*4\s*/i);
     const personas = [...box4.matchAll(/<div class="head-card">[\s\S]*?<div class="head-name">([\s\S]*?)<\/div>[\s\S]*?<div class="head-prompt">([\s\S]*?)<\/div>/g)].map(
-      (m) => ({
+      (m, pIdx) => ({
         name: cleanText(m[1]).replace(/^🗣\s*/, ''),
         prompt: cleanText(m[2]),
+        ...(headStarters && (pIdx === 0 ? headStarters.starterA : headStarters.starterB)
+          ? { starter: pIdx === 0 ? headStarters.starterA : headStarters.starterB }
+          : {}),
       }),
     );
     const viewpoints = override
@@ -583,8 +592,9 @@ function buildSixLessonUnit(unitCfg) {
             taskNum: 3,
             side: 'Side 2',
             type: 'investigation',
-            badge: 'Investigation',
+            badge: hasSvg ? 'Visual Investigation' : 'Investigation',
             title: t3Title,
+            ...(hasSvg ? { visualSvgUrl: relSvg, visualCaption: (svgMeta && svgMeta.caption) || t3Title } : {}),
             prompt: t3Question,
             starter: t3Scaf.starter,
             wordBank: t3Scaf.wordBank,

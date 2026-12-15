@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">HOW WE KNOW PAID WORKERS BUILT GIZA</text>
+  <!-- Center Pyramid -->
+  <polygon points="110,30 58,92 162,92" fill="#fde68a" stroke="#b45309" stroke-width="1.6"/>
+  <text x="110" y="75" text-anchor="middle" font-size="7.2" font-weight="800" fill="#78350f">GREAT PYRAMID</text>
+  <text x="110" y="86" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0f172a">2.3 million blocks</text>
+  <!-- Evidence Cards -->
+  <rect x="11" y="100" width="95" height="60" rx="5" fill="#fff" stroke="#047857" stroke-width="1.2"/>
+  <text x="58" y="114" text-anchor="middle" font-size="7" font-weight="800" fill="#065f46">1. BAKERY TOWN</text>
+  <text x="58" y="126" text-anchor="middle" font-size="6.4" fill="#334155">Heit el-Ghurab fed</text>
+  <text x="58" y="136" text-anchor="middle" font-size="6.4" fill="#334155">crews 4,000 loaves,</text>
+  <text x="58" y="146" text-anchor="middle" font-size="6.4" fill="#334155">prime beef &amp; Nile fish</text>
+
+  <rect x="114" y="100" width="95" height="60" rx="5" fill="#fff" stroke="#1e3a8a" stroke-width="1.2"/>
+  <text x="161" y="114" text-anchor="middle" font-size="7" font-weight="800" fill="#1e3a8a">2. MEDICAL CARE</text>
+  <text x="161" y="126" text-anchor="middle" font-size="6.4" fill="#334155">Broken bones found in</text>
+  <text x="161" y="136" text-anchor="middle" font-size="6.4" fill="#334155">worker graves had been</text>
+  <text x="161" y="146" text-anchor="middle" font-size="6.4" fill="#334155">splinted &amp; healed well</text>
+
+  <rect x="11" y="166" width="95" height="64" rx="5" fill="#fff" stroke="#b45309" stroke-width="1.2"/>
+  <text x="58" y="180" text-anchor="middle" font-size="7" font-weight="800" fill="#78350f">3. WORK CREW NAMES</text>
+  <text x="58" y="192" text-anchor="middle" font-size="6.4" fill="#334155">Red paint inside rocks:</text>
+  <text x="58" y="203" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0f172a">"Friends of Khufu!"</text>
+  <text x="58" y="214" text-anchor="middle" font-size="6.2" fill="#475569">Proud, willing teams</text>
+
+  <rect x="114" y="166" width="95" height="64" rx="5" fill="#fff" stroke="#7c2d12" stroke-width="1.2"/>
+  <text x="161" y="180" text-anchor="middle" font-size="7" font-weight="800" fill="#7c2d12">4. OLD SLAVE MYTH</text>
+  <text x="161" y="192" text-anchor="middle" font-size="6.4" fill="#334155">Greek writer Herodotus</text>
+  <text x="161" y="203" text-anchor="middle" font-size="6.4" fill="#334155">visited 2,000 yrs later</text>
+  <text x="161" y="214" text-anchor="middle" font-size="6.4" font-weight="700" fill="#991b1b">&amp; guessed wrongly!</text>
+</svg>

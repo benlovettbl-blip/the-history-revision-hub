@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -373,18 +399,56 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Why did the Roman army leave Britain around AD 410, and what happened to Roman coins and stone bathhouses afterwards?</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "The Roman army marched away from Britain around AD 410 because the Roman Empire..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Visigoths</span> <span class="wb-chip"><span class="wb-box"></span>Emperor Honorius</span> <span class="wb-chip"><span class="wb-box"></span>AD 410</span> <span class="wb-chip"><span class="wb-box"></span>bathhouses</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#7c2d12" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c2d12">AD 410 DEPARTURE &amp; ROMAN LEGACY</text>
+  <!-- Top: Why Left -->
+  <rect x="11" y="26" width="198" height="44" rx="4" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="110" y="39" text-anchor="middle" font-size="7.1" font-weight="800" fill="#991b1b">WHY LEGIONS LEFT (c. AD 410)</text>
+  <text x="110" y="51" text-anchor="middle" font-size="6.4" fill="#0f172a">Raids hit Britain while armies were pulled to guard Rome;</text>
+  <text x="110" y="61" text-anchor="middle" font-size="6.4" font-weight="700" fill="#7c2d12">Honorius told towns: defend yourselves!</text>
+  <!-- Middle: What Ended vs What Lasted -->
+  <rect x="11" y="77" width="96" height="114" rx="5" fill="#f8fafc" stroke="#64748b"/>
+  <text x="59" y="90" text-anchor="middle" font-size="7" font-weight="800" fill="#334155">WHAT STOPPED</text>
+  <text x="59" y="106" text-anchor="middle" font-size="6.4" fill="#0f172a">• No Roman gold coins</text>
+  <text x="59" y="117" text-anchor="middle" font-size="6.2" fill="#475569">paid to garrison towns</text>
+  <text x="59" y="133" text-anchor="middle" font-size="6.4" fill="#0f172a">• Families buried</text>
+  <text x="59" y="144" text-anchor="middle" font-size="6.2" fill="#475569">Hoxne silver hoards</text>
+  <text x="59" y="160" text-anchor="middle" font-size="6.4" fill="#0f172a">• Pipe baths &amp; villas</text>
+  <text x="59" y="171" text-anchor="middle" font-size="6.2" fill="#475569">slowly fell into ruin</text>
+
+  <rect x="113" y="77" width="96" height="114" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.3"/>
+  <text x="161" y="90" text-anchor="middle" font-size="7" font-weight="800" fill="#065f46">LASTING LEGACIES</text>
+  <text x="161" y="106" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0f172a">• Straight A-Roads</text>
+  <text x="161" y="117" text-anchor="middle" font-size="6.2" fill="#334155">(Watling St, Fosse Way)</text>
+  <text x="161" y="133" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0f172a">• "-chester" Cities</text>
+  <text x="161" y="144" text-anchor="middle" font-size="6.2" fill="#334155">(Manchester, Chester)</text>
+  <text x="161" y="160" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0f172a">• ABC &amp; Months</text>
+  <text x="161" y="171" text-anchor="middle" font-size="6.2" fill="#334155">(July, August, numbers)</text>
+  <!-- Bottom -->
+  <rect x="11" y="198" width="198" height="36" rx="5" fill="#0f172a"/>
+  <text x="110" y="213" text-anchor="middle" font-size="6.8" font-weight="800" fill="#fde68a">Nearly 400 years of Roman rule reshaped towns,</text>
+  <text x="110" y="224" text-anchor="middle" font-size="6.6" fill="#f8fafc">roads, writing, and daily life across Britain!</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: AD 410 collapse of coins vs. lasting Roman legacies today</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Why did the Roman army leave Britain around AD 410, and what happened to Roman coins and stone bathhouses afterwards?</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "The Roman army marched away from Britain around AD 410 because the Roman Empire..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Visigoths</span> <span class="wb-chip"><span class="wb-box"></span>Emperor Honorius</span> <span class="wb-chip"><span class="wb-box"></span>AD 410</span> <span class="wb-chip"><span class="wb-box"></span>bathhouses</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +459,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Romano-British Citizen in AD 410</div>
           <div class="head-prompt">Why is your family burying silver coins and pepper pots underground?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;With Roman troops sailing away in AD 410 and raiders attacking the coast, our family buried silver hoards because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Modern British Schoolchild Today</div>
           <div class="head-prompt">Which Roman inventions, city names, and words do we still use every day?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Looking around a modern British town today, we still use Roman legacies such as...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>

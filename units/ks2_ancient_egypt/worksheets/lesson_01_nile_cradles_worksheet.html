@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -373,18 +399,68 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Name the four earliest river civilisations and explain why Egypt needed the Nile’s Black Land.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Around 3500 BC, the world’s four earliest river civilisations grew beside giant rivers, including..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Ancient Sumer</span> <span class="wb-chip"><span class="wb-box"></span>inundation</span> <span class="wb-chip"><span class="wb-box"></span>Kemet</span> <span class="wb-chip"><span class="wb-box"></span>Deshret</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">4 RIVER CRADLES &amp; THE GIFT OF THE NILE</text>
+  <!-- 4 cradles strip -->
+  <rect x="10" y="25" width="97" height="24" rx="4" fill="#fef3c7" stroke="#b45309"/>
+  <text x="58" y="40" text-anchor="middle" font-size="6.7" font-weight="800" fill="#78350f">1. River Nile (Egypt)</text>
+  <rect x="113" y="25" width="97" height="24" rx="4" fill="#eff6ff" stroke="#1e3a8a"/>
+  <text x="161" y="40" text-anchor="middle" font-size="6.6" font-weight="700" fill="#1e3a8a">2. Tigris-Euphrates (Sumer)</text>
+  <rect x="10" y="54" width="97" height="24" rx="4" fill="#ecfdf5" stroke="#047857"/>
+  <text x="58" y="69" text-anchor="middle" font-size="6.7" font-weight="700" fill="#065f46">3. River Indus (S. Asia)</text>
+  <rect x="113" y="54" width="97" height="24" rx="4" fill="#fef2f2" stroke="#991b1b"/>
+  <text x="161" y="69" text-anchor="middle" font-size="6.7" font-weight="700" fill="#991b1b">4. Yellow River (Shang)</text>
+  <!-- Cross section of Egypt -->
+  <rect x="10" y="86" width="200" height="148" rx="5" fill="#fff" stroke="#78350f" stroke-width="1.2"/>
+  <text x="110" y="99" text-anchor="middle" font-size="7.4" font-weight="800" fill="#78350f">WHY EGYPT NEEDED THE RIVER NILE</text>
+  <!-- Left desert, middle silt/river, right desert -->
+  <rect x="16" y="106" width="44" height="84" fill="#fde68a" stroke="#d97706"/>
+  <text x="38" y="142" text-anchor="middle" font-size="6.6" font-weight="800" fill="#92400e">DESHRET</text>
+  <text x="38" y="153" text-anchor="middle" font-size="6.1" fill="#78350f">Dry Red</text>
+  <text x="38" y="162" text-anchor="middle" font-size="6.1" fill="#78350f">Desert</text>
+
+  <rect x="60" y="106" width="32" height="84" fill="#475569" stroke="#1e293b"/>
+  <text x="76" y="146" text-anchor="middle" font-size="6.3" font-weight="800" fill="#fff">KEMET</text>
+  <text x="76" y="156" text-anchor="middle" font-size="5.8" fill="#cbd5e1">Black</text>
+  <text x="76" y="165" text-anchor="middle" font-size="5.8" fill="#cbd5e1">Mud</text>
+
+  <rect x="92" y="106" width="36" height="84" fill="#3b82f6" stroke="#1d4ed8"/>
+  <text x="110" y="149" text-anchor="middle" font-size="7.2" font-weight="800" fill="#fff">NILE</text>
+  <text x="110" y="160" text-anchor="middle" font-size="5.8" fill="#eff6ff">Floods</text>
+
+  <rect x="128" y="106" width="32" height="84" fill="#475569" stroke="#1e293b"/>
+  <text x="144" y="146" text-anchor="middle" font-size="6.3" font-weight="800" fill="#fff">KEMET</text>
+  <text x="144" y="156" text-anchor="middle" font-size="5.8" fill="#cbd5e1">Wheat</text>
+  <text x="144" y="165" text-anchor="middle" font-size="5.8" fill="#cbd5e1">&amp; Flax</text>
+
+  <rect x="160" y="106" width="44" height="84" fill="#fde68a" stroke="#d97706"/>
+  <text x="182" y="142" text-anchor="middle" font-size="6.6" font-weight="800" fill="#92400e">DESHRET</text>
+  <text x="182" y="153" text-anchor="middle" font-size="6.1" fill="#78350f">Dry Red</text>
+  <text x="182" y="162" text-anchor="middle" font-size="6.1" fill="#78350f">Desert</text>
+
+  <text x="110" y="207" text-anchor="middle" font-size="6.8" font-weight="700" fill="#065f46">Annual Inundation + Shaduf Irrigation = Crops All Year</text>
+  <text x="110" y="220" text-anchor="middle" font-size="6.4" fill="#334155">Without the Nile flood, dry Sahara sand covers Egypt!</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: 4 river cradles + fertile Nile Black Land (Kemet)</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Name the four earliest river civilisations and explain why Egypt needed the Nile’s Black Land.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Around 3500 BC, the world’s four earliest river civilisations grew beside giant rivers, including..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Ancient Sumer</span> <span class="wb-chip"><span class="wb-box"></span>inundation</span> <span class="wb-chip"><span class="wb-box"></span>Kemet</span> <span class="wb-chip"><span class="wb-box"></span>Deshret</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +471,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Farmer on the Black Land (Kemet)</div>
           <div class="head-prompt">How do the summer flood and your wooden shaduf keep your family fed?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Each summer, the River Nile flood and my wooden shaduf keep our Black Land crops growing because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Nile River Boat Captain</div>
           <div class="head-prompt">How do river currents and north breezes help connect Upper and Lower Egypt?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Sailing wooden grain boats along the Nile connects Upper and Lower Egypt because going north we...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>

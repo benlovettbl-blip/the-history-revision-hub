@@ -21,9 +21,11 @@ const {
   getKs2WorksheetCss,
   renderKs2TwoPageMissionHtml,
   buildKs2SingleWorksheetDocument,
+  buildKs2MasterWorkbookDocument,
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,
 } = require('./components/ks2_worksheet_engine.cjs');
+const { exportUnitTask3Svgs } = require('./components/ks2_task3_svgs.cjs');
 const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -534,6 +536,7 @@ function renderTwoPageMissionHtml(lesson, idx, pageNumStart, totalPages, pageCla
   const srcA = (lesson.sources && lesson.sources[0]) || {};
   const srcImg = getBase64Asset(srcA.image || srcA.src || lesson.narrative_blocks?.[0]?.image);
   return renderKs2TwoPageMissionHtml({
+    unitId: 'ks2_romans',
     unitKickerPrefix: 'KS2 ROMANS IN BRITAIN',
     lesson,
     idx,
@@ -574,152 +577,32 @@ function buildMasterWorkbookHtml(unitData) {
     .map((l, idx) => renderTwoPageMissionHtml(l, idx, 3 + idx * 2, 16, 'wb-page'))
     .join('\n');
 
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 The Romans in Britain • 16-Page Master Pupil Workbook (55 BC–AD 410)</title>
-  ${KS2_WORKSHEET_FONT_LINK}
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>${SHARED_WORKSHEET_CSS}</style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 The Romans in Britain • 16-Page Master Pupil Workbook</div>
-    <div>
-      <a href="/?view=lessons&unit=ks2_romans">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_romans_pupil_workbook.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()" style="background:#f59e0b;color:#0f172a;border-color:#f59e0b;">🖨 Print Workbook</button>
-    </div>
-  </div>
-
-  <!-- PAGE 1: WORKBOOK FRONT COVER -->
-  <div class="wb-page">
-    <div style="background:linear-gradient(135deg,#451a03 0%,#7c2d12 100%); color:#fff; padding:5mm 6mm; border-radius:8px; text-align:center; border:2px solid #f59e0b;">
-      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:19pt; font-weight:900; margin:2mm 0;">THE ROMANS IN BRITAIN</h1>
-      <div style="font-family:'Lora',serif; font-style:italic; font-size:10pt; color:#ffedd5;">“How did the Roman Empire conquer Britain and change life on our island forever?”</div>
-    </div>
-    <img src="${heroImg}" alt="Roman legionaries with scutum shields" style="width:100%; height:56mm; object-fit:cover; object-position:center 35%; border-radius:7px; border:1.5px solid #cbd5e1;" />
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4mm; background:#fffbeb; border:1.5px solid #fcd34d; border-radius:6px; padding:3.5mm 4.5mm; font-size:9pt; font-weight:700;">
-      <div>Historian's Name: ___________________________</div>
-      <div>Class: _____________________________________</div>
-    </div>
-    <div style="border:1.2px solid #cbd5e1; border-radius:6px; overflow:hidden;">
-      <div style="background:#0f172a; color:#fff; font-size:8pt; font-weight:800; padding:2mm 3.5mm; text-transform:uppercase;">Your 6 Historical Detective Missions</div>
-      ${unitData.lessons
-        .map(
-          (l, i) => `
-        <div style="display:flex; justify-content:space-between; align-items:center; padding:2.1mm 3.5mm; font-size:8.2pt; border-top:1px solid #e2e8f0;">
-          <span><strong>Mission 0${i + 1}:</strong> ${escapeHtml(l.title.replace(/^Enquiry\s*\d+:\s*/i, ''))}</span>
-          <span style="font-weight:700; color:#7c2d12;">pp. ${3 + i * 2}–${4 + i * 2}  ☐</span>
-        </div>`
-        )
-        .join('')}
-    </div>
-    <div class="ws-foot">
-      <span>Print Spec: A3 Saddle-Stitch Booklet (4 Sheets) or A4 Stapled</span>
-      <span class="ws-pg">Page 1 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 2: HISTORIAN GUIDE & REFERENCE MAP -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>HOW TO WORK LIKE A HISTORIAN &amp; UNIT REFERENCE MAP</span>
-      <span>KEY STAGE 2</span>
-    </div>
-    <div style="background:#f8fafc; border:1.2px solid #cbd5e1; border-left:4px solid #1e3a8a; border-radius:6px; padding:2.8mm 3.5mm; margin:2mm 0;">
-      <div style="font-size:8.2pt; font-weight:800; color:#0f172a; margin-bottom:1mm;">How to Work Like a Key Stage 2 Historian</div>
-      <p style="font-size:7.6pt; line-height:1.36; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the phonetic syllable guide at the top of each mission. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clue:</strong> Look closely at every primary source detail before writing. &nbsp;&bull;&nbsp; <strong>3. Build Strong Sentences:</strong> Use the <em>Sentence Starter</em> and tick off words from the <strong>Historian Word Bank</strong>!</p>
-    </div>
-    <div style="flex:1; display:flex; align-items:center; justify-content:center; border:1.2px solid #cbd5e1; border-radius:6px; padding:2mm; background:#f8fafc;">
-      <img src="${mapImg}" alt="Map of Roman Britain" style="max-height:192mm; max-width:100%; object-fit:contain;" />
-    </div>
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 2 of 16</span>
-    </div>
-  </div>
-
-  ${missionsHtml}
-
-  <!-- PAGE 15: GRAND FINALE SYNOPTIC REVIEW -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>GRAND FINALE • ROMAN PLACE-NAME &amp; LEGACY DETECTIVE</span>
-      <span>WHOLE-UNIT REVIEW</span>
-    </div>
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge amber">FINALE A</span> Roman Town Name Decoder • Match the Roman Name to Today's British City!</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.5mm; font-size:8.3pt;">
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">1. <strong>Londinium</strong> &rarr; _____________________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">2. <strong>Camulodunum</strong> &rarr; ___________________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">3. <strong>Aquae Sulis</strong> &rarr; ____________________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">4. <strong>Eboracum</strong> &rarr; ______________________</div>
-      </div>
-      <div style="font-size:7.5pt; color:#475569; margin-top:2mm;"><em>City Bank: York • Bath • London • Colchester</em></div>
-    </div>
-
-    <div class="task-box challenge" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:3mm 0;">
-      <div>
-        <div class="task-title"><span class="t-badge purple">FINALE B</span> Your Final Verdict • Answering the Whole-Unit Big Question</div>
-        <p class="q-item"><strong>“How did the Roman Empire conquer Britain and change life on our island forever?”</strong></p>
-        <div class="scaffold-bar">Write your best paragraph bringing together clues from <strong>AD 43</strong>, <strong>Queen Boudicca</strong>, <strong>Hadrian's Wall</strong>, <strong>Roman towns &amp; villas</strong>, and <strong>Roman legacies today</strong>!</div>
-      </div>
-      <div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-      </div>
-    </div>
-
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 15 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 16: BACK COVER CERTIFICATE -->
-  <div class="wb-page">
-    <div style="flex:1; border:4px double #b45309; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
-      <div>
-        <div style="font-size:8.5pt; font-weight:800; color:#7c2d12; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
-        <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:#451a03; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
-        <div style="font-family:'Lora',serif; font-style:italic; font-size:11pt; color:#92400e;">The Romans in Britain (55 BC – AD 410)</div>
-      </div>
-
-      <div>
-        <p style="font-size:10pt; color:#334155; margin-bottom:5mm;">This certificate proudly recognises that</p>
-        <div style="border-bottom:2px solid #0f172a; width:80%; margin:0 auto 5mm; height:10mm;"></div>
-        <p style="font-family:'Lora',serif; font-size:9.8pt; line-height:1.6; color:#1e293b; max-width:140mm; margin:0 auto;">
-          has completed all <strong>Six Historical Enquiries</strong>—investigating Iron Age Celtic hillforts and roundhouses, Emperor Claudius's AD 43 invasion, Queen Boudicca's rebellion, Hadrian's Wall and Vindolanda's wooden letters, Roman roads and bathhouses, and Rome's lasting legacy in Britain today.
-        </p>
-      </div>
-
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:6mm; font-size:9pt; font-weight:700; color:#334155;">
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Class Teacher Signature</div>
-        </div>
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Date Awarded</div>
-        </div>
-      </div>
-    </div>
-    <div class="ws-foot" style="margin-top:3mm;">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 16 of 16</span>
-    </div>
-  </div>
-</body>
-</html>`;
+  return buildKs2MasterWorkbookDocument({
+    unitId: 'ks2_romans',
+    shortTitle: 'The Romans in Britain',
+    subtitle: 'Roman Britain & Legacy',
+    dateBadge: '55 BC–AD 410',
+    enquiry: 'How did the Roman Empire conquer Britain and change life on our island forever?',
+    heroImg,
+    heroAlt: 'Roman legionaries with scutum shields',
+    heroPos: 'center 35%',
+    mapImg,
+    mapTitle: 'Map of Roman Britain',
+    accent: '#7c2d12',
+    accentDark: '#451a03',
+    lessons: unitData.lessons,
+    missionsHtml,
+    finaleTitle: 'GRAND FINALE • ROMAN PLACE-NAME & LEGACY DETECTIVE',
+    finalePairs: [
+      { left: 'Londinium', right: 'London' },
+      { left: 'Camulodunum', right: 'Colchester' },
+      { left: 'Aquae Sulis', right: 'Bath' },
+      { left: 'Eboracum', right: 'York' },
+    ],
+    finalePromptClues: "AD 43, Queen Boudicca, Hadrian's Wall, Roman towns & villas, and Roman legacies today",
+    certDesc: "has completed all <strong>Six Historical Enquiries</strong>—investigating Iron Age Celtic hillforts and roundhouses, Emperor Claudius's AD 43 invasion, Queen Boudicca's rebellion, Hadrian's Wall and Vindolanda's wooden letters, Roman roads and bathhouses, and Rome's lasting legacy in Britain today.",
+    css: SHARED_WORKSHEET_CSS,
+  });
 }
 
 // ============================================================================
@@ -1218,8 +1101,10 @@ async function main() {
   const buildAll = process.argv.includes('--all');
   const textbookOnly = process.argv.includes('--textbook-only');
   const worksheetsOnly = process.argv.includes('--worksheets-only');
+  const streamA = process.argv.includes('--stream-a');
   try {
-    if (buildAll || textbookOnly) {
+    exportUnitTask3Svgs('ks2_romans');
+    if ((buildAll || textbookOnly) && !streamA) {
       console.log('🖨️  1/6 Compiling 16-Page Illustrated Classroom Textbook (v4)...');
       await compileKs2IllustratedTextbook('ks2_romans');
       if (textbookOnly) return;
@@ -1240,13 +1125,15 @@ async function main() {
     if (worksheetsOnly) return;
 
     console.log('🖨️  Compiling 16-Page Master Pupil Workbook (ks2_romans)...');
-    await auditAndPrintPdf(
+    await auditAndPrintKs2Pdf(
       browser,
       buildMasterWorkbookHtml(unitData),
-      [path.join(PUB_UNIT_DIR, 'pupil_workbook.html')],
+      [path.join(PUB_UNIT_DIR, 'pupil_workbook.html'), path.join(SRC_UNIT_DIR, 'pupil_workbook.html')],
       [path.join(PUB_PDF_DIR, 'ks2_romans_pupil_workbook.pdf'), path.join(PUB_ROMANS_PDF_DIR, 'ks2_romans_pupil_workbook.pdf')],
-      '.wb-page'
+      '.wb-page',
+      16
     );
+    if (streamA) return;
 
     // Retrieval Companions are owned by the unified Gen-2 engine: node scripts/generate_retrieval_companion.cjs <unit>
     if (buildAll && process.env.ALLOW_LEGACY_COMPANION) {

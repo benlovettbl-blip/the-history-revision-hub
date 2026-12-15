@@ -21,9 +21,11 @@ const {
   getKs2WorksheetCss,
   renderKs2TwoPageMissionHtml,
   buildKs2SingleWorksheetDocument,
+  buildKs2MasterWorkbookDocument,
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,
 } = require('./components/ks2_worksheet_engine.cjs');
+const { exportUnitTask3Svgs } = require('./components/ks2_task3_svgs.cjs');
 const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -537,6 +539,7 @@ function renderTwoPageMissionHtml(lesson, idx, pageNumStart, totalPages, pageCla
   const srcA = (lesson.sources && lesson.sources[0]) || {};
   const srcImg = getBase64Asset(srcA.image || srcA.src || lesson.narrative_blocks?.[0]?.image);
   return renderKs2TwoPageMissionHtml({
+    unitId: 'ks2_stone_to_iron_age',
     unitKickerPrefix: 'KS2 STONE AGE TO IRON AGE',
     lesson,
     idx,
@@ -577,145 +580,32 @@ function buildMasterWorkbookHtml(unitData) {
     .map((l, idx) => renderTwoPageMissionHtml(l, idx, 3 + idx * 2, 16, 'wb-page'))
     .join('\n');
 
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 Stone Age to Iron Age • 16-Page Master Pupil Workbook (c. 800,000 BC–AD 43)</title>
-  ${KS2_WORKSHEET_FONT_LINK}
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>${SHARED_WORKSHEET_CSS}</style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 Stone Age to Iron Age • 16-Page Master Pupil Workbook</div>
-    <div>
-      <a href="/?view=lessons&unit=ks2_stone_to_iron_age">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_stone_to_iron_age_pupil_workbook.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()" style="background:#f59e0b;color:#0f172a;border-color:#f59e0b;">🖨 Print Workbook</button>
-    </div>
-  </div>
-
-  <!-- PAGE 1: WORKBOOK FRONT COVER -->
-  <div class="wb-page">
-    <div style="background:linear-gradient(135deg,#292524 0%,#78350f 100%); color:#fff; padding:5mm 6mm; border-radius:8px; text-align:center; border:2px solid #f59e0b;">
-      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:18.5pt; font-weight:900; margin:2mm 0;">STONE AGE TO IRON AGE</h1>
-      <div style="font-family:'Lora',serif; font-style:italic; font-size:9.6pt; color:#fef3c7;">“How did life in Britain transform from Ice Age hunters to Neolithic farmers, Bronze Age smiths, and Iron Age tribes?”</div>
-    </div>
-    <img src="${heroImg}" alt="Stonehenge Solstice Sunrise" style="width:100%; height:56mm; object-fit:cover; object-position:center 78%; border-radius:7px; border:1.5px solid #cbd5e1;" />
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:4mm; background:#fffbeb; border:1.5px solid #fcd34d; border-radius:6px; padding:3.5mm 4.5mm; font-size:9pt; font-weight:700;">
-      <div>Historian's Name: ___________________________</div>
-      <div>Class: _____________________________________</div>
-    </div>
-    <div style="border:1.2px solid #cbd5e1; border-radius:6px; overflow:hidden;">
-      <div style="background:#0f172a; color:#fff; font-size:8pt; font-weight:800; padding:2mm 3.5mm; text-transform:uppercase;">Your 6 Prehistoric Detective Missions (c. 800,000 BC–AD 43)</div>
-      ${unitData.lessons
-        .map(
-          (l, i) => `
-        <div style="display:flex; justify-content:space-between; align-items:center; padding:2.1mm 3.5mm; font-size:8.1pt; border-top:1px solid #e2e8f0;">
-          <span><strong>Mission 0${i + 1}:</strong> ${escapeHtml(l.title.replace(/^Enquiry\s*\d+:\s*/i, ''))}</span>
-          <span style="font-weight:700; color:#78350f;">pp. ${3 + i * 2}–${4 + i * 2}  ☐</span>
-        </div>`
-        )
-        .join('')}
-    </div>
-    <div class="ws-foot">
-      <span>Print Spec: A3 Saddle-Stitch Booklet (4 Sheets) or A4 Stapled</span>
-      <span class="ws-pg">Page 1 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 2: HISTORIAN GUIDE & REFERENCE MAP -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>HOW TO WORK LIKE A HISTORIAN &amp; UNIT REFERENCE MAP</span>
-      <span>KEY STAGE 2</span>
-    </div>
-    <div style="background:#f8fafc; border:1.2px solid #cbd5e1; border-left:4px solid #1e3a8a; border-radius:6px; padding:2.8mm 3.5mm; margin:2mm 0;">
-      <div style="font-size:8.2pt; font-weight:800; color:#0f172a; margin-bottom:1mm;">How to Work Like a Key Stage 2 Historian</div>
-      <p style="font-size:7.6pt; line-height:1.36; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the phonetic syllable guide at the top of each mission. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clue:</strong> Look closely at every primary source detail before writing. &nbsp;&bull;&nbsp; <strong>3. Build Strong Sentences:</strong> Use the <em>Sentence Starter</em> and tick off words from the <strong>Historian Word Bank</strong>!</p>
-    </div>
-    <div style="flex:1; display:flex; align-items:center; justify-content:center; border:1.2px solid #cbd5e1; border-radius:6px; padding:2mm; background:#f8fafc;">
-      <img src="${mapImg}" alt="Map of Prehistoric Britain and Sunken Doggerland" style="max-height:192mm; max-width:100%; object-fit:contain;" />
-    </div>
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 2 of 16</span>
-    </div>
-  </div>
-
-  ${missionsHtml}
-
-  <!-- PAGE 15: GRAND FINALE SYNOPTIC REVIEW -->
-  <div class="wb-page">
-    <div class="ws-subhdr">
-      <span>GRAND FINALE • THREE PREHISTORIC AGES DETECTIVE</span>
-      <span>WHOLE-UNIT REVIEW</span>
-    </div>
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge amber">FINALE A</span> Site &amp; Discovery Decoder • Match Each Clue to Its Prehistoric Era!</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.5mm; font-size:8.2pt;">
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">1. <strong>Doggerland &amp; Star Carr</strong> &rarr; _______________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">2. <strong>Skara Brae &amp; Stonehenge</strong> &rarr; ______________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">3. <strong>Amesbury Archer &amp; Must Farm</strong> &rarr; _________</div>
-        <div style="padding:2mm; background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px;">4. <strong>Maiden Castle &amp; Gold Torcs</strong> &rarr; ____________</div>
-      </div>
-      <div style="font-size:7.5pt; color:#475569; margin-top:2mm;"><em>Answer Bank: Bronze Age • Mesolithic Stone Age • Iron Age • Neolithic Stone Age</em></div>
-    </div>
-
-    <div class="task-box challenge" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:3mm 0;">
-      <div>
-        <div class="task-title"><span class="t-badge purple">FINALE B</span> Your Final Verdict • Answering the Whole-Unit Big Question</div>
-        <p class="q-item"><strong>“How did life in Britain transform from Ice Age hunter-gatherers to Neolithic farmers, Bronze Age metalworkers, and Iron Age hillfort tribes?”</strong></p>
-        <div class="scaffold-bar">Write your best paragraph bringing together clues from <strong>Doggerland</strong>, <strong>Skara Brae</strong>, <strong>Stonehenge</strong>, <strong>the Amesbury Archer</strong>, <strong>Must Farm</strong>, and <strong>Maiden Castle</strong>!</div>
-      </div>
-      <div>
-        ${renderLines(8)}
-      </div>
-    </div>
-
-    <div class="ws-foot">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 15 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 16: BACK COVER CERTIFICATE -->
-  <div class="wb-page">
-    <div style="flex:1; border:4px double #78350f; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
-      <div>
-        <div style="font-size:8.5pt; font-weight:800; color:#78350f; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
-        <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:#431407; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
-        <div style="font-family:'Lora',serif; font-style:italic; font-size:11pt; color:#92400e;">Stone Age to Iron Age Britain — Hunter-Gatherers to Hillforts (c. 800,000 BC–AD 43)</div>
-      </div>
-
-      <div>
-        <p style="font-size:10pt; color:#334155; margin-bottom:5mm;">This certificate proudly recognises that</p>
-        <div style="border-bottom:2px solid #0f172a; width:80%; margin:0 auto 5mm; height:10mm;"></div>
-        <p style="font-family:'Lora',serif; font-size:9.8pt; line-height:1.6; color:#1e293b; max-width:140mm; margin:0 auto;">
-          has completed all <strong>Six Prehistoric Enquiries</strong>—investigating Ice Age flint handaxes and sunken Doggerland, Neolithic farming at Skara Brae, sarsens and Welsh bluestones at Stonehenge, Bronze Age smelting and the Amesbury Archer, waterlogged treasures at Must Farm, and Iron Age Celtic hillforts at Maiden Castle.
-        </p>
-      </div>
-
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:6mm; font-size:9pt; font-weight:700; color:#334155;">
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Class Teacher Signature</div>
-        </div>
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Date Awarded</div>
-        </div>
-      </div>
-    </div>
-    <div class="ws-foot" style="margin-top:3mm;">
-      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
-      <span class="ws-pg">Page 16 of 16</span>
-    </div>
-  </div>
-</body>
-</html>`;
+  return buildKs2MasterWorkbookDocument({
+    unitId: 'ks2_stone_to_iron_age',
+    shortTitle: 'Stone Age to Iron Age',
+    subtitle: 'Prehistoric Britain',
+    dateBadge: 'c. 800,000 BC–AD 43',
+    enquiry: 'How did life in Britain transform from Ice Age hunters to Neolithic farmers, Bronze Age smiths, and Iron Age tribes?',
+    heroImg,
+    heroAlt: 'Stonehenge Solstice Sunrise',
+    heroPos: 'center 78%',
+    mapImg,
+    mapTitle: 'Map of Prehistoric Britain and Sunken Doggerland',
+    accent: '#78350f',
+    accentDark: '#292524',
+    lessons: unitData.lessons,
+    missionsHtml,
+    finaleTitle: 'GRAND FINALE • THREE PREHISTORIC AGES DETECTIVE',
+    finalePairs: [
+      { left: 'Doggerland & Star Carr', right: 'Mesolithic Stone Age' },
+      { left: 'Skara Brae & Stonehenge', right: 'Neolithic Stone Age' },
+      { left: 'Amesbury Archer & Must Farm', right: 'Bronze Age' },
+      { left: 'Maiden Castle & Gold Torcs', right: 'Iron Age' },
+    ],
+    finalePromptClues: 'Doggerland, Skara Brae, Stonehenge, the Amesbury Archer, Must Farm, and Maiden Castle',
+    certDesc: 'has completed all <strong>Six Prehistoric Enquiries</strong>—investigating Ice Age flint handaxes and sunken Doggerland, Neolithic farming at Skara Brae, sarsens and Welsh bluestones at Stonehenge, Bronze Age smelting and the Amesbury Archer, waterlogged treasures at Must Farm, and Iron Age Celtic hillforts at Maiden Castle.',
+    css: SHARED_WORKSHEET_CSS,
+  });
 }
 
 // ============================================================================
@@ -1217,8 +1107,10 @@ async function main() {
   const buildAll = process.argv.includes('--all');
   const textbookOnly = process.argv.includes('--textbook-only');
   const worksheetsOnly = process.argv.includes('--worksheets-only');
+  const streamA = process.argv.includes('--stream-a');
   try {
-    if (buildAll || textbookOnly) {
+    exportUnitTask3Svgs('ks2_stone_to_iron_age');
+    if ((buildAll || textbookOnly) && !streamA) {
       console.log('🖨️  1/6 Compiling 16-Page Illustrated Classroom Textbook (v4)...');
       await compileKs2IllustratedTextbook('ks2_stone_to_iron_age');
       if (textbookOnly) return;
@@ -1239,13 +1131,15 @@ async function main() {
     if (worksheetsOnly) return;
 
     console.log('🖨️  Compiling 16-Page Master Pupil Workbook (ks2_stone_to_iron_age)...');
-    await auditAndPrintPdf(
+    await auditAndPrintKs2Pdf(
       browser,
       buildMasterWorkbookHtml(unitData),
-      [path.join(PUB_UNIT_DIR, 'pupil_workbook.html')],
+      [path.join(PUB_UNIT_DIR, 'pupil_workbook.html'), path.join(SRC_UNIT_DIR, 'pupil_workbook.html')],
       [path.join(PUB_PDF_DIR, 'ks2_stone_to_iron_age_pupil_workbook.pdf'), path.join(PUB_STONE_PDF_DIR, 'ks2_stone_to_iron_age_pupil_workbook.pdf')],
-      '.wb-page'
+      '.wb-page',
+      16
     );
+    if (streamA) return;
 
     // Retrieval Companions are owned by the unified Gen-2 engine: node scripts/generate_retrieval_companion.cjs <unit>
     if (buildAll && process.env.ALLOW_LEGACY_COMPANION) {

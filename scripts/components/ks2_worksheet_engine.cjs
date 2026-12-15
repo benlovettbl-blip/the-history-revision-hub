@@ -16,6 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 const pdfParse = require('pdf-parse');
+const { KS2_TASK3_SVGS, KS2_HEAD_STARTERS, withLexendSvgFont } = require('./ks2_task3_svgs.cjs');
 
 const KS2_WORKSHEET_ENGINE_VERSION = 'ks2-primary-v2';
 
@@ -307,12 +308,38 @@ function getKs2WorksheetCss({
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -383,6 +410,7 @@ function formatSourceCaption(src, fallbackLabel) {
  * Renders the 2-Page Primary Enquiry Spread (shared by single-lesson worksheets and 16-page pupil workbooks).
  */
 function renderKs2TwoPageMissionHtml({
+  unitId = '',
   unitKickerPrefix,
   lesson,
   idx,
@@ -398,6 +426,10 @@ function renderKs2TwoPageMissionHtml({
   srcStarter = 'Looking closely at Source A, I can spot...',
   compactTitle = '',
   quickExplainPrompt = 'Which of these four events changed history the most, and why?',
+  task3Svg = '',
+  task3Caption = '',
+  starterA = '',
+  starterB = '',
 }) {
   const isStandaloneWorksheet = pageClass === 'worksheet-page';
   const task1 = (lesson.tasks && lesson.tasks[0]) || {};
@@ -533,23 +565,50 @@ function renderKs2TwoPageMissionHtml({
       <span class="ws-pg">Page ${pageNumStart} of ${totalPages}</span>
     </div>`;
 
-  const page2Inner = `
-    <div class="ws-subhdr">
-      <span>LESSON ${idx + 1} CONTINUED • ${esc(subHdrTitle)}</span>
-      <span>KEY STAGE 2 HISTORY</span>
-    </div>
+  const svgEntry = unitId && KS2_TASK3_SVGS[unitId] ? KS2_TASK3_SVGS[unitId][idx] : null;
+  const resolvedTask3Svg = task3Svg || (svgEntry && svgEntry.svg) || '';
+  const resolvedTask3Cap = task3Caption || (svgEntry && svgEntry.caption) || '';
+  const headEntry = unitId && KS2_HEAD_STARTERS[unitId] ? KS2_HEAD_STARTERS[unitId][idx] : null;
+  const resolvedStarterA = starterA || (headEntry && headEntry.starterA) || '';
+  const resolvedStarterB = starterB || (headEntry && headEntry.starterB) || '';
+  const hasDualHeadStarters = Boolean(resolvedStarterA || resolvedStarterB);
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
-    <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">${esc(task2.question || 'Explain why this historical development mattered so much.')}</p>
+  const task3ContentHtml = resolvedTask3Svg
+    ? `<div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot">${withLexendSvgFont(resolvedTask3Svg, false)}</div>
+          ${resolvedTask3Cap ? `<p class="task3-svg-cap">${esc(resolvedTask3Cap)}</p>` : ''}
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">${esc(task2.question || 'Explain why this historical development mattered so much.')}</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "${esc(task2.starter || 'This mattered to people at the time because...')}"</div>
+            ${task2Wb ? `<div class="wb-row"><strong>Word Bank:</strong> ${task2Wb}</div>` : ''}
+          </div>
+          <div class="lines-stack">
+            ${renderRuledLines(3)}
+          </div>
+        </div>
+      </div>`
+    : `<p class="q-item">${esc(task2.question || 'Explain why this historical development mattered so much.')}</p>
       <div class="starter-hint">
         <div><strong>Sentence Starter:</strong> "${esc(task2.starter || 'This mattered to people at the time because...')}"</div>
         ${task2Wb ? `<div class="wb-row"><strong>Word Bank:</strong> ${task2Wb}</div>` : ''}
       </div>
       <div class="lines-stack">
         ${renderRuledLines(3)}
-      </div>
+      </div>`;
+
+  const page2Inner = `
+    <div class="ws-subhdr">
+      <span>LESSON ${idx + 1} CONTINUED • ${esc(subHdrTitle)}</span>
+      <span>KEY STAGE 2 HISTORY</span>
+    </div>
+
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
+    <div class="task-box flex-grow-card">
+      <div class="task-title"><span class="t-badge green">TASK 3</span> ${resolvedTask3Svg ? 'Visual Investigation — Inspect the Diagram Clue' : 'Why Did It Matter? — Cause &amp; Consequence'}</div>
+      ${task3ContentHtml}
     </div>
 
     <!-- TASK 4: THINKING HEADS -->
@@ -559,12 +618,14 @@ function renderKs2TwoPageMissionHtml({
         <div class="head-card">
           <div class="head-name">${SVG_SPEECH} ${esc(heads.headA)}</div>
           <div class="head-prompt">${esc(heads.promptA)}</div>
-          ${renderRuledLines(3, 'compact-line')}
+          ${resolvedStarterA ? `<div class="head-starter-hint"><strong>Starter:</strong> &ldquo;${esc(resolvedStarterA)}&rdquo;</div>` : ''}
+          ${renderRuledLines(hasDualHeadStarters ? 2 : 3, 'compact-line')}
         </div>
         <div class="head-card">
           <div class="head-name">${SVG_SPEECH} ${esc(heads.headB)}</div>
           <div class="head-prompt">${esc(heads.promptB)}</div>
-          ${renderRuledLines(3, 'compact-line')}
+          ${resolvedStarterB ? `<div class="head-starter-hint"><strong>Starter:</strong> &ldquo;${esc(resolvedStarterB)}&rdquo;</div>` : ''}
+          ${renderRuledLines(hasDualHeadStarters ? 2 : 3, 'compact-line')}
         </div>
       </div>
     </div>
@@ -607,6 +668,202 @@ function renderKs2TwoPageMissionHtml({
   <div class="${pageClass}">
     ${wrapPageInner(page2Inner)}
   </div>`;
+}
+
+function buildKs2MasterWorkbookDocument({
+  unitId,
+  shortTitle,
+  subtitle = '',
+  dateBadge = '',
+  enquiry,
+  heroImg,
+  heroAlt,
+  heroPos = 'center center',
+  mapImg,
+  mapTitle = 'Unit Reference Map',
+  accent = '#1e3a8a',
+  accentDark = '#0f172a',
+  lessons = [],
+  missionsHtml = '',
+  finaleTitle = 'GRAND FINALE • EVIDENCE DECODER & FINAL VERDICT',
+  finalePairs = [],
+  finalePromptClues = '',
+  certDesc = '',
+  css,
+}) {
+  const cleanTitle = (t) => String(t || '').replace(/^Enquiry\s*\d+:\s*/i, '').trim();
+  const answerBankShuffled =
+    finalePairs.length === 4
+      ? [finalePairs[2].right, finalePairs[0].right, finalePairs[3].right, finalePairs[1].right].join(' • ')
+      : finalePairs.map((f) => f.right).join(' • ');
+
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  ${KS2_ENGINE_META_TAG}
+  <title>KS2 ${esc(shortTitle)} • 16-Page Illustrated Pupil Workbook${dateBadge ? ` (${esc(dateBadge)})` : ''}</title>
+  <link rel="icon" href="data:,">
+  ${KS2_WORKSHEET_FONT_LINK}
+  <style>${css}</style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div style="font-size:9pt;font-weight:700;">KS2 ${esc(shortTitle)} • 16-Page Illustrated Pupil Workbook</div>
+    <div>
+      <a href="/?view=lessons&unit=${esc(unitId)}">← Back to Unit</a>
+      <a href="/pdfs/${esc(unitId)}_pupil_workbook.pdf" download>⬇ Download PDF</a>
+      <button class="ws-print-btn" onclick="window.print()">🖨 Print Workbook</button>
+    </div>
+  </div>
+
+  <!-- PAGE 1: PHOTOCOPIER-SAFE LEXEND FRONT COVER -->
+  <div class="wb-page">
+    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.8px solid ${accent}; padding-bottom:1.6mm; flex-shrink:0;">
+      <div style="display:flex; align-items:center; gap:6px;">
+        <span style="background:${accent}; color:#fff; padding:2px 8px; border-radius:4px; font-size:7.6pt; font-weight:800; letter-spacing:0.04em;">HISTORYSTEP</span>
+        <span style="font-size:8pt; font-weight:800; color:#0f172a; letter-spacing:0.02em;">KS2 ILLUSTRATED PUPIL WORKBOOK</span>
+      </div>
+      <span style="font-size:7.6pt; font-weight:700; color:${accent}; background:#f8fafc; border:1px solid #cbd5e1; padding:2px 8px; border-radius:4px;" data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span>
+    </div>
+
+    <div style="border:1.8px solid #0f172a; border-left:6px solid ${accent}; border-radius:7px; padding:3.5mm 5mm; background:#ffffff; text-align:center; flex-shrink:0;">
+      <div style="display:inline-block; background:#f8fafc; color:${accent}; border:1px solid #cbd5e1; padding:1.5px 10px; border-radius:99px; font-size:7.4pt; font-weight:800; margin-bottom:1.6mm;">KEY STAGE 2 PRIMARY HISTORY${dateBadge ? ` • ${esc(dateBadge)}` : ''}</div>
+      <h1 style="font-size:19pt; font-weight:800; color:${accentDark}; line-height:1.12; margin-bottom:1.6mm;">${esc(shortTitle)}</h1>
+      <div style="font-size:9.3pt; font-weight:500; color:#1e293b; line-height:1.32; max-width:155mm; margin:0 auto;">${esc(enquiry)}</div>
+    </div>
+
+    <div style="border:1.5px solid #0f172a; border-radius:7px; overflow:hidden; flex-shrink:0; background:#f8fafc;">
+      <img src="${heroImg}" alt="${esc(heroAlt || shortTitle)}" style="width:100%; height:56mm; object-fit:cover; object-position:${esc(heroPos)}; display:block;" />
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr 0.9fr; gap:3mm; background:#fffbeb; border:1.5px solid #d97706; border-radius:6px; padding:2.6mm 3.8mm; font-size:8.6pt; font-weight:700; color:#0f172a; flex-shrink:0;">
+      <div style="display:flex; align-items:flex-end; gap:5px;"><span>Name:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:4.5mm;"></span></div>
+      <div style="display:flex; align-items:flex-end; gap:5px;"><span>Class:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:4.5mm;"></span></div>
+      <div style="display:flex; align-items:flex-end; gap:5px;"><span>Teacher:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:4.5mm;"></span></div>
+    </div>
+
+    <div style="border:1.4px solid #334155; border-radius:6px; overflow:hidden; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+      <div style="background:#f8fafc; border-bottom:1.4px solid #334155; color:#0f172a; font-size:8pt; font-weight:800; padding:1.8mm 3.5mm; text-transform:uppercase; letter-spacing:0.03em;">
+        Your 6 Historical Detective Missions${subtitle ? ` • ${esc(subtitle)}` : ''}
+      </div>
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:space-evenly;">
+      ${lessons
+        .map(
+          (l, i) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:1.7mm 3.5mm; font-size:8pt; border-top:${i === 0 ? 'none' : '1px solid #e2e8f0'}; gap:8px;">
+          <span><strong>Mission 0${i + 1}:</strong> ${esc(cleanTitle(l.title))}</span>
+          <span style="font-weight:700; color:${accent}; white-space:nowrap;">pp. ${3 + i * 2}–${4 + i * 2} &nbsp;&#9744;</span>
+        </div>`,
+        )
+        .join('')}
+      </div>
+    </div>
+
+    <div class="ws-foot">
+      <span>HistoryStep • Print Spec: A3 Saddle-Stitch Booklet (4 Sheets) or A4 Stapled</span>
+      <span class="ws-pg">Page 1 of 16</span>
+    </div>
+  </div>
+
+  <!-- PAGE 2: HISTORIAN GUIDE & UNIT REFERENCE MAP -->
+  <div class="wb-page">
+    <div class="ws-subhdr">
+      <span>HOW TO WORK LIKE A HISTORIAN &amp; UNIT REFERENCE MAP</span>
+      <span>KEY STAGE 2</span>
+    </div>
+    <div style="background:#f8fafc; border:1.3px solid #94a3b8; border-left:4.5px solid ${accent}; border-radius:6px; padding:2.6mm 3.4mm; flex-shrink:0;">
+      <div style="font-size:8.4pt; font-weight:800; color:#0f172a; margin-bottom:0.8mm;">How to Work Like a Key Stage 2 Historian</div>
+      <p style="font-size:7.8pt; line-height:1.36; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the syllable guide at the top of each mission and tick off each word as you use it. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clues:</strong> Look carefully at every photograph, artefact, and diagram before writing. &nbsp;&bull;&nbsp; <strong>3. Check Your Sentences:</strong> Use the <em>Sentence Starter</em> and your <strong>My Check</strong> list!</p>
+    </div>
+    <div style="flex:1; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; border:1.3px solid #94a3b8; border-radius:6px; padding:2.2mm; background:#ffffff;">
+      <img src="${mapImg}" alt="${esc(mapTitle)}" style="max-height:192mm; max-width:100%; object-fit:contain;" />
+    </div>
+    <div class="ws-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Pupil Workbook</span>
+      <span class="ws-pg">Page 2 of 16</span>
+    </div>
+  </div>
+
+  ${missionsHtml}
+
+  <!-- PAGE 15: GRAND FINALE SYNOPTIC REVIEW -->
+  <div class="wb-page">
+    <div class="ws-subhdr">
+      <span>${esc(finaleTitle)}</span>
+      <span>WHOLE-UNIT REVIEW</span>
+    </div>
+    <div class="task-box">
+      <div class="task-title"><span class="t-badge amber">FINALE A</span> Evidence Decoder • Match Each Clue Pair to Its Theme</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.4mm; font-size:8.2pt;">
+        ${finalePairs
+          .map(
+            (fp, idx) =>
+              `<div style="padding:2mm 2.4mm; background:#f8fafc; border:1.1px solid #94a3b8; border-radius:4px;">${idx + 1}. <strong>${esc(fp.left)}</strong> &rarr; _______________</div>`,
+          )
+          .join('\n        ')}
+      </div>
+      <div style="font-size:7.6pt; color:#334155; margin-top:1.8mm; font-weight:600;">Answer Bank: ${esc(answerBankShuffled)}</div>
+    </div>
+
+    <div class="task-box challenge" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:1mm 0;">
+      <div style="flex-shrink:0;">
+        <div class="task-title"><span class="t-badge purple">FINALE B</span> Your Final Verdict • Answering the Whole-Unit Big Question</div>
+        <p class="q-item">${esc(enquiry)}</p>
+        <div class="scaffold-bar">Write your best two-paragraph explanation bringing together clues from <strong>${esc(finalePromptClues)}</strong>.</div>
+      </div>
+      <div class="lines-stack">
+        ${renderRuledLines(8)}
+      </div>
+      <div class="self-check-bar">
+        <span>My Check:</span>
+        <span class="chk-item"><span class="kw-chk"></span>Used historical evidence</span>
+        <span class="chk-item"><span class="kw-chk"></span>Clear chronological order</span>
+        <span class="chk-item"><span class="kw-chk"></span>Capital letters &amp; full stops</span>
+      </div>
+    </div>
+
+    <div class="ws-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Pupil Workbook</span>
+      <span class="ws-pg">Page 15 of 16</span>
+    </div>
+  </div>
+
+  <!-- PAGE 16: BACK COVER CERTIFICATE -->
+  <div class="wb-page">
+    <div style="flex:1; border:3px double ${accent}; border-radius:10px; padding:9mm 10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
+      <div>
+        <div style="font-size:8.5pt; font-weight:800; color:${accent}; letter-spacing:0.09em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
+        <h1 style="font-size:21pt; font-weight:800; color:${accentDark}; margin:3.5mm 0 2mm;">Junior Historian Award</h1>
+        <div style="font-size:10.5pt; font-weight:600; color:${accent};">${esc(shortTitle)}${subtitle ? ` — ${esc(subtitle)}` : ''}</div>
+      </div>
+
+      <div>
+        <p style="font-size:10pt; font-weight:600; color:#334155; margin-bottom:5mm;">This certificate proudly recognises that</p>
+        <div style="border-bottom:2px solid #0f172a; width:80%; margin:0 auto 5mm; height:10mm;"></div>
+        <p style="font-size:9.6pt; line-height:1.58; color:#1e293b; max-width:144mm; margin:0 auto;">
+          ${certDesc}
+        </p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:4mm; font-size:9pt; font-weight:700; color:#334155;">
+        <div>
+          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
+          <div>Class Teacher Signature</div>
+        </div>
+        <div>
+          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
+          <div>Date Awarded</div>
+        </div>
+      </div>
+    </div>
+    <div class="ws-foot" style="margin-top:2.5mm;">
+      <span>HistoryStep • Key Stage 2 Illustrated Pupil Workbook</span>
+      <span class="ws-pg">Page 16 of 16</span>
+    </div>
+  </div>
+</body>
+</html>`;
 }
 
 /**
@@ -853,6 +1110,7 @@ module.exports = {
   getKs2WorksheetCss,
   renderKs2TwoPageMissionHtml,
   buildKs2SingleWorksheetDocument,
+  buildKs2MasterWorkbookDocument,
   getKs2Ww2PrimaryOverridesCss,
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,

@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -373,18 +399,53 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Why did Emperor Hadrian order a 73-mile stone wall with milecastle gates and 16 forts across northern Britain in AD 122?</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Emperor Hadrian ordered his legions to build a 73-mile stone wall across northern Britain in AD 122 because..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Caledonia</span> <span class="wb-chip"><span class="wb-box"></span>milecastle</span> <span class="wb-chip"><span class="wb-box"></span>taxes</span> <span class="wb-chip"><span class="wb-box"></span>Housesteads</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#7c2d12" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c2d12">HADRIAN'S WALL SYSTEM (73 MILES, AD 122)</text>
+  <!-- Cross Section -->
+  <rect x="10" y="27" width="200" height="86" rx="5" fill="#eff6ff" stroke="#1e3a8a"/>
+  <text x="32" y="42" font-size="6.6" font-weight="800" fill="#1e3a8a">NORTH (Caledonia)</text>
+  <!-- Ditch -->
+  <polygon points="22,88 38,104 64,104 80,88" fill="#cbd5e1" stroke="#334155"/>
+  <text x="51" y="83" text-anchor="middle" font-size="6" font-weight="700" fill="#334155">Deep Ditch</text>
+  <!-- Wall & Gate -->
+  <rect x="86" y="46" width="44" height="58" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="101" y="72" width="14" height="32" rx="6" fill="#78350f"/>
+  <text x="108" y="61" text-anchor="middle" font-size="6.5" font-weight="800" fill="#0f172a">15ft WALL</text>
+  <!-- Fort behind -->
+  <rect x="142" y="62" width="58" height="42" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="171" y="79" text-anchor="middle" font-size="6.6" font-weight="800" fill="#991b1b">FORT (1 of 16)</text>
+  <text x="171" y="92" text-anchor="middle" font-size="5.9" fill="#0f172a">Vindolanda, Baths</text>
+  <!-- Three Jobs -->
+  <rect x="10" y="120" width="200" height="115" rx="5" fill="#fff" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="110" y="134" text-anchor="middle" font-size="7.3" font-weight="800" fill="#0f172a">3 REASONS HADRIAN BUILT THIS SYSTEM</text>
+  <text x="18" y="150" font-size="6.6" font-weight="700" fill="#7c2d12">1. Gate Check &amp; Customs Taxes:</text>
+  <text x="18" y="160" font-size="6.3" fill="#334155">Every Milecastle checked traders moving north-south</text>
+  <text x="18" y="176" font-size="6.6" font-weight="700" fill="#1e3a8a">2. Mark Clear Frontier Edge:</text>
+  <text x="18" y="186" font-size="6.3" fill="#334155">Separated peaceful Roman Britain from northern tribes</text>
+  <text x="18" y="202" font-size="6.6" font-weight="700" fill="#065f46">3. Diverse Global Garrison:</text>
+  <text x="18" y="212" font-size="6.3" fill="#334155">Auxiliary soldiers came from North Africa, Syria &amp; Gaul</text>
+  <text x="110" y="228" text-anchor="middle" font-size="6.2" font-weight="700" fill="#475569">(Notice: Wooden letters from Vindolanda show daily life!)</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Control border crossings, trade taxes, and frontier patrols</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Why did Emperor Hadrian order a 73-mile stone wall with milecastle gates and 16 forts across northern Britain in AD 122?</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Emperor Hadrian ordered his legions to build a 73-mile stone wall across northern Britain in AD 122 because..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Caledonia</span> <span class="wb-chip"><span class="wb-box"></span>milecastle</span> <span class="wb-chip"><span class="wb-box"></span>taxes</span> <span class="wb-chip"><span class="wb-box"></span>Housesteads</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +456,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Auxiliary Soldier on Hadrian’s Wall</div>
           <div class="head-prompt">What is daily life like guarding Milecastles in cold British wind and rain?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Standing watch along a cold, windswept Milecastle far from my home province feels...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Northern Farmer Beyond the Wall</div>
           <div class="head-prompt">How did Hadrian’s stone wall and Milecastle tax gates change your life?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;When Roman troops built a 15-foot stone wall across our hills with Milecastle customs gates, trading became...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>

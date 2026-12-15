@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">CRACKING THE ROSETTA STONE (1822)</text>
+  <!-- Carved Dark Slab -->
+  <path d="M52,27 L172,27 L180,202 L44,202 L40,65 Z" fill="#334155" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Top Band -->
+  <rect x="52" y="34" width="114" height="46" rx="2" fill="#475569" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="109" y="47" text-anchor="middle" font-size="7" font-weight="800" fill="#fde68a">1. HIEROGLYPHS</text>
+  <rect x="73" y="53" width="72" height="19" rx="9" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="109" y="65" text-anchor="middle" font-size="6.8" font-weight="800" fill="#78350f">[ P T O L E M Y ]</text>
+  <!-- Middle Band -->
+  <rect x="50" y="86" width="120" height="48" rx="2" fill="#475569" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="110" y="102" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">2. DEMOTIC SCRIPT</text>
+  <text x="110" y="116" text-anchor="middle" font-size="6.5" fill="#e2e8f0">Everyday cursive ink writing</text>
+  <!-- Bottom Band -->
+  <rect x="48" y="140" width="126" height="54" rx="2" fill="#1e3a8a" stroke="#93c5fd" stroke-width="0.9"/>
+  <text x="111" y="156" text-anchor="middle" font-size="7" font-weight="800" fill="#fde68a">3. ANCIENT GREEK (READABLE!)</text>
+  <text x="111" y="170" text-anchor="middle" font-size="6.6" fill="#fff">Scholars could read the Greek &rarr;</text>
+  <text x="111" y="182" text-anchor="middle" font-size="6.6" font-weight="700" fill="#bbf7d0">Named King Ptolemy &amp; Cleopatra!</text>
+  <!-- Bottom Key -->
+  <rect x="12" y="209" width="196" height="26" rx="4" fill="#fff" stroke="#0f172a"/>
+  <text x="110" y="220" text-anchor="middle" font-size="6.7" font-weight="800" fill="#0f172a">Champollion (1822): Realised glyphs stood for SOUNDS</text>
+  <text x="110" y="230" text-anchor="middle" font-size="6.3" fill="#334155">as well as pictures — unlocking 3,000 years of history!</text>
+</svg>

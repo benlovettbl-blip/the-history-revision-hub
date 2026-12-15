@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#78350f" stroke-width="1.5"/>
+  <text x="110" y="18" text-anchor="middle" font-size="8.2" font-weight="800" fill="#78350f">CONNECTED BRONZE AGE BRITAIN</text>
+  <!-- Find 1 -->
+  <rect x="12" y="28" width="196" height="54" rx="5" fill="#fff" stroke="#1e3a8a" stroke-width="1.2"/>
+  <circle cx="36" cy="55" r="15" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <circle cx="36" cy="55" r="4" fill="#78350f"/>
+  <text x="60" y="43" font-size="7.4" font-weight="800" fill="#1e3a8a">1. BRITAIN'S OLDEST COMPLETE WHEEL</text>
+  <text x="60" y="55" font-size="6.5" fill="#334155">1-metre wooden cartwheel preserved in Must Farm</text>
+  <text x="60" y="66" font-size="6.5" font-weight="700" fill="#0f172a">Proves horse-drawn carts carried heavy goods inland</text>
+  <!-- Find 2 -->
+  <rect x="12" y="88" width="196" height="54" rx="5" fill="#fff" stroke="#047857" stroke-width="1.2"/>
+  <path d="M21,118 L51,118 L45,127 L27,127 Z" fill="#92400e"/>
+  <text x="60" y="103" font-size="7.4" font-weight="800" fill="#065f46">2. THE DOVER PLANK BOAT (c. 1550 BC)</text>
+  <text x="60" y="115" font-size="6.5" fill="#334155">Oak planks stitched with yew &amp; sealed with moss</text>
+  <text x="60" y="126" font-size="6.5" font-weight="700" fill="#0f172a">Proves brave sea crossings to mainland Europe</text>
+  <!-- Find 3 -->
+  <rect x="12" y="148" width="196" height="54" rx="5" fill="#fff" stroke="#7c2d12" stroke-width="1.2"/>
+  <circle cx="28" cy="174" r="5" fill="#2563eb"/><circle cx="38" cy="179" r="5" fill="#38bdf8"/><circle cx="46" cy="172" r="5" fill="#1d4ed8"/>
+  <text x="60" y="163" font-size="7.4" font-weight="800" fill="#7c2d12">3. MEDITERRANEAN GLASS BEADS</text>
+  <text x="60" y="175" font-size="6.5" fill="#334155">Blue glass necklaces found in Fenland stilt mud</text>
+  <text x="60" y="186" font-size="6.5" font-weight="700" fill="#0f172a">Proves trade links 2,000+ miles to the Mediterranean!</text>
+  <!-- Summary -->
+  <rect x="12" y="209" width="196" height="25" rx="4" fill="#0f172a"/>
+  <text x="110" y="225" text-anchor="middle" font-size="6.8" font-weight="700" fill="#fde68a">Must Farm Mud (2016): Oxygen-free silt froze 3,000-year-old clues!</text>
+</svg>
