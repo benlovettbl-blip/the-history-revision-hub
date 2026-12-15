@@ -1,6 +1,6 @@
-# Cinema Quick Story v2 — Master Rollout Tracker (43 Units / 417 Lessons)
+# Cinema Quick Story v2/v3 — Master Rollout Tracker (43 Units / 417 Lessons)
 
-> **Purpose:** Single source of truth for the app-wide v2 Cinema Quick Story rollout so every unit conversation stays coordinated, avoids merge collisions, and proactively prompts the user to keep the chain moving.
+> **Purpose:** Single source of truth for the app-wide v2/v3 Cinema Quick Story rollout so every unit conversation stays coordinated, avoids merge collisions, and proactively prompts the user to keep the chain moving.
 > **Canonical Standard:** `.agents/skills/cinema-quick-story-engine/SKILL.md`
 > **Recommended Model per Unit Batch:** **Orchestrator (Gemini 4 Neon High)** (1 unit per fresh conversation; split 16–20 lesson units into two halves; pair two 5-lesson KS3 units if desired).
 
@@ -15,40 +15,52 @@
 ---
 
 ## Live Progress Summary
-- **Completed (v2):** **17 / 43 units** (**248 / 417 lessons**)
-- **Queued (Parked Chats Ready):** **0 units** (**0 lessons**)
-- **Pending:** **26 units** (**169 lessons**)
+- **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
+- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **2 / 30 done** (`weimar_nazi_germany`, `gcse_cold_war`, 28 lessons) | **1 queued (Parked Chat Ready)** (`eee`) | **27 pending**
+- **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
 
-## Phase 1: Edexcel GCSE (11 Units / 171 Lessons)
-- [x] `edexcel_medicine` — Medicine in Britain, c.1250–present (26 lessons) — **✅ DONE**
-- [x] `crime_punishment` — Crime and Punishment in Britain, c.1000–present (20 lessons) — **✅ DONE**
-- [x] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons) — **✅ DONE**
-- [x] `weimar_nazi_germany` — Weimar and Nazi Germany, 1918–39 (16 lessons) — **✅ DONE**
-- [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ DONE** (`d97816ded`)
-- [x] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **✅ DONE** (`6ea19accf`, 2026-12-05)
-- [x] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`, v1 → v2) — **✅ DONE** (`53401d8f2`, 2026-12-05)
-- [x] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **✅ DONE** (`f4f83c0d7`, 2026-12-05)
-- [x] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **✅ DONE** (`9a449c880`, 2026-12-05)
-- [x] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons) — **✅ DONE** (2026-12-05)
-- [x] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons, `1HI0/13`, 2 × 10-lesson batches) — **✅ DONE** (2026-12-05)
+## Wave 1: Edexcel GCSE Cinema v3 Rollout (14 Units / 221 Lessons)
+- [x] `weimar_nazi_germany` — Weimar and Nazi Germany, 1918–39 (16 lessons) — **✅ v3 PILOT DONE** (Spoken-Clarity `13.3w/s` + Rotating Cast A/B + Playlist Host Audio + Exam Transfer Card, 2026-12-15)
+- [ ] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://d6b2ce1d-1371-4a91-9863-996cde6e9d17)
+- [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ v3 DONE** (Spoken-Clarity `12.8w/s` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://4f24deea-c167-494a-85ba-39c0053d3a25)
+- [ ] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **⬜ PENDING v3**
+- [ ] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`) — **⬜ PENDING v3**
+- [ ] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **⬜ PENDING v3**
+- [ ] `richard_and_john` — King Richard I and King John, 1189–1216 (12 lessons) — **⬜ PENDING v3**
+- [ ] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons) — **⬜ PENDING v3**
+- [ ] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons) — **⬜ PENDING v3**
+- [ ] `russia_soviet_union` — Russia and the Soviet Union, 1917–41 (16 lessons) — **⬜ PENDING v3**
+- [ ] `crime_punishment` — Crime and Punishment in Britain, c.1000–present (20 lessons — split 2 × 10) — **⬜ PENDING v3**
+- [ ] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split 2 × 10) — **⬜ PENDING v3**
+- [ ] `warfare_british_society` — Warfare and British Society, c.1250–present (22 lessons — split 2 × 11) — **⬜ PENDING v3**
+- [ ] `edexcel_medicine` — Medicine in Britain, c.1250–present (26 lessons — split 2 × 13) — **⬜ PENDING v3**
 
 ---
 
-## Phase 2: AQA GCSE (4 Units / 53 Lessons)
-- [x] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons, v1 → v2) — **✅ DONE** (2026-12-05)
-- [x] `aqa_germany` — Germany, 1890–1945: Democracy and Dictatorship (12 lessons) — **✅ DONE** (2026-12-05)
-- [x] `aqa_elizabethan_england` — Elizabethan England, c.1568–1603 (13 lessons) — **✅ DONE** (2026-12-06)
-- [x] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split into 2 × 8-lesson batches) — **✅ DONE** (2026-12-06)
+## Wave 2: AQA GCSE Cinema v3 Rollout (9 Built + 2 Unbuilt = 11 Units / 146 Lessons)
+- [ ] `aqa_germany` — Germany, 1890–1945: Democracy and Dictatorship (12 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_cold_war` — Conflict and Tension Between East and West, 1945–72 (12 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_america_opportunity` — America, 1920–73: Opportunity and Inequality (12 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_conflict_asia` — Conflict and Tension in Asia, 1950–75 (12 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_elizabethan_england` — Elizabethan England, c.1568–1603 (13 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_norman_england` — Norman England, c.1066–c.1100 (13 lessons) — **⬜ PENDING v3**
+- [ ] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split 2 × 8) — **⬜ PENDING v3**
+- [ ] `aqa_migration_empires` — Britain: Migration, Empires and the People, c.790–present (16 lessons — split 2 × 8) — **⬜ PENDING v3**
+- [ ] `aqa_power_people` — Britain: Power and the People, c.1170–present (16 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
+- [ ] `aqa_conflict_ww1` — Conflict and Tension: First World War, 1894–1918 (12 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
 
 ---
 
-## Phase 3: OCR GCSE Ancient History (4 Units / 48 Lessons)
-- [x] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **✅ DONE** (2026-12-06)
-- [x] `ocr_cleopatra` — Cleopatra: Rome and Egypt, 69–30 BC (12 lessons) — **✅ DONE** (2026-12-06)
-- [ ] `ocr_foundations_of_rome` — Foundations of Rome, 753–440 BC (12 lessons) — **⬜ PENDING**
-- [ ] `ocr_persian_empire` — The Persian Empire, 559–465 BC (12 lessons) — **⬜ PENDING**
+## Wave 3: OCR Ancient History & Remaining GCSE (5 Units / 64 Lessons)
+- [ ] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **⬜ PENDING v3**
+- [ ] `ocr_cleopatra` — Cleopatra: Rome and Egypt, 69–30 BC (12 lessons) — **⬜ PENDING v3**
+- [ ] `ocr_foundations_of_rome` — Foundations of Rome, 753–440 BC (12 lessons) — **⬜ PENDING v3**
+- [ ] `ocr_persian_empire` — The Persian Empire, 559–465 BC (12 lessons) — **⬜ PENDING v3**
+- [ ] `maos_china` — Mao's China, c.1945–76 (16 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
 
 ---
 
