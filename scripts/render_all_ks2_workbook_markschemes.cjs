@@ -446,6 +446,14 @@ function buildIllustratedHtml(unitMeta, unitData, tasksData, stageAnswers) {
   const lessons = unitData.lessons || [];
   const gf = GRAND_FINALE_KEYS[unitMeta.id];
   if (!gf) throw new Error(`Missing GRAND_FINALE_KEYS for ${unitMeta.id}`);
+  const KS2_YEAR_BANDS = {
+    ks2_stone_to_iron_age: 'Year 3/4 (Lower KS2)',
+    ks2_ancient_egypt: 'Year 3/4 (Lower KS2)',
+    ks2_romans: 'Year 3/4 (Lower KS2)',
+    ks2_anglo_saxons_vikings: 'Year 4/5 (Mid KS2)',
+    ks2_victorian_britain: 'Year 4/5 (Mid KS2)',
+  };
+  const yearBand = KS2_YEAR_BANDS[unitMeta.id] || 'Year 5/6 (Upper KS2)';
 
   let body = `
     <div class="banner">
@@ -463,10 +471,10 @@ function buildIllustratedHtml(unitMeta, unitData, tasksData, stageAnswers) {
     <div class="q-card" style="padding: 12px 18px;">
       <div class="page-pill-row">
         <span class="page-pill" style="background: #334155;">Printed Pages 1–2 &amp; 16 &bull; Teacher Overview</span>
-        <span class="spec-pill">Key Stage 2 &bull; 6 Chronological Enquiries</span>
+        <span class="spec-pill">Key Stage 2 &bull; ${esc(yearBand)} &bull; 6 Chronological Enquiries</span>
       </div>
       <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each Mission below matches the printed double-page spread (e.g. pp. 3–4 for Mission 01). Task 5 Mission Challenges and the Page 15 Final Verdict are split into <strong>clearly spaced Year 5/6 model paragraphs</strong> with highlighted key vocabulary for live modelling or visualiser feedback.
+        <strong>How to Use This Teacher Copy:</strong> Each Mission below matches the printed double-page spread (e.g. pp. 3–4 for Mission 01). Task 5 Mission Challenges and the Page 15 Final Verdict are split into <strong>clearly spaced ${esc(yearBand)} model paragraphs</strong> with highlighted key vocabulary for live modelling or visualiser feedback.
       </div>
     </div>`;
 

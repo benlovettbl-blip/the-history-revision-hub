@@ -90,12 +90,12 @@
               {
                 "name": "Roman Basilica Magistrate",
                 "prompt": "How do written Twelve Tables and bronze scales keep Roman towns fair?",
-                "starter": "Carving the Twelve Tables in public and weighing honest proof keeps Roman courts fairer than secret kings because..."
+                "starter": "Carving public Twelve Tables kept Roman courts fairer because..."
               },
               {
                 "name": "Robbed Bather at Aquae Sulis",
                 "prompt": "Why did you drop a lead curse tablet to Sulis Minerva when your cloak vanished?",
-                "starter": "After someone stole my cloak at Aquae Sulis baths, I scratched a lead curse tablet to Sulis Minerva so..."
+                "starter": "When someone stole my cloak at Aquae Sulis, I wrote..."
               }
             ],
             "viewpoints": [
@@ -213,12 +213,12 @@
               {
                 "name": "Anglo-Saxon Hundred Elder",
                 "prompt": "How do ten-person tithings, the Hue and Cry, and silver wergild stop blood feuds?",
-                "starter": "Linking ten-person tithings, shouting the Hue and Cry, and paying silver wergild stopped bloody village feuds by..."
+                "starter": "Ten-person tithings and the Hue and Cry stopped feuds by..."
               },
               {
                 "name": "Suspect Facing Hot Iron",
                 "prompt": "Why is carrying glowing iron three paces a test of luck rather than real proof?",
-                "starter": "Carrying a glowing hot iron bar three paces cannot truly tell who is guilty or innocent because..."
+                "starter": "Carrying glowing hot iron cannot prove guilt because..."
               }
             ],
             "viewpoints": [
@@ -336,12 +336,12 @@
               {
                 "name": "New Forest Villager (c. 1085)",
                 "prompt": "Why do ordinary families hate William the Conqueror’s royal deer Forest Laws?",
-                "starter": "Ordinary families in the New Forest bitterly hated William’s strict royal Forest Laws because..."
+                "starter": "Families in the New Forest hated William’s Forest Laws because..."
               },
               {
                 "name": "Henry II’s Royal Assize Judge",
                 "prompt": "How do Common Law, twelve-person juries, and 1215 Magna Carta make trials fairer?",
-                "starter": "Sending out travelling royal judges, twelve-person juries, and 1215 Magna Carta made trials fairer because..."
+                "starter": "Travelling royal judges, juries, and Magna Carta helped because..."
               }
             ],
             "viewpoints": [
@@ -459,12 +459,12 @@
               {
                 "name": "Fearful Stuart Guard (1605)",
                 "prompt": "Why did 36 gunpowder barrels under Parliament lead to fierce treason deterrence?",
-                "starter": "Finding thirty-six barrels of gunpowder beneath Parliament terrified the King, so judges punished treason fiercely to..."
+                "starter": "Finding 36 gunpowder barrels under Parliament made judges..."
               },
               {
                 "name": "Royal Society Thinker (1660s)",
                 "prompt": "How did calm scientific proof expose Matthew Hopkins’s unfair witch tests?",
-                "starter": "Checking real facts and calm scientific evidence exposed Matthew Hopkins’s unfair witch tests because..."
+                "starter": "Checking calm scientific proof exposed witch tests because..."
               }
             ],
             "viewpoints": [
@@ -582,12 +582,12 @@
               {
                 "name": "Georgian Landowner MP",
                 "prompt": "Why did Parliament pass over 220 Bloody Code hanging laws instead of funding police?",
-                "starter": "Without paying for full-time police officers, Parliament passed over 220 Bloody Code hanging laws hoping..."
+                "starter": "Without paid police, MPs passed 220 Bloody Code laws hoping..."
               },
               {
                 "name": "Quaker Reformer Elizabeth Fry",
                 "prompt": "Why did reluctant juries and Newgate schooling prove kindness beats cruelty?",
-                "starter": "Visiting Newgate Prison proved that juries refused cruel hangings and teaching prisoners practical skills works because..."
+                "starter": "Visiting Newgate proved kindness and teaching beat hanging because..."
               }
             ],
             "viewpoints": [
@@ -705,12 +705,12 @@
               {
                 "name": "1829 London \"Bobby\" Constable",
                 "prompt": "Why do you wear a blue coat and carry a wooden truncheon instead of a musket?",
-                "starter": "Wearing a blue coat and carrying only a wooden truncheon shows Londoners that we Bobbies prevent crime by..."
+                "starter": "Wearing blue coats with wooden truncheons shows Bobbies prevent..."
               },
               {
                 "name": "Leicester DNA Scientist (1984)",
                 "prompt": "How does DNA profiling both catch guilty criminals and clear innocent suspects?",
-                "starter": "Discovering unique DNA patterns in 1984 transformed modern police work because science can both..."
+                "starter": "Discovering DNA profiling in 1984 transformed policing because..."
               }
             ],
             "viewpoints": [

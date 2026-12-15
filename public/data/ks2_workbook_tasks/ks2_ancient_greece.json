@@ -23,7 +23,7 @@
             "prompt": "Look at the giant blocks and lions in Source A. What message did this gate send visitors?",
             "starter": "Looking closely at Source A, the giant stone blocks and carved lions at Mycenae’s Lion Gate showed visitors...",
             "wordBank": [],
-            "modelAnswer": "The carved Greek stone inscription and silver Athenian owl coin show that while rival poleis minted their own proud symbols, they shared one clear 24-letter Greek alphabet and busy Mediterranean sea trade."
+            "modelAnswer": "Looking closely at Source A, the giant stone blocks and carved lions at Mycenae’s Lion Gate showed visitors and rival armies that a rich, powerful Bronze Age warrior king ruled inside. Raising boulders so huge that later Greeks called them \"cyclopean\" proved Mycenae had skilled engineers and fierce defences."
           },
           {
             "taskNum": 2,
@@ -48,23 +48,23 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "c. 1600–1200 BC — Bronze Age Mycenaeans build stone fortresses like the Lion Gate"
+                "text": "Minoan palace builders paint leaping dolphins at Knossos on the island of Crete (c. 1600 BC)"
               },
               {
                 "num": 2,
-                "text": "c. 800 BC — Independent Greek city-states (poleis) and the 24-letter alphabet emerge"
+                "text": "Mycenaean warrior-kings build the giant stone Lion Gate on mainland Greece (c. 1250 BC)"
               },
               {
                 "num": 3,
-                "text": "c. 600–500 BC — Cities build marble temples on the Acropolis and bustling Agoras below"
+                "text": "Greeks adapt Phoenician letters by adding vowels to write Homer’s Iliad and Odyssey (c. 800 BC)"
               },
               {
                 "num": 4,
-                "text": "Across the Mediterranean — Greek ships trade olive oil, wine, and painted pottery."
+                "text": "Athens mints silver owl coins and trades painted pottery across the Mediterranean (c. 520 BC)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: Across the Mediterranean — Greek ships trade olive oil, wine, and painted pottery—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) c. 1600–1200 BC — Bronze Age Mycenaeans build stone fortresses like the Lion Gate 2) c. 800 BC — Independent Greek city-states (poleis) and the 24-letter alphabet emerge 3) c. 600–500 BC — Cities build marble temples on the Acropolis and bustling Agoras below 4) Across the Mediterranean — Greek ships trade olive oil, wine, and painted pottery."
+            "quickExplainAnswer": "Key turning point: Athens mints silver owl coins and trades painted pottery across the Mediterranean (c. 520 BC)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Minoan palace builders paint leaping dolphins at Knossos on the island of Crete (c. 1600 BC) 2) Mycenaean warrior-kings build the giant stone Lion Gate on mainland Greece (c. 1250 BC) 3) Greeks adapt Phoenician letters by adding vowels to write Homer’s Iliad and Odyssey (c. 800 BC) 4) Athens mints silver owl coins and trades painted pottery across the Mediterranean (c. 520 BC)"
           },
           {
             "taskNum": 3,
@@ -77,7 +77,7 @@
             "prompt": "Explain why geography split Ancient Greece into independent city-states instead of one united kingdom.",
             "starter": "Ancient Greece grew into hundreds of separate city-states rather than one single country because...",
             "wordBank": [],
-            "modelAnswer": "Divided by: mountains, sea straits, rival armies, different governments, and separate coins. United by: spoken Greek, 24-letter alphabet, shared Olympian gods, Homer’s stories, and the Olympic Games."
+            "modelAnswer": "Ancient Greece grew into hundreds of separate city-states rather than one single country because steep rocky mountains sliced the mainland into isolated valleys, while over a thousand islands lay scattered across the Aegean Sea. Because travelling overland along rough mule tracks was so tough, each valley or harbour town formed its own independent polis — such as Athens, Sparta, Corinth, and Thebes — with its own laws, coins, and army. Thin mountain soil also meant Greeks grew olives and grapes, sailing abroad to swap olive oil and pottery for grain!"
           },
           {
             "taskNum": 4,
@@ -90,12 +90,12 @@
               {
                 "name": "Mainland Valley Farmer",
                 "prompt": "Why did steep mountains lead your valley to rule itself as an independent polis?",
-                "starter": "Because steep mountains cut our valley off from our neighbours, we ruled ourselves by..."
+                "starter": "Steep mountain ridges led our valley city-state to..."
               },
               {
                 "name": "Aegean Sea Trader",
                 "prompt": "How did wooden ships and the 24-letter Greek alphabet connect distant islands?",
-                "starter": "Across the Aegean Sea, our wooden cargo ships and 24-letter alphabet helped islands..."
+                "starter": "Wooden cargo ships and our alphabet helped islands..."
               }
             ],
             "viewpoints": [
@@ -146,7 +146,7 @@
             "prompt": "Why does Pericles wear a raised soldier’s helmet instead of a king’s crown in Source A?",
             "starter": "Looking closely at Source A, Pericles wears a raised soldier’s helmet rather than a king’s crown because Athens...",
             "wordBank": [],
-            "modelAnswer": "The scratched ostrakon shard and slotted stone kleroterion prove Athenians invented practical tools to stop tyrants seizing power and to pick 500-citizen juries randomly without bribery."
+            "modelAnswer": "Looking closely at Source A, Pericles wears a raised soldier’s helmet rather than a king’s crown because Athens was a democracy with zero kings! Citizens voted each year to elect Pericles as an army general (strategos) and listened to his speeches on the Pnyx hill, so the helmet showed civic service."
           },
           {
             "taskNum": 2,
@@ -171,23 +171,23 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "c. 508 BC — Athenians overthrow tyrants and launch demokratia (\"people-power\")"
+                "text": "Sparta organises its strict agoge barracks system to train full-time hoplites (c. 650 BC)"
               },
               {
                 "num": 2,
-                "text": "Age 7 in Sparta — Spartan boys leave home to train barefoot in the tough agoge barracks"
+                "text": "Cleisthenes establishes demokratia (\"people power\") in Athens (508 BC)"
               },
               {
                 "num": 3,
-                "text": "Every Month on the Pnyx — 6,000 male Athenian citizens debate and vote by show of hands"
+                "text": "Athenians scratch Cimon’s name onto ostrakon pot shards to banish him for ten years (461 BC)"
               },
               {
                 "num": 4,
-                "text": "Once a Year — Citizens scratch pottery ostraka if they wish to banish an overly ambitious leader for 10 years."
+                "text": "Golden Age citizens gather on the Pnyx hill and use stone kleroterion jury machines (c. 440 BC)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: Once a Year — Citizens scratch pottery ostraka if they wish to banish an overly ambitious leader for 10 years—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) c. 508 BC — Athenians overthrow tyrants and launch demokratia (\"people-power\") 2) Age 7 in Sparta — Spartan boys leave home to train barefoot in the tough agoge barracks 3) Every Month on the Pnyx — 6,000 male Athenian citizens debate and vote by show of hands 4) Once a Year — Citizens scratch pottery ostraka if they wish to banish an overly ambitious leader for 10 years."
+            "quickExplainAnswer": "Key turning point: Golden Age citizens gather on the Pnyx hill and use stone kleroterion jury machines (c. 440 BC)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Sparta organises its strict agoge barracks system to train full-time hoplites (c. 650 BC) 2) Cleisthenes establishes demokratia (\"people power\") in Athens (508 BC) 3) Athenians scratch Cimon’s name onto ostrakon pot shards to banish him for ten years (461 BC) 4) Golden Age citizens gather on the Pnyx hill and use stone kleroterion jury machines (c. 440 BC)"
           },
           {
             "taskNum": 3,
@@ -200,7 +200,7 @@
             "prompt": "Explain how Athenian democracy differed from modern British democracy — especially regarding who could vote!",
             "starter": "Although Athens gave us the word democracy around 508 BC, voting there worked very differently from today because...",
             "wordBank": [],
-            "modelAnswer": "Athenian Democracy Strengths: ordinary poor male citizens could speak, vote, and sit on paid juries. Limits: women, metics, and enslaved workers were completely shut out of voting."
+            "modelAnswer": "Although Athens gave us the word democracy around 508 BC, voting there worked very differently from today because Athenians practised direct democracy, meaning adult male citizens gathered on the Pnyx hill to vote in person on every single law and war decision. However, Athenian democracy excluded most of the city's population: women, enslaved people, and foreign-born traders called metics had zero right to vote! Today, adult women and men vote equally to elect representatives."
           },
           {
             "taskNum": 4,
@@ -213,12 +213,12 @@
               {
                 "name": "Athenian Citizen on the Pnyx",
                 "prompt": "How does direct voting work in Athens—and who is unfairly left out?",
-                "starter": "On the Pnyx hill, citizens vote directly by raising hands, although it is unfair that..."
+                "starter": "Voting directly on the Pnyx works well, although..."
               },
               {
                 "name": "Spartan Girl Training Outdoors",
                 "prompt": "How is growing up in Sparta different for girls and boys compared with Athens?",
-                "starter": "Unlike girls in Athens, growing up in Sparta taught me to..."
+                "starter": "Growing up in Sparta is very different because..."
               }
             ],
             "viewpoints": [
@@ -269,7 +269,7 @@
             "prompt": "Why can’t historians be certain whether Source A shows Zeus or Poseidon?",
             "starter": "Looking closely at Source A, historians cannot be certain whether this bronze statue is Zeus or Poseidon because...",
             "wordBank": [],
-            "modelAnswer": "The black-figure vases of Heracles fighting the Hydra and barefoot Olympic sprinters show how painted pottery preserved both heroic myths and real athletic technique from 2,500 years ago."
+            "modelAnswer": "Looking closely at Source A, historians cannot be certain whether this bronze statue is Zeus or Poseidon because both Olympian brothers were sculpted as muscular, bearded rulers. Since the weapon once held in his raised right hand — either Zeus’s thunderbolt or Poseidon’s three-pronged trident — was lost under the sea, the mystery remains!"
           },
           {
             "taskNum": 2,
@@ -294,23 +294,23 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "776 BC — First recorded Olympic footrace (stadion) held at Olympia for Zeus"
+                "text": "First recorded Ancient Olympic Games take place at Olympia in honour of Zeus (776 BC)"
               },
               {
                 "num": 2,
-                "text": "Before Every Games — Heralds announce the Sacred Truce pausing wars across Greece"
+                "text": "Sculptor Phidias creates the giant statue of Zeus inside Olympia’s temple (c. 435 BC)"
               },
               {
                 "num": 3,
-                "text": "Days 1–5 at Olympia — Sacrifices to Zeus alongside sprints, pentathlon, wrestling, and chariot races"
+                "text": "Spartan princess Cynisca’s four-horse chariot team wins the Olympic crown (396 BC)"
               },
               {
                 "num": 4,
-                "text": "Final Day — Champions are crowned with sacred wild olive wreaths!"
+                "text": "Modern international Olympic Games are revived in Athens’ marble stadium (AD 1896)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: Final Day — Champions are crowned with sacred wild olive wreaths!—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) 776 BC — First recorded Olympic footrace (stadion) held at Olympia for Zeus 2) Before Every Games — Heralds announce the Sacred Truce pausing wars across Greece 3) Days 1–5 at Olympia — Sacrifices to Zeus alongside sprints, pentathlon, wrestling, and chariot races 4) Final Day — Champions are crowned with sacred wild olive wreaths!"
+            "quickExplainAnswer": "Key turning point: Modern international Olympic Games are revived in Athens’ marble stadium (AD 1896)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) First recorded Ancient Olympic Games take place at Olympia in honour of Zeus (776 BC) 2) Sculptor Phidias creates the giant statue of Zeus inside Olympia’s temple (c. 435 BC) 3) Spartan princess Cynisca’s four-horse chariot team wins the Olympic crown (396 BC) 4) Modern international Olympic Games are revived in Athens’ marble stadium (AD 1896)"
           },
           {
             "taskNum": 3,
@@ -323,7 +323,7 @@
             "prompt": "Compare the Ancient Olympic Games of 776 BC at Olympia with our modern Olympic Games today!",
             "starter": "Although our modern Olympics were inspired by Ancient Greece, the Games starting in 776 BC had big similarities and differences...",
             "wordBank": [],
-            "modelAnswer": "Gods & Temples: Greeks built columned marble houses like the Parthenon for giant god statues while holding sacrifices at outdoor altars."
+            "modelAnswer": "Although our modern Olympics were inspired by Ancient Greece, the Games starting in 776 BC had big similarities and differences. Just like today, athletes met every four years to compete in sprinting (the stadion), throwing the discus and javelin, and wrestling. However, the Ancient Olympics never moved to new countries — they were always held at Olympia as a sacred religious festival for Zeus, protected by the Sacred Truce (Ekecheiria) that paused Greek wars, and champions won a wild-olive kotinos wreath rather than gold medals!"
           },
           {
             "taskNum": 4,
@@ -336,12 +336,12 @@
               {
                 "name": "Barefoot Stadion Sprinter",
                 "prompt": "Why did the Sacred Truce matter, and what prize awaits you at Olympia?",
-                "starter": "Before my race begins, the Sacred Truce matters across Greece because..."
+                "starter": "Across Greece, the Sacred Truce mattered before races because..."
               },
               {
                 "name": "Princess Cynisca of Sparta (396 BC)",
                 "prompt": "How did you become the very first female Olympic champion in history?",
-                "starter": "Even though women were barred from watching, I became the first female champion by..."
+                "starter": "Even though women could not watch, I won by..."
               }
             ],
             "viewpoints": [
@@ -392,7 +392,7 @@
             "prompt": "Look closely at the warriors on Source A. What armour and weapons made a phalanx so tough?",
             "starter": "Looking closely at Source A, round bronze shields, helmets, and spears made a Greek phalanx tough by...",
             "wordBank": [],
-            "modelAnswer": "The hoplite vase and Persian Immortals frieze contrast heavy Greek bronze armour and overlapping shields with Persia’s lightly armoured archers—explaining why Greeks excelled in tight close-quarters passes."
+            "modelAnswer": "Looking closely at Source A, round bronze shields, helmets, and spears made a Greek phalanx tough by locking hoplite warriors shoulder-to-shoulder into one moving bronze wall. Each soldier’s shield protected both himself and his neighbour while rows of long iron-tipped spears thrust forward together."
           },
           {
             "taskNum": 2,
@@ -417,23 +417,23 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "490 BC — Athenian hoplites charge and win on the beach at Marathon (inspiring the 26.2-mile marathon run)"
+                "text": "Athenian and Plataean hoplites charge in phalanx to win the Battle of Marathon (490 BC)"
               },
               {
                 "num": 2,
-                "text": "480 BC (August) — King Leonidas, 300 Spartans, and Greek allies hold the narrow pass of Thermopylae for three days"
+                "text": "Greek bronze-rammed triremes defeat Persia’s fleet in the narrow Straits of Salamis (Sept 480 BC)"
               },
               {
                 "num": 3,
-                "text": "480 BC (September) — Persia burns empty Athens, but Themistocles lures Persia’s fleet into narrow Salamis"
+                "text": "King Leonidas, 300 Spartans, and Greek allies hold narrow Thermopylae for three days (Aug 480 BC)"
               },
               {
                 "num": 4,
-                "text": "480–479 BC — Greek triremes win at Salamis and united Greeks secure freedom!"
+                "text": "Allied Greek armies win the final land battle at Plataea, ending Persia’s invasion (479 BC)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: 480–479 BC — Greek triremes win at Salamis and united Greeks secure freedom!—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) 490 BC — Athenian hoplites charge and win on the beach at Marathon (inspiring the 26.2-mile marathon run) 2) 480 BC (August) — King Leonidas, 300 Spartans, and Greek allies hold the narrow pass of Thermopylae for three days 3) 480 BC (September) — Persia burns empty Athens, but Themistocles lures Persia’s fleet into narrow Salamis 4) 480–479 BC — Greek triremes win at Salamis and united Greeks secure freedom!"
+            "quickExplainAnswer": "Key turning point: Allied Greek armies win the final land battle at Plataea, ending Persia’s invasion (479 BC)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Athenian and Plataean hoplites charge in phalanx to win the Battle of Marathon (490 BC) 2) Greek bronze-rammed triremes defeat Persia’s fleet in the narrow Straits of Salamis (Sept 480 BC) 3) King Leonidas, 300 Spartans, and Greek allies hold narrow Thermopylae for three days (Aug 480 BC) 4) Allied Greek armies win the final land battle at Plataea, ending Persia’s invasion (479 BC)"
           },
           {
             "taskNum": 3,
@@ -446,7 +446,7 @@
             "prompt": "Explain how clever use of geography helped the Greeks at both Thermopylae and Salamis in 480 BC.",
             "starter": "Even though King Xerxes brought far more soldiers and ships in 480 BC, the Greeks used geography cleverly...",
             "wordBank": [],
-            "modelAnswer": "In a hoplite phalanx, each soldier’s round shield protected his own left side AND his neighbour’s right side—if anyone broke ranks for personal glory, the whole bronze wall collapsed!"
+            "modelAnswer": "Even though King Xerxes brought far more soldiers and ships in 480 BC, the Greeks used geography cleverly on land and sea. At Thermopylae, King Leonidas chose a narrow road squeezed between steep cliffs and waves so Xerxes’s vast army could only attack a few soldiers wide. At sea, Admiral Themistocles lured Persia’s giant fleet into the narrow Strait of Salamis, where Persia’s crowded ships jammed together in a tangle while nimble 170-oar Greek triremes rammed their hulls!"
           },
           {
             "taskNum": 4,
@@ -459,12 +459,12 @@
               {
                 "name": "Hoplite in the Phalanx",
                 "prompt": "How do heavy bronze shields and narrow passes protect outnumbered Greeks?",
-                "starter": "Locked together inside our bronze phalanx in a narrow mountain pass, outnumbered Greeks could..."
+                "starter": "Locked in our bronze phalanx, a narrow pass helps because..."
               },
               {
                 "name": "Trireme Oarsman at Salamis",
                 "prompt": "How did 170 rowers and narrow straits defeat King Xerxes’ giant Persian fleet?",
-                "starter": "In the narrow Strait of Salamis, 170 rowers steered our fast trireme to defeat Persia by..."
+                "starter": "Steering our fast trireme into Salamis strait trapped..."
               }
             ],
             "viewpoints": [
@@ -515,7 +515,7 @@
             "prompt": "Inspect Source A. Mention two clever reasons Greek actors wore masks like these on stage.",
             "starter": "Looking closely at Source A, Greek actors wore expressive terracotta masks with wide open mouths for two clever reasons...",
             "wordBank": [],
-            "modelAnswer": "The terracotta theatre mask, Socrates’s bust, and Hippocrates’s portrait show how Greeks explored human emotions on stage while testing truth through questions and bedside observation."
+            "modelAnswer": "Looking closely at Source A, Greek actors wore expressive terracotta masks with wide open mouths for two clever reasons. First, bold expressions let spectators sitting at the back of huge 14,000-seat hillside theatres see tragic or comic emotions clearly; second, swapping masks let just three actors play many male and female roles!"
           },
           {
             "taskNum": 2,
@@ -540,23 +540,23 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "c. 460–370 BC — Hippocrates on Kos teaches doctors to observe natural symptoms and swear the Hippocratic Oath"
+                "text": "Pericles and Phidias begin building the marble Parthenon atop the Acropolis (447 BC)"
               },
               {
                 "num": 2,
-                "text": "399 BC — Philosopher Socrates defends asking brave questions in Athens"
+                "text": "Philosopher Socrates questions Athenians in the Agora while Hippocrates teaches on Kos (c. 410 BC)"
               },
               {
                 "num": 3,
-                "text": "c. 340 BC — Limestone amphitheatre of Epidaurus seats 14,000 with crystal-clear acoustics"
+                "text": "Aristotle studies plants, animals, and logic before tutoring young Alexander (c. 343 BC)"
               },
               {
                 "num": 4,
-                "text": "c. 335–212 BC — Aristotle classifies living creatures while Euclid and Archimedes transform geometry and levers."
+                "text": "Architects carve the 14,000-seat acoustic limestone theatre at Epidaurus (c. 340 BC)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: c. 335–212 BC — Aristotle classifies living creatures while Euclid and Archimedes transform geometry and levers—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) c. 460–370 BC — Hippocrates on Kos teaches doctors to observe natural symptoms and swear the Hippocratic Oath 2) 399 BC — Philosopher Socrates defends asking brave questions in Athens 3) c. 340 BC — Limestone amphitheatre of Epidaurus seats 14,000 with crystal-clear acoustics 4) c. 335–212 BC — Aristotle classifies living creatures while Euclid and Archimedes transform geometry and levers."
+            "quickExplainAnswer": "Key turning point: Architects carve the 14,000-seat acoustic limestone theatre at Epidaurus (c. 340 BC)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Pericles and Phidias begin building the marble Parthenon atop the Acropolis (447 BC) 2) Philosopher Socrates questions Athenians in the Agora while Hippocrates teaches on Kos (c. 410 BC) 3) Aristotle studies plants, animals, and logic before tutoring young Alexander (c. 343 BC) 4) Architects carve the 14,000-seat acoustic limestone theatre at Epidaurus (c. 340 BC)"
           },
           {
             "taskNum": 3,
@@ -569,7 +569,7 @@
             "prompt": "Explain how Hippocrates of Kos changed medicine compared with older beliefs about angry gods.",
             "starter": "Before Hippocrates taught doctors on the island of Kos, many people misunderstood illness because...",
             "wordBank": [],
-            "modelAnswer": "Tragedy vs Comedy: Tragedies told serious stories about pride, fate, and tough moral choices; Comedies poked bold, funny jokes at politicians and everyday habits."
+            "modelAnswer": "Before Hippocrates taught doctors on the island of Kos, many people misunderstood illness because they blamed fevers on angry gods and begged temple priests for magic cures. Hippocrates transformed medicine by insisting every sickness has a natural cause inside the body. He trained physicians to observe a patient’s daily symptoms carefully and prescribe clean diet, fresh air, and quiet rest. Even today, new doctors honour his Hippocratic Oath by promising to put patient safety and care first!"
           },
           {
             "taskNum": 4,
@@ -582,12 +582,12 @@
               {
                 "name": "Masked Actor at Epidaurus",
                 "prompt": "How do tragedies, comedies, and hillside acoustics teach 14,000 citizens?",
-                "starter": "Performing tragedies and comedies in our curved hillside theatre teaches thousands of citizens..."
+                "starter": "Performing plays on a curved stone hillside teaches..."
               },
               {
                 "name": "Doctor Trained by Hippocrates",
                 "prompt": "Why do you record natural symptoms and diet instead of blaming angry gods?",
-                "starter": "Instead of blaming angry gods for illness, Hippocrates taught us doctors to..."
+                "starter": "Instead of blaming angry gods, Hippocrates taught us to..."
               }
             ],
             "viewpoints": [
@@ -638,7 +638,7 @@
             "prompt": "Look closely at Source A. Why did minting coins like this help unite Alexander’s vast empire?",
             "starter": "Looking closely at Source A, minting silver coins of Alexander wearing Heracles’s lion skin helped unite his empire by...",
             "wordBank": [],
-            "modelAnswer": "Alexander’s silver coin, Euclid’s geometry papyrus, and the Doric-Ionic-Corinthian capitals diagram prove how Greek rulers, mathematicians, and architects shaped currency, maths textbooks, and public buildings for over 2,000 years."
+            "modelAnswer": "Looking closely at Source A, minting silver coins of Alexander wearing Heracles’s lion skin helped unite his empire by advertising his unbeaten heroic strength across Egypt, Persia, and Greece. Sharing one trusted silver currency stamped with Greek letters also let merchants and soldiers trade smoothly across thousands of miles."
           },
           {
             "taskNum": 2,
@@ -663,23 +663,23 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "336–323 BC — Tutored by Aristotle, Alexander the Great unites Greece and creates an empire stretching from Egypt to India"
+                "text": "Twenty-year-old Alexander the Great becomes King of Macedon and rides east (336 BC)"
               },
               {
                 "num": 2,
-                "text": "c. 300 BC — Alexandria’s Great Library and Euclid’s geometry flourish in the Hellenistic Age"
+                "text": "Euclid and Eratosthenes study geometry and Earth’s size at Alexandria’s Great Library (c. 250 BC)"
               },
               {
                 "num": 3,
-                "text": "146 BC — Rome conquers Greece yet adopts Greek columns, teachers, and theatre"
+                "text": "Roman legions conquer mainland Greece—yet Romans adopt Greek art and tutors (146 BC)"
               },
               {
                 "num": 4,
-                "text": "AD 1896–Today — Modern Olympic Games revive in Athens alongside democracy, juries, and Greek words!"
+                "text": "First modern Olympic Games and marathon race take place in Athens (AD 1896)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: AD 1896–Today — Modern Olympic Games revive in Athens alongside democracy, juries, and Greek words!—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) 336–323 BC — Tutored by Aristotle, Alexander the Great unites Greece and creates an empire stretching from Egypt to India 2) c. 300 BC — Alexandria’s Great Library and Euclid’s geometry flourish in the Hellenistic Age 3) 146 BC — Rome conquers Greece yet adopts Greek columns, teachers, and theatre 4) AD 1896–Today — Modern Olympic Games revive in Athens alongside democracy, juries, and Greek words!"
+            "quickExplainAnswer": "Key turning point: First modern Olympic Games and marathon race take place in Athens (AD 1896)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Twenty-year-old Alexander the Great becomes King of Macedon and rides east (336 BC) 2) Euclid and Eratosthenes study geometry and Earth’s size at Alexandria’s Great Library (c. 250 BC) 3) Roman legions conquer mainland Greece—yet Romans adopt Greek art and tutors (146 BC) 4) First modern Olympic Games and marathon race take place in Athens (AD 1896)"
           },
           {
             "taskNum": 3,
@@ -692,7 +692,7 @@
             "prompt": "Explain how Alexander the Great and the Romans both helped Greek ideas spread across the world.",
             "starter": "Greek ideas did not stay trapped inside tiny Aegean city-states because both Alexander and Rome spread them...",
             "wordBank": [],
-            "modelAnswer": "Three Column Orders: Doric (plain, sturdy cushion top like the Parthenon), Ionic (twin curly ram-horn scrolls), and Corinthian (carved feathery acanthus leaves)."
+            "modelAnswer": "Greek ideas did not stay trapped inside tiny Aegean city-states because both Alexander and Rome spread them far and wide. First, between 336 and 323 BC, Aristotle’s pupil Alexander the Great marched across Egypt, Persia, and north-west India, founding cities named Alexandria — including Egypt’s port with its Pharos Lighthouse and Great Library — to create a blended Hellenistic world. Later, when Roman legions conquered Greece in 146 BC, admiring Romans copied Greek marble statues and hired Greek teachers, carrying Greek learning across Europe!"
           },
           {
             "taskNum": 4,
@@ -705,12 +705,12 @@
               {
                 "name": "Scholar in Alexandria",
                 "prompt": "How did Alexander’s cities blend Greek, Egyptian, and Asian science together?",
-                "starter": "In the city of Alexandria, scholars mixed Greek, Egyptian, and Asian knowledge by..."
+                "starter": "Scholars in Alexandria blended world ideas together by..."
               },
               {
                 "name": "Pupil in Britain Today",
                 "prompt": "Where can you see Greek democracy, words, columns, and sports around us now?",
-                "starter": "Looking around Britain today, we can still spot Ancient Greek ideas in..."
+                "starter": "Walking around Britain today, we still spot Greek..."
               }
             ],
             "viewpoints": [

@@ -90,12 +90,12 @@
               {
                 "name": "Edo Iya Earthwork Builder (c. AD 950)",
                 "prompt": "How do iron hoes, reed baskets, and sun-baked red clay build walls round your village?",
-                "starter": "Using only iron hoes and woven reed baskets, our community dug deep trenches and packed red clay walls so..."
+                "starter": "Using iron hoes and baskets, our community built..."
               },
               {
                 "name": "Anglo-Saxon Villager in Britain (c. AD 950)",
                 "prompt": "How does your small timber burh compare with Edo’s 16,000 km of rainforest moats?",
-                "starter": "Compared with our smaller timber burh back in England, Edo’s 16,000-kilometre rainforest earthworks look..."
+                "starter": "Beside England’s small burhs, Edo’s 16,000km walls look..."
               }
             ],
             "viewpoints": [
@@ -213,12 +213,12 @@
               {
                 "name": "Guard at One of Benin’s Nine Gates",
                 "prompt": "How do Oba Ewuare’s inner moat, toll gates, and palm-oil lamps keep Edo safe?",
-                "starter": "With Oba Ewuare’s deep inner moat, nine guarded toll gates, and palm-oil street lamps, Edo stays safe because..."
+                "starter": "With Oba Ewuare’s deep moat and nine gates, Edo..."
               },
               {
                 "name": "Palace Singer Wearing Coral Beads",
                 "prompt": "Why do Edo people honour the Oba as sacred link back to Ife and Oba Eweka I?",
-                "starter": "Wearing royal coral beads, we praise the Oba in song because our kingdom traces its sacred crown back to..."
+                "starter": "Wearing royal coral beads, we praise the Oba because..."
               }
             ],
             "viewpoints": [
@@ -336,12 +336,12 @@
               {
                 "name": "Igun Street Master Brass-Caster",
                 "prompt": "How do beeswax, baked clay, and liquid brass create unique palace plaques?",
-                "starter": "On Igun Street, sculpting details in warm beeswax inside layers of baked clay lets us pour liquid brass so..."
+                "starter": "On Igun Street, sculpting warm beeswax in clay lets us..."
               },
               {
                 "name": "Igbesanmwan Royal Ivory-Carver",
                 "prompt": "Why do carved white elephant tusks and brass plaques work like Benin’s history books?",
-                "starter": "Unlike written paper books, our carved elephant tusks and brass palace plaques record Benin’s history by..."
+                "starter": "Instead of paper books, ivory tusks and brass plaques..."
               }
             ],
             "viewpoints": [
@@ -459,12 +459,12 @@
               {
                 "name": "Queen Mother (Iyoba) Idia at Uselu",
                 "prompt": "How did your wise counsel help Oba Esigie, and what does your ivory mask show?",
-                "starter": "As Queen Mother Idia at Uselu, I advised my son Oba Esigie, and this carved ivory pendant mask shows..."
+                "starter": "As Queen Mother Idia, my carved ivory mask shows..."
               },
               {
                 "name": "Edo Rainforest Yam Farmer & Weaver",
                 "prompt": "What crops and crafts does your village produce for markets and the Igue festival?",
-                "starter": "Out in the rainforest villages, our yams, palm oil, and woven cloth support markets and the royal Igue festival by..."
+                "starter": "In rainforest villages, our farms and crafts support..."
               }
             ],
             "viewpoints": [
@@ -582,12 +582,12 @@
               {
                 "name": "Oba’s Official at Gwato River Port",
                 "prompt": "How do you control European ships trading brass manillas and cowries for pepper?",
-                "starter": "Here at Gwato river port, European traders may only swap brass manillas and cowries for pepper when..."
+                "starter": "Here at Gwato port, European traders must obey..."
               },
               {
                 "name": "Dutch Trader Read by Dapper (1668)",
                 "prompt": "Why did Benin City’s thirty 120-foot clean avenues amaze visitors from Europe?",
-                "starter": "Walking into Benin City, Europeans were amazed by the thirty 120-foot-wide clean avenues because..."
+                "starter": "Walking into Benin City amazed Dapper because its avenues..."
               }
             ],
             "viewpoints": [
@@ -705,12 +705,12 @@
               {
                 "name": "Oba Ovonramwen Defending Benin (1897)",
                 "prompt": "Why did British palm-oil demands threaten Benin’s independence before February 1897?",
-                "starter": "Before February 1897, British demands over palm-oil prices threatened Benin’s independence because..."
+                "starter": "Before 1897, British palm-oil demands threatened Benin because..."
               },
               {
                 "name": "Curator in Benin City Today",
                 "prompt": "Why does returning 1897 looted bronzes matter so deeply to living Edo people?",
-                "starter": "Returning the royal brass and ivory treasures looted in 1897 matters deeply to Edo families today because..."
+                "starter": "Returning the 1897 looted bronzes matters deeply today because..."
               }
             ],
             "viewpoints": [

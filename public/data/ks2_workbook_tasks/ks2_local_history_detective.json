@@ -90,12 +90,12 @@
               {
                 "name": "1086 Domesday Royal Scribe",
                 "prompt": "Why are you writing down every village name, landowner, and watermill in Latin?",
-                "starter": "Writing down every English village, landowner, plough, and watermill in 1086 Domesday Book gave the King..."
+                "starter": "Writing Domesday Book in 1086 gave the King an exact..."
               },
               {
                 "name": "1885 Ordnance Survey Leveller",
                 "prompt": "Why are you chiseling a broad-arrow benchmark onto this stone church corner?",
-                "starter": "Chiseling a broad-arrow benchmark onto this stone church wall helps 1885 Ordnance Survey mapmakers measure..."
+                "starter": "Chiseling broad-arrow marks lets mapmakers measure height by..."
               }
             ],
             "viewpoints": [
@@ -213,12 +213,12 @@
               {
                 "name": "Tudor High Street Carpenter",
                 "prompt": "Why did you build the upper oak floor jutting out over the narrow street below?",
-                "starter": "Building the upper oak floor jutting out above the street gave Tudor townspeople more room because..."
+                "starter": "Building upper oak floors jutting out gave Tudor homes..."
               },
               {
                 "name": "1874 Victorian Post Office Engineer",
                 "prompt": "Why are you painting dark-green V.R. pillar boxes bright red this winter?",
-                "starter": "Painting our V.R. cast-iron pillar boxes bright scarlet red helps hurried townspeople notice..."
+                "starter": "Painting V.R. cast-iron pillar boxes bright red helped..."
               }
             ],
             "viewpoints": [
@@ -336,12 +336,12 @@
               {
                 "name": "1881 Door-to-Door Census Enumerator",
                 "prompt": "What varied jobs and birthplaces have you copied along this terraced street tonight?",
-                "starter": "Knocking along terraced Number 12 tonight, my 1881 Census page reveals how neighbours earned a living from..."
+                "starter": "Tonight’s 1881 Census page shows neighbours working at..."
               },
               {
                 "name": "1876 Village Headteacher",
                 "prompt": "Why are half your wooden desks empty in your September School Logbook?",
-                "starter": "Checking my September School Logbook shows half our wooden desks empty because children are out working..."
+                "starter": "Half my wooden desks sit empty in September because..."
               }
             ],
             "viewpoints": [
@@ -459,12 +459,12 @@
               {
                 "name": "1795 Canal Narrowboat Steerer",
                 "prompt": "How do wooden locks and one towpath horse help you carry 30 tonnes of fragile china?",
-                "starter": "Steering wooden narrowboats through locks with one towpath horse lets us carry thirty tonnes of pottery without..."
+                "starter": "Steering wooden narrowboats with one horse carries china without..."
               },
               {
                 "name": "1860 Railway Stationmaster",
                 "prompt": "How has your new steam station sped up milk, fish, coal, and mail for our town?",
-                "starter": "Opening our 1860 railway station sped up fresh milk, sea fish, coal, and morning post across our town by..."
+                "starter": "Opening our 1860 railway station sped up town trade by..."
               }
             ],
             "viewpoints": [
@@ -582,12 +582,12 @@
               {
                 "name": "Sir Fabian Ware (May 1917)",
                 "prompt": "Why must generals and teenage privates share the exact same white Portland headstone?",
-                "starter": "Under our 1917 Commonwealth War Graves rules, generals and teenage privates share identical white headstones because..."
+                "starter": "Under 1917 War Graves rules, generals and privates share..."
               },
               {
                 "name": "Primary Pupil Tracing a Local Name",
                 "prompt": "How did CWGC records and the 1911 Census link one carved name to a house nearby?",
-                "starter": "Matching one name carved on our local war memorial to the 1911 Census showed me that this young soldier..."
+                "starter": "Matching one memorial name to the 1911 Census revealed..."
               }
             ],
             "viewpoints": [
@@ -705,12 +705,12 @@
               {
                 "name": "Octavia Hill (January 1895)",
                 "prompt": "Why do town families need protected historic buildings and green open-air sitting rooms?",
-                "starter": "Founding the National Trust in 1895 mattered for crowded town families because old cottages and green hills give..."
+                "starter": "Starting the National Trust in 1895 mattered because green..."
               },
               {
                 "name": "Older Resident in an Oral History Interview",
                 "prompt": "What do you remember about corner grocers and spending shillings before 1971?",
-                "starter": "Remembering our high street before 1971, corner grocers and old shillings felt completely different because..."
+                "starter": "Before 1971, corner grocers and old shillings felt..."
               }
             ],
             "viewpoints": [

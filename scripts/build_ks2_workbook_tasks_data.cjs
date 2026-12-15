@@ -46,13 +46,13 @@ const newerUnitsT2T4 = JSON.parse(
 );
 
 const SIX_LESSON_UNITS = [
-  { id: 'ks2_stone_to_iron_age', guidanceFile: 'ks2_stone_age_guidance.js', preferDataT1T3: false },
-  { id: 'ks2_romans', guidanceFile: 'ks2_romans_guidance.js', preferDataT1T3: false },
-  { id: 'ks2_anglo_saxons_vikings', guidanceFile: 'ks2_saxons_guidance.js', preferDataT1T3: false },
-  { id: 'ks2_ancient_egypt', guidanceFile: 'ks2_egypt_guidance.js', preferDataT1T3: false },
-  { id: 'ks2_ancient_greece', guidanceFile: 'ks2_greece_guidance.js', preferDataT1T3: false },
-  { id: 'ks2_early_islamic_baghdad', guidanceFile: 'ks2_baghdad_guidance.js', preferDataT1T3: false },
-  { id: 'ks2_maya_civilisation', guidanceFile: 'ks2_maya_guidance.js', preferDataT1T3: false },
+  { id: 'ks2_stone_to_iron_age', guidanceFile: 'ks2_stone_age_guidance.js', preferDataT1T3: true },
+  { id: 'ks2_romans', guidanceFile: 'ks2_romans_guidance.js', preferDataT1T3: true },
+  { id: 'ks2_anglo_saxons_vikings', guidanceFile: 'ks2_saxons_guidance.js', preferDataT1T3: true },
+  { id: 'ks2_ancient_egypt', guidanceFile: 'ks2_egypt_guidance.js', preferDataT1T3: true },
+  { id: 'ks2_ancient_greece', guidanceFile: 'ks2_greece_guidance.js', preferDataT1T3: true },
+  { id: 'ks2_early_islamic_baghdad', guidanceFile: 'ks2_baghdad_guidance.js', preferDataT1T3: true },
+  { id: 'ks2_maya_civilisation', guidanceFile: 'ks2_maya_guidance.js', preferDataT1T3: true },
   { id: 'ks2_crime_and_punishment', guidanceFile: 'ks2_crime_punishment_guidance.js', preferDataT1T3: true },
   { id: 'ks2_kingdom_of_benin', guidanceFile: 'ks2_benin_guidance.js', preferDataT1T3: true },
   { id: 'ks2_victorian_britain', guidanceFile: 'ks2_victorian_guidance.js', preferDataT1T3: true },
@@ -506,7 +506,12 @@ function buildSixLessonUnit(unitCfg) {
     );
     const t2QuickRaw = (box2.match(/<p class="q-item"[^>]*>([\s\S]*?)<\/p>/) || [, ''])[1];
     const t2QuickPrompt = cleanText(t2QuickRaw).replace(/^2b\.\s*(?:Quick Explain:\s*)?/i, '');
-    const chronoOrder = override ? override.task2_chrono : parseChronoFromGuidance(g.answers.task2);
+    const rawChronoOrder = override ? override.task2_chrono : parseChronoFromGuidance(g.answers.task2);
+    const t2EventOrder = computeChronoEventOrder(unitId, lessonId, t2Events, rawChronoOrder);
+    const chronoOrder = [1, 2, 3, 4].map((rank) => ({
+      num: rank,
+      text: t2Events[t2EventOrder.indexOf(rank)] || '',
+    }));
     const quickExplainAnswer = override
       ? override.task2_quick_explain
       : buildQuickExplainFallback(chronoOrder);
@@ -582,7 +587,7 @@ function buildSixLessonUnit(unitCfg) {
             title: t2Title,
             prompt: 'Number these four events in chronological order from 1 (Earliest) to 4 (Latest).',
             events: t2Events,
-            eventOrder: computeChronoEventOrder(unitId, lessonId, t2Events, chronoOrder),
+            eventOrder: t2EventOrder,
             quickExplainPrompt: t2QuickPrompt,
             chronoOrder,
             quickExplainAnswer,

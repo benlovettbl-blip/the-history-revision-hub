@@ -128,6 +128,12 @@ for (const u of EXPECTED_UNITS) {
         }
         checkCleanPlainString(`${tCtx}.quickExplainPrompt`, t.quickExplainPrompt);
         checkCleanPlainString(`${tCtx}.quickExplainAnswer`, t.quickExplainAnswer);
+        const evWords = (t.events || []).join(' ').toLowerCase();
+        const stopWords = new Set(['turning', 'point', 'earlier', 'steps', 'built', 'towards', 'change', 'which', 'these', 'events', 'mattered', 'because']);
+        const qeTokens = (String(t.quickExplainAnswer || '').toLowerCase().match(/[a-z]{5,}/g) || []).filter((w) => !stopWords.has(w));
+        if (!qeTokens.some((w) => evWords.includes(w))) {
+          errors.push(`${tCtx}.quickExplainAnswer: does not match any of the 4 printed chronology events`);
+        }
       } else if (t.type === 'timeline_3step') {
         if (!Array.isArray(t.steps) || t.steps.length !== 3) {
           errors.push(`${tCtx}.steps: expected 3 steps`);

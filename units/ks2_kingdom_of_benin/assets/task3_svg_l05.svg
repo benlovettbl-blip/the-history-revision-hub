@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
-  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
-  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
-  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">TRADING AS INDEPENDENT EQUALS</text>
-  <rect x="16" y="48" width="188" height="58" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
-  <text x="110" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">1. OBA SET THE TRADE RULES</text>
-  <text x="110" y="79" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">European ships stopped at Gwato river port</text>
-  <text x="110" y="92" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Fixed prices &amp; banned goods Oba refused</text>
-  <rect x="16" y="114" width="188" height="56" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
-  <text x="110" y="130" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">2. BRASS MANILLAS &amp; PEPPER</text>
-  <text x="110" y="145" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Benin sold pepper, cloth &amp; carved ivory</text>
-  <text x="110" y="158" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Bought brass rings to melt into royal plaques</text>
-  <rect x="16" y="178" width="188" height="50" rx="6" fill="#111827"/>
-  <text x="110" y="196" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">3. DAPPER'S 1668 ACCOUNT</text>
-  <text x="110" y="211" text-anchor="middle" font-size="7" font-weight="700" fill="#e2e8f0">Amazed by 30 wide clean streets &amp; order</text>
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="5" fill="#065f46"/>
+  <text x="110" y="30" text-anchor="middle" font-size="8.6" font-weight="800" fill="#ffffff">TRADING AS INDEPENDENT EQUALS</text>
+  <rect x="16" y="48" width="188" height="58" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <text x="110" y="64" text-anchor="middle" font-size="7.8" font-weight="800" fill="#92400e">1. OBA SET THE TRADE RULES</text>
+  <text x="110" y="79" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0f172a">European ships stopped at Gwato river port</text>
+  <text x="110" y="92" text-anchor="middle" font-size="6.8" fill="#78350f">Fixed prices &amp; banned goods Oba refused</text>
+  <rect x="16" y="114" width="188" height="56" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <path d="M28 152 A10 10 0 1 1 48 152" fill="none" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+  <text x="126" y="130" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0c4a6e">2. BRASS MANILLAS &amp; PEPPER</text>
+  <text x="126" y="145" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0f172a">Sold pepper, cloth &amp; carved ivory</text>
+  <text x="126" y="158" text-anchor="middle" font-size="6.7" fill="#334155">Melted brass rings into plaques</text>
+  <rect x="16" y="178" width="188" height="50" rx="6" fill="#dcfce7" stroke="#065f46" stroke-width="1.6"/>
+  <text x="110" y="196" text-anchor="middle" font-size="7.8" font-weight="800" fill="#065f46">3. DAPPER'S 1668 ACCOUNT</text>
+  <text x="110" y="211" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0f172a">Amazed by 30 wide clean streets &amp; order</text>
 </svg>

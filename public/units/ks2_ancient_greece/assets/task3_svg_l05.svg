@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
-  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
-  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="5" fill="#065f46"/>
   <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">TURNING POINT IN MEDICINE</text>
-  <rect x="16" y="48" width="84" height="122" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
-  <text x="58" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">BEFORE</text>
-  <polygon points="58,76 46,102 60,102 52,126 74,94 60,94" fill="#111827"/>
-  <text x="58" y="144" text-anchor="middle" font-size="7.2" font-weight="700" fill="#334155">Blamed Angry</text>
-  <text x="58" y="155" text-anchor="middle" font-size="7.2" font-weight="700" fill="#334155">Gods &amp; Magic</text>
-  <path d="M102 108 L118 108" stroke="#111827" stroke-width="2.5"/>
-  <polygon points="114,102 122,108 114,114" fill="#111827"/>
-  <rect x="120" y="48" width="84" height="122" rx="6" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
-  <text x="162" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">HIPPOCRATES</text>
-  <ellipse cx="162" cy="92" rx="22" ry="12" fill="#f1f5f9" stroke="#111827" stroke-width="1.6"/>
-  <circle cx="162" cy="92" r="5" fill="#111827"/>
-  <text x="162" y="116" text-anchor="middle" font-size="7.2" font-weight="800" fill="#111827">1. OBSERVE</text>
-  <rect x="134" y="124" width="56" height="22" rx="3" fill="#f8fafc" stroke="#111827" stroke-width="1.2"/>
-  <text x="162" y="138" text-anchor="middle" font-size="7" font-weight="800" fill="#111827">2. RECORD</text>
-  <text x="162" y="159" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">Diet, Sleep &amp; Care</text>
-  <rect x="16" y="178" width="188" height="50" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.4"/>
-  <text x="110" y="197" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">NATURAL CAUSES + DOCTORS' PROMISE</text>
-  <text x="110" y="213" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">"Do no harm" — Clinical notes guide treatment</text>
+  <rect x="14" y="48" width="84" height="122" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <text x="56" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#92400e">BEFORE</text>
+  <polygon points="56,76 44,102 58,102 50,126 72,94 58,94" fill="#d97706" stroke="#78350f" stroke-width="1.4"/>
+  <text x="56" y="144" text-anchor="middle" font-size="7" font-weight="700" fill="#0f172a">Blamed Angry</text>
+  <text x="56" y="155" text-anchor="middle" font-size="7" font-weight="700" fill="#0f172a">Gods &amp; Magic</text>
+  <path d="M100 108 L118 108" stroke="#0f172a" stroke-width="2.5"/>
+  <polygon points="114,102 122,108 114,114" fill="#0f172a"/>
+  <rect x="120" y="48" width="86" height="122" rx="6" fill="#dcfce7" stroke="#065f46" stroke-width="1.8"/>
+  <text x="163" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#065f46">HIPPOCRATES</text>
+  <ellipse cx="163" cy="92" rx="22" ry="12" fill="#ffffff" stroke="#065f46" stroke-width="1.6"/>
+  <circle cx="163" cy="92" r="5" fill="#0369a1"/>
+  <text x="163" y="116" text-anchor="middle" font-size="7.2" font-weight="800" fill="#065f46">1. OBSERVE</text>
+  <rect x="135" y="124" width="56" height="22" rx="3" fill="#ffffff" stroke="#065f46" stroke-width="1.2"/>
+  <text x="163" y="138" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">2. RECORD</text>
+  <text x="163" y="159" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">Diet, Sleep &amp; Care</text>
+  <rect x="14" y="178" width="192" height="50" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <text x="110" y="197" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0c4a6e">NATURAL CAUSES + DOCTORS' PROMISE</text>
+  <text x="110" y="213" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0f172a">"Do no harm" — Clinical notes guide care</text>
 </svg>

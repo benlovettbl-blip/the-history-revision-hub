@@ -692,10 +692,38 @@ function buildKs2MasterWorkbookDocument({
   css,
 }) {
   const cleanTitle = (t) => String(t || '').replace(/^Enquiry\s*\d+:\s*/i, '').trim();
+  const splitTitleDate = (t) => {
+    const clean = cleanTitle(t);
+    const m = clean.match(/^(.*?)\s*\(([^()]{3,32})\)\s*$/);
+    if (m) return { main: m[1].trim(), dates: m[2].trim() };
+    return { main: clean, dates: '' };
+  };
+
+  // Extract up to 12 deduplicated Key Words cleanly from data/*.json lessons (zero prose changes)
+  const bigWords = [];
+  const seenWords = new Set();
+  for (const l of lessons) {
+    const rawList = Array.isArray(l.vocab) ? l.vocab : Array.isArray(l.vocabulary) ? l.vocabulary : [];
+    let picked = 0;
+    for (const v of rawList) {
+      const term = String(typeof v === 'string' ? v : (v && (v.term || v.word)) || '').trim();
+      if (!term) continue;
+      const key = term.toLowerCase();
+      if (seenWords.has(key)) continue;
+      seenWords.add(key);
+      bigWords.push(term);
+      picked++;
+      if (picked >= 2 || bigWords.length >= 12) break;
+    }
+    if (bigWords.length >= 12) break;
+  }
+
   const answerBankShuffled =
     finalePairs.length === 4
       ? [finalePairs[2].right, finalePairs[0].right, finalePairs[3].right, finalePairs[1].right].join(' • ')
       : finalePairs.map((f) => f.right).join(' • ');
+
+  const finaleLinesHtml = renderRuledLines(13);
 
   return `<!DOCTYPE html>
 <html lang="en-GB">
@@ -717,47 +745,64 @@ function buildKs2MasterWorkbookDocument({
     </div>
   </div>
 
-  <!-- PAGE 1: PHOTOCOPIER-SAFE LEXEND FRONT COVER -->
+  <!-- PAGE 1: PRIMARY ILLUSTRATED COVER (TEXTBOOK-MATCHED 2x3 MISSION GRID) -->
   <div class="wb-page">
-    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.8px solid ${accent}; padding-bottom:1.6mm; flex-shrink:0;">
+    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid ${accent}; padding-bottom:1.6mm; flex-shrink:0;">
       <div style="display:flex; align-items:center; gap:6px;">
-        <span style="background:${accent}; color:#fff; padding:2px 8px; border-radius:4px; font-size:7.6pt; font-weight:800; letter-spacing:0.04em;">HISTORYSTEP</span>
-        <span style="font-size:8pt; font-weight:800; color:#0f172a; letter-spacing:0.02em;">KS2 ILLUSTRATED PUPIL WORKBOOK</span>
+        <span style="background:${accent}; color:#fff; padding:2.2px 9px; border-radius:99px; font-size:7.8pt; font-weight:800; letter-spacing:0.04em;">HISTORYSTEP</span>
+        <span style="font-size:8.4pt; font-weight:800; color:#0f172a; letter-spacing:0.01em;">KS2 Illustrated Pupil Workbook</span>
       </div>
-      <span style="font-size:7.6pt; font-weight:700; color:${accent}; background:#f8fafc; border:1px solid #cbd5e1; padding:2px 8px; border-radius:4px;" data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span>
+      <span style="font-size:7.8pt; font-weight:700; color:${accent}; background:#f8fafc; border:1px solid #cbd5e1; padding:2px 9px; border-radius:99px;" data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span>
     </div>
 
-    <div style="border:1.8px solid #0f172a; border-left:6px solid ${accent}; border-radius:7px; padding:3.5mm 5mm; background:#ffffff; text-align:center; flex-shrink:0;">
-      <div style="display:inline-block; background:#f8fafc; color:${accent}; border:1px solid #cbd5e1; padding:1.5px 10px; border-radius:99px; font-size:7.4pt; font-weight:800; margin-bottom:1.6mm;">KEY STAGE 2 PRIMARY HISTORY${dateBadge ? ` • ${esc(dateBadge)}` : ''}</div>
-      <h1 style="font-size:19pt; font-weight:800; color:${accentDark}; line-height:1.12; margin-bottom:1.6mm;">${esc(shortTitle)}</h1>
-      <div style="font-size:9.3pt; font-weight:500; color:#1e293b; line-height:1.32; max-width:155mm; margin:0 auto;">${esc(enquiry)}</div>
-    </div>
-
-    <div style="border:1.5px solid #0f172a; border-radius:7px; overflow:hidden; flex-shrink:0; background:#f8fafc;">
-      <img src="${heroImg}" alt="${esc(heroAlt || shortTitle)}" style="width:100%; height:56mm; object-fit:cover; object-position:${esc(heroPos)}; display:block;" />
-    </div>
-
-    <div style="display:grid; grid-template-columns:1fr 1fr 0.9fr; gap:3mm; background:#fffbeb; border:1.5px solid #d97706; border-radius:6px; padding:2.6mm 3.8mm; font-size:8.6pt; font-weight:700; color:#0f172a; flex-shrink:0;">
-      <div style="display:flex; align-items:flex-end; gap:5px;"><span>Name:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:4.5mm;"></span></div>
-      <div style="display:flex; align-items:flex-end; gap:5px;"><span>Class:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:4.5mm;"></span></div>
-      <div style="display:flex; align-items:flex-end; gap:5px;"><span>Teacher:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:4.5mm;"></span></div>
-    </div>
-
-    <div style="border:1.4px solid #334155; border-radius:6px; overflow:hidden; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-      <div style="background:#f8fafc; border-bottom:1.4px solid #334155; color:#0f172a; font-size:8pt; font-weight:800; padding:1.8mm 3.5mm; text-transform:uppercase; letter-spacing:0.03em;">
-        Your 6 Historical Detective Missions${subtitle ? ` • ${esc(subtitle)}` : ''}
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:4mm; flex-shrink:0; padding:0.5mm 0;">
+      <div>
+        <div style="display:inline-block; background:#f8fafc; color:${accent}; border:1.2px solid #cbd5e1; padding:1.5px 9px; border-radius:99px; font-size:7.5pt; font-weight:800; margin-bottom:1.2mm;">KEY STAGE 2 PRIMARY HISTORY${dateBadge ? ` • ${esc(dateBadge)}` : ''}${subtitle ? ` • ${esc(subtitle)}` : ''}</div>
+        <h1 style="font-size:21pt; font-weight:800; color:${accentDark}; line-height:1.1; margin:0;">${esc(shortTitle)}</h1>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; justify-content:space-evenly;">
-      ${lessons
-        .map(
-          (l, i) => `
-        <div style="display:flex; justify-content:space-between; align-items:center; padding:1.7mm 3.5mm; font-size:8pt; border-top:${i === 0 ? 'none' : '1px solid #e2e8f0'}; gap:8px;">
-          <span><strong>Mission 0${i + 1}:</strong> ${esc(cleanTitle(l.title))}</span>
-          <span style="font-weight:700; color:${accent}; white-space:nowrap;">pp. ${3 + i * 2}–${4 + i * 2} &nbsp;&#9744;</span>
-        </div>`,
-        )
-        .join('')}
+    </div>
+
+    <div style="border:1.8px solid #0f172a; border-radius:8px; overflow:hidden; flex-shrink:0; background:#f8fafc;">
+      <img src="${heroImg}" alt="${esc(heroAlt || shortTitle)}" style="width:100%; height:57mm; object-fit:cover; object-position:${esc(heroPos)}; display:block;" />
+    </div>
+
+    <div style="background:#f8fafc; border:1.3px solid #cbd5e1; border-left:5px solid ${accent}; border-radius:7px; padding:2.2mm 3.6mm; flex-shrink:0;">
+      <div style="font-size:7.6pt; font-weight:800; color:${accent}; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:0.5mm;">Our Big Question</div>
+      <div style="font-size:9.6pt; font-weight:700; color:#0f172a; line-height:1.32;">${esc(enquiry)}</div>
+    </div>
+
+    <div style="background:#fffbeb; border:1.6px solid #d97706; border-radius:7px; padding:2.2mm 3.6mm; flex-shrink:0;">
+      <div style="font-size:7.4pt; font-weight:800; color:#92400e; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:1.2mm;">My Historian Pass</div>
+      <div style="display:grid; grid-template-columns:1.1fr 0.9fr 0.9fr; gap:3.5mm; font-size:9pt; font-weight:700; color:#0f172a;">
+        <div style="display:flex; align-items:flex-end; gap:5px;"><span>Name:</span><span style="flex:1; border-bottom:1.4px solid #475569; height:4.8mm;"></span></div>
+        <div style="display:flex; align-items:flex-end; gap:5px;"><span>Class:</span><span style="flex:1; border-bottom:1.4px solid #475569; height:4.8mm;"></span></div>
+        <div style="display:flex; align-items:flex-end; gap:5px;"><span>Teacher:</span><span style="flex:1; border-bottom:1.4px solid #475569; height:4.8mm;"></span></div>
       </div>
+    </div>
+
+    <div style="flex:1; min-height:0; display:flex; flex-direction:column;">
+      <div style="font-size:8.6pt; font-weight:800; color:#0f172a; margin-bottom:1.8mm; flex-shrink:0;">Inside This Workbook • Your 6 Historical Detective Missions</div>
+      <div style="flex:1; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(3, 1fr); gap:2.4mm; min-height:0;">
+        ${lessons
+          .slice(0, 6)
+          .map((l, i) => {
+            const parts = splitTitleDate(l.title);
+            return `
+        <div style="border:1.3px solid #94a3b8; border-left:4.5px solid ${accent}; border-radius:7px; padding:2.2mm 3mm; background:#ffffff; display:flex; flex-direction:column; justify-content:space-between; min-height:0;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+            <span style="font-size:8.4pt; font-weight:800; color:${accent};">Mission 0${i + 1}</span>
+            <span style="font-size:7.6pt; font-weight:700; color:#0f172a; background:#f8fafc; border:1px solid #cbd5e1; border-radius:99px; padding:1px 7px; white-space:nowrap;">pp. ${3 + i * 2}–${4 + i * 2} &nbsp;&#9744;</span>
+          </div>
+          <div style="font-size:9.3pt; font-weight:700; color:#0f172a; line-height:1.25;">${esc(parts.main)}</div>
+          <div style="font-size:7.6pt; font-weight:600; color:#475569;">${parts.dates ? esc(parts.dates) : `Enquiry ${i + 1}`}</div>
+        </div>`;
+          })
+          .join('')}
+      </div>
+    </div>
+
+    <div style="background:#f8fafc; border:1.1px solid #cbd5e1; border-radius:6px; padding:1.5mm 3mm; text-align:center; font-size:7.7pt; font-weight:700; color:#334155; flex-shrink:0;">
+      Page 2: Map &amp; Word Bank &nbsp;&bull;&nbsp; Pages 3–14: 6 Missions &nbsp;&bull;&nbsp; Page 15: Grand Finale &nbsp;&bull;&nbsp; Page 16: Award Certificate
     </div>
 
     <div class="ws-foot">
@@ -766,19 +811,50 @@ function buildKs2MasterWorkbookDocument({
     </div>
   </div>
 
-  <!-- PAGE 2: HISTORIAN GUIDE & UNIT REFERENCE MAP -->
+  <!-- PAGE 2: HISTORIAN GUIDE, REFERENCE MAP & UNIT KNOWLEDGE ORGANISER -->
   <div class="wb-page">
     <div class="ws-subhdr">
-      <span>HOW TO WORK LIKE A HISTORIAN &amp; UNIT REFERENCE MAP</span>
+      <span>HOW TO WORK LIKE A HISTORIAN &amp; KNOWLEDGE ORGANISER</span>
       <span>KEY STAGE 2</span>
     </div>
-    <div style="background:#f8fafc; border:1.3px solid #94a3b8; border-left:4.5px solid ${accent}; border-radius:6px; padding:2.6mm 3.4mm; flex-shrink:0;">
-      <div style="font-size:8.4pt; font-weight:800; color:#0f172a; margin-bottom:0.8mm;">How to Work Like a Key Stage 2 Historian</div>
-      <p style="font-size:7.8pt; line-height:1.36; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the syllable guide at the top of each mission and tick off each word as you use it. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clues:</strong> Look carefully at every photograph, artefact, and diagram before writing. &nbsp;&bull;&nbsp; <strong>3. Check Your Sentences:</strong> Use the <em>Sentence Starter</em> and your <strong>My Check</strong> list!</p>
+    <div style="background:#f8fafc; border:1.3px solid #94a3b8; border-left:4.5px solid ${accent}; border-radius:6px; padding:2.2mm 3.2mm; flex-shrink:0;">
+      <div style="font-size:8.5pt; font-weight:800; color:#0f172a; margin-bottom:0.6mm;">How to Work Like a Key Stage 2 Historian</div>
+      <p style="font-size:7.8pt; line-height:1.34; color:#1e293b;"><strong>1. Say Key Words Aloud:</strong> Use the syllable guide on every mission and tick words off here as you master them. &nbsp;&bull;&nbsp; <strong>2. Inspect the Clues:</strong> Study every photograph, artefact, and diagram carefully before writing. &nbsp;&bull;&nbsp; <strong>3. Check Your Work:</strong> Use the <em>Sentence Starter</em> and your <strong>My Check</strong> list!</p>
     </div>
-    <div style="flex:1; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; border:1.3px solid #94a3b8; border-radius:6px; padding:2.2mm; background:#ffffff;">
-      <img src="${mapImg}" alt="${esc(mapTitle)}" style="max-height:192mm; max-width:100%; object-fit:contain;" />
+
+    <div style="flex:1; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; border:1.3px solid #94a3b8; border-radius:7px; padding:2mm; background:#ffffff;">
+      <img src="${mapImg}" alt="${esc(mapTitle)}" style="max-height:122mm; width:auto; max-width:100%; object-fit:contain; display:block;" />
     </div>
+
+    <div style="border:1.4px solid #334155; border-radius:7px; padding:2.3mm 3mm; background:#ffffff; flex-shrink:0;">
+      <div style="font-size:8.4pt; font-weight:800; color:#0f172a; border-bottom:1px solid #cbd5e1; padding-bottom:1mm; margin-bottom:1.8mm;">
+        Unit Knowledge Organiser • Chronological Route &amp; 12 Big Words
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:1.6mm; margin-bottom:2.2mm;">
+        ${lessons
+          .slice(0, 6)
+          .map((l, i) => {
+            const parts = splitTitleDate(l.title);
+            return `
+        <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:5px; padding:1.4mm 2mm;">
+          <div style="font-size:7pt; font-weight:800; color:${accent};">Stop 0${i + 1}${parts.dates ? ` • ${esc(parts.dates)}` : ''}</div>
+          <div style="font-size:7.3pt; font-weight:700; color:#0f172a; line-height:1.2;">${esc(parts.main)}</div>
+        </div>`;
+          })
+          .join('')}
+      </div>
+      ${
+        bigWords.length > 0
+          ? `<div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:5px; padding:1.8mm 2.4mm;">
+        <div style="font-size:7.4pt; font-weight:800; color:${accent}; margin-bottom:1.2mm; text-transform:uppercase;">Big History Words to Tick Off When You Can Explain Them:</div>
+        <div style="display:flex; flex-wrap:wrap; gap:1.4mm;">
+          ${bigWords.map((w) => `<span style="display:inline-flex; align-items:center; gap:3.5px; background:#ffffff; border:1px solid #94a3b8; border-radius:4px; padding:0.7mm 2mm; font-size:7.6pt; font-weight:700; color:#0f172a;"><span class="kw-chk"></span>${esc(w)}</span>`).join('')}
+        </div>
+      </div>`
+          : ''
+      }
+    </div>
+
     <div class="ws-foot">
       <span>HistoryStep • Key Stage 2 Illustrated Pupil Workbook</span>
       <span class="ws-pg">Page 2 of 16</span>
@@ -795,25 +871,31 @@ function buildKs2MasterWorkbookDocument({
     </div>
     <div class="task-box">
       <div class="task-title"><span class="t-badge amber">FINALE A</span> Evidence Decoder • Match Each Clue Pair to Its Theme</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.4mm; font-size:8.2pt;">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.4mm; font-size:8.4pt;">
         ${finalePairs
           .map(
             (fp, idx) =>
-              `<div style="padding:2mm 2.4mm; background:#f8fafc; border:1.1px solid #94a3b8; border-radius:4px;">${idx + 1}. <strong>${esc(fp.left)}</strong> &rarr; _______________</div>`,
+              `<div style="padding:2mm 2.6mm; background:#f8fafc; border:1.1px solid #94a3b8; border-radius:5px; display:flex; flex-direction:column; gap:1.8mm;">
+                <div>${idx + 1}. <strong>${esc(fp.left)}</strong></div>
+                <div style="display:flex; align-items:flex-end; gap:5px; font-size:7.8pt; font-weight:700; color:#334155;"><span>Theme:</span><span style="flex:1; border-bottom:1.2px solid #475569; height:3.8mm;"></span></div>
+              </div>`,
           )
           .join('\n        ')}
       </div>
-      <div style="font-size:7.6pt; color:#334155; margin-top:1.8mm; font-weight:600;">Answer Bank: ${esc(answerBankShuffled)}</div>
+      <div style="font-size:8pt; color:#0f172a; margin-top:2mm; font-weight:700; background:#fffbeb; border:1px solid #fcd34d; border-radius:4px; padding:1.2mm 2.2mm;">Answer Bank: ${esc(answerBankShuffled)}</div>
     </div>
 
     <div class="task-box challenge" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:1mm 0;">
       <div style="flex-shrink:0;">
         <div class="task-title"><span class="t-badge purple">FINALE B</span> Your Final Verdict • Answering the Whole-Unit Big Question</div>
         <p class="q-item">${esc(enquiry)}</p>
-        <div class="scaffold-bar">Write your best two-paragraph explanation bringing together clues from <strong>${esc(finalePromptClues)}</strong>.</div>
+        <div class="starter-hint" style="margin-bottom:1.5mm;">
+          <div><strong>Paragraph 1 Starter:</strong> <em>“Across <strong>${esc(shortTitle)}</strong>, one of the most important changes or achievements was...”</em></div>
+          <div style="margin-top:0.8mm;"><strong>Paragraph 2 Starter:</strong> <em>“Historians can prove this using clues such as <strong>${esc(finalePromptClues)}</strong> because...”</em></div>
+        </div>
       </div>
       <div class="lines-stack">
-        ${renderRuledLines(8)}
+        ${finaleLinesHtml}
       </div>
       <div class="self-check-bar">
         <span>My Check:</span>
@@ -829,35 +911,79 @@ function buildKs2MasterWorkbookDocument({
     </div>
   </div>
 
-  <!-- PAGE 16: BACK COVER CERTIFICATE -->
+  <!-- PAGE 16: BACK COVER CERTIFICATE (COLOUR-IN CREST + REFLECTION + TEACHER FEEDBACK) -->
   <div class="wb-page">
-    <div style="flex:1; border:3px double ${accent}; border-radius:10px; padding:9mm 10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
-      <div>
-        <div style="font-size:8.5pt; font-weight:800; color:${accent}; letter-spacing:0.09em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
-        <h1 style="font-size:21pt; font-weight:800; color:${accentDark}; margin:3.5mm 0 2mm;">Junior Historian Award</h1>
-        <div style="font-size:10.5pt; font-weight:600; color:${accent};">${esc(shortTitle)}${subtitle ? ` — ${esc(subtitle)}` : ''}</div>
+    <div style="flex:1; border:3px double ${accent}; border-radius:10px; padding:6.5mm 8mm; background:#ffffff; display:flex; flex-direction:column; justify-content:space-between; gap:4mm;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:5mm; border-bottom:1.6px solid #e2e8f0; padding-bottom:3.5mm;">
+        <div style="text-align:left;">
+          <div style="font-size:8.2pt; font-weight:800; color:${accent}; letter-spacing:0.08em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
+          <h1 style="font-size:21pt; font-weight:800; color:${accentDark}; margin:1.5mm 0 1mm; line-height:1.08;">Junior Historian Award</h1>
+          <div style="font-size:10pt; font-weight:700; color:${accent};">${esc(shortTitle)}${subtitle ? ` — ${esc(subtitle)}` : ''}</div>
+        </div>
+        <div style="flex-shrink:0; text-align:center;">
+          <svg viewBox="0 0 84 84" width="74" height="74" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="42" cy="36" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-dasharray="4 2"/>
+            <circle cx="42" cy="36" r="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <polygon points="42,17 47,29 60,29 50,37 54,50 42,42 30,50 34,37 24,29 37,29" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <polygon points="28,62 22,80 32,74 37,81 39,65" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+            <polygon points="56,62 62,80 52,74 47,81 45,65" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+          </svg>
+          <div style="font-size:6.4pt; font-weight:800; color:#475569; letter-spacing:0.05em;">COLOUR YOUR CREST!</div>
+        </div>
       </div>
 
-      <div>
-        <p style="font-size:10pt; font-weight:600; color:#334155; margin-bottom:5mm;">This certificate proudly recognises that</p>
-        <div style="border-bottom:2px solid #0f172a; width:80%; margin:0 auto 5mm; height:10mm;"></div>
-        <p style="font-size:9.6pt; line-height:1.58; color:#1e293b; max-width:144mm; margin:0 auto;">
+      <div style="text-align:center; padding:3mm 4mm; background:#f8fafc; border:1.2px solid #cbd5e1; border-radius:8px;">
+        <p style="font-size:9.8pt; font-weight:700; color:#334155; margin-bottom:3mm;">This certificate proudly recognises that</p>
+        <div style="border-bottom:2px solid #0f172a; width:82%; margin:0 auto 3.5mm; height:9mm;"></div>
+        <p style="font-size:9.3pt; line-height:1.5; color:#1e293b; max-width:150mm; margin:0 auto;">
           ${certDesc}
         </p>
       </div>
 
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10mm; margin-top:4mm; font-size:9pt; font-weight:700; color:#334155;">
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Class Teacher Signature</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:4mm; flex:1; min-height:0;">
+        <div style="border:1.4px solid #334155; border-radius:7px; padding:3mm 3.6mm; background:#ffffff; display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <div style="font-size:8.4pt; font-weight:800; color:${accent}; text-transform:uppercase; margin-bottom:2mm;">My History Reflection</div>
+            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1.2mm;">My favourite discovery in this topic:</div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm; margin-bottom:2.5mm;"></div>
+            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1.4mm;">3 Big History Words I can explain:</div>
+            <div style="display:flex; flex-direction:column; gap:1.8mm;">
+              <div style="border:1px solid #94a3b8; border-radius:4px; height:7.2mm;"></div>
+              <div style="border:1px solid #94a3b8; border-radius:4px; height:7.2mm;"></div>
+              <div style="border:1px solid #94a3b8; border-radius:4px; height:7.2mm;"></div>
+            </div>
+          </div>
+          <div style="font-size:8.4pt; font-weight:800; color:#0f172a; border-top:1px solid #e2e8f0; padding-top:2mm; text-align:center;">
+            My Effort (Colour Stars): &nbsp;&#9734; &#9734; &#9734; &#9734; &#9734;
+          </div>
         </div>
-        <div>
-          <div style="border-bottom:1.5px solid #475569; height:10mm; margin-bottom:2mm;"></div>
-          <div>Date Awarded</div>
+
+        <div style="border:1.4px solid #334155; border-radius:7px; padding:3mm 3.6mm; background:#f8fafc; display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <div style="font-size:8.4pt; font-weight:800; color:${accentDark}; text-transform:uppercase; margin-bottom:2mm;">Teacher Feedback</div>
+            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">&#9733; Star Strength:</div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm; margin-bottom:2.5mm;"></div>
+            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">&rarr; Next Step Target:</div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
+            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
+          </div>
+          <div style="display:grid; grid-template-columns:1.2fr 0.8fr; gap:4mm; font-size:7.6pt; font-weight:700; color:#334155; border-top:1px solid #cbd5e1; padding-top:2mm;">
+            <div>
+              <div style="border-bottom:1.2px solid #475569; height:7mm; margin-bottom:1mm;"></div>
+              <div>Teacher Signature</div>
+            </div>
+            <div>
+              <div style="border-bottom:1.2px solid #475569; height:7mm; margin-bottom:1mm;"></div>
+              <div>Date</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-    <div class="ws-foot" style="margin-top:2.5mm;">
+    <div class="ws-foot" style="margin-top:2mm;">
       <span>HistoryStep • Key Stage 2 Illustrated Pupil Workbook</span>
       <span class="ws-pg">Page 16 of 16</span>
     </div>

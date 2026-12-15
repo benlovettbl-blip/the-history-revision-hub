@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
-  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
-  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
-  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">1917 WAR GRAVES TURNING POINT</text>
-  <rect x="28" y="54" width="70" height="82" rx="18" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
-  <text x="63" y="84" text-anchor="middle" font-size="7.5" font-weight="800" fill="#111827">GENERAL</text>
-  <line x1="43" y1="96" x2="83" y2="96" stroke="#111827" stroke-width="1.4"/>
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="5" fill="#1e3a8a"/>
+  <text x="110" y="30" text-anchor="middle" font-size="8.6" font-weight="800" fill="#ffffff">1917 WAR GRAVES TURNING POINT</text>
+  <rect x="28" y="54" width="70" height="82" rx="18" fill="#f8fafc" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="63" y="84" text-anchor="middle" font-size="7.5" font-weight="800" fill="#0f172a">GENERAL</text>
+  <line x1="43" y1="96" x2="83" y2="96" stroke="#1e3a8a" stroke-width="1.4"/>
   <text x="63" y="112" text-anchor="middle" font-size="6.5" fill="#334155">Portland stone</text>
   <text x="63" y="123" text-anchor="middle" font-size="6.5" fill="#334155">Exact same size</text>
-  <text x="110" y="100" text-anchor="middle" font-size="14" font-weight="800" fill="#111827">=</text>
-  <rect x="122" y="54" width="70" height="82" rx="18" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
-  <text x="157" y="84" text-anchor="middle" font-size="7.5" font-weight="800" fill="#111827">PRIVATE</text>
-  <line x1="137" y1="96" x2="177" y2="96" stroke="#111827" stroke-width="1.4"/>
+  <text x="110" y="100" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">=</text>
+  <rect x="122" y="54" width="70" height="82" rx="18" fill="#f8fafc" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="157" y="84" text-anchor="middle" font-size="7.5" font-weight="800" fill="#0f172a">PRIVATE</text>
+  <line x1="137" y1="96" x2="177" y2="96" stroke="#1e3a8a" stroke-width="1.4"/>
   <text x="157" y="112" text-anchor="middle" font-size="6.5" fill="#334155">Portland stone</text>
   <text x="157" y="123" text-anchor="middle" font-size="6.5" fill="#334155">Side by side</text>
-  <rect x="16" y="148" width="188" height="80" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
-  <text x="110" y="165" text-anchor="middle" font-size="7.8" font-weight="800" fill="#111827">SIR FABIAN WARE’S THREE RULES:</text>
-  <text x="110" y="181" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">1. Equal stones regardless of rank or wealth</text>
-  <text x="110" y="196" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">2. Missing soldiers named on great memorials</text>
-  <text x="110" y="211" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">3. Families pick personal closing words</text>
+  <rect x="16" y="148" width="188" height="80" rx="6" fill="#dcfce7" stroke="#065f46" stroke-width="1.5"/>
+  <text x="110" y="165" text-anchor="middle" font-size="7.6" font-weight="800" fill="#065f46">SIR FABIAN WARE’S THREE RULES:</text>
+  <text x="110" y="181" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0f172a">1. Equal stones regardless of rank or wealth</text>
+  <text x="110" y="196" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0f172a">2. Missing soldiers named on memorials</text>
+  <text x="110" y="211" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0f172a">3. Families pick personal closing words</text>
 </svg>

@@ -1,16 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
-  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
-  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
-  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">ROMAN LAW: PROGRESS vs LIMITS</text>
-  <rect x="16" y="48" width="188" height="84" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
-  <text x="110" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">✓ BIG STEP FORWARD (TWELVE TABLES)</text>
-  <text x="110" y="81" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• Written down publicly so rulers could</text>
-  <text x="110" y="94" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">  not make up secret rules on the spot</text>
-  <text x="110" y="110" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• Courts heard witnesses &amp; written proof</text>
-  <rect x="16" y="140" width="188" height="88" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
-  <text x="110" y="157" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">✕ STILL NOT FAIR FOR EVERYONE</text>
-  <text x="110" y="174" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• Rich citizens paid fines; poor citizens &amp;</text>
-  <text x="110" y="187" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">  enslaved people suffered harsh punishments</text>
-  <text x="110" y="204" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• No paid police force — victims chased thieves</text>
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="5" fill="#1e3a8a"/>
+  <text x="110" y="30" text-anchor="middle" font-size="8.8" font-weight="800" fill="#ffffff">ROMAN LAW: PROGRESS vs LIMITS</text>
+  <rect x="16" y="48" width="188" height="84" rx="6" fill="#dcfce7" stroke="#065f46" stroke-width="1.5"/>
+  <rect x="24" y="62" width="26" height="32" rx="3" fill="#ffffff" stroke="#065f46" stroke-width="1.5"/>
+  <text x="37" y="79" text-anchor="middle" font-size="7" font-weight="800" fill="#065f46">XII</text>
+  <line x1="28" y1="86" x2="46" y2="86" stroke="#065f46" stroke-width="1.2"/>
+  <text x="126" y="64" text-anchor="middle" font-size="7.4" font-weight="800" fill="#065f46">✓ WRITTEN TWELVE TABLES</text>
+  <text x="126" y="81" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0f172a">• Public stone rules — no secret</text>
+  <text x="126" y="93" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0f172a">  made-up punishments</text>
+  <text x="126" y="110" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0f172a">• Courts checked witnesses</text>
+  <rect x="16" y="140" width="188" height="88" rx="6" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+  <line x1="26" y1="186" x2="54" y2="176" stroke="#991b1b" stroke-width="2.2"/>
+  <line x1="40" y1="168" x2="40" y2="198" stroke="#991b1b" stroke-width="2"/>
+  <polygon points="22,188 30,200 18,200" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+  <polygon points="54,178 62,190 50,190" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+  <text x="126" y="157" text-anchor="middle" font-size="7.4" font-weight="800" fill="#991b1b">✕ NOT FAIR FOR EVERYONE</text>
+  <text x="126" y="174" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0f172a">• Rich citizens paid silver fines;</text>
+  <text x="126" y="187" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0f172a">  enslaved suffered harsh pain</text>
+  <text x="126" y="204" text-anchor="middle" font-size="6.7" font-weight="700" fill="#991b1b">• No paid police force</text>
 </svg>

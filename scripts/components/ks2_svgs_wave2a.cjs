@@ -593,80 +593,80 @@ const SVGS = {
 const HEAD_STARTERS = {
   ks2_stone_to_iron_age: [
     {
-      starterA: 'During freezing Ice Age winters, flint handaxes and caves helped my family survive because...',
-      starterB: 'With thick green forests growing and sea water covering Doggerland, our life at Star Carr has changed because...',
+      starterA: 'Flint tools and caves helped us survive because...',
+      starterB: 'Now forests and seas have spread, life changed because...',
     },
     {
-      starterA: 'Following wild deer, river fish, and hazelnuts through the forest is better for my group because...',
-      starterB: 'Living in our Skara Brae stone house with tame sheep and stored barley has changed daily life because...',
+      starterA: 'Hunting wild deer fits our group best because...',
+      starterB: 'Living in Skara Brae stone houses changed life by...',
     },
     {
-      starterA: 'Without cranes or wheels, our team moved 25-tonne sarsens and locked lintels on top by...',
-      starterB: 'My family walked hundreds of miles to Durrington Walls for midwinter sunset feasts because...',
+      starterA: 'Without wheels or cranes, our team moved stones by...',
+      starterB: 'Our family travelled far to Stonehenge for midwinter because...',
     },
     {
-      starterA: 'Originally from central Europe, I travelled across the sea to Britain bringing copper, gold, and...',
-      starterB: 'Underground at Great Orme, we dig out green copper ore which smiths must mix with Cornish tin so...',
+      starterA: 'Crossing the sea to Britain, our people brought...',
+      starterB: 'Miners dig copper here to mix with tin so...',
     },
     {
-      starterA: 'Escaping the sudden fire in our timber stilt house, my family had to leave behind everyday...',
-      starterB: 'Digging in wet, oxygen-free Fenland mud preserved Must Farm’s wood, wool, and porridge so well because...',
+      starterA: 'Escaping the sudden fire, we left behind everyday...',
+      starterB: 'Wet Fenland mud kept Must Farm safe because...',
     },
     {
-      starterA: 'With red-hot iron ploughs, deep ramparts, and fine gold torcs, our Celtic hillfort tribe...',
-      starterB: 'Rome wants to conquer Britain for its rich wheat harvests and metals, and we noticed Celtic tribes...',
+      starterA: 'Iron ploughs and hillfort banks help our tribe...',
+      starterB: 'Rome wants Britain’s wheat and metals, while Celtic tribes...',
     },
   ],
   ks2_ancient_egypt: [
     {
-      starterA: 'Each summer, the River Nile flood and my wooden shaduf keep our Black Land crops growing because...',
-      starterB: 'Sailing wooden grain boats along the Nile connects Upper and Lower Egypt because going north we...',
+      starterA: 'Each summer, the Nile flood and shaduf help by...',
+      starterB: 'Wooden river boats link Egypt’s villages because...',
     },
     {
-      starterA: 'Our Giza work crew moves heavy 2.5-tonne limestone blocks across wet sand while receiving...',
-      starterB: 'As a skilled tomb painter living in our own walled village at Deir el-Medina, daily life includes...',
+      starterA: 'Our Giza work crew hauls heavy blocks and receives...',
+      starterB: 'Living in our craftsmen village at Deir el-Medina means...',
     },
     {
-      starterA: 'After years of training in temple school, mastering 700 hieroglyphs and papyrus rolls lets me...',
-      starterB: 'Because the Rosetta Stone carved the same message in Greek, matching the royal cartouches proved...',
+      starterA: 'Learning hundreds of hieroglyphs on papyrus lets me...',
+      starterB: 'Having Greek next to hieroglyphs proved the key because...',
     },
     {
-      starterA: 'As chief embalmer, I pack the body in drying natron salt for forty days while leaving the heart inside because...',
-      starterB: 'Entering Osiris’s hall, I hope my heart balances evenly with Ma’at’s Feather of Truth so...',
+      starterA: 'I dry the body in natron salt for forty days so...',
+      starterB: 'I hope my heart balances the Feather of Truth so...',
     },
     {
-      starterA: 'Sending my five Red Sea ships to peaceful Punt brought frankincense, gold, and trade wealth without...',
-      starterB: 'After fifteen years of stalemate at Kadesh, signing the 1258 BC silver treaty with the Hittites meant...',
+      starterA: 'Sending Red Sea ships to Punt brought riches without...',
+      starterB: 'Signing Egypt’s first silver peace treaty meant...',
     },
     {
-      starterA: 'Standing beside Howard Carter as we peered through the sealed KV62 doorway, what amazed our team most was...',
-      starterB: 'As the first Ptolemaic ruler to speak Egyptian alongside eight other languages, I tried to protect Alexandria by...',
+      starterA: 'Peering into Tutankhamun’s sealed tomb amazed us most because...',
+      starterB: 'Speaking Egyptian as queen helped me rule Alexandria by...',
     },
   ],
   ks2_romans: [
     {
-      starterA: 'Our Iron Age tribe takes pride in our warm thatched roundhouses, barley fields, and...',
-      starterB: 'Coming from paved stone cities in Rome with aqueducts and baths, rural Britain looks unusual because...',
+      starterA: 'Our Celtic tribe takes pride in roundhouses and...',
+      starterB: 'Coming from Rome’s stone cities, rural Britain looks...',
     },
     {
-      starterA: 'Marching behind our curved scutum shields in a tight tortoise formation gives us confidence because...',
-      starterB: 'Even facing trained Roman legions, our British warriors are ready to fight beside Caratacus because...',
+      starterA: 'Marching behind curved shields in a tortoise helps because...',
+      starterB: 'Even facing trained legions, British warriors fight beside Caratacus because...',
     },
     {
-      starterA: 'After Roman tax officers seized Iceni land and mistreated our queen, our tribe marched because...',
-      starterB: 'When Boudicca’s rebels reached our timber shops in Londinium, the whole town...',
+      starterA: 'After Roman officers mistreated our Iceni queen, we marched because...',
+      starterB: 'When Boudicca’s army reached timber Londinium, our town...',
     },
     {
-      starterA: 'Standing watch along a cold, windswept Milecastle far from my home province feels...',
-      starterB: 'When Roman troops built a 15-foot stone wall across our hills with Milecastle customs gates, trading became...',
+      starterA: 'Guarding a windswept Milecastle far from home feels...',
+      starterB: 'Having Roman Milecastle gates across our hills changed trade because...',
     },
     {
-      starterA: 'Living inside a stone country villa with mosaic floors and underfloor hypocaust heating feels...',
-      starterB: 'Out on our rural farm far from town markets, our daily work still looks much like earlier times because...',
+      starterA: 'Living inside a villa with mosaic floors and baths feels...',
+      starterB: 'Out on our rural farm, daily work still stayed...',
     },
     {
-      starterA: 'With Roman troops sailing away in AD 410 and raiders attacking the coast, our family buried silver hoards because...',
-      starterB: 'Looking around a modern British town today, we still use Roman legacies such as...',
+      starterA: 'When the legions sailed away in AD 410, families buried...',
+      starterB: 'Walking around a British town today, Roman clues include...',
     },
   ],
 };
