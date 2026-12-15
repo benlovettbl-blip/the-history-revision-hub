@@ -76,7 +76,7 @@ function buildStageAnchors(container) {
     items.push({
       id: consolidate.id,
       label: 'Check',
-      title: 'Jump to Quick 5 Check & Arcade',
+      title: 'Jump to Check Your Understanding',
     });
   }
 

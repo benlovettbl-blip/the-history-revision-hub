@@ -728,10 +728,18 @@ export async function renderArcadeView(options = {}) {
 
     const compactScopeOptionsHtml = [
       `<option value="all" ${currentScope === 'all' ? 'selected' : ''}>Full ${isKs2Context ? 'Topic' : 'Unit'} (${pools.lessonsList.length})</option>`,
+      `<optgroup label="Cumulative (1 to Current)">`,
       ...pools.lessonsList.map(
         (l) =>
           `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Enq 1–${l.index + 1}: ${escHtml(l.title)}</option>`,
       ),
+      `</optgroup>`,
+      `<optgroup label="Single Enquiry">`,
+      ...pools.lessonsList.map(
+        (l) =>
+          `<option value="${l.index}" ${String(currentScope) === String(l.index) ? 'selected' : ''}>Only Enq ${l.index + 1}: ${escHtml(l.title)}</option>`,
+      ),
+      `</optgroup>`,
     ].join('');
 
     const activeEscapeMeta = getEscapeRoomById(currentGameId);

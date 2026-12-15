@@ -475,7 +475,7 @@ export function runPendingQuestionDeepLink() {
     } else if (sectionRaw === 'consolidate') {
       const masthead =
         document.querySelector('[id^="station-masthead-"]') ||
-        document.querySelector('.consolidate-station-card');
+        document.querySelector('.consolidate-station');
       if (masthead) {
         if (tabRaw && typeof window.switchConsolidateTab === 'function') {
           const idMatch = String(masthead.id || '').match(/^station-masthead-(.+)$/);
@@ -486,7 +486,7 @@ export function runPendingQuestionDeepLink() {
             } catch (_) {}
           }
         }
-        highlightTarget(masthead.closest('.consolidate-station-card') || masthead, '#2563eb', '37, 99, 235');
+        highlightTarget(masthead.closest('.consolidate-station') || masthead, '#2563eb', '37, 99, 235');
         handled = true;
       }
     } else if (taskRaw) {

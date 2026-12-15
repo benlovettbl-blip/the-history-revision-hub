@@ -12,6 +12,7 @@ import { getArenaStandoffPair } from './arena_standoff_registry.js';
 import { getArenaCornersData } from './arena_corners_registry.js';
 import { generateQuestionId, recordQuestionResult } from '../storage.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isGamesHubEnabledForSchool, isArcadeGameAllowedForSchool } from './school_config.js';
 import { renderConsolidateLabPillHTML } from '../interactive_labs/lab_registry.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
 import './confidence_calibration.css';
@@ -255,14 +256,8 @@ export function renderConsolidateStationHTML(lesson) {
     '';
 
   const quickCount = Math.min(5, rawQuiz.length);
-  const isTeacherOn = isStaffModeActive();
-  const isGcseLesson = Boolean(
-    !isKs2ActiveContext(unitId, activeUnit) &&
-      activeUnit?.type !== 'trip' &&
-      (String(unitId).startsWith('aqa_') ||
-        String(unitId).startsWith('ocr_') ||
-        (Array.isArray(activeUnit?.mock_exams) && activeUnit.mock_exams.length > 0)),
-  );
+  const gamesHubOn = isGamesHubEnabledForSchool();
+  const cumulativeScope = `upto_${currentIdx}`;
 
   let savedScoreBadge = '';
   try {
@@ -285,21 +280,21 @@ export function renderConsolidateStationHTML(lesson) {
 
   return `
     <div class="phase-card no-print consolidate-station" id="consolidate-station-${lesson.id}" style="margin: 22px 0 26px 0; background: #ffffff; border: 2px solid #cbd5e1; border-radius: 14px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06); overflow: hidden;">
-      <!-- High-Conversion Lesson Finish & Arcade Launchbar -->
+      <!-- Streamlined Lesson Consolidation Check -->
       <div id="station-masthead-${lesson.id}" style="background-color: #0f172a; background-image: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <div style="display: flex; align-items: center; gap: 12px;">
           <div style="width: 38px; height: 38px; border-radius: 10px; background: rgba(56, 189, 248, 0.16); border: 1.5px solid rgba(56, 189, 248, 0.45); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; color: #38bdf8; flex-shrink: 0;">
-            <i class="fa-solid fa-gamepad"></i>
+            <i class="fa-solid fa-circle-check"></i>
           </div>
           <div>
             <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
               <h3 style="margin: 0; color: #ffffff; font-size: 1.08rem; font-family: 'Outfit', 'Playfair Display', sans-serif; font-weight: 800;">
-                <span class="lp-lbl-desktop">Consolidate &amp; Lesson Arcade</span><span class="lp-lbl-mobile">Test Yourself</span>
+                <span class="lp-lbl-desktop">Check Your Understanding</span><span class="lp-lbl-mobile">Test Yourself</span>
               </h3>
               ${savedScoreBadge}
             </div>
             <p style="margin: 2px 0 0 0; color: #cbd5e1; font-size: 0.78rem;">
-              Lock in this topic with a Quick ${quickCount} check, Gap Fill, or Revision Arcade.
+              Lock in this lesson with a Quick ${quickCount} Check${hasCloze ? ' or Gap Fill' : ''}${gamesHubOn ? ', or practise in the Games Hub' : ''}.
             </p>
           </div>
         </div>
@@ -327,31 +322,15 @@ export function renderConsolidateStationHTML(lesson) {
 
           ${renderConsolidateLabPillHTML(unitId, lesson.id)}
 
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'timeline')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #0284c7; background: rgba(2, 132, 199, 0.16); color: #7dd3fc; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <span>⏳</span> Timeline Blitz
-          </button>
-
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'sprint')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #3b82f6; background: rgba(59, 130, 246, 0.16); color: #93c5fd; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <span>⚡</span> 60s Boss Sprint
-          </button>
-
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'lobby')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
-          </button>
-
           ${
-            isGcseLesson
+            gamesHubOn
               ? `
-            <button type="button" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}', { lessonIndex: ${currentIdx} })" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #60a5fa; background: #1d4ed8; color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-              <i class="fa-solid fa-bolt" style="color:#fde047;"></i> 10m Revise Topic
+            <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', '${cumulativeScope}', 'lobby')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+              <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
             </button>
           `
               : ''
           }
-
-          <button type="button" class="teacher-only-plenary-btn" data-lesson-id="${lesson.id}" onclick="window.openTeacherPlenaryProjector('${lesson.id}')" style="display: ${isTeacherOn ? 'inline-flex' : 'none'}; padding: 7px 12px; border-radius: 8px; border: 1.5px solid #f97316; background: #ea580c; color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; align-items: center; gap: 6px;">
-            <i class="fa-solid fa-tv"></i> Plenary Projector
-          </button>
         </div>
       </div>
 
@@ -616,9 +595,13 @@ function renderStationClozeDrawer(state, bodyEl) {
               ? `<button type="button" onclick="window.switchConsolidateTab('${state.lessonId}', 'quiz', event)" style="background:#2563eb;color:#ffffff;border:none;padding:9px 18px;border-radius:8px;font-weight:800;font-size:0.86rem;cursor:pointer;"><i class="fa-solid fa-bolt" style="color:#fde047;"></i> Try Quick ${state.questions.length} Check</button>`
               : ''
           }
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', ${state.lessonIndex}, 'timeline')" style="background:#0f172a;color:#7dd3fc;border:1.5px solid #0284c7;padding:9px 18px;border-radius:8px;font-weight:800;font-size:0.86rem;cursor:pointer;">
-            ⏳ Play Timeline Blitz
-          </button>
+          ${
+            isGamesHubEnabledForSchool()
+              ? `<button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', 'upto_${state.lessonIndex}', 'lobby')" style="background:#0f172a;color:#f8fafc;border:1.5px solid #475569;padding:9px 18px;border-radius:8px;font-weight:800;font-size:0.86rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
+            <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
+          </button>`
+              : ''
+          }
         </div>
       `
       }
@@ -689,6 +672,9 @@ function renderQuickQuizDrawer(lessonId) {
         })
       : '';
 
+    const gamesHubOn = isGamesHubEnabledForSchool();
+    const sprintAllowed = gamesHubOn && isArcadeGameAllowedForSchool('sprint');
+
     bodyEl.innerHTML = `
       <div style="max-width: 620px; margin: 0 auto; text-align: center; padding: 8px 0;">
         <div style="font-size: 2.5rem; margin-bottom: 6px;">${pct >= 80 ? '🏆' : '⚡'}</div>
@@ -698,7 +684,9 @@ function renderQuickQuizDrawer(lessonId) {
         <p style="margin: 0 0 14px 0; color: #475569; font-size: 0.9rem;">
           ${
             pct === 100
-              ? 'Flawless recall! Ready to test your speed in the Arcade?'
+              ? gamesHubOn
+                ? 'Flawless recall! Ready to test your speed in the Games Hub?'
+                : 'Flawless recall! Every key fact from this lesson is locked in.'
               : state.isKs2
                 ? 'Any missed clues are saved in your Tricky Questions boost to try again later.'
                 : 'Missed items have been logged to your Spaced Repetition Weak Spots.'
@@ -709,9 +697,17 @@ function renderQuickQuizDrawer(lessonId) {
           <button type="button" onclick="window.restartStationQuiz('${state.lessonId}')" style="background: #2563eb; color: #ffffff; border: none; padding: 9px 18px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; cursor: pointer;">
             <i class="fa-solid fa-shuffle"></i> Deal Fresh 5 Questions
           </button>
-          <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', ${state.lessonIndex}, 'sprint')" style="background: #0f172a; color: #93c5fd; border: 1.5px solid #3b82f6; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer;">
+          ${
+            sprintAllowed
+              ? `<button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', 'upto_${state.lessonIndex}', 'sprint')" style="background: #0f172a; color: #93c5fd; border: 1.5px solid #3b82f6; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer;">
             ⚡ Play 60s Boss Sprint
-          </button>
+          </button>`
+              : gamesHubOn
+                ? `<button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${state.unitId}', 'upto_${state.lessonIndex}', 'lobby')" style="background: #0f172a; color: #f8fafc; border: 1.5px solid #475569; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer;">
+            <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
+          </button>`
+                : ''
+          }
         </div>
       </div>
     `;
