@@ -1133,106 +1133,92 @@
   }
 }
 
-/* Unified Tour Bar, Stage HUD, Stop Strip & Close-Up Inset */
-.aqa-he-tour-bar {
-  background: linear-gradient(135deg, #faf5ff 0%, #f5f3ff 70%, #eef2ff 100%);
-  border-bottom: 1.5px solid #ddd6fe;
-}
-
-.aqa-he-tour-bar-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 12px 18px;
-}
-
-.aqa-he-tour-hero-btn {
-  appearance: none;
-  border: 1.5px solid #3b0764;
-  background: #4c1d95;
-  color: #ffffff;
-  font-family: inherit;
-  font-size: 0.92rem;
-  font-weight: 800;
-  padding: 10px 18px;
-  border-radius: 10px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  box-shadow: 0 4px 14px rgba(76, 29, 149, 0.25);
-  transition: background 0.15s ease, transform 0.15s ease;
-}
-
-.aqa-he-tour-hero-btn:hover {
-  background: #5b21b6;
-  transform: translateY(-1px);
-}
-
-.aqa-he-tour-hero-btn.is-playing {
-  background: #047857;
-  border-color: #065f46;
-}
-
-.aqa-he-overview-toggle {
-  appearance: none;
-  border: 1.5px solid #c4b5fd;
+/* Cinema Photo Tour (Single-Player Feature Documentary Layout) */
+.aqa-he-cinema-shell {
   background: #ffffff;
-  color: #4c1d95;
-  font-family: inherit;
-  font-size: 0.82rem;
-  font-weight: 700;
-  padding: 8px 13px;
-  border-radius: 9px;
-  cursor: pointer;
-  display: inline-flex;
+}
+
+.aqa-he-cinema-stage {
+  position: relative;
+  background: #090d16;
+  overflow: hidden;
+  border-bottom: 1.5px solid #cbd5e1;
+}
+
+.aqa-he-cinema-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 500px;
+  overflow: hidden;
+  background: #090d16;
+  display: flex;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
 }
 
-.aqa-he-overview-toggle.is-open {
-  background: #ede9fe;
-  border-color: #7c3aed;
+.aqa-he-cinema-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  transition: opacity 0.35s ease;
 }
 
-.aqa-he-tour-bar .aqa-he-master-guide {
-  border-top: 1px solid #ddd6fe;
-  border-bottom: none;
+.aqa-he-cinema-img.is-contain {
+  object-fit: contain;
+  background: #0f172a;
+  padding: 10px 10px 76px;
 }
 
-/* Floating Stage HUD */
-.aqa-he-stage-hud {
+.aqa-he-cinema-img.is-light-bg {
+  background: #f8fafc;
+}
+
+@keyframes aqaHeKenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate3d(-0.8%, -0.8%, 0);
+  }
+}
+
+.aqa-he-cinema-img.is-ken-burns {
+  animation: aqaHeKenBurns 18s ease-in-out infinite alternate;
+}
+
+.aqa-he-cinema-top {
   position: absolute;
-  top: 10px;
-  left: 10px;
-  right: 10px;
-  z-index: 9;
+  top: 12px;
+  left: 14px;
+  right: 14px;
+  z-index: 6;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
+  gap: 8px;
   pointer-events: none;
 }
 
-.aqa-he-hud-label {
+.aqa-he-cinema-counter {
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  background: rgba(15, 23, 42, 0.84);
-  backdrop-filter: blur(6px);
+  gap: 8px;
+  background: rgba(9, 13, 22, 0.78);
+  backdrop-filter: blur(8px);
   color: #f8fafc;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  padding: 5px 10px;
+  padding: 6px 12px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.22);
 }
 
-.aqa-he-hud-dot {
+.aqa-he-cinema-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -1240,109 +1226,298 @@
   flex-shrink: 0;
 }
 
-.aqa-he-hud-actions {
-  pointer-events: auto;
-  display: inline-flex;
-  gap: 5px;
+@keyframes aqaHePulseLive {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.35);
+  }
 }
 
-.aqa-he-hud-btn {
+.aqa-he-cinema-dot.is-live {
+  background: #22c55e;
+  animation: aqaHePulseLive 1.4s ease-in-out infinite;
+}
+
+.aqa-he-cinema-map-btn {
+  pointer-events: auto;
   appearance: none;
-  border: 1px solid rgba(255, 255, 255, 0.26);
-  background: rgba(15, 23, 42, 0.84);
-  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(9, 13, 22, 0.78);
+  backdrop-filter: blur(8px);
   color: #f8fafc;
   font-family: inherit;
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  padding: 5px 9px;
-  border-radius: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
+  transition: background 0.15s ease;
 }
 
-.aqa-he-hud-btn.is-active {
+.aqa-he-cinema-map-btn:hover {
+  background: rgba(30, 41, 59, 0.92);
+}
+
+.aqa-he-cinema-map-btn.is-active {
   background: #d97706;
   border-color: #fbbf24;
   color: #ffffff;
 }
 
-/* Numbered Stop Strip Directly Below Image */
-.aqa-he-stop-strip {
+.aqa-he-cinema-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 6;
+  padding: 46px 20px 16px;
+  background: linear-gradient(to top, rgba(9, 13, 22, 0.95) 0%, rgba(9, 13, 22, 0.8) 58%, rgba(9, 13, 22, 0) 100%);
+  color: #ffffff;
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 9px 12px;
-  background: #1e293b;
-  border-top: 1px solid #334155;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.aqa-he-stop-chip {
-  appearance: none;
-  border: 1px solid #475569;
-  background: #0f172a;
-  color: #e2e8f0;
-  font-family: inherit;
-  font-size: 0.76rem;
+.aqa-he-cinema-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
   font-weight: 700;
-  padding: 5px 9px;
-  border-radius: 8px;
+  color: #ffffff;
+  line-height: 1.22;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+}
+
+.aqa-he-cinema-caption {
+  margin: 3px 0 0 0;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: rgba(241, 245, 249, 0.9);
+  max-width: 78ch;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.aqa-he-cinema-progress {
+  display: flex;
+  gap: 5px;
+  width: 100%;
+}
+
+.aqa-he-cinema-seg {
+  flex: 1 1 0;
+  height: 5px;
+  border: none;
+  padding: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+
+.aqa-he-cinema-seg:hover {
+  background: rgba(255, 255, 255, 0.58);
+  transform: scaleY(1.35);
+}
+
+.aqa-he-cinema-seg.is-done {
+  background: rgba(245, 158, 11, 0.62);
+}
+
+.aqa-he-cinema-seg.is-active {
+  background: #f59e0b;
+}
+
+.aqa-he-cinema-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.aqa-he-cinema-play-btn {
+  appearance: none;
+  border: 1.5px solid #fbbf24;
+  background: #f59e0b;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 800;
+  padding: 9px 18px;
+  border-radius: 999px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  gap: 9px;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.aqa-he-cinema-play-btn:hover {
+  background: #fbbf24;
+  transform: translateY(-1px);
+}
+
+.aqa-he-cinema-play-btn.is-playing {
+  background: #10b981;
+  border-color: #6ee7b7;
+  color: #022c22;
+}
+
+.aqa-he-cinema-step-btns {
+  display: inline-flex;
   gap: 6px;
-  transition: all 0.14s ease;
 }
 
-.aqa-he-stop-chip.is-active {
-  background: #f59e0b;
-  border-color: #fbbf24;
-  color: #0f172a;
-}
-
-.aqa-he-chip-num {
+.aqa-he-cinema-step-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 23, 42, 0.72);
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.16);
-  font-size: 0.7rem;
-  font-weight: 800;
+  gap: 5px;
 }
 
-.aqa-he-stop-chip.is-active .aqa-he-chip-num {
-  background: #0f172a;
-  color: #f59e0b;
+.aqa-he-cinema-step-btn:hover:not(:disabled) {
+  background: rgba(30, 41, 59, 0.95);
 }
 
-/* Close-Up Archival Photo Card in Tour Pane */
-.aqa-he-closeup-card {
-  margin: 0;
-  border: 1.5px solid #cbd5e1;
-  border-radius: 10px;
-  overflow: hidden;
+.aqa-he-cinema-step-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+/* 2 Clean Exam Takeaway Cards */
+.aqa-he-takeaways-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 16px 18px;
+  background: #ffffff;
+}
+
+.aqa-he-takeaway-card {
+  border-radius: 12px;
+  padding: 14px 15px;
+  border: 1px solid #cbd5e1;
+}
+
+.aqa-he-takeaway-card.is-feature {
   background: #f8fafc;
 }
 
-.aqa-he-closeup-card img {
-  display: block;
-  width: 100%;
-  height: 155px;
-  object-fit: cover;
-  cursor: zoom-in;
+.aqa-he-takeaway-card.is-context {
+  background: #faf5ff;
+  border-color: #d8b4fe;
 }
 
-.aqa-he-closeup-card figcaption {
-  padding: 6px 10px;
-  font-size: 0.75rem;
-  line-height: 1.38;
-  color: #475569;
-  font-style: italic;
+.aqa-he-takeaway-card .aqa-he-card-label {
+  margin-bottom: 6px;
+}
+
+/* Chapter Selector Strip */
+.aqa-he-chapters-wrap {
+  padding: 0 18px 14px;
+  background: #ffffff;
+}
+
+.aqa-he-chapters-label {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.aqa-he-chapter-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.aqa-he-chapter-pill {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.14s ease;
+}
+
+.aqa-he-chapter-pill:hover {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.aqa-he-chapter-pill.is-active {
+  background: #4c1d95;
+  border-color: #3b0764;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(76, 29, 149, 0.24);
+}
+
+.aqa-he-chapter-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.1);
+  font-size: 0.72rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.aqa-he-chapter-pill.is-active .aqa-he-chapter-num {
+  background: #f59e0b;
+  color: #0f172a;
+}
+
+/* Quiet Collapsible Audio Overview Footer */
+.aqa-he-audio-overview-drawer {
   border-top: 1px solid #e2e8f0;
+  background: #faf5ff;
+}
+
+.aqa-he-audio-overview-drawer > summary {
+  padding: 10px 18px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4c1d95;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+}
+
+.aqa-he-audio-overview-drawer .aqa-he-master-guide {
+  border-top: 1px solid #ddd6fe;
+  border-bottom: none;
 }
 
 /* Exam-Year Scoping Status Strip */
@@ -1373,16 +1548,25 @@
 }
 
 @media (max-width: 720px) {
-  .aqa-he-tour-bar-row {
-    padding: 10px 12px;
+  .aqa-he-cinema-footer {
+    position: static;
+    background: #0f172a;
+    padding: 12px 14px 14px;
   }
-  .aqa-he-tour-hero-btn {
-    width: 100%;
+  .aqa-he-cinema-img.is-contain {
+    padding: 8px;
+  }
+  .aqa-he-cinema-play-btn {
+    flex: 1 1 auto;
     justify-content: center;
   }
-  .aqa-he-overview-toggle {
-    width: 100%;
-    justify-content: center;
+  .aqa-he-takeaways-grid {
+    grid-template-columns: 1fr;
+    padding: 12px;
+    gap: 10px;
+  }
+  .aqa-he-chapters-wrap {
+    padding: 0 12px 12px;
   }
   .aqa-he-scope-strip {
     padding: 10px 12px;

@@ -57,7 +57,9 @@
       "physicalFeature": "Monastic builders diverted fast-flowing water from the River Nar straight beneath the two-storey stone reredorter (latrine block) and fishponds on the valley floor.",
       "widerContextLink": "Demonstrates sophisticated Norman engineering and monastic hygiene standards, supporting clean communal living alongside medicinal herb gardens in the infirmary.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_river_nar_drainage.mp3",
-      "guideScript": "Trace the diverted channel of the River Nar running straight beneath the two-storey stone reredorter latrines and valley fishponds. Rather than crude pits, Norman monastic builders engineered flowing hydraulic drainage—reflecting high standards of communal hygiene, medical herb care in the infirmary, and careful estate planning."
+      "guideScript": "Trace the diverted channel of the River Nar running straight beneath the two-storey stone reredorter latrines and valley fishponds. Rather than crude pits, Norman monastic builders engineered flowing hydraulic drainage—reflecting high standards of communal hygiene, medical herb care in the infirmary, and careful estate planning.",
+      "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_water_precinct.jpg",
+      "closeupCaption": "Arched flint-and-stone drainage culvert beside Castle Acre’s domestic range, flushed continuously by a diverted channel of the River Nar (CC BY-SA 4.0)."
     },
     {
       "id": "monastic_gatehouse",
@@ -67,7 +69,9 @@
       "physicalFeature": "A flint-and-ashlar gatehouse guarded the northern precinct wall beside the village street, controlling entry for peasants, guests, and poor travellers seeking daily alms.",
       "widerContextLink": "Illustrates the monastery's dual social role: feeding the local poor and educating novices in Latin while enclosing monks strictly away from secular village life.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_monastic_gatehouse.mp3",
-      "guideScript": "Examine the flint-and-ashlar outer Gatehouse guarding the northern boundary beside the village street. This controlled portal captured the monastery’s dual social role: monks remained strictly enclosed away from secular temptation, yet daily distributed leftover bread and alms to poor Norfolk villagers and passing pilgrims."
+      "guideScript": "Examine the flint-and-ashlar outer Gatehouse guarding the northern boundary beside the village street. This controlled portal captured the monastery’s dual social role: monks remained strictly enclosed away from secular temptation, yet daily distributed leftover bread and alms to poor Norfolk villagers and passing pilgrims.",
+      "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_gatehouse.jpg",
+      "closeupCaption": "Flint-and-brick outer Gatehouse at Castle Acre Priory, controlling enclosure between monks and Norfolk villagers seeking daily alms (CC BY-SA 2.0)."
     },
     {
       "id": "castle_priory_link",
@@ -77,7 +81,9 @@
       "physicalFeature": "Located just half a mile west of the Warenne family's massive earth-and-stone ringwork castle overlooking the Peddars Way Roman road.",
       "widerContextLink": "Captures the classic Norman partnership between sword and prayer: the baronial castle enforced feudal lordship while the daughter priory prayed for Warenne souls.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_castle_priory_link.mp3",
-      "guideScript": "Finally, look half a mile west up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls."
+      "guideScript": "Finally, look half a mile west up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls.",
+      "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_castle.jpg",
+      "closeupCaption": "Aerial view of Warenne’s earth-and-stone Castle Acre fortress on the ridge half a mile west of the priory (CC BY 2.0)."
     }
   ],
   "five_lenses": [

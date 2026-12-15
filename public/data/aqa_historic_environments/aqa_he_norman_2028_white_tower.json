@@ -21,7 +21,9 @@
       "physicalFeature": "Filling the upper storeys, the vast Council Chamber and royal apartments featured dressed Caen limestone fireplaces, private latrines inside thick walls, and broad hall spaces.",
       "widerContextLink": "Proves the White Tower was no mere border barracks: it doubled as a glittering royal palace where William I and William II Rufus projected majesty over London's wealthy citizens and barons.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_council_chamber.mp3",
-      "guideScript": "Step into the spacious upper Council Chamber and royal apartments, fitted with dressed Caen limestone fireplaces and wall-built latrines. What do luxury state rooms inside a fortress prove? They show the White Tower was far more than a border barracks—it functioned as a glittering royal palace where William I and William II Rufus displayed feudal majesty over London’s merchants and earls."
+      "guideScript": "Step into the spacious upper Council Chamber and royal apartments, fitted with dressed Caen limestone fireplaces and wall-built latrines. What do luxury state rooms inside a fortress prove? They show the White Tower was far more than a border barracks—it functioned as a glittering royal palace where William I and William II Rufus displayed feudal majesty over London’s merchants and earls.",
+      "closeupImage": "/images/aqa_norman_england/he_2028_white_tower_interior_hall.jpg",
+      "closeupCaption": "Upper ceremonial timber hall inside the White Tower, showcasing grand royal state apartments used for Norman crown councils (CC BY 4.0)."
     },
     {
       "id": "st_johns_chapel",
@@ -43,7 +45,9 @@
       "physicalFeature": "A massive internal stone spine wall divided the entire keep vertically into two halves, supporting heavy oak floors for the Great Hall and stopping attackers if one room fell.",
       "widerContextLink": "Balanced magnificent royal feasting and feudal court display with ruthless military caution in a restless conquered city.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_great_banqueting_hall.mp3",
-      "guideScript": "Notice the massive internal stone dividing wall splitting the entire keep vertically down the middle beside the Great Hall. Even while hosting lavish royal feasts inside, Norman builders ensured defenders could seal off one half of the tower if attackers breached the other—a vivid blend of court display and siege caution."
+      "guideScript": "Notice the massive internal stone dividing wall splitting the entire keep vertically down the middle beside the Great Hall. Even while hosting lavish royal feasts inside, Norman builders ensured defenders could seal off one half of the tower if attackers breached the other—a vivid blend of court display and siege caution.",
+      "closeupImage": "/images/aqa_norman_england/he_2028_white_tower_vault.png",
+      "closeupCaption": "Architectural cross-section of the White Tower revealing the massive central stone dividing wall separating eastern and western chambers across every floor (Public Domain)."
     },
     {
       "id": "thick_caen_walls",
@@ -77,7 +81,9 @@
       "physicalFeature": "Windowless stone-vaulted ground basements stored grain, barrels, and weaponry above a deep internal freshwater well sunk straight into London's gravel.",
       "widerContextLink": "Allowed a small Norman garrison to survive months-long siege inside England's richest river port without surrendering to hostile Londoners or rival nobles.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_well_basement.mp3",
-      "guideScript": "Descend to the windowless stone-vaulted ground basements built above a deep internal freshwater well sunk straight into London’s gravel. With grain, weapons, and fresh water sealed behind four-metre walls, even a small royal garrison could survive months of siege inside England’s wealthiest city until Norman field armies arrived."
+      "guideScript": "Descend to the windowless stone-vaulted ground basements built above a deep internal freshwater well sunk straight into London’s gravel. With grain, weapons, and fresh water sealed behind four-metre walls, even a small royal garrison could survive months of siege inside England’s wealthiest city until Norman field armies arrived.",
+      "closeupImage": "/images/aqa_norman_england/he_2028_white_tower_first_floor.jpg",
+      "closeupCaption": "Inside the White Tower’s thick-walled subterranean basement vault, engineered for secure provisions, siege stores, and internal water protection (CC BY 4.0)."
     }
   ],
   "five_lenses": [

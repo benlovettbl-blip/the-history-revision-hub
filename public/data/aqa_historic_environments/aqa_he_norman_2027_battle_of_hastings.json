@@ -41,7 +41,9 @@
           "physicalFeature": "Harold's army marched roughly 190 miles north to crush Hardrada on 25 September, then raced back via London in under two weeks.",
           "widerContextLink": "Exhausted housecarls and depleted ranks meant Harold fought at Hastings without fresh northern levies under Earls Edwin and Morcar.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_stamford_march.mp3",
-          "guideScript": "Trace Harold’s exhausting forced march. After racing roughly one hundred and ninety miles north to crush Harald Hardrada at Stamford Bridge on the twenty-fifth of September, Harold’s housecarls pounded straight back through London in under two weeks. That relentless march explains why Harold faced William on Senlac Ridge with depleted ranks and without Earls Edwin and Morcar’s fresh northern troops."
+          "guideScript": "Trace Harold’s exhausting forced march. After racing roughly one hundred and ninety miles north to crush Harald Hardrada at Stamford Bridge on the twenty-fifth of September, Harold’s housecarls pounded straight back through London in under two weeks. That relentless march explains why Harold faced William on Senlac Ridge with depleted ranks and without Earls Edwin and Morcar’s fresh northern troops.",
+          "closeupImage": "/images/aqa_norman_england/l02_stamford_bridge_derwent.jpg",
+          "closeupCaption": "The River Derwent crossing at Stamford Bridge, where Harold Godwinson’s depleted army shattered the Viking invasion on 25 September 1066 (CC BY-SA 2.0)."
         },
         {
           "id": "senlac_bottleneck",
@@ -51,7 +53,9 @@
           "physicalFeature": "On 13 October Harold deployed along a 750-metre east-west sandstone ridge blocking the only dry track emerging from the Sussex coast toward London.",
           "widerContextLink": "Harold chose ground deliberately so William could not bypass him toward London, forcing an uphill Norman assault.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_bottleneck.mp3",
-          "guideScript": "On the thirteenth of October, Harold halted along Senlac Ridge, a narrow seven-hundred-and-fifty-metre sandstone crest astride the only dry track emerging from Hastings toward London. Harold chose this bottleneck deliberately: William could not march round him toward the capital, forcing the Normans into an uphill fight against prepared ground."
+          "guideScript": "On the thirteenth of October, Harold halted along Senlac Ridge, a narrow seven-hundred-and-fifty-metre sandstone crest astride the only dry track emerging from Hastings toward London. Harold chose this bottleneck deliberately: William could not march round him toward the capital, forcing the Normans into an uphill fight against prepared ground.",
+          "closeupImage": "/images/aqa_norman_england/hastings_phase1_landing_march.webp",
+          "closeupCaption": "Phase 1 tactical map: William’s coastal march from Pevensey and Hastings along the tight forest ridgeway toward Senlac Hill (HistoryStep Cartography)."
         }
       ]
     },
@@ -83,7 +87,9 @@
           "physicalFeature": "Boggy ground and narrow steep stream valleys hemmed both left and right ends of Senlac Ridge, while dense Anderida Weald forest guarded Harold's rear.",
           "widerContextLink": "Because flanking manoeuvres bogged down in mud, William's Norman, Breton, and Franco-Flemish divisions were funnelled into costly frontal charges.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_marshy_flanks.mp3",
-          "guideScript": "Examine the boggy stream valleys hemming both sides of Senlac Ridge and the dense Anderida Weald woodland behind Harold’s rear. Because muddy streams prevented sweeping flanking attacks, William’s Norman, Breton, and Franco-Flemish divisions were funnelled into exhausting frontal assaults—though the dense forest later hindered an orderly English retreat."
+          "guideScript": "Examine the boggy stream valleys hemming both sides of Senlac Ridge and the dense Anderida Weald woodland behind Harold’s rear. Because muddy streams prevented sweeping flanking attacks, William’s Norman, Breton, and Franco-Flemish divisions were funnelled into exhausting frontal assaults—though the dense forest later hindered an orderly English retreat.",
+          "closeupImage": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg",
+          "closeupCaption": "Phase 2 battlefield contour diagram: steep marshy streams flanking Senlac Ridge forced Norman cavalry into exhausting uphill frontal charges (HistoryStep Cartography)."
         },
         {
           "id": "breton_rumour",
@@ -115,7 +121,9 @@
           "physicalFeature": "Norman cavalry pretended to flee down Senlac's muddy slopes twice more, drawing part-time fyrd soldiers out of the protective ridge wall before wheeling to cut them down.",
           "widerContextLink": "Combining disciplined cavalry tactics with high-angle archers shooting over raised shields gradually thinned Harold's line until knights breached the crest.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_feigned_retreats.mp3",
-          "guideScript": "Later in the day, William ordered deliberate feigned retreats down Senlac’s Telham-facing slopes, paired with high-angle archery firing over raised Saxon shields. Twice, less experienced fyrdmen broke ranks to chase fleeing riders, opening lethal gaps until Norman knights surged onto the ridge crest."
+          "guideScript": "Later in the day, William ordered deliberate feigned retreats down Senlac’s Telham-facing slopes, paired with high-angle archery firing over raised Saxon shields. Twice, less experienced fyrdmen broke ranks to chase fleeing riders, opening lethal gaps until Norman knights surged onto the ridge crest.",
+          "closeupImage": "/images/aqa_norman_england/l02_bayeux_harold_death.jpg",
+          "closeupCaption": "Bayeux Tapestry finale (\"Harold Rex Interfectus Est\"): disciplined Norman feigned retreats broke the shieldwall before Harold fell late in the afternoon (Public Domain)."
         },
         {
           "id": "battle_abbey_altar",
@@ -137,7 +145,9 @@
           "physicalFeature": "After Hastings, William secured Dover and Winchester's royal treasury before ravaging south-east counties until Edgar Ætheling surrendered at Berkhamsted.",
           "widerContextLink": "Losing England's king and trained warrior elite in one afternoon left surviving earls divided, enabling William's Westminster coronation on 25 December 1066.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_berkhamsted_coronation.mp3",
-          "guideScript": "After Hastings, William secured coastal ports at Dover and Winchester’s royal treasury before ravaging south-east counties to force Edgar Ætheling’s submission at Berkhamsted. Losing England’s king and warrior elite in one afternoon fractured English leadership, clearing William’s path to Westminster Abbey on Christmas Day 1066."
+          "guideScript": "After Hastings, William secured coastal ports at Dover and Winchester’s royal treasury before ravaging south-east counties to force Edgar Ætheling’s submission at Berkhamsted. Losing England’s king and warrior elite in one afternoon fractured English leadership, clearing William’s path to Westminster Abbey on Christmas Day 1066.",
+          "closeupImage": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.webp",
+          "closeupCaption": "Phase 3 conquest map: William’s post-Hastings intimidation loop via Dover, Winchester, and Berkhamsted to seize London and Westminster Abbey (HistoryStep Cartography)."
         }
       ]
     }

@@ -29,7 +29,9 @@
           "physicalFeature": "On 30 July Howard and Drake hauled ships out of Plymouth at night against the tide to sail upwind behind Spain.",
           "widerContextLink": "Holding the 'weather gauge' proved Hawkins's sleek 'race-built' galleons could dictate range against tall Spanish transports.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_plymouth_breakout.mp3",
-          "guideScript": "Look first at Plymouth Sound in late July 1588. Under cover of night, Howard and Drake hauled their ships out against the incoming tide to seize the upwind weather gauge behind the Spanish fleet. So what does this reveal about Elizabethan England? It proves Sir John Hawkins’s sleek race-built galleons could outmanoeuvre tall Spanish warships and dictate fighting range from the very start."
+          "guideScript": "Look first at Plymouth Sound in late July 1588. Under cover of night, Howard and Drake hauled their ships out against the incoming tide to seize the upwind weather gauge behind the Spanish fleet. So what does this reveal about Elizabethan England? It proves Sir John Hawkins’s sleek race-built galleons could outmanoeuvre tall Spanish warships and dictate fighting range from the very start.",
+          "closeupImage": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
+          "closeupCaption": "Sixteenth-century painting of the English fleet engaging Spanish galleons in the Channel, 1588 (Public Domain)."
         },
         {
           "id": "crescent_formation",
@@ -51,7 +53,9 @@
           "physicalFeature": "On 3–4 August Medina Sidonia probed sheltered Solent waters near the Isle of Wight for a temporary base.",
           "widerContextLink": "English broadsides drove Spain into the Dover Strait, exposing the lack of a friendly northern deep-water port.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_isle_of_wight.mp3",
-          "guideScript": "By the third and fourth of August, the Armada tested the sheltered Solent waters near the Isle of Wight, hoping for a temporary anchorage until Parma was ready. Concentrated English broadsides drove Spain out into the open Strait of Dover. That repulse exposed Spain’s greatest strategic flaw: the complete absence of a friendly deep-water northern port."
+          "guideScript": "By the third and fourth of August, the Armada tested the sheltered Solent waters near the Isle of Wight, hoping for a temporary anchorage until Parma was ready. Concentrated English broadsides drove Spain out into the open Strait of Dover. That repulse exposed Spain’s greatest strategic flaw: the complete absence of a friendly deep-water northern port.",
+          "closeupImage": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.webp",
+          "closeupCaption": "Phase 1 tactical chart: the English breakout from Plymouth and Channel running battles toward the Isle of Wight (HistoryStep Cartography)."
         }
       ]
     },
@@ -83,7 +87,9 @@
           "physicalFeature": "Shallow coastal sandbanks blocked deep Spanish galleons while Justin of Nassau's flat-bottomed Dutch flyboats patrolled Dunkirk.",
           "widerContextLink": "Elizabeth's 1585 Treaty of Nonsuch alliance with Dutch rebels trapped Parma's 17,000 troops ashore with no rendezvous.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_dutch_blockade.mp3",
-          "guideScript": "Look east from Calais toward the shallow Flemish sandbanks off Dunkirk. Deep Spanish galleons could not cross the shoals, while Justin of Nassau’s flat-bottomed Dutch flyboats penned Parma’s seventeen thousand invasion troops inside port. This single geographic chokepoint proves how vital Elizabeth’s 1585 Treaty of Nonsuch with Dutch Protestants was to England’s survival."
+          "guideScript": "Look east from Calais toward the shallow Flemish sandbanks off Dunkirk. Deep Spanish galleons could not cross the shoals, while Justin of Nassau’s flat-bottomed Dutch flyboats penned Parma’s seventeen thousand invasion troops inside port. This single geographic chokepoint proves how vital Elizabeth’s 1585 Treaty of Nonsuch with Dutch Protestants was to England’s survival.",
+          "closeupImage": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.webp",
+          "closeupCaption": "Phase 2 tactical chart: shallow Flemish shoals and Dutch flyboats blocking the Duke of Parma’s Dunkirk invasion barges (HistoryStep Cartography)."
         }
       ]
     },
@@ -127,7 +133,9 @@
           "physicalFeature": "Fleeing north round Scotland without spare anchors, over 24 Spanish vessels smashed ashore in September gales off western Ireland.",
           "widerContextLink": "Roughly a third of the fleet and half its 30,000 men perished, celebrated on English 'Flavit Jehovah' medals.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_irish_storm_wrecks.mp3",
-          "guideScript": "Forced north around Scotland without spare anchors or accurate charts, more than twenty-four Spanish ships smashed ashore along the jagged Atlantic coast of Ireland in September storms. Roughly a third of the fleet and half its thirty thousand men perished, inspiring Elizabeth’s famous medals declaring that God blew and they were scattered."
+          "guideScript": "Forced north around Scotland without spare anchors or accurate charts, more than twenty-four Spanish ships smashed ashore along the jagged Atlantic coast of Ireland in September storms. Roughly a third of the fleet and half its thirty thousand men perished, inspiring Elizabeth’s famous medals declaring that God blew and they were scattered.",
+          "closeupImage": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.webp",
+          "closeupCaption": "Phase 3 tactical chart: Atlantic gales driving battered Spanish galleons around Scotland onto the rocky Irish coast (HistoryStep Cartography)."
         }
       ]
     }

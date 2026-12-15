@@ -141,14 +141,10 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     selectedYear: resolveInitialYear(unitId, sites),
     siteData: null,
     loadError: null,
-    mode: 'tour', // 'tour' | 'challenge'
+    mode: 'tour', // 'tour' | 'quiz' | 'exam'
     phaseIdx: 0,
     activePinId: null,
-    zoom: 1,
-    autoZoom: true,
-    manualZoom: null,
-    hidePins: false,
-    showOverviewPlayer: false,
+    showOverviewMap: false,
     showAllLessonYears: false,
     isSpeaking: false,
     autoTourRunning: false,
@@ -246,11 +242,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       const data = await fetchSiteJson(meta.siteId);
       studioState.siteData = data;
       studioState.phaseIdx = 0;
-      studioState.zoom = 1;
-      studioState.manualZoom = null;
-      studioState.autoZoom = true;
-      studioState.hidePins = false;
-      studioState.showOverviewPlayer = false;
+      studioState.showOverviewMap = false;
       const { hotspots } = getActivePhaseAndHotspots();
       studioState.activePinId = hotspots[0]?.id || null;
       studioState.unlockedSeals = loadSavedSeals(meta.siteId);
@@ -398,81 +390,207 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     });
   }
 
-  function renderTourPane(hotspots) {
+  function renderCinemaTourSection(phase, imageUrl, imageAlt, hotspots) {
+    const data = studioState.siteData;
+    const seq = getFlattenedTourSequence();
     const active = hotspots.find((h) => h.id === studioState.activePinId) || hotspots[0];
     if (!active) {
-      return `<p style="color:#64748b;font-size:0.9rem;">Select a numbered stop below to inspect its physical evidence and wider AQA context.</p>`;
+      return `<p style="padding:20px;color:#64748b;font-size:0.9rem;">Guided stops are being prepared for this site.</p>`;
     }
-    const seq = getFlattenedTourSequence();
-    const globalIdx = seq.findIndex(
+
+    const activeIdx = seq.findIndex(
       (item) => item.phaseIdx === studioState.phaseIdx && item.hotspot.id === active.id
     );
-    const localIdx = hotspots.findIndex((h) => h.id === active.id);
-    const displayNum = globalIdx >= 0 ? globalIdx + 1 : localIdx + 1;
-    const displayTotal = seq.length > 0 ? seq.length : hotspots.length;
-    const hasPrev = globalIdx > 0 || localIdx > 0;
-    const hasNext = globalIdx >= 0 ? globalIdx < seq.length - 1 : localIdx < hotspots.length - 1;
+    const activeStopNum = activeIdx >= 0 ? activeIdx + 1 : 1;
+    const totalTourStops = seq.length || hotspots.length;
+    const hasPrev = activeStopNum > 1;
+    const hasNext = activeStopNum < totalTourStops;
+    const activePhaseLabel = seq[activeIdx]?.phaseLabel || phase?.label || '';
+
+    const featureImgUrl = active.closeupImage || imageUrl;
+    const displayImgUrl = studioState.showOverviewMap ? imageUrl : featureImgUrl;
+    const displayCaption = studioState.showOverviewMap
+      ? data.visual?.caption || phase?.summary || active.closeupCaption || ''
+      : active.closeupCaption || data.visual?.caption || '';
+    const isDiagramOrMap = /\.(svg|webp|png)$/i.test(String(displayImgUrl || ''));
+    const useContain = studioState.showOverviewMap || isDiagramOrMap;
+    const isLightDrawing = /\.png$/i.test(String(displayImgUrl || '')) && !studioState.showOverviewMap;
+    const useKenBurns = studioState.autoTourRunning && !studioState.showOverviewMap && !useContain;
+
+    const progressBarsHtml = seq
+      .map((item, i) => {
+        const cls = i === activeStopNum - 1 ? 'is-active' : i < activeStopNum - 1 ? 'is-done' : '';
+        return `
+          <button
+            type="button"
+            class="aqa-he-cinema-seg ${cls}"
+            data-he-action="jump-chapter"
+            data-phase-idx="${item.phaseIdx}"
+            data-pin-id="${esc(item.hotspot.id)}"
+            title="Stop ${i + 1}: ${esc(item.hotspot.label)}"
+            aria-label="Jump to Stop ${i + 1}: ${esc(item.hotspot.label)}"
+          ></button>
+        `;
+      })
+      .join('');
+
+    const chaptersHtml = seq
+      .map((item, i) => {
+        const isAct = i === activeStopNum - 1;
+        const shortName = String(item.hotspot.label || '').replace(/\s*\([^)]*\)\s*$/, '');
+        return `
+          <button
+            type="button"
+            class="aqa-he-chapter-pill ${isAct ? 'is-active' : ''}"
+            data-he-action="jump-chapter"
+            data-phase-idx="${item.phaseIdx}"
+            data-pin-id="${esc(item.hotspot.id)}"
+          >
+            <span class="aqa-he-chapter-num">${i + 1}</span>
+            <span>${esc(shortName)}</span>
+          </button>
+        `;
+      })
+      .join('');
+
+    const overviewDrawerHtml = data.masterAudioGuide?.audioUrl
+      ? `
+        <details class="aqa-he-audio-overview-drawer" ${studioState.masterPlaying ? 'open' : ''}>
+          <summary>
+            <i class="fa-solid fa-podcast"></i>
+            <span>Listen without slides: 3-Min Exam Overview Audio &amp; Transcript</span>
+          </summary>
+          <div class="aqa-he-master-guide" aria-label="3-Minute Exam Revision Overview">
+            <div class="aqa-he-master-row">
+              <button type="button" class="aqa-he-master-play-btn ${studioState.masterPlaying ? 'is-playing' : ''}" data-he-action="toggle-master-guide" aria-label="${studioState.masterPlaying ? 'Pause Overview Audio' : 'Play Overview Audio'}">
+                <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-play'}"></i>
+              </button>
+              <div class="aqa-he-master-meta">
+                <div class="aqa-he-master-badges">
+                  <span class="aqa-he-master-spec-tag">All 7 AQA Spec Lenses &middot; ${esc(data.masterAudioGuide.voiceLabel || 'British Historian')} &middot; ${esc(data.masterAudioGuide.durationHint || '3–4 mins')}</span>
+                </div>
+                <div class="aqa-he-master-title">${esc(data.masterAudioGuide.title || `${data.siteName} — Exam Overview`)}</div>
+                <div class="aqa-he-master-scrubber-row">
+                  <input
+                    id="aqa-he-master-progress"
+                    class="aqa-he-master-range"
+                    type="range"
+                    min="0"
+                    max="${studioState.masterDuration > 0 ? Math.ceil(studioState.masterDuration) : 100}"
+                    value="${studioState.masterDuration > 0 ? Math.floor(studioState.masterCurrentTime) : 0}"
+                    data-he-action="seek-master-guide"
+                    aria-label="Audio guide timeline"
+                  />
+                  <span id="aqa-he-master-time" class="aqa-he-master-time">
+                    ${formatAudioTime(studioState.masterCurrentTime)} / ${studioState.masterDuration > 0 ? formatAudioTime(studioState.masterDuration) : esc(data.masterAudioGuide.durationHint || '3–4m')}
+                  </span>
+                  <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed">
+                    ${studioState.masterRate}×
+                  </button>
+                </div>
+              </div>
+            </div>
+            ${studioState.masterNotice ? `<div class="aqa-he-audio-notice" style="margin-top:8px;">${esc(studioState.masterNotice)}</div>` : ''}
+            ${
+              data.masterAudioGuide.script
+                ? `
+                  <details class="aqa-he-transcript-details">
+                    <summary><i class="fa-solid fa-file-lines"></i> Read Full Transcript</summary>
+                    <p class="aqa-he-transcript-text">${esc(data.masterAudioGuide.script)}</p>
+                  </details>
+                `
+                : ''
+            }
+          </div>
+        </details>
+      `
+      : '';
 
     return `
-      <span class="aqa-he-stop-badge">
-        <i class="fa-solid fa-headphones"></i>
-        <span>Guided Stop ${displayNum} of ${displayTotal}</span>
-      </span>
-      <h3 class="aqa-he-stop-title">${esc(active.label)}</h3>
-
-      ${
-        active.closeupImage
-          ? `
-            <figure class="aqa-he-closeup-card">
-              <img
-                src="${esc(active.closeupImage)}"
-                alt="${esc(active.label)}"
-                data-action="open-modal"
-                data-src="${esc(active.closeupImage)}"
-                data-caption="${esc(active.closeupCaption || active.label)}"
-                loading="lazy"
-              />
-              ${active.closeupCaption ? `<figcaption>${esc(active.closeupCaption)}</figcaption>` : ''}
-            </figure>
-          `
-          : ''
-      }
-
-      <div class="aqa-he-split-box">
-        <div class="aqa-he-card-feature">
-          <div class="aqa-he-card-label">
-            <i class="fa-solid fa-landmark"></i>
-            <span>Physical Feature on Site</span>
+      <div class="aqa-he-cinema-shell">
+        <div class="aqa-he-cinema-stage">
+          <div class="aqa-he-cinema-media">
+            ${
+              displayImgUrl
+                ? `<img
+                    class="aqa-he-cinema-img ${useContain ? 'is-contain' : ''} ${isLightDrawing ? 'is-light-bg' : ''} ${useKenBurns ? 'is-ken-burns' : ''}"
+                    src="${esc(displayImgUrl)}"
+                    alt="${esc(studioState.showOverviewMap ? imageAlt : active.label)}"
+                  />`
+                : `<div class="aqa-he-svg-fallback">
+                    <i class="fa-solid fa-camera" style="font-size:2rem;margin-bottom:8px;"></i>
+                    <strong>${esc(active.label)}</strong>
+                  </div>`
+            }
+            <div class="aqa-he-cinema-top">
+              <span class="aqa-he-cinema-counter">
+                <span class="aqa-he-cinema-dot ${studioState.autoTourRunning ? 'is-live' : ''}"></span>
+                <span>Stop ${activeStopNum} of ${totalTourStops}${activePhaseLabel ? ` &middot; ${esc(activePhaseLabel)}` : ''}</span>
+              </span>
+              ${
+                imageUrl
+                  ? `<button type="button" class="aqa-he-cinema-map-btn ${studioState.showOverviewMap ? 'is-active' : ''}" data-he-action="toggle-overview-map">
+                      <i class="fa-solid ${studioState.showOverviewMap ? 'fa-camera' : 'fa-map'}"></i>
+                      <span>${studioState.showOverviewMap ? 'Back to Photo' : 'Overview Map'}</span>
+                    </button>`
+                  : ''
+              }
+            </div>
           </div>
-          <p class="aqa-he-card-body">${esc(active.physicalFeature)}</p>
+
+          <div class="aqa-he-cinema-footer">
+            <div class="aqa-he-cinema-text">
+              <h3 class="aqa-he-cinema-title">${activeStopNum}. ${esc(active.label)}</h3>
+              ${displayCaption ? `<p class="aqa-he-cinema-caption">${esc(displayCaption)}</p>` : ''}
+            </div>
+            <div class="aqa-he-cinema-progress" role="group" aria-label="Tour Stops">
+              ${progressBarsHtml}
+            </div>
+            <div class="aqa-he-cinema-controls">
+              <button type="button" class="aqa-he-cinema-play-btn ${studioState.autoTourRunning ? 'is-playing' : ''}" data-he-action="auto-tour">
+                <i class="fa-solid ${studioState.autoTourRunning ? 'fa-pause' : 'fa-play'}"></i>
+                <span>${studioState.autoTourRunning ? 'Pause Tour' : 'Play Guided Tour'}</span>
+              </button>
+              <div class="aqa-he-cinema-step-btns">
+                <button type="button" class="aqa-he-cinema-step-btn" data-he-action="prev-stop" ${hasPrev ? '' : 'disabled'}>
+                  <i class="fa-solid fa-chevron-left"></i> Prev
+                </button>
+                <button type="button" class="aqa-he-cinema-step-btn" data-he-action="next-stop" ${hasNext ? '' : 'disabled'}>
+                  Next <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div class="aqa-he-card-context">
-          <div class="aqa-he-card-label">
-            <i class="fa-solid fa-diagram-project"></i>
-            <span>Wider AQA Context Link (AO1 + AO2)</span>
-          </div>
-          <p class="aqa-he-card-body">${esc(active.widerContextLink)}</p>
-        </div>
-      </div>
+        ${studioState.stopAudioNotice ? `<div class="aqa-he-audio-notice" style="margin:12px 18px 0;">${esc(studioState.stopAudioNotice)}</div>` : ''}
 
-      <div class="aqa-he-audio-controls">
-        <button type="button" class="aqa-he-btn-primary" data-he-action="speak-stop">
-          <i class="fa-solid ${studioState.isSpeaking && !studioState.autoTourRunning ? 'fa-stop' : 'fa-volume-high'}"></i>
-          <span>${studioState.isSpeaking && !studioState.autoTourRunning ? 'Stop Clip' : 'Listen to This Stop'}</span>
-        </button>
-        <button type="button" class="aqa-he-btn-secondary" data-he-action="prev-stop" ${hasPrev ? '' : 'disabled style="opacity:0.45;cursor:not-allowed;"'}>
-          <i class="fa-solid fa-chevron-left"></i> Prev
-        </button>
-        <button type="button" class="aqa-he-btn-secondary" data-he-action="next-stop" ${hasNext ? '' : 'disabled style="opacity:0.45;cursor:not-allowed;"'}>
-          Next <i class="fa-solid fa-chevron-right"></i>
-        </button>
+        <div class="aqa-he-takeaways-grid">
+          <div class="aqa-he-takeaway-card is-feature">
+            <div class="aqa-he-card-label">
+              <i class="fa-solid fa-landmark"></i>
+              <span>What You Are Looking At</span>
+            </div>
+            <p class="aqa-he-card-body">${esc(active.physicalFeature)}</p>
+          </div>
+          <div class="aqa-he-takeaway-card is-context">
+            <div class="aqa-he-card-label">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span>Why It Scores Marks (AQA Context)</span>
+            </div>
+            <p class="aqa-he-card-body">${esc(active.widerContextLink)}</p>
+          </div>
+        </div>
+
+        <div class="aqa-he-chapters-wrap">
+          <div class="aqa-he-chapters-label">Tour Chapters (Click any stop to view photo &amp; listen):</div>
+          <div class="aqa-he-chapter-strip" role="tablist" aria-label="Tour Chapters">
+            ${chaptersHtml}
+          </div>
+        </div>
+
+        ${overviewDrawerHtml}
       </div>
-      ${
-        studioState.stopAudioNotice
-          ? `<div class="aqa-he-audio-notice">${esc(studioState.stopAudioNotice)}</div>`
-          : ''
-      }
     `;
   }
 
@@ -835,117 +953,17 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         </div>
       `;
     } else {
-      const phaseBarHtml =
-        data.mode === 'battle' && Array.isArray(data.phases) && data.phases.length > 0
-          ? `
-            <div class="aqa-he-phase-bar">
-              ${data.phases
-                .map(
-                  (p, i) => `
-                <button type="button" class="aqa-he-phase-btn ${i === studioState.phaseIdx ? 'is-active' : ''}" data-he-action="select-phase" data-phase-idx="${i}">
-                  ${esc(p.label)}
-                </button>
-              `
-                )
-                .join('')}
-            </div>
-          `
-          : '';
-
-      const seq = getFlattenedTourSequence();
-      const activeHotspot = hotspots.find((h) => h.id === studioState.activePinId) || hotspots[0];
-      const globalIdx = seq.findIndex(
-        (item) => item.phaseIdx === studioState.phaseIdx && item.hotspot.id === activeHotspot?.id
-      );
-      const activeStopNum = globalIdx >= 0 ? globalIdx + 1 : 1;
-      const totalTourStops = seq.length || hotspots.length;
-      const cameraTransform = computeCameraTransform(hotspots);
-      const isZoomed =
-        studioState.mode === 'tour' &&
-        (studioState.manualZoom !== null ? studioState.manualZoom > 1 : studioState.autoZoom);
-
-      const pinsHtml = hotspots
-        .map((h, i) => {
-          const isActive = studioState.mode === 'tour' && h.id === studioState.activePinId;
-          const isSealed =
-            studioState.mode === 'challenge' &&
-            (data.inspector_missions || []).some(
-              (m) => m.targetHotspotId === h.id && studioState.unlockedSeals.includes(m.id)
-            );
-          if (studioState.mode === 'tour') {
-            if (isActive) {
-              return `
-                <button
-                  type="button"
-                  class="aqa-he-pin is-tour-spotlight"
-                  style="left:${Number(h.xPct || 50)}%;top:${Number(h.yPct || 50)}%;"
-                  data-he-action="click-pin"
-                  data-pin-id="${esc(h.id)}"
-                  title="${esc(h.label)}"
-                  aria-label="Inspect ${esc(h.label)}"
-                ><span class="aqa-he-pin-num">${i + 1}</span></button>
-              `;
-            }
-            const hiddenCls = studioState.hidePins ? 'is-hidden' : studioState.autoTourRunning ? 'is-playing-dim' : 'is-tour-dim';
-            return `
-              <button
-                type="button"
-                class="aqa-he-pin ${hiddenCls}"
-                style="left:${Number(h.xPct || 50)}%;top:${Number(h.yPct || 50)}%;"
-                data-he-action="click-pin"
-                data-pin-id="${esc(h.id)}"
-                title="${esc(h.label)}"
-                aria-label="Inspect ${esc(h.label)}"
-              >${i + 1}</button>
-            `;
-          }
-          return `
-            <button
-              type="button"
-              class="aqa-he-pin ${isSealed ? 'is-sealed' : ''}"
-              style="left:${Number(h.xPct || 50)}%;top:${Number(h.yPct || 50)}%;"
-              data-he-action="click-pin"
-              data-pin-id="${esc(h.id)}"
-              title="${esc(h.label)}"
-              aria-label="Inspect ${esc(h.label)}"
-            >${i + 1}</button>
-          `;
-        })
-        .join('');
-
-      const stopStripHtml =
-        studioState.mode === 'tour' && hotspots.length > 0
-          ? `
-            <div class="aqa-he-stop-strip" role="tablist" aria-label="Site Stops">
-              ${hotspots
-                .map((h, i) => {
-                  const isAct = h.id === studioState.activePinId;
-                  const shortName = String(h.label || '').replace(/\s*\([^)]*\)\s*$/, '');
-                  return `
-                    <button
-                      type="button"
-                      class="aqa-he-stop-chip ${isAct ? 'is-active' : ''}"
-                      data-he-action="click-pin"
-                      data-pin-id="${esc(h.id)}"
-                    >
-                      <span class="aqa-he-chip-num">${i + 1}</span>
-                      <span>${esc(shortName)}</span>
-                    </button>
-                  `;
-                })
-                .join('')}
-            </div>
-          `
-          : '';
-
-      mainBodyHtml = `
+      const modeBarHtml = `
         <div class="aqa-he-mode-bar">
-          <div class="aqa-he-mode-switch">
+          <div class="aqa-he-mode-switch" role="tablist" aria-label="Studio Mode">
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'tour' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="tour">
-              <i class="fa-solid fa-headphones"></i> Guided Audio Tour
+              <i class="fa-solid fa-film"></i> Guided Photo Tour
             </button>
-            <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'challenge' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="challenge">
-              <i class="fa-solid fa-shield-halved"></i> Site Inspector Challenge (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})
+            <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'quiz' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="quiz">
+              <i class="fa-solid fa-shield-halved"></i> Quick Quiz (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})
+            </button>
+            <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'exam' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="exam">
+              <i class="fa-solid fa-pen-nib"></i> 16-Mark Exam Lab
             </button>
           </div>
           ${
@@ -956,139 +974,78 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               : ''
           }
         </div>
+      `;
 
-        <div class="aqa-he-tour-bar" aria-label="Guided Tour Controls">
-          <div class="aqa-he-tour-bar-row">
-            <button type="button" class="aqa-he-tour-hero-btn ${studioState.autoTourRunning ? 'is-playing' : ''}" data-he-action="auto-tour">
-              <i class="fa-solid ${studioState.autoTourRunning ? 'fa-pause' : 'fa-play'}"></i>
-              <span>${studioState.autoTourRunning ? `Pause Guided Tour · Stop ${activeStopNum} of ${totalTourStops}` : `Start Guided Site Tour (Stops 1–${totalTourStops})`}</span>
-            </button>
-
-            ${
-              data.masterAudioGuide?.audioUrl
-                ? `
-                  <button type="button" class="aqa-he-overview-toggle ${studioState.showOverviewPlayer || studioState.masterPlaying ? 'is-open' : ''}" data-he-action="toggle-overview-drawer">
-                    <i class="fa-solid fa-podcast"></i>
-                    <span>${studioState.masterPlaying ? 'Playing 3-Min Exam Overview' : '3-Min Exam Overview (All 7 AQA Criteria)'}</span>
-                    <i class="fa-solid ${studioState.showOverviewPlayer ? 'fa-chevron-up' : 'fa-chevron-down'}" style="font-size:0.72rem;"></i>
+      let viewHtml = '';
+      if (studioState.mode === 'tour') {
+        viewHtml = renderCinemaTourSection(phase, imageUrl, imageAlt, hotspots);
+      } else if (studioState.mode === 'quiz') {
+        const phaseBarHtml =
+          data.mode === 'battle' && Array.isArray(data.phases) && data.phases.length > 0
+            ? `
+              <div class="aqa-he-phase-bar">
+                ${data.phases
+                  .map(
+                    (p, i) => `
+                  <button type="button" class="aqa-he-phase-btn ${i === studioState.phaseIdx ? 'is-active' : ''}" data-he-action="select-phase" data-phase-idx="${i}">
+                    ${esc(p.label)}
                   </button>
                 `
-                : ''
-            }
-          </div>
+                  )
+                  .join('')}
+              </div>
+            `
+            : '';
 
-          ${
-            data.masterAudioGuide?.audioUrl && studioState.showOverviewPlayer
-              ? `
-                <div class="aqa-he-master-guide" aria-label="3-Minute Exam Revision Overview">
-                  <div class="aqa-he-master-row">
-                    <button type="button" class="aqa-he-master-play-btn ${studioState.masterPlaying ? 'is-playing' : ''}" data-he-action="toggle-master-guide" aria-label="${studioState.masterPlaying ? 'Pause 3-Min Exam Overview' : 'Play 3-Min Exam Overview'}">
-                      <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-play'}"></i>
-                    </button>
-                    <div class="aqa-he-master-meta">
-                      <div class="aqa-he-master-badges">
-                        <span class="aqa-he-master-badge"><i class="fa-solid fa-podcast"></i> Continuous Revision Summary</span>
-                        <span class="aqa-he-master-spec-tag">All 7 AQA Spec Lenses &middot; ${esc(data.masterAudioGuide.voiceLabel || 'British Historian')} &middot; ${esc(data.masterAudioGuide.durationHint || '3–4 mins')}</span>
-                      </div>
-                      <div class="aqa-he-master-title">${esc(data.masterAudioGuide.title || `${data.siteName} — Exam Overview`)}</div>
-                      <div class="aqa-he-master-scrubber-row">
-                        <input
-                          id="aqa-he-master-progress"
-                          class="aqa-he-master-range"
-                          type="range"
-                          min="0"
-                          max="${studioState.masterDuration > 0 ? Math.ceil(studioState.masterDuration) : 100}"
-                          value="${studioState.masterDuration > 0 ? Math.floor(studioState.masterCurrentTime) : 0}"
-                          data-he-action="seek-master-guide"
-                          aria-label="Audio guide timeline"
-                        />
-                        <span id="aqa-he-master-time" class="aqa-he-master-time">
-                          ${formatAudioTime(studioState.masterCurrentTime)} / ${studioState.masterDuration > 0 ? formatAudioTime(studioState.masterDuration) : esc(data.masterAudioGuide.durationHint || '3–4m')}
-                        </span>
-                        <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed">
-                          ${studioState.masterRate}×
-                        </button>
-                      </div>
-                    </div>
-                  </div>
+        const pinsHtml = hotspots
+          .map((h, i) => {
+            const isSealed = (data.inspector_missions || []).some(
+              (m) => m.targetHotspotId === h.id && studioState.unlockedSeals.includes(m.id)
+            );
+            return `
+              <button
+                type="button"
+                class="aqa-he-pin ${isSealed ? 'is-sealed' : ''}"
+                style="left:${Number(h.xPct || 50)}%;top:${Number(h.yPct || 50)}%;"
+                data-he-action="click-pin"
+                data-pin-id="${esc(h.id)}"
+                title="Pin ${i + 1}"
+                aria-label="Select site pin ${i + 1}"
+              >${i + 1}</button>
+            `;
+          })
+          .join('');
+
+        viewHtml = `
+          <div class="aqa-he-workspace">
+            <div class="aqa-he-viewport-col">
+              ${phaseBarHtml}
+              <div class="aqa-he-stage-wrap">
+                <div class="aqa-he-canvas-inner">
                   ${
-                    studioState.masterNotice
-                      ? `<div class="aqa-he-audio-notice" style="margin-top:8px;">${esc(studioState.masterNotice)}</div>`
-                      : ''
+                    imageUrl
+                      ? `<img class="aqa-he-visual-img" src="${esc(imageUrl)}" alt="${esc(imageAlt)}" loading="lazy" />`
+                      : `<div class="aqa-he-svg-fallback">
+                          <i class="fa-solid fa-map-location-dot" style="font-size:2rem;margin-bottom:8px;"></i>
+                          <strong>${esc(data.siteName)}</strong>
+                        </div>`
                   }
-                  ${
-                    data.masterAudioGuide.script
-                      ? `
-                        <details class="aqa-he-transcript-details">
-                          <summary><i class="fa-solid fa-file-lines"></i> Read Full Exam Overview Transcript</summary>
-                          <p class="aqa-he-transcript-text">${esc(data.masterAudioGuide.script)}</p>
-                        </details>
-                      `
-                      : ''
-                  }
+                  ${pinsHtml}
                 </div>
-              `
-              : ''
-          }
-        </div>
-
-        <div class="aqa-he-workspace">
-          <div class="aqa-he-viewport-col">
-            ${phaseBarHtml}
-            <div class="aqa-he-stage-wrap">
-              ${
-                studioState.mode === 'tour' && activeHotspot
-                  ? `
-                    <div class="aqa-he-stage-hud">
-                      <span class="aqa-he-hud-label">
-                        <span class="aqa-he-hud-dot"></span>
-                        Stop ${activeStopNum} of ${totalTourStops} &middot; ${esc(activeHotspot.label)}
-                      </span>
-                      <div class="aqa-he-hud-actions">
-                        <button type="button" class="aqa-he-hud-btn ${isZoomed ? 'is-active' : ''}" data-he-action="toggle-auto-zoom" title="Toggle focus zoom">
-                          <i class="fa-solid ${isZoomed ? 'fa-compress' : 'fa-magnifying-glass-plus'}"></i>
-                          <span>${isZoomed ? 'Full Site' : 'Zoom In'}</span>
-                        </button>
-                        <button type="button" class="aqa-he-hud-btn ${studioState.hidePins ? 'is-active' : ''}" data-he-action="toggle-hide-pins" title="Hide inactive pins">
-                          <i class="fa-solid ${studioState.hidePins ? 'fa-eye' : 'fa-eye-slash'}"></i>
-                          <span>${studioState.hidePins ? 'Show Pins' : 'Hide Pins'}</span>
-                        </button>
-                      </div>
-                    </div>
-                  `
-                  : ''
-              }
-              <div class="aqa-he-canvas-inner" style="transform:${cameraTransform};">
-                ${
-                  imageUrl
-                    ? `<img class="aqa-he-visual-img" src="${esc(imageUrl)}" alt="${esc(imageAlt)}" loading="lazy" />`
-                    : `<div class="aqa-he-svg-fallback">
-                        <i class="fa-solid fa-map-location-dot" style="font-size:2rem;margin-bottom:8px;"></i>
-                        <strong>${esc(data.siteName)}</strong>
-                        <span style="font-size:0.84rem;">Tap numbered stops below to explore site evidence</span>
-                      </div>`
-                }
-                ${pinsHtml}
               </div>
             </div>
-            ${stopStripHtml}
-            <div class="aqa-he-zoom-bar">
-              <span>${phase ? esc(`${phase.label} (${phase.date || ''}) — ${phase.summary || ''}`) : esc(data.visual?.caption || 'Tap any numbered stop below to zoom in and hear the curator guide')}</span>
-              <div class="aqa-he-zoom-btns">
-                <button type="button" class="aqa-he-zoom-btn" data-he-action="zoom-out" aria-label="Zoom out">&minus;</button>
-                <button type="button" class="aqa-he-zoom-btn" data-he-action="zoom-reset">100%</button>
-                <button type="button" class="aqa-he-zoom-btn" data-he-action="zoom-in" aria-label="Zoom in">+</button>
-              </div>
+            <div class="aqa-he-detail-col">
+              ${renderChallengePane()}
             </div>
           </div>
+        `;
+      } else {
+        viewHtml = renderWorkbench();
+      }
 
-          <div class="aqa-he-detail-col">
-            ${studioState.mode === 'tour' ? renderTourPane(hotspots) : renderChallengePane()}
-          </div>
-        </div>
-
-        ${renderWorkbench()}
-
+      mainBodyHtml = `
+        ${modeBarHtml}
+        ${viewHtml}
         <div class="aqa-he-scope-strip">
           <span>
             <i class="fa-solid fa-filter"></i>
@@ -1273,20 +1230,19 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         const data = studioState.siteData;
         const { hotspots } = getActivePhaseAndHotspots();
 
-        if (action === 'toggle-overview-drawer') {
-          studioState.showOverviewPlayer = !studioState.showOverviewPlayer;
+        if (action === 'toggle-overview-map') {
+          studioState.showOverviewMap = !studioState.showOverviewMap;
           render();
           return;
         }
-        if (action === 'toggle-auto-zoom') {
-          studioState.manualZoom = null;
-          studioState.autoZoom = !studioState.autoZoom;
-          render();
-          return;
-        }
-        if (action === 'toggle-hide-pins') {
-          studioState.hidePins = !studioState.hidePins;
-          render();
+        if (action === 'jump-chapter') {
+          const pinId = el.getAttribute('data-pin-id');
+          const pIdx = Number(el.getAttribute('data-phase-idx') || 0);
+          studioState.phaseIdx = pIdx;
+          studioState.activePinId = pinId;
+          studioState.showOverviewMap = false;
+          studioState.autoTourRunning = true;
+          speakCurrentStop(true);
           return;
         }
         if (action === 'toggle-all-lesson-years') {
@@ -1428,6 +1384,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             studioState.autoTourRunning = false;
             render();
           } else {
+            studioState.showOverviewMap = false;
             studioState.autoTourRunning = true;
             speakCurrentStop(true);
           }
@@ -1435,11 +1392,12 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         }
 
         if (action === 'prev-stop' || action === 'next-stop') {
+          const wasPlaying = studioState.autoTourRunning;
           stopGuideAudio();
           studioState.isSpeaking = false;
-          studioState.autoTourRunning = false;
           studioState.masterPlaying = false;
           studioState.stopAudioNotice = '';
+          studioState.showOverviewMap = false;
           const seq = getFlattenedTourSequence();
           const curIdx = seq.findIndex(
             (item) => item.phaseIdx === studioState.phaseIdx && item.hotspot.id === studioState.activePinId
@@ -1448,7 +1406,13 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           if (curIdx >= 0 && nextIdx >= 0 && nextIdx < seq.length) {
             studioState.phaseIdx = seq[nextIdx].phaseIdx;
             studioState.activePinId = seq[nextIdx].hotspot.id;
-            render();
+            if (wasPlaying) {
+              studioState.autoTourRunning = true;
+              speakCurrentStop(true);
+            } else {
+              studioState.autoTourRunning = false;
+              render();
+            }
           }
           return;
         }

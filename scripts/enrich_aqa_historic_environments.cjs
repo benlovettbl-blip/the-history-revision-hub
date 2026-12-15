@@ -333,13 +333,25 @@ const COORDS_OVERRIDES = {
 
 const CLOSEUP_OVERRIDES = {
   aqa_he_elizabeth_2027_spanish_armada: {
+    plymouth_breakout: {
+      closeupImage: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
+      closeupCaption: 'Sixteenth-century painting of the English fleet engaging Spanish galleons in the Channel, 1588 (Public Domain).',
+    },
     crescent_formation: {
       closeupImage: '/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg',
       closeupCaption: 'John Pine’s 1739 engraving after the Armada Tapestries showing the tight Spanish crescent facing nimble English squadrons (Public Domain).',
     },
+    isle_of_wight: {
+      closeupImage: '/images/aqa_elizabethan_england/armada_phase1_channel_crescent.webp',
+      closeupCaption: 'Phase 1 tactical chart: the English breakout from Plymouth and Channel running battles toward the Isle of Wight (HistoryStep Cartography).',
+    },
     calais_fireships: {
       closeupImage: '/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg',
       closeupCaption: 'John Pine engraving of the midnight English fireship attack breaking the Armada’s anchorage off Calais, August 1588 (Public Domain).',
+    },
+    dutch_blockade: {
+      closeupImage: '/images/aqa_elizabethan_england/armada_phase2_calais_fireships.webp',
+      closeupCaption: 'Phase 2 tactical chart: shallow Flemish shoals and Dutch flyboats blocking the Duke of Parma’s Dunkirk invasion barges (HistoryStep Cartography).',
     },
     gravelines_broadsides: {
       closeupImage: '/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg',
@@ -349,11 +361,61 @@ const CLOSEUP_OVERRIDES = {
       closeupImage: '/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg',
       closeupCaption: 'Queen Elizabeth I addressing assembled militia troops at Tilbury Fort on the Thames estuary, 9 August 1588 (Public Domain).',
     },
+    irish_storm_wrecks: {
+      closeupImage: '/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.webp',
+      closeupCaption: 'Phase 3 tactical chart: Atlantic gales driving battered Spanish galleons around Scotland onto the rocky Irish coast (HistoryStep Cartography).',
+    },
   },
   aqa_he_elizabeth_2028_kenilworth_castle: {
     leicesters_building: {
       closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg',
-      closeupCaption: 'Close-up of Leicester’s Building (1571): four storeys of warm red Warwickshire sandstone pierced by vast clear glass mullioned bay windows (CC BY-SA).',
+      closeupCaption: 'Leicester’s Building (1571): four storeys of warm red Warwickshire sandstone pierced by huge clear glass mullioned bay windows (CC BY-SA).',
+    },
+    leicesters_gatehouse: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_gatehouse.jpg',
+      closeupCaption: 'Leicester’s Twin-Turreted Gatehouse: octagonal turrets, mock crenellations, and luxury glass transforming Kenilworth’s north wall into a grand processional entry (CC BY-SA 4.0).',
+    },
+    great_mere: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_tiltyard.jpg',
+      closeupCaption: 'The elevated Tiltyard Causeway stretching across the Great Mere basin, where Elizabeth’s 1575 procession witnessed water pageants and jousts (CC BY-SA 2.0).',
+    },
+    norman_keep: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_keep.jpg',
+      closeupCaption: 'The soaring Norman Great Tower (Caesar’s Tower), deliberately fitted with wide Elizabethan mullioned windows to fuse lineage with modernity (CC BY-SA 4.0).',
+    },
+    great_hall: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_great_hall.jpg',
+      closeupCaption: 'John of Gaunt’s 14th-century Great Hall ruins: towering Gothic tracery windows where Dudley hosted lavish court banquets and masques (CC BY-SA 4.0).',
+    },
+    privy_garden: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_privy_garden.jpg',
+      closeupCaption: 'Reconstructed Elizabethan Privy Garden below the keep: symmetrical Renaissance parterres, carved obelisks, marble fountain, and wooden aviary (CC BY-SA 2.0).',
+    },
+  },
+  aqa_he_elizabeth_2029_burghleys_almshouses: {
+    stamford_bridge_site: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2029_burghley_town_bridge.jpg',
+      closeupCaption: 'Stamford’s stone Town Bridge crossing the River Welland directly beside Lord Burghley’s 1597 Almshouses (CC BY-SA 2.0).',
+    },
+    almshouse_gabled_end: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg',
+      closeupCaption: 'Banded Northamptonshire limestone gable overlooking the busy Great North Road bridgehead, showcasing Cecil status and permanence (CC BY 4.0).',
+    },
+    tall_stone_chimneys: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2029_burghley_chimneys.jpg',
+      closeupCaption: 'Six tall individual dressed-stone chimneys rising along the River Welland facade—proving each elderly bedesman received a heated private chamber (CC BY-SA 2.0).',
+    },
+    stone_mullioned_windows: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2029_burghley_windows.jpg',
+      closeupCaption: 'Stone-mullioned glazed casement window in durable Barnack/Collyweston ashlar masonry built to preserve the foundation in perpetuity (CC BY-SA 4.0).',
+    },
+    bedsmen_rooms_row: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_historic.jpg',
+      closeupCaption: 'Individual oak doorways and ground-floor chambers for twelve vetted local bedesmen governed by Burghley’s 1597 ordinances (CC BY-SA 4.0).',
+    },
+    gardens_and_river_meadow: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2029_burghley_south_gable.jpg',
+      closeupCaption: 'South-facing courtyard garden plot beside the cottages, paired with endowed farmland rents funding weekly silver allowances (CC BY-SA 4.0).',
     },
   },
   aqa_he_norman_2027_battle_of_hastings: {
@@ -361,23 +423,51 @@ const CLOSEUP_OVERRIDES = {
       closeupImage: '/images/aqa_norman_england/l02_pevensey_castle.jpg',
       closeupCaption: 'Surviving Roman and Norman masonry at Pevensey Castle, where Duke William’s fleet landed unopposed on 28 September 1066 (CC BY-SA).',
     },
+    stamford_march: {
+      closeupImage: '/images/aqa_norman_england/l02_stamford_bridge_derwent.jpg',
+      closeupCaption: 'The River Derwent crossing at Stamford Bridge, where Harold Godwinson’s depleted army shattered the Viking invasion on 25 September 1066 (CC BY-SA 2.0).',
+    },
+    senlac_bottleneck: {
+      closeupImage: '/images/aqa_norman_england/hastings_phase1_landing_march.webp',
+      closeupCaption: 'Phase 1 tactical map: William’s coastal march from Pevensey and Hastings along the tight forest ridgeway toward Senlac Hill (HistoryStep Cartography).',
+    },
     senlac_shieldwall: {
       closeupImage: '/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg',
       closeupCaption: 'The Bayeux Tapestry (c1077): Anglo-Saxon housecarls locking kite shields atop the ridge against charging Norman knights (Public Domain).',
+    },
+    marshy_flanks: {
+      closeupImage: '/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg',
+      closeupCaption: 'Phase 2 battlefield contour diagram: steep marshy streams flanking Senlac Ridge forced Norman cavalry into exhausting uphill frontal charges (HistoryStep Cartography).',
     },
     breton_rumour: {
       closeupImage: '/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg',
       closeupCaption: 'Bayeux Tapestry: Duke William lifting his nasal helmet mid-battle to rally panicking Norman and Breton cavalry (Public Domain).',
     },
+    feigned_retreats: {
+      closeupImage: '/images/aqa_norman_england/l02_bayeux_harold_death.jpg',
+      closeupCaption: 'Bayeux Tapestry finale ("Harold Rex Interfectus Est"): disciplined Norman feigned retreats broke the shieldwall before Harold fell late in the afternoon (Public Domain).',
+    },
     battle_abbey_altar: {
       closeupImage: '/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg',
       closeupCaption: 'View uphill toward Senlac Ridge and the ruins of Battle Abbey, whose high altar stood over the spot where King Harold fell (CC BY-SA).',
     },
+    berkhamsted_coronation: {
+      closeupImage: '/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.webp',
+      closeupCaption: 'Phase 3 conquest map: William’s post-Hastings intimidation loop via Dover, Winchester, and Berkhamsted to seize London and Westminster Abbey (HistoryStep Cartography).',
+    },
   },
   aqa_he_norman_2028_white_tower: {
+    council_chamber: {
+      closeupImage: '/images/aqa_norman_england/he_2028_white_tower_interior_hall.jpg',
+      closeupCaption: 'Upper ceremonial timber hall inside the White Tower, showcasing grand royal state apartments used for Norman crown councils (CC BY 4.0).',
+    },
     st_johns_chapel: {
       closeupImage: '/images/aqa_norman_england/he_2028_st_johns_chapel.jpg',
       closeupCaption: 'Inside St John’s Chapel: heavy cylindrical Romanesque piers and rounded Caen limestone arches inside the White Tower (CC BY-SA).',
+    },
+    great_banqueting_hall: {
+      closeupImage: '/images/aqa_norman_england/he_2028_white_tower_vault.png',
+      closeupCaption: 'Architectural cross-section of the White Tower revealing the massive central stone dividing wall separating eastern and western chambers across every floor (Public Domain).',
     },
     thick_caen_walls: {
       closeupImage: '/images/aqa_norman_england/he_2028_white_tower_thames.jpg',
@@ -386,6 +476,10 @@ const CLOSEUP_OVERRIDES = {
     spiral_staircases: {
       closeupImage: '/images/aqa_norman_england/he_2028_white_tower_exterior.jpg',
       closeupCaption: 'Exterior corner stair turret and Caen stone buttresses of the White Tower keep (CC BY 2.0).',
+    },
+    well_basement: {
+      closeupImage: '/images/aqa_norman_england/he_2028_white_tower_first_floor.jpg',
+      closeupCaption: 'Inside the White Tower’s thick-walled subterranean basement vault, engineered for secure provisions, siege stores, and internal water protection (CC BY 4.0).',
     },
   },
   aqa_he_norman_2029_castle_acre_priory: {
@@ -400,6 +494,18 @@ const CLOSEUP_OVERRIDES = {
     cloister_chapter_house: {
       closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_cloister.jpg',
       closeupCaption: 'The square Cloister Garth and monastic precinct walls south of Castle Acre’s church nave (CC BY-SA).',
+    },
+    river_nar_drainage: {
+      closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_water_precinct.jpg',
+      closeupCaption: 'Arched flint-and-stone drainage culvert beside Castle Acre’s domestic range, flushed continuously by a diverted channel of the River Nar (CC BY-SA 4.0).',
+    },
+    monastic_gatehouse: {
+      closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_gatehouse.jpg',
+      closeupCaption: 'Flint-and-brick outer Gatehouse at Castle Acre Priory, controlling enclosure between monks and Norfolk villagers seeking daily alms (CC BY-SA 2.0).',
+    },
+    castle_priory_link: {
+      closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_castle.jpg',
+      closeupCaption: 'Aerial view of Warenne’s earth-and-stone Castle Acre fortress on the ridge half a mile west of the priory (CC BY 2.0).',
     },
   },
 };
