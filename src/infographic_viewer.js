@@ -840,6 +840,11 @@ function ensureModalElement() {
   let modal = document.getElementById('hub-infographic-modal');
   if (modal) return modal;
 
+  const isCompactTouch =
+    typeof window !== 'undefined' &&
+    ((window.matchMedia && window.matchMedia('(pointer: coarse)').matches) ||
+      window.innerWidth <= 768);
+
   modal = document.createElement('div');
   modal.id = 'hub-infographic-modal';
   modal.className = 'hub-infographic-modal';
@@ -847,9 +852,12 @@ function ensureModalElement() {
     display: none;
     position: fixed;
     inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
     z-index: 999999;
-    background: rgba(10, 15, 29, 0.95);
-    backdrop-filter: blur(10px);
+    background: ${isCompactTouch ? 'rgba(10, 15, 29, 0.98)' : 'rgba(10, 15, 29, 0.95)'};
+    ${isCompactTouch ? '' : 'backdrop-filter: blur(10px);'}
     flex-direction: column;
     color: #f8fafc;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -858,19 +866,19 @@ function ensureModalElement() {
 
   modal.innerHTML = `
     <!-- Top Control Bar -->
-    <header style="height: 60px; padding: 0 12px; background: #070d19; border-bottom: 1px solid #1e293b; display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; z-index: 10; gap: 8px; overflow: hidden;">
+    <header class="hub-infographic-header" style="min-height: 56px; padding: calc(4px + env(safe-area-inset-top, 0px)) 10px 4px; background: #070d19; border-bottom: 1px solid #1e293b; display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; z-index: 10; gap: 6px; overflow: hidden; box-sizing: border-box;">
       <!-- Title & Badges -->
-      <div style="display: flex; align-items: center; gap: 9px; min-width: 180px; flex: 1 1 auto; overflow: hidden;">
-        <div style="background: linear-gradient(135deg, #0284c7, #2563eb); color: #ffffff; width: 34px; height: 34px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0; box-shadow: 0 2px 8px rgba(37,99,235,0.4);">
+      <div class="hub-infographic-title-group" style="display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1 1 0; overflow: hidden;">
+        <div class="hub-infographic-icon-badge" style="background: linear-gradient(135deg, #0284c7, #2563eb); color: #ffffff; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; box-shadow: 0 2px 8px rgba(37,99,235,0.4);">
           <i class="fa-solid fa-chart-pie"></i>
         </div>
         <div style="min-width: 0; flex: 1; overflow: hidden;">
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; white-space: nowrap; margin-bottom: 2px; overflow: hidden;">
-            <span id="infographic-badge-topic" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; background: rgba(2, 132, 199, 0.2); border: 1px solid rgba(56, 189, 248, 0.35); padding: 1.5px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; flex-shrink: 0;">Topic</span>
+            <span id="infographic-badge-topic" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; background: rgba(2, 132, 199, 0.2); border: 1px solid rgba(56, 189, 248, 0.35); padding: 1.5px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">Topic</span>
             <span id="infographic-badge-type" style="font-size: 0.66rem; font-weight: 600; color: #94a3b8; background: #1e293b; padding: 1.5px 6px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; border: 1px solid #334155;">Quick Story</span>
             <span id="infographic-counter" style="font-size: 0.68rem; color: #cbd5e1; font-weight: 700; white-space: nowrap; flex-shrink: 0;">1/1</span>
           </div>
-          <h3 id="infographic-title" style="margin: 0; font-size: 0.90rem; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Lora', serif; line-height: 1.25;" title="">
+          <h3 id="infographic-title" style="margin: 0; font-size: 0.88rem; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Lora', serif; line-height: 1.25;" title="">
             Quick Story
           </h3>
         </div>
@@ -938,7 +946,7 @@ function ensureModalElement() {
         </button>
 
         <!-- Close Modal -->
-        <button type="button" id="infographic-btn-close" style="width: 30px; height: 30px; background: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.4); border-radius: 6px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.90rem; margin-left: 2px; transition: all 0.15s ease;" title="Close (Esc)"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" id="infographic-btn-close" aria-label="Close" style="width: 36px; height: 36px; flex-shrink: 0; background: rgba(239, 68, 68, 0.22); color: #fecaca; border: 1px solid rgba(248, 113, 113, 0.55); border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; margin-left: 2px; transition: all 0.15s ease;" title="Close (Esc)"><i class="fa-solid fa-xmark"></i></button>
       </div>
     </header>
 
@@ -1226,8 +1234,14 @@ function setupModalEvents(modal) {
 
     try {
       const doc = iframeEl.contentDocument;
+      const win = iframeEl.contentWindow;
       if (!doc || !doc.body) return;
-      if (doc.body.getAttribute('data-self-fit') === 'true') {
+      if (
+        doc.body.getAttribute('data-self-fit') === 'true' ||
+        (win && typeof win.fitSheetToViewport === 'function') ||
+        doc.getElementById('visual-story-sheet')
+      ) {
+        doc.body.style.zoom = '';
         if (btnWhiteboardFit) btnWhiteboardFit.style.display = 'none';
         return;
       }
@@ -1463,6 +1477,102 @@ function setupModalEvents(modal) {
       stage.style.cursor = zoomLevel > 1 ? 'grab' : 'default';
     }
   });
+
+  // Mobile Touch Pinch-to-Zoom, Clamped 1-Finger Pan & Double-Tap Toggle for Poster Mats
+  let touchPinchDist = null;
+  let touchInitialZoom = 1;
+  let touchStartPanX = 0;
+  let touchStartPanY = 0;
+  let lastStageTapTs = 0;
+  let touchRafId = 0;
+
+  const clampPosterPan = () => {
+    if (zoomLevel <= 1) {
+      panX = 0;
+      panY = 0;
+      return;
+    }
+    const baseW = img.clientWidth || stage.clientWidth || 360;
+    const baseH = img.clientHeight || stage.clientHeight || 520;
+    const maxX = Math.max(40, ((baseW * zoomLevel) - (stage.clientWidth || 360) * 0.5) / 2);
+    const maxY = Math.max(40, ((baseH * zoomLevel) - (stage.clientHeight || 520) * 0.5) / 2);
+    panX = Math.max(-maxX, Math.min(maxX, panX));
+    panY = Math.max(-maxY, Math.min(maxY, panY));
+  };
+
+  stage.addEventListener(
+    'touchstart',
+    (e) => {
+      if (mobileCarouselState.active || img.style.display === 'none') return;
+      if (e.touches.length === 2) {
+        img.style.transition = 'none';
+        touchPinchDist = Math.hypot(
+          e.touches[0].clientX - e.touches[1].clientX,
+          e.touches[0].clientY - e.touches[1].clientY,
+        );
+        touchInitialZoom = zoomLevel;
+      } else if (e.touches.length === 1) {
+        touchStartPanX = e.touches[0].clientX - panX;
+        touchStartPanY = e.touches[0].clientY - panY;
+        const now = Date.now();
+        if (now - lastStageTapTs < 280) {
+          img.style.transition = 'transform 0.12s ease-out';
+          if (zoomLevel > 1) {
+            resetTransform();
+          } else {
+            setZoom(2);
+          }
+          lastStageTapTs = 0;
+        } else {
+          lastStageTapTs = now;
+        }
+      }
+    },
+    { passive: true },
+  );
+
+  stage.addEventListener(
+    'touchmove',
+    (e) => {
+      if (mobileCarouselState.active || img.style.display === 'none') return;
+      if (e.touches.length === 2 && touchPinchDist) {
+        if (e.cancelable) e.preventDefault();
+        const dist = Math.hypot(
+          e.touches[0].clientX - e.touches[1].clientX,
+          e.touches[0].clientY - e.touches[1].clientY,
+        );
+        zoomLevel = Math.max(1, Math.min(3, touchInitialZoom * (dist / touchPinchDist)));
+        clampPosterPan();
+        if (!touchRafId) {
+          touchRafId = requestAnimationFrame(() => {
+            touchRafId = 0;
+            applyTransform();
+          });
+        }
+      } else if (e.touches.length === 1 && zoomLevel > 1) {
+        if (e.cancelable) e.preventDefault();
+        img.style.transition = 'none';
+        panX = e.touches[0].clientX - touchStartPanX;
+        panY = e.touches[0].clientY - touchStartPanY;
+        clampPosterPan();
+        if (!touchRafId) {
+          touchRafId = requestAnimationFrame(() => {
+            touchRafId = 0;
+            applyTransform();
+          });
+        }
+      }
+    },
+    { passive: false },
+  );
+
+  const endStageTouch = (e) => {
+    if (!e || !e.touches || e.touches.length < 2) {
+      touchPinchDist = null;
+    }
+  };
+  stage.addEventListener('touchend', endStageTouch);
+  stage.addEventListener('touchcancel', endStageTouch);
 
   // Prev / Next
   btnPrev.addEventListener('click', () => navigateInfographic(-1));
@@ -3260,6 +3370,8 @@ export function closeInfographicModal() {
   const modal = document.getElementById('hub-infographic-modal');
   if (modal) {
     try {
+      const img = modal.querySelector('#infographic-image');
+      if (img) img.removeAttribute('src');
       const iframe = modal.querySelector('#infographic-frame');
       if (iframe) {
         if (iframe.contentWindow && typeof iframe.contentWindow.stopAllAudio === 'function') {

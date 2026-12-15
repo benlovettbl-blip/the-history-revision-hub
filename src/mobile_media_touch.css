@@ -554,8 +554,39 @@
 }
 
 @media screen and (max-width: 767.98px) {
-  #hub-infographic-modal .btn-text-desktop {
-    display: none;
+  #hub-infographic-modal .btn-text-desktop,
+  #hub-infographic-modal .hub-infographic-icon-badge,
+  #hub-infographic-modal #infographic-badge-type,
+  #hub-infographic-modal #infographic-btn-fullscreen,
+  #hub-infographic-modal #infographic-btn-fit-width,
+  #hub-infographic-modal #infographic-btn-download {
+    display: none !important;
+  }
+
+  #hub-infographic-modal .hub-infographic-header {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    gap: 5px !important;
+  }
+
+  #hub-infographic-modal #infographic-title {
+    font-size: 0.8rem !important;
+  }
+
+  #hub-infographic-modal #infographic-btn-mobile-story-toggle,
+  #hub-infographic-modal #infographic-btn-test-me {
+    padding: 4px 7px !important;
+    font-size: 0.7rem !important;
+  }
+
+  #hub-infographic-modal #infographic-zoom-controls {
+    padding: 1px 2px !important;
+  }
+
+  #hub-infographic-modal #infographic-btn-close {
+    width: 36px !important;
+    height: 36px !important;
+    flex-shrink: 0 !important;
   }
 }
 

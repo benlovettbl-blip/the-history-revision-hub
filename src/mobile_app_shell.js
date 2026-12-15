@@ -1718,6 +1718,7 @@ export function closeAnyOpenMobileModalOrDrawer() {
     'langemarckModal',
     'hotspot-whiteboard-lightbox',
     'unit-era-atlas-modal',
+    'hh-vo-lightbox',
     'ehub-q-drawer-backdrop',
     'ehub-rescue-backdrop',
     'reading-qr-modal-overlay',
@@ -1732,7 +1733,12 @@ export function closeAnyOpenMobileModalOrDrawer() {
         el.classList.remove('visible');
         el.style.display = 'none';
       } else {
-        el.remove();
+        if (typeof el.close === 'function' && el.open) {
+          try {
+            el.close();
+          } catch (_) {}
+        }
+        if (el.isConnected) el.remove();
       }
       document.body.style.overflow = '';
       return { closed: true, hadHistoryEntry: false };

@@ -825,13 +825,25 @@ export function initNavigationUI() {
         return;
       }
 
-      // 2. Handle in-page section hash jumps cleanly
-      if (window.location.hash && window.location.hash.includes('-section')) {
-        const targetEl = document.querySelector(window.location.hash);
-        if (targetEl) {
-          e.stopImmediatePropagation();
-          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          return;
+      // 2. Handle in-page anchor hash jumps cleanly (any valid #id present in the active view)
+      if (window.location.hash && /^#[A-Za-z][\w-]*$/.test(window.location.hash)) {
+        const sameRoute =
+          !prevNav ||
+          (() => {
+            try {
+              const prevUrl = new URL(prevNav.href || window.location.href, window.location.origin);
+              return prevUrl.pathname === window.location.pathname && prevUrl.search === window.location.search;
+            } catch (_) {
+              return true;
+            }
+          })();
+        if (sameRoute) {
+          const targetEl = document.getElementById(window.location.hash.slice(1));
+          if (targetEl) {
+            e.stopImmediatePropagation();
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            return;
+          }
         }
       }
 
@@ -1724,6 +1736,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     }
   }
   if (typeof document !== 'undefined') {
+    const infoModal = document.getElementById('hub-infographic-modal');
+    if (infoModal && infoModal.style.display !== 'none') {
+      if (typeof window !== 'undefined' && typeof window.closeInfographicModal === 'function') {
+        window.closeInfographicModal();
+      } else {
+        infoModal.style.display = 'none';
+      }
+    }
     [
       'global-image-modal',
       'unifiedTeacherGuidanceModalOverlay',
@@ -1736,10 +1756,18 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'ks2GuidanceModalOverlay',
       'hotspot-whiteboard-lightbox',
       'unit-era-atlas-modal',
+      'hh-vo-lightbox',
       'ehub-q-drawer-backdrop',
       'ehub-rescue-backdrop',
     ].forEach((id) => {
-      document.getElementById(id)?.remove();
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (typeof el.close === 'function' && el.open) {
+        try {
+          el.close();
+        } catch (_) {}
+      }
+      if (el.isConnected) el.remove();
     });
     document
       .querySelectorAll(
