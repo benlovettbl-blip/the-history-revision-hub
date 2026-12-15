@@ -181,7 +181,7 @@ function renderModulePage2(cfg, pageNum, quip) {
   const pageClass = isEven ? 'verso-page' : 'recto-page';
 
   const flexTaskLines = Array.from(
-    { length: 24 },
+    { length: 25 },
     () => `
         <div class="task-line-flex"></div>`,
   ).join('');
@@ -232,24 +232,9 @@ function renderModulePage2(cfg, pageNum, quip) {
         </div>
       </div>
 
-      <!-- 24 Ruled Task Lines for Extended Writing -->
+      <!-- 25 Ruled Task Lines for Extended Writing -->
       <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 2px 0 3px 0;">
 ${flexTaskLines}
-      </div>
-
-      <!-- Mind-Map Mission -->
-      <div style="border: 1.5px solid #000000; border-radius: 4px; padding: 4px 6px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; margin-top: 1px;">
-        <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap;">
-            Mind-Map Mission
-          </span>
-          <span style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.22; color: #000000;">
-            ${cfg.timelineMission}
-          </span>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 1.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; white-space: nowrap;">
-          [ &nbsp;&nbsp; ] Done
-        </div>
       </div>
 
       ${renderFooterStrip(pageNum, quip, 20)}
@@ -1302,7 +1287,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
   // ====================================================================
   // PAGES 4–15: 4 DEDICATED THREE-PAGE ENQUIRY MODULES (12 PAGES TOTAL)
   // Page 1: Chronological Inquiry Spine & Note-Taking Canvas
-  // Page 2: Extended Writing Part 1 (24 flex lines, stimulus, connectives, timeline mission)
+  // Page 2: Extended Writing Part 1 (25 flex lines, stimulus, connectives)
   // Page 3: Extended Writing Part 2 (14 continuation lines + 4-Mark Practice at bottom)
   // ====================================================================
   enquiryConfigs.forEach((cfg, idx) => {

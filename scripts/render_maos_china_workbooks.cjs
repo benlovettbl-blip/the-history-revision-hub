@@ -805,7 +805,6 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
 function renderModulePage2(cfg, ktNum, idxInKt, spinePageNum, pageNum, footerText) {
   const parity = pageNum % 2 === 0 ? 'verso-page' : 'recto-page';
   const provPill = PROVENANCE_PILL_ROTATION[idxInKt % PROVENANCE_PILL_ROTATION.length];
-  const timelinePage = idxInKt < 2 ? 2 : 3;
 
   return `
   <div class="page page-container ${parity} interior-monochrome" id="page-${pageNum}">
@@ -849,20 +848,6 @@ function renderModulePage2(cfg, ktNum, idxInKt, spinePageNum, pageNum, footerTex
       </div>
 
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 3px 0;"></div>
-
-      <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 3.5px 7px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="display: flex; align-items: center; gap: 6px; min-width: 0;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap;">
-            Timeline Mission (p. ${timelinePage})
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; line-height: 1.18; color: #000000;">
-            ${esc(cfg.timelineMission)}
-          </span>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 2px; padding: 1px 5px; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; white-space: nowrap; color: #000000;">
-          [ &nbsp;&nbsp; ] Done
-        </div>
-      </div>
 
       ${renderClassicFooter(pageNum, footerText, 20)}
     </div>
