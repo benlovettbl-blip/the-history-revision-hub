@@ -3104,7 +3104,8 @@ img::after {
   .info-box {
     overflow-wrap: break-word !important;
     word-wrap: break-word !important;
-    hyphens: auto;
+    -webkit-hyphens: none;
+    hyphens: none;
   }
 
   /* Anti-hyphenation and balanced wrapping for headings */

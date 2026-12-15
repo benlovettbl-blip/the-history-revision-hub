@@ -2606,7 +2606,7 @@ function applySlotScaffoldUI(card, slotMap) {
       ${
         state !== 'clean'
           ? `<div class="ks3-tlab-scaffold-reveal ${state === 'check' ? 'ks3-tlab-scaffold-reveal--check' : 'ks3-tlab-scaffold-reveal--hint'}">
-               <strong>${state === 'check' ? 'Model Note:' : 'Hint'}${entry.stageRef ? ` (${esc(entry.stageRef)})` : ''}:</strong> ${esc(state === 'check' ? entry.check : entry.hint)}
+               <strong>${state === 'check' ? 'Model Note' : 'Hint'}${entry.stageRef ? ` (${esc(entry.stageRef)})` : ''}:</strong> ${esc(state === 'check' ? entry.check : entry.hint)}
              </div>`
           : ''
       }
