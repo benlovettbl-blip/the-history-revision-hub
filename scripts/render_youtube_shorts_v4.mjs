@@ -594,7 +594,7 @@ async function buildCroppedSharp(imgAbs, tw, th, beat = {}, defaultPos = 'north'
   if (beat.topHeadroomPct && beat.topHeadroomPct > 0) {
     const srcH = beat.cropRect ? Math.round((beat.cropRect.height || 1) * meta.height) : meta.height;
     const padTop = Math.max(20, Math.round(srcH * beat.topHeadroomPct));
-    const buf = await pipe.extend({ top: padTop, extendWith: 'copy' }).toBuffer();
+    const buf = await pipe.extend({ top: padTop, extendWith: 'background', background: '#0B1220' }).toBuffer();
     pipe = sharp(buf);
   }
   pipe = pipe.resize(tw, th, { fit: 'cover', position: beat.cropPosition || defaultPos });

@@ -273,15 +273,22 @@ async function main() {
     ? new Date(new Date(lastShortPublishAt).getTime() + 86400000).toISOString().slice(0, 10)
     : new Date(Date.now() + 86400000).toISOString().slice(0, 10);
 
-  // 5% User Studio Action Checklist
+  // 5% User Studio Action Checklist (300+ views traction threshold)
+  const PIN_VIEW_THRESHOLD = 300;
   const liveNeedsPin = [];
+  const liveBelowThreshold = [];
   const waitingScheduledV4 = [];
   for (const item of v4Receipt.items || []) {
     const live = videoMap.get(item.videoId);
     const livePrivacy = live?.status?.privacyStatus || item.privacyStatus;
     const livePublishAt = live?.status?.publishAt || item.publishAt || null;
+    const liveViews = Number(live?.statistics?.viewCount || 0);
     if (livePrivacy === 'public') {
-      liveNeedsPin.push({ ...item, livePrivacy, livePublishAt });
+      if (liveViews >= PIN_VIEW_THRESHOLD) {
+        liveNeedsPin.push({ ...item, livePrivacy, livePublishAt, liveViews });
+      } else {
+        liveBelowThreshold.push({ ...item, livePrivacy, livePublishAt, liveViews });
+      }
     } else {
       waitingScheduledV4.push({ ...item, livePrivacy, livePublishAt });
     }
@@ -324,12 +331,12 @@ async function main() {
     ? liveNeedsPin
         .map(
           (item) =>
-            `- **LIVE NOW — Ready for 10s Studio Pin:** [${sanitizeMdCell(item.title)}](${item.studioUrl})\n` +
+            `- **LIVE NOW (${item.liveViews.toLocaleString('en-GB')} views) — Ready for 10s Studio Pin:** [${sanitizeMdCell(item.title)}](${item.studioUrl})\n` +
             `  - Paste & Pin comment: \`${item.pinnedComment}\`\n` +
             `  - Related Video (when V3.2 built): \`${item.relatedVideo}\``
         )
         .join('\n')
-    : '- **Nothing needed from you today** — your next V4 Shorts are still in the scheduled queue until they flip public.';
+    : '- **Nothing for you to do today** — no live V4 Shorts have crossed 300+ views yet (skipping low-view pins).';
 
   const scheduledRows = scheduledVids.map((v) => {
     const dt = (v.status?.publishAt || '').slice(0, 16).replace('T', ' ') + ' UTC';

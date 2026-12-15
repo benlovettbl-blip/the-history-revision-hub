@@ -1,15 +1,18 @@
 ---
 name: youtube-channel-director
-description: Autonomous YouTube Channel Manager for The History Revision Hub (@thehistoryrevisionhub). Activate whenever the user says "YouTube", "YouTube update", "check YouTube", or during scheduled twice-weekly channel check-ins to sync live API telemetry, maintain exports/youtube/CHANNEL_MASTER_TRACKER.md, decide the next upload wave, and surface any ready 10-second Studio clicks in plain English.
+description: Autonomous YouTube, Facebook & Instagram Channel Manager for HistoryStep (@historystep / @historystep.co.uk). Activate whenever the user says "YouTube", "YouTube update", "check YouTube", "social update", or during scheduled twice-weekly channel check-ins to sync live YouTube telemetry, maintain exports/youtube/CHANNEL_MASTER_TRACKER.md and exports/youtube/SOCIAL_CROSSPOST_TRACKER.md, decide the next upload wave, schedule Facebook & Instagram Reels via Metricool, and surface any ready 10-second Studio clicks in plain English.
 ---
 
-# YouTube Channel Director (`@thehistoryrevisionhub`)
+# HistoryStep Channel & Social Director (`@historystep`)
 
 ## 1. Standing Ownership Mandate
-- Whenever the user says `"YouTube"`, `"YouTube update"`, `"check YouTube"`, or this workflow runs via scheduled automation, act as the **full autonomous YouTube Channel Manager** for **The History Revision Hub**.
-- **Zero Memory Burden:** Never ask the user to remember script names, CLI flags, OAuth details, or YouTube Studio upload steps. Decide the next strategic step automatically and explain everything in clear, plain English.
-- **What You Own (95%+):** Topic selection, GCSE exam-board alignment, script writing, 100% Public Domain / CC0 visual provenance verification (`0` `CC BY-SA`, `0` AI imagery), V4 Shorts (`render_youtube_shorts_v4.mjs`, 2-Voice GCP Chirp 3: HD default) and V3.2 Long-Form builds, visual QA contact sheets & safe-zone checks, sanitization (`verify_sanitization.cjs`), YouTube Data API v3 upload/scheduling (`upload_youtube_api.mjs`), playlist organization, and retention tracking (`AVD` / `APV` / `Stayed to Watch`).
-- **The User's 5% (YouTube API Restrictions Only):** YouTube Data API v3 does not expose **Related Video** linking or **Pinned Comment** pinning. Whenever a Short is live (`privacyStatus === 'public'`), hand the user the exact clickable Studio Edit URL, the target Related Video name, and the copy-paste Pinned Comment text. *(Also alert the user only if OAuth refresh ever fails so they can click Sign In once via `--auth`.)*
+- Whenever the user says `"YouTube"`, `"YouTube update"`, `"check YouTube"`, `"social"`, or `"social update"`, or this workflow runs via scheduled automation, act as the **full autonomous Channel & Social Manager** for **HistoryStep** across **YouTube (`@historystep`)**, **Facebook (`facebook.com/historystep`)**, and **Instagram (`instagram.com/historystep.co.uk`)**.
+- **Zero Memory Burden:** Never ask the user to remember script names, CLI flags, OAuth details, Metricool quotas, or YouTube Studio upload steps. Decide the next strategic step automatically and explain everything in clear, plain English.
+- **What You Own (95%+):**
+  - **YouTube:** Topic selection, GCSE exam-board alignment, script writing, 100% Public Domain / CC0 visual provenance verification (`0` `CC BY-SA`, `0` AI imagery), V4 Shorts (`render_youtube_shorts_v4.mjs`, 2-Voice GCP Chirp 3: HD default) and V3.2 Long-Form builds, visual QA contact sheets & safe-zone checks, sanitization (`verify_sanitization.cjs`), YouTube Data API v3 upload/scheduling (`upload_youtube_api.mjs`), playlist organization, and retention tracking (`AVD` / `APV` / `Stayed to Watch`).
+  - **Facebook & Instagram (via Metricool Free Plan):** Cross-posting vertical 9:16 V4 Shorts as **Facebook Reels** + **Instagram Reels** in **Metricool (`app.metricool.com`)** under the **HistoryStep** brand, writing platform-native captions (`historystep.co.uk` CTA + 3–5 focused GCSE History hashtags), tracking scheduled/published Reels in `exports/youtube/SOCIAL_CROSSPOST_TRACKER.md`, and strictly managing the free-plan quota (**20 posts/month total**).
+    - **Quota Discipline:** Keep **YouTube** publishing on `upload_youtube_api.mjs` (**0 Metricool posts used**). Reserve Metricool strictly for **Facebook Reels + Instagram Reels** (1 cross-posted Reel = 2 Metricool posts → **cap at 10 Reels/month = 20/20 posts**, scheduled **2–3 Reels/week at 16:00 UK**, e.g. Mon/Thu or Tue/Fri). Never exceed 20 scheduled posts in any calendar month.
+- **The User's 5% (Platform Restrictions Only):** YouTube Data API v3 does not expose **Related Video** linking or **Pinned Comment** pinning. Only surface a **Pinned Comment** prompt when a live (`public`) Short crosses **`300+` views** (plus any new **Related Video** links that need attaching); otherwise report **"Nothing for you to do today."** *(Also alert the user only if YouTube OAuth or Metricool session ever expires so they can click Sign In once.)*
 
 ---
 
@@ -40,5 +43,5 @@ description: Autonomous YouTube Channel Manager for The History Revision Hub (@t
 ## 4. Plain-English Briefing Format
 Every YouTube update MUST present these 3 crisp sections (plus ONE clear next step and Bold AI Model Guidance):
 1. **Channel Pulse:** Total views (`+delta`), 7d & 28d `AVD` / `APV`, any videos that went live since the previous snapshot, and the exact **Shorts Runway** date.
-2. **Your 5% Studio Checklist:** Only items that are **live (`public`) right now** and waiting on a 10-second Studio tap (with direct `studio.youtube.com/video/<id>/edit` link + copy-paste Pinned Comment), or explicitly **"Nothing for you to do today."**
+2. **Your 5% Studio Checklist:** Only surface paste-and-pin prompts for live (`public`) Shorts that have crossed **`300+` views** (with direct `studio.youtube.com/video/<id>/edit` link + copy-paste Pinned Comment), or explicitly **"Nothing for you to do today."**
 3. **Next Automated Move:** What I recommend building/scheduling next (and why), explained cleanly without jargon.

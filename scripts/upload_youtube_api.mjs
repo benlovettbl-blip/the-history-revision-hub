@@ -739,6 +739,7 @@ const V4_UNIT_PLAYLISTS = {
   weimar_nazi_germany: 'GCSE History (Edexcel & AQA): Weimar & Nazi Germany',
   crime_punishment: 'GCSE History (Edexcel 1HI0): Crime & Punishment in Britain c1000–Present',
   aqa_america_opportunity: 'AQA GCSE History (8145): America 1920–1973 Opportunity & Inequality',
+  medieval_world_connected: 'The Gallery: Two-Voice Masterpiece Stories | GCSE & KS3 History',
 };
 
 async function handleUploadV4Shorts(flags) {

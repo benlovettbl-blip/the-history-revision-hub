@@ -28,8 +28,9 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { WEIMAR_KT1_LESSONS } from './youtube_v3_weimar_kt1_lessons.mjs';
 import { WAVE1_ANCHOR_LESSONS } from './youtube_v3_wave1_anchors.mjs';
+import { WAVE2_ANCHOR_LESSONS } from './youtube_v3_wave2_anchors.mjs';
 
-const ALL_LESSONS = { ...WEIMAR_KT1_LESSONS, ...WAVE1_ANCHOR_LESSONS };
+const ALL_LESSONS = { ...WEIMAR_KT1_LESSONS, ...WAVE1_ANCHOR_LESSONS, ...WAVE2_ANCHOR_LESSONS };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -50,6 +51,7 @@ function parseLessonIds(argv) {
     }
   }
   if (raw === 'wave1') return Object.keys(WAVE1_ANCHOR_LESSONS);
+  if (raw === 'wave2') return Object.keys(WAVE2_ANCHOR_LESSONS);
   if (raw === 'kt1') return Object.keys(WEIMAR_KT1_LESSONS);
   if (raw === 'all') return Object.keys(ALL_LESSONS);
   const ids = raw.split(',').map((s) => s.trim()).filter(Boolean);
