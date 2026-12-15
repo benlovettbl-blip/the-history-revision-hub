@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **2 / 30 done** (`weimar_nazi_germany`, `gcse_cold_war`, 28 lessons) | **1 queued (Parked Chat Ready)** (`eee`) | **27 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **2 / 30 done** (`weimar_nazi_germany`, `gcse_cold_war`, 28 lessons) | **3 queued (Parked Chats Ready)** (`eee`, `american_west`, `anglo_saxon_norman`) | **25 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -26,8 +26,8 @@
 - [x] `weimar_nazi_germany` — Weimar and Nazi Germany, 1918–39 (16 lessons) — **✅ v3 PILOT DONE** (Spoken-Clarity `13.3w/s` + Rotating Cast A/B + Playlist Host Audio + Exam Transfer Card, 2026-12-15)
 - [ ] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://d6b2ce1d-1371-4a91-9863-996cde6e9d17)
 - [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ v3 DONE** (Spoken-Clarity `12.8w/s` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://4f24deea-c167-494a-85ba-39c0053d3a25)
-- [ ] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **⬜ PENDING v3**
-- [ ] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`) — **⬜ PENDING v3**
+- [ ] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://af3d9ca6-ab27-4622-8704-dc899d30a579)
+- [ ] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://a75f61ff-b659-4b8d-b45d-a226fafe4cbc)
 - [ ] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **⬜ PENDING v3**
 - [ ] `richard_and_john` — King Richard I and King John, 1189–1216 (12 lessons) — **⬜ PENDING v3**
 - [ ] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons) — **⬜ PENDING v3**
