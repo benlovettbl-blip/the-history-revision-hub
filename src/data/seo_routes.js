@@ -9,11 +9,11 @@ export const SITE_ORIGIN = 'https://historystep.co.uk';
 export const SCHOOLS_SEO_PAGE = {
   slug: 'schools',
   aliases: ['for-schools', 'departments', 'for-departments'],
-  heading: 'For UK Schools, Heads of Department & MAT Curriculum Leads',
+  heading: 'For UK Primary (KS2), KS3 & GCSE History Teachers',
   seoTitle:
-    'For UK Schools & History Departments | 58 KS2, KS3 & GCSE Courses | HistoryStep',
+    'For UK Primary, KS3 & GCSE History Teachers | 58 Courses | HistoryStep',
   metaDescription:
-    'Curriculum and pedagogy showcase for UK History Heads of Department and MAT leads across 58 courses (KS2, KS3, Edexcel 1HI0, AQA 8145 & OCR J198): Core KS3 Edition v2, 2,866 Studio-voiced blocks, 1,770 Guided Source Tours, Pure Narrative Textbooks, Pupil Workbooks, and Retrieval Companions with zero student logins.',
+    'Built by a practising UK History teacher across 58 courses (604 lessons) for Key Stage 2, Key Stage 3, and GCSE (Edexcel 1HI0, AQA 8145 & OCR J198): studio audio, illustrated KS2 textbooks, photocopy-ready workbooks, and zero student logins.',
   priority: '0.9',
 };
 

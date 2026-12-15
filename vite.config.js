@@ -788,14 +788,14 @@ function seoCoursePagesPlugin() {
           <article class="seo-schools-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
             <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
             <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
-            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">Zero Student Accounts &bull; Zero Classroom PII &bull; Reprographic Precision</h2>
+            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">No Student Logins &bull; Print-Ready Booklets &bull; Studio Audio</h2>
             <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
-              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${gcseRoutesCount} GCSE (9–1) units (${edexcelCount} Pearson Edexcel 1HI0, ${aqaCount} AQA 8145, and ${ocrCount} OCR Ancient History J198), ${ks3RoutesCount} Key Stage 3 National Curriculum units, and ${ks2RoutesCount} Key Stage 2 Primary units.</li>
-              <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Literary Companions:</strong> British studio narration, Guided Source Audio Tours, Quick Story clips, coloured reading overlays, and Easy Read typography.</li>
-              <li><strong>Core KS3 Edition v2, GCSE Word-Lock &amp; KS2 Safeguarding:</strong> Generative open causal webs and pure #000000 monochrome photocopying at KS3, verbatim Key-Topic specification word-lock at GCSE, and age-calibrated KS2 reading safeguards.</li>
-              <li><strong>Four Non-Overlapping Whole-Unit Publications:</strong> Master Textbooks, Pupil Workbooks, Retrieval Companions (with Web Answer Keys &amp; separate printable Answer Key PDFs), and Mock Exam Papers with Mark Schemes.</li>
+              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, and ${gcseRoutesCount} GCSE (9–1) units (${edexcelCount} Pearson Edexcel 1HI0, ${aqaCount} AQA 8145, and ${ocrCount} OCR Ancient History J198).</li>
+              <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Read-Aloud Literary Companions:</strong> British studio narration with sentence highlighting, Guided Source Audio Tours, coloured reading overlays, and Easy Read typography.</li>
+              <li><strong>KS2 Primary Safeguarding, Core KS3 Edition v2 &amp; GCSE Word-Lock:</strong> 16-page illustrated KS2 textbooks, photocopy-ready monochrome KS3/GCSE workbooks with 8.5mm handwriting lines, and exact GCSE specification alignment.</li>
+              <li><strong>Four Separate Print Booklets Per Course:</strong> Classroom Textbooks, Pupil Workbooks with Teacher Copies, Retrieval Packs (with Web Answer Keys &amp; printable Answer PDFs), and Timed GCSE Mock Papers with Mark Schemes.</li>
             </ul>
-            <p style="margin-bottom: 20px;">Department &amp; MAT curriculum enquiries: <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a></p>
+            <p style="margin-bottom: 20px;">Questions, feedback, or curriculum mapping: <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a></p>
             <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
