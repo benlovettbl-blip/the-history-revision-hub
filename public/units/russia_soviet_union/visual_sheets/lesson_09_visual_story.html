@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -278,13 +301,76 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +511,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -457,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -490,7 +584,7 @@
 
       <div class="detective-hook">
         <strong>Enquiry Hook:</strong> Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?<br/>
-        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to explore five chronological stages of The Struggle for Power &amp; Stalin’s Rise (1924 – 1929).</span>
+        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">See how Stalin used Lenin’s hidden Testament, party posts, and rival splits to take sole power by 1929.</span>
       </div>
 
       <div class="cover-actions">
@@ -517,11 +611,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 9 of 16</span>
         <span class="tb-title">The Struggle for Power &amp; Stalin’s Rise (1924 – 1929)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 0. Establishing the Frame</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=russia_soviet_union" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -546,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: Explain why Stalin emerged as leader of the USSR by 1929.">
+                <span class="efs-badge">🎯 EXAM QUESTION • 12 MARKS</span>
+                <div class="efs-stem">Explain why Stalin emerged as leader of the USSR by 1929.</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 12m Exam Q →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -556,46 +658,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 10</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=russia_soviet_union" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:54</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 9</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 10)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 12m Exam Q</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Russia and the Soviet Union, 1917–41 • Key Topic 3.1 • Stalin’s Dictatorship (1924 – 1929)</div>
-          <h2>The Struggle for Power &amp; Stalin’s Rise</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 9 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="27" y="2" width="1" height="1"/><rect x="29" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="21" y="3" width="1" height="1"/><rect x="23" y="3" width="1" height="1"/><rect x="28" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="19" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="21" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="25" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="21" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="29" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="14" y="7" width="1" height="1"/><rect x="15" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="17" y="7" width="1" height="1"/><rect x="19" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="21" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="27" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="21" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="25" y="9" width="1" height="1"/><rect x="26" y="9" width="1" height="1"/><rect x="28" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="30" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="15" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="18" y="10" width="1" height="1"/><rect x="19" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="23" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="28" y="10" width="1" height="1"/><rect x="29" y="10" width="1" height="1"/><rect x="31" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="38" y="10" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="15" y="11" width="1" height="1"/><rect x="23" y="11" width="1" height="1"/><rect x="24" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="26" y="11" width="1" height="1"/><rect x="27" y="11" width="1" height="1"/><rect x="29" y="11" width="1" height="1"/><rect x="30" y="11" width="1" height="1"/><rect x="33" y="11" width="1" height="1"/><rect x="34" y="11" width="1" height="1"/><rect x="35" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="25" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="31" y="12" width="1" height="1"/><rect x="32" y="12" width="1" height="1"/><rect x="34" y="12" width="1" height="1"/><rect x="35" y="12" width="1" height="1"/><rect x="36" y="12" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="26" y="13" width="1" height="1"/><rect x="31" y="13" width="1" height="1"/><rect x="33" y="13" width="1" height="1"/><rect x="34" y="13" width="1" height="1"/><rect x="36" y="13" width="1" height="1"/><rect x="37" y="13" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="23" y="14" width="1" height="1"/><rect x="25" y="14" width="1" height="1"/><rect x="29" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="33" y="14" width="1" height="1"/><rect x="35" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="27" y="15" width="1" height="1"/><rect x="28" y="15" width="1" height="1"/><rect x="29" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="34" y="15" width="1" height="1"/><rect x="35" y="15" width="1" height="1"/><rect x="37" y="15" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="19" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="25" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="30" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="36" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="7" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="15" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="26" y="17" width="1" height="1"/><rect x="30" y="17" width="1" height="1"/><rect x="31" y="17" width="1" height="1"/><rect x="32" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="36" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="7" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="11" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="26" y="18" width="1" height="1"/><rect x="28" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="33" y="18" width="1" height="1"/><rect x="35" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="37" y="18" width="1" height="1"/><rect x="38" y="18" width="1" height="1"/><rect x="2" y="19" width="1" height="1"/><rect x="3" y="19" width="1" height="1"/><rect x="4" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="23" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="27" y="19" width="1" height="1"/><rect x="29" y="19" width="1" height="1"/><rect x="30" y="19" width="1" height="1"/><rect x="34" y="19" width="1" height="1"/><rect x="35" y="19" width="1" height="1"/><rect x="36" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="16" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="25" y="20" width="1" height="1"/><rect x="26" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="31" y="20" width="1" height="1"/><rect x="32" y="20" width="1" height="1"/><rect x="33" y="20" width="1" height="1"/><rect x="34" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="4" y="21" width="1" height="1"/><rect x="6" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="16" y="21" width="1" height="1"/><rect x="19" y="21" width="1" height="1"/><rect x="20" y="21" width="1" height="1"/><rect x="21" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="30" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="34" y="21" width="1" height="1"/><rect x="36" y="21" width="1" height="1"/><rect x="37" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="3" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="9" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="13" y="22" width="1" height="1"/><rect x="14" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="23" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="33" y="22" width="1" height="1"/><rect x="35" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="10" y="23" width="1" height="1"/><rect x="11" y="23" width="1" height="1"/><rect x="12" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="16" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="19" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="22" y="23" width="1" height="1"/><rect x="23" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="29" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="33" y="23" width="1" height="1"/><rect x="34" y="23" width="1" height="1"/><rect x="3" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="20" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="24" y="24" width="1" height="1"/><rect x="25" y="24" width="1" height="1"/><rect x="26" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="36" y="24" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="12" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="14" y="25" width="1" height="1"/><rect x="16" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="26" y="25" width="1" height="1"/><rect x="28" y="25" width="1" height="1"/><rect x="31" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="36" y="25" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="18" y="26" width="1" height="1"/><rect x="21" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="26" y="26" width="1" height="1"/><rect x="28" y="26" width="1" height="1"/><rect x="29" y="26" width="1" height="1"/><rect x="30" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="33" y="26" width="1" height="1"/><rect x="35" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="3" y="27" width="1" height="1"/><rect x="5" y="27" width="1" height="1"/><rect x="6" y="27" width="1" height="1"/><rect x="9" y="27" width="1" height="1"/><rect x="10" y="27" width="1" height="1"/><rect x="13" y="27" width="1" height="1"/><rect x="14" y="27" width="1" height="1"/><rect x="19" y="27" width="1" height="1"/><rect x="20" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="27" y="27" width="1" height="1"/><rect x="28" y="27" width="1" height="1"/><rect x="29" y="27" width="1" height="1"/><rect x="30" y="27" width="1" height="1"/><rect x="34" y="27" width="1" height="1"/><rect x="35" y="27" width="1" height="1"/><rect x="5" y="28" width="1" height="1"/><rect x="6" y="28" width="1" height="1"/><rect x="7" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="12" y="28" width="1" height="1"/><rect x="14" y="28" width="1" height="1"/><rect x="15" y="28" width="1" height="1"/><rect x="16" y="28" width="1" height="1"/><rect x="17" y="28" width="1" height="1"/><rect x="19" y="28" width="1" height="1"/><rect x="22" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="25" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="31" y="28" width="1" height="1"/><rect x="33" y="28" width="1" height="1"/><rect x="36" y="28" width="1" height="1"/><rect x="5" y="29" width="1" height="1"/><rect x="7" y="29" width="1" height="1"/><rect x="9" y="29" width="1" height="1"/><rect x="13" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="15" y="29" width="1" height="1"/><rect x="17" y="29" width="1" height="1"/><rect x="18" y="29" width="1" height="1"/><rect x="19" y="29" width="1" height="1"/><rect x="20" y="29" width="1" height="1"/><rect x="21" y="29" width="1" height="1"/><rect x="22" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="25" y="29" width="1" height="1"/><rect x="30" y="29" width="1" height="1"/><rect x="32" y="29" width="1" height="1"/><rect x="34" y="29" width="1" height="1"/><rect x="36" y="29" width="1" height="1"/><rect x="37" y="29" width="1" height="1"/><rect x="38" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="3" y="30" width="1" height="1"/><rect x="4" y="30" width="1" height="1"/><rect x="6" y="30" width="1" height="1"/><rect x="7" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="9" y="30" width="1" height="1"/><rect x="12" y="30" width="1" height="1"/><rect x="13" y="30" width="1" height="1"/><rect x="16" y="30" width="1" height="1"/><rect x="18" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="23" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="28" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="37" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="11" y="31" width="1" height="1"/><rect x="12" y="31" width="1" height="1"/><rect x="13" y="31" width="1" height="1"/><rect x="14" y="31" width="1" height="1"/><rect x="15" y="31" width="1" height="1"/><rect x="17" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="20" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="27" y="31" width="1" height="1"/><rect x="28" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="10" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="14" y="32" width="1" height="1"/><rect x="15" y="32" width="1" height="1"/><rect x="16" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="19" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="24" y="32" width="1" height="1"/><rect x="25" y="32" width="1" height="1"/><rect x="26" y="32" width="1" height="1"/><rect x="27" y="32" width="1" height="1"/><rect x="28" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="13" y="33" width="1" height="1"/><rect x="14" y="33" width="1" height="1"/><rect x="16" y="33" width="1" height="1"/><rect x="19" y="33" width="1" height="1"/><rect x="20" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="36" y="33" width="1" height="1"/><rect x="37" y="33" width="1" height="1"/><rect x="38" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="17" y="34" width="1" height="1"/><rect x="20" y="34" width="1" height="1"/><rect x="23" y="34" width="1" height="1"/><rect x="24" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="35" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="37" y="34" width="1" height="1"/><rect x="38" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="11" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="18" y="35" width="1" height="1"/><rect x="21" y="35" width="1" height="1"/><rect x="23" y="35" width="1" height="1"/><rect x="25" y="35" width="1" height="1"/><rect x="28" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="33" y="35" width="1" height="1"/><rect x="35" y="35" width="1" height="1"/><rect x="36" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="11" y="36" width="1" height="1"/><rect x="12" y="36" width="1" height="1"/><rect x="13" y="36" width="1" height="1"/><rect x="14" y="36" width="1" height="1"/><rect x="15" y="36" width="1" height="1"/><rect x="18" y="36" width="1" height="1"/><rect x="19" y="36" width="1" height="1"/><rect x="22" y="36" width="1" height="1"/><rect x="25" y="36" width="1" height="1"/><rect x="26" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="30" y="36" width="1" height="1"/><rect x="32" y="36" width="1" height="1"/><rect x="35" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="11" y="37" width="1" height="1"/><rect x="19" y="37" width="1" height="1"/><rect x="20" y="37" width="1" height="1"/><rect x="21" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="24" y="37" width="1" height="1"/><rect x="26" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="36" y="37" width="1" height="1"/><rect x="37" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="11" y="38" width="1" height="1"/><rect x="12" y="38" width="1" height="1"/><rect x="16" y="38" width="1" height="1"/><rect x="17" y="38" width="1" height="1"/><rect x="18" y="38" width="1" height="1"/><rect x="22" y="38" width="1" height="1"/><rect x="23" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="25" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="29" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="32" y="38" width="1" height="1"/><rect x="33" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 9 of 16 • Russia and the Soviet Union, 1917–41 • Key Topic 3.1 • Stalin’s Dictatorship</div>
+            <h2>The Struggle for Power &amp; Stalin’s Rise</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 9</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: Explain why Stalin emerged as leader of the USSR by 1929. [12 marks]</strong>
         Compare the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev and Bukharin, and explain how Stalin outmanoeuvred every rival to emerge as sole leader by 1929.
       </div>
     </div>
@@ -620,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"clash","badge":"KT 3.1 • Evidence","date":"1924 – 1929","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <div class=\"big-num\" style=\"color:#7dd3fc;\">1924 – 1929<\/div>\n          \n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">CORE ENQUIRY<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <div class=\"sg-title\" style=\"color:#fbbf24;\">The Struggle for Power &amp; Stalin’s Rise<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Why did Joseph Stalin outmanoeuvre all his…<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Stage 1 • 1922 – 1924","date":"1922 – 1924","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">21 January 1924: Lenin Die<\/div>\n        <div class=\"sg-title\">Lenin’s Death &amp; His Suppressed Testament<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Why did Lenin’s death in 1924 create…<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Lenin left no official successor;…<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Stage 1 examines Lenin’s Testament and…<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 2 • 1924","date":"1924","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">500,000+ Recruited in Leni<\/div>\n        <div class=\"sg-title\">Stalin vs His Rivals: Strengths &amp; Weaknesses<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">What strengths and weaknesses divided Stalin and…<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Politburo rivals underestimated General Secretary…<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Stage 2 compares Stalin’s quiet organisational…<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 3 • 1924 – 1925","date":"1924 – 1925","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">Jan 1925: Trotsky Forced O<\/div>\n        <div class=\"sg-title\">Isolating Trotsky: Permanent Revolution vs O<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">How did Stalin’s “Socialism in One Country”…<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Teaming up with Kamenev and…<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Stage 3 tracks how Stalin allied…<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 4 • 1925 – 1927","date":"1925 – 1927","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">Nov 1927: United Oppositio<\/div>\n        <div class=\"sg-title\">Crushing the United Opposition<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Why did Kamenev and Zinoviev fail when…<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">When Zinoviev and Kamenev alarmedly…<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Stage 4 reveals Stalin’s tactical swing…<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 5 • 1928 – 1929","date":"1928 – 1929","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">Dec 1929: Stalin Sole Lead<\/div>\n        <div class=\"sg-title\">Defeating Bukharin &amp; Stalin’s Emergence as L<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">How did the 1928 grain crisis complete…<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">In 1928, a peasant grain…<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Stage 5 explains how turning on…<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"KT 3.1 Synthesis","date":"1924 – 1929","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1922 – 1924<\/div>\n              <div class=\"sg-strip-title\">Lenin’s Death &amp; His Suppressed Testame<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Lenin left no official successor; his…<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1924 – 1925<\/div>\n              <div class=\"sg-strip-title\">Isolating Trotsky: Permanent Revolutio<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Teaming up with Kamenev and Zinoviev,…<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1928 – 1929<\/div>\n              <div class=\"sg-strip-title\">Defeating Bukharin &amp; Stalin’s Emergenc<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">In 1928, a peasant grain procurement…<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Historical Verdict","date":"1924 – 1929","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">KEY CAUSE<\/div>\n                <div class=\"sg-tri-title\">Lenin’s Death &amp; His Suppressed Testa<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Lenin left no official successor; his private Testament…<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1922 – 1924<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DECISIVE SHIFT<\/div>\n                <div class=\"sg-tri-title\">Isolating Trotsky: Permanent Revolut<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Teaming up with Kamenev and Zinoviev, Stalin painted…<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1924 – 1925<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">VERDICT<\/div>\n                <div class=\"sg-tri-title\">Defeating Bukharin &amp; Stalin’s Emerge<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">In 1928, a peasant grain procurement crisis over…<\/div>\n                <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>The struggle for power following the death of Lenin, including…<\/span><\/li><\/ul>\n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1928 – 1929<\/span>\n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"clash","badge":"KT 3.1 • Evidence","date":"1924 – 1929","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <div class=\"big-num clash-num\" style=\"color:#7dd3fc;\">1924 – 1929<\/div>\n          \n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">CORE ENQUIRY<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Struggle for Power &amp; Stalin’s Rise<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Why did Stalin outmanoeuvre all his rivals by 1929?<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Stage 1 • 1922 – 1924","date":"1922 – 1924","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">21 Jan 1924: Lenin Dies<\/div>\n        <div class=\"sg-title\">Suppressed Political Testament<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Warned Stalin held too much power and was rude<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">May 1924 Cover-Up<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Kamenev &amp; Zinoviev hid it out of fear of Trotsky<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 2 • 1924","date":"1924","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">500,000+ Lenin Enrolment<\/div>\n        <div class=\"sg-title\">Stalin vs Politburo Rivals<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Trotsky arrogant; rivals mocked “Card-Index”<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">General Secretary Patronage<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Packed Congresses with half a million loyal recruits<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 3 • 1924 – 1925","date":"1924 – 1925","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">Jan 1925: Trotsky Loses Army<\/div>\n        <div class=\"sg-title\">Socialism in One Country<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Triumvirate defeated Permanent Revolution<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Patriotic Appeal Won<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Tired members rejected endless foreign revolutions<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 4 • 1925 – 1927","date":"1925 – 1927","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">Nov 1927: Rivals Expelled<\/div>\n        <div class=\"sg-title\">Crushing United Opposition<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Stalin backed Bukharin against Trotsky-Kamenev-Zinoviev<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Used 1921 Ban on Factions<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Trotsky exiled; Zinoviev &amp; Kamenev begged forgiveness<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Stage 5 • 1928 – 1929","date":"1928 – 1929","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">Dec 1929: Stalin Sole Leader<\/div>\n        <div class=\"sg-title\">Defeating Bukharin &amp; Rightists<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">1928 grain crisis let Stalin drop the NEP<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CAUSAL LINK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Rightists Expelled in 1929<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Fiftieth birthday hailed Stalin as Lenin’s true heir<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"KT 3.1 Synthesis","date":"1924 – 1929","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1922–1924<\/div>\n              <div class=\"sg-strip-title\">Suppressed Testament &amp; Enrolment<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Rivals hid Lenin’s warning while Stalin enrolled 500,000<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1924–1925<\/div>\n              <div class=\"sg-strip-title\">Socialism in One Country<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Triumvirate forced Trotsky out of War Commissariat<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1926–1929<\/div>\n              <div class=\"sg-strip-title\">United Opposition &amp; Bukharin Crushed<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Used Ban on Factions then 1928 grain crisis to rule alone<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Historical Verdict","date":"1924 – 1929","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">KEY CAUSE<\/div>\n                <div class=\"sg-tri-title\">1928 Grain Crisis &amp; Rightists<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Abandoning the NEP let Stalin steal Trotsky’s industry drive and expel Bukharin by 1929.<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1928–1929<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DECISIVE SHIFT<\/div>\n                <div class=\"sg-tri-title\">Secretariat &amp; Lenin Enrolment<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Over 500,000 loyal appointees plus Lenin’s hidden Testament gave Stalin Congress control.<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1924<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">VERDICT<\/div>\n                <div class=\"sg-tri-title\">Tactical Alliances Won<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Socialism in One Country and shifting alliances beat Trotsky first, then Kamenev, Zinoviev, and Bukharin.<\/div>\n                <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Organisation + ideology + rival errors made Stalin sole leader<\/span><\/li><\/ul>\n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1924–1929<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1922 – 1924","num":"Lenin’s Death & His Suppressed","lbl":"21 January 1924: Lenin Dies Aged 53","img":"/images/russia_soviet_union/ki_lenin.jpg","html":"<p>Lenin’s death began a <strong>struggle for power<\/strong>; Kamenev and Zinoviev kept his warning Testament secret, handing <strong>Stalin<\/strong> a decisive early lifeline.<\/p>"},{"beatIdx":3,"date":"1924","num":"Stalin vs His Rivals: Strengths","lbl":"500,000+ Recruited in Lenin Enrolment","img":"/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg","html":"<p>Comparing <strong>Trotsky<\/strong>, <strong>Kamenev<\/strong>, <strong>Zinoviev<\/strong>, <strong>Bukharin<\/strong> and <strong>Stalin<\/strong>: rivals underestimated Stalin’s quiet patronage as General Secretary.<\/p>"},{"beatIdx":4,"date":"1924 – 1925","num":"Isolating Trotsky: Permanent","lbl":"Jan 1925: Trotsky Forced Out as War Chief","img":"/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg","html":"<p>Stalin’s <strong>Socialism in One Country<\/strong> beat Trotsky’s Permanent Revolution inside packed Party Congresses, costing Trotsky the War Ministry in 1925.<\/p>"},{"beatIdx":5,"date":"1925 – 1927","num":"Crushing the United Opposition","lbl":"Nov 1927: United Opposition Expelled","img":"/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg","html":"<p>Allying with <strong>Bukharin<\/strong>, Stalin accused Trotsky, <strong>Kamenev<\/strong> and <strong>Zinoviev<\/strong> of banned factionalism and expelled the United Opposition in 1927.<\/p>"},{"beatIdx":6,"date":"1928 – 1929","num":"Defeating Bukharin & Stalin’s","lbl":"Dec 1929: Stalin Sole Leader of USSR","img":"/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg","html":"<p>Turning left during the 1928 grain crisis let <strong>Stalin<\/strong> oust moderate <strong>Bukharin<\/strong> and seal his <strong>emergence as leader of the USSR<\/strong> by 1929.<\/p>"},{"beatIdx":7,"date":"1924 – 1929","num":"Enquiry Verdict & Turning Point","lbl":"KT 3.1","img":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","html":"In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader."}];
-    const TOUR_DATA = {"unitId":"russia_soviet_union","lessonId":"lesson_3_1","coverImage":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/russia_soviet_union/l09_cinema.mp3?v=3dce47d6","durationSec":216.5,"beats":[{"id":"b0","label":"0. Establishing the Frame","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924","sourceTag":"KT 3.1 • 1924 – 1929","sourceMeta":"The Struggle for Power & Stalin’s Rise","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.44,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step into The Struggle for Power & Stalin’s Rise (1924 – 1929). Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?"},{"id":"b1","label":"1. Close Eye Detail","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"Close visual detail: Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924","sourceTag":"Archival Evidence","sourceMeta":"1924 – 1929","graphicIdx":0,"graphicPart":null,"startSec":15.44,"durSec":22.05,"isPullBack":false,"scale":1.65,"driftScale":null,"originX":38,"originY":42,"subtitle":"Move closer into this frame. Notice how every detail captures the human tension inside our enquiry: Compare the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev and Bukharin, and explain how Stalin outmanoeuvred every rival to emerge as sole leader by 1929."},{"id":"b2","label":"2. Lenin’s Death & His Suppressed T","speaker":"Historian","voiceKey":"male_historian","image":"/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg","caption":"Trotsky (right) with Soviet President Mikhail Kalinin: by 1925, Stalin’s Triumvirate stripped Trotsky of command over the Red Army he had forged","sourceTag":"Stage 1 • 1922 – 1924","sourceMeta":"Lenin’s Death & His Suppressed Testame","graphicIdx":1,"graphicPart":null,"startSec":37.49,"durSec":19.18,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"1922 – 1924: Lenin’s Death & His Suppressed Testament. After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power ."},{"id":"b3","label":"3. Stalin vs His Rivals: Strengths ","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg","caption":"A stark archival photo of Stalin with colleagues whose faces were later crossed out after expulsion and purges—showing how rivals were erased one by one","sourceTag":"Stage 2 • 1924","sourceMeta":"Stalin vs His Rivals: Strengths & Weak","graphicIdx":2,"graphicPart":null,"startSec":56.67,"durSec":20.9,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"1924: Stalin vs His Rivals: Strengths & Weaknesses. Each Politburo rival brought sharp contrasts. Leon Trotsky was Russia’s finest speaker and Red Army hero, yet looked arrogant and joined the Bolsheviks only in 1917."},{"id":"b4","label":"4. Isolating Trotsky: Permanent Rev","speaker":"Historian","voiceKey":"male_historian","image":"/images/russia_soviet_union/ki_bukharin.jpg","caption":"Nikolai Bukharin (1888–1938), NEP defender outmanoeuvred by Stalin in 1928–29 and executed in 1938","sourceTag":"Stage 3 • 1924 – 1925","sourceMeta":"Isolating Trotsky: Permanent Revolutio","graphicIdx":3,"graphicPart":null,"startSec":77.57,"durSec":15.84,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"1924 – 1925: Isolating Trotsky: Permanent Revolution vs One Country. To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev ."},{"id":"b5","label":"5. Crushing the United Opposition","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg","caption":"Vladimir Lenin and Joseph Stalin at Gorki","sourceTag":"Stage 4 • 1925 – 1927","sourceMeta":"Crushing the United Opposition","graphicIdx":4,"graphicPart":null,"startSec":93.41,"durSec":22.82,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"1925 – 1927: Crushing the United Opposition. With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates. Joining their bitter enemy Trotsky in 1926, they formed the \"United Opposition\" demanding faster industry."},{"id":"b6","label":"6. Defeating Bukharin & Stalin’s Em","speaker":"Historian","voiceKey":"male_historian","image":"/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg","caption":"Leon Trotsky Working at His Desk in Exile","sourceTag":"Stage 5 • 1928 – 1929","sourceMeta":"Defeating Bukharin & Stalin’s Emergenc · CC BY-SA 3.0","graphicIdx":5,"graphicPart":null,"startSec":116.23,"durSec":24.27,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"1928 – 1929: Defeating Bukharin & Stalin’s Emergence as Leader. In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies."},{"id":"b7","label":"7. Putting the Pieces Together","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg","caption":"Connecting Lenin’s Death & His Suppressed Testament, Isolating Trotsky: Permanent Revolution vs One Country, and Defeating Bukharin & Stalin’s Emergence as Leader.","sourceTag":"Triad • Causal Chain","sourceMeta":"1924 – 1929 · CC BY-SA 3.0","graphicIdx":6,"graphicPart":null,"startSec":140.5,"durSec":20.5,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":50,"subtitle":"Place all three turning points side by side. From lenin’s death & his suppressed testament through isolating trotsky: permanent revolution vs one country, escalating pressure drove events directly toward defeating bukharin & stalin’s emergence as leader.","compareImages":[{"src":"/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg","label":"Lenin’s Death & His Su","sub":"1922 – 1924","tone":"red"},{"src":"/images/russia_soviet_union/ki_bukharin.jpg","label":"Isolating Trotsky: Per","sub":"1924 – 1925","tone":"blue"},{"src":"/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg","label":"Defeating Bukharin & S","sub":"1928 – 1929","tone":"gold"}]},{"id":"b8","label":"8. Weighing Change & Consequence","speaker":"Historian","voiceKey":"male_historian","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924","sourceTag":"Verdict • Historical Change","sourceMeta":"1924 – 1929","graphicIdx":7,"graphicPart":null,"startSec":161,"durSec":23.09,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back to the opening scene. In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader."},{"id":"b9","label":"9. Final Historical Synthesis","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"The struggle for power following the death of Lenin, including the strengths and weaknesses of Stalin and his rivals (Trotsky, Kamenev, Zinoviev, Bukharin). The emergence of Stalin as leader of the USSR.","sourceTag":"Final Synthesis • KT 3.1","sourceMeta":"1924 – 1929","graphicIdx":7,"graphicPart":null,"startSec":184.09,"durSec":32.44,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Looking across 1924 – 1929, Lenin left no official successor; his private Testament criticised both Trotsky’s arrogance and Stalin’s rudeness, yet Kamenev and Zinoviev persuaded the Central Committee to suppress it out of fear of Trotsky. Together with isolating trotsky: permanent revolution vs one country, that explains why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929."}]};
+    const TOUR_DATA = {"unitId":"russia_soviet_union","lessonId":"lesson_3_1","stepNum":9,"stepTotal":16,"lessonIndex":8,"examQuestionId":null,"examMarks":12,"examStem":"Explain why Stalin emerged as leader of the USSR by 1929. [12 marks]","coverImage":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/russia_soviet_union/l09_cinema.mp3?v=5984aabd","durationSec":173.6,"beats":[{"id":"b0","label":"0. Establishing the Frame","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924","sourceTag":"KT 3.1 • 1924 – 1929","sourceMeta":"The Struggle for Power & Stalin’s Rise","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":10.79,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Through bitter Moscow cold in January 1924, Joseph Stalin and Lev Kamenev carried Lenin’s coffin. How did Stalin defeat every rival by 1929?"},{"id":"b1","label":"1. Close Eye Detail","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"Close detail: Joseph Stalin and Lev Kamenev carrying Lenin’s coffin through Moscow, January 1924.","sourceTag":"Archival Evidence","sourceMeta":"1924 – 1929","graphicIdx":0,"graphicPart":null,"startSec":10.79,"durSec":17.04,"isPullBack":false,"scale":1.62,"driftScale":null,"originX":38,"originY":48,"subtitle":"Mourners wept as top Bolsheviks walked shoulder to shoulder in public. In secret, however, Lenin’s final Testament had warned comrades to remove Stalin. Within five short years, quiet party organiser Stalin outmanoeuvred every famous speaker to rule alone."},{"id":"b2","label":"2. Lenin’s Death & His Suppressed T","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg","caption":"Vladimir Lenin seated beside Joseph Stalin at Gorki in September 1922 before writing his secret Testament.","sourceTag":"Stage 1 • 1922 – 1924","sourceMeta":"Maria Ulyanova / Gorki Archive • 1922","graphicIdx":1,"graphicPart":null,"startSec":27.83,"durSec":21.99,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":48,"originY":44,"subtitle":"Lenin died on 21 January 1924 after two years of strokes. His secret Testament blasted Stalin’s rudeness and unlimited power as General Secretary. Yet it also criticised Trotsky, Kamenev, and Zinoviev. Embarrassed rivals voted in May 1924 to hide it, saving Stalin’s career."},{"id":"b3","label":"3. Stalin vs His Rivals: Strengths ","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg","caption":"Stalin with regional Party chiefs Sergei Kirov and Nikolai Shvernik in 1926—regional patronage won Party votes.","sourceTag":"Stage 2 • 1924","sourceMeta":"Soviet Party Archive • 1926","graphicIdx":2,"graphicPart":null,"startSec":49.82,"durSec":19.12,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":44,"subtitle":"Politburo rivals underestimated Stalin. Brilliant speaker Leon Trotsky led the Red Army, yet seemed arrogant and joined late in 1917. Stalin even tricked him over Lenin’s funeral date. Meanwhile, Stalin’s 1924 Lenin Enrolment signed up 500,000 loyal new worker members."},{"id":"b4","label":"4. Isolating Trotsky: Permanent Rev","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg","caption":"Leon Trotsky saluting Red Army troops—Stalin’s Triumvirate stripped him of War Commissar power by 1925.","sourceTag":"Stage 3 • 1924 – 1925","sourceMeta":"Soviet Military Archive • 1920s","graphicIdx":3,"graphicPart":null,"startSec":68.94,"durSec":20.23,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":40,"originY":44,"subtitle":"Stalin teamed up with Kamenev and Zinoviev in a Triumvirate against Trotsky. Trotsky demanded Permanent Revolution abroad, yet Stalin preached Socialism in One Country. Exhausted members cheered building a strong homeland alone. Outvoted, Trotsky lost his War Commissar post in January 1925."},{"id":"b5","label":"5. Crushing the United Opposition","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg","caption":"Stalin on Lenin’s wooden Mausoleum in 1925 with purged figures later scratched out in black ink.","sourceTag":"Stage 4 • 1925 – 1927","sourceMeta":"Moscow Archival Photograph • Nov 1925","graphicIdx":4,"graphicPart":null,"startSec":89.17,"durSec":19.58,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":52,"originY":62,"subtitle":"Alarmed by Stalin’s power, Kamenev and Zinoviev joined Trotsky in 1926’s United Opposition. Stalin swung right beside moderate Nikolai Bukharin. Using the 1921 Ban on Factions, Stalin had all three expelled in November 1927, eventually deporting Trotsky abroad in 1929."},{"id":"b6","label":"6. Defeating Bukharin & Stalin’s Em","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg","caption":"Leon Trotsky’s preserved study in Mexican exile after Stalin expelled him from the USSR in 1929.","sourceTag":"Stage 5 • 1928 – 1929","sourceMeta":"Leon Trotsky House Museum, Coyoacán · CC BY-SA 3.0","graphicIdx":5,"graphicPart":null,"startSec":108.75,"durSec":18.86,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":54,"subtitle":"When a 1928 grain shortage hit cities, Stalin flipped policy again. Abandoning the NEP, he stole Trotsky’s rapid industry and forced grain collection. Attacking Bukharin as a soft Rightist, Stalin removed him in 1929. December birthday parades hailed Stalin as supreme leader."},{"id":"b7","label":"7. Putting the Pieces Together","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg","caption":"Joseph Stalin flanked by loyalists Vyacheslav Molotov and Kliment Voroshilov after defeating all Politburo rivals.","sourceTag":"Triad • Causal Chain","sourceMeta":"Pravda Press Archive • 1937","graphicIdx":6,"graphicPart":null,"startSec":127.61,"durSec":17.07,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":46,"subtitle":"Set Lenin and Stalin at Gorki beside Trotsky inspecting troops and Trotsky’s Mexican study. Hiding Lenin’s Testament helped Stalin survive, and 500,000 loyal recruits won Congress votes. Ruthless zigzag alliances then knocked out rivals in turn.","compareImages":[{"src":"/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg","label":"Hidden Testament","sub":"1922–1924","tone":"red"},{"src":"/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg","label":"Trotsky Isolated","sub":"1924–1925","tone":"blue"},{"src":"/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg","label":"Bukharin Ousted","sub":"1928–1929","tone":"gold"}]},{"id":"b8","label":"8. Weighing Change & Consequence","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924","sourceTag":"Verdict • Historical Change","sourceMeta":"1924 – 1929","graphicIdx":7,"graphicPart":null,"startSec":144.68,"durSec":16.13,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Look back at those pallbearers carrying Lenin’s coffin. Kamenev, Zinoviev, and Bukharin all helped Stalin crush rivals, never guessing they would fall next. Mocked as Comrade Card-Index, Stalin mastered party appointments while speeches blinded his foes."},{"id":"b9","label":"9. Final Historical Synthesis","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg","caption":"The struggle for power following the death of Lenin, including the strengths and weaknesses of Stalin and his rivals (Trotsky, Kamenev, Zinoviev, Bukharin). The emergence of Stalin as leader of the USSR.","sourceTag":"Final Synthesis • KT 3.1","sourceMeta":"1924 – 1929","graphicIdx":7,"graphicPart":null,"startSec":160.81,"durSec":12.79,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"By December 1929, Stalin stood unchallenged atop the USSR. Soon he turned party discipline into forced collectivisation, Five-Year Plans, and deadly police terror."}]};
     const QC = [{"q":"1. When did Vladimir Lenin die without leaving an agreed legal successor?","opts":["21 January 1924","7 November 1917","3 March 1918"],"ans":0,"fb":"Lenin died on 21 January 1924 after several strokes."},{"q":"2. Why did Stalin’s slogan “Socialism in One Country” prove more popular than Trotsky’s ideas?","opts":["It promised immediate return of Tsar Nicholas II","It offered tired Russians stability and patriotic pride rather than endless foreign wars","It legalised capitalist landlords in Ukraine"],"ans":1,"fb":"Exhausted Communists welcomed the optimistic belief that the USSR could succeed alone."},{"q":"3. Which milestone in December 1929 publicly confirmed Stalin’s emergence as unchallenged leader of the USSR?","opts":["Free multi-party national elections across Moscow","Publishing Lenin’s critical Testament in Pravda","Sumptuous nationwide fiftieth birthday celebrations hailing him as Lenin’s true heir"],"ans":2,"fb":"By December 1929 Stalin stood unopposed atop the Soviet Party and state."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +774,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +787,117 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
       ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,38 +1264,190 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
-        if (isLastBeat) {
-          el.classList.add('is-lit');
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
         }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1086,6 +1456,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1096,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1110,6 +1486,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1511,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1544,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1616,102 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1721,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1758,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1794,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1829,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1839,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>
