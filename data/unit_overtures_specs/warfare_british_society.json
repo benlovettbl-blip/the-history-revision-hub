@@ -7,133 +7,299 @@
   "matchSourceIds": [
     "warfare_british_society_unit_cover"
   ],
-  "title": "Warfare & British Society and London in WWII — The Big Story (c1250–present)",
-  "eyebrow": "UNIT OVERTURE • c1250–PRESENT",
-  "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
-  "credit": "Archival plates: Agincourt Chronicle (BNF, Public Domain), Civil War New Model Troops (CC BY-SA 2.0), Waterloo by Sadler (Public Domain), Fenton’s Van 1855 (LOC), Mark IV Tank 1917 (IWM), London Blitz Damage 1940 (IWM), 2003 London Demonstration (CC BY 2.0) • Public Domain / CC BY 2.0",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "title": "Warfare and British Society & London in WWII — The Big Story (c1250–present)",
+  "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
+  "image": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
+  "credit": "Archival plates & sources: Imperial War Museums (IWM H 3978 East End 1940, Q 5578 Flers Tank 1916, Alfred Leete 1914, Aldwych Tube Shelter 1940, Balham Crater 1940, London Evacuation 1939, PD), BnF & Lambeth Palace (Agincourt Chronicles, PD), British Library (Matthew Paris Chronicle, PD), The Met (Jacob de Gheyn 1607, CC0), Siege of Colchester Map 1648 (PD), National Galleries of Scotland (Robert Gibb 1881, PD), Library of Congress (Roger Fenton 1855, PD), National Portrait Gallery (Cardwell, PD) & USAF (MQ-9 Reaper, PD)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
-    "eyebrow": "EDEXCEL GCSE PAPER 1 OPTION 12 • c1250–PRESENT",
-    "title": "Warfare and British society & London in WWII",
-    "subtitle": "How did weapons, recruitment, and war’s impact on British civilians transform from the longbow to stealth drones?"
+    "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
+    "title": "Warfare and British Society & London in WWII",
+    "subtitle": "From yew longbows to Blitz streets and drones: what drove military change?"
   },
   "closingTitle": {
     "eyebrow": "WARFARE & BRITISH SOCIETY • c1250–PRESENT",
-    "title": "What drove seven hundred years of military change—new weapons, money, or public pressure?",
-    "tagline": "Four Thematic Eras & London 1939–45 • You Decide"
+    "title": "What transformed British warfare and civilian life most—weapons and technology, state power, or public pressure?",
+    "tagline": "Five Key Topics • c1250–Present • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore charting British military history from medieval fields to the London Blitz and modern times. Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring explosion sound effects. Dignified solo cello, crisp chamber strings, quiet brass French horn swells, and a steady restrained field snare-and-frame pulse at 72 BPM in D minor moving toward noble resolve. Mixed gently for British Radio 4 voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental British historical documentary trailer score tracing warfare and British society from medieval fields to the London Blitz and twenty-first-century drones. Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring explosion sound effects, and NO harsh modern synth braaams. Three-act dynamic arc in D minor resolving to resolute D major: Act 1 (0:00–0:24) opens reflective and grounded at 70 BPM with dignified solo cello and quiet sustained low strings; Act 2 (0:24–1:14) builds rhythmic momentum with crisp chamber string ostinatos, restrained French horn swells, and a disciplined muted snare-and-frame pulse accelerating steadily to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a poignant, reflective solo cello and warm string resolution settle onto an open, resonant major chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Key Topic 1: What transformed British warfare and civilian life most across c1250 to the present—technological breakthroughs, government taxation and conscription, or public attitudes?",
-    "tip": "Contrast two moments from the trailer—for example paid medieval longbowmen at Agincourt and citizens sleeping inside bombed London—and give your partner a 60-second hypothesis.",
-    "bookendNote": "Day 1: lock in your opening argument. Final lesson: replay this overture and test how your verdict evolved.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: Across seven centuries from c1250 to the present, what reshaped British warfare and civilian experience most—new weaponry and technology, government taxation and conscription, or public attitudes?",
+    "tip": "Contrast two moments you just glimpsed—such as archers at Agincourt, the Colchester siege map, Crimean press portraits, or Londoners sheltering in Aldwych station—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "keyTopics": [
-      { "index": 0, "num": "KT1", "title": "Medieval Warfare (c1250–c1500)" },
-      { "index": 4, "num": "KT2", "title": "Early Modern Warfare (c1500–c1700)" },
-      { "index": 8, "num": "KT3", "title": "18th & 19th Century (c1700–c1900)" },
-      { "index": 12, "num": "KT4", "title": "Modern Warfare (c1900–present)" },
-      { "index": 16, "num": "HE", "title": "London & WWII (1939–45)" }
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Medieval Warfare (c1250–c1500)"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "Early Modern Warfare (c1500–c1700)"
+      },
+      {
+        "index": 8,
+        "num": "KT3",
+        "title": "18th & 19th Century (c1700–c1900)"
+      },
+      {
+        "index": 12,
+        "num": "KT4",
+        "title": "Modern Warfare (c1900–present)"
+      },
+      {
+        "index": 16,
+        "num": "HE",
+        "title": "London & WWII (1939–45)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. Yew Bows vs Knights",
-      "eraBadge": "MEDIEVAL • c1250–1500",
+      "label": "1. The Distant Front",
+      "eraBadge": "c1250–PRESENT",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 46,
-      "originY": 52,
-      "text": "On medieval battlefields from Falkirk to Agincourt, cheap six-foot yew longbows and forged iron cannon overturned the dominance of the mounted feudal knight."
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
+      "objectPosition": "24% 38%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 24,
+      "originY": 38,
+      "pauseAfterSec": 0.08,
+      "text": "Shattered brick and splintered lath. When war enters the popular imagination, it looks like a clash of armies on distant foreign fields.",
+      "ttsText": "Shattered brick and splintered lath. When war enters the popular imagination, it looks like a clash of armies on distant foreign fields."
     },
     {
       "id": "b2",
-      "label": "2. Redcoats & Discipline",
-      "eraBadge": "EARLY MODERN • c1500–1700",
+      "label": "2. East London, 1940",
+      "eraBadge": "LONDON • SEPT 1940",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l06_banner_new_model_army.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.21,
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
       "originX": 50,
       "originY": 48,
-      "text": "During England’s Civil Wars, matchlocks and pikes gave birth to Parliament’s salaried New Model Army—while heavy taxes and free quarter strained every rural parish."
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Step back to East London, September 1940. Winston Churchill walks through bombed family terraces—where ordinary citizens had become the front line.",
+      "ttsText": "Step back to East London, September nineteen forty. Winston Churchill walks through bombed family terraces—where ordinary citizens had become the front line."
     },
     {
       "id": "b3",
-      "label": "3. Squares, Steel & Telegrams",
-      "eraBadge": "INDUSTRIAL • c1700–1860",
+      "label": "3. Seven Centuries of War",
+      "eraBadge": "c1250–PRESENT",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l11_banner_waterloo_sadler.jpg",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
+      "fit": "contain",
       "objectPosition": "50% 50%",
-      "startScale": 1.04,
-      "scale": 1.2,
-      "originX": 48,
-      "originY": 52,
-      "text": "At Waterloo in 1815, redcoat bayonet squares resisted French cavalry, yet industrial Bessemer steel, rifled barrels, and steam railways soon transformed how wars were fought."
+      "startScale": 0.96,
+      "scale": 1.06,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Across seven centuries—from feudal levies and Agincourt mud to total industrial war—no single invention remade British warfare alone.",
+      "ttsText": "Across seven centuries—from feudal levies and Agincourt mud to total industrial war—no single invention remade British warfare alone."
     },
     {
       "id": "b4",
-      "label": "4. Cameras & Army Reform",
-      "eraBadge": "VICTORIAN • 1854–1881",
+      "label": "4. Bows, Steel & Purveyance",
+      "eraBadge": "MEDIEVAL • c1250–1500",
+      "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l10_banner_fenton_van_1855.jpg",
-      "objectPosition": "50% 50%",
-      "scale": 1.24,
-      "originX": 52,
-      "originY": 50,
-      "text": "When war reporting and glass-plate cameras exposed Crimean blunders, public pressure helped Edward Cardwell end rank-buying purchase and peacetime flogging."
+      "style": "crisp, sharp British female historian contrasting battlefield weapons with civilian burden, steady normal broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l04_src_a_agincourt_archers.jpg",
+      "compareImages": [
+        {
+          "image": "/images/warfare_british_society/l04_src_a_agincourt_archers.jpg",
+          "label": "Agincourt Longbows • 1415",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/warfare_british_society/l02_b3_chevauchee_plunder.jpg",
+          "label": "Medieval Siege & Raid",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In medieval campaigns, six-foot yew longbows and iron cannon humbled mounted knights—while royal purveyance, taxes, and raids drained village harvests.",
+      "ttsText": "In medieval campaigns, six-foot yew longbows and iron cannon humbled mounted knights—while royal purveyance, taxes, and raids drained village harvests."
     },
     {
       "id": "b5",
-      "label": "5. Machines of Total War",
-      "eraBadge": "MODERN • 1914–1945",
+      "label": "5. Pike, Shot & Siege",
+      "eraBadge": "EARLY MODERN • c1500–1700",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l13_banner_mark_iv_tank.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 52,
-      "text": "Twentieth-century total war forged tanks, radar, and compulsory conscription for men and women—blurring the boundary between frontline soldier and home-front civilian."
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l05_b1_pike_and_shot.jpg",
+      "compareImages": [
+        {
+          "image": "/images/warfare_british_society/l05_b1_pike_and_shot.jpg",
+          "label": "De Gheyn Pikeman • 1607",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/warfare_british_society/l07_banner_colchester_siege.jpg",
+          "label": "Siege of Colchester • 1648",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "During England’s Civil Wars, matchlocks and disciplined pikemen forged Parliament’s paid New Model Army—as sieges and quartering squeezed local towns.",
+      "ttsText": "During England’s Civil Wars, matchlocks and disciplined pikemen forged Parliament’s paid New Model Army—as sieges and quartering squeezed local towns."
     },
     {
       "id": "b6",
-      "label": "6. Frontline London, 1939–45",
-      "eraBadge": "HISTORIC ENVIRONMENT • 1939–45",
+      "label": "6. Rifles & The Thin Red Line",
+      "eraBadge": "18th & 19th CENTURY • c1700–1860",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l18_banner_black_saturday_docks.jpg",
-      "objectPosition": "50% 50%",
+      "style": "sharp, punchy British female archivist tracing industrial firepower, steady normal broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l12_b1_thin_red_line.jpg",
+      "objectPosition": "46% 50%",
+      "startScale": 1.04,
       "scale": 1.2,
-      "originX": 50,
+      "originX": 46,
       "originY": 50,
-      "text": "Nowhere felt that civilian front line harder than London during the Blitz—where dockland firestorms, Tube station shelters, and censorship tested daily resilience."
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "By 1854 at Balaclava, industrial Minié rifles stopped charging cavalry cold—while steam railways and factories began transforming army supply.",
+      "ttsText": "By eighteen fifty-four at Balaclava, industrial Minié rifles stopped charging cavalry cold—while steam railways and factories began transforming army supply."
     },
     {
       "id": "b7",
-      "label": "7. High-Tech War & Public Voice",
-      "eraBadge": "CONTEMPORARY • 2003–PRESENT",
+      "label": "7. Telegrams & Army Reform",
+      "eraBadge": "VICTORIAN BRITAIN • 1855–1881",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/warfare_british_society/l16_src_a_london_antiwar_2003.jpg",
-      "objectPosition": "50% 48%",
-      "scale": 1.24,
+      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l10_cameo_wh_russell.jpg",
+      "compareImages": [
+        {
+          "image": "/images/warfare_british_society/l10_cameo_wh_russell.jpg",
+          "label": "W. H. Russell • Crimea 1855",
+          "objectPosition": "50% 35%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/warfare_british_society/l10_b1_edward_cardwell.jpg",
+          "label": "Edward Cardwell • Reformer",
+          "objectPosition": "50% 30%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Uncensored Crimean dispatches and war photographs shocked British readers, helping Edward Cardwell abolish purchased commissions and peacetime flogging."
+    },
+    {
+      "id": "b8",
+      "label": "8. Total War & Conscription",
+      "eraBadge": "MODERN • 1914–1945",
+      "speaker": "Evidence Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female historian contrasting state mobilisation with industrial war, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l14_b1_kitchener_poster.jpg",
+      "compareImages": [
+        {
+          "image": "/images/warfare_british_society/l14_b1_kitchener_poster.jpg",
+          "label": "Recruitment Poster • 1914",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/warfare_british_society/l15_src_d_flers_tank_1916.jpg",
+          "label": "Flers-Courcelette • 1916",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "In twentieth-century total war, compulsory conscription swept men and women into uniform while Somme tanks and radar forged industrial combat.",
+      "ttsText": "In twentieth-century total war, compulsory conscription swept men and women into uniform while Somme tanks and radar forged industrial combat."
+    },
+    {
+      "id": "b9",
+      "label": "9. London Under Fire",
+      "eraBadge": "HISTORIC ENVIRONMENT • 1939–45",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator zooming into wartime London, steady energetic broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l19_banner_tube_shelter_1940.jpg",
+      "compareImages": [
+        {
+          "image": "/images/warfare_british_society/l19_banner_tube_shelter_1940.jpg",
+          "label": "Aldwych Tube Shelter • 1940",
+          "objectPosition": "50% 55%"
+        },
+        {
+          "image": "/images/warfare_british_society/l20_banner_balham_bus_crater.jpg",
+          "label": "Balham Crater • Oct 1940",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "During the Blitz, Londoners slept beside Tube tracks, worked around bomb craters, and endured strict censorship designed to steady public morale."
+    },
+    {
+      "id": "b10",
+      "label": "10. Cardboard Tags & Quiet Lives",
+      "eraBadge": "HOME FRONT • 1939–45",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l17_banner_london_evacuation_1939.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
-      "originY": 46,
-      "text": "In the twenty-first century, satellite drones and twenty-four-hour television shrank professional armies while bringing live debate into millions of British homes."
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Even a paper luggage tag tied to a child’s coat on a railway platform shows how far modern conflict reached inside ordinary British homes. Warfare never evolved in isolation from society.",
+      "ttsText": "Even a paper luggage tag tied to a child’s coat on a railway platform shows how far modern conflict reached inside ordinary British homes. Warfare never evolved in isolation from society."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c1250–PRESENT • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/warfare_british_society/l13_b4_reaper_drone_uav.jpg",
+      "objectPosition": "54% 55%",
+      "startScale": 1.52,
+      "scale": 1,
+      "originX": 54,
+      "originY": 58,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From yew longbows and Civil War pikes to London’s Blitz and unmanned drones—what reshaped British warfare and society most: weapons, state control, or public pressure? You decide.",
+      "ttsText": "From yew longbows and Civil War pikes to London’s Blitz and unmanned drones—what reshaped British warfare and society most: weapons, state control, or public pressure? You decide."
     }
   ]
 }

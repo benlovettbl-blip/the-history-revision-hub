@@ -8,135 +8,294 @@
     "crime_punishment_unit_cover"
   ],
   "title": "Crime & Punishment in Britain & Whitechapel — The Big Story (c1000–present)",
-  "eyebrow": "UNIT OVERTURE • c1000–PRESENT",
-  "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-  "credit": "Archival plates: West Stow Village (CC BY 3.0), Claes Jansz Visscher (1606), Royal Mail Stagecoach (Public Domain), Old Bailey Lady Justice (CC BY-SA 3.0), Dorset Street Spitalfields (1902, Public Domain)",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "eyebrow": "EDEXCEL GCSE PAPER 1 • c1000–PRESENT",
+  "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+  "credit": "Archival plates & museum artefacts: Wellcome Collection / Hogarth (Tyburn 1747, CC BY 4.0 / PD), Musée de la Tapisserie de Bayeux (PD), Ashmolean Museum (Fawkes Lantern, PD), Bodleian Libraries (Elizabeth Fry, CC BY 4.0), Imperial War Museums (1916 Tribunal Poster, PD), The National Archives (Whitechapel Handbill 1888, PD) & Wikimedia Commons (West Stow CC BY 3.0, Durham Knocker CC BY 2.0, Police Truncheons CC BY-SA 3.0, Old Bailey CC BY-SA 3.0, Visscher 1606 / Hopkins 1647 / Stagecoach / Pentonville / Spitalfields PD)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "EDEXCEL GCSE PAPER 1 • c1000–PRESENT",
     "title": "Crime & Punishment in Britain",
-    "subtitle": "From Saxon tithings to DNA and Whitechapel: How did British justice transform?"
+    "subtitle": "From Saxon tithings to Whitechapel and DNA: What really drove British justice?"
   },
   "closingTitle": {
     "eyebrow": "CRIME & PUNISHMENT • c1000–PRESENT",
-    "title": "From Saxon tithings to DNA and Whitechapel: How did British justice transform?",
-    "tagline": "Four Eras & Whitechapel • You Decide"
+    "title": "What reshaped British justice most—rulers tightening control, or public conscience and science?",
+    "tagline": "Five Key Topics • c1000–Present • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for British crime, punishment, and Victorian Whitechapel history. Strictly NO vocals, NO singing, NO humming, NO choir, NO loud brass fanfares or crashing drums. Brooding British chamber score with low-register viola da gamba, resonant double bass, spare plucked harp ostinato, and muted low percussion at 66 BPM in G minor. Opens austere and rural, darkens through gallows-era gravitas and foggy gaslit Victorian streets, and resolves on a firm, sober sustained chord. Mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental intimate British chamber documentary trailer score tracing crime, policing, and justice in Britain from c1000 to the modern era. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in G minor resolving to sober G major: Act 1 (0:00–0:25) opens brooding and intriguing at 70 BPM with a low solo cello and spare plucked harp; Act 2 (0:25–1:14) builds steady investigative tension with rhythmic chamber string ostinatos, muted bass pulses, and restrained woodwinds accelerating to 90 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a solemn solo viola and warm sustained low strings settle onto a firm, resonant final chord. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Key Topic 1: Judging from the scenes you have just seen, what changed British justice most—fear of crime on dark streets and lonely roads, or new rulers tightening control?",
-    "tip": "Pick one contrast from the trailer—the quiet Saxon village versus the 1606 crowd, or the galloping mail coach versus Whitechapel’s gaslit alley—and share your 60-second gut instinct.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What reshaped British justice most across a thousand years—rulers tightening state control, or public conscience, new policing, and science?",
+    "tip": "Pick one scene or artefact you just glimpsed—the Durham Sanctuary Knocker, Fawkes’s iron lantern, Peel’s wooden truncheons, or the 1888 Whitechapel notice—and share your 60-second instinct across all five Key Topics.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "keyTopics": [
-      { "index": 0, "num": "KT1", "title": "Medieval England (c1000–c1500)" },
-      { "index": 4, "num": "KT2", "title": "Early Modern England (c1500–c1700)" },
-      { "index": 8, "num": "KT3", "title": "18th & 19th Century (c1700–c1900)" },
-      { "index": 12, "num": "KT4", "title": "Modern Britain (c1900–present)" },
-      { "index": 16, "num": "HE", "title": "Whitechapel (c1870–c1900)" }
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Medieval England (c1000–c1500)"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "Early Modern England (c1500–c1700)"
+      },
+      {
+        "index": 8,
+        "num": "KT3",
+        "title": "18th & 19th Century (c1700–c1900)"
+      },
+      {
+        "index": 12,
+        "num": "KT4",
+        "title": "Modern Britain (c1900–present)"
+      },
+      {
+        "index": 16,
+        "num": "HE",
+        "title": "Whitechapel (c1870–c1900)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. 1000: The King’s Peace",
-      "eraBadge": "ANGLO-SAXON • c1000",
+      "label": "1. The Myth",
+      "eraBadge": "c1000–PRESENT",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-      "objectPosition": "50% 58%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 42,
-      "originY": 58,
-      "text": "England, around the year 1000. In quiet thatched villages, no police force existed—every neighbour had to raise the hue and cry."
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+      "objectPosition": "35% 40%",
+      "startScale": 2.08,
+      "scale": 1.76,
+      "originX": 35,
+      "originY": 40,
+      "pauseAfterSec": 0.08,
+      "text": "Imagine an eighteenth-century London hanging. Crowds silenced in terror as the law struck—surely?"
     },
     {
       "id": "b2",
-      "label": "2. Norman Royal Justice",
-      "eraBadge": "MEDIEVAL • 1066–1500",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-      "objectPosition": "50% 58%",
-      "scale": 1.26,
-      "originX": 74,
-      "originY": 54,
-      "text": "Then Norman conquest turned justice into royal power. Kings outlawed forest hunting, replaced Saxon compensation with harsh penalties, and built Royal Courts."
+      "label": "2. Tyburn, 1747",
+      "eraBadge": "LONDON • 1747",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+      "objectPosition": "52% 48%",
+      "scale": 1.04,
+      "originX": 52,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look again at Tyburn in 1747. Hawkers sold broadsides beneath packed grandstands while pickpockets worked the crowd—because fierce laws never guaranteed control.",
+      "ttsText": "Look again at Tyburn in seventeen forty-seven. Hawkers sold broadsides beneath packed grandstands while pickpockets worked the crowd—because fierce laws never guaranteed control."
     },
     {
       "id": "b3",
-      "label": "3. Theatre of Deterrence",
-      "eraBadge": "EARLY MODERN • 1606",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.04,
+      "label": "3. Ten Centuries",
+      "eraBadge": "MEDIEVAL TO MODERN • c1000–PRESENT",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+      "objectPosition": "50% 56%",
+      "startScale": 1.06,
       "scale": 1.24,
-      "originX": 36,
-      "originY": 48,
-      "text": "By 1606, punishment became bloody street theatre. Beneath London gables, huge crowds watched traitors dragged on hurdles toward the gallows under the Bloody Code."
+      "originX": 50,
+      "originY": 56,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Across ten centuries—from thatched Saxon villages around 1000 to modern courtrooms—defining crime and keeping order never moved in one straight line.",
+      "ttsText": "Across ten centuries—from thatched Saxon villages around the year one thousand to modern courtrooms—defining crime and keeping order never moved in one straight line."
     },
     {
       "id": "b4",
-      "label": "4. Coaches, Police & Prisons",
-      "eraBadge": "INDUSTRIAL • c1700–1900",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
-      "objectPosition": "50% 56%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 62,
-      "originY": 56,
-      "text": "As mail stagecoaches crossed lonely heaths, highwaymen mocked the gallows. Britain searched for new answers—from Robert Peel’s police to silent separate-system prisons."
+      "label": "4. Crown & Sanctuary",
+      "eraBadge": "MEDIEVAL • 1066–1500",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, inquisitive British female archivist challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+      "compareImages": [
+        {
+          "image": "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+          "label": "Norman Rule • 1066",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+          "label": "Durham Sanctuary Knocker",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "After 1066, Norman kings turned Saxon community peace into royal authority—yet bronze church knockers still offered forty days’ sanctuary from the King’s gallows.",
+      "ttsText": "After ten sixty-six, Norman kings turned Saxon community peace into royal authority—yet bronze church knockers still offered forty days’ sanctuary from the King’s gallows."
     },
     {
       "id": "b5",
-      "label": "5. Science & Conscience",
-      "eraBadge": "MODERN • c1900–PRESENT",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-      "objectPosition": "50% 42%",
-      "startScale": 1.04,
+      "label": "5. Theatre of Treason",
+      "eraBadge": "EARLY MODERN • 1606",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+      "objectPosition": "42% 48%",
+      "startScale": 1.06,
       "scale": 1.24,
-      "originX": 25,
-      "originY": 40,
-      "text": "In the twentieth century, science and conscience reshaped justice. Beneath Lady Justice’s golden scales at the Old Bailey, DNA and fierce trials finally ended hanging."
+      "originX": 42,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Tudor and Stuart rulers forged heresy and treason into lethal street theatre. In 1606, Londoners watched Gunpowder Plotters dragged on hurdles to deter every subject.",
+      "ttsText": "Tudor and Stuart rulers forged heresy and treason into lethal street theatre. In sixteen oh six, Londoners watched Gunpowder Plotters dragged on hurdles to deter every subject."
     },
     {
       "id": "b6",
-      "label": "6. Whitechapel, 1888",
-      "eraBadge": "WHITECHAPEL • c1870–1900",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
-      "objectPosition": "50% 54%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 36,
-      "originY": 60,
-      "text": "Yet one Victorian square mile still tests every rule. Inside Whitechapel’s gaslit cobbled alleys, overcrowding and poverty pushed beat policing to breaking point."
+      "label": "6. Lantern & Witch-Hunt",
+      "eraBadge": "EARLY MODERN • 1605–1647",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female archivist contrasting physical evidence with panic, steady normal broadcast volume, zero whispering",
+      "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
+          "label": "Fawkes’s Lantern • 1605",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+          "label": "Matthew Hopkins • 1647",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Beneath Parliament, an iron lantern betrayed a Catholic plot—while civil war fear let Matthew Hopkins hunt accused witches across East Anglia."
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "c1000–PRESENT",
+      "label": "7. Highwaymen & Peelers",
+      "eraBadge": "18th & 19th CENTURY • c1700–1850",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume, zero whispering",
+      "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+          "label": "Royal Mail Stagecoach",
+          "objectPosition": "54% 55%"
+        },
+        {
+          "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+          "label": "Police Rattle & Truncheons",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "When armed highwaymen haunted lonely heaths, the old parish watch failed. From 1829, Robert Peel’s constables walked city beats armed only with wooden truncheons.",
+      "ttsText": "When armed highwaymen haunted lonely heaths, the old parish watch failed. From eighteen twenty-nine, Robert Peel’s constables walked city beats armed only with wooden truncheons."
+    },
+    {
+      "id": "b8",
+      "label": "8. Reform & Silence",
+      "eraBadge": "PRISON REFORM • 1817–1842",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-      "objectPosition": "50% 56%",
-      "startScale": 1.16,
-      "scale": 1.0,
+      "style": "focused, insistent British female archivist contrasting compassion with cold stone, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
+      "compareImages": [
+        {
+          "image": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
+          "label": "Elizabeth Fry at Newgate",
+          "objectPosition": "44% 42%"
+        },
+        {
+          "image": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
+          "label": "Pentonville Cell • 1842",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Britain also traded public gallows for prison walls. While Elizabeth Fry brought schooling into Newgate, Pentonville locked inmates in total silence."
+    },
+    {
+      "id": "b9",
+      "label": "9. Whitechapel, 1888",
+      "eraBadge": "WHITECHAPEL • c1870–1900",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator stepping into foggy Victorian streets, steady energetic broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+      "compareImages": [
+        {
+          "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+          "label": "Spitalfields Alley • c1900",
+          "objectPosition": "38% 55%"
+        },
+        {
+          "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
+          "label": "Police Handbill • Sept 1888",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "In Victorian Whitechapel, beat policing met its sharpest test. Crowded rookeries, bitter poverty, and five autumn murders in 1888 pushed Scotland Yard CID to the limit.",
+      "ttsText": "In Victorian Whitechapel, beat policing met its sharpest test. Crowded rookeries, bitter poverty, and five autumn murders in eighteen eighty-eight pushed Scotland Yard C I D to the limit."
+    },
+    {
+      "id": "b10",
+      "label": "10. Conscience on Trial",
+      "eraBadge": "MODERN BRITAIN • 1916–PRESENT",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
-      "originY": 54,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "In the twentieth century, even conscience went on trial—from wartime refusal in 1916 to bitter verdicts that finally ended hanging.",
+      "ttsText": "In the twentieth century, even conscience went on trial—from wartime refusal in nineteen sixteen to bitter verdicts that finally ended hanging."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c1000–PRESENT • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+      "objectPosition": "28% 40%",
+      "startScale": 1.72,
+      "scale": 1,
+      "originX": 24,
+      "originY": 36,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "What drove changes in crime and justice across a thousand years—new rulers, fearful elites, or changing public beliefs? Explore five topics to decide."
+      "text": "From Saxon tithings and Tyburn’s crowds to Whitechapel’s alleys and forensic DNA—what reshaped British justice most: rulers tightening control, or public conscience and science? You decide.",
+      "ttsText": "From Saxon tithings and Tyburn’s crowds to Whitechapel’s alleys and forensic D N A—what reshaped British justice most: rulers tightening control, or public conscience and science? You decide."
     }
   ]
 }

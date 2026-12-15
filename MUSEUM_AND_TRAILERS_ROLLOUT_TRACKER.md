@@ -11,14 +11,14 @@
 
 ## Live Rollout Summary (`58` Units Total)
 
-- **Pure-History Gen-2 Trailers Complete:** `31 / 57` eligible (`100%` of KS3 [15/15], `100%` of KS2 [12/12], `4/30` GCSE) — all 31 de-branded so zero trailers plug the Museum in audio or badges!
+- **Pure-History Gen-2 Trailers Complete:** `37 / 57` eligible (`100%` of KS3 [15/15], `100%` of KS2 [12/12], `10/30` GCSE) — all 37 de-branded so zero trailers plug the Museum in audio or badges!
 - **Wave 4A — KS2 Remaining (`0` Units):** ✅ Complete (`100%` of KS2 done — KS2 Museum v2 + Pure-History Gen-2 Trailer)
-- **Wave 4B — GCSE Remaining (`26` Units):** **Pure-History Gen-2 Trailer ONLY** (zero Museum v2 build required!)
+- **Wave 4B — GCSE Remaining (`20` Units):** **Pure-History Gen-2 Trailer ONLY** (zero Museum v2 build required!)
 - **Permanently Excluded (`1` unit):** `the_shoah` (Zero Atrocity Gamification policy in `EXCLUDED_MUSEUM_UNITS`; keeps solemn Archival Context overture only)
 
 ---
 
-## Complete — Pure-History Gen-2 Trailers (`31` Done)
+## Complete — Pure-History Gen-2 Trailers (`37` Done)
 | Unit ID | Key Stage | Gen-2 Trailer (Pure History) | Optional Museum v2 | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `medieval_world_connected` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Flagship pilot; pure-history narration + quiet end-screen CTA |
@@ -52,6 +52,12 @@
 | `ks2_crime_and_punishment` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:04`) + quiet end-screen CTA |
 | `ks2_victorian_britain` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:05`) + quiet end-screen CTA |
 | `ks2_local_history_detective` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`2:55`) + quiet end-screen CTA |
+| `crime_punishment` | GCSE (Edexcel P1) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:25`), 5 KTs, zero `museumCta` |
+| `migrants_britain` | GCSE (Edexcel P1) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:34`), 5 KTs, zero `museumCta` |
+| `warfare_british_society` | GCSE (Edexcel P1) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:21`), 5 KTs, zero `museumCta` |
+| `anglo_saxon_norman` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:27`), 3 KTs, zero `museumCta` |
+| `richard_and_john` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:37`), 3 KTs, zero `museumCta` |
+| `henry_viii_ministers` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:53`), 3 KTs, zero `museumCta` |
 
 ---
 
@@ -60,15 +66,9 @@ All 12 KS2 units (`100%`) now have KS2 Museum v2 collections and Pure-History Ge
 
 ---
 
-## Wave 4B — GCSE Remaining (`26` Units: Pure-History Gen-2 Trailer ONLY — Zero Museum Build)
+## Wave 4B — GCSE Remaining (`20` Units: Pure-History Gen-2 Trailer ONLY — Zero Museum Build)
 | Unit ID | Current Trailer | Museum Policy |
 | :--- | :--- | :--- |
-| `crime_punishment` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `migrants_britain` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `warfare_british_society` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `anglo_saxon_norman` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `richard_and_john` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `henry_viii_ministers` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
 | `gcse_cold_war` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
 | `american_west` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
 | `usa` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |

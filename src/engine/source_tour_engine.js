@@ -95,6 +95,8 @@ export const UNITS_WITH_OVERTURES = new Set([
   'migrants_britain',
   'warfare_british_society',
   'anglo_saxon_norman',
+  'richard_and_john',
+  'henry_viii_ministers',
   'eee',
   'aqa_norman_england',
   'aqa_conflict_asia',
@@ -1802,8 +1804,13 @@ export function openSourceTour(tourId) {
   modal.setAttribute('aria-labelledby', 'hrh-tour-modal-title');
 
   const imgUrl = getAssetUrl(tour.image);
-  const audioUrl = getAssetUrl(tour.audio);
-  const scoreAudioUrl = hasScore ? getAssetUrl(tour.scoreAudio) : '';
+  const audioCacheBust = tour.durationSec ? `v=${encodeURIComponent(String(tour.durationSec))}` : '';
+  const withAudioVersion = (u) =>
+    !u || !audioCacheBust || u.startsWith('blob:') || u.startsWith('data:')
+      ? u
+      : `${u}${u.includes('?') ? '&' : '?'}${audioCacheBust}`;
+  const audioUrl = withAudioVersion(getAssetUrl(tour.audio));
+  const scoreAudioUrl = hasScore ? withAudioVersion(getAssetUrl(tour.scoreAudio)) : '';
   const canFullscreen = Boolean(
     document.fullscreenEnabled ||
       document.webkitFullscreenEnabled ||
@@ -3737,7 +3744,12 @@ export function playWrittenUtilityNote(tourId, btnEl = null) {
   }
   stopActiveSourceTourAudio();
 
-  const audio = new Audio(getAssetUrl(tour.audio));
+  const rawNoteAudioUrl = getAssetUrl(tour.audio);
+  const noteAudioUrl =
+    tour.durationSec && rawNoteAudioUrl && !rawNoteAudioUrl.startsWith('blob:') && !rawNoteAudioUrl.startsWith('data:')
+      ? `${rawNoteAudioUrl}${rawNoteAudioUrl.includes('?') ? '&' : '?'}v=${encodeURIComponent(String(tour.durationSec))}`
+      : rawNoteAudioUrl;
+  const audio = new Audio(noteAudioUrl);
   audio.dataset.tourId = tourId;
   pauseAllOtherPageAudio(audio);
   activeWrittenNoteAudio = audio;

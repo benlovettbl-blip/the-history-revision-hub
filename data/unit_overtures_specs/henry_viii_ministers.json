@@ -1,0 +1,304 @@
+{
+  "unitId": "henry_viii_ministers",
+  "id": "henry_viii_ministers_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "henry_viii_ministers_unit_cover"
+  ],
+  "title": "Henry VIII & his Ministers — The Big Story (1509–40)",
+  "eyebrow": "EDEXCEL GCSE PAPER 2 • 1509–40",
+  "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
+  "credit": "Archival plates & Tudor portraits: Royal Collection (Field of the Cloth of Gold, Embarkation at Dover & Parliament of Henry VIII, Public Domain), Hans Holbein the Younger (Museo Nacional Thyssen-Bornemisza, Frick Collection & Royal Collection, PD), National Trust Blickling Hall (Wolsey, PD), Yale Center for British Art (Star Chamber, CC0), Vatican Apostolic Library (Henry VIII Letter, PD), Museo di Capodimonte (Pope Clement VII, PD), The National Archives (Valor Ecclesiasticus, PD), National Library of Wales (Great Bible 1539, PD) & Wikimedia Commons (Glastonbury Abbey CC BY 2.0 / Keirincx Pontefract PD)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 2 • 1509–40",
+    "title": "Henry VIII & his Ministers",
+    "subtitle": "Golden pageantry, broken alliances, and a Tudor revolution in Church and state"
+  },
+  "closingTitle": {
+    "eyebrow": "HENRY VIII & HIS MINISTERS • 1509–40",
+    "title": "Who drove England’s transformation—Henry VIII, or Wolsey and Cromwell?",
+    "tagline": "Three Key Topics • 1509–1540 • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental intimate Tudor court and chamber documentary trailer score for England under Henry VIII (1509–1540). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams, NO loud brass fanfares. Three-act dynamic arc in G minor: Act 1 (0:00–0:24) opens regal yet questioning at 70 BPM with plucked Renaissance lute, viola da gamba, and restrained solo cello; Act 2 (0:24–1:16) builds urgent political intrigue across papal deadlock, parliamentary law, and northern rebellion with taut chamber string ostinatos, wooden recorder, and a subtle muted frame-drum pulse rising steadily to 92 BPM; Act 3 (1:16–1:45) drops percussion cleanly to near-silence before a stark, reflective solo cello settles onto a resonant open-fifth final chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: Who truly drove the upheaval of 1509–40—a dominant king forcing ministers to deliver his will, or Cardinal Wolsey and Thomas Cromwell reshaping law, finance, and faith from the council table?",
+    "tip": "Pick one turning point you just glimpsed—the Field of the Cloth of Gold, Henry’s letter to Anne Boleyn, the 1535 Valor Ecclesiasticus, or the Pilgrimage of Grace—and share your 60-second instinct across all three Key Topics.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Henry VIII & Wolsey (1509–29)"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "Henry VIII & Cromwell (1529–40)"
+      },
+      {
+        "index": 8,
+        "num": "KT3",
+        "title": "Reformation & Its Impact (1529–40)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Cloth of Gold",
+      "eraBadge": "CALAIS • JUN 1520",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
+      "objectPosition": "25% 74%",
+      "startScale": 2.08,
+      "scale": 1.76,
+      "originX": 25,
+      "originY": 74,
+      "pauseAfterSec": 0.08,
+      "text": "Calais, June 1520. Dressed in spun gold, Henry VIII rode out before Europe’s princes to dazzling applause—confident that loyal ministers could bend England and Europe to his will.",
+      "ttsText": "Calais, June fifteen twenty. Dressed in spun gold, Henry the Eighth rode out before Europe’s princes to dazzling applause—confident that loyal ministers could bend England and Europe to his will."
+    },
+    {
+      "id": "b2",
+      "label": "2. Beyond the Tents",
+      "eraBadge": "TUDOR CROWN • 1509–40",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look past those golden tents. Beneath the pageantry lay soaring war debts, fragile alliances, and a throne with no male heir—setting two brilliant ministers on a fatal collision with their king."
+    },
+    {
+      "id": "b3",
+      "label": "3. Two Ministers, One King",
+      "eraBadge": "1509–1540",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across three decades, steady warm broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.05,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Over thirty turbulent years, Tudor England transformed from a proud Catholic monarchy into a sovereign realm ruled by King and Parliament—while the two chief ministers who drove it died in disgrace."
+    },
+    {
+      "id": "b4",
+      "label": "4. Young King & Wolsey",
+      "eraBadge": "ACCESSION • 1509–24",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female archivist tracing early Tudor delegation at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
+      "compareImages": [
+        {
+          "image": "/images/henry_viii_ministers/l01_b1_young_henry_viii_1509.jpg",
+          "label": "Young Henry VIII • 1509",
+          "objectPosition": "50% 24%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
+          "label": "Cardinal Thomas Wolsey",
+          "objectPosition": "50% 28%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In 1509, the eighteen-year-old king craved tournament glory and left daily government to Thomas Wolsey—the Ipswich butcher’s son who rose to Lord Chancellor and Cardinal.",
+      "ttsText": "In fifteen oh nine, the eighteen-year-old king craved tournament glory and left daily government to Thomas Wolsey—the Ipswich butcher’s son who rose to Lord Chancellor and Cardinal."
+    },
+    {
+      "id": "b5",
+      "label": "5. Star Chamber & Pavia",
+      "eraBadge": "REFORM & CRISIS • 1515–25",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
+      "compareImages": [
+        {
+          "image": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
+          "label": "Court of Star Chamber",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
+          "label": "Battle of Pavia • 1525",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Wolsey expanded Star Chamber justice and staged the 1518 Treaty of London—yet the 1525 Amicable Grant sparked tax revolt in Suffolk just as Habsburg victory at Pavia stranded England.",
+      "ttsText": "Wolsey expanded Star Chamber justice and staged the fifteen eighteen Treaty of London—yet the fifteen twenty-five Amicable Grant sparked tax revolt in Suffolk just as Habsburg victory at Pavia stranded England."
+    },
+    {
+      "id": "b6",
+      "label": "6. The King’s Great Matter",
+      "eraBadge": "ANNULMENT • 1527–29",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, dramatic British female archivist highlighting the annulment trap, steady normal broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
+      "compareImages": [
+        {
+          "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
+          "label": "Letter to Anne Boleyn • c.1527",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/henry_viii_ministers/l04_b3_pope_clement_vii_piombo.jpg",
+          "label": "Pope Clement VII • c.1526",
+          "objectPosition": "50% 24%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Desperate for a son with Anne Boleyn, Henry demanded an annulment of his marriage to Catherine of Aragon. Trapped by Emperor Charles V’s army, Pope Clement VII stalled—and Wolsey fell in 1529.",
+      "ttsText": "Desperate for a son with Anne Boleyn, Henry demanded an annulment of his marriage to Catherine of Aragon. Trapped by Emperor Charles the Fifth’s army, Pope Clement the Seventh stalled—and Wolsey fell in fifteen twenty-nine."
+    },
+    {
+      "id": "b7",
+      "label": "7. Break With Rome",
+      "eraBadge": "SUPREMACY • 1529–34",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, commanding British documentary narrator accelerating into constitutional revolution, steady normal broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/ki_thomas_cromwell_holbein_frick.jpg",
+      "compareImages": [
+        {
+          "image": "/images/henry_viii_ministers/ki_thomas_cromwell_holbein_frick.jpg",
+          "label": "Thomas Cromwell • 1532–33",
+          "objectPosition": "50% 24%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/henry_viii_ministers/l07_b3_parliament_of_henry_viii_1523.jpg",
+          "label": "King in Parliament",
+          "objectPosition": "50% 42%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Into the breach stepped Thomas Cromwell. Using Acts of Parliament, Cromwell broke England’s ancient tie with Rome—declaring Henry Supreme Head of the Church of England in 1534.",
+      "ttsText": "Into the breach stepped Thomas Cromwell. Using Acts of Parliament, Cromwell broke England’s ancient tie with Rome—declaring Henry Supreme Head of the Church of England in fifteen thirty-four."
+    },
+    {
+      "id": "b8",
+      "label": "8. Scripture & Crown",
+      "eraBadge": "REFORMATION • 1535–39",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female archivist contrasting administrative machinery with court bloodshed, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
+      "compareImages": [
+        {
+          "image": "/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg",
+          "label": "Valor Ecclesiasticus • 1535",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
+          "label": "The Great Bible • 1539",
+          "objectPosition": "50% 46%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Cromwell surveyed Church wealth in 1535, placed an English Bible in every parish, and overhauled royal finance—yet Anne Boleyn died on the scaffold in 1536 before Jane Seymour bore Prince Edward.",
+      "ttsText": "Cromwell surveyed Church wealth in fifteen thirty-five, placed an English Bible in every parish, and overhauled royal finance—yet Anne Boleyn died on the scaffold in fifteen thirty-six before Jane Seymour bore Prince Edward."
+    },
+    {
+      "id": "b9",
+      "label": "9. Abbeys & Uprising",
+      "eraBadge": "DISSOLUTION • 1536–40",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator sweeping across northern England, steady energetic broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
+      "compareImages": [
+        {
+          "image": "/images/henry_viii_ministers/l11_b1_glastonbury_abbey_ruins.jpg",
+          "label": "Dissolved Abbey • Glastonbury",
+          "objectPosition": "50% 46%"
+        },
+        {
+          "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
+          "label": "Pontefract Castle • 1536 Rising",
+          "objectPosition": "50% 46%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.78,
+      "text": "As Crown agents dissolved England’s monasteries, northern fury erupted in 1536. Forty thousand Pilgrims of Grace marched under Robert Aske before broken royal pledges and Norfolk’s gallows crushed the rising.",
+      "ttsText": "As Crown agents dissolved England’s monasteries, northern fury erupted in fifteen thirty-six. Forty thousand Pilgrims of Grace marched under Robert Aske before broken royal pledges and Norfolk’s gallows crushed the rising."
+    },
+    {
+      "id": "b10",
+      "label": "10. Cleves & Tower Hill",
+      "eraBadge": "THE FALL • 1540",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/ki_duke_of_norfolk_holbein.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 28%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 28,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "By 1540, the failed Cleves marriage handed conservative rivals like the Duke of Norfolk their strike. Cromwell walked to Tower Hill—proving no chief minister outlasted the king’s fury.",
+      "ttsText": "By fifteen forty, the failed Cleves marriage handed conservative rivals like the Duke of Norfolk their strike. Cromwell walked to Tower Hill—proving no chief minister outlasted the king’s fury."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1509–1540 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/henry_viii_ministers/ki_henry_viii_holbein_thyssen.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 36%",
+      "startScale": 1.12,
+      "scale": 1,
+      "originX": 50,
+      "originY": 36,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "Between 1509 and 1540, who truly drove Tudor transformation—a ruthless monarch bending servants to his will, or Wolsey and Cromwell reshaping crown, law, and faith from within? You decide.",
+      "ttsText": "Between fifteen oh nine and fifteen forty, who truly drove Tudor transformation—a ruthless monarch bending servants to his will, or Wolsey and Cromwell reshaping crown, law, and faith from within? You decide."
+    }
+  ]
+}

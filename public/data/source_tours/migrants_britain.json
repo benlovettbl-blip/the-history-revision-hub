@@ -2,6 +2,352 @@
   "unitId": "migrants_britain",
   "version": 1,
   "tours": {
+    "migrants_britain_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:34)",
+      "matchSourceIds": [
+        "migrants_britain_unit_cover"
+      ],
+      "title": "Migrants in Britain & Notting Hill — The Big Story (c800–present)",
+      "eyebrow": "EDEXCEL GCSE PAPER 1 • c800–PRESENT",
+      "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+      "audio": "/audio/source_tours/migrants_britain_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/migrants_britain_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: Claes Jansz Visscher (1616, PD), Viking Ship Museum Oslo (CC BY 2.0), York Museums Trust (Coppergate Helmet, CC BY-SA 4.0), François Dubois (PD), Royal Ontario Museum (Spitalfields Silk, CC0), Hatfield Chase Survey (1662, PD), Ignatius Sancho Letters (1784, PD), Hackney Ayahs’ Home (PD), Library of Congress (Kindertransport 1938, PD), The National Archives (Windrush 1948 CC BY-SA 4.0; Mangrove Nine 1970, PD) & Wikimedia Commons (Clifford’s Tower PD, London Transport 1966 CC BY-SA 2.0, Rock Against Racism CC BY 2.0, Brick Lane CC BY 2.0)",
+      "durationSec": 154.3,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 1 • c800–PRESENT",
+        "title": "Migrants in Britain & Notting Hill",
+        "subtitle": "From Viking Jorvik to Windrush and Brick Lane: Why did people come—and how did Britain respond?"
+      },
+      "closingTitle": {
+        "eyebrow": "MIGRANTS IN BRITAIN • c800–PRESENT",
+        "title": "What shaped migrant life in Britain most—state demand and empire, or grassroots community and resistance?",
+        "tagline": "Five Key Topics • c800–Present • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What shaped migrant experience in Britain most across twelve centuries—government need for trade and labour, or community solidarity and grassroots resistance?",
+        "tip": "Pick one scene or artefact you just glimpsed—the Coppergate helmet, Spitalfields silk, the 1948 Windrush passenger list, or the 1970 Mangrove march—and share your 60-second instinct across all five Key Topics.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Medieval England (c800–c1500)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Early Modern England (c1500–c1700)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "18th & 19th Century (c1700–c1900)"
+          },
+          {
+            "index": 12,
+            "num": "KT4",
+            "title": "Modern Britain (c1900–present)"
+          },
+          {
+            "index": 16,
+            "num": "HE",
+            "title": "Notting Hill (c1948–c1970)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Myth",
+          "eraBadge": "c800–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "86% 40%",
+          "startScale": 2.05,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 13.1,
+          "durSec": 13.1,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 86,
+          "originY": 40,
+          "subtitle": "An isolated island kingdom cut off from the wider world until modern times—that is how old Britain is often imagined."
+        },
+        {
+          "id": "b2",
+          "label": "2. London, 1616",
+          "eraBadge": "LONDON • 1616",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "52% 48%",
+          "startSec": 13.18,
+          "speechStartSec": 13.18,
+          "speechEndSec": 25.88,
+          "durSec": 12.7,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Look again at London in 1616. Ocean-going merchant ships crowd the Thames beside streets already shaped by Flemish weavers, African trumpeters, and European traders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twelve Centuries",
+          "eraBadge": "MEDIEVAL TO MODERN • c800–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "46% 48%",
+          "startScale": 1.06,
+          "startSec": 25.88,
+          "speechStartSec": 26.02,
+          "speechEndSec": 39.21,
+          "durSec": 13.33,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Across twelve centuries—from Viking longships sailing northern rivers around 800 to post-war Caribbean campaigns—Britain was continually remade by crossings."
+        },
+        {
+          "id": "b4",
+          "label": "4. Jorvik & York",
+          "eraBadge": "MEDIEVAL • c800–1290",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
+              "label": "Coppergate Helmet • York",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+              "label": "Clifford’s Tower • York",
+              "objectPosition": "50% 42%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 39.87,
+          "speechStartSec": 39.93,
+          "speechEndSec": 54.68,
+          "durSec": 14.81,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Scandinavian craft turned York into thriving Jorvik—yet beneath Norman castle mounds like Clifford’s Tower, royal invitation ended in the 1190 massacre and 1290 Jewish expulsion."
+        },
+        {
+          "id": "b5",
+          "label": "5. Flight to Refuge",
+          "eraBadge": "EARLY MODERN • c1500–1700",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 54.72,
+          "speechStartSec": 54.78,
+          "speechEndSec": 65,
+          "durSec": 10.28,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "In early modern Europe, religious bloodshed drove Protestant refugees across the Channel. Flemish Strangers and French Huguenots brought vital skills to English towns."
+        },
+        {
+          "id": "b6",
+          "label": "6. Silk & Reclaimed Fens",
+          "eraBadge": "EARLY MODERN • 1626–1745",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+              "label": "Spitalfields Silk • 1745",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg",
+              "label": "Hatfield Chase Map • 1662",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 65.02,
+          "speechStartSec": 65.08,
+          "speechEndSec": 77.73,
+          "durSec": 12.71,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From dazzling brocaded silks woven in Spitalfields to Dutch drainage canals across Yorkshire marshes, newcomers transformed Britain’s economy—even as local guilds resisted."
+        },
+        {
+          "id": "b7",
+          "label": "7. Empire & Voices",
+          "eraBadge": "18th & 19th CENTURY • c1700–1900",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+              "label": "Ignatius Sancho • 1784",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+              "label": "Hackney Ayahs’ Home • c1900",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 77.79,
+          "speechStartSec": 77.85,
+          "speechEndSec": 90.63,
+          "durSec": 12.84,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Empire and industry drew millions more—from Westminster writer and voter Ignatius Sancho to Indian nannies in Hackney, Irish dockers, and Jewish tailors in London’s East End."
+        },
+        {
+          "id": "b8",
+          "label": "8. Refuge & Windrush",
+          "eraBadge": "MODERN BRITAIN • 1938–1948",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l13_src_c_empire_windrush_passenger_list_1948.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l13_src_a_kindertransport_harwich_dec_1938.jpg",
+              "label": "Kindertransport • Dec 1938",
+              "objectPosition": "50% 44%"
+            },
+            {
+              "image": "/images/migrants_britain/l13_src_c_empire_windrush_passenger_list_1948.jpg",
+              "label": "Windrush List • June 1948",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 90.67,
+          "speechStartSec": 90.73,
+          "speechEndSec": 105.26,
+          "durSec": 14.59,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Twentieth-century conflict brought Jewish Kindertransport children in 1938 and Empire Windrush passengers in 1948—invited to rebuild Britain’s transport, factories, and new NHS."
+        },
+        {
+          "id": "b9",
+          "label": "9. Work & Equality",
+          "eraBadge": "POST-WAR BRITAIN • 1950s–1978",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
+              "label": "London Transport • 1966",
+              "objectPosition": "42% 48%"
+            },
+            {
+              "image": "/images/migrants_britain/l14_b3_rock_against_racism_badge.jpg",
+              "label": "Rock Against Racism • 1978",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 105.34,
+          "speechStartSec": 105.4,
+          "speechEndSec": 118.17,
+          "durSec": 12.83,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Commonwealth crews kept buses and hospitals running—yet when barred by colour bars or met by street racism, boycotts and mass campaigns forced Race Relations laws into statute."
+        },
+        {
+          "id": "b10",
+          "label": "10. Notting Hill, 1948–70",
+          "eraBadge": "NOTTING HILL • c1948–1970",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 45%",
+          "startScale": 1.02,
+          "startSec": 118.65,
+          "speechStartSec": 118.97,
+          "speechEndSec": 134.86,
+          "durSec": 16.21,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In Notting Hill between 1948 and 1970, slum landlords, street riots, and police raids collided with Caribbean resilience, Carnival, and the Mangrove Nine march."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c800–PRESENT • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "45% 48%",
+          "startScale": 1.58,
+          "startSec": 135.16,
+          "speechStartSec": 135.71,
+          "speechEndSec": 150.5,
+          "durSec": 15.34,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "One East End building served Huguenot, Jewish, and Bengali worshippers in turn. What shaped migrant Britain most: state demand, or community resilience? You decide."
+        }
+      ]
+    },
     "mb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
