@@ -374,18 +374,20 @@
   .mono-photo-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1.8mm;
-    margin-bottom: 2.6mm;
+    gap: 2mm;
+    margin-bottom: 3.2mm;
   }
   .mono-photo-tile {
     border: 0.9pt solid #000000;
     background: #ffffff;
     position: relative;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
   .mono-photo-frame {
     position: relative;
-    height: 20.5mm;
+    height: 31mm;
     background: #ffffff;
     overflow: hidden;
     border-bottom: 0.7pt solid #000000;
@@ -408,30 +410,30 @@
     left: 0;
     background: #000000;
     color: #ffffff;
-    font-size: 7pt;
+    font-size: 7.2pt;
     font-weight: 800;
-    padding: 0.5mm 1.7mm;
+    padding: 0.5mm 1.8mm;
     line-height: 1.15;
   }
   .mono-photo-cap {
-    padding: 0.9mm 1.4mm;
-    font-size: 6.7pt;
+    padding: 1mm 1.5mm;
+    font-size: 6.85pt;
     font-weight: 800;
     line-height: 1.18;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    min-height: 6.2mm;
+    display: flex;
+    align-items: center;
   }
   .data-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 7.25pt;
-    line-height: 1.24;
+    font-size: 8.2pt;
+    line-height: 1.35;
   }
   .data-table th,
   .data-table td {
     border: 0.8pt solid #000000;
-    padding: 1.2mm 1.6mm;
+    padding: 1.8mm 2mm;
     vertical-align: top;
     text-align: left;
   }
@@ -439,94 +441,106 @@
     background: #f1f5f9;
     font-weight: 800;
     text-transform: uppercase;
-    font-size: 6.9pt;
+    font-size: 7.35pt;
   }
 
   /* Page 3: Criterion 7 Timeline, 5 Lenses & Quick Recall */
   .events-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1.8mm;
-    margin-bottom: 2.2mm;
+    gap: 2.2mm;
+    margin-bottom: 3.2mm;
   }
   .event-card {
     border: 0.9pt solid #000000;
-    padding: 1.5mm 2mm;
+    padding: 2.2mm 2.5mm;
     background: #f8fafc;
   }
   .event-date {
-    font-size: 7pt;
+    font-size: 7.9pt;
     font-weight: 800;
     text-transform: uppercase;
     border-bottom: 0.6pt solid #000000;
-    padding-bottom: 0.6mm;
-    margin-bottom: 0.9mm;
+    padding-bottom: 0.8mm;
+    margin-bottom: 1.1mm;
   }
   .event-text {
-    font-size: 7pt;
-    line-height: 1.24;
+    font-size: 7.9pt;
+    line-height: 1.33;
   }
   .lens-box {
     border: 0.9pt solid #000000;
-    padding: 1.8mm 2.6mm;
-    margin-bottom: 1.7mm;
+    padding: 2.7mm 3.2mm;
+    margin-bottom: 2.7mm;
     page-break-inside: avoid;
     break-inside: avoid;
   }
   .lens-box h4 {
-    margin: 0 0 0.7mm 0;
-    font-size: 8.2pt;
+    margin: 0 0 1mm 0;
+    font-size: 9pt;
     font-weight: 800;
     text-transform: uppercase;
   }
   .lens-box p {
     margin: 0;
-    font-size: 7.75pt;
-    line-height: 1.3;
+    font-size: 8.75pt;
+    line-height: 1.42;
   }
   .recall-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.8mm 3.5mm;
-    margin-top: 1.2mm;
+    gap: 2.4mm 4.5mm;
+    margin-top: 1.8mm;
   }
   .recall-item {
-    font-size: 7.4pt;
-    line-height: 1.24;
+    font-size: 8.15pt;
+    line-height: 1.32;
   }
   .recall-item .ruled-line {
-    height: 6.4mm;
+    height: 9.8mm;
   }
 
-  /* Page 4: Task B Fix the Tour-Guide Trap */
+  /* Page 4: Task A & Task B Fix the Tour-Guide Trap */
+  .p4-linker-table {
+    font-size: 8pt !important;
+    line-height: 1.32 !important;
+    margin-bottom: 3.2mm;
+  }
+  .p4-linker-table th,
+  .p4-linker-table td {
+    padding: 1.5mm 1.9mm !important;
+  }
   .fix-card {
     border: 0.9pt solid #000000;
-    padding: 1.7mm 2.4mm 1.5mm;
-    margin-bottom: 2.1mm;
+    padding: 2.3mm 2.8mm 2.1mm;
+    margin-bottom: 2.8mm;
   }
   .fix-weak {
-    font-size: 7.7pt;
-    line-height: 1.28;
-    margin-bottom: 0.6mm;
+    font-size: 8.2pt;
+    line-height: 1.32;
+    margin-bottom: 0.9mm;
   }
   .fix-lbl {
-    font-size: 7pt;
+    font-size: 7.3pt;
     font-weight: 800;
     text-transform: uppercase;
+  }
+  .fix-card .ruled-line {
+    height: 9.4mm;
   }
 
   /* Page 5: Factor Ranking & Verdict Box */
   .verdict-box {
     border: 1pt solid #000000;
-    padding: 2mm 2.8mm;
-    margin-bottom: 2.2mm;
+    padding: 2.2mm 2.8mm;
+    margin-bottom: 2.4mm;
     background: #f8fafc;
   }
   .rank-row {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 3mm;
-    font-size: 7.6pt;
+    font-size: 7.8pt;
     font-weight: 700;
     margin-bottom: 1.4mm;
   }
@@ -543,18 +557,18 @@
 
   .prompt-strip {
     border: 1.2pt solid #000000;
-    padding: 2.2mm 3mm;
-    margin-bottom: 2.4mm;
+    padding: 2.4mm 3mm;
+    margin-bottom: 2.6mm;
     background: #f8fafc;
-    font-size: 8.6pt;
-    line-height: 1.34;
+    font-size: 8.8pt;
+    line-height: 1.36;
   }
   .connectives-strip {
     border: 0.8pt dashed #000000;
-    padding: 1.6mm 2.4mm;
-    margin: 2mm 0 2.4mm 0;
-    font-size: 7.5pt;
-    line-height: 1.32;
+    padding: 1.8mm 2.6mm;
+    margin: 2.2mm 0 2.6mm 0;
+    font-size: 7.8pt;
+    line-height: 1.34;
   }
 
   /* Uniform 8.5mm Ruled Writing Lines */
@@ -568,52 +582,62 @@
     width: 100%;
   }
 
-  /* Page 8 Compact Answer Bank & Level 4 Model */
+  /* Page 8 Full-Legibility Answer Bank & Level 4 Model */
   .key-split-grid {
     display: grid;
     grid-template-columns: 1.45fr 1fr;
-    gap: 2.2mm;
-    margin-bottom: 2mm;
+    gap: 2.6mm;
+    margin-bottom: 2.3mm;
   }
   .key-card {
     border: 0.9pt solid #000000;
-    padding: 1.6mm 2.2mm;
+    padding: 2mm 2.5mm;
     background: #f8fafc;
-    font-size: 6.95pt;
-    line-height: 1.26;
+    font-size: 7.7pt;
+    line-height: 1.32;
   }
   .key-card-title {
-    font-size: 7.2pt;
+    font-size: 7.8pt;
     font-weight: 800;
     text-transform: uppercase;
-    margin-bottom: 1mm;
+    margin-bottom: 1.1mm;
     border-bottom: 0.6pt solid #000000;
-    padding-bottom: 0.6mm;
+    padding-bottom: 0.7mm;
   }
   .fixes-key-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.4mm 2.4mm;
-    margin-top: 1mm;
+    gap: 1.6mm 3mm;
+    margin-top: 1.1mm;
+  }
+  table.p8-ms-table {
+    font-size: 7.7pt;
+    line-height: 1.31;
+    margin-bottom: 2.3mm;
+  }
+  table.p8-ms-table th,
+  table.p8-ms-table td {
+    padding: 1.4mm 1.8mm;
   }
   .wagoll-print-box {
     border: 1pt solid #000000;
-    padding: 1.8mm 2.4mm;
-    margin-top: 1.8mm;
-    font-size: 7.15pt;
-    line-height: 1.28;
+    padding: 2.1mm 2.6mm;
+    margin-top: 0;
+    margin-bottom: 2.3mm;
+    font-size: 7.75pt;
+    line-height: 1.33;
   }
   .trap-print-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2.2mm;
-    margin-top: 1.8mm;
+    gap: 2.6mm;
+    margin-top: 0;
   }
   .trap-print-col {
     border: 0.9pt solid #000000;
-    padding: 1.8mm 2.2mm;
-    font-size: 7.05pt;
-    line-height: 1.26;
+    padding: 2.1mm 2.5mm;
+    font-size: 7.65pt;
+    line-height: 1.32;
   }
   .trap-print-col.is-upgrade {
     border-width: 1.3pt;
@@ -913,7 +937,7 @@
       </div>
     
 
-    <div class="lens-box" style="margin-top:auto;margin-bottom:0;">
+    <div class="lens-box" style="margin-top:0.6mm;margin-bottom:0;padding:2.5mm 3mm;">
       <h4>Quick-Fire Site Recall Check (Check Answers on Page 8)</h4>
       <div class="recall-grid">
         
@@ -967,7 +991,7 @@
       <strong>Task A — Feature &rarr; Big Picture Linker:</strong> Match each physical feature (1–6) to the wider argument (A–F) it proves. Write the letter in the centre box (answers on Page 8).
     </p>
 
-    <table class="data-table" style="margin-bottom:3mm;">
+    <table class="data-table p4-linker-table">
       <thead>
         <tr>
           <th style="width:44%;">Concrete Site Feature (1–6)</th>
@@ -1016,7 +1040,7 @@
       </tbody>
     </table>
 
-    <p style="margin:0 0 2mm 0;font-size:8pt;line-height:1.32;">
+    <p style="margin:0 0 2mm 0;font-size:8.1pt;line-height:1.34;">
       <strong>Task B — Fix the Tour-Guide Trap (Upgrade Level 2 &rarr; Level 4):</strong> Each weak sentence below only describes the site. Rewrite it in 1–2 sentences linking the feature directly to wider historical context and a key exam factor (compare models on Page 8).
     </p>
 
@@ -1108,7 +1132,7 @@
 
     <div style="font-size:8.2pt;font-weight:800;margin-bottom:1mm;">Start Your Timed 16-Mark Answer Here (Continue onto Page 6):</div>
     <div class="ruled-block">
-      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
     </div>
 
     <div class="page-footer">
@@ -1125,7 +1149,7 @@
     </div>
 
     <div class="ruled-block">
-      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
+      <div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div>
     </div>
 
     <div class="page-footer">
@@ -1141,35 +1165,35 @@
       <span class="page-header-meta">Prepare for Any Q4 Twist</span>
     </div>
 
-    <p style="margin:0 0 2.5mm 0;font-size:8.3pt;line-height:1.38;">
-      You never know which factor AQA will name in the exam statement. Plan a 3-point balanced response for each alternative angle below.
+    <p style="margin:0 0 3mm 0;font-size:8.5pt;line-height:1.4;">
+      You never know which factor AQA will name in the exam statement. Plan a balanced multi-factor response for each alternative angle below.
     </p>
 
     
-      <div class="lens-box" style="margin-bottom:3.5mm;">
+      <div class="lens-box alt-card" style="margin-bottom:3.2mm;padding:2.5mm 3mm;">
         <h4>Alternative Statement 2</h4>
         <p style="font-weight:700;margin-bottom:2mm;">‘Spanish mistakes and bad leadership were the main reason the Armada failed.’ How far does a study of the Spanish Armada support this statement? [16 marks]</p>
-        <div style="font-size:7.7pt;margin-bottom:1mm;"><strong>Key Site Feature Supporting Statement + Wider Link:</strong></div>
+        <div style="font-size:7.9pt;margin-bottom:0.8mm;"><strong>Key Site Features Supporting Statement + Wider Links:</strong></div>
         <div class="ruled-block"><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div></div>
-        <div style="font-size:7.7pt;margin:1.5mm 0 1mm 0;"><strong>Key Alternative Factor Shown by the Site + Verdict:</strong></div>
-        <div class="ruled-block"><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div></div>
+        <div style="font-size:7.9pt;margin:1.8mm 0 0.8mm 0;"><strong>Key Alternative Factors Shown by Site + Verdict:</strong></div>
+        <div class="ruled-block"><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div></div>
       </div>
     
-      <div class="lens-box" style="margin-bottom:3.5mm;">
+      <div class="lens-box alt-card" style="margin-bottom:3.2mm;padding:2.5mm 3mm;">
         <h4>Alternative Statement 3</h4>
         <p style="font-weight:700;margin-bottom:2mm;">‘Weather and geography played a greater part than English military tactics in defeating the Spanish Armada.’ How far does a study of the Spanish Armada support this statement? [16 marks]</p>
-        <div style="font-size:7.7pt;margin-bottom:1mm;"><strong>Key Site Feature Supporting Statement + Wider Link:</strong></div>
+        <div style="font-size:7.9pt;margin-bottom:0.8mm;"><strong>Key Site Features Supporting Statement + Wider Links:</strong></div>
         <div class="ruled-block"><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div></div>
-        <div style="font-size:7.7pt;margin:1.5mm 0 1mm 0;"><strong>Key Alternative Factor Shown by the Site + Verdict:</strong></div>
-        <div class="ruled-block"><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div></div>
+        <div style="font-size:7.9pt;margin:1.8mm 0 0.8mm 0;"><strong>Key Alternative Factors Shown by Site + Verdict:</strong></div>
+        <div class="ruled-block"><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div><div class="ruled-line"></div></div>
       </div>
     
 
-    <div class="lens-box" style="margin-top:auto;">
+    <div class="lens-box" style="margin-top:0;margin-bottom:0;padding:2.5mm 3mm;">
       <h4>Student Self-Check Before Handing In</h4>
-      <table class="data-table">
+      <table class="data-table" style="font-size:8pt;line-height:1.34;">
         <tbody>
-          <tr><td style="width:8%;text-align:center;">&#9744;</td><td>I used at least <strong>4 specific physical details</strong> from The Spanish Armada (1588) (layout, materials, terrain, buildings, or events).</td></tr>
+          <tr><td style="width:7%;text-align:center;">&#9744;</td><td>I used at least <strong>4 specific physical details</strong> from The Spanish Armada (1588) (layout, materials, terrain, buildings, or events).</td></tr>
           <tr><td style="text-align:center;">&#9744;</td><td>I explicitly linked every site detail to <strong>wider historical context</strong> (zero pure tour-guide description).</td></tr>
           <tr><td style="text-align:center;">&#9744;</td><td>I evaluated both the <strong>named factor in the statement</strong> AND at least <strong>two other factors</strong> shown by the site.</td></tr>
           <tr><td style="text-align:center;">&#9744;</td><td>I finished with a clear, sustained <strong>Level 4 judgement</strong> weighing how far the site supports the statement.</td></tr>
@@ -1197,13 +1221,13 @@
       </div>
       <div class="key-card">
         <div class="key-card-title">Page 4 Task A Linker Key</div>
-        <div style="font-weight:700;margin-bottom:1.5mm;">1→C  |  2→B  |  3→A  |  4→F  |  5→E  |  6→D</div>
-        <div style="font-size:6.6pt;border-top:0.5pt dashed #000000;padding-top:1mm;">Check your Page 4 matches above before grading your Question 4 essay.</div>
+        <div style="font-weight:700;margin-bottom:2mm;font-size:8.4pt;">1→C  |  2→B  |  3→A  |  4→F  |  5→E  |  6→D</div>
+        <div style="font-size:7.4pt;border-top:0.5pt dashed #000000;padding-top:1.4mm;">Match each concrete physical detail on Page 4 to the wider AQA theme it proves before drafting your essay.</div>
       </div>
     </div>
 
     
-      <div class="key-card" style="margin-bottom:2mm;background:#ffffff;">
+      <div class="key-card" style="margin-bottom:2.6mm;background:#ffffff;">
         <div class="key-card-title">Page 4 Task B — Model Level 4 Upgrades (Feature &rarr; Context &rarr; Factor)</div>
         <div class="fixes-key-grid">
           <div><strong>1:</strong> Hawkins’s low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s escort strategy relied upon.</div><div><strong>2:</strong> The midnight Calais fireships forced panicked Spanish captains to cut anchor cables, shattering Medina Sidonia’s protective crescent and leaving ships defenceless against later Atlantic gales.</div><div><strong>3:</strong> Shallow Flemish shoals combined with Justin of Nassau’s Dutch flyboats under the 1585 Treaty of Nonsuch severed Spain’s naval escort from its 17,000-man Flanders invasion army.</div><div><strong>4:</strong> Elizabeth’s 9 August Tilbury appearance alongside militia defences projected fearless Protestant majesty and cemented domestic loyalty just as Gravelines ended invasion peril.</div>
@@ -1211,40 +1235,40 @@
       </div>
     
 
-    <table class="data-table" style="margin-bottom:1.8mm;font-size:6.95pt;line-height:1.24;">
+    <table class="data-table p8-ms-table">
       <thead>
         <tr>
-          <th style="width:14%;padding:1mm 1.5mm;">AQA Level</th>
-          <th style="width:12%;padding:1mm 1.5mm;">Marks</th>
-          <th style="width:74%;padding:1mm 1.5mm;">AQA 8145/2B Question 4 Descriptor (AO1 + AO2 · 0 SPaG)</th>
+          <th style="width:14%;">AQA Level</th>
+          <th style="width:12%;">Marks</th>
+          <th style="width:74%;">AQA 8145/2B Question 4 Descriptor (AO1 + AO2 · 0 SPaG)</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td style="padding:1mm 1.5mm;"><strong>Level 4</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>13–16</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>Complex explanation of consequences/change/causation</strong> linking specific physical details directly to wider context across multiple factors, reaching a sustained judgement.</td>
+          <td><strong>Level 4</strong></td>
+          <td><strong>13–16</strong></td>
+          <td><strong>Complex explanation of consequences/change/causation</strong> linking specific physical details directly to wider context across multiple factors, reaching a sustained judgement.</td>
         </tr>
         <tr>
-          <td style="padding:1mm 1.5mm;"><strong>Level 3</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>9–12</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>Developed explanation</strong> of the named factor and at least one other factor using accurate knowledge of the site and its wider historical context.</td>
+          <td><strong>Level 3</strong></td>
+          <td><strong>9–12</strong></td>
+          <td><strong>Developed explanation</strong> of the named factor and at least one other factor using accurate knowledge of the site and its wider historical context.</td>
         </tr>
         <tr>
-          <td style="padding:1mm 1.5mm;"><strong>Level 2</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>5–8</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>Simple explanation</strong> of one or more factors using relevant details, OR detailed site description with only limited links to wider historical context.</td>
+          <td><strong>Level 2</strong></td>
+          <td><strong>5–8</strong></td>
+          <td><strong>Simple explanation</strong> of one or more factors using relevant details, OR detailed site description with only limited links to wider historical context.</td>
         </tr>
         <tr>
-          <td style="padding:1mm 1.5mm;"><strong>Level 1</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>1–4</strong></td>
-          <td style="padding:1mm 1.5mm;"><strong>Basic narrative or tour-guide description</strong> of physical features with minimal contextual explanation.</td>
+          <td><strong>Level 1</strong></td>
+          <td><strong>1–4</strong></td>
+          <td><strong>Basic narrative or tour-guide description</strong> of physical features with minimal contextual explanation.</td>
         </tr>
       </tbody>
     </table>
 
     <div class="wagoll-print-box">
-      <div style="font-size:7.3pt;font-weight:800;text-transform:uppercase;margin-bottom:0.9mm;">
+      <div style="font-size:8pt;font-weight:800;text-transform:uppercase;margin-bottom:1.1mm;">
         Level 4 Sustained Judgement Model (Statement 1)
       </div>
       <p style="margin:0;">Superior English ship design and gunnery were indispensable because race-built galleons and four-wheeled carriages enabled Howard and Drake to seize the weather gauge, survive the Channel running fight, and cripple Spanish ships at Gravelines. However, English engineering alone did not defeat the Armada: without the Dutch blockade trapping Parma behind shallow Flemish sandbanks, without the bold tactical shock of midnight fireships at Calais, and without Philip II&#39;s fatal lack of a friendly northern port, Spain might still have landed troops. Ultimately, English naval design and tactics created the crisis at Calais and Gravelines, while Dutch geography and September Atlantic storms converted tactical repulse into catastrophic Spanish ruin.</p>
@@ -1253,14 +1277,14 @@
     
       <div class="trap-print-grid">
         <div class="trap-print-col">
-          <div style="font-size:7.1pt;font-weight:800;text-transform:uppercase;margin-bottom:0.8mm;">&#9888; The Tour-Guide Trap (Level 2 · 6/16)</div>
-          <p style="margin:0 0 1mm 0;">English ships were much faster than Spanish ships during the Armada in 1588. They were race-built galleons with lower castles, and their cannons sat on four-wheeled carriages instead of two-wheeled ones. At the Battle of Gravelines on 8 August, the English sailed close to the Spanish and fired lots of broadsides. Also, the English sent eight fireships into Calais at midnight, which made the Spanish cut their anchors and scatter.</p>
-          <div style="font-size:6.8pt;border-top:0.6pt dashed #000000;padding-top:0.8mm;"><strong>Why capped:</strong> This stays in Level 2 because it only describes what the ships, guns, and fireships did—it never explains how they connect to wider Elizabethan naval policy, strategy, or competing factors.</div>
+          <div style="font-size:7.8pt;font-weight:800;text-transform:uppercase;margin-bottom:1mm;">&#9888; The Tour-Guide Trap (Level 2 · 6/16)</div>
+          <p style="margin:0 0 1.3mm 0;">English ships were much faster than Spanish ships during the Armada in 1588. They were race-built galleons with lower castles, and their cannons sat on four-wheeled carriages instead of two-wheeled ones. At the Battle of Gravelines on 8 August, the English sailed close to the Spanish and fired lots of broadsides. Also, the English sent eight fireships into Calais at midnight, which made the Spanish cut their anchors and scatter.</p>
+          <div style="font-size:7.4pt;border-top:0.6pt dashed #000000;padding-top:1mm;"><strong>Why capped:</strong> This stays in Level 2 because it only describes what the ships, guns, and fireships did—it never explains how they connect to wider Elizabethan naval policy, strategy, or competing factors.</div>
         </div>
         <div class="trap-print-col is-upgrade">
-          <div style="font-size:7.1pt;font-weight:800;text-transform:uppercase;margin-bottom:0.8mm;">&#10003; Level 4 Analytical Upgrade (15–16/16)</div>
-          <p style="margin:0 0 1mm 0;">Hawkins’s ship design was decisive because low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s strategy depended upon. Paired with four-wheeled carriages at Gravelines, faster reloading inflicted fatal hull damage before Medina Sidonia could regroup. Yet naval engineering cannot explain the defeat alone: Elizabeth’s 1585 Treaty of Nonsuch brought Dutch flyboats to blockade Parma behind shallow Flemish shoals, while Calais panic cost Spain the anchors needed to survive September’s Atlantic storms.</p>
-          <div style="font-size:6.8pt;border-top:0.6pt dashed #000000;padding-top:0.8mm;"><strong>Why Level 4:</strong> Every physical detail (race-built hulls, four-wheeled carriages, Flemish shoals) is explicitly bridged to wider Elizabethan politics and weighed against rival factors.</div>
+          <div style="font-size:7.8pt;font-weight:800;text-transform:uppercase;margin-bottom:1mm;">&#10003; Level 4 Analytical Upgrade (15–16/16)</div>
+          <p style="margin:0 0 1.3mm 0;">Hawkins’s ship design was decisive because low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s strategy depended upon. Paired with four-wheeled carriages at Gravelines, faster reloading inflicted fatal hull damage before Medina Sidonia could regroup. Yet naval engineering cannot explain the defeat alone: Elizabeth’s 1585 Treaty of Nonsuch brought Dutch flyboats to blockade Parma behind shallow Flemish shoals, while Calais panic cost Spain the anchors needed to survive September’s Atlantic storms.</p>
+          <div style="font-size:7.4pt;border-top:0.6pt dashed #000000;padding-top:1mm;"><strong>Why Level 4:</strong> Every physical detail (race-built hulls, four-wheeled carriages, Flemish shoals) is explicitly bridged to wider Elizabethan politics and weighed against rival factors.</div>
         </div>
       </div>
     
@@ -1282,6 +1306,188 @@
           });
         }
       } catch (e) {}
+
+      window.__fitAqaPackPages = function () {
+      if (window.__aqaFitDone) return;
+      window.__aqaFitDone = true;
+      try {
+        var pages = Array.from(document.querySelectorAll('.a4-page'));
+        function getStats(el) {
+          if (!el) return { overflow: 0, gap: 0 };
+          var footer = el.querySelector('.page-footer, .cv-foot');
+          var children = Array.from(el.children).filter(function (c) {
+            return c !== footer;
+          });
+          var last = children[children.length - 1];
+          var fRect = footer ? footer.getBoundingClientRect() : null;
+          var lRect = last ? last.getBoundingClientRect() : null;
+          return {
+            overflow: Math.max(0, Math.round(el.scrollHeight - el.clientHeight)),
+            gap: fRect && lRect ? Math.round(fRect.top - lRect.bottom) : 0,
+          };
+        }
+
+        // Page 2: grow photo frames and table padding cleanly until balanced
+        var p2 = pages[1];
+        if (p2) {
+          var frames = Array.from(p2.querySelectorAll('.mono-photo-frame'));
+          var tds = Array.from(p2.querySelectorAll('.data-table th, .data-table td'));
+          var frameH = frames[0] ? parseFloat(getComputedStyle(frames[0]).height) : 109;
+          var padV = tds[0] ? parseFloat(getComputedStyle(tds[0]).paddingTop) : 6;
+          for (var i2 = 0; i2 < 24; i2++) {
+            var s2 = getStats(p2);
+            if (s2.overflow > 0 || s2.gap <= 38) break;
+            var prevH = frameH;
+            var prevP = padV;
+            frameH += 2.5;
+            padV += 0.45;
+            frames.forEach(function (f) { f.style.height = frameH + 'px'; });
+            tds.forEach(function (c) {
+              c.style.paddingTop = padV + 'px';
+              c.style.paddingBottom = padV + 'px';
+            });
+            if (getStats(p2).overflow > 0) {
+              frames.forEach(function (f) { f.style.height = prevH + 'px'; });
+              tds.forEach(function (c) {
+                c.style.paddingTop = prevP + 'px';
+                c.style.paddingBottom = prevP + 'px';
+              });
+              break;
+            }
+          }
+        }
+
+        // Page 3: gently balance recall writing pitch + lens spacing
+        var p3 = pages[2];
+        if (p3) {
+          var p3Lines = Array.from(p3.querySelectorAll('.recall-item .ruled-line'));
+          var p3Grid = p3.querySelector('.recall-grid');
+          var l3H = p3Lines[0] ? parseFloat(getComputedStyle(p3Lines[0]).height) : 37;
+          var g3R = p3Grid ? parseFloat(getComputedStyle(p3Grid).rowGap) : 9;
+          for (var i3 = 0; i3 < 16; i3++) {
+            var s3 = getStats(p3);
+            if (s3.overflow > 0 || s3.gap <= 36) break;
+            var prevL3 = l3H;
+            var prevG3 = g3R;
+            l3H += 1.4;
+            g3R += 0.8;
+            p3Lines.forEach(function (ln) { ln.style.height = l3H + 'px'; });
+            if (p3Grid) p3Grid.style.rowGap = g3R + 'px';
+            if (getStats(p3).overflow > 0) {
+              p3Lines.forEach(function (ln) { ln.style.height = prevL3 + 'px'; });
+              if (p3Grid) p3Grid.style.rowGap = prevG3 + 'px';
+              break;
+            }
+          }
+        }
+
+        // Page 4: expand Task B writing height cleanly when Page 4 has spare room
+        var p4 = pages[3];
+        if (p4) {
+          var p4Lines = Array.from(p4.querySelectorAll('.fix-card .ruled-line'));
+          var p4Cards = Array.from(p4.querySelectorAll('.fix-card'));
+          var l4H = p4Lines[0] ? parseFloat(getComputedStyle(p4Lines[0]).height) : 35.5;
+          var m4B = p4Cards[0] ? parseFloat(getComputedStyle(p4Cards[0]).marginBottom) : 10.5;
+          for (var i4 = 0; i4 < 18; i4++) {
+            var s4 = getStats(p4);
+            if (s4.overflow > 0 || s4.gap <= 34) break;
+            var prevL4 = l4H;
+            var prevM4 = m4B;
+            l4H += 1.4;
+            m4B += 0.6;
+            p4Lines.forEach(function (ln) { ln.style.height = l4H + 'px'; });
+            p4Cards.forEach(function (cd) { cd.style.marginBottom = m4B + 'px'; });
+            if (getStats(p4).overflow > 0) {
+              p4Lines.forEach(function (ln) { ln.style.height = prevL4 + 'px'; });
+              p4Cards.forEach(function (cd) { cd.style.marginBottom = prevM4 + 'px'; });
+              break;
+            }
+          }
+        }
+
+        // Page 7: balance Alt Statements ruled pitch when gap > 34px
+        var p7 = pages[6];
+        if (p7) {
+          var p7Lines = Array.from(p7.querySelectorAll('.alt-card .ruled-line'));
+          var p7Cards = Array.from(p7.querySelectorAll('.alt-card'));
+          var l7H = p7Lines[0] ? parseFloat(getComputedStyle(p7Lines[0]).height) : 32;
+          var m7B = p7Cards[0] ? parseFloat(getComputedStyle(p7Cards[0]).marginBottom) : 10;
+          for (var i7 = 0; i7 < 16; i7++) {
+            var s7 = getStats(p7);
+            if (s7.overflow > 0 || s7.gap <= 32) break;
+            var prevL7 = l7H;
+            var prevM7 = m7B;
+            l7H += 1.2;
+            m7B += 0.8;
+            p7Lines.forEach(function (ln) { ln.style.height = l7H + 'px'; });
+            p7Cards.forEach(function (cd) { cd.style.marginBottom = m7B + 'px'; });
+            if (getStats(p7).overflow > 0) {
+              p7Lines.forEach(function (ln) { ln.style.height = prevL7 + 'px'; });
+              p7Cards.forEach(function (cd) { cd.style.marginBottom = prevM7 + 'px'; });
+              break;
+            }
+          }
+        }
+
+        // Page 8: grow key cards, mark scheme table, WAGOLL & traps cleanly up to max readable size
+        var p8 = pages[7];
+        if (p8) {
+          var boxes = Array.from(p8.querySelectorAll('.key-card, .wagoll-print-box, .trap-print-col'));
+          var tbl = p8.querySelector('.p8-ms-table');
+          var tCells = tbl ? Array.from(tbl.querySelectorAll('th, td')) : [];
+          var mbEls = Array.from(p8.querySelectorAll('.key-split-grid, .p8-ms-table, .wagoll-print-box'));
+          var bFont = 7.7;
+          var bLine = 1.32;
+          var bPad = 2.05;
+          var tFont = 7.7;
+          var tPad = 1.4;
+          var mb = 2.3;
+          for (var i8 = 0; i8 < 20; i8++) {
+            var s8 = getStats(p8);
+            if (s8.overflow > 0 || s8.gap <= 32) break;
+            var pBF = bFont, pBL = bLine, pBP = bPad, pTF = tFont, pTP = tPad, pMB = mb;
+            bFont += 0.06;
+            bLine += 0.012;
+            bPad += 0.14;
+            tFont += 0.05;
+            tPad += 0.1;
+            mb += 0.16;
+            boxes.forEach(function (b) {
+              b.style.fontSize = bFont + 'pt';
+              b.style.lineHeight = String(bLine);
+              b.style.paddingTop = bPad + 'mm';
+              b.style.paddingBottom = bPad + 'mm';
+            });
+            if (tbl) tbl.style.fontSize = tFont + 'pt';
+            tCells.forEach(function (c) {
+              c.style.paddingTop = tPad + 'mm';
+              c.style.paddingBottom = tPad + 'mm';
+            });
+            mbEls.forEach(function (m) { m.style.marginBottom = mb + 'mm'; });
+            if (getStats(p8).overflow > 0) {
+              boxes.forEach(function (b) {
+                b.style.fontSize = pBF + 'pt';
+                b.style.lineHeight = String(pBL);
+                b.style.paddingTop = pBP + 'mm';
+                b.style.paddingBottom = pBP + 'mm';
+              });
+              if (tbl) tbl.style.fontSize = pTF + 'pt';
+              tCells.forEach(function (c) {
+                c.style.paddingTop = pTP + 'mm';
+                c.style.paddingBottom = pTP + 'mm';
+              });
+              mbEls.forEach(function (m) { m.style.marginBottom = pMB + 'mm'; });
+              break;
+            }
+          }
+        }
+      } catch (e) {}
+      };
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () { window.__fitAqaPackPages(); });
+      } else {
+        window.__fitAqaPackPages();
+      }
     })();
   </script>
 </body>

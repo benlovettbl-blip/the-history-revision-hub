@@ -304,6 +304,28 @@
           }
         ],
         "modelJudgement": "While its imported Caen stone, Council Chamber, and Romanesque chapel certainly broadcast unmatched royal status, those displays sat atop a stark military fortress: thick windowless basements, first-floor entrances, and Rufus's 1097 outer wall reveal that Norman kings never stopped guarding against sudden English or baronial resistance."
+      },
+      {
+        "statement": "‘The White Tower reveals that Norman kings relied more on royal display and Church prestige than raw force to govern England.’ How far does a study of the White Tower support this statement?",
+        "cards": [
+          {
+            "text": "Upper royal apartments with dressed fireplaces host feudal councils while gleaming Caen stone broadcast royal majesty over London.",
+            "bucket": "supports"
+          },
+          {
+            "text": "St John’s Chapel fused Norman kingship with Archbishop Lanfranc’s Romanesque Church reform in pale imported Normandy stone.",
+            "bucket": "supports"
+          },
+          {
+            "text": "Constructed right inside London’s Roman corner after 1067–75 revolts with 4.6-metre ragstone walls to dominate hostile citizens.",
+            "bucket": "other"
+          },
+          {
+            "text": "A first-floor doorway with removable stairs, clockwise spiral stairs, internal spine wall, and basement siege well ensured garrison survival.",
+            "bucket": "other"
+          }
+        ],
+        "modelJudgement": "Royal state apartments and St John’s Chapel prove the White Tower projected feudal legitimacy and Christian sanction across London. However, following the 1067–75 revolts, brute military intimidation—4.6-metre ragstone walls, removable stairs, and an internal siege well—remained the indispensable foundation of Norman rule."
       }
     ]
   },

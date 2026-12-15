@@ -717,6 +717,81 @@ const PRINT_PEDAGOGY = {
   },
 };
 
+const EXTRA_STATEMENTS = {
+  aqa_he_norman_2027_battle_of_hastings: {
+    statement:
+      '‘Luck and Anglo-Saxon exhaustion mattered more than Norman planning in deciding the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement?',
+    cards: [
+      {
+        text: 'Harold’s forced march roughly 190 miles south straight after Stamford Bridge left his housecarls fatigued and missing Edwin and Morcar’s northern levies.',
+        bucket: 'supports',
+      },
+      {
+        text: 'Breton cavalry panic and King Harold’s late-afternoon death broke English resistance at a critical moment when Senlac’s summit still held.',
+        bucket: 'supports',
+      },
+      {
+        text: 'Duke William’s coastal fortification of Pevensey and Hastings baited Harold into fighting immediately rather than starving the invaders out.',
+        bucket: 'other',
+      },
+      {
+        text: 'Combined-arms Norman waves of high-angle archers and cavalry feigned retreats deliberately exploited Senlac’s exposed lower flanks.',
+        bucket: 'other',
+      },
+    ],
+    modelJudgement:
+      'Anglo-Saxon exhaustion after Stamford Bridge and sudden battlefield fortunes clearly shaped Hastings, yet Norman strategic planning turned those advantages into conquest: fortifying Pevensey forced a rapid battle, while combined-arms feigned retreats broke the shieldwall atop Senlac Ridge.',
+  },
+  aqa_he_norman_2028_white_tower: {
+    statement:
+      '‘The White Tower reveals that Norman kings relied more on royal display and Church prestige than raw force to govern England.’ How far does a study of the White Tower support this statement?',
+    cards: [
+      {
+        text: 'Upper royal apartments with dressed fireplaces host feudal councils while gleaming Caen stone broadcast royal majesty over London.',
+        bucket: 'supports',
+      },
+      {
+        text: 'St John’s Chapel fused Norman kingship with Archbishop Lanfranc’s Romanesque Church reform in pale imported Normandy stone.',
+        bucket: 'supports',
+      },
+      {
+        text: 'Constructed right inside London’s Roman corner after 1067–75 revolts with 4.6-metre ragstone walls to dominate hostile citizens.',
+        bucket: 'other',
+      },
+      {
+        text: 'A first-floor doorway with removable stairs, clockwise spiral stairs, internal spine wall, and basement siege well ensured garrison survival.',
+        bucket: 'other',
+      },
+    ],
+    modelJudgement:
+      'Royal state apartments and St John’s Chapel prove the White Tower projected feudal legitimacy and Christian sanction across London. However, following the 1067–75 revolts, brute military intimidation—4.6-metre ragstone walls, removable stairs, and an internal siege well—remained the indispensable foundation of Norman rule.',
+  },
+  aqa_he_norman_2029_castle_acre_priory: {
+    statement:
+      '‘Castle Acre Priory shows that Norman monasteries existed mainly to serve the local community through charity and hygiene.’ How far does a study of Castle Acre Priory support this statement?',
+    cards: [
+      {
+        text: 'The flint outer Gatehouse distributed daily bread and alms to poor Norfolk villagers and sheltered passing pilgrims along Peddars Way.',
+        bucket: 'supports',
+      },
+      {
+        text: 'Diverting the River Nar straight beneath the stone reredorter latrines maintained clean communal hygiene and nourished infirmary herb gardens.',
+        bucket: 'supports',
+      },
+      {
+        text: 'Moving French Cluniac monks near Warenne’s castle centred the priory on nonstop intercessory Latin prayer for founder souls in purgatory.',
+        bucket: 'other',
+      },
+      {
+        text: 'Importing Barnack limestone for the Romanesque West Front and Prior’s Lodging displayed baronial feudal wealth and Lanfranc’s Church order.',
+        bucket: 'other',
+      },
+    ],
+    modelJudgement:
+      'Daily gatehouse charity and advanced River Nar drainage demonstrate genuine monastic social care and hygiene. Yet Castle Acre’s core purpose remained aristocratic salvation and Cluniac prestige: chanting eight daily prayer offices for the Warenne dynasty inside an ostentatious Barnack-stone monument beside their baronial fortress.',
+  },
+};
+
 let totalHotspotsUpdated = 0;
 for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
   const filePath = path.join(SITES_DIR, `${siteId}.json`);
@@ -728,6 +803,9 @@ for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
     data.keyEventsStrip = PRINT_PEDAGOGY[siteId].keyEventsStrip;
     data.quickRecallChecks = PRINT_PEDAGOGY[siteId].quickRecallChecks;
     data.tourGuideFixes = PRINT_PEDAGOGY[siteId].tourGuideFixes;
+  }
+  if (EXTRA_STATEMENTS[siteId] && Array.isArray(data.essay_sandbox?.statements) && data.essay_sandbox.statements.length < 3) {
+    data.essay_sandbox.statements.push(EXTRA_STATEMENTS[siteId]);
   }
   if (VISUAL_OVERRIDES[siteId] && data.visual) {
     Object.assign(data.visual, VISUAL_OVERRIDES[siteId]);

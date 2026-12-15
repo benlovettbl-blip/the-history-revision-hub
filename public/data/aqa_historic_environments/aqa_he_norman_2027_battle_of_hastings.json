@@ -370,6 +370,28 @@
           }
         ],
         "modelJudgement": "Terrain on Senlac Ridge dictated how the battle was fought and initially protected Harold's exhausted men for hours, yet geography alone could not win the day: William's combined-arms tactics and Harold's fateful rush from Stamford Bridge ultimately decided who held the ridge at nightfall."
+      },
+      {
+        "statement": "‘Luck and Anglo-Saxon exhaustion mattered more than Norman planning in deciding the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement?",
+        "cards": [
+          {
+            "text": "Harold’s forced march roughly 190 miles south straight after Stamford Bridge left his housecarls fatigued and missing Edwin and Morcar’s northern levies.",
+            "bucket": "supports"
+          },
+          {
+            "text": "Breton cavalry panic and King Harold’s late-afternoon death broke English resistance at a critical moment when Senlac’s summit still held.",
+            "bucket": "supports"
+          },
+          {
+            "text": "Duke William’s coastal fortification of Pevensey and Hastings baited Harold into fighting immediately rather than starving the invaders out.",
+            "bucket": "other"
+          },
+          {
+            "text": "Combined-arms Norman waves of high-angle archers and cavalry feigned retreats deliberately exploited Senlac’s exposed lower flanks.",
+            "bucket": "other"
+          }
+        ],
+        "modelJudgement": "Anglo-Saxon exhaustion after Stamford Bridge and sudden battlefield fortunes clearly shaped Hastings, yet Norman strategic planning turned those advantages into conquest: fortifying Pevensey forced a rapid battle, while combined-arms feigned retreats broke the shieldwall atop Senlac Ridge."
       }
     ]
   },

@@ -304,6 +304,28 @@
           }
         ],
         "modelJudgement": "A study of Castle Acre Priory strongly confirms that continental Cluniac reform reshaped English monasticism through French superiors, Latin worship, and disciplined stone cloisters; nevertheless, its foundation and scale depended equally on Norman aristocratic patronage and feudal lordship, linking spiritual reform permanently to the Warenne barony."
+      },
+      {
+        "statement": "‘Castle Acre Priory shows that Norman monasteries existed mainly to serve the local community through charity and hygiene.’ How far does a study of Castle Acre Priory support this statement?",
+        "cards": [
+          {
+            "text": "The flint outer Gatehouse distributed daily bread and alms to poor Norfolk villagers and sheltered passing pilgrims along Peddars Way.",
+            "bucket": "supports"
+          },
+          {
+            "text": "Diverting the River Nar straight beneath the stone reredorter latrines maintained clean communal hygiene and nourished infirmary herb gardens.",
+            "bucket": "supports"
+          },
+          {
+            "text": "Moving French Cluniac monks near Warenne’s castle centred the priory on nonstop intercessory Latin prayer for founder souls in purgatory.",
+            "bucket": "other"
+          },
+          {
+            "text": "Importing Barnack limestone for the Romanesque West Front and Prior’s Lodging displayed baronial feudal wealth and Lanfranc’s Church order.",
+            "bucket": "other"
+          }
+        ],
+        "modelJudgement": "Daily gatehouse charity and advanced River Nar drainage demonstrate genuine monastic social care and hygiene. Yet Castle Acre’s core purpose remained aristocratic salvation and Cluniac prestige: chanting eight daily prayer offices for the Warenne dynasty inside an ostentatious Barnack-stone monument beside their baronial fortress."
       }
     ]
   },
