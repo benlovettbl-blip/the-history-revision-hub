@@ -7,7 +7,7 @@
  * Strictly adheres to Institutional Neutrality and Zero AI Educational Jargon.
  */
 
-import { resolveAudioUrl } from './engine/assets.js';
+import { getAssetUrl, resolveAudioUrl } from './engine/assets.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 import { resolveBoardStructureGuide } from './engine/stage5_board_configs.js';
 
@@ -579,7 +579,7 @@ function renderMobileStoryCarouselSlide() {
             slide.img
               ? `
             <div class="msc-img-frame">
-              <img src="${escapeCarouselAttr(slide.img)}" alt="${escapeCarouselAttr(slide.heading)}" class="msc-archival-img" />
+              <img src="${escapeCarouselAttr(getAssetUrl(slide.img))}" alt="${escapeCarouselAttr(slide.heading)}" class="msc-archival-img" />
             </div>
           `
               : ''
@@ -1683,7 +1683,7 @@ function renderCurrentItem() {
   const btnNext = modal.querySelector('#infographic-btn-next');
 
   // Set image src
-  img.src = currentItem.image;
+  img.src = getAssetUrl(currentItem.image);
   img.alt = currentItem.title || 'Infographic';
 
   // Set titles and labels

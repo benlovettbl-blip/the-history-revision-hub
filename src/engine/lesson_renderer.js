@@ -4082,7 +4082,7 @@ export function renderLesson(lesson) {
         <figure class="interactive-hotspot-map-container stage-hook-map-card stage-hook-map-compact" id="${mapId}-wrapper">
           <div class="hotspot-map-viewport stage-hook-compact-viewport" id="${mapId}-viewport" title="Click map or any pin to open Interactive Map">
             <div class="hotspot-map-stage" style="position: relative; display: inline-block; max-width: 100%; max-height: ${stageImgMaxH}; line-height: 0; cursor: zoom-in;">
-              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" loading="lazy" decoding="async" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
+              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" width="1080" height="740" loading="eager" decoding="async" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
               ${hotspots
                 .map((spot, sIdx) => {
                   const isFirst = sIdx === 0;

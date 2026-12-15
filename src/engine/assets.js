@@ -1,3 +1,5 @@
+import { MOBILE_WEBP_SVG_MAPS } from '../data/mobile_webp_maps_manifest.js';
+
 const RAW_AUDIO_CDN_URL = import.meta.env?.VITE_AUDIO_CDN_URL;
 const IS_PROD = Boolean(import.meta.env && import.meta.env.PROD);
 export const AUDIO_CDN_ORIGIN =
@@ -76,6 +78,31 @@ export function resolvePdfUrl(path) {
   return normalized;
 }
 
+function shouldPreferMobileRasterMaps() {
+  if (typeof window === 'undefined') return false;
+  // Never swap to raster during print/PDF rendering
+  if (window.matchMedia && window.matchMedia('print').matches) return false;
+  if (window.innerWidth > 0 && window.innerWidth <= 1024) return true;
+  if (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) return true;
+  if (typeof navigator !== 'undefined') {
+    if (navigator.maxTouchPoints > 0) return true;
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '')) return true;
+  }
+  return false;
+}
+
+function maybeSwapSvgToMobileWebp(url) {
+  if (!url || typeof url !== 'string' || !/\.svg(?:[?#]|$)/i.test(url)) return url;
+  if (!shouldPreferMobileRasterMaps()) return url;
+  const qIdx = url.search(/[?#]/);
+  const cleanPath = qIdx >= 0 ? url.slice(0, qIdx) : url;
+  const suffix = qIdx >= 0 ? url.slice(qIdx) : '';
+  if (MOBILE_WEBP_SVG_MAPS.has(cleanPath)) {
+    return cleanPath.replace(/\.svg$/i, '.webp') + suffix;
+  }
+  return url;
+}
+
 export function getAssetUrl(path, explicitUnitId = null) {
   if (!path) return '';
   if (typeof path === 'object' && path !== null) {
@@ -97,10 +124,11 @@ export function getAssetUrl(path, explicitUnitId = null) {
   if (path.startsWith('/pdfs/') || path.startsWith('pdfs/')) {
     return resolvePdfUrl(path);
   }
-  if (path.startsWith('http') || path.startsWith('/')) return path;
-  const resolvedUnitId = explicitUnitId || window.currentUnitId;
+  if (path.startsWith('http')) return path;
+  if (path.startsWith('/')) return maybeSwapSvgToMobileWebp(path);
+  const resolvedUnitId = explicitUnitId || (typeof window !== 'undefined' ? window.currentUnitId : null);
   if (resolvedUnitId) {
-    return `/units/${resolvedUnitId}/${path}`;
+    return maybeSwapSvgToMobileWebp(`/units/${resolvedUnitId}/${path}`);
   }
-  return path;
+  return maybeSwapSvgToMobileWebp(path);
 }

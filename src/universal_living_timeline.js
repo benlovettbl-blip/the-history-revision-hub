@@ -18,6 +18,7 @@
 
 import './universal_living_timeline.css';
 import { ensureUnitLoaded } from './storage.js';
+import { getAssetUrl } from './engine/assets.js';
 import { getUnitCatalogEntry } from './data/unit_resources_catalog.js';
 import { openTimelinePrintModal } from './engine/timeline_print_helper.js';
 
@@ -765,9 +766,9 @@ function synthesizeUnitMilestones(unitId, unitData, eras, lessonEraByIdx, isGcse
         shortTitle,
         enquiryQuestion,
         statCallout,
-        imageUrl: primaryImg,
+        imageUrl: getAssetUrl(primaryImg, unitId),
         imageCaption: stripToPlain(imageCaption),
-        mapUrl,
+        mapUrl: getAssetUrl(mapUrl, unitId),
         mapCaption,
         hasMap: Boolean(mapUrl && mapUrl !== primaryImg),
         catalystHtml,
@@ -1080,13 +1081,13 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse) {
       specTag: stripToPlain(m.specTag || ''),
       enquiryQuestion: isKs2 ? '' : stripToPlain(m.enquiryQuestion || ''),
       statCallout: stripToPlain(m.specTag || ''),
-      imageUrl: m.imageUrl || '',
+      imageUrl: getAssetUrl(m.imageUrl || '', unitId),
       imageCaption: stripToPlain(m.imageCaption || `${cleanTitlePlain} (${m.date})`),
       provenance: stripToPlain(m.provenance || ''),
       refTextbook: stripToPlain(m.refTextbook || ''),
       textbookUrl: m.textbookUrl || '',
       worksheetUrl: m.worksheetUrl || '',
-      mapUrl: m.mapUrl || '',
+      mapUrl: getAssetUrl(m.mapUrl || '', unitId),
       mapCaption: stripToPlain(m.mapCaption || 'Historical Reference Map'),
       mapTabLabel,
       hasMap: Boolean(m.mapUrl && m.mapUrl !== m.imageUrl),
