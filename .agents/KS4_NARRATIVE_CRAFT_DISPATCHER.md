@@ -44,7 +44,7 @@ Grounded in Zwaan & Radvansky (1998, Event-Indexing), Ausubel (1968) + Sweller's
 | :--- | :--- | :---: | :--- | :--- | :---: |
 | **KS4-01** | `anglo_saxon_norman` | 12 | Threshold Frame + Surgical Prose ✅ | `Threshold Frame:12/12 ✅ (AvgFK:13.8, Max:15.1)` / `Stages FK:15.2 (0 viol)` / `Studio Audio+R2 ✅` | ✅ DONE |
 | **KS4-02** | `weimar_nazi_germany` | 16 | Threshold Frame + Surgical Prose ✅ | `Threshold Frame:16/16 ✅ (AvgFK:14.2, Max:15.5)` / `Stages FK:14.5 (16/16 ✅)` / `Studio Audio+R2 ✅` | ✅ DONE |
-| **KS4-03** | `edexcel_medicine` | 26 | Light-Touch (Prologues) | `ov:21` / `>115w:0` / `>28wS:4` / `gloss:0` (FK 14.3 ✅) | ⬜ PENDING |
+| **KS4-03** | `edexcel_medicine` | 26 | Threshold Frame (Prologues Only ✅) | `Threshold Frame:26/26 ✅ (AvgFK:13.8, Max:15.5)` / `Stages FK:14.3 (0 viol)` / `Studio Audio+R2 ✅` | ✅ DONE |
 | **KS4-04** | `gcse_cold_war` | 12 | Light-Touch (Prologues) | `ov:10` / `>115w:0` / `>28wS:7` / `gloss:0` (FK 14.7 ✅) | ⬜ PENDING |
 | **KS4-05** | `eee` | 12 | Light-Touch (Prologues) | `ov:10` / `>115w:0` / `>28wS:1` / `gloss:0` (FK 15.0 ✅) | ⬜ PENDING |
 | **KS4-06** | `american_west` | 12 | Surgical Craft | `ov:12` / `>115w:35` / `>28wS:13` / `gloss:3` | ⬜ PENDING |

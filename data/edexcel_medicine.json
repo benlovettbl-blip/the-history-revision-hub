@@ -2255,7 +2255,7 @@
           "teacher_guidance": "Concise Edexcel GCSE explainer covering medieval beliefs in divine punishment, astrology, pilgrimage, and the Catholic Church's control over medical learning (c1250–c1500)."
         }
       ],
-      "prologue": "Between 1250 and 1500, the Roman Catholic Church stood at the centre of English parish life and learning. When sudden sickness or leprosy struck, ordinary families and learned priests alike saw a spiritual test whose deeper rules bound medicine to faith."
+      "prologue": "In medieval England, village life ran to the rhythm of parish bells, saints’ days, and prayers for a good harvest. With no microscopes or germ tests, sudden fever raised an urgent question about why illness struck one home and spared another."
     },
     {
       "id": "lesson_1_2",
@@ -4063,7 +4063,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "In medieval England, university physicians at Oxford and Cambridge learned their craft from hand-copied Greek and Roman texts. Armed with ancient logic about bodily fluids and foul air, doctors treated classical authority as untouchable even when patients still died."
+      "prologue": "Not every medieval thinker blamed illness on heaven’s anger or evil signs alone. Inside quiet stone halls, scholars read centuries-old scrolls from across the sea, sure the body ran by steady rules."
     },
     {
       "id": "lesson_1_3",
@@ -5859,7 +5859,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "Across medieval England, families facing sudden fever turned first to Latin prayers, fasting, and parish processions for divine mercy. Alongside spiritual penance, healers opened veins and dosed stomachs with harsh mixtures, raising a troubling puzzle about treatments that weakened bodies further."
+      "prologue": "Once medieval healers decided what caused a fever or rash, they faced a far harder task beside the sickbed. Keeping a patient alive meant choosing remedies that matched deeply held beliefs about the soul and the body."
     },
     {
       "id": "lesson_1_4",
@@ -7696,7 +7696,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "In thirteenth-century England, fewer than a hundred university-trained physicians served kings, bishops, and wealthy lords for steep fees. Meanwhile, town guilds, village healers, and monastic houses filled the gap, creating a sharp divide over who received care and who was turned away."
+      "prologue": "When illness hit a medieval town or village, getting help was never the same for a noble lord and a poor ploughman. Across England, a patchwork of healers and church houses offered very different kinds of care."
     },
     {
       "id": "lesson_1_5",
@@ -9574,7 +9574,7 @@
       "banner_caption": "The Plague of Florence in 1348, as Described in Giovanni Boccaccio’s Decameron (Etching by Luigi Sabatelli, Wellcome Collection): Between 1348 and 1349, bubonic and pneumonic plague killed between one-third and one-half of England’s population.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In June 1348, a trading ship from Gascony docked at Melcombe Regis in Dorset with infected rats and fleas hidden in its hold. Within months, agonising swellings and fevers tore through crowded English towns whose churches and healers stood defenceless against the catastrophe."
+      "prologue": "By the spring of 1348, dark rumours of a swift killer wiping out whole cities in Italy and France had reached English ports. Few townsfolk guessed how soon that deadly plague would cross the sea and test every medieval belief."
     },
     {
       "id": "lesson_2_1",
@@ -11418,7 +11418,7 @@
           "channel": "The History Revision Hub"
         }
       ],
-      "prologue": "By 1500, Gutenberg's movable-type press and Caxton's Westminster workshop were replacing slow monastic copying across Europe. Yet even as printed anatomical woodcuts and ancient Greek scrolls undermined Church orthodoxy, everyday patients saw stubbornly little change at the sickbed."
+      "prologue": "By 1500, Europe was stirring out of the Middle Ages as new voyages, art, and bold scholars began questioning old rules. Yet challenging Church teaching and ancient medical books took more than fresh ideas alone."
     },
     {
       "id": "lesson_2_2",
@@ -13203,7 +13203,7 @@
       "banner_caption": "A Seventeenth-Century Apothecary’s Dispensary (Wellcome Collection): While traditional apothecaries still compounded classical Theriac alongside New World remedies like Peruvian cinchona bark, Dr Thomas Sydenham championed direct bedside observation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In seventeenth-century London, physician Thomas Sydenham turned away from ancient star charts and Galenic rulebooks to watch feverish patients closely. Recording pulse, skin, and breathing day by day brought fresh clinical precision, even while old traditions still clung to London sickrooms."
+      "prologue": "Even in the late 1600s, many English physicians still judged sickness from Latin books without ever touching a patient’s skin. One blunt London doctor decided the real clues to fever lay at the bedside instead."
     },
     {
       "id": "lesson_2_3",
@@ -15055,7 +15055,7 @@
       "banner_caption": "Andreas Vesalius Performing Direct Human Dissection (After Edouard Hamman, Wellcome Collection): By descending from the professorial chair at Padua in 1537 to dissect human corpses himself, Vesalius exposed over 300 errors in Galenic anatomy.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In 1537, twenty-two-year-old Andreas Vesalius became Professor of Surgery and Anatomy at Padua, where senior lecturers usually read Latin while barbers cut below. Stepping down to dissect human corpses himself exposed hundreds of Galenic errors, yet doctors still struggled to turn anatomy into cures."
+      "prologue": "For more than a thousand years, European medical schools treated the Roman doctor Galen’s writings on human bodies as sacred truth. In the 1530s, a young scholar from Brussels set out to test those old claims with his own eyes."
     },
     {
       "id": "lesson_2_4",
@@ -16882,7 +16882,7 @@
           "teacher_guidance": "Structured Edexcel GCSE revision guide examining William Harvey's 1628 proof of blood circulation, his challenge to Galen, and why immediate impact on treatment remained limited."
         }
       ],
-      "prologue": "Trained at Padua before returning to London as a royal doctor, William Harvey examined tiny flap-like valves inside human veins. Dissecting cold-blooded animals and measuring heartbeats led him to challenge fourteen centuries of Galenic teaching, sparking fierce backlash from conservative physicians."
+      "prologue": "Even after bold surgeons corrected old mistakes about bones and organs, nobody had yet overturned Galen’s ancient claims about blood. In early 1600s London, a quiet royal doctor began testing how the heart truly worked."
     },
     {
       "id": "lesson_2_5",
@@ -18793,7 +18793,7 @@
           "teacher_guidance": "Museum of London curatorial study exploring 1665 plague remedies, miasma smoke fires, Lord Mayor quarantine orders, and Bills of Mortality in Restoration London."
         }
       ],
-      "prologue": "In spring 1665, bubonic plague erupted in the crowded wooden slums of St Giles outside London's city walls. As the royal court fled and death tolls climbed, the crisis exposed how little Renaissance science had changed daily beliefs and remedies."
+      "prologue": "By 1665, new books, anatomy theatres, and royal science clubs had changed how leading English thinkers studied the human body. Yet when a terrifying epidemic returned to London’s streets, old fears faced their sternest test."
     },
     {
       "id": "lesson_3_1",
@@ -20649,7 +20649,7 @@
       "banner_caption": "Nineteenth-century engraving of Louis Pasteur peering through a microscope beside a curved swan-neck glass flask in his Paris laboratory, where his 1861 experiments disproved spontaneous generation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Into the 1850s, most British doctors blamed cholera and typhus on foul smells and believed rotting food created its own tiny germs. Even after a French chemist studied soured beetroot vats in Lille in 1861, British medicine proved fiercely reluctant to abandon old certainty."
+      "prologue": "By 1800, Britain led the world in steam engines and railways, yet doctors still had no proof of what truly caused deadly fevers. Solving that puzzle meant overturning old ideas about rotting matter and foul air."
     },
     {
       "id": "lesson_3_2",
@@ -22482,7 +22482,7 @@
       "banner_caption": "Dr Edward Jenner Vaccinating Eight-Year-Old James Phipps, 14 May 1796 (Oil painting by Ernest Board, Wellcome Collection): Using cowpox matter from dairymaid Sarah Nelmes’s hand, Jenner proved empirically that cowpox conferred immunity against lethal smallpox.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Across eighteenth-century Britain, smallpox claimed roughly forty thousand lives each year, while costly inoculation with live pus risked sparking fresh outbreaks. When Gloucestershire country doctor Edward Jenner tested a local milkmaid belief in 1796, his breakthrough met fierce hostility from clerics and rival physicians."
+      "prologue": "Through the 1700s, one scarred killer stalked palaces and farm cottages alike, blinding survivors and killing thousands every year. Finding a safe way to stop it would force doctors and parents to rethink prevention."
     },
     {
       "id": "lesson_3_3",
@@ -24292,7 +24292,7 @@
       "banner_caption": "Samuel Bellin’s 1857 engraving after Jerry Barrett’s The Mission of Mercy, depicting Florence Nightingale receiving wounded Crimean War soldiers at Scutari Barrack Hospital, where her nurses transformed ward hygiene.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In early nineteenth-century Britain, overcrowded wards with unwashed sheets and blood-stiff surgeons' coats made hospitals more dangerous than staying home. When Crimean War reports from Scutari outraged London in 1854, reforming filthy military wards meant confronting rigid army resistance and prejudice."
+      "prologue": "In the early 1800s, anyone who could afford a private doctor stayed well clear of crowded charity wards. A brutal war in the Crimea soon exposed how badly Britain’s hospitals and nursing had fallen behind."
     },
     {
       "id": "lesson_3_4",
@@ -26138,7 +26138,7 @@
       "banner_caption": "Ernest Board’s painting of Robert Liston performing Europe’s first public operation under ether anaesthetic at University College Hospital, London (21 December 1846), watched from the packed surgical gallery.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Before 1846, British operating theatres were places of terror where conscious patients were pinned down and surgeons raced the clock to prevent shock. New painkilling gases promised calmer operations, yet deeper cutting without clean wards soon triggered a deadly crisis on the surgical table."
+      "prologue": "Even in the 1840s, entering an operating theatre remained a nightmare of agony, shock, and sudden death. Solving the problem of pain looked like a miracle at first, yet it soon opened an unexpected new danger."
     },
     {
       "id": "lesson_3_5",
@@ -28086,7 +28086,7 @@
       "banner_caption": "Cutaway engineering engraving from The Illustrated London News (22 June 1867) showing Sir Joseph Bazalgette’s Thames Embankment and low-level intercepting sewer built after the 1858 Great Stink.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Rapid factory growth packed working-class families into damp British cellars without drains or clean water, fuelling lethal cholera waves from 1831. Despite Edwin Chadwick's 1842 warnings, landlords and laissez-faire ministers resisted spending until a deadly Soho outbreak and a summer stench forced change."
+      "prologue": "As Victorian mill towns swelled in the 1830s and 1840s, crowded backstreets overflowed with filth and recurring waves of deadly sickness. Convincing tight-fisted councils to act meant proving how disease truly spread through cities."
     },
     {
       "id": "lesson_4_1",
@@ -29886,7 +29886,7 @@
       "banner_caption": "National Cancer Institute researchers inspecting backlit X-ray autoradiograph DNA sequencing columns (late twentieth century), reading the chemical base-pair code first unlocked by Crick, Watson, Franklin, and Wilkins in 1953.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "By the 1940s, inherited disorders like haemophilia proved that germs could not explain every illness, yet the molecule carrying family traits remained unseen. In a King's College London basement in 1951, X-ray shadows on glass plates opened a race to crack the code of life."
+      "prologue": "By 1900, germ theory had explained killers like cholera and typhoid, yet doctors still faced stubborn illnesses that no microbe could cause. Cracking those family traits meant hunting for hidden instructions deep inside human cells."
     },
     {
       "id": "lesson_4_2",
@@ -31700,7 +31700,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "In November 1895, Wilhelm Röntgen's discovery of invisible X-rays let doctors see shadows of bone and shrapnel without cutting open flesh. Over the next century, new scanning tools and shifting habits reshaped how British hospitals detected hidden illness long before symptoms turned fatal."
+      "prologue": "At the dawn of the twentieth century, spotting trouble inside a living body still meant guesswork or risky cuts with a knife. Over the next hundred years, new tools and changing habits transformed how illness was found."
     },
     {
       "id": "lesson_4_3",
@@ -33527,7 +33527,7 @@
       "banner_caption": "Uniformed nurses tending a ward at St Bartholomew’s Hospital, London (c. 1908), one of Britain’s voluntary hospitals later brought into the free National Health Service in July 1948.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Even after Robert Koch stained single microbes, doctors in 1900 still lacked chemical drugs safe enough to kill germs inside patients. Searching for targeted compounds and equal hospital care meant overcoming both toxic lab failures and fierce political resistance."
+      "prologue": "Knowing which germ caused an illness did not mean doctors in 1900 could cure it safely. Turning lab breakthroughs into pills that worked—and making care fair for poor families—proved one of modern medicine’s toughest fights."
     },
     {
       "id": "lesson_4_4",
@@ -35361,7 +35361,7 @@
       "banner_caption": "Chemist Dr Wilson Baker purifying experimental penicillin extracts with a glass separating funnel in Oxford University’s Dyson Perrins Laboratory (1944), helping turn Alexander Fleming’s mould discovery into a mass-produced antibiotic.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In September 1928, a stray green mould spore drifted onto an old germ dish on Alexander Fleming's bench at St Mary's Hospital in London. Although the mould dissolved surrounding bacteria, crude extracts stayed weak, leaving a life-saving puzzle that demanded wartime chemistry and industrial scale."
+      "prologue": "Before the 1930s, a scratched finger or deep battlefield wound could still turn septic and kill a healthy adult within days. Finding a drug that could wipe out deadly bacteria without harming the patient seemed almost impossible."
     },
     {
       "id": "lesson_4_5",
@@ -37164,7 +37164,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "By the mid-twentieth century, mass cigarette smoking had turned lung cancer into Britain's deadliest malignancy, yet spongy lung tissue hid growing tumours for months. Confronting a silent killer meant pairing sharp new hospital scanners with a political battle over personal choice and tobacco advertising."
+      "prologue": "By the late 1900s, vaccines and new pills had tamed many old infectious killers across Britain. Yet rising deaths from a silent disease linked to daily habits pushed doctors and ministers into a new fight."
     },
     {
       "id": "lesson_5_1",
@@ -39236,7 +39236,7 @@
           "teacher_guidance": "BBC 29-minute documentary exploring the Battle of the Somme through archival records, personal stories, and battlefield footage in northern France — ideal background depth for KT5.1 British Sector battles."
         }
       ],
-      "prologue": "From autumn 1914, British troops in Flanders held the low-lying Ypres salient beneath German artillery observers on higher ground. As shellfire smashed farmland drains and winter rain turned clay soil into liquid mud, every battlefield rescue became a brutal struggle against terrain."
+      "prologue": "In autumn 1914, Britain’s small regular army dug into the flat farmland of northern France and Belgium expecting a brief war. Instead, four years of static trench fighting created a medical crisis unlike anything army planners had faced."
     },
     {
       "id": "lesson_5_2",
@@ -41129,7 +41129,7 @@
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [],
-      "prologue": "During the freezing winter of 1914–15, British infantrymen stood for days in flooded Flanders trenches while wet wool puttees choked blood flow to their feet. Long before shells struck, rotting limbs and swarming lice drained frontline strength faster than military doctors could treat the sick."
+      "prologue": "Soldiers sent to the Western Front expected shells, bullets, and barbed wire, not an endless battle against the ground itself. Month after month, wet ditches, cold nights, and pests drained units before an attack even began."
     },
     {
       "id": "lesson_5_3",
@@ -43114,7 +43114,7 @@
           "duration": "12 mins 30 secs"
         }
       ],
-      "prologue": "Across the Western Front, high-explosive shells inflicted most British wounds, blasting jagged shrapnel and muddy uniform cloth deep into torn muscle. Worse still, heavily manured Flanders soil carried lethal bacteria that turned even minor cuts into deadly infections within hours."
+      "prologue": "Old army rulebooks were built for brief horse charges and musket shot, not factory-made shells. Along the Western Front, modern weapons caused grim wounds that peacetime doctors had rarely seen."
     },
     {
       "id": "lesson_5_4",
@@ -45218,7 +45218,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "When a soldier fell in No Man's Land, unarmed battalion stretcher bearers crawled out through shell craters and wire with morphine and bandages. Moving wounded men alive from exposed frontline dugouts to distant operating tables tested British medical organisation to its limits."
+      "prologue": "When thousands of wounded men fell in a single morning’s attack, even the best surgery meant nothing if they bled out in the mud. Getting casualties alive from front trenches to safe wards became a race against time."
     },
     {
       "id": "lesson_5_5",
@@ -47186,7 +47186,7 @@
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "In 1914, clean peacetime operating rules collapsed in Flanders mud as carbolic washes burned flesh and stitched wounds trapped deadly soil bacteria inside. Faced with soaring losses from broken thighs and wound sepsis, frontline surgeons had to reinvent trauma care under shellfire."
+      "prologue": "Reaching a field operating table alive was only half the battle for a badly wounded soldier on the Western Front. Deep mud, shattered bones, and hidden shrapnel forced army surgeons to rethink how they saved limbs and lives."
     },
     {
       "id": "lesson_5_6",
@@ -49160,7 +49160,7 @@
       "banner_caption": "John Hodgson Lobley’s painting The Commercial Class (1918), showing wounded servicemen undergoing facial plastic reconstruction under Harold Gillies at the Queen’s Hospital, Sidcup while retraining for civilian employment.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In 1914, Western Front medics could only attempt emergency blood transfusions using direct tubes beside the wounded man before blood clotted inside glass. As shattered skulls, severed faces, and fatal shock mounted, wartime surgery faced an urgent race to preserve blood and rebuild broken bodies."
+      "prologue": "Even with faster rescue and cleaner field tents, heavy bleeding and torn jaws still killed or scarred young men. Under the strain of total war, small teams pushed surgery into bold new ground."
     }
   ],
   "specification": [
