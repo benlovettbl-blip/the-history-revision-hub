@@ -342,7 +342,9 @@
           "originY": 52,
           "subtitle": "From Viking Jorvik to Leicester’s Golden Mile—did Britain shape its empire and migrants more, or did migrants and colonised peoples remake Britain? You decide."
         }
-      ]
+      ],
+      "audioHash": "a6abded7f218",
+      "scoreHash": "f5c3184035cd"
     },
     "aqame_l01_banner": {
       "mode": "banner_intro",
@@ -385,7 +387,8 @@
           "originY": 50,
           "subtitle": "Why did Viking raids turn into permanent settlement, and how did Alfred’s Wessex reshape England?"
         }
-      ]
+      ],
+      "audioHash": "4cafc543609a"
     },
     "aqame_l01_src_a": {
       "mode": "source_tour",
@@ -430,7 +433,8 @@
           "originY": 50,
           "subtitle": "The stone depicts coordinated raiders brandishing axes beneath Christian symbols, showing monks viewed the attack as a terrifying judgement on England. Surviving on Holy Island itself, it also confirms monastic memory endured after the raid."
         }
-      ]
+      ],
+      "audioHash": "501911060c62"
     },
     "aqame_l02_banner": {
       "mode": "banner_intro",
@@ -473,7 +477,8 @@
           "originY": 50,
           "subtitle": "Why was eleventh-century England pulled between a Scandinavian North Sea Empire and a Norman Kingdom?"
         }
-      ]
+      ],
+      "audioHash": "6e4ba673c562"
     },
     "aqame_l02_src_a": {
       "mode": "source_tour",
@@ -518,7 +523,8 @@
           "originY": 50,
           "subtitle": "Cnut chose familiar English royal portraiture, the Latin title \"King of the English\", and reliable silver weight instead of imposing foreign runes. This reassured merchants and villagers that he ruled as a lawful Christian successor to Wessex kings."
         }
-      ]
+      ],
+      "audioHash": "b1edc1ae9846"
     },
     "aqame_l03_banner": {
       "mode": "banner_intro",
@@ -561,7 +567,8 @@
           "originY": 50,
           "subtitle": "How did the Angevin Empire stretch from Scotland to Spain, and why did losing it transform Britain?"
         }
-      ]
+      ],
+      "audioHash": "111efa206d69"
     },
     "aqame_l03_src_a": {
       "mode": "source_tour",
@@ -606,7 +613,8 @@
           "originY": 50,
           "subtitle": "Standardised English silver pennies gave Angevin kings reliable cash to hire mercenaries and raise vast French forts like Château Gaillard. However, constant silver drain left English taxpayers bitter over foreign wars."
         }
-      ]
+      ],
+      "audioHash": "7eca19af7bac"
     },
     "aqame_l04_banner": {
       "mode": "banner_intro",
@@ -649,7 +657,8 @@
           "originY": 50,
           "subtitle": "Why did England fight the Hundred Years’ War, and how did defeat spark the birth of English identity?"
         }
-      ]
+      ],
+      "audioHash": "17180e7b819d"
     },
     "aqame_l04_src_a": {
       "mode": "source_tour",
@@ -694,7 +703,8 @@
           "originY": 50,
           "subtitle": "Source A puts humble yeoman archers at the front of battle rather than noble knights alone, mirroring how longbowmen won Crécy and Agincourt. Because ordinary soldiers gained pride and pay, war helped unite commoners and lords behind one English cause."
         }
-      ]
+      ],
+      "audioHash": "61e6c62ea979"
     },
     "aqame_l05_banner": {
       "mode": "banner_intro",
@@ -737,7 +747,8 @@
           "originY": 50,
           "subtitle": "How did Tudor piracy turn into the Barbados sugar economy and Britain’s slave trade?"
         }
-      ]
+      ],
+      "audioHash": "f87f62f5c606"
     },
     "aqame_l05_src_a": {
       "mode": "source_tour",
@@ -782,7 +793,8 @@
           "originY": 50,
           "subtitle": "Massive stone forts like Elmina show that slave trading was an organised European business rather than casual kidnapping. Dark stone dungeons held hundreds of captives securely until British or Dutch vessels dropped anchor offshore."
         }
-      ]
+      ],
+      "audioHash": "f9e683509b9b"
     },
     "aqame_l06_banner": {
       "mode": "banner_intro",
@@ -825,7 +837,8 @@
           "originY": 50,
           "subtitle": "Why did early North American colonies nearly fail, and how did commodities and migrants make them thrive?"
         }
-      ]
+      ],
+      "audioHash": "3ba861d1471c"
     },
     "aqame_l06_src_a": {
       "mode": "source_tour",
@@ -870,7 +883,8 @@
           "originY": 50,
           "subtitle": "Dressing Matoaka (Pocahontas) in fine English lace and calling her \"Rebecca\" pictured Powhatan’s daughter welcoming English rule, reassuring wary investors. Yet calling Powhatan \"Emperor\" still quietly admits Jamestown relied on Indigenous strength."
         }
-      ]
+      ],
+      "audioHash": "feb68be3fad8"
     },
     "aqame_l07_banner": {
       "mode": "banner_intro",
@@ -913,7 +927,8 @@
           "originY": 50,
           "subtitle": "Why did Britain lose the American War of Independence, and did 1783 destroy British imperial power?"
         }
-      ]
+      ],
+      "audioHash": "13cceec23354"
     },
     "aqame_l07_src_a": {
       "mode": "source_tour",
@@ -958,7 +973,8 @@
           "originY": 50,
           "subtitle": "Placing a death skull right where London’s tax stamp went turned a minor paper duty into an urgent threat to press liberty. Because printers and lawyers were taxed most, newspapers spread unified outrage quickly."
         }
-      ]
+      ],
+      "audioHash": "53a7712faf9f"
     },
     "aqame_l08_banner": {
       "mode": "banner_intro",
@@ -1001,7 +1017,8 @@
           "originY": 50,
           "subtitle": "Why did early modern migrants enter Britain, settle Ulster, and leave the Scottish Highlands?"
         }
-      ]
+      ],
+      "audioHash": "d8f5a35aff34"
     },
     "aqame_l08_src_a": {
       "mode": "source_tour",
@@ -1046,7 +1063,8 @@
           "originY": 50,
           "subtitle": "Showing armed soldiers invading homes and tearing families apart proves Huguenots fled mortal terror rather than simple job hunting. Drawn by Dutch Protestants in 1686 to denounce Louis XIV, its scenes nonetheless capture real cruelty driving 50,000 skilled migrants west."
         }
-      ]
+      ],
+      "audioHash": "6a9920ee38f1"
     },
     "aqame_l09_banner": {
       "mode": "banner_intro",
@@ -1089,7 +1107,8 @@
           "originY": 50,
           "subtitle": "How did the East India Company turn trading posts into an Indian empire under Robert Clive and Warren Hastings?"
         }
-      ]
+      ],
+      "audioHash": "6a1f1053a65a"
     },
     "aqame_l09_src_a": {
       "mode": "source_tour",
@@ -1134,7 +1153,8 @@
           "originY": 50,
           "subtitle": "Seeing Siraj ud-Daulah as a lawful Bengali ruler challenges Victorian tales of the \"Black Hole of Calcutta\": he marched on Fort William because East India Company merchants fortified walls unlawfully and dodged Bengal customs taxes."
         }
-      ]
+      ],
+      "audioHash": "4680efd8eb40"
     },
     "aqame_l10_banner": {
       "mode": "banner_intro",
@@ -1177,7 +1197,8 @@
           "originY": 50,
           "subtitle": "What caused the 1857 Indian Rebellion, and how did crushing it transform British rule in India?"
         }
-      ]
+      ],
+      "audioHash": "eacb7cc3b160"
     },
     "aqame_l10_src_a": {
       "mode": "source_tour",
@@ -1222,7 +1243,8 @@
           "originY": 50,
           "subtitle": "Blown-out stone gates prove retaking Delhi took heavy artillery battering rather than quick policing, revealing wide sepoy and civilian resistance. Taken after conquest by war photographer Beato, it skips cleared corpses yet shows the brutal scale of suppression."
         }
-      ]
+      ],
+      "audioHash": "69144a589062"
     },
     "aqame_l11_banner": {
       "mode": "banner_intro",
@@ -1265,7 +1287,8 @@
           "originY": 50,
           "subtitle": "Why did Britain join the Scramble for Africa, and how did the Boer War shatter imperial confidence?"
         }
-      ]
+      ],
+      "audioHash": "255b827d7878"
     },
     "aqame_l11_src_a": {
       "mode": "source_tour",
@@ -1310,7 +1333,8 @@
           "originY": 50,
           "subtitle": "Source A is extraordinarily useful because it links household soap sales directly to racist Social Darwinist slogans about \"dark corners of the earth\". Printed in popular 1899 magazines, it shows companies eagerly sold empire as a noble mission, though it omits critics like Emily Hobhouse."
         }
-      ]
+      ],
+      "audioHash": "13f8e7a9a0f5"
     },
     "aqame_l12_banner": {
       "mode": "banner_intro",
@@ -1353,7 +1377,8 @@
           "originY": 50,
           "subtitle": "Why did millions migrate within Britain, flood into Victorian cities, or sail across the Empire after 1800?"
         }
-      ]
+      ],
+      "audioHash": "9a25a56dda73"
     },
     "aqame_l12_src_a": {
       "mode": "source_tour",
@@ -1398,7 +1423,8 @@
           "originY": 50,
           "subtitle": "Steep dangerous plank runs show Britain’s railway boom depended directly on mobile gangs of British and Irish navvies digging huge earth cuts by muscle power despite constant risks of cave-ins and poverty."
         }
-      ]
+      ],
+      "audioHash": "2de44200e4d2"
     },
     "aqame_l13_banner": {
       "mode": "banner_intro",
@@ -1441,7 +1467,8 @@
           "originY": 50,
           "subtitle": "Why did Britain’s global empire collapse so rapidly between 1945 and 1965?"
         }
-      ]
+      ],
+      "audioHash": "f3ec904d8518"
     },
     "aqame_l13_src_a": {
       "mode": "source_tour",
@@ -1486,7 +1513,8 @@
           "originY": 50,
           "subtitle": "Over a million Indian troops fought beside Britons in Flanders and Gallipoli, bringing colonial soldiers onto English soil at Brighton. That loyalty bred fierce hopes for self-rule after 1918—making broken British promises deeply bitter."
         }
-      ]
+      ],
+      "audioHash": "da8946915e2d"
     },
     "aqame_l14_banner": {
       "mode": "banner_intro",
@@ -1529,7 +1557,8 @@
           "originY": 50,
           "subtitle": "Why did Commonwealth citizens migrate to post-war Britain, and how did they reshape British life despite racism?"
         }
-      ]
+      ],
+      "audioHash": "9193e9fe7700"
     },
     "aqame_l14_src_a": {
       "mode": "source_tour",
@@ -1574,7 +1603,8 @@
           "originY": 50,
           "subtitle": "Refusing to let the 1958 Notting Hill attacks silence Caribbean people, Claudia Jones paired print journalism with festive joy—giving Black Britons an independent newspaper voice and founding London’s Carnival tradition."
         }
-      ]
+      ],
+      "audioHash": "e7cb00984545"
     },
     "aqame_l15_banner": {
       "mode": "banner_intro",
@@ -1617,7 +1647,8 @@
           "originY": 50,
           "subtitle": "Why did Britain reshape Empire into the Commonwealth, and what did the 1982 Falklands War reveal about national identity?"
         }
-      ]
+      ],
+      "audioHash": "5ff625b2abf3"
     },
     "aqame_l15_src_b": {
       "mode": "source_tour",
@@ -1662,7 +1693,8 @@
           "originY": 50,
           "subtitle": "Thatcher framed liberating distant South Atlantic islands as ending \"a nation in retreat\"—a clear echo of 1956 Suez humiliation—proving how deeply imperial memory still moved British politics and won her 1983 election."
         }
-      ]
+      ],
+      "audioHash": "7d2078092bb2"
     },
     "aqame_l16_banner": {
       "mode": "banner_intro",
@@ -1705,7 +1737,8 @@
           "originY": 50,
           "subtitle": "How did Britain’s relationship with Europe evolve from 1945 to Brexit, and how has modern migration reshaped Britain?"
         }
-      ]
+      ],
+      "audioHash": "f542d1ed356b"
     },
     "aqame_l16_src_a": {
       "mode": "source_tour",
@@ -1750,7 +1783,8 @@
           "originY": 50,
           "subtitle": "Admitting nearly 10,000 lone children after Kristallnacht showed real British compassion despite tough 1905/1919 immigration limits—yet adult parents mostly failed to obtain visas, showing sanctuary always stayed strictly rationed."
         }
-      ]
+      ],
+      "audioHash": "9ab65d13e501"
     }
   }
 }

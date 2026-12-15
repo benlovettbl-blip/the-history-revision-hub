@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:27)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:29)",
       "matchSourceIds": [
         "edexcel_medicine_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
       "audio": "/audio/source_tours/edexcel_medicine_unit_cover_voice.mp3",
+      "audioHash": "68e6640e2807",
       "scoreAudio": "/audio/source_tours/edexcel_medicine_unit_cover_score.mp3",
+      "scoreHash": "8089fe3442ee",
       "credit": "Archival plates & museum artefacts: Wellcome Collection / Science Museum Group (Liston 1846, Vesalius, Hôtel-Dieu, Scutari Ward & museum artefacts, CC BY 4.0 / PD), Royal Library of Belgium (1349 Flagellants, PD), Alexander Turnbull Library (Bertrancourt 1918, PD), Imperial War Museums (IWM D 17816, Oxford Penicillin Lab 1944, PD), NCI / NIH (DNA Sequencing, PD) & The Metropolitan Museum of Art (CC0 artefact)",
-      "durationSec": 146.6,
+      "durationSec": 148.7,
       "openingTitle": {
         "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
         "title": "Medicine in Britain & the Western Front",
@@ -77,13 +79,13 @@
           "startScale": 2.08,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 11.66,
-          "durSec": 11.66,
+          "speechEndSec": 13.76,
+          "durSec": 13.76,
           "isPullBack": false,
           "scale": 1.76,
           "originX": 58,
           "originY": 35,
-          "subtitle": "Picture early surgery. Screaming patients pinned to timber tables while surgeons raced against shock—right?"
+          "subtitle": "Screaming patients pinned to timber tables while surgeons raced blindly against shock—that is the usual cliché of nineteenth-century surgery."
         },
         {
           "id": "b2",
@@ -94,9 +96,9 @@
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "52% 38%",
-          "startSec": 11.74,
-          "speechStartSec": 11.74,
-          "speechEndSec": 23.01,
+          "startSec": 13.84,
+          "speechStartSec": 13.84,
+          "speechEndSec": 25.11,
           "durSec": 11.27,
           "isPullBack": true,
           "scale": 1.04,
@@ -115,9 +117,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "50% 42%",
           "startScale": 1.06,
-          "startSec": 23.01,
-          "speechStartSec": 23.15,
-          "speechEndSec": 35.25,
+          "startSec": 25.11,
+          "speechStartSec": 25.25,
+          "speechEndSec": 37.35,
           "durSec": 12.24,
           "isPullBack": false,
           "scale": 1.24,
@@ -147,9 +149,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 35.91,
-          "speechStartSec": 35.97,
-          "speechEndSec": 47.58,
+          "startSec": 38.01,
+          "speechStartSec": 38.07,
+          "speechEndSec": 49.68,
           "durSec": 11.67,
           "isPullBack": false,
           "scale": 1,
@@ -168,9 +170,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "35% 44%",
           "startScale": 1.06,
-          "startSec": 47.62,
-          "speechStartSec": 47.68,
-          "speechEndSec": 60.22,
+          "startSec": 49.72,
+          "speechStartSec": 49.78,
+          "speechEndSec": 62.32,
           "durSec": 12.6,
           "isPullBack": false,
           "scale": 1.24,
@@ -190,9 +192,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 60.24,
-          "speechStartSec": 60.3,
-          "speechEndSec": 73.42,
+          "startSec": 62.34,
+          "speechStartSec": 62.4,
+          "speechEndSec": 75.52,
           "durSec": 13.18,
           "isPullBack": false,
           "scale": 1.03,
@@ -222,9 +224,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 73.48,
-          "speechStartSec": 73.54,
-          "speechEndSec": 83.22,
+          "startSec": 75.58,
+          "speechStartSec": 75.64,
+          "speechEndSec": 85.32,
           "durSec": 9.74,
           "isPullBack": false,
           "scale": 1,
@@ -254,10 +256,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 83.26,
-          "speechStartSec": 83.32,
-          "speechEndSec": 93.57,
-          "durSec": 10.31,
+          "startSec": 85.36,
+          "speechStartSec": 85.42,
+          "speechEndSec": 95.66,
+          "durSec": 10.3,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -286,10 +288,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 93.65,
-          "speechStartSec": 93.71,
-          "speechEndSec": 105.82,
-          "durSec": 12.17,
+          "startSec": 95.74,
+          "speechStartSec": 95.8,
+          "speechEndSec": 107.92,
+          "durSec": 12.18,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -309,9 +311,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 106.3,
-          "speechStartSec": 106.62,
-          "speechEndSec": 123.64,
+          "startSec": 108.4,
+          "speechStartSec": 108.72,
+          "speechEndSec": 125.74,
           "durSec": 17.34,
           "isPullBack": false,
           "scale": 1.03,
@@ -330,9 +332,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 34%",
           "startScale": 1.65,
-          "startSec": 123.94,
-          "speechStartSec": 124.49,
-          "speechEndSec": 142.75,
+          "startSec": 126.04,
+          "speechStartSec": 126.59,
+          "speechEndSec": 144.85,
           "durSec": 18.81,
           "isPullBack": true,
           "scale": 1,
@@ -384,7 +386,8 @@
           "originY": 88,
           "subtitle": "Beneath the miniature, Abbot Gilles Li Muisis recorded two hundred men marching from Bruges, convinced only public penance could turn aside God’s righteous anger."
         }
-      ]
+      ],
+      "audioHash": "6c65d4f46f79"
     },
     "med_l1_1_cameo": {
       "mode": "cameo_intro",
@@ -427,7 +430,8 @@
           "originY": 74,
           "subtitle": "Yet his coarse friar’s hood carries a warning: Church authorities confined Bacon in the late 1270s, showing how fiercely medieval institutions policed new medical enquiry."
         }
-      ]
+      ],
+      "audioHash": "3506f5f8b474"
     },
     "med_l1_1_src": {
       "mode": "source_tour",
@@ -476,7 +480,8 @@
           "originY": 56,
           "subtitle": "In the margins, poet-scribe Gutun Owain penned red-and-black Welsh rules warning physicians never to cut a limb while the moon stood in its ruling sign."
         }
-      ]
+      ],
+      "audioHash": "a53c3b4d2996"
     },
     "med_l1_2_banner": {
       "mode": "banner_intro",
@@ -520,7 +525,8 @@
           "originY": 48,
           "subtitle": "Framed by rich arabesque borders, this 1500 headpiece reveals why medieval universities treated Galen’s Theory of Opposites as near-infallible medical truth."
         }
-      ]
+      ],
+      "audioHash": "074be125ea20"
     },
     "med_l1_2_cameo": {
       "mode": "cameo_intro",
@@ -563,7 +569,8 @@
           "originY": 86,
           "subtitle": "Read the Latin scroll beneath: translated in twelfth-century Toledo, Ibn Sina’s synthesis preserved classical Greek medicine and anchored European university lectures for centuries."
         }
-      ]
+      ],
+      "audioHash": "11b32e718fd3"
     },
     "med_l1_2_src": {
       "mode": "source_tour",
@@ -612,7 +619,8 @@
           "originY": 84,
           "subtitle": "Now drop to the tiled floor, where three waiting callers bring cylindrical wicker matula baskets protecting glass urine flasks for humoral colour-and-scent diagnosis."
         }
-      ]
+      ],
+      "audioHash": "5da79f1ce4eb"
     },
     "med_l1_3_banner": {
       "mode": "banner_intro",
@@ -656,7 +664,8 @@
           "originY": 88,
           "subtitle": "Above handwritten German instructions on when to open a vein, the patient’s calm expression shows how routine preventive bleeding was across medieval Europe."
         }
-      ]
+      ],
+      "audioHash": "7023a8e96592"
     },
     "med_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -699,7 +708,8 @@
           "originY": 50,
           "subtitle": "Beside fresh chamomile and an artist sketching leaves, this scene explains why medieval wise women and apothecaries relied on classical herbal manuals for centuries."
         }
-      ]
+      ],
+      "audioHash": "5b233b131961"
     },
     "med_l1_3_src": {
       "mode": "source_tour",
@@ -748,7 +758,8 @@
           "originY": 88,
           "subtitle": "At bottom right, the perforated cap labelled four unscrews from tube five, giving mechanical proof of how earnestly doctors purged corrupt bile to rebalance humours."
         }
-      ]
+      ],
+      "audioHash": "e547b133de8c"
     },
     "med_l1_4_banner": {
       "mode": "banner_intro",
@@ -792,7 +803,8 @@
           "originY": 58,
           "subtitle": "To the right, a black-robed friar hears a bedridden patient’s confession while servants bring warm food, uniting bodily hospitality with saving the Christian soul."
         }
-      ]
+      ],
+      "audioHash": "5a8ae6f54331"
     },
     "med_l1_4_cameo": {
       "mode": "cameo_intro",
@@ -835,7 +847,8 @@
           "originY": 22,
           "subtitle": "Alongside the gilded Middle English verse, this tiny portrait reminds us why ordinary villagers relied on barber-surgeons, apothecaries, and household wise women instead."
         }
-      ]
+      ],
+      "audioHash": "063208fb36c1"
     },
     "med_l1_4_src": {
       "mode": "source_tour",
@@ -884,7 +897,8 @@
           "originY": 76,
           "subtitle": "Across the bottom row he washes and dresses the head wound, showing skilled practical craftsmanship even without effective pain relief or knowledge of germs."
         }
-      ]
+      ],
+      "audioHash": "004f91456372"
     },
     "med_l1_5_banner": {
       "mode": "banner_intro",
@@ -928,7 +942,8 @@
           "originY": 56,
           "subtitle": "Under the shadowed city gate, cloaked townspeople recoil in dread. When plague reached Dorset that summer, neither Galenic bleeding nor Church processions could halt it."
         }
-      ]
+      ],
+      "audioHash": "da17b75f9b95"
     },
     "med_l1_5_cameo": {
       "mode": "cameo_intro",
@@ -971,7 +986,8 @@
           "originY": 76,
           "subtitle": "Yet despite his royal ermine mantle, medieval parish officials lacked paid street-cleaners or tax budgets, so municipal rules rarely outlasted an immediate crisis."
         }
-      ]
+      ],
+      "audioHash": "498ccb403734"
     },
     "med_l1_5_src": {
       "mode": "source_tour",
@@ -1020,7 +1036,8 @@
           "originY": 82,
           "subtitle": "Spot the wicker urine basket above the little cat on the tiles: nobody suspected that rat fleas, not foul air, carried lethal plague bacteria."
         }
-      ]
+      ],
+      "audioHash": "c8a3e03e6ef3"
     },
     "med_l2_1_banner": {
       "mode": "banner_intro",
@@ -1064,7 +1081,8 @@
           "originY": 64,
           "subtitle": "Where monastery scribes once copied single manuscripts slowly by hand, workshops like this multiplied identical anatomical woodcuts across Europe’s universities within weeks."
         }
-      ]
+      ],
+      "audioHash": "47318603d725"
     },
     "med_l2_1_cameo": {
       "mode": "cameo_intro",
@@ -1107,7 +1125,8 @@
           "originY": 62,
           "subtitle": "Through its journal Philosophical Transactions, launched in 1665, fellows like Boyle published repeatable experiments in plain English for scholars everywhere to test."
         }
-      ]
+      ],
+      "audioHash": "d24e595e1f28"
     },
     "med_l2_1_src": {
       "mode": "source_tour",
@@ -1156,7 +1175,8 @@
           "originY": 66,
           "subtitle": "Study the jointed jumping legs labelled with tiny reference letters: though nobody yet linked microbes to disease, precision lenses proved whole hidden worlds existed."
         }
-      ]
+      ],
+      "audioHash": "72a0362a6959"
     },
     "med_l2_2_banner": {
       "mode": "banner_intro",
@@ -1200,7 +1220,8 @@
           "originY": 82,
           "subtitle": "Yet read the ceramic jar on the counter inscribed Triacha: ancient multi-ingredient Theriac sat right beside new remedies as old and new medicine collided."
         }
-      ]
+      ],
+      "audioHash": "92a91ac4e3d3"
     },
     "med_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -1243,7 +1264,8 @@
           "originY": 36,
           "subtitle": "Those shared clinical notebooks shaped both Sydenham’s disease classifications and Locke’s famous argument that human knowledge begins with direct sensory observation."
         }
-      ]
+      ],
+      "audioHash": "b70dfb7029dc"
     },
     "med_l2_2_src": {
       "mode": "source_tour",
@@ -1292,7 +1314,8 @@
           "originY": 74,
           "subtitle": "As another groaning victim arrives in a wheelbarrow, Jan Steen shows why Sydenham urged doctors to abandon theatrical cure-alls for honest bedside records."
         }
-      ]
+      ],
+      "audioHash": "223cc11ae230"
     },
     "med_l2_3_banner": {
       "mode": "banner_intro",
@@ -1336,7 +1359,8 @@
           "originY": 62,
           "subtitle": "Spot the empty high chair on the right: at Padua in 1537, Vesalius stepped down from lecturing aloofly and exposed over three hundred Galenic errors."
         }
-      ]
+      ],
+      "audioHash": "9dbd01181d4d"
     },
     "med_l2_3_cameo": {
       "mode": "cameo_intro",
@@ -1379,7 +1403,8 @@
           "originY": 86,
           "subtitle": "Vesalius dedicated his 1543 Fabrica directly to Charles V, who appointed the twenty-nine-year-old anatomist his personal Imperial Physician the very next year."
         }
-      ]
+      ],
+      "audioHash": "3868d6f38a74"
     },
     "med_l2_3_src": {
       "mode": "source_tour",
@@ -1428,7 +1453,8 @@
           "originY": 72,
           "subtitle": "Now spot the chained monkey on the left, paired with a dog opposite, cleverly pushed to the margins because Galen had dissected animals instead of humans."
         }
-      ]
+      ],
+      "audioHash": "baed59b8d6bb"
     },
     "med_l2_4_banner": {
       "mode": "banner_intro",
@@ -1472,7 +1498,8 @@
           "originY": 80,
           "subtitle": "Behind wrought-iron gates like these, conservative doctors resisted Harvey’s 1628 proof that the heart pumps blood continuously around a closed circuit."
         }
-      ]
+      ],
+      "audioHash": "2d94c81d1862"
     },
     "med_l2_4_cameo": {
       "mode": "cameo_intro",
@@ -1515,7 +1542,8 @@
           "originY": 90,
           "subtitle": "In 1603 Fabricius published drawings of tiny flap-like valves inside human veins, yet missed their true purpose, leaving Harvey to prove they directed blood one way."
         }
-      ]
+      ],
+      "audioHash": "2d6724ec5440"
     },
     "med_l2_4_src": {
       "mode": "source_tour",
@@ -1564,7 +1592,8 @@
           "originY": 72,
           "subtitle": "Notice the emptied vein between O and H stays completely flat: valve O blocks backflow, proving veins carry blood solely back toward the heart."
         }
-      ]
+      ],
+      "audioHash": "44a5af03f31a"
     },
     "med_l2_5_banner": {
       "mode": "banner_intro",
@@ -1608,7 +1637,8 @@
           "originY": 88,
           "subtitle": "Even after Vesalius and Harvey transformed anatomy, Londoners facing Britain’s last great bubonic epidemic still relied on miasma fires, prayer, and enforced quarantine."
         }
-      ]
+      ],
+      "audioHash": "f39b7c1c7ec8"
     },
     "med_l2_5_cameo": {
       "mode": "cameo_intro",
@@ -1651,7 +1681,8 @@
           "originY": 62,
           "subtitle": "Each night in secret shorthand, Pepys recorded red crosses painted on locked doors, grass growing in Whitehall, and chewing tobacco to ward off miasma."
         }
-      ]
+      ],
+      "audioHash": "b27f16d3048e"
     },
     "med_l2_5_src": {
       "mode": "source_tour",
@@ -1700,7 +1731,8 @@
           "originY": 82,
           "subtitle": "Drop to bottom-left panel seven, where gravediggers tip shrouded bodies into wide open pits: tighter civic policing than in 1348, yet still helpless to cure."
         }
-      ]
+      ],
+      "audioHash": "6b7087d623a0"
     },
     "med_l3_1_banner": {
       "mode": "banner_intro",
@@ -1744,7 +1776,8 @@
           "originY": 38,
           "subtitle": "Surrounded by belt-driven stirrers and notebooks, Pasteur proved decay came from living germs in the air, not mysterious bad smells or spontaneous rot."
         }
-      ]
+      ],
+      "audioHash": "2f1e4c5469a0"
     },
     "med_l3_1_cameo": {
       "mode": "cameo_intro",
@@ -1787,7 +1820,8 @@
           "originY": 86,
           "subtitle": "Notice his carefully clasped hands: a severe stroke at forty-six paralysed Pasteur’s left side, yet his greatest anthrax and rabies vaccines still lay ahead."
         }
-      ]
+      ],
+      "audioHash": "d1bb9d16bf1d"
     },
     "med_l3_1_src": {
       "mode": "source_tour",
@@ -1836,7 +1870,8 @@
           "originY": 86,
           "subtitle": "Drop to Figure 4 below, where chemical aniline dyes and high-powered lenses reveal twisted chains of tuberculosis rods, linking one specific germ to one disease."
         }
-      ]
+      ],
+      "audioHash": "e109a06df2e4"
     },
     "med_l3_2_banner": {
       "mode": "banner_intro",
@@ -1880,7 +1915,8 @@
           "originY": 30,
           "subtitle": "Remarkably, sixty-five years before Pasteur’s Germ Theory, Jenner proved vaccination worked through careful country observation, though he could not explain how immunity functioned."
         }
-      ]
+      ],
+      "audioHash": "5a59576bb38b"
     },
     "med_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -1923,7 +1959,8 @@
           "originY": 78,
           "subtitle": "After the Royal Society declined his paper, Jenner privately printed his 1798 Inquiry with this quill, gifting vaccination freely without patenting his method."
         }
-      ]
+      ],
+      "audioHash": "c40879f47d79"
     },
     "med_l3_2_src": {
       "mode": "source_tour",
@@ -1972,7 +2009,8 @@
           "originY": 10,
           "subtitle": "Spot the Golden Calf painting high on the wall: Gillray mocked religious fears of mixing human and animal matter alongside Inoculation doctors losing lucrative fees."
         }
-      ]
+      ],
+      "audioHash": "1b6d8b5303dd"
     },
     "med_l3_3_banner": {
       "mode": "banner_intro",
@@ -2016,7 +2054,8 @@
           "originY": 56,
           "subtitle": "Through the stone arch ride supply transports on the Bosphorus. Soon Nightingale’s thirty-eight nurses scrubbed wards, boiled linen, and proved clean hospitals saved lives."
         }
-      ]
+      ],
+      "audioHash": "4900b3c94511"
     },
     "med_l3_3_cameo": {
       "mode": "cameo_intro",
@@ -2059,7 +2098,8 @@
           "originY": 68,
           "subtitle": "Still believing miasma caused disease, her Notes on Nursing and 1860 St Thomas’s training school enforced fresh air, pavilion wards, and strict nursing discipline."
         }
-      ]
+      ],
+      "audioHash": "25bb0d858d39"
     },
     "med_l3_3_src": {
       "mode": "source_tour",
@@ -2108,7 +2148,8 @@
           "originY": 76,
           "subtitle": "Read Nightingale’s italic key below: she invented this polar area chart so busy Cabinet ministers could not ignore preventable army hospital deaths."
         }
-      ]
+      ],
+      "audioHash": "daa552aeeaec"
     },
     "med_l3_4_banner": {
       "mode": "banner_intro",
@@ -2152,7 +2193,8 @@
           "originY": 36,
           "subtitle": "Doctors crowd the wooden gallery in astonishment, yet notice their unwashed street coats, reminding us conquering pain still left deadly post-operative infection unsolved."
         }
-      ]
+      ],
+      "audioHash": "2ef7a2120165"
     },
     "med_l3_4_cameo": {
       "mode": "cameo_intro",
@@ -2195,7 +2237,8 @@
           "originY": 74,
           "subtitle": "Behind his calm Victorian bow tie lay years of fierce debate: rivals complained carbolic cracked their skin until Lister’s plummeting ward death rates proved undeniable."
         }
-      ]
+      ],
+      "audioHash": "ff776a5a3be0"
     },
     "med_l3_4_src": {
       "mode": "source_tour",
@@ -2244,7 +2287,8 @@
           "originY": 36,
           "subtitle": "Yet notice every doctor still wears a woollen frock coat without gloves or masks, showing why steam-sterilised aseptic theatres replaced chemical sprays by 1900."
         }
-      ]
+      ],
+      "audioHash": "29aaaf07607f"
     },
     "med_l3_5_banner": {
       "mode": "banner_intro",
@@ -2288,7 +2332,8 @@
           "originY": 48,
           "subtitle": "Once over a thousand miles of new sewers diverted waste downstream away from drinking-water intakes, epidemic cholera never devastated central London again."
         }
-      ]
+      ],
+      "audioHash": "073df59bb87b"
     },
     "med_l3_5_cameo": {
       "mode": "cameo_intro",
@@ -2331,7 +2376,8 @@
           "originY": 48,
           "subtitle": "Persuading parish guardians to remove the Broad Street pump handle halted local deaths, though officials rejected his waterborne proof until Pasteur and Koch."
         }
-      ]
+      ],
+      "audioHash": "cd51a4fb7591"
     },
     "med_l3_5_src": {
       "mode": "source_tour",
@@ -2380,7 +2426,8 @@
           "originY": 45,
           "subtitle": "Look just east of the pump at the Lion Brewery: zero black bars appear there because brewery workers drank daily beer rations instead of pump water."
         }
-      ]
+      ],
+      "audioHash": "14170369b707"
     },
     "med_l4_1_banner": {
       "mode": "banner_intro",
@@ -2424,7 +2471,8 @@
           "originY": 48,
           "subtitle": "Where Germ Theory explained infectious microbes, reading three billion base pairs revealed why inherited conditions like cystic fibrosis and BRCA-linked cancers run in families."
         }
-      ]
+      ],
+      "audioHash": "9c37a1c87a04"
     },
     "med_l4_1_cameo": {
       "mode": "cameo_intro",
@@ -2467,7 +2515,8 @@
           "originY": 68,
           "subtitle": "Yet their 1953 model depended crucially on Photograph 51, high-resolution X-ray diffraction evidence captured in London by Rosalind Franklin alongside Maurice Wilkins."
         }
-      ]
+      ],
+      "audioHash": "37b9e20210c8"
     },
     "med_l4_1_src": {
       "mode": "source_tour",
@@ -2516,7 +2565,8 @@
           "originY": 20,
           "subtitle": "Like Harvey’s circulation proof in 1628, unlocking DNA’s structure revolutionised genetic screening long before doctors could repair faulty genes directly."
         }
-      ]
+      ],
+      "audioHash": "2854b2cf1239"
     },
     "med_l4_2_banner": {
       "mode": "banner_intro",
@@ -2560,7 +2610,8 @@
           "originY": 46,
           "subtitle": "Compare this suite with medieval uroscopy: microcomputers, physics, and engineering now turn invisible radiation beams into millimetre-sharp internal maps."
         }
-      ]
+      ],
+      "audioHash": "72c6c47cad6e"
     },
     "med_l4_2_cameo": {
       "mode": "cameo_intro",
@@ -2603,7 +2654,8 @@
           "originY": 84,
           "subtitle": "Like Edward Jenner a century earlier, Röntgen refused to patent X-ray machines so hospital radiology departments could adopt them immediately within months."
         }
-      ]
+      ],
+      "audioHash": "a6f7fd8c22f3"
     },
     "med_l4_2_src": {
       "mode": "source_tour",
@@ -2652,7 +2704,8 @@
           "originY": 62,
           "subtitle": "Notice the patient still wears ordinary shoes and a wristwatch. Beginning in 1971 at Wimbledon’s Atkinson Morley Hospital, CT scans spared patients exploratory skull surgery."
         }
-      ]
+      ],
+      "audioHash": "9181fe96ec3d"
     },
     "med_l4_3_banner": {
       "mode": "banner_intro",
@@ -2696,7 +2749,8 @@
           "originY": 48,
           "subtitle": "Even after 1911 National Insurance covered low-paid workers, millions of women, children, and elderly Britons still feared steep doctors’ bills before July 1948."
         }
-      ]
+      ],
+      "audioHash": "dc14cafdb5c2"
     },
     "med_l4_3_cameo": {
       "mode": "cameo_intro",
@@ -2739,7 +2793,8 @@
           "originY": 48,
           "subtitle": "Queues formed outside stationery shops during wartime rationing to buy his report, creating unstoppable public demand for a tax-funded National Health Service."
         }
-      ]
+      ],
+      "audioHash": "be364bb44f3e"
     },
     "med_l4_3_src": {
       "mode": "source_tour",
@@ -2788,7 +2843,8 @@
           "originY": 36,
           "subtitle": "Beneath Labour posters along the hall wall, Bevan won consultants over by protecting private fee-paying beds, whereupon eight million Britons claimed free spectacles and dental care."
         }
-      ]
+      ],
+      "audioHash": "7e07496b3e69"
     },
     "med_l4_4_banner": {
       "mode": "banner_intro",
@@ -2832,7 +2888,8 @@
           "originY": 24,
           "subtitle": "Turning Alexander Fleming’s fragile mould juice into 2.3 million Allied D-Day doses took Oxford biochemistry backed by giant US government fermentation plants."
         }
-      ]
+      ],
+      "audioHash": "5e0b198d4160"
     },
     "med_l4_4_cameo": {
       "mode": "cameo_intro",
@@ -2875,7 +2932,8 @@
           "originY": 66,
           "subtitle": "Refusing on ethical grounds to patent penicillin in Britain, Florey shared the 1945 Nobel Prize with Chain and Fleming as the first true antibiotic saved millions."
         }
-      ]
+      ],
+      "audioHash": "d054001a47ca"
     },
     "med_l4_4_src": {
       "mode": "source_tour",
@@ -2924,7 +2982,8 @@
           "originY": 46,
           "subtitle": "Look right between them at the empty translucent halo: diffusing mould juice killed nearby bacteria, though Fleming lacked chemists to purify unstable penicillin for patients."
         }
-      ]
+      ],
+      "audioHash": "2f08e901991d"
     },
     "med_l4_5_banner": {
       "mode": "banner_intro",
@@ -2968,7 +3027,8 @@
           "originY": 52,
           "subtitle": "Because millions smoked and tobacco taxes enriched governments, turning medical proof into advertising bans and smoke-free laws took another forty years."
         }
-      ]
+      ],
+      "audioHash": "999fa7aa0622"
     },
     "med_l4_5_cameo": {
       "mode": "cameo_intro",
@@ -3011,7 +3071,8 @@
           "originY": 44,
           "subtitle": "Alongside fellow medical researcher Dr Joan Faulkner on the right, Doll went on to track thirty-four thousand British doctors across fifty years of overwhelming statistical proof."
         }
-      ]
+      ],
+      "audioHash": "1454ddacfc30"
     },
     "med_l4_5_src": {
       "mode": "source_tour",
@@ -3060,7 +3121,8 @@
           "originY": 72,
           "subtitle": "Notice the sensitive smoke-detector warning and one-hundred-pound fine, joined later by 2015 car bans with children and 2016 plain packaging to prevent lung cancer."
         }
-      ]
+      ],
+      "audioHash": "f996eabc1fa3"
     },
     "med_l5_1_banner": {
       "mode": "banner_intro",
@@ -3104,7 +3166,8 @@
           "originY": 38,
           "subtitle": "On the left, bandaged walking wounded limp past with slings and sticks, showing how Western Front terrain turned every yard of medical rescue into a battle."
         }
-      ]
+      ],
+      "audioHash": "1ee35f7a2218"
     },
     "med_l5_1_cameo": {
       "mode": "cameo_intro",
@@ -3147,7 +3210,8 @@
           "originY": 88,
           "subtitle": "Spot the two tiny soldiers standing amid shattered stone at bottom right: every ambulance convoy evacuating Salient casualties had to thread bottlenecks like this."
         }
-      ]
+      ],
+      "audioHash": "83a536c913d4"
     },
     "med_l5_1_src": {
       "mode": "source_tour",
@@ -3199,7 +3263,8 @@
           "originY": 85,
           "subtitle": "From 1,500 metres up, you cannot see inside the trenches—nor drier chalk sectors like Arras. Which detail here would you follow up, and which army log would test it?"
         }
-      ]
+      ],
+      "audioHash": "82ca14fa1c47"
     },
     "med_l5_2_banner": {
       "mode": "banner_intro",
@@ -3243,7 +3308,8 @@
           "originY": 32,
           "subtitle": "Manured farmland churned with stagnant water bred crippling trench foot, lice-borne trench fever, and deadly wound infections before a soldier even reached safety."
         }
-      ]
+      ],
+      "audioHash": "8aecbe40404d"
     },
     "med_l5_2_cameo": {
       "mode": "cameo_intro",
@@ -3286,7 +3352,8 @@
           "originY": 70,
           "subtitle": "Refusing to leave his Passchendaele Aid Post despite fatal shell wounds in August 1917, Chavasse became the war’s only man awarded two Victoria Crosses."
         }
-      ]
+      ],
+      "audioHash": "ca3140327ec5"
     },
     "med_l5_2_src": {
       "mode": "source_tour",
@@ -3335,7 +3402,8 @@
           "originY": 94,
           "subtitle": "Read the handwritten mount dated 29 November 1916: military hospitals systematically photographed cases like Private Waldron’s to improve army prevention and surgical care."
         }
-      ]
+      ],
+      "audioHash": "c1cf80b92f6c"
     },
     "med_l5_3_banner": {
       "mode": "banner_intro",
@@ -3379,7 +3447,8 @@
           "originY": 82,
           "subtitle": "Across the grass lie scores more gas-burned soldiers. Though poison gas caused fewer than five per cent of deaths, shrapnel, bullets, and gas overwhelmed forward stations."
         }
-      ]
+      ],
+      "audioHash": "87ce3eac3d85"
     },
     "med_l5_3_cameo": {
       "mode": "cameo_intro",
@@ -3422,7 +3491,8 @@
           "originY": 36,
           "subtitle": "Repeatedly breathing experimental poison gases himself to test filters weakened his lungs, and Harrison died of influenza and pneumonia days before the 1918 Armistice."
         }
-      ]
+      ],
+      "audioHash": "873451623684"
     },
     "med_l5_3_src": {
       "mode": "source_tour",
@@ -3476,7 +3546,8 @@
           "originY": 56,
           "subtitle": "A staged shot hides fogged goggles and frontline panic, though the kit itself is real. Which detail here would you follow up, and which record would prove how well PH hoods worked?"
         }
-      ]
+      ],
+      "audioHash": "57f5d1f04039"
     },
     "med_l5_4_banner": {
       "mode": "banner_intro",
@@ -3520,7 +3591,8 @@
           "originY": 74,
           "subtitle": "Spot the white medical tag tied to the wounded soldier’s jacket on the right, recording dressings and morphine from Regimental Aid Post to Base Hospital."
         }
-      ]
+      ],
+      "audioHash": "cdaf1757992d"
     },
     "med_l5_4_cameo": {
       "mode": "cameo_intro",
@@ -3563,7 +3635,8 @@
           "originY": 46,
           "subtitle": "Behind them wait heavy open-cab motor ambulances. Women drivers cranked frozen engines, repaired tyres, and ferried wounded men from railheads to coastal hospitals."
         }
-      ]
+      ],
+      "audioHash": "12e553cfb4ab"
     },
     "med_l5_4_src": {
       "mode": "source_tour",
@@ -3616,7 +3689,8 @@
           "originY": 54,
           "subtitle": "This official photo freezes one brutal August 1917 carry, not drier sectors or survival rates. Which detail would you follow up, and which RAMC record would prove how long evacuations took?"
         }
-      ]
+      ],
+      "audioHash": "6492e37cd9fe"
     },
     "med_l5_5_banner": {
       "mode": "banner_intro",
@@ -3660,7 +3734,8 @@
           "originY": 62,
           "subtitle": "Along the plank wall stand rows of Carrel-Dakin antiseptic bottles above wooden supply crates, turning forward tents and huts into life-saving surgical hubs."
         }
-      ]
+      ],
+      "audioHash": "a65af4f6e43d"
     },
     "med_l5_5_cameo": {
       "mode": "cameo_intro",
@@ -3703,7 +3778,8 @@
           "originY": 68,
           "subtitle": "When his nephew Sir Robert Jones trained Western Front stretcher-bearers to fit the Thomas Splint from December 1915, compound femur deaths plunged below twenty per cent."
         }
-      ]
+      ],
+      "audioHash": "4e9055cb39c0"
     },
     "med_l5_5_src": {
       "mode": "source_tour",
@@ -3752,7 +3828,8 @@
           "originY": 16,
           "subtitle": "With folding tent poles strapped to the roof rack, mobile X-ray units located buried bullets and cloth-wrapped shrapnel before surgeons made a single cut."
         }
-      ]
+      ],
+      "audioHash": "e78c7878fcf1"
     },
     "med_l5_6_banner": {
       "mode": "banner_intro",
@@ -3796,7 +3873,8 @@
           "originY": 52,
           "subtitle": "Opened in 1917 after sniper and shrapnel head wounds multiplied, Sidcup combined pioneering blood-era surgery with psychological care, even banning mirrors from wards."
         }
-      ]
+      ],
+      "audioHash": "f8d1f0f1f43c"
     },
     "med_l5_6_cameo": {
       "mode": "cameo_intro",
@@ -3839,7 +3917,8 @@
           "originY": 84,
           "subtitle": "Below George Belcher’s sketch, Punch praised his plastic art: at Sidcup, Gillies’s teams performed over eleven thousand operations on five thousand wounded servicemen."
         }
-      ]
+      ],
+      "audioHash": "fce0ac5065b3"
     },
     "med_l5_6_src": {
       "mode": "source_tour",
@@ -3888,7 +3967,8 @@
           "originY": 62,
           "subtitle": "Below that, Captain Wade’s anaesthesia chapter records another breakthrough: passing breathing tubes safely into the windpipe so surgeons could operate freely across the face."
         }
-      ]
+      ],
+      "audioHash": "f4de947f1dc0"
     },
     "med_l5_1_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3918,7 +3998,8 @@
           "originY": 50,
           "subtitle": "Listen to that opening line: the state of the ground defies description. An RAMC officer logged this October 1917 war diary for headquarters, not public sympathy, so six bearers taking six hours over two miles is hard operational evidence. Still, Passchendaele was the wettest sector of the war—which detail here would you follow up, and which wider medical record would test how typical it was?"
         }
-      ]
+      ],
+      "audioHash": "affa7ebeaea5"
     },
     "med_l5_2_wb_src_a": {
       "mode": "source_tour",
@@ -3970,7 +4051,8 @@
           "originY": 58,
           "subtitle": "One official War Office afternoon shot hides both winter sickness and illness rates. Which detail here would you follow up, and which army medical record could test it?"
         }
-      ]
+      ],
+      "audioHash": "e7d187609710"
     },
     "med_l5_3_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -4001,7 +4083,8 @@
           "originY": 50,
           "subtitle": "22 April 1915: Germany’s first chlorine attack at Second Ypres. Because an eyewitness RAMC doctor wrote for a medical journal, clinical details like slate-blue faces and desperate urine-soaked cloths are highly reliable. Yet check that early date—before phosgene, mustard gas, or box respirators existed. Which detail would you follow up, and which later medical record would show how protection changed?"
         }
-      ]
+      ],
+      "audioHash": "3bf05d0f78e2"
     },
     "med_l5_5_wb_src_a": {
       "mode": "source_tour",
@@ -4053,7 +4136,8 @@
           "originY": 52,
           "subtitle": "A neat manual hides mud, darkness, and blood loss at a forward aid post. Which detail here would you follow up, and which hospital register would prove how far survival improved?"
         }
-      ]
+      ],
+      "audioHash": "4aae52266e5e"
     },
     "med_l5_5_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -4084,7 +4168,8 @@
           "originY": 50,
           "subtitle": "From an 80 per cent death rate down to under 20 per cent. As Inspector of Military Orthopaedics in 1917, Sir Robert Jones held army-wide casualty returns, giving his report real clinical weight. Yet he was also Hugh Owen Thomas’s nephew, championing his uncle’s splint. Which claim here would you follow up, and which hospital record could verify his figures?"
         }
-      ]
+      ],
+      "audioHash": "3651acb13240"
     },
     "med_l5_6_wb_src_a": {
       "mode": "source_tour",
@@ -4136,7 +4221,8 @@
           "originY": 58,
           "subtitle": "A surviving kit proves the apparatus existed, not how widely it was used or how many wounded men survived. Which detail would you follow up, and which hospital log would test it?"
         }
-      ]
+      ],
+      "audioHash": "d831ac18eedd"
     }
   }
 }

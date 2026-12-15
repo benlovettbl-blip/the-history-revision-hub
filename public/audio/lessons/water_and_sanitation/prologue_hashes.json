@@ -1,47 +1,47 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_prologue": {
-      "hash": "eeebd834df9e49c4",
-      "bytes": 76844,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T20:02:56.740Z"
-    },
     "lesson_2_prologue": {
-      "hash": "24748df8c76e6221",
-      "bytes": 70028,
+      "hash": "8928567941cbfefa",
+      "bytes": 61196,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T20:02:58.514Z"
+      "updatedAt": "2026-12-15T11:36:14.244Z"
     },
     "lesson_3_prologue": {
-      "hash": "b4dd91e0d02875da",
-      "bytes": 81260,
+      "hash": "b45c4fed755c9bb8",
+      "bytes": 61964,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T20:03:01.109Z"
+      "updatedAt": "2026-12-15T11:36:14.535Z"
     },
     "lesson_4_prologue": {
-      "hash": "0a41e2c7476e6838",
-      "bytes": 75116,
+      "hash": "4137393977b3724c",
+      "bytes": 66476,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T20:03:02.047Z"
+      "updatedAt": "2026-12-15T11:36:14.817Z"
     },
     "lesson_5_prologue": {
-      "hash": "842586e5ce7fc21c",
-      "bytes": 75596,
+      "hash": "166ab27ff6b258a3",
+      "bytes": 62444,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T20:03:03.140Z"
+      "updatedAt": "2026-12-15T11:36:15.101Z"
     },
     "lesson_6_prologue": {
-      "hash": "a5c1ab930049f1ab",
-      "bytes": 75980,
+      "hash": "77c63ab65e96dd82",
+      "bytes": 62828,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T20:03:04.547Z"
+      "updatedAt": "2026-12-15T11:36:15.394Z"
+    },
+    "lesson_1_prologue": {
+      "hash": "e29268f2633438b7",
+      "bytes": 62348,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:35.662Z"
     }
   }
 }

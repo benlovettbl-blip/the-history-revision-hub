@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:16)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:18)",
       "matchSourceIds": [
         "eee_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
       "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
       "audio": "/audio/source_tours/eee_unit_cover_voice.mp3",
+      "audioHash": "7d6aa3abd377",
       "scoreAudio": "/audio/source_tours/eee_unit_cover_score.mp3",
+      "scoreHash": "2e6076508997",
       "credit": "Archival plates & museum artefacts: Armada Portrait (c. 1588, Woburn Abbey / Royal Museums Greenwich), Frans Hogenberg (1566, Rijksmuseum CC0), Bishops’ Bible (1569, British Library), Wenceslaus Hollar (c. 1647, Yale Center for British Art CC0), Armada Fireships off Calais (Royal Museums Greenwich), Pieter Bruegel the Elder (1565, Met Museum CC0), Croatoan Engraving (1876, Library of Congress), Christopher Saxton (1579, British Library) & Met Museum CC0 / Teylers Museum CC0 / Rijksmuseum CC0 / Museum of London & Portable Antiquities Scheme (CC BY-SA 2.0) artefacts",
-      "durationSec": 136.3,
+      "durationSec": 138,
       "openingTitle": {
         "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
         "title": "Early Elizabethan England",
@@ -67,13 +69,13 @@
           "startScale": 2.08,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 11.04,
-          "durSec": 11.04,
+          "speechEndSec": 12.68,
+          "durSec": 12.68,
           "isPullBack": false,
           "scale": 1.78,
           "originX": 53,
           "originY": 22,
-          "subtitle": "Picture Queen Elizabeth I. Gloriana in pearls, calm and untouchable on England’s throne—right?"
+          "subtitle": "History remembers Queen Elizabeth I as Gloriana in pearls—serene, golden, and untouchable upon England’s throne."
         },
         {
           "id": "b2",
@@ -84,9 +86,9 @@
           "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 11%",
-          "startSec": 11.12,
-          "speechStartSec": 11.12,
-          "speechEndSec": 21.09,
+          "startSec": 12.76,
+          "speechStartSec": 12.76,
+          "speechEndSec": 22.73,
           "durSec": 9.97,
           "isPullBack": true,
           "scale": 1,
@@ -105,9 +107,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "50% 42%",
           "startScale": 1.06,
-          "startSec": 21.09,
-          "speechStartSec": 21.23,
-          "speechEndSec": 33.96,
+          "startSec": 22.73,
+          "speechStartSec": 22.87,
+          "speechEndSec": 35.6,
           "durSec": 12.87,
           "isPullBack": false,
           "scale": 1.24,
@@ -137,10 +139,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 34.62,
-          "speechStartSec": 34.68,
-          "speechEndSec": 47.28,
-          "durSec": 12.66,
+          "startSec": 36.26,
+          "speechStartSec": 36.32,
+          "speechEndSec": 48.93,
+          "durSec": 12.67,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -158,9 +160,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "46% 48%",
           "startScale": 1.06,
-          "startSec": 47.32,
-          "speechStartSec": 47.38,
-          "speechEndSec": 57.09,
+          "startSec": 48.97,
+          "speechStartSec": 49.03,
+          "speechEndSec": 58.74,
           "durSec": 9.77,
           "isPullBack": false,
           "scale": 1.26,
@@ -180,9 +182,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 57.11,
-          "speechStartSec": 57.17,
-          "speechEndSec": 70.5,
+          "startSec": 58.76,
+          "speechStartSec": 58.82,
+          "speechEndSec": 72.15,
           "durSec": 13.39,
           "isPullBack": false,
           "scale": 1.03,
@@ -201,9 +203,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "50% 56%",
           "startScale": 1.08,
-          "startSec": 70.56,
-          "speechStartSec": 70.62,
-          "speechEndSec": 81.08,
+          "startSec": 72.21,
+          "speechStartSec": 72.27,
+          "speechEndSec": 82.73,
           "durSec": 10.52,
           "isPullBack": false,
           "scale": 1.28,
@@ -233,9 +235,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 81.12,
-          "speechStartSec": 81.18,
-          "speechEndSec": 91.78,
+          "startSec": 82.77,
+          "speechStartSec": 82.83,
+          "speechEndSec": 93.43,
           "durSec": 10.66,
           "isPullBack": false,
           "scale": 1,
@@ -265,9 +267,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 91.86,
-          "speechStartSec": 91.92,
-          "speechEndSec": 105.78,
+          "startSec": 93.51,
+          "speechStartSec": 93.57,
+          "speechEndSec": 107.43,
           "durSec": 13.92,
           "isPullBack": false,
           "scale": 1,
@@ -288,10 +290,10 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 106.26,
-          "speechStartSec": 106.58,
-          "speechEndSec": 119.71,
-          "durSec": 13.45,
+          "startSec": 107.91,
+          "speechStartSec": 108.23,
+          "speechEndSec": 121.35,
+          "durSec": 13.44,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
@@ -309,9 +311,9 @@
           "scoreGain": 0.14,
           "objectPosition": "52% 46%",
           "startScale": 1.66,
-          "startSec": 120.01,
-          "speechStartSec": 120.56,
-          "speechEndSec": 132.52,
+          "startSec": 121.65,
+          "speechStartSec": 122.2,
+          "speechEndSec": 134.16,
           "durSec": 12.51,
           "isPullBack": true,
           "scale": 1,
@@ -363,7 +365,8 @@
           "originY": 46,
           "subtitle": "Inside palaces like this in November 1558, twenty-five-year-old Elizabeth inherited a bankrupt crown, religious division, and powerful Catholic neighbours doubting a female ruler."
         }
-      ]
+      ],
+      "audioHash": "94d09ceb29ad"
     },
     "eee_l1_cameo": {
       "mode": "cameo_intro",
@@ -406,7 +409,8 @@
           "originY": 52,
           "subtitle": "Gold braid and looped pearls project unshakeable majesty, deliberately hiding how fragile her legitimacy and finances really were at her accession."
         }
-      ]
+      ],
+      "audioHash": "4a521d894e83"
     },
     "eee_l1_src": {
       "mode": "source_tour",
@@ -455,7 +459,8 @@
           "originY": 62,
           "subtitle": "Clutching a red Tudor rose, Mary died four years later leaving Elizabeth humbling defeat at Calais and three hundred thousand pounds of debt."
         }
-      ]
+      ],
+      "audioHash": "cb0b88d075b8"
     },
     "eee_l2_banner": {
       "mode": "banner_intro",
@@ -499,7 +504,8 @@
           "originY": 76,
           "subtitle": "Down at the carved oak screen dividing the chapel, how could Elizabeth craft one national church settlement without tearing England into religious war?"
         }
-      ]
+      ],
+      "audioHash": "175f2b9dd61f"
     },
     "eee_l2_cameo": {
       "mode": "cameo_intro",
@@ -542,7 +548,8 @@
           "originY": 24,
           "subtitle": "Under her 1559 Act of Supremacy, Elizabeth chose the title Supreme Governor rather than Supreme Head, calming moderates while ending papal authority."
         }
-      ]
+      ],
+      "audioHash": "b4542532ed2a"
     },
     "eee_l2_src": {
       "mode": "source_tour",
@@ -591,7 +598,8 @@
           "originY": 84,
           "subtitle": "Crowded behind the wooden bar at the bottom stand elected Protestant MPs, whose firm backing helped push Elizabeth’s compromise Church settlement into law."
         }
-      ]
+      ],
+      "audioHash": "d05a542a3713"
     },
     "eee_l3_banner": {
       "mode": "banner_intro",
@@ -635,7 +643,8 @@
           "originY": 50,
           "subtitle": "This August 1566 Dutch uprising provoked Philip II to march the Duke of Alba’s Catholic army to the Channel coast, alarming Elizabeth’s Privy Council."
         }
-      ]
+      ],
+      "audioHash": "cbc2bda038d0"
     },
     "eee_l3_cameo": {
       "mode": "cameo_intro",
@@ -678,7 +687,8 @@
           "originY": 78,
           "subtitle": "Although the papacy forbade attending Protestant services in 1566, lack of firm papal action kept English Catholic resistance largely passive during Elizabeth’s first decade."
         }
-      ]
+      ],
+      "audioHash": "6b7ffd0bccdc"
     },
     "eee_l3_src": {
       "mode": "source_tour",
@@ -727,7 +737,8 @@
           "originY": 82,
           "subtitle": "Along the southern coast at Dover, Portsmouth, and Plymouth, sea lanes connected England to Catholic France and Spanish-ruled Flanders, keeping royal officials vigilant."
         }
-      ]
+      ],
+      "audioHash": "468a28e4afc1"
     },
     "eee_l4_banner": {
       "mode": "banner_intro",
@@ -771,7 +782,8 @@
           "originY": 48,
           "subtitle": "Defeated days later in battle, Mary crossed into northern England expecting military help from her cousin Elizabeth, sparking nineteen years of political crisis."
         }
-      ]
+      ],
+      "audioHash": "5fa0684670f7"
     },
     "eee_l4_cameo": {
       "mode": "cameo_intro",
@@ -814,7 +826,8 @@
           "originY": 91,
           "subtitle": "Look at her ringed hand below: freeing Mary risked a French or Spanish alliance, yet keeping her captive made her the magnet for Catholic plots."
         }
-      ]
+      ],
+      "audioHash": "cc9dc76bd5c7"
     },
     "eee_l4_src": {
       "mode": "source_tour",
@@ -863,7 +876,8 @@
           "originY": 60,
           "subtitle": "Rather than put a fellow queen on trial or let her walk free, Elizabeth closed the Hampton Court hearing in January 1569 with no verdict, keeping Mary prisoner in England."
         }
-      ]
+      ],
+      "audioHash": "9a1d4c651849"
     },
     "eee_l5_banner": {
       "mode": "banner_intro",
@@ -907,7 +921,8 @@
           "originY": 48,
           "subtitle": "Celebrating an illegal Latin Mass, four thousand six hundred rebels hoped to free Mary Stuart, before royal armies crushed the revolt and executed hundreds."
         }
-      ]
+      ],
+      "audioHash": "39adc37183c3"
     },
     "eee_l5_cameo": {
       "mode": "cameo_intro",
@@ -950,7 +965,8 @@
           "originY": 19,
           "subtitle": "Beside the crossed papal keys on his throne, that decree arrived too late for the Northern Earls, yet inspired the Ridolfi, Throckmorton, and Babington plots."
         }
-      ]
+      ],
+      "audioHash": "eea6a3024e7c"
     },
     "eee_l5_src": {
       "mode": "source_tour",
@@ -999,7 +1015,8 @@
           "originY": 90,
           "subtitle": "At the very bottom stands Anthony Babington’s own signature, acknowledging the cipher under interrogation on 1 September 1586 and sealing Mary Stuart’s execution."
         }
-      ]
+      ],
+      "audioHash": "3217834d1594"
     },
     "eee_l6_banner": {
       "mode": "banner_intro",
@@ -1043,7 +1060,8 @@
           "originY": 52,
           "subtitle": "Between 1569 and 1585, English privateering raids on Spanish silver fleets and covert aid to Dutch rebels pushed this superpower steadily toward war."
         }
-      ]
+      ],
+      "audioHash": "240b5dbcb733"
     },
     "eee_l6_cameo": {
       "mode": "cameo_intro",
@@ -1086,7 +1104,8 @@
           "originY": 42,
           "subtitle": "Behind her left shoulder glows a globe crowded with ships and an Italian motto meaning I see everything, signalling bold English commercial ambition."
         }
-      ]
+      ],
+      "audioHash": "6a605ce106d5"
     },
     "eee_l6_src": {
       "mode": "source_tour",
@@ -1135,7 +1154,8 @@
           "originY": 84,
           "subtitle": "Down at bottom centre sails the Golden Hind: when Elizabeth knighted Drake aboard her deck in 1581, Philip II saw an open royal insult."
         }
-      ]
+      ],
+      "audioHash": "1538bfdaf0ec"
     },
     "eee_l7_banner": {
       "mode": "banner_intro",
@@ -1179,7 +1199,8 @@
           "originY": 56,
           "subtitle": "After Antwerp fell and William the Silent was assassinated, Elizabeth signed the 1585 Treaty of Nonsuch, sending Robert Dudley’s army into open war with Spain."
         }
-      ]
+      ],
+      "audioHash": "a04edfe6e8a2"
     },
     "eee_l7_cameo": {
       "mode": "cameo_intro",
@@ -1222,7 +1243,8 @@
           "originY": 87,
           "subtitle": "Read the coffin inscription copied at the foot: it honours him as General of Queen Elizabeth’s Navy Royal against Spain’s self-styled Invincible Navy."
         }
-      ]
+      ],
+      "audioHash": "3715ad3ac14e"
     },
     "eee_l7_src": {
       "mode": "source_tour",
@@ -1271,7 +1293,8 @@
           "originY": 70,
           "subtitle": "Sailing deep into the inner roadstead, Drake burned thirty warships and seasoned barrel staves, delaying Philip II’s Spanish Armada by one decisive year."
         }
-      ]
+      ],
+      "audioHash": "470f2afe4857"
     },
     "eee_l8_banner": {
       "mode": "banner_intro",
@@ -1315,7 +1338,8 @@
           "originY": 92,
           "subtitle": "Look into the dark foreground waves: white warhorses swim desperately after broken Spanish transports jettisoned mounts to save water during their flight north."
         }
-      ]
+      ],
+      "audioHash": "f0cf6bb5d1ba"
     },
     "eee_l8_cameo": {
       "mode": "cameo_intro",
@@ -1358,7 +1382,8 @@
           "originY": 24,
           "subtitle": "Hardened in Atlantic storms, Frobisher fought so fiercely off Portland Bill and Gravelines that Lord Howard knighted him at sea immediately afterward."
         }
-      ]
+      ],
+      "audioHash": "e1e5502a9fac"
     },
     "eee_l8_src": {
       "mode": "source_tour",
@@ -1407,7 +1432,8 @@
           "originY": 78,
           "subtitle": "Beside a carved golden mermaid luring sailors to destruction, ropes of pearls proclaim that God’s Protestant wind defended England’s unconquered Virgin Queen."
         }
-      ]
+      ],
+      "audioHash": "37edbca36f91"
     },
     "eee_l9_banner": {
       "mode": "banner_intro",
@@ -1451,7 +1477,8 @@
           "originY": 66,
           "subtitle": "Unfortified and bathed in light, Renaissance prodigy houses displayed booming noble wealth, grammar-school classical taste, and strict Tudor social rank."
         }
-      ]
+      ],
+      "audioHash": "a9422cfc6e1b"
     },
     "eee_l9_cameo": {
       "mode": "cameo_intro",
@@ -1494,7 +1521,8 @@
           "originY": 75,
           "subtitle": "Her steady hands checked every household ledger personally, showing how educated noblewomen exercised immense economic power even while universities barred women."
         }
-      ]
+      ],
+      "audioHash": "47ef958f0fa8"
     },
     "eee_l9_src": {
       "mode": "source_tour",
@@ -1543,7 +1571,8 @@
           "originY": 15,
           "subtitle": "High beneath the Swan flag stands a trumpeter announcing the play in the only surviving eyewitness interior drawing of an Elizabethan London theatre."
         }
-      ]
+      ],
+      "audioHash": "a735e70aa784"
     },
     "eee_l10_banner": {
       "mode": "banner_intro",
@@ -1587,7 +1616,8 @@
           "originY": 48,
           "subtitle": "When English landlords fenced open cornfields into sheep pastures needing barely a tenth of the workers, evicted families drifted onto parish roads."
         }
-      ]
+      ],
+      "audioHash": "8837848e5a79"
     },
     "eee_l10_cameo": {
       "mode": "cameo_intro",
@@ -1630,7 +1660,8 @@
           "originY": 12,
           "subtitle": "Spot the tiny hand mintmark at top right: despite purer silver, rapid population growth from three to four million still pushed food prices past wages."
         }
-      ]
+      ],
+      "audioHash": "065e2ddf95cf"
     },
     "eee_l10_src": {
       "mode": "source_tour",
@@ -1679,7 +1710,8 @@
           "originY": 58,
           "subtitle": "As two parish women recoil on the right, Parliament paired harsh 1572 punishments for vagabonds with compulsory poor rates and 1576 raw-material work schemes."
         }
-      ]
+      ],
+      "audioHash": "ecd098894cbf"
     },
     "eee_l11_banner": {
       "mode": "banner_intro",
@@ -1723,7 +1755,8 @@
           "originY": 68,
           "subtitle": "Along the lower planking, lidded gunports mounted heavy cannon safely near the waterline, turning merchant explorers into formidable oceanic fighting ships."
         }
-      ]
+      ],
+      "audioHash": "d25171a5d90c"
     },
     "eee_l11_cameo": {
       "mode": "cameo_intro",
@@ -1766,7 +1799,8 @@
           "originY": 71,
           "subtitle": "Down at the bottom-left table rests a gridded globe, reflecting how printed charts, compasses, and astrolabes opened the Americas and Asia to English trade."
         }
-      ]
+      ],
+      "audioHash": "d6e98e067881"
     },
     "eee_l11_src": {
       "mode": "source_tour",
@@ -1815,7 +1849,8 @@
           "originY": 72,
           "subtitle": "Four wide cut-out spokes let fierce Atlantic winds blow straight through the weighted brass frame, giving sailors reliable latitude far out of sight of land."
         }
-      ]
+      ],
+      "audioHash": "6fcacfba8d61"
     },
     "eee_l12_banner": {
       "mode": "banner_intro",
@@ -1859,7 +1894,8 @@
           "originY": 62,
           "subtitle": "Landing too late to plant crops behind these sandy dunes, desperate English settlers leaned heavily on Algonquian neighbours, poisoning relations from the start."
         }
-      ]
+      ],
+      "audioHash": "908fc44a9c1f"
     },
     "eee_l12_cameo": {
       "mode": "cameo_intro",
@@ -1902,7 +1938,8 @@
           "originY": 42,
           "subtitle": "Instead, he raised merchant investment, hired scientist Thomas Harriot and painter John White, and promoted Virginia as an English base against Spanish shipping."
         }
-      ]
+      ],
+      "audioHash": "96d298d8ad17"
     },
     "eee_l12_src": {
       "mode": "source_tour",
@@ -1951,7 +1988,8 @@
           "originY": 33,
           "subtitle": "Out in the Atlantic sail English ships: when the 1588 Armada requisitioned every vessel, John White’s 1587 Roanoke settlers were stranded and vanished."
         }
-      ]
+      ],
+      "audioHash": "ba417391287b"
     }
   }
 }

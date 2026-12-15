@@ -331,7 +331,9 @@
           "originY": 48,
           "subtitle": "So what kept Ancient Egypt thriving for three thousand years—famous pharaohs on their thrones, or farmers, mallet-carvers, scribes, and weavers along the Nile? Open your detective notebook and look closer."
         }
-      ]
+      ],
+      "audioHash": "7605cc253966",
+      "scoreHash": "4098e089bd5a"
     },
     "ks2_egypt_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 76,
           "subtitle": "Every summer, the River Nile flooded and left rich black mud behind. How did one river build a mighty kingdom?"
         }
-      ]
+      ],
+      "audioHash": "1fe1ad8bc7aa"
     },
     "ks2_egypt_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "His other hand holds a little water pot to wash the pharaoh’s bare feet on holy ground!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "dc702a05698c"
     },
     "ks2_egypt_l1_src": {
       "mode": "source_tour",
@@ -468,7 +472,8 @@
           "originY": 75,
           "subtitle": "Look right behind his heels! His little brown dog wears a smart white collar while keeping him company."
         }
-      ]
+      ],
+      "audioHash": "0242f7987c25"
     },
     "ks2_egypt_l2_banner": {
       "mode": "banner_intro",
@@ -512,7 +517,8 @@
           "originY": 64,
           "subtitle": "Between its huge outstretched paws sits a carved stone slab. How did ancient workers build wonders this big without machines?"
         }
-      ]
+      ],
+      "audioHash": "d965dae41e0b"
     },
     "ks2_egypt_l2_src": {
       "mode": "source_tour",
@@ -561,7 +567,8 @@
           "originY": 62,
           "subtitle": "On his lion-paw throne, knotted lotus and papyrus stems show he ruled both southern and northern Egypt."
         }
-      ]
+      ],
+      "audioHash": "8f085e1ac1b0"
     },
     "ks2_egypt_l3_banner": {
       "mode": "banner_intro",
@@ -605,7 +612,8 @@
           "originY": 28,
           "subtitle": "For centuries nobody could read these picture signs at all. Ready to find out how detectives cracked the code?"
         }
-      ]
+      ],
+      "audioHash": "eb7cc4e71371"
     },
     "ks2_egypt_l3_cameo": {
       "mode": "cameo_intro",
@@ -649,7 +657,8 @@
           "subtitle": "At the bottom sit Ancient Greek capital letters. Because scholars still knew Greek, they finally unlocked Egypt’s lost writing!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "62beb75a9461"
     },
     "ks2_egypt_l3_src": {
       "mode": "source_tour",
@@ -698,7 +707,8 @@
           "originY": 20,
           "subtitle": "After playing, you tucked every counter neatly inside this sliding drawer at the end of the box!"
         }
-      ]
+      ],
+      "audioHash": "6826386ff22e"
     },
     "ks2_egypt_l4_banner": {
       "mode": "banner_intro",
@@ -742,7 +752,8 @@
           "originY": 56,
           "subtitle": "Hunefer passes the test! On the right, green-skinned Osiris welcomes him into Egypt’s peaceful afterlife."
         }
-      ]
+      ],
+      "audioHash": "374fdd0cb22e"
     },
     "ks2_egypt_l4_cameo": {
       "mode": "cameo_intro",
@@ -786,7 +797,8 @@
           "subtitle": "Down in front, a tiny bronze worshipper kneels with raised hands beside two protective cobras."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "1442f7c33707"
     },
     "ks2_egypt_l4_src": {
       "mode": "source_tour",
@@ -835,7 +847,8 @@
           "originY": 68,
           "subtitle": "Down its legs runs a hieroglyph spell telling the figure to shout, 'Here I am!' whenever farm chores were called."
         }
-      ]
+      ],
+      "audioHash": "46ecff6b8dd0"
     },
     "ks2_egypt_l5_banner": {
       "mode": "banner_intro",
@@ -879,7 +892,8 @@
           "originY": 64,
           "subtitle": "Tucked beside the king’s huge shins stand smaller statues of Queen Nefertari. How did Egypt’s greatest rulers show their power?"
         }
-      ]
+      ],
+      "audioHash": "a3b66b7cc168"
     },
     "ks2_egypt_l5_cameo": {
       "mode": "cameo_intro",
@@ -923,7 +937,8 @@
           "subtitle": "Around her graceful neck, original red, green, and blue paints still glow like fresh flower petals."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "848442691499"
     },
     "ks2_egypt_l5_src": {
       "mode": "source_tour",
@@ -972,7 +987,8 @@
           "originY": 62,
           "subtitle": "Down the front of her stone throne, neat hieroglyphs proudly name her Lady of the Two Lands!"
         }
-      ]
+      ],
+      "audioHash": "8bd9a96e5adf"
     },
     "ks2_egypt_l6_banner": {
       "mode": "banner_intro",
@@ -1016,7 +1032,8 @@
           "originY": 72,
           "subtitle": "Rock chippings hid one young boy-king’s doorway for over three thousand years. Ready to step inside Tutankhamun’s tomb?"
         }
-      ]
+      ],
+      "audioHash": "ad989430dd4b"
     },
     "ks2_egypt_l6_cameo": {
       "mode": "cameo_intro",
@@ -1060,7 +1077,8 @@
           "subtitle": "His long plaited beard curls forward at the tip, showing the boy-king had joined the gods forever."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "c2d608a7d6bb"
     },
     "ks2_egypt_l6_src": {
       "mode": "source_tour",
@@ -1109,7 +1127,8 @@
           "originY": 12,
           "subtitle": "Now look right at the top! Golden sunbeams stream down from the sky, ending in tiny blessing hands."
         }
-      ]
+      ],
+      "audioHash": "b8e1b60339d8"
     }
   }
 }

@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:18)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:21)",
       "matchSourceIds": [
         "age_of_revolutions_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1789–1928",
       "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
       "audio": "/audio/source_tours/age_of_revolutions_unit_cover_voice.mp3",
+      "audioHash": "2ef9e13774f1",
       "scoreAudio": "/audio/source_tours/age_of_revolutions_unit_cover_score.mp3",
+      "scoreHash": "2d9601aa6267",
       "credit": "Archival plates & museum artefacts: Jean-Pierre Houël (Bastille, 1789), BnF (Versailles, 1789), Toussaint Louverture portrait, Jacques-Louis David (1804), Kennington Common Daguerreotype (1848), LSE Women’s Library (1908, 1928), Imperial War Museums (1917) & Musée Carnavalet / Arts et Métiers / People’s History Museum / National Library of Wales / British Museum artefacts",
-      "durationSec": 138.1,
+      "durationSec": 140.7,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1789–1928",
         "title": "Age of Revolutions & Votes for Women",
@@ -87,13 +89,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 11.4,
-          "durSec": 11.4,
+          "speechEndSec": 14.02,
+          "durSec": 14.02,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 56,
           "originY": 70,
-          "subtitle": "Picture a revolution. Angry crowds storming a stone fortress with muskets—that’s how people won rights, right?"
+          "subtitle": "A blazing afternoon, crowds storming a stone fortress with muskets—many assume that is how ordinary people won rights overnight."
         },
         {
           "id": "b2",
@@ -104,9 +106,9 @@
           "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 44%",
-          "startSec": 11.48,
-          "speechStartSec": 11.48,
-          "speechEndSec": 22.11,
+          "startSec": 14.1,
+          "speechStartSec": 14.1,
+          "speechEndSec": 24.73,
           "durSec": 10.63,
           "isPullBack": true,
           "scale": 1.06,
@@ -125,9 +127,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "50% 44%",
           "startScale": 1.06,
-          "startSec": 22.11,
-          "speechStartSec": 22.25,
-          "speechEndSec": 33.99,
+          "startSec": 24.73,
+          "speechStartSec": 24.87,
+          "speechEndSec": 36.61,
           "durSec": 11.88,
           "isPullBack": false,
           "scale": 1.24,
@@ -157,9 +159,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 34.65,
-          "speechStartSec": 34.71,
-          "speechEndSec": 45.12,
+          "startSec": 37.27,
+          "speechStartSec": 37.33,
+          "speechEndSec": 47.74,
           "durSec": 10.47,
           "isPullBack": false,
           "scale": 1,
@@ -178,9 +180,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "52% 62%",
           "startScale": 1.08,
-          "startSec": 45.16,
-          "speechStartSec": 45.22,
-          "speechEndSec": 54.98,
+          "startSec": 47.78,
+          "speechStartSec": 47.84,
+          "speechEndSec": 57.6,
           "durSec": 9.82,
           "isPullBack": false,
           "scale": 1.26,
@@ -200,9 +202,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 55,
-          "speechStartSec": 55.06,
-          "speechEndSec": 65.78,
+          "startSec": 57.62,
+          "speechStartSec": 57.68,
+          "speechEndSec": 68.4,
           "durSec": 10.78,
           "isPullBack": false,
           "scale": 1.03,
@@ -221,9 +223,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "50% 54%",
           "startScale": 1.08,
-          "startSec": 65.84,
-          "speechStartSec": 65.9,
-          "speechEndSec": 78,
+          "startSec": 68.46,
+          "speechStartSec": 68.52,
+          "speechEndSec": 80.62,
           "durSec": 12.16,
           "isPullBack": false,
           "scale": 1.28,
@@ -253,9 +255,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 78.04,
-          "speechStartSec": 78.1,
-          "speechEndSec": 89.85,
+          "startSec": 80.66,
+          "speechStartSec": 80.72,
+          "speechEndSec": 92.47,
           "durSec": 11.81,
           "isPullBack": false,
           "scale": 1,
@@ -285,9 +287,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 89.93,
-          "speechStartSec": 89.99,
-          "speechEndSec": 101.44,
+          "startSec": 92.55,
+          "speechStartSec": 92.61,
+          "speechEndSec": 104.06,
           "durSec": 11.51,
           "isPullBack": false,
           "scale": 1,
@@ -308,9 +310,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 101.92,
-          "speechStartSec": 102.24,
-          "speechEndSec": 117.18,
+          "startSec": 104.54,
+          "speechStartSec": 104.86,
+          "speechEndSec": 119.8,
           "durSec": 15.26,
           "isPullBack": false,
           "scale": 1.03,
@@ -329,9 +331,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 48%",
           "startScale": 1.56,
-          "startSec": 117.48,
-          "speechStartSec": 118.03,
-          "speechEndSec": 134.26,
+          "startSec": 120.1,
+          "speechStartSec": 120.65,
+          "speechEndSec": 136.88,
           "durSec": 16.78,
           "isPullBack": true,
           "scale": 1,
@@ -386,7 +388,8 @@
           "subtitle": "Check the distant skyline behind his shoulder: crowds storm the tall stone towers of the Bastille fortress. This cheap street print warned nobles nationwide that 1789 commoners would not return quietly to their ploughs."
         }
       ],
-      "watchQuestion": "Look closely at the snapped wrist irons, abandoned farm tool, and distant fortress: how does this 1789 print explain why the First and Second Estates lost control?"
+      "watchQuestion": "Look closely at the snapped wrist irons, abandoned farm tool, and distant fortress: how does this 1789 print explain why the First and Second Estates lost control?",
+      "audioHash": "88c3602105a8"
     },
     "aor_enq2_marat": {
       "mode": "source_tour",
@@ -628,7 +631,8 @@
           "originY": 50,
           "subtitle": "Marat’s own newspaper had demanded thousands of heads — yet Corday’s knife gave David the perfect silent saint to justify the Reign of Terror. Never trust a quiet crime scene without checking who held the brush."
         }
-      ]
+      ],
+      "audioHash": "3836c4fcbccd"
     },
     "aor_enq3_goya": {
       "mode": "source_tour",
@@ -870,7 +874,8 @@
           "originY": 50,
           "subtitle": "Before 1814, war art praised conquering generals. Goya took one glowing lantern on a muddy Spanish hill and forced every painter after him — straight to Picasso — to look at who actually pays the price."
         }
-      ]
+      ],
+      "audioHash": "160e781f9052"
     },
     "aor_enq4_liberty": {
       "mode": "source_tour",
@@ -1111,7 +1116,8 @@
           "originY": 50,
           "subtitle": "Eighteen-thirty, not eighty-nine — yet its punch was so electric that France’s brand-new monarch bought the painting just to lock it in a cupboard for sixteen years. One flag, three social classes, and an image kings still feared to show."
         }
-      ]
+      ],
+      "audioHash": "f1cb4bf99cab"
     },
     "aor_cf_versailles_1789": {
       "mode": "source_tour",
@@ -1158,7 +1164,8 @@
           "subtitle": "Compare the tall plumed royal horseman riding behind them—showing how street mothers forced Louis XVI back into Paris, setting an example watched across Europe for over a century."
         }
       ],
-      "watchQuestion": "Why did marching with pikes and artillery turn hungry market women into decisive lawmakers of October 1789?"
+      "watchQuestion": "Why did marching with pikes and artillery turn hungry market women into decisive lawmakers of October 1789?",
+      "audioHash": "b6c4a7b357fe"
     },
     "aor_cf_coronation_1911": {
       "mode": "source_tour",
@@ -1205,7 +1212,8 @@
           "subtitle": "Look up toward the packed crowds and stone lions around Trafalgar Square. Every spectator saw disciplined political citizenship—making Parliament’s refusal to pass the Conciliation Bill feel all the more bitter."
         }
       ],
-      "watchQuestion": "Compare 1911’s orderly white-clad banners in Trafalgar Square with 1789’s armed Paris march: how did both movements challenge male rulers differently?"
+      "watchQuestion": "Compare 1911’s orderly white-clad banners in Trafalgar Square with 1789’s armed Paris march: how did both movements challenge male rulers differently?",
+      "audioHash": "5a958ef876e9"
     },
     "aor_enq5_womens_sunday": {
       "mode": "source_tour",
@@ -1252,7 +1260,8 @@
           "subtitle": "Notice the advice urging women to wear white frocks and purple, white, and green sashes—proving early suffragettes mastered peaceful spectacle before Asquith’s 1910 blockade broke their patience."
         }
       ],
-      "watchQuestion": "Why does reading the 1908 Women’s Sunday programme challenge a simple view that Suffragettes only relied on violence?"
+      "watchQuestion": "Why does reading the 1908 Women’s Sunday programme challenge a simple view that Suffragettes only relied on violence?",
+      "audioHash": "a3a37d3f0f85"
     },
     "aor_enq6_cat_mouse": {
       "mode": "source_tour",
@@ -1299,7 +1308,8 @@
           "subtitle": "Read the bold banner demanding \"The Electors of Great Britain\" break up the Liberal government—turning jail cruelty into a weapon at every local election."
         }
       ],
-      "watchQuestion": "How did visual choices like size, colour, and fangs turn a government safety law into devastating WSPU propaganda?"
+      "watchQuestion": "How did visual choices like size, colour, and fangs turn a government safety law into devastating WSPU propaganda?",
+      "audioHash": "f1550f4dae14"
     },
     "aor_enq7_1918_act": {
       "mode": "source_tour",
@@ -1346,7 +1356,8 @@
           "subtitle": "Only after male reform came the women’s clause setting age thirty and property tests—leaving young twenty-something Canary Girls shut out until the Equal Franchise Act of July 1928."
         }
       ],
-      "watchQuestion": "Why does reading the printed 1918 statute itself prove both that 1918 was historic AND why Revisionists say equality took ten more years?"
+      "watchQuestion": "Why does reading the printed 1918 statute itself prove both that 1918 was historic AND why Revisionists say equality took ten more years?",
+      "audioHash": "075b81212931"
     },
     "aor_l1_banner": {
       "mode": "banner_intro",
@@ -1393,7 +1404,8 @@
           "originY": 50,
           "subtitle": "By seizing cannon and dragging down the drawbridge on the fourteenth of July, armed citizens proved King Louis could no longer command his capital."
         }
-      ]
+      ],
+      "audioHash": "14a82e7a857f"
     },
     "aor_l1_cameo": {
       "mode": "cameo_intro",
@@ -1439,7 +1451,8 @@
           "originY": 52,
           "subtitle": "Seven thousand women forced Louis the Sixteenth back to Paris the next morning. From that day on, the monarchy was the crowd’s prisoner."
         }
-      ]
+      ],
+      "audioHash": "52d628ea3ddc"
     },
     "aor_l1_src": {
       "mode": "source_tour",
@@ -1485,7 +1498,8 @@
           "originY": 24,
           "subtitle": "Yet look at the title carved at the top: it names Rights of Man and Citizen. Women and enslaved colonial workers soon demanded their share."
         }
-      ]
+      ],
+      "audioHash": "ed07bff3ca8b"
     },
     "aor_l2_banner": {
       "mode": "banner_intro",
@@ -1533,7 +1547,8 @@
           "originY": 62,
           "subtitle": "Once France put its monarch beneath the guillotine blade, Britain, Spain, and Austria united against the Republic—pushing revolutionaries straight into the Terror."
         }
-      ]
+      ],
+      "audioHash": "84546440a4e9"
     },
     "aor_l2_cameo": {
       "mode": "cameo_intro",
@@ -1579,7 +1594,8 @@
           "originY": 50,
           "subtitle": "Her reward for demanding free speech and equal legal rights for women? Robespierre’s revolutionary tribunal sent her to the guillotine in November 1793."
         }
-      ]
+      ],
+      "audioHash": "1b5c5cec396d"
     },
     "aor_l2_src": {
       "mode": "source_tour",
@@ -1625,7 +1641,8 @@
           "originY": 50,
           "subtitle": "Although Napoleon later tricked and imprisoned him in France, Toussaint’s revolution forged independent Haiti in 1804—finishing what Paris started, yet feared."
         }
-      ]
+      ],
+      "audioHash": "863ebc590663"
     },
     "aor_l3_banner": {
       "mode": "banner_intro",
@@ -1672,7 +1689,8 @@
           "originY": 52,
           "subtitle": "In truth, Napoleon crossed the Saint-Bernard Pass bundled in a grey coat on a sure-footed mule. Five painted copies turned caution into legend."
         }
-      ]
+      ],
+      "audioHash": "557d6e85cc9f"
     },
     "aor_l3_cameo": {
       "mode": "cameo_intro",
@@ -1719,7 +1737,8 @@
           "originY": 55,
           "subtitle": "France claimed to spread liberty across Europe, yet brutal reprisals in Spain ignited guerrilla warfare that bled Napoleon’s finest armies dry."
         }
-      ]
+      ],
+      "audioHash": "804df6b599a5"
     },
     "aor_l3_src": {
       "mode": "source_tour",
@@ -1765,7 +1784,8 @@
           "originY": 55,
           "subtitle": "Horatio Nelson died below decks, yet destroying the combined French and Spanish fleet ended Napoleon’s invasion threat and locked Britain’s mastery of the seas."
         }
-      ]
+      ],
+      "audioHash": "9474b284a1a4"
     },
     "aor_l4_banner": {
       "mode": "banner_intro",
@@ -1812,7 +1832,8 @@
           "originY": 48,
           "subtitle": "From Paris to Vienna and Berlin, uprisings rattled thrones throughout 1848—yet Britain responded not with barricades, but mass petitions and cautious reform."
         }
-      ]
+      ],
+      "audioHash": "9779d14c0e82"
     },
     "aor_l4_cameo": {
       "mode": "cameo_intro",
@@ -1858,7 +1879,8 @@
           "originY": 50,
           "subtitle": "Conservative writers mocked her as a radical during the 1790s, yet Chartist daughters and twentieth-century suffragists built directly upon her words."
         }
-      ]
+      ],
+      "audioHash": "6917ca2b8bde"
     },
     "aor_l4_src": {
       "mode": "source_tour",
@@ -1904,7 +1926,8 @@
           "originY": 82,
           "subtitle": "While troops guarded London’s bridges, Chartist leader Feargus O’Connor cancelled the march to avoid bloodshed—proving British democracy moved by inches, not revolution."
         }
-      ]
+      ],
+      "audioHash": "fd5b63ca4e71"
     },
     "aor_l5_banner": {
       "mode": "banner_intro",
@@ -1951,7 +1974,8 @@
           "originY": 52,
           "subtitle": "Huge London crowds cheered seven processions into Hyde Park that Sunday—yet Prime Minister Asquith ignored the rally, convincing many suffragettes that peace had failed."
         }
-      ]
+      ],
+      "audioHash": "0336558f0e7f"
     },
     "aor_l5_cameo": {
       "mode": "cameo_intro",
@@ -1997,7 +2021,8 @@
           "originY": 50,
           "subtitle": "When bailiffs seized her diamond ring and pearl necklace at auction, fellow campaigners bought them straight back—turning British high society into front-page protest."
         }
-      ]
+      ],
+      "audioHash": "cd3ddeb3994c"
     },
     "aor_l6_banner": {
       "mode": "banner_intro",
@@ -2044,7 +2069,8 @@
           "originY": 50,
           "subtitle": "When Asquith torpedoed their compromise Conciliation Bill that November, window-smashing and arson returned within hours—triggering Britain’s fiercest militant wave."
         }
-      ]
+      ],
+      "audioHash": "ffcf942d21e5"
     },
     "aor_l6_cameo": {
       "mode": "cameo_intro",
@@ -2091,7 +2117,8 @@
           "originY": 50,
           "subtitle": "Newspaper photographers flooded Britain with images of silent crowds lining every balcony—turning one woman’s death into an unforgettable moral crisis for Parliament."
         }
-      ]
+      ],
+      "audioHash": "3135d957b318"
     },
     "aor_l6_src": {
       "mode": "source_tour",
@@ -2138,7 +2165,8 @@
           "originY": 48,
           "subtitle": "Did she step out to pin Votes for Women colours onto the royal horse, or intend to give her life? The photograph leaves the motive open."
         }
-      ]
+      ],
+      "audioHash": "5d8eafcd1641"
     },
     "aor_l7_banner": {
       "mode": "banner_intro",
@@ -2185,7 +2213,8 @@
           "originY": 55,
           "subtitle": "On the second of July 1928, Royal Assent lowered the female voting age to twenty-one—matching men on identical terms at last."
         }
-      ]
+      ],
+      "audioHash": "45d53fabaf04"
     },
     "aor_l7_cameo": {
       "mode": "cameo_intro",
@@ -2231,7 +2260,8 @@
           "originY": 50,
           "subtitle": "Her East End marches warned Parliament early: leaving poor and younger working women off the 1918 roll would never settle democracy fairly."
         }
-      ]
+      ],
+      "audioHash": "7ab3e28d4375"
     },
     "aor_l7_src": {
       "mode": "source_tour",
@@ -2277,7 +2307,8 @@
           "originY": 55,
           "subtitle": "Her quiet family portrait reminds us that suffrage campaigners lived full lives beyond prison hunger strikes—continuing to campaign against fascism abroad."
         }
-      ]
+      ],
+      "audioHash": "ddd55a9b529e"
     }
   }
 }

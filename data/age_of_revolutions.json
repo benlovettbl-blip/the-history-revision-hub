@@ -24,7 +24,7 @@
       "title": "Enquiry 1: The Fall of the Old Regime (1789)",
       "card_image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
       "card_position": "center 25%",
-      "prologue": "In spring 1789, France’s royal treasury stood nearly empty while bread doubled in price across hungry Paris streets. Within five months, defiant lawmakers, storming crowds, and marching market women shattered a thousand years of absolute royal rule.",
+      "prologue": "By spring 1789, costly foreign wars had drained the French treasury and stirred public anger. To pay his debts, the proud king soon had to face restless subjects over fresh taxes.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -1476,7 +1476,7 @@
       "title": "Enquiry 2: Liberty, Equality and the Terror (1791–1794)",
       "card_image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
       "card_position": "center 25%",
-      "prologue": "Between 1791 and 1794, foreign invasion, civil war, and royal betrayal pushed France’s revolution from hopeful reform into radical crisis. Fighting for survival, the new Republic unleashed the Reign of Terror at home yet voted to abolish colonial slavery.",
+      "prologue": "Two years after 1789, French leaders had curbed royal rule and promised citizens fresh rights. Yet deep distrust between king and crowds soon tested how far people would go to guard them.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -2934,7 +2934,7 @@
       "title": "Enquiry 3: Napoleon Bonaparte (1799–1815)",
       "card_image": "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
       "card_position": "center 25%",
-      "prologue": "Inside candlelit Notre-Dame in December 1804, an ambitious artillery general lifted the golden crown onto his own head. For fifteen years, Napoleon Bonaparte promised citizens equality under law while ruling like a conqueror from Madrid to Moscow.",
+      "prologue": "By the late 1790s, years of bloodshed had left French towns worn out and eager for peace. As a daring war hero climbed to power, people wondered if firm control would save or crush freedom.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -4391,7 +4391,7 @@
       "title": "Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)",
       "card_image": "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
       "card_position": "center 25%",
-      "prologue": "Twice within twenty years, Paris cobblestones piled into smoking barricades as Tricolour flags inspired uprisings from Vienna to Berlin. Across the Channel, British protesters packed torchlit moors instead—winning cautious male ballots while women remained barred in law.",
+      "prologue": "From the 1790s, news from France carried bold ideas into British workshops, parlours, and town halls. As calls for change grew louder, rulers faced a tense choice between slow reform and open revolt.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -5829,7 +5829,7 @@
       "title": "Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)",
       "card_image": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
       "card_position": "center 25%",
-      "prologue": "For nearly forty years, polite women’s committees rolled giant parchment petitions into Westminster only to watch MPs block every bill. In a Manchester parlour in October 1903, frustrated campaigners chose a sharper cry: “Deeds, not words.”",
+      "prologue": "By the 1860s, slow reform had reached more British men, yet women still had no say. Those seeking change soon wondered if calm pleas could sway leaders who refused to yield.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -7311,7 +7311,7 @@
       "title": "Enquiry 6: Militancy, Martyrdom & Backlash (1909–1914)",
       "card_image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
       "card_position": "center 25%",
-      "prologue": "By 1912, Suffragettes were hiding hammers in fur muffs, smashing West End glass, and starving behind Holloway’s iron doors. As force-feeding shocked voters and arson angered MPs, Britain divided fiercely over whether militancy helped or harmed the cause.",
+      "prologue": "By 1910, blocked bills and bruised marches had pushed bitter women towards bolder deeds. Yet breaking laws risked public anger, and Britain split over whether harsh acts helped or hurt.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -8765,7 +8765,7 @@
       "title": "Enquiry 7: War, 1918 & the Ten-Year Wait (1914–1928)",
       "card_image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
       "card_position": "center 25%",
-      "prologue": "When war arrived in August 1914, Suffragette prisoners walked free while nearly a million women stepped onto buses, farms, and shell floors. Yet victory in 1918 stopped at age thirty, launching one last ten-year campaign for equal votes.",
+      "prologue": "In 1914, a vast crisis in Europe swept aside years of fierce clashes over voting rights. As the nation asked all to serve, old limits on who could vote faced a sharp test.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,

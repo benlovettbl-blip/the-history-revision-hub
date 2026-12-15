@@ -977,7 +977,7 @@ export default {
         "share": "Share your pair's combined conclusion with the class."
       },
       "vocab_cloze_text": "Eighteenth-century imperial commerce rested on [Mercantilism], enforced by British [Navigation Acts] compelling colonies to ship raw sugar and cotton exclusively aboard British vessels. After Admiral Nelson crushed the Franco-Spanish fleet off [Cape Trafalgar] in October 1805, [Portsmouth Royal Dockyard] pioneered steam-powered mass production to sustain global sea control. In 1860 Britain launched the iron-armoured warship [HMS Warrior], and in 1889 Parliament enacted the [Two-Power Standard] to outbuild any two rival navies combined.",
-      "prologue": "Losing the Thirteen American Colonies in 1783 forced Britain to rebuild its imperial wealth around sea trade and Asia. Guarding those distant sea lanes turned shipyards, steam machines, and ironclad warships into the true engines of empire.",
+      "prologue": "In the 1780s, a shaken British state looked to distant sea lanes to rebuild its wealth. Keeping those crowded ocean routes safe from rival navies forced lawmakers to rethink how fleets were built and funded.",
       "video": [
         {
           "id": "lisGM1frnjg",
@@ -2333,7 +2333,7 @@ export default {
         "share": "Share your pair's verdict with the class, citing Governor-General William Bentinck's 1834 observation on Bengal's cotton weavers."
       },
       "vocab_cloze_text": "In the seventeenth century Mughal India produced over a quarter of world textiles, prompting Parliament to pass the protectionist [Calico Acts] banning printed Indian cottons in Britain. Following the 1765 [Treaty of Allahabad], the Company acquired the [Diwani] of Bengal and used peasant land taxes instead of silver treasure to purchase cloth. When steam-powered [Lancashire] mills flooded Indian bazaars tariff-free while Britain slapped steep duties on Indian goods, catastrophic [De-industrialisation] ruined hundreds of thousands of skilled [Handloom Weavers].",
-      "prologue": "In the seventeenth century, South Asian looms clothed kings and shoppers across three continents for European silver. Within two generations of British rule, skewed tariffs and Manchester mills reversed that trade and hollowed out Bengal’s weaving cities.",
+      "prologue": "Before British fleets ruled eastern seas, merchants sailed from Europe with silver to buy prized cottons. Once foreign traders gained power ashore, a stark clash began over who kept the work and profit.",
       "video": [
         {
           "id": "c-TSPUKVt-0",
@@ -3886,7 +3886,7 @@ export default {
         "share": "Share your conclusion with the class, explaining why Parliament replaced Company rule with the British Raj."
       },
       "vocab_cloze_text": "Under Lord Dalhousie's aggressive [Doctrine of Lapse], the Company seized heirless kingdoms and annexed wealthy [Awadh] in 1856, alienating Indian nobility and soldiers alike. In spring 1857, the introduction of the Pattern 1853 [Enfield rifle]—whose greased paper cartridges were rumoured to contain cow and pig fat—sparked a massive uprising by [Sepoys] from Meerut to Delhi. Despite heroic resistance led by [Rani Lakshmibai] at Jhansi and Gwalior, Britain crushed the rebellion, dissolved Company rule in 1858, and established the direct [British Raj].",
-      "prologue": "By the 1850s, a private trading firm taxed millions across India with its own Indian army. One sharp shock turned years of anger over lost thrones and faith into a fierce uprising that remade British rule.",
+      "prologue": "By the 1850s, a London trading firm ruled millions across South Asia with its own paid army. Yet deep anger over lost rights and shaken faiths left that fragile grip close to breaking point.",
       "video": [
         {
           "id": "a9tIOf-gvuA",
@@ -5403,7 +5403,7 @@ export default {
           "explanation": "State-backed exploitation in the Congo Free State caused the premature deaths of an estimated ten million Congolese people."
         }
       ],
-      "prologue": "In 1870, European flags flew over barely a tenth of Africa’s coast, yet within thirty years foreign empires claimed almost the entire continent. New weapons, border deals, and racial myths drove a violent race for land and rubber.",
+      "prologue": "By 1870, foreign flags held only scraps of Africa's coast while strong kingdoms ruled inland. Soon, fierce greed drove rival states into a frantic race to seize those lands at huge human cost.",
       "video": [
         {
           "id": "DduN1cU2p9U",
@@ -6771,7 +6771,7 @@ export default {
         "share": "Share your pair's balanced synthesis with the class."
       },
       "vocab_cloze_text": "The legacy of the British Empire remains at the centre of fierce [Historical Interpretations] among modern historians. Writers associated with the [Optimist School] highlight global trade networks, railways, and administrative institutions, whereas critics in the [Pessimist School] emphasise famine, violent conquest, and economic force. Indian nationalist Dadabhai Naoroji formulated [Drain Theory] to show how colonial taxation transferred billions in wealth from India to Britain, while scholars in [History from Below] examine empire from the viewpoint of ordinary colonised people so students can reach a reasoned [Synthesis].",
-      "prologue": "Victorian Britain boasted of steam engines, global trade, and Indian railways, yet millions died in preventable famines and critics exposed a vast drain of tax wealth. Those sharp contrasts explain why empire still sparks fierce debate.",
+      "prologue": "In 1850, proud leaders boasted that steam and trade made British power seem unmatched. Yet critics soon asked if this boom lifted people abroad, or took far more than it gave.",
       "video": [
         {
           "id": "HnXenihxSeg",
@@ -7454,7 +7454,7 @@ export default {
       "enquiry": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
       "enquiry_question": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
       "enquiryQuestion": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
-      "prologue": "In August 1947, Union flags lowered across New Delhi just seven years before British troops withdrew from Suez and Ghana celebrated independence. Across Asia and Africa, mass resistance and post-war debt dismantled the world’s largest empire within two decades.",
+      "prologue": "After the First World War, calls for self-rule grew louder in far-off lands held by London. Facing heavy debts and rising resistance, British leaders had to decide whether to hold on or let go.",
       "banner": {
         "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
         "alt": "Archival 1956 photograph of Egyptian President Gamal Abdel Nasser waving from an open vehicle to cheering crowds in Cairo after nationalising the Suez Canal",

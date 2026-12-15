@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:16)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:14)",
       "matchSourceIds": [
         "industrialisation_and_empire_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1750–1872",
       "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
       "audio": "/audio/source_tours/iae_unit_cover_voice.mp3",
+      "audioHash": "32fada230b54",
       "scoreAudio": "/audio/source_tours/iae_unit_cover_score.mp3",
+      "scoreHash": "4eea9e3bce4a",
       "credit": "Archival plates & museum artefacts: Loutherbourg (1801), Thomas Burney (c. 1780–1785), Thomas Allom (1835), Gustave Doré (1872), Richard Carlile (1819), George Hayter (1833), Kilburn Daguerreotype (1848), Metropolitan Board of Works (1862), William Wyld (1852) & Bradford Industrial Museum / Wellcome Collection / Regional Museum Collection / Met Museum CC0 artefacts",
-      "durationSec": 135.7,
+      "durationSec": 133.7,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1750–1872",
         "title": "The Industrial Revolution",
@@ -77,13 +79,13 @@
           "startScale": 2.08,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 13.15,
-          "durSec": 13.15,
+          "speechEndSec": 11.07,
+          "durSec": 11.07,
           "isPullBack": false,
           "scale": 1.76,
           "originX": 46,
           "originY": 84,
-          "subtitle": "Picture Britain in 1750. Quiet rural lanes, wooden carts, and nothing moving faster than a galloping horse—right?"
+          "subtitle": "Britain in 1750: quiet country lanes, wooden carts, and nothing moving faster than a galloping horse."
         },
         {
           "id": "b2",
@@ -94,9 +96,9 @@
           "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 56%",
-          "startSec": 13.23,
-          "speechStartSec": 13.23,
-          "speechEndSec": 23.17,
+          "startSec": 11.15,
+          "speechStartSec": 11.15,
+          "speechEndSec": 21.09,
           "durSec": 9.94,
           "isPullBack": true,
           "scale": 1.04,
@@ -115,9 +117,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "50% 52%",
           "startScale": 1.06,
-          "startSec": 23.17,
-          "speechStartSec": 23.31,
-          "speechEndSec": 35.97,
+          "startSec": 21.09,
+          "speechStartSec": 21.23,
+          "speechEndSec": 33.89,
           "durSec": 12.8,
           "isPullBack": false,
           "scale": 1.24,
@@ -147,9 +149,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 36.63,
-          "speechStartSec": 36.69,
-          "speechEndSec": 46.63,
+          "startSec": 34.55,
+          "speechStartSec": 34.61,
+          "speechEndSec": 44.55,
           "durSec": 10,
           "isPullBack": false,
           "scale": 1,
@@ -168,9 +170,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "50% 36%",
           "startScale": 1.06,
-          "startSec": 46.67,
-          "speechStartSec": 46.73,
-          "speechEndSec": 58.76,
+          "startSec": 44.59,
+          "speechStartSec": 44.65,
+          "speechEndSec": 56.68,
           "durSec": 12.09,
           "isPullBack": false,
           "scale": 1.25,
@@ -190,9 +192,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 58.78,
-          "speechStartSec": 58.84,
-          "speechEndSec": 70.41,
+          "startSec": 56.7,
+          "speechStartSec": 56.76,
+          "speechEndSec": 68.33,
           "durSec": 11.63,
           "isPullBack": false,
           "scale": 1.03,
@@ -211,9 +213,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "50% 48%",
           "startScale": 1.1,
-          "startSec": 70.47,
-          "speechStartSec": 70.53,
-          "speechEndSec": 81.21,
+          "startSec": 68.39,
+          "speechStartSec": 68.45,
+          "speechEndSec": 79.13,
           "durSec": 10.74,
           "isPullBack": false,
           "scale": 1.28,
@@ -243,9 +245,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 81.25,
-          "speechStartSec": 81.31,
-          "speechEndSec": 90.65,
+          "startSec": 79.17,
+          "speechStartSec": 79.23,
+          "speechEndSec": 88.57,
           "durSec": 9.4,
           "isPullBack": false,
           "scale": 1,
@@ -275,9 +277,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 90.73,
-          "speechStartSec": 90.79,
-          "speechEndSec": 102.95,
+          "startSec": 88.65,
+          "speechStartSec": 88.71,
+          "speechEndSec": 100.87,
           "durSec": 12.22,
           "isPullBack": false,
           "scale": 1,
@@ -297,9 +299,9 @@
           "pauseAfterSec": 0.85,
           "objectPosition": "50% 42%",
           "startScale": 1.06,
-          "startSec": 103.43,
-          "speechStartSec": 103.75,
-          "speechEndSec": 117.98,
+          "startSec": 101.35,
+          "speechStartSec": 101.67,
+          "speechEndSec": 115.9,
           "durSec": 14.55,
           "isPullBack": false,
           "scale": 1.22,
@@ -318,9 +320,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 50%",
           "startScale": 1.62,
-          "startSec": 118.28,
-          "speechStartSec": 118.83,
-          "speechEndSec": 131.94,
+          "startSec": 116.2,
+          "speechStartSec": 116.75,
+          "speechEndSec": 129.86,
           "durSec": 13.66,
           "isPullBack": true,
           "scale": 1,
@@ -372,7 +374,8 @@
           "originY": 70,
           "subtitle": "While pack-horses plod along the muddy towpath below, smoky furnaces on the bank hint at the coal-fired revolution about to transform Britain."
         }
-      ]
+      ],
+      "audioHash": "04340eb2d537"
     },
     "iae_l1_cameo": {
       "mode": "cameo_intro",
@@ -415,7 +418,8 @@
           "originY": 44,
           "subtitle": "Behind him sits raw mineral ore under glass — a quiet boast that British coal, metal, and steam now sold power to the world."
         }
-      ]
+      ],
+      "audioHash": "ff6ef6cdfdad"
     },
     "iae_l1_src": {
       "mode": "source_tour",
@@ -464,7 +468,8 @@
           "originY": 73,
           "subtitle": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle pig iron turned into tough wrought iron."
         }
-      ]
+      ],
+      "audioHash": "d757d9cc7356"
     },
     "iae_l2_banner": {
       "mode": "banner_intro",
@@ -508,7 +513,8 @@
           "originY": 64,
           "subtitle": "Hundreds of workers, including parish orphans as young as nine, crossed that stone bridge before dawn to obey the factory bell."
         }
-      ]
+      ],
+      "audioHash": "711bb17a6c46"
     },
     "iae_l2_cameo": {
       "mode": "cameo_intro",
@@ -551,7 +557,8 @@
           "originY": 48,
           "subtitle": "Arkwright did not invent spinning from scratch, yet his strict twelve-hour shifts and locked mill gates created the modern factory system."
         }
-      ]
+      ],
+      "audioHash": "6ba1316c5ffe"
     },
     "iae_l2_src": {
       "mode": "source_tour",
@@ -600,7 +607,8 @@
           "originY": 45,
           "subtitle": "Behind them watches the top-hatted mill owner. Novelist Frances Trollope published this 1839 engraving to shock middle-class readers into demanding tougher factory laws."
         }
-      ]
+      ],
+      "audioHash": "60cd6ce4037f"
     },
     "iae_l3_banner": {
       "mode": "banner_intro",
@@ -644,7 +652,8 @@
           "originY": 56,
           "subtitle": "Commissioned by Queen Victoria, this golden view hid a deadly truth: beneath that haze lay damp cellar dwellings, open cesspools, and cholera."
         }
-      ]
+      ],
+      "audioHash": "b9c893eeaf9c"
     },
     "iae_l3_cameo": {
       "mode": "cameo_intro",
@@ -687,7 +696,8 @@
           "originY": 90,
           "subtitle": "Look at his signature from 1856 below. Snow died just two years later, moments before London’s Great Stink finally proved him right."
         }
-      ]
+      ],
+      "audioHash": "4ad3566aff7b"
     },
     "iae_l3_src": {
       "mode": "source_tour",
@@ -736,7 +746,8 @@
           "originY": 54,
           "subtitle": "Crowned Lady London recoils in horror. Because the stench filled Westminster’s brand-new riverside Parliament, MPs rushed through funding for Joseph Bazalgette’s giant sewers."
         }
-      ]
+      ],
+      "audioHash": "0bef218a3bc9"
     },
     "iae_l4_banner": {
       "mode": "banner_intro",
@@ -780,7 +791,8 @@
           "originY": 78,
           "subtitle": "Around eighteen people died and hundreds were wounded. Outraged journalists nicknamed St Peter’s Field Peterloo, mocking Waterloo generals who attacked their own citizens."
         }
-      ]
+      ],
+      "audioHash": "0d4f2398421a"
     },
     "iae_l4_cameo": {
       "mode": "cameo_intro",
@@ -823,7 +835,8 @@
           "originY": 72,
           "subtitle": "Even after Parliament jailed Hunt and gagged radical newspapers, the words Hunt and Liberty turned cottage kitchen shelves into quiet acts of protest."
         }
-      ]
+      ],
+      "audioHash": "f14811e51648"
     },
     "iae_l4_src": {
       "mode": "source_tour",
@@ -872,7 +885,8 @@
           "originY": 74,
           "subtitle": "At the bottom sits the signature Swing, Head Quarters, beside a government archive stamp. Captain Swing never existed, hiding every villager behind one name."
         }
-      ]
+      ],
+      "audioHash": "1ee6538657d7"
     },
     "iae_l5_banner": {
       "mode": "banner_intro",
@@ -916,7 +930,8 @@
           "originY": 64,
           "subtitle": "Yet scan every bench carefully: every single face belongs to a wealthy man, leaving working-class men and all women locked outside."
         }
-      ]
+      ],
+      "audioHash": "dca9f59b20df"
     },
     "iae_l5_cameo": {
       "mode": "cameo_intro",
@@ -959,7 +974,8 @@
           "originY": 48,
           "subtitle": "Engraved in 1847 when Nottingham voters elected him an MP, he carried the Chartists’ giant 1848 petition for working-class votes straight into Parliament."
         }
-      ]
+      ],
+      "audioHash": "7de652e6de87"
     },
     "iae_l5_src": {
       "mode": "source_tour",
@@ -1008,7 +1024,8 @@
           "originY": 46,
           "subtitle": "Once that brass lock clicked shut, no landlord or factory boss could see how a worker voted — fulfilling a key Chartist demand."
         }
-      ]
+      ],
+      "audioHash": "9de0db2abdbd"
     },
     "iae_cf_cottonopolis_1852": {
       "mode": "source_tour",
@@ -1054,7 +1071,8 @@
           "originY": 60,
           "subtitle": "Commissioned as a royal view in 1852, this lofty panorama keeps distance from Manchester’s cramped cellar dwellings, overflowing privies, and cholera-stricken lanes down below."
         }
-      ]
+      ],
+      "audioHash": "b74625f8f47a"
     },
     "iae_cf_over_london_1872": {
       "mode": "source_tour",
@@ -1102,7 +1120,8 @@
           "originY": 78,
           "subtitle": "Look closely into the shadowed yards near the front. Tiny solitary figures sit boxed between identical soot-blackened walls, capturing everyday life beneath railway-age triumph."
         }
-      ]
+      ],
+      "audioHash": "03a9915ff1c6"
     }
   }
 }

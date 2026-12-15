@@ -331,7 +331,9 @@
           "originY": 54,
           "subtitle": "So did Roman rule survive on British soil through forts and force—or through everyday roads, towns, laws, and connected people? Open Enquiry 1 and look beneath the roads."
         }
-      ]
+      ],
+      "audioHash": "809793509d4b",
+      "scoreHash": "855a5fbefb14"
     },
     "rom_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 56,
           "subtitle": "From here, lookouts spotted strangers miles away across the valley. How did Celtic tribes live before Rome invaded?"
         }
-      ]
+      ],
+      "audioHash": "7568bc944fc5"
     },
     "rom_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "Weighing over a kilogram, it was ploughed up in a Norfolk field, proving Iron Age Britons were master metalworkers!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "f30c488eb7bb"
     },
     "rom_l1_src": {
       "mode": "source_tour",
@@ -468,7 +472,8 @@
           "originY": 82,
           "subtitle": "Check the ruler underneath: barely two centimetres across, it proves Britons minted money and traded long before Claudius invaded."
         }
-      ]
+      ],
+      "audioHash": "ac8a745cd4f7"
     },
     "rom_l2_banner": {
       "mode": "banner_intro",
@@ -512,7 +517,8 @@
           "originY": 82,
           "subtitle": "So Emperor Claudius’s generals steered their fleet toward wider flat beaches nearby. Why did Rome want Britain so badly?"
         }
-      ]
+      ],
+      "audioHash": "8b8eb4746a0d"
     },
     "rom_l2_cameo": {
       "mode": "cameo_intro",
@@ -556,7 +562,8 @@
           "subtitle": "Look at that stern jaw! Claudius invaded Britain in AD 43—bringing war elephants—to win respect from Rome’s army."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "7b405c5d6c21"
     },
     "rom_l2_src": {
       "mode": "source_tour",
@@ -605,7 +612,8 @@
           "originY": 19,
           "subtitle": "Topped with wide brass cheek-guards and a tall horsehair crest, legionaries marched like a wall of steel!"
         }
-      ]
+      ],
+      "audioHash": "367865e60cff"
     },
     "rom_l3_banner": {
       "mode": "banner_intro",
@@ -649,7 +657,8 @@
           "originY": 68,
           "subtitle": "Shocked survivors built this defensive ring soon afterward. What drove the Iceni queen to challenge the Roman Empire?"
         }
-      ]
+      ],
+      "audioHash": "be2ebcfd4960"
     },
     "rom_l3_cameo": {
       "mode": "cameo_intro",
@@ -693,7 +702,8 @@
           "subtitle": "Two powerful horses rear into battle! Sculpted nineteen centuries later, this monument celebrates how fiercely Boudicca shook Roman Britain."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "43c856163149"
     },
     "rom_l3_src": {
       "mode": "source_tour",
@@ -742,7 +752,8 @@
           "originY": 44,
           "subtitle": "On the right, peek inside the rubble core. Roman mortar set so hard this wall stood eighteen centuries!"
         }
-      ]
+      ],
+      "audioHash": "70de491d7894"
     },
     "rom_l4_banner": {
       "mode": "banner_intro",
@@ -786,7 +797,8 @@
           "originY": 30,
           "subtitle": "Beyond the ridge stretches wild northern moorland. Who guarded this chilly frontier, and what messages did they leave behind?"
         }
-      ]
+      ],
+      "audioHash": "2be982154b91"
     },
     "rom_l4_src": {
       "mode": "source_tour",
@@ -835,7 +847,8 @@
           "originY": 74,
           "subtitle": "Down in the right corner, Claudia added a warm goodbye herself — the oldest known Latin handwriting by a woman!"
         }
-      ]
+      ],
+      "audioHash": "4cae9835a1b3"
     },
     "rom_l5_banner": {
       "mode": "banner_intro",
@@ -879,7 +892,8 @@
           "originY": 46,
           "subtitle": "With straight roads, piped water, and steaming bathhouses, how deeply did Roman towns change daily life in Britain?"
         }
-      ]
+      ],
+      "audioHash": "16472fb1e3df"
     },
     "rom_l5_cameo": {
       "mode": "cameo_intro",
@@ -923,7 +937,8 @@
           "subtitle": "Notice the twisted rope borders and two-handled wine cups. Rich villa owners loved showing off grand Mediterranean art!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "0914a57ac48b"
     },
     "rom_l5_src": {
       "mode": "source_tour",
@@ -972,7 +987,8 @@
           "originY": 28,
           "subtitle": "Hollow wall flues carried warmth upstairs too — keeping wealthy villa families cosy during freezing British winters!"
         }
-      ]
+      ],
+      "audioHash": "a2dec7864e8d"
     },
     "rom_l6_banner": {
       "mode": "banner_intro",
@@ -1016,7 +1032,8 @@
           "originY": 58,
           "subtitle": "Yet by AD 410, Rome pulled its soldiers home to defend Italy. What happened when Britain stood alone?"
         }
-      ]
+      ],
+      "audioHash": "88ac650a5b64"
     },
     "rom_l6_cameo": {
       "mode": "cameo_intro",
@@ -1060,7 +1077,8 @@
           "subtitle": "Read the words along the base: By this sign conquer! Constantine made Christianity legal across the Roman Empire."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "4b959a7b3a31"
     },
     "rom_l6_src": {
       "mode": "source_tour",
@@ -1109,7 +1127,8 @@
           "originY": 89,
           "subtitle": "Spot the little knob underneath for sprinkling spice! Buried in Suffolk around AD 407, her owners never returned."
         }
-      ]
+      ],
+      "audioHash": "afe4510f0781"
     }
   }
 }

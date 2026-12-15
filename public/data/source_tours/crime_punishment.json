@@ -347,7 +347,9 @@
           "originY": 36,
           "subtitle": "From Saxon tithings and Tyburn’s crowds to Whitechapel’s alleys and forensic DNA—what reshaped British justice most: rulers tightening control, or public conscience and science? You decide."
         }
-      ]
+      ],
+      "audioHash": "ce7edaf68998",
+      "scoreHash": "07b15a86dfef"
     },
     "cp_l1_1_banner": {
       "mode": "banner_intro",
@@ -391,7 +393,8 @@
           "originY": 58,
           "subtitle": "Beyond those woven wattle fences lay no uniformed police force. Anglo-Saxon kings relied on bound village neighbours, sacred oaths, and silver compensation."
         }
-      ]
+      ],
+      "audioHash": "0052097f1ac6"
     },
     "cp_l1_1_cameo": {
       "mode": "cameo_intro",
@@ -434,7 +437,8 @@
           "originY": 52,
           "subtitle": "Opposite sits armed Count Robert. Before these Norman warlords arrived in 1066, English shires already ran one of Europe’s most organised legal systems."
         }
-      ]
+      ],
+      "audioHash": "0c299e17caab"
     },
     "cp_l1_1_src": {
       "mode": "source_tour",
@@ -483,7 +487,8 @@
           "originY": 82,
           "subtitle": "Barely nineteen millimetres across against the millimetre scale below, silver coins and cattle measured Anglo-Saxon wergild compensation to prevent kinship blood feuds."
         }
-      ]
+      ],
+      "audioHash": "624ba7fab81f"
     },
     "cp_l1_2_banner": {
       "mode": "banner_intro",
@@ -527,7 +532,8 @@
           "originY": 68,
           "subtitle": "Beneath the miniature run neat Latin columns: after 1066, Norman rulers kept Anglo-Saxon village policing while imposing harsh royal laws from above."
         }
-      ]
+      ],
+      "audioHash": "dfea22c0208f"
     },
     "cp_l1_2_cameo": {
       "mode": "cameo_intro",
@@ -570,7 +576,8 @@
           "originY": 54,
           "subtitle": "Entries below even tally ruined houses in Barnstaple, showing why Norman kings could scrap family wergild and divert heavy murdrum fines straight into royal coffers."
         }
-      ]
+      ],
+      "audioHash": "1874d329fa25"
     },
     "cp_l1_2_src": {
       "mode": "source_tour",
@@ -619,7 +626,8 @@
           "originY": 42,
           "subtitle": "Overnight, hunting wild meat for a hungry cottage became poaching — a despised crime against royal authority punished by blinding or hanging."
         }
-      ]
+      ],
+      "audioHash": "b3fada04e91f"
     },
     "cp_l1_3_banner": {
       "mode": "banner_intro",
@@ -663,7 +671,8 @@
           "originY": 77,
           "subtitle": "Along the bottom rail wait six prisoners chained together at the ankles, showing how later medieval monarchs drew serious justice tightly under royal control."
         }
-      ]
+      ],
+      "audioHash": "56350bc5fff1"
     },
     "cp_l1_3_src": {
       "mode": "source_tour",
@@ -712,7 +721,8 @@
           "originY": 67,
           "subtitle": "Out on the right end hangs the wooden chair where local courts plunged dishonest ale-wives, short-weight bakers, and women accused of scolding neighbours."
         }
-      ]
+      ],
+      "audioHash": "da2d9321ad3f"
     },
     "cp_l1_4_banner": {
       "mode": "banner_intro",
@@ -756,7 +766,8 @@
           "originY": 14,
           "subtitle": "Beneath that stone bell-cote, Church mercy clashed repeatedly with royal kingship — raising fierce medieval debates over who truly controlled justice."
         }
-      ]
+      ],
+      "audioHash": "fcfe94f8580d"
     },
     "cp_l1_4_cameo": {
       "mode": "cameo_intro",
@@ -799,7 +810,8 @@
           "originY": 43,
           "subtitle": "At the Fourth Lateran Council in November 1215, Innocent banned clergy from blessing water or hot iron — forcing Henry III’s judges toward trial by jury."
         }
-      ]
+      ],
+      "audioHash": "8074f6994394"
     },
     "cp_l1_4_src": {
       "mode": "source_tour",
@@ -848,7 +860,8 @@
           "originY": 62,
           "subtitle": "Yet look below as Londoners raise tankards and scatter flower garlands — proving public shaming failed whenever ordinary onlookers backed the prisoner."
         }
-      ]
+      ],
+      "audioHash": "1bb0fb7f609b"
     },
     "cp_l2_1_banner": {
       "mode": "banner_intro",
@@ -892,7 +905,8 @@
           "originY": 46,
           "subtitle": "Whenever a new sixteenth-century monarch changed England’s official church, yesterday’s loyal believer risked interrogation here for heresy or high treason."
         }
-      ]
+      ],
+      "audioHash": "4a5c72cbcd18"
     },
     "cp_l2_1_cameo": {
       "mode": "cameo_intro",
@@ -935,7 +949,8 @@
           "originY": 91,
           "subtitle": "Reprinted in London in 1603, James’s royal book prepared Parliament to pass the harsher 1604 Witchcraft Act within a single year."
         }
-      ]
+      ],
+      "audioHash": "eaf8339ae4f2"
     },
     "cp_l2_1_src": {
       "mode": "source_tour",
@@ -981,7 +996,8 @@
           "originY": 56,
           "subtitle": "Edward places the sealed royal charter into the Lord Mayor’s hands, turning Bridewell Palace into England’s first House of Correction to reform vagrants through hard labour."
         }
-      ]
+      ],
+      "audioHash": "aee03d0fb9ff"
     },
     "cp_l2_2_banner": {
       "mode": "banner_intro",
@@ -1025,7 +1041,8 @@
           "originY": 78,
           "subtitle": "Rising population, bad harvests, and monastery closures filled Tudor roads with jobless families whom anxious magistrates criminalised for vagabondage."
         }
-      ]
+      ],
+      "audioHash": "1967ba06b49b"
     },
     "cp_l2_2_src": {
       "mode": "source_tour",
@@ -1071,7 +1088,8 @@
           "originY": 53,
           "subtitle": "Wedged between rough granite posts, village stocks enforced the 1495 Vagabonds Act before Elizabethan Poor Laws split deserving paupers from sturdy beggars."
         }
-      ]
+      ],
+      "audioHash": "ac40ba235df6"
     },
     "cp_l2_3_banner": {
       "mode": "banner_intro",
@@ -1115,7 +1133,8 @@
           "originY": 92,
           "subtitle": "Up similar slick stone steps in November 1605 climbed captured conspirator Guy Fawkes, carrying secrets of a plot to blow up King and Parliament."
         }
-      ]
+      ],
+      "audioHash": "3d32fd96e269"
     },
     "cp_l2_3_cameo": {
       "mode": "cameo_intro",
@@ -1158,7 +1177,8 @@
           "originY": 45,
           "subtitle": "On the left platform beside billowing brazier smoke, hanging, drawing, and quartering turned treason punishment into an unforgettable public warning."
         }
-      ]
+      ],
+      "audioHash": "be16b28d540a"
     },
     "cp_l2_3_src": {
       "mode": "source_tour",
@@ -1207,7 +1227,8 @@
           "originY": 78,
           "subtitle": "Beside it rest the detached iron dome and candle socket — ingenious hardware that let Fawkes check thirty-six gunpowder barrels without stray sparks or light."
         }
-      ]
+      ],
+      "audioHash": "f69239fd8a82"
     },
     "cp_l2_4_banner": {
       "mode": "banner_intro",
@@ -1251,7 +1272,8 @@
           "originY": 20,
           "subtitle": "Through that open timber door spread a two-year East Anglian panic that sent more accused witches to the gallows than a century of earlier trials."
         }
-      ]
+      ],
+      "audioHash": "451e7432a62e"
     },
     "cp_l2_4_cameo": {
       "mode": "cameo_intro",
@@ -1294,7 +1316,8 @@
           "originY": 83,
           "subtitle": "Above horned Vinegar Tom, Hopkins published this 1647 pamphlet to justify his steep town payments once clergymen like John Gaule exposed his abuses."
         }
-      ]
+      ],
+      "audioHash": "8d5cd8c4dac3"
     },
     "cp_l2_4_src": {
       "mode": "source_tour",
@@ -1340,7 +1363,8 @@
           "originY": 56,
           "subtitle": "Unlike this traditional parish shaming chair, Matthew Hopkins bound suspected witches’ thumbs to toes and dragged them across ponds in an illegal swimming test before assize hangings."
         }
-      ]
+      ],
+      "audioHash": "bf93e70f740f"
     },
     "cp_l3_1_banner": {
       "mode": "banner_intro",
@@ -1384,7 +1408,8 @@
           "originY": 38,
           "subtitle": "Standing at the rear rides the solitary mail guard: improved roads, cheap horses, and pocket flintlock pistols turned eighteenth-century highways into ambush zones."
         }
-      ]
+      ],
+      "audioHash": "f5ed21819b55"
     },
     "cp_l3_1_cameo": {
       "mode": "cameo_intro",
@@ -1427,7 +1452,8 @@
           "originY": 68,
           "subtitle": "Waiting packhorses and a covered cart show organised distribution: even parsons and squires bought smuggled tea, making Bloody Code hangings powerless until duties fell."
         }
-      ]
+      ],
+      "audioHash": "7cbc401abc2a"
     },
     "cp_l3_1_src": {
       "mode": "source_tour",
@@ -1476,7 +1502,8 @@
           "originY": 95,
           "subtitle": "Stamped Dick Turpin below, cheap prints hid the truth: the real Turpin tortured Essex farmfolk with the Gregory Gang before hanging for horse-theft in 1739."
         }
-      ]
+      ],
+      "audioHash": "e1121b67e825"
     },
     "cp_l3_2_banner": {
       "mode": "banner_intro",
@@ -1520,7 +1547,8 @@
           "originY": 72,
           "subtitle": "Below runs a scripture verse on surviving tribulation: when wages fell to seven shillings, authorities twisted an old naval oath law to crush early trade unions."
         }
-      ]
+      ],
+      "audioHash": "edc052514a0c"
     },
     "cp_l3_2_src": {
       "mode": "source_tour",
@@ -1569,7 +1597,8 @@
           "originY": 68,
           "subtitle": "Before sailing south for New South Wales and Van Diemen’s Land in 1834, the six Tolpuddle Martyrs endured weeks chained aboard Portsmouth and Woolwich hulks."
         }
-      ]
+      ],
+      "audioHash": "6be834098321"
     },
     "cp_l3_3_banner": {
       "mode": "banner_intro",
@@ -1613,7 +1642,8 @@
           "originY": 72,
           "subtitle": "Packed complainants, clerks, and suspects jam the floorboards — showing why million-strong industrial London soon demanded a full-time uniformed police force."
         }
-      ]
+      ],
+      "audioHash": "fa85725d255a"
     },
     "cp_l3_3_cameo": {
       "mode": "cameo_intro",
@@ -1656,7 +1686,8 @@
           "originY": 94,
           "subtitle": "Armed only with a hidden wooden truncheon and rattle, Peel’s three thousand Peelers patrolled set beats to prevent crime before it happened."
         }
-      ]
+      ],
+      "audioHash": "0b6c08f56e38"
     },
     "cp_l3_3_src": {
       "mode": "source_tour",
@@ -1705,7 +1736,8 @@
           "originY": 76,
           "subtitle": "Once jeered in 1829 as Blue Devils and raw lobsters, uniformed Bobbies — backed from 1878 by plain-clothes CID detectives — had become Victorian icons."
         }
-      ]
+      ],
+      "audioHash": "9d210e30d9ea"
     },
     "cp_l3_4_banner": {
       "mode": "banner_intro",
@@ -1749,7 +1781,8 @@
           "originY": 49,
           "subtitle": "Beneath that central clock tower waited five hundred and twenty individual cells — built to test whether total isolation could remake human character."
         }
-      ]
+      ],
+      "audioHash": "1cc1b51540e4"
     },
     "cp_l3_4_cameo": {
       "mode": "cameo_intro",
@@ -1792,7 +1825,8 @@
           "originY": 66,
           "subtitle": "Inspired by John Howard and Elizabeth Fry yet taken to extremes, twenty-three hours of daily solitude triggered hallucinations, psychosis, and suicides."
         }
-      ]
+      ],
+      "audioHash": "fea0f9fc7e92"
     },
     "cp_l3_4_src": {
       "mode": "source_tour",
@@ -1841,7 +1875,8 @@
           "originY": 56,
           "subtitle": "Praised in the left column as a terror to evil-doers, pointless exhaustion like treadwheels and cranks dominated harsh deterrence under the 1865 Prisons Act."
         }
-      ]
+      ],
+      "audioHash": "facfc6aa2080"
     },
     "cp_l4_1_banner": {
       "mode": "banner_intro",
@@ -1885,7 +1920,8 @@
           "originY": 24,
           "subtitle": "Since 1900, motor cars, aviation, and the internet transformed theft, smuggling, and terrorism while changing social attitudes redefined what British law calls crime."
         }
-      ]
+      ],
+      "audioHash": "7aac22f14e68"
     },
     "cp_l4_1_cameo": {
       "mode": "cameo_intro",
@@ -1928,7 +1964,8 @@
           "originY": 18,
           "subtitle": "Beneath roof sirens and blue lightbars, mass car ownership created new statutory offences — from joyriding and uninsured driving to the 1967 breathalyser limit."
         }
-      ]
+      ],
+      "audioHash": "3ffe717079bc"
     },
     "cp_l4_1_src": {
       "mode": "source_tour",
@@ -1974,7 +2011,8 @@
           "originY": 56,
           "subtitle": "Looking down an empty country road beside fenced fields, the sign pairs digital technology with community reporting to deter vehicle and farm theft."
         }
-      ]
+      ],
+      "audioHash": "8647ec0b5996"
     },
     "cp_l4_2_banner": {
       "mode": "banner_intro",
@@ -2018,7 +2056,8 @@
           "originY": 54,
           "subtitle": "Alongside the green cast-iron call post and the 1937 national 999 system, telecommunications transformed policing speed and specialist response."
         }
-      ]
+      ],
+      "audioHash": "287c56e273be"
     },
     "cp_l4_2_cameo": {
       "mode": "cameo_intro",
@@ -2061,7 +2100,8 @@
           "originY": 64,
           "subtitle": "Refined by Edward Henry’s filing code, Galton’s classification allowed Scotland Yard to launch its Fingerprint Branch in 1901 and secure its first murder conviction by 1905."
         }
-      ]
+      ],
+      "audioHash": "835ac113eef1"
     },
     "cp_l4_2_src": {
       "mode": "source_tour",
@@ -2110,7 +2150,8 @@
           "originY": 18,
           "subtitle": "In Leicestershire’s 1986–88 Narborough inquiry, Jeffreys’s DNA test cleared an innocent youth who had confessed before mass screening caught killer Colin Pitchfork."
         }
-      ]
+      ],
+      "audioHash": "0f2efe048d5f"
     },
     "cp_l4_3_banner": {
       "mode": "banner_intro",
@@ -2154,7 +2195,8 @@
           "originY": 56,
           "subtitle": "From imprisoned 1916 pacifists to open prisons, youth Borstals, probation, and electronic tags, modern British governments steadily expanded rehabilitation alongside custody."
         }
-      ]
+      ],
+      "audioHash": "3438ee6b3df1"
     },
     "cp_l4_3_cameo": {
       "mode": "cameo_intro",
@@ -2197,7 +2239,8 @@
           "originY": 88,
           "subtitle": "Yet that giant Attest Now banner below betrays the poster’s real aim: wartime tribunals rejected most absolutists, sending over a thousand to solitary hard labour."
         }
-      ]
+      ],
+      "audioHash": "04ea3b9096d8"
     },
     "cp_l4_3_src": {
       "mode": "source_tour",
@@ -2243,7 +2286,8 @@
           "originY": 50,
           "subtitle": "Twentieth-century Commissioner Alexander Paterson carried that humanitarian baton forward—rejecting Victorian hard labour to open unlocked farm prisons like New Hall in 1933."
         }
-      ]
+      ],
+      "audioHash": "3aae85750c41"
     },
     "cp_l4_4_banner": {
       "mode": "banner_intro",
@@ -2287,7 +2331,8 @@
           "originY": 74,
           "subtitle": "Alone on the far right stands the prisoner at the bar: in the 1950s, three explosive London hangings pushed Parliament to end capital punishment."
         }
-      ]
+      ],
+      "audioHash": "96fb3e0db301"
     },
     "cp_l4_4_src": {
       "mode": "source_tour",
@@ -2336,7 +2381,8 @@
           "originY": 78,
           "subtitle": "Below this copper dome, innocent Timothy Evans, nineteen-year-old Derek Bentley, and Ruth Ellis were condemned — driving MPs to abolish murder hangings in 1965 and quash Bentley’s conviction in 1998."
         }
-      ]
+      ],
+      "audioHash": "a68ed21d280c"
     },
     "cp_l5_1_banner": {
       "mode": "banner_intro",
@@ -2380,7 +2426,8 @@
           "originY": 83,
           "subtitle": "Yet look at the street carters outside: strict three-to-six-shilling weekly rents excluded casual labourers, squeezing evicted families even tighter into nearby alleys."
         }
-      ]
+      ],
+      "audioHash": "30f9e581d68e"
     },
     "cp_l5_1_cameo": {
       "mode": "cameo_intro",
@@ -2423,7 +2470,8 @@
           "originY": 28,
           "subtitle": "Compiled from School Board visitor books and H Division police escorts, Booth’s map offers rich street evidence while branding black blocks vicious and semi-criminal."
         }
-      ]
+      ],
+      "audioHash": "0212cf5ffb4b"
     },
     "cp_l5_1_src": {
       "mode": "source_tour",
@@ -2472,7 +2520,8 @@
           "originY": 94,
           "subtitle": "At his feet lie a cracked plate, cast-off boot, and rotting street filth — warning West End readers that ignoring East End poverty bred deadly violence."
         }
-      ]
+      ],
+      "audioHash": "bc2cbc999c46"
     },
     "cp_l5_2_banner": {
       "mode": "banner_intro",
@@ -2516,7 +2565,8 @@
           "originY": 80,
           "subtitle": "During the 1880s, transient English lodgers, Irish dock families, and Yiddish-speaking refugees fleeing Russian pogroms competed for rooms and work across these streets."
         }
-      ]
+      ],
+      "audioHash": "deeb216ab1ab"
     },
     "cp_l5_2_cameo": {
       "mode": "cameo_intro",
@@ -2559,7 +2609,8 @@
           "originY": 72,
           "subtitle": "Down that narrow cobbled canyon off Miller’s Court, up to three shifts used the same mattress daily — making fixed addresses and witness tracing nearly impossible."
         }
-      ]
+      ],
+      "audioHash": "7dcfded44d28"
     },
     "cp_l5_2_src": {
       "mode": "source_tour",
@@ -2605,7 +2656,8 @@
           "originY": 66,
           "subtitle": "South-east at Berner Street met Jewish and international socialist clubs, where language barriers, press stereotyping, and economic strain sparked ugly 1888 street tensions."
         }
-      ]
+      ],
+      "audioHash": "c801be920189"
     },
     "cp_l5_3_banner": {
       "mode": "banner_intro",
@@ -2649,7 +2701,8 @@
           "originY": 56,
           "subtitle": "Published after Commissioner Sir Charles Warren’s 1887 Bloody Sunday crackdown, Tenniel’s cartoon asks why H Division struggled so badly to police Whitechapel."
         }
-      ]
+      ],
+      "audioHash": "d271bc3910e0"
     },
     "cp_l5_3_src": {
       "mode": "source_tour",
@@ -2695,7 +2748,8 @@
           "originY": 11,
           "subtitle": "High at the brick casement leans a watcher overhead — ready to whistle warnings down the lane whenever heavy police boots approached from Leman Street."
         }
-      ]
+      ],
+      "audioHash": "a54c174da358"
     },
     "cp_l5_4_banner": {
       "mode": "banner_intro",
@@ -2739,7 +2793,8 @@
           "originY": 88,
           "subtitle": "Signed by the Metropolitan Police Office at the foot, this leaflet shows Inspector Abberline’s CID relying on doorstep witnesses, sketches, and post-mortems without forensic science."
         }
-      ]
+      ],
+      "audioHash": "90523ca3d4f8"
     },
     "cp_l5_4_src": {
       "mode": "source_tour",
@@ -2788,7 +2843,8 @@
           "originY": 72,
           "subtitle": "Along the left margin runs a vertical postscript mocking rumours of a doctor: reproducing this facsimile buried Scotland Yard beneath hundreds of journalist and crank hoaxes."
         }
-      ]
+      ],
+      "audioHash": "079bb549a200"
     },
     "cp_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -2831,7 +2887,8 @@
           "originY": 50,
           "subtitle": "Later medieval monarchs added Justices of the Peace in 1361 and the 1351 Statute of Labourers after the Black Death. How rapidly was royal authority replacing local community custom?"
         }
-      ]
+      ],
+      "audioHash": "102c473cf203"
     },
     "cp_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -2874,7 +2931,8 @@
           "originY": 48,
           "subtitle": "Population growth, bad harvests, and closed monasteries flooded roads with jobless poor until Elizabeth’s 1601 Poor Law split “deserving” local elderly from whipped “idle” wanderers."
         }
-      ]
+      ],
+      "audioHash": "672a485a02f9"
     },
     "cp_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -2917,7 +2975,8 @@
           "originY": 50,
           "subtitle": "Sentenced to seven years’ transportation in Australia, the six Tolpuddle Martyrs sparked eight-hundred-thousand-signature petitions and huge London marches demanding a royal pardon."
         }
-      ]
+      ],
+      "audioHash": "b432eeb652a8"
     },
     "cp_l4_4_cameo": {
       "mode": "cameo_intro",
@@ -2960,7 +3019,8 @@
           "originY": 50,
           "subtitle": "Craig was too young to hang, so joint-enterprise law condemned Bentley. Despite the jury’s mercy plea and two hundred MPs, Maxwell Fyfe refused a reprieve."
         }
-      ]
+      ],
+      "audioHash": "ca74ebf78d5c"
     },
     "cp_l5_3_cameo": {
       "mode": "cameo_intro",
@@ -3003,7 +3063,8 @@
           "originY": 50,
           "subtitle": "With under six hundred officers covering violent rookeries, hostility after 1887 Bloody Sunday, and predictable beat routes, why was H Division stretched so thin?"
         }
-      ]
+      ],
+      "audioHash": "9662f8e1976d"
     },
     "cp_l5_4_cameo": {
       "mode": "cameo_intro",
@@ -3046,7 +3107,8 @@
           "originY": 84,
           "subtitle": "Lacking fingerprinting or blood-typing—and hindered by press hoax letters and rivalry between Met and City Police—how fairly does Punch judge 1888 detectives?"
         }
-      ]
+      ],
+      "audioHash": "8acd70611507"
     },
     "cp_l5_1_wb_src_a": {
       "mode": "source_tour",
@@ -3099,7 +3161,8 @@
           "originY": 32,
           "subtitle": "A street-level map cannot show conditions inside crowded rooms or why model flats failed the poorest. Which detail here would you follow up, and which local record would test it?"
         }
-      ]
+      ],
+      "audioHash": "c774ffbcaf84"
     },
     "cp_l5_1_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3130,7 +3193,8 @@
           "originY": 50,
           "subtitle": "Dr John Liddle inspected these courts in 1881 as Whitechapel’s Medical Officer of Health. Specific measurements—eight people in a ten-foot room sharing one brief stand-pipe—give his official report real precision. Still, he was pressing reluctant local vestrymen to fund clearance, spotlighting the worst condemned alleys. Which detail would you follow up, and which wider record would show how typical these courts were?"
         }
-      ]
+      ],
+      "audioHash": "b691447a68f7"
     },
     "cp_l5_2_wb_src_a": {
       "mode": "source_tour",
@@ -3183,7 +3247,8 @@
           "originY": 46,
           "subtitle": "One quiet daytime frame also misses nightly turnover among thousands of transient lodgers. Which detail here would you follow up, and which inspection or police record would test it?"
         }
-      ]
+      ],
+      "audioHash": "8d81bca4eccb"
     },
     "cp_l5_2_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3214,7 +3279,8 @@
           "originY": 50,
           "subtitle": "Check that date: 14 September 1888, right amid the Whitechapel murder panic. Hugh Edward Hoare’s eyewitness detail on the deputy’s window, fourpenny beds, and strangers giving no real names explains why police struggled to trace suspects. Yet he wrote as an outsider for shocked middle-class readers. Which detail here would you follow up, and which police record would verify it?"
         }
-      ]
+      ],
+      "audioHash": "ce0e04ba3428"
     },
     "cp_l5_3_wb_src_a": {
       "mode": "source_tour",
@@ -3267,7 +3333,8 @@
           "originY": 28,
           "subtitle": "It captures middle-class outrage vividly, yet hides why under-staffed night beats struggled without radios or forensics. Which detail would you follow up, and which police record would test it?"
         }
-      ]
+      ],
+      "audioHash": "0cdfd101db0b"
     },
     "cp_l5_3_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3298,7 +3365,8 @@
           "originY": 50,
           "subtitle": "Unlike Punch’s outsider mockery, this operational account comes from an H Division night sergeant who actually patrolled Flower and Dean Street. Echoing boots warning window lookouts and suspects vanishing through back courts show real tactical barriers. Still, a sergeant explaining failed arrests to superiors had reason to emphasise crowd hostility. Which detail would you follow up, and which station log would test it?"
         }
-      ]
+      ],
+      "audioHash": "e499efd8a78a"
     },
     "cp_l5_4_wb_src_a": {
       "mode": "source_tour",
@@ -3351,7 +3419,8 @@
           "originY": 66,
           "subtitle": "One handbill shows detectives pleading for tip-offs, not how police handled 2,000 interviews or inter-force rivalry. Which detail would you follow up, and which CID file would test it?"
         }
-      ]
+      ],
+      "audioHash": "48a4fa2219a5"
     },
     "cp_l5_4_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3381,7 +3450,8 @@
           "originY": 50,
           "subtitle": "Do not dismiss the red-ink \"Dear Boss\" letter just because detectives suspected a journalist hoax. Sent to the Central News Agency in September 1888, its publication coined \"Jack the Ripper\" and unleashed hundreds of copycat letters that drowned CID in false leads. It cannot reveal the killer’s mind—so which detail would you follow up, and which police file would measure how much time hoaxes wasted?"
         }
-      ]
+      ],
+      "audioHash": "498dcff1b0b1"
     }
   }
 }

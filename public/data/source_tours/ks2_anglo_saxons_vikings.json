@@ -331,7 +331,9 @@
           "originY": 50,
           "subtitle": "So did rival warriors shape early England through battles alone—or did goldsmiths, traders, winter towns, and written laws stitch the kingdom together? Follow the trail across six kingdoms and weigh what survives."
         }
-      ]
+      ],
+      "audioHash": "99bc7adaaca5",
+      "scoreHash": "6a15fd7f3495"
     },
     "asv_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 55,
           "subtitle": "Archaeologists rebuilt these homes right over ancient post-holes. Why did families cross the stormy sea to farm here?"
         }
-      ]
+      ],
+      "audioHash": "49458e3b2241"
     },
     "asv_l1_src": {
       "mode": "source_tour",
@@ -424,7 +427,8 @@
           "originY": 91,
           "subtitle": "Spot the tiny wobbly foot underneath! At feasts, guests had to finish their drink before putting it down."
         }
-      ]
+      ],
+      "audioHash": "e19a26c200eb"
     },
     "asv_l2_banner": {
       "mode": "banner_intro",
@@ -468,7 +472,8 @@
           "originY": 49,
           "subtitle": "Spot the shiny gold dome at the tip? The whole buckle opens on a hidden hinge like a locket!"
         }
-      ]
+      ],
+      "audioHash": "be5fee782148"
     },
     "asv_l2_cameo": {
       "mode": "cameo_intro",
@@ -512,7 +517,8 @@
           "subtitle": "Above the brow, tiny stamped warriors wave twin spears. Only a mighty ruler wore a mask like this."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "76a2e5dd33c5"
     },
     "asv_l2_src": {
       "mode": "source_tour",
@@ -561,7 +567,8 @@
           "originY": 9,
           "subtitle": "Up in the corner, tangled birds stretch out curved beaks. Monks turned book-making into dazzling worship."
         }
-      ]
+      ],
+      "audioHash": "da46fa581dc5"
     },
     "asv_l3_banner": {
       "mode": "banner_intro",
@@ -605,7 +612,8 @@
           "originY": 42,
           "subtitle": "Behind that wall bristle long ash spears and heavy chainmail shirts. How could coastal kingdoms stop raiders this fast?"
         }
-      ]
+      ],
+      "audioHash": "a6f67a6070b2"
     },
     "asv_l3_src": {
       "mode": "source_tour",
@@ -654,7 +662,8 @@
           "originY": 65,
           "subtitle": "Count the seven pairs of legs marching in pleated tunics! Monks carved this stone so nobody forgot that raid."
         }
-      ]
+      ],
+      "audioHash": "7868112dca84"
     },
     "asv_l4_banner": {
       "mode": "banner_intro",
@@ -698,7 +707,8 @@
           "originY": 74,
           "subtitle": "Every fighter guarded his neighbour behind locked wooden shields. Could Alfred rally Wessex and build forts strong enough?"
         }
-      ]
+      ],
+      "audioHash": "3a4e88e2c688"
     },
     "asv_l4_cameo": {
       "mode": "cameo_intro",
@@ -742,7 +752,8 @@
           "subtitle": "Dug up in Somerset near Alfred’s marsh hideout, this treasure shows how fiercely he championed books and learning."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "096fa71e0a55"
     },
     "asv_l4_src": {
       "mode": "source_tour",
@@ -791,7 +802,8 @@
           "originY": 46,
           "subtitle": "Spot the neat circle of silver dots near the rim? Nobody could secretly snip silver off the edge!"
         }
-      ]
+      ],
+      "audioHash": "2f97b9df909c"
     },
     "asv_l5_banner": {
       "mode": "banner_intro",
@@ -835,7 +847,8 @@
           "originY": 36,
           "subtitle": "Under thick reed roofs in Jorvik, Viking families carved combs, baked bread, and traded peacefully."
         }
-      ]
+      ],
+      "audioHash": "a7c0d140ea5f"
     },
     "asv_l5_cameo": {
       "mode": "cameo_intro",
@@ -879,7 +892,8 @@
           "subtitle": "Curved cheek-plates and chainmail still hang round the sides, surviving twelve hundred years underground!"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "5ca3629982ca"
     },
     "asv_l5_src": {
       "mode": "source_tour",
@@ -928,7 +942,8 @@
           "originY": 68,
           "subtitle": "Check the ruler below: each counter is two centimetres wide, small enough for any traveller’s pouch!"
         }
-      ]
+      ],
+      "audioHash": "7039c085a000"
     },
     "asv_l6_banner": {
       "mode": "banner_intro",
@@ -972,7 +987,8 @@
           "originY": 62,
           "subtitle": "Spot the painted dragon shield! By sunset, six hundred years of Anglo-Saxon rule would end forever."
         }
-      ]
+      ],
+      "audioHash": "918bb9ba4648"
     },
     "asv_l6_cameo": {
       "mode": "cameo_intro",
@@ -1016,7 +1032,8 @@
           "subtitle": "Saint Cuthbert raises one hand in blessing beside a tiled church. Athelstan united Saxon and Viking lands into one England."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "af349e88c3bb"
     },
     "asv_l6_src": {
       "mode": "source_tour",
@@ -1065,7 +1082,8 @@
           "originY": 40,
           "subtitle": "Yet look right: five onlookers spin round and throw up their hands, staring toward Halley’s Comet blazing overhead!"
         }
-      ]
+      ],
+      "audioHash": "f5921b18ce53"
     }
   }
 }

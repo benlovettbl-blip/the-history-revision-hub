@@ -344,7 +344,9 @@
           "originY": 50,
           "subtitle": "In November 1989, the Berlin Wall fell—and by 1991, the Soviet Union itself had dissolved. What kept the Cold War from turning hot, and who ended it? You decide."
         }
-      ]
+      ],
+      "audioHash": "19c84965b439",
+      "scoreHash": "ec8af4cf1bad"
     },
     "gcw_l1_banner": {
       "mode": "banner_intro",
@@ -388,7 +390,8 @@
           "originY": 56,
           "subtitle": "Through that stone archway walked Harry Truman, Clement Attlee, and Joseph Stalin. With Nazi Germany defeated, wartime unity was already fracturing into Cold War suspicion."
         }
-      ]
+      ],
+      "audioHash": "2149ba886d27"
     },
     "gcw_l1_cameo": {
       "mode": "cameo_intro",
@@ -432,7 +435,8 @@
           "subtitle": "Behind Stalin’s shoulder stand Red Army officers whose troops already occupied Poland. Friendly Allied poses masked fierce bargaining over post-war Eastern Europe."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "ed53b8d6c22a"
     },
     "gcw_l1_src": {
       "mode": "source_tour",
@@ -481,7 +485,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the shattered bronze chariot on top with the lone figure crossing below.",
         "question": "Why did leaving Berlin’s four-power ruins deep inside Soviet-occupied eastern Germany guarantee future confrontation once Nazi defeat no longer united the Allies?"
-      }
+      },
+      "audioHash": "7f7c5f73d059"
     },
     "gcw_l2_banner": {
       "mode": "banner_intro",
@@ -525,7 +530,8 @@
           "originY": 76,
           "subtitle": "Months later, Soviet ambassador Nikolai Novikov wired back accusing America of world domination. Within two years, mutual suspicion hardened into Marshall Aid, Cominform, and rival blocs."
         }
-      ]
+      ],
+      "audioHash": "0e20730437a1"
     },
     "gcw_l2_cameo": {
       "mode": "cameo_intro",
@@ -569,7 +575,8 @@
           "subtitle": "Beside him, President Truman waves his pale fedora. By sharing the platform at Fulton, Truman quietly endorsed Churchill’s stark warning of a Soviet Iron Curtain."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "76f84774f849"
     },
     "gcw_l2_src": {
       "mode": "source_tour",
@@ -618,7 +625,8 @@
       "watchQuestion": {
         "watchCue": "Look across the narrow grassy stream between the barefoot children and lone neighbour.",
         "question": "Why do ordinary village photographs like Mödlareuth reveal the human impact of the Cold War more sharply than diplomatic maps drawn in London or Moscow?"
-      }
+      },
+      "audioHash": "6093d36c29b2"
     },
     "gcw_l3_banner": {
       "mode": "banner_intro",
@@ -662,7 +670,8 @@
           "originY": 52,
           "subtitle": "Stalin gambled that hunger would force the Western Allies out. Instead, this round-the-clock airbridge kept over two million West Berliners supplied and hastened NATO’s birth."
         }
-      ]
+      ],
+      "audioHash": "6e2887d78bc7"
     },
     "gcw_l3_cameo": {
       "mode": "cameo_intro",
@@ -706,7 +715,8 @@
           "subtitle": "Overhead hang dozens of handmade chutes ready for his next flight. Operation Little Vittles turned Western military logistics into an unforgettable Cold War propaganda triumph."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "a78458678dbb"
     },
     "gcw_l3_src": {
       "mode": "source_tour",
@@ -755,7 +765,8 @@
       "watchQuestion": {
         "watchCue": "Compare the dark tiny storm clouds below with the white condensation rings above.",
         "question": "Why did Washington keep the worst civilian fallout details secret while releasing dramatic test photographs like this to project deterrence strength?"
-      }
+      },
+      "audioHash": "816999603906"
     },
     "gcw_l4_banner": {
       "mode": "banner_intro",
@@ -799,7 +810,8 @@
           "originY": 24,
           "subtitle": "Eight months earlier, Nikita Khrushchev’s Secret Speech had criticised Stalin’s tyranny. Now Budapest tested just how far Moscow would allow a Warsaw Pact ally to go."
         }
-      ]
+      ],
+      "audioHash": "33a799036f2f"
     },
     "gcw_l4_cameo": {
       "mode": "cameo_intro",
@@ -843,7 +855,8 @@
           "subtitle": "On 1 November 1956, Nagy announced Hungary would leave the Warsaw Pact. That bold step triggered Soviet invasion, his arrest, and his execution in 1958."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "0f9b70beef9c"
     },
     "gcw_l4_src": {
       "mode": "source_tour",
@@ -892,7 +905,8 @@
       "watchQuestion": {
         "watchCue": "Look up past the open tank hatches toward the torn apartment walls behind.",
         "question": "What does a disabled tank trapped on a residential street prove about both Hungarian resistance and the cruel emptiness of Western liberation promises?"
-      }
+      },
+      "audioHash": "60a586ee597d"
     },
     "gcw_l5_banner": {
       "mode": "banner_intro",
@@ -936,7 +950,8 @@
           "originY": 44,
           "subtitle": "After three years of failed Soviet ultimatums, barbed wire and concrete solved Khrushchev’s refugee crisis overnight while turning Berlin into a stark symbol of division."
         }
-      ]
+      ],
+      "audioHash": "dbf005402dfb"
     },
     "gcw_l5_cameo": {
       "mode": "cameo_intro",
@@ -980,7 +995,8 @@
           "subtitle": "Sensing youthful weakness, Khrushchev reissued his six-month ultimatum over Berlin. Yet Kennedy refused to surrender Western rights, accelerating the August border closure."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "edddd42d9eb2"
     },
     "gcw_l5_src": {
       "mode": "source_tour",
@@ -1029,7 +1045,8 @@
       "watchQuestion": {
         "watchCue": "Follow the narrow gap down the misty street between opposing tank columns.",
         "question": "Why were both superpowers willing to bring loaded tanks bumper to bumper in public while cutting quiet compromise deals out of camera range?"
-      }
+      },
+      "audioHash": "3526720c7c1a"
     },
     "gcw_l6_banner": {
       "mode": "banner_intro",
@@ -1073,7 +1090,8 @@
           "originY": 58,
           "subtitle": "Beyond those tropical hills steamed Soviet ships carrying nuclear missile cargoes. One misjudged order at sea risked triggering global thermonuclear exchange."
         }
-      ]
+      ],
+      "audioHash": "b118a0888e50"
     },
     "gcw_l6_cameo": {
       "mode": "cameo_intro",
@@ -1117,7 +1135,8 @@
           "subtitle": "Across the paper-strewn table, hawkish generals urged immediate bombing of Cuba, yet careful deliberation gave Khrushchev space to turn his ships around."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "fbc93571f20a"
     },
     "gcw_l6_src": {
       "mode": "source_tour",
@@ -1166,7 +1185,8 @@
       "watchQuestion": {
         "watchCue": "Follow the sharp white analyst arrows pointing directly into the dense Cuban woodland.",
         "question": "Why did Washington declassify and display annotated spy-plane plates like this to allies and the UN before negotiating with Moscow?"
-      }
+      },
+      "audioHash": "d7f60e648d9d"
     },
     "gcw_l7_banner": {
       "mode": "banner_intro",
@@ -1210,7 +1230,8 @@
           "originY": 52,
           "subtitle": "For eight exhilarating months, Prague’s cafés, radio stations, and newspapers burst into open debate under Alexander Dubček’s promise of socialism with a human face."
         }
-      ]
+      ],
+      "audioHash": "db046a6271c6"
     },
     "gcw_l7_cameo": {
       "mode": "cameo_intro",
@@ -1254,7 +1275,8 @@
           "subtitle": "Photographed here in later life with silver hair, Dubček endured two decades demoted to a forestry clerk before witnessing Communism’s peaceful fall."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "7a370d1ba04f"
     },
     "gcw_l7_src": {
       "mode": "source_tour",
@@ -1303,7 +1325,8 @@
       "watchQuestion": {
         "watchCue": "Notice the empty space between Dubček’s front-row chair and the crowd pressing behind.",
         "question": "Why could Moscow’s leaders tolerate economic adjustments in Czechoslovakia yet fear an unpoliced crowd cheering Communist reformers like Dubček?"
-      }
+      },
+      "audioHash": "31c2bacb2902"
     },
     "gcw_l8_banner": {
       "mode": "banner_intro",
@@ -1347,7 +1370,8 @@
           "originY": 80,
           "subtitle": "Half a million Warsaw Pact troops rolled into Prague overnight, proving Brezhnev would use collective force against any Communist state threatening single-party rule."
         }
-      ]
+      ],
+      "audioHash": "05e683eec264"
     },
     "gcw_l8_cameo": {
       "mode": "cameo_intro",
@@ -1391,7 +1415,8 @@
           "subtitle": "Behind his radio aerial hangs a neighbourhood cinema sign reading Kino beside curtained flat windows, capturing ordinary city life suddenly frozen under military occupation."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "4368b2b5d7a2"
     },
     "gcw_l8_src": {
       "mode": "source_tour",
@@ -1440,7 +1465,8 @@
       "watchQuestion": {
         "watchCue": "Look along the dark rear-view mirror and windscreen wipers framing the street.",
         "question": "Why did a hurried secret photograph taken from inside a parked car damage Moscow’s international reputation more than official Soviet statements could repair?"
-      }
+      },
+      "audioHash": "33454bf3f008"
     },
     "gcw_l9_banner": {
       "mode": "banner_intro",
@@ -1484,7 +1510,8 @@
           "originY": 38,
           "subtitle": "Beneath those sweeping white balconies, Brezhnev also signed Basket Three on human rights, handing brave dissidents across the Eastern Bloc a legal weapon against censorship."
         }
-      ]
+      ],
+      "audioHash": "8764a3ebb552"
     },
     "gcw_l9_cameo": {
       "mode": "cameo_intro",
@@ -1528,7 +1555,8 @@
           "subtitle": "Behind them stand grim-faced Politburo veterans Alexei Kosygin and Nikolai Podgorny. Crucially, SALT One left multi-warhead MIRV missiles uncapped, keeping rivalry alive beneath Détente."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "c4ed15667316"
     },
     "gcw_l9_src": {
       "mode": "source_tour",
@@ -1577,7 +1605,8 @@
       "watchQuestion": {
         "watchCue": "Notice the circular steel hatch framing the American flag sleeve and clasped hands.",
         "question": "How does staging an orbital handshake for world television mask the distrust and proxy rivalry still dividing Washington and Moscow during 1975 Détente?"
-      }
+      },
+      "audioHash": "594f4d99cd5f"
     },
     "gcw_l10_banner": {
       "mode": "banner_intro",
@@ -1621,7 +1650,8 @@
           "originY": 36,
           "subtitle": "Look at those steep snow-bound ridges above the valley floor. For nearly ten years, Mujahideen fighters ambushed Soviet convoys here, shattering superpower Détente."
         }
-      ]
+      ],
+      "audioHash": "a95f4d86be18"
     },
     "gcw_l10_cameo": {
       "mode": "cameo_intro",
@@ -1665,7 +1695,8 @@
           "subtitle": "Hailing them publicly as freedom fighters, Washington channelled billions in covert CIA weapons and shoulder-fired Stinger missiles to bleed the Red Army in Afghanistan."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "1dc387ace314"
     },
     "gcw_l10_src": {
       "mode": "source_tour",
@@ -1714,7 +1745,8 @@
       "watchQuestion": {
         "watchCue": "Look beside Reagan’s right shoulder at the enlarged spy-plane photograph on the easel.",
         "question": "Why did pairing urgent Cold War intelligence boards with futuristic space-defence promises put Soviet planners under sharper pressure than ordinary missile counts?"
-      }
+      },
+      "audioHash": "9e96ead36874"
     },
     "gcw_l11_banner": {
       "mode": "banner_intro",
@@ -1758,7 +1790,8 @@
           "originY": 52,
           "subtitle": "Talks broke down beside cold Faxaflói Bay over Reagan’s Star Wars laboratory tests, yet Reykjavik proved genuine nuclear disarmament was suddenly reachable."
         }
-      ]
+      ],
+      "audioHash": "91e4ebc78637"
     },
     "gcw_l11_cameo": {
       "mode": "cameo_intro",
@@ -1802,7 +1835,8 @@
           "subtitle": "Notice the plain sea window and small bronze sculptures behind them. Unscripted personal candour here paved the road to the 1987 Washington INF Treaty."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "0c649b5bc228"
     },
     "gcw_l11_src": {
       "mode": "source_tour",
@@ -1851,7 +1885,8 @@
       "watchQuestion": {
         "watchCue": "Notice the thick glass shields standing between Reagan’s lectern and the sealed gate.",
         "question": "Why could Reagan deliver defiant public rhetoric at the Wall in June 1987 while quietly advancing nuclear arms cuts with Gorbachev later that year?"
-      }
+      },
+      "audioHash": "125222bb4d75"
     },
     "gcw_l12_banner": {
       "mode": "banner_intro",
@@ -1895,7 +1930,8 @@
           "originY": 74,
           "subtitle": "Below the gap, East German border guards watch quietly with holstered weapons. Once Gorbachev abandoned the Brezhnev Doctrine, Communist regimes across Europe crumbled peacefully."
         }
-      ]
+      ],
+      "audioHash": "7a3849098861"
     },
     "gcw_l12_cameo": {
       "mode": "cameo_intro",
@@ -1939,7 +1975,8 @@
           "subtitle": "The night before, official Günter Schabowski had misread travel rules live on television, sending thousands to the checkpoints and ending Berlin’s division in hours."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "7a4b8acf10ba"
     },
     "gcw_l12_src": {
       "mode": "source_tour",
@@ -1988,7 +2025,8 @@
       "watchQuestion": {
         "watchCue": "Compare the solid block of Eastern Europe with distant proxy crosses across three continents.",
         "question": "How does viewing Europe’s borders alongside distant proxy wars on one global map explain why Soviet power unravelled from within between 1989 and 1991?"
-      }
+      },
+      "audioHash": "3220f5076426"
     }
   }
 }

@@ -344,7 +344,9 @@
           "originY": 62,
           "subtitle": "In May 1972, Nixon and Brezhnev signed SALT I in Moscow, capping strategic weapons after twenty-seven years of crisis. What kept East–West rivalry from turning hot, and why did Détente finally emerge? You decide."
         }
-      ]
+      ],
+      "audioHash": "07a0b3b941dd",
+      "scoreHash": "c3aae1b48bc7"
     },
     "aqacw_l01_banner": {
       "mode": "banner_intro",
@@ -388,7 +390,8 @@
           "originY": 48,
           "subtitle": "Together they needed one last push to defeat Adolf Hitler. Yet once Nazi Germany surrendered, what could possibly keep these rival superpowers bound together?"
         }
-      ]
+      ],
+      "audioHash": "51954e7b83b1"
     },
     "aqacw_l01_cameo": {
       "mode": "cameo_intro",
@@ -423,7 +426,8 @@
           "subtitle": "Within three months, this blunt newcomer faced Stalin at Potsdam armed with world-changing news. How did Truman’s nuclear gamble reshape trust in August 1945?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "309c66bed2e1"
     },
     "aqacw_l01_src_c": {
       "mode": "source_tour",
@@ -472,7 +476,8 @@
       "watchQuestion": {
         "watchCue": "Observe the polite posed distance between Truman and Stalin on the palace steps.",
         "question": "Why does an official military photograph of courteous smiles disguise how thoroughly distrust and atomic secrecy had already fractured the Grand Alliance?"
-      }
+      },
+      "audioHash": "3fdbe4e10a06"
     },
     "aqacw_l01_src_e": {
       "mode": "source_tour",
@@ -523,7 +528,8 @@
       "watchQuestion": {
         "watchCue": "Look from the dark ground smoke up toward the high flattened cloud above.",
         "question": "Why can an aerial military photograph document the scale of destruction over Nagasaki while remaining silent about both civilian suffering below and Soviet fears?"
-      }
+      },
+      "audioHash": "d98a703bb4b4"
     },
     "aqacw_l02_banner": {
       "mode": "banner_intro",
@@ -567,7 +573,8 @@
           "originY": 50,
           "subtitle": "Next afternoon, Churchill warned that an Iron Curtain had fallen across Europe—and furious Soviet anger showed why Eastern Europe had reached boiling point."
         }
-      ]
+      ],
+      "audioHash": "af81f258557b"
     },
     "aqacw_l02_cameo": {
       "mode": "cameo_intro",
@@ -602,7 +609,8 @@
           "subtitle": "While Poland, Hungary, and Czechoslovakia fell under Moscow’s thumb, Tito stayed firmly Communist yet refused Stalin’s orders. How did one small state survive expulsion in 1948?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "4cf7d7d41371"
     },
     "aqacw_l02_src_a": {
       "mode": "source_tour",
@@ -651,7 +659,8 @@
       "watchQuestion": {
         "watchCue": "Look along the narrow stream separating the armed border guard from the western bank.",
         "question": "Why did Western press photographers turn small rural border villages like Mödlareuth into enduring symbols of Cold War division?"
-      }
+      },
+      "audioHash": "fd9e083812da"
     },
     "aqacw_l03_banner": {
       "mode": "banner_intro",
@@ -695,7 +704,8 @@
           "originY": 48,
           "subtitle": "Months later followed billions in Marshall Aid—sparking furious Soviet charges of dollar imperialism and the birth of Cominform and Comecon."
         }
-      ]
+      ],
+      "audioHash": "4c23ac2d257d"
     },
     "aqacw_l03_cameo": {
       "mode": "cameo_intro",
@@ -730,7 +740,8 @@
           "subtitle": "Between 1948 and 1951, thirteen point three billion American dollars revived European recovery—provoking Stalin to strike back with Cominform and Comecon."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "ea7412e1d266"
     },
     "aqacw_l03_src_a": {
       "mode": "source_tour",
@@ -779,7 +790,8 @@
       "watchQuestion": {
         "watchCue": "Compare the shared grip on the money sack with the lone figure entering.",
         "question": "How does Berryman’s caricature persuade American newspaper readers that opposing Soviet aid is naive rather than a legitimate foreign-policy debate?"
-      }
+      },
+      "audioHash": "00826265dc9d"
     },
     "aqacw_l04_banner": {
       "mode": "banner_intro",
@@ -823,7 +835,8 @@
           "originY": 50,
           "subtitle": "Instead of shooting down Soviet roadblocks, Western pilots flew through every hour of winter—splitting Germany and forging NATO before Berlin reopened."
         }
-      ]
+      ],
+      "audioHash": "1fc2402d86f3"
     },
     "aqacw_l04_cameo": {
       "mode": "cameo_intro",
@@ -858,7 +871,8 @@
           "subtitle": "In June 1948, outraged by Western currency reform, Stalin cut Berlin’s roads, rails, and power. Why did his gamble backfire into permanent defeat?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "12165a930d78"
     },
     "aqacw_l04_src_b": {
       "mode": "source_tour",
@@ -907,7 +921,8 @@
       "watchQuestion": {
         "watchCue": "Notice the rows of tiny white cloth parachutes knotted across the metal bunk.",
         "question": "Why were personal human-interest photographs like Halvorsen’s sweet parcels just as valuable to Western governments in 1948 as tonnage records of coal and flour?"
-      }
+      },
+      "audioHash": "297d05c8b29d"
     },
     "aqacw_l05_banner": {
       "mode": "banner_intro",
@@ -951,7 +966,8 @@
           "originY": 50,
           "subtitle": "Within eight months, Beijing, Moscow, and divided Korea would drag United Nations troops into a brutal Asian war."
         }
-      ]
+      ],
+      "audioHash": "5c1476f383b0"
     },
     "aqacw_l05_cameo": {
       "mode": "cameo_intro",
@@ -986,7 +1002,8 @@
           "subtitle": "Within months he signed the 1950 Sino-Soviet Treaty with Stalin—transforming US containment from a European policy into war across Korea."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "9710d3c48d32"
     },
     "aqacw_l05_src_c": {
       "mode": "source_tour",
@@ -1035,7 +1052,8 @@
       "watchQuestion": {
         "watchCue": "Look at MacArthur’s solitary silhouette framed upfront ahead of his shipboard staff.",
         "question": "Why would heroic command-deck photographs like this raise MacArthur’s prestige in Washington before his push toward China triggered a wider war?"
-      }
+      },
+      "audioHash": "d4b3b94170ec"
     },
     "aqacw_l06_banner": {
       "mode": "banner_intro",
@@ -1079,7 +1097,8 @@
           "originY": 48,
           "subtitle": "France quit Indochina that summer. Yet fear of collapsing Communist dominoes pulled President Eisenhower and President Kennedy deeper into Vietnam."
         }
-      ]
+      ],
+      "audioHash": "5240d74fa1d3"
     },
     "aqacw_l06_cameo": {
       "mode": "cameo_intro",
@@ -1114,7 +1133,8 @@
           "subtitle": "Washington saw a puppet of Moscow and Beijing; Ho Chi Minh saw foreign empires refusing to leave. Why could America’s vast firepower not break his movement?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "cb080d90d432"
     },
     "aqacw_l06_src_d": {
       "mode": "source_tour",
@@ -1163,7 +1183,8 @@
       "watchQuestion": {
         "watchCue": "Compare the two standing soldiers above with the narrow earthen hole beneath them.",
         "question": "Why does a single soldier crawling into clay with a torch expose why America’s massive technological superiority failed to crush Vietcong guerrilla networks?"
-      }
+      },
+      "audioHash": "a47ba6a2a30c"
     },
     "aqacw_l07_banner": {
       "mode": "banner_intro",
@@ -1207,7 +1228,8 @@
           "originY": 50,
           "subtitle": "Yet Apollo’s peaceful glory grew straight from Cold War terror: the very same rocket race built thermonuclear ICBMs able to cross continents in thirty minutes."
         }
-      ]
+      ],
+      "audioHash": "1ecdb445d27b"
     },
     "aqacw_l07_cameo": {
       "mode": "cameo_intro",
@@ -1242,7 +1264,8 @@
           "subtitle": "One hundred and eight minutes circling Earth inside Vostok 1 handed Moscow astonishing global prestige—and panicked the White House into launching Apollo."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "235f6e9581b6"
     },
     "aqacw_l07_src_a": {
       "mode": "source_tour",
@@ -1291,7 +1314,8 @@
       "watchQuestion": {
         "watchCue": "Look against the bright right edge of the fireball for the dark steel tower.",
         "question": "Why did US military authorities publicise controlled Nevada test images like this to reassure citizens while intensifying Moscow’s urgency to catch up?"
-      }
+      },
+      "audioHash": "64eedc31ed20"
     },
     "aqacw_l07_src_c": {
       "mode": "source_tour",
@@ -1340,7 +1364,8 @@
       "watchQuestion": {
         "watchCue": "Follow the deep steel ring walls plunging down around the pointed missile cone.",
         "question": "How does photographing an intact missile buried inside reinforced concrete communicate deterrence strength while masking how close hair-trigger readiness brought humanity to disaster?"
-      }
+      },
+      "audioHash": "5cbbd92a7667"
     },
     "aqacw_l08_banner": {
       "mode": "banner_intro",
@@ -1385,7 +1410,8 @@
           "originY": 48,
           "subtitle": "For five hopeful days it felt like Hungary had won its freedom. What forced Moscow to send four thousand tanks back into these streets on the fourth of November?"
         }
-      ]
+      ],
+      "audioHash": "a902a75e4574"
     },
     "aqacw_l08_cameo": {
       "mode": "cameo_intro",
@@ -1420,7 +1446,8 @@
           "subtitle": "Yet when revolutionary crowds demanded democracy, Nagy pledged free elections and announced Hungary would leave the Warsaw Pact. Why could Moscow never tolerate that border crossing?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "3d7f2e49284c"
     },
     "aqacw_l08_src_b": {
       "mode": "source_tour",
@@ -1471,7 +1498,8 @@
       "watchQuestion": {
         "watchCue": "Look up toward the iron balconies where the torn tricolour hangs above the street.",
         "question": "Why did removing the state crest rather than raising a different flag communicate the Hungarians’ exact political demand in October 1956?"
-      }
+      },
+      "audioHash": "b9fce6a5c49a"
     },
     "aqacw_l08_src_e": {
       "mode": "source_tour",
@@ -1520,7 +1548,8 @@
       "watchQuestion": {
         "watchCue": "Read the neat printed Russian label card resting beside the English survival pouch.",
         "question": "Why was placing captured pilot gear inside a public Moscow exhibition far more damaging to Eisenhower than denying the flight in private diplomacy?"
-      }
+      },
+      "audioHash": "686dd7ca5690"
     },
     "aqacw_l09_banner": {
       "mode": "banner_intro",
@@ -1564,7 +1593,8 @@
           "originY": 50,
           "subtitle": "Two point seven million refugees had already escaped through this city. Why did building a concrete wall prevent a nuclear war—while shattering families for decades?"
         }
-      ]
+      ],
+      "audioHash": "922f26950d7b"
     },
     "aqacw_l09_cameo": {
       "mode": "cameo_intro",
@@ -1599,7 +1629,8 @@
           "subtitle": "When East Germany fenced off East Berlin instead of West Berlin, Kennedy muttered privately that a wall was a hell of a lot better than a war. Why did he defend Berlin yet never tear the wire down?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "2b393e0d1d91"
     },
     "aqacw_l09_src_a": {
       "mode": "source_tour",
@@ -1648,7 +1679,8 @@
       "watchQuestion": {
         "watchCue": "Notice the factory militia standing forward in front of the armoured water-cannon trucks.",
         "question": "Why did Walter Ulbricht’s government put armed German factory militias in front of the cameras on 13 August 1961 while keeping Soviet armour out of sight?"
-      }
+      },
+      "audioHash": "2d431caadc0e"
     },
     "aqacw_l10_banner": {
       "mode": "banner_intro",
@@ -1692,7 +1724,8 @@
           "originY": 50,
           "subtitle": "Soviet nuclear missiles sat ninety miles from Florida, and generals urged immediate air strikes. How did two superpowers stare into atomic war and pull back?"
         }
-      ]
+      ],
+      "audioHash": "e86033f64c8d"
     },
     "aqacw_l10_cameo": {
       "mode": "cameo_intro",
@@ -1727,7 +1760,8 @@
           "subtitle": "Inside sweltering, airless dark where his exhausted captain ordered a nuclear torpedo armed, only Arkhipov’s calm refusal stopped Third World War at sea. Discover how Black Saturday unfolded."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "f5431d7ae5e4"
     },
     "aqacw_l10_src_a": {
       "mode": "source_tour",
@@ -1776,7 +1810,8 @@
       "watchQuestion": {
         "watchCue": "Compare the long canvas-wrapped shapes on the freighter deck with the warship alongside.",
         "question": "Why did Washington release dramatic open-sea inspection photographs showing Soviet retreat while keeping the matching US missile concession in Turkey strictly confidential?"
-      }
+      },
+      "audioHash": "75e576da2370"
     },
     "aqacw_l11_banner": {
       "mode": "banner_intro",
@@ -1821,7 +1856,8 @@
           "originY": 50,
           "subtitle": "Czechoslovakia had never asked to quit the Warsaw Pact. What made Alexander Dubček’s press freedom so terrifying to Moscow and neighbouring hardliners?"
         }
-      ]
+      ],
+      "audioHash": "45852138f8ae"
     },
     "aqacw_l11_cameo": {
       "mode": "cameo_intro",
@@ -1856,7 +1892,8 @@
           "subtitle": "He promised socialism with a human face while staying loyal to Moscow. Why did Leonid Brezhnev respond with tanks and the Brezhnev Doctrine instead?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "8989707382a9"
     },
     "aqacw_l11_src_c": {
       "mode": "source_tour",
@@ -1907,7 +1944,8 @@
       "watchQuestion": {
         "watchCue": "Compare the upright figure raising the national flag with the burning tank beside them.",
         "question": "Why did scenes of unarmed defiance in Prague shock foreign Communist parties across Europe even though Warsaw Pact troops held military control?"
-      }
+      },
+      "audioHash": "626c238caba8"
     },
     "aqacw_l12_banner": {
       "mode": "banner_intro",
@@ -1951,7 +1989,8 @@
           "originY": 50,
           "subtitle": "How did two rivals still clashing over Vietnam, nuclear missiles, and Soviet dissidents finally reach Détente and SALT I in May 1972?"
         }
-      ]
+      ],
+      "audioHash": "769f4f816409"
     },
     "aqacw_l12_cameo": {
       "mode": "cameo_intro",
@@ -1986,7 +2025,8 @@
           "subtitle": "Co-founding the Moscow Human Rights Committee in 1970, Andrei Sakharov insisted genuine peace required domestic freedom too. Why did repression worsen even as summits began?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "7acb99473da1"
     },
     "aqacw_l12_src_c": {
       "mode": "source_tour",
@@ -2035,7 +2075,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the barren grey lunar horizon below with the fragile blue globe above.",
         "question": "Why could a non-military space photograph captured during 1968 shift public attitudes toward superpower arms talks in ways diplomatic speeches could not?"
-      }
+      },
+      "audioHash": "0ca7329ca855"
     }
   }
 }

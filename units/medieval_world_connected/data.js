@@ -25,7 +25,7 @@ const UNIT_DATA = {
       "title": "Enquiry 1: Baghdad, Cairo and Córdoba (c. 900–1100)",
       "card_image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
       "card_position": "center 25%",
-      "prologue": "In 900, three rival cities—Baghdad, Cairo, and Córdoba—stretched across the Islamic world. Even as one empire split apart, shared Arabic books, fine crafts, and merchant courts bound scholars and traders from Spain to India.",
+      "prologue": "In the tenth century, proud Muslim towns stretched from Spain across North Africa to Iraq. Rival courts fought hard for power, testing whether split lands could still stay closely linked.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -1485,7 +1485,7 @@ const UNIT_DATA = {
       "title": "Enquiry 2: Highways of Silk, Silver and Ideas (c. 900–1350)",
       "card_image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
       "card_position": "center 25%",
-      "prologue": "Long before modern ships or railways, goods, ideas, and microbes crossed Afro-Eurasia through linked chains of regional traders. Between 900 and 1500, desert caravans, monsoon sailing routes, and Mongol safe-conduct passes bound distant empires together for better and worse.",
+      "prologue": "From the tenth century, tracks beyond Iraq's markets wound east across wide deserts and high peaks. Robbers, storms, and war haunted every mile, testing what price people would pay to link far-off worlds.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -2981,7 +2981,7 @@ const UNIT_DATA = {
       "title": "Enquiry 3: The First Crusade (1095–1099)",
       "card_image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
       "card_position": "center 25%",
-      "prologue": "Cold November rain fell on Clermont in 1095 as Pope Urban II urged armed knights to march east. While Latin nobles pictured a holy rescue mission, Byzantine rulers, Jewish towns, and Muslim cities braced for shock.",
+      "prologue": "In the 1090s, busy trade roads drew Western travellers east toward the Greek Christian empire. When an urgent plea for soldiers arrived, Europe's armed lords stood poised between faith, greed, and blood.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -4444,7 +4444,7 @@ const UNIT_DATA = {
       "title": "Enquiry 4: Coexistence, Diplomacy and Conflict in Outremer (1099–1291)",
       "card_image": "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
       "card_position": "center 25%",
-      "prologue": "Four small Frankish kingdoms clung to the Levantine shore for nearly two hundred years after 1099. Between fierce sieges under Saladin and Richard I, queens, doctors, merchants, and clerks forged truces, busy ports, and daily peace.",
+      "prologue": "Once Jerusalem fell in 1099, the victors faced a task far harder than conquest. Ringed by strong Muslim rulers, these frail realms tested whether force or compromise could keep them safe.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -5949,7 +5949,7 @@ const UNIT_DATA = {
       "title": "Enquiry 5: Mansa Musa, Mali and Timbuktu (c. 1235–1450)",
       "card_image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
       "card_position": "center 25%",
-      "prologue": "Thousands of pack camels, gold-dusted horsemen, and scholars crossed the Sahara from Mali to Egypt in 1324. Behind that famous journey lay older kingdoms, desert salt mines, oral storytellers, and proud family libraries in Timbuktu.",
+      "prologue": "Across the Sahara's sands, a great West African realm took shape in the 1200s. Outside writers soon spun myths of one ruler's fame, hiding how his people built such strength.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -7437,7 +7437,7 @@ const UNIT_DATA = {
       "title": "Enquiry 6: Connected Worlds Before 1500: Songhai, Benin and Great Zimbabwe (c. 1350–1500)",
       "card_image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
       "card_position": "center 25%",
-      "prologue": "By 1485, powerful African kingdoms from southern Africa’s stone cities to West Africa’s forest courts commanded rich long-distance trade networks. Long before European empires began, skilled rulers, merchants, and master artists dealt with overseas visitors on equal terms.",
+      "prologue": "In the late 1300s, bold African realms thrived beyond Mali, from deep forests to southern hills. When ships from Europe first reached those coasts, a stark test began over whose power would last.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,

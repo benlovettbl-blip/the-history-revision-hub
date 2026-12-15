@@ -883,7 +883,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           prefix: 'KT 3',
           gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
           border: '#0d9488',
-          image: '/images/anglo_saxon_norman/l11_b1_domesday_book_kew.jpg',
+          image: '/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg',
           bgPos: 'center 35%',
           enquiry: 'How did the feudal system, Church reform, Norman government, Domesday Book, and the 1088 succession reshape England?',
         },

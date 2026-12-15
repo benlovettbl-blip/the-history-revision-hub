@@ -350,7 +350,9 @@
           "originY": 58,
           "subtitle": "From yew longbows and Civil War pikes to London’s Blitz and unmanned drones—what reshaped British warfare and society most: weapons, state control, or public pressure? You decide."
         }
-      ]
+      ],
+      "audioHash": "87cb45e3d3b6",
+      "scoreHash": "252194185ff6"
     },
     "wb_l1_banner": {
       "mode": "banner_intro",
@@ -394,7 +396,8 @@
           "originY": 50,
           "subtitle": "Why did kings who once trusted only noble horsemen suddenly stake whole royal campaigns on ordinary village bowmen armed with simple wood and feathers?"
         }
-      ]
+      ],
+      "audioHash": "0f310b052e79"
     },
     "wb_l1_src": {
       "mode": "source_tour",
@@ -443,7 +446,8 @@
       "watchQuestion": {
         "watchCue": "Compare the kneeling townsfolk at the gate with the king’s pavilion rising above the walls.",
         "question": "Why might a royal court chronicle present surrender outside town walls as orderly rather than brutal?"
-      }
+      },
+      "audioHash": "33ce8621f105"
     },
     "wb_l2_banner": {
       "mode": "banner_intro",
@@ -487,7 +491,8 @@
           "originY": 50,
           "subtitle": "When feudal kings outlasted their forty-day summonses in bitter campaigns, how did tax collectors and royal purveyors pull ordinary villagers into distant quarrels?"
         }
-      ]
+      ],
+      "audioHash": "82fa83084906"
     },
     "wb_l2_src": {
       "mode": "source_tour",
@@ -536,7 +541,8 @@
       "watchQuestion": {
         "watchCue": "Follow how the stone wall circuit links the castle towers directly to the waterfront town.",
         "question": "How would living inside a fortified English garrison town feel different for Welsh neighbours beyond the walls?"
-      }
+      },
+      "audioHash": "592ba18e3fab"
     },
     "wb_l3_banner": {
       "mode": "banner_intro",
@@ -580,7 +586,8 @@
           "originY": 50,
           "subtitle": "Before King Edward could even feed his hungry troops, rival English lords raced impetuously round both ends of the swamp—risking another Stirling disaster."
         }
-      ]
+      ],
+      "audioHash": "430063df134b"
     },
     "wb_l3_src": {
       "mode": "source_tour",
@@ -629,7 +636,8 @@
       "watchQuestion": {
         "watchCue": "Look at the raised sword and dramatic upward pose above the carved stone plinth.",
         "question": "Why do Victorian bronze statues often tell us more about 1800s politics than medieval battlefield tactics?"
-      }
+      },
+      "audioHash": "ccf3aa7218c2"
     },
     "wb_l4_banner": {
       "mode": "banner_intro",
@@ -673,7 +681,8 @@
           "originY": 50,
           "subtitle": "Starving, ragged, and outnumbered three to one after Harfleur’s dysentery nightmare, what gamble turned Henry V’s weary archers into slaughterous victors?"
         }
-      ]
+      ],
+      "audioHash": "9bc5b0a2d495"
     },
     "wb_l4_src": {
       "mode": "source_tour",
@@ -722,7 +731,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the lightly clad bowmen on the left with the densely armoured knights opposite them.",
         "question": "How might an English monastery chronicler’s loyalty shape what he emphasised or omitted about Agincourt?"
-      }
+      },
+      "audioHash": "63a7f65a595b"
     },
     "wb_l5_banner": {
       "mode": "banner_intro",
@@ -766,7 +776,8 @@
           "originY": 50,
           "subtitle": "In wind or pouring rain a glowing cord could fail completely—forcing generals to lock whole squares of men behind tall wooden pikes."
         }
-      ]
+      ],
+      "audioHash": "a85e5118b3b9"
     },
     "wb_l5_src": {
       "mode": "source_tour",
@@ -815,7 +826,8 @@
       "watchQuestion": {
         "watchCue": "Notice the iron-tyred spoked wheels and angled wooden trail supporting the solid bronze barrel.",
         "question": "What limits of weather, muddy roads, and gunpowder supply does a clean technical engraving leave out?"
-      }
+      },
+      "audioHash": "140fa3d48a40"
     },
     "wb_l6_banner": {
       "mode": "banner_intro",
@@ -859,7 +871,8 @@
           "originY": 50,
           "subtitle": "Before 1645, unpaid county Trained Bands drifted home after a month—so how did Parliament forge 22,000 drilled redcoats loyal enough to outlast civil war?"
         }
-      ]
+      ],
+      "audioHash": "f34baad04a70"
     },
     "wb_l6_src": {
       "mode": "source_tour",
@@ -908,7 +921,8 @@
       "watchQuestion": {
         "watchCue": "Look at the bold printed title announcing soldiers’ demands in plain, public English prose.",
         "question": "Why did printing this tract threaten senior commanders even more than losing a skirmish in the field?"
-      }
+      },
+      "audioHash": "7bb22813d322"
     },
     "wb_l7_banner": {
       "mode": "banner_intro",
@@ -952,7 +966,8 @@
           "originY": 50,
           "subtitle": "Between weekly Westminster taxes, free quarter soldiers inside bedrooms, and savage sieges like this, why did countryside Clubmen turn against both fighting sides?"
         }
-      ]
+      ],
+      "audioHash": "449e5cf106fc"
     },
     "wb_l7_src": {
       "mode": "source_tour",
@@ -1001,7 +1016,8 @@
       "watchQuestion": {
         "watchCue": "Scan the packed river wharves and church spires stretching across the wide Thames waterfront.",
         "question": "What hidden human costs of Civil War taxation and conscription vanish inside a peaceful panoramic engraving?"
-      }
+      },
+      "audioHash": "9fe292dbf658"
     },
     "wb_l8_banner": {
       "mode": "banner_intro",
@@ -1045,7 +1061,8 @@
           "originY": 50,
           "subtitle": "Why did one army stop cleanly at the height of battle to swing back onto exposed infantry, while the rival horse galloped miles away to plunder carts?"
         }
-      ]
+      ],
+      "audioHash": "10413784480e"
     },
     "wb_l8_src": {
       "mode": "source_tour",
@@ -1094,7 +1111,8 @@
       "watchQuestion": {
         "watchCue": "Examine the rapid, closely packed handwritten ink lines covering every margin of the page.",
         "question": "Why can captured private letters reveal far more reliable motives than public royal declarations?"
-      }
+      },
+      "audioHash": "e844a5a2ba59"
     },
     "wb_l9_banner": {
       "mode": "banner_intro",
@@ -1138,7 +1156,8 @@
           "originY": 50,
           "subtitle": "When industrial factories turned firearms and artillery into interchangeable mass-produced steel hardware, what happened to heroic cavalry charges and upright redcoat lines?"
         }
-      ]
+      ],
+      "audioHash": "780f25d3dde1"
     },
     "wb_l9_src": {
       "mode": "source_tour",
@@ -1187,7 +1206,8 @@
       "watchQuestion": {
         "watchCue": "Trace the cutaway springs inside the breech and the wide cylinder enclosing the barrel.",
         "question": "Why did nineteenth-century generals take decades to grasp how this diagram made traditional tactics obsolete?"
-      }
+      },
+      "audioHash": "f0d1b971f30e"
     },
     "wb_l10_banner": {
       "mode": "banner_intro",
@@ -1231,7 +1251,8 @@
           "originY": 52,
           "subtitle": "Fenton showed sunlit British supply lines cleanly to Queen Victoria’s public—yet why did his honest lens still hide frozen rags and open battlefield corpses?"
         }
-      ]
+      ],
+      "audioHash": "fdf433050e29"
     },
     "wb_l10_src": {
       "mode": "source_tour",
@@ -1280,7 +1301,8 @@
       "watchQuestion": {
         "watchCue": "Notice how low the soldiers crouch behind sandbags in drab uniforms matching the earth.",
         "question": "How did mobile press cameras start changing what British voters expected to see from distant wars?"
-      }
+      },
+      "audioHash": "8b51e26e1e14"
     },
     "wb_l11_banner": {
       "mode": "banner_intro",
@@ -1324,7 +1346,8 @@
           "originY": 50,
           "subtitle": "As Marshal Ney’s heavy French cavalry circled furiously through blinding gunsmoke, what kept Wellington’s shaken young line intact until Prussian cannons roared east?"
         }
-      ]
+      ],
+      "audioHash": "803db9311797"
     },
     "wb_l11_src": {
       "mode": "source_tour",
@@ -1373,7 +1396,8 @@
       "watchQuestion": {
         "watchCue": "Look at the tight wall of angled bayonets and calm officers inside the swirling dust.",
         "question": "How far does a Victorian battle painting polish away the terror, noise, and confusion of Waterloo?"
-      }
+      },
+      "audioHash": "5a161e396aae"
     },
     "wb_l12_banner": {
       "mode": "banner_intro",
@@ -1417,7 +1441,8 @@
           "originY": 50,
           "subtitle": "Why did Lord Cardigan lead six hundred seventy-three cavalrymen straight into an artillery funnel while the real Causeway Heights guns stood ignored to their right?"
         }
-      ]
+      ],
+      "audioHash": "1b9bdf2e3ced"
     },
     "wb_l12_src": {
       "mode": "source_tour",
@@ -1466,7 +1491,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the stacked supply crates along the narrow quay with the slumped figures nearby.",
         "question": "Why did eyewitness dockside sketches provoke fiercer public outrage in London than official casualty lists?"
-      }
+      },
+      "audioHash": "d6e2f10733ce"
     },
     "wb_l13_banner": {
       "mode": "banner_intro",
@@ -1510,7 +1536,8 @@
           "originY": 50,
           "subtitle": "From creeping 4 mph steel boxes to supersonic jets, Chain Home radar, and stealth GPS drones, how did modern science keep overturning combat rules?"
         }
-      ]
+      ],
+      "audioHash": "38bc8a01f19a"
     },
     "wb_l13_src": {
       "mode": "source_tour",
@@ -1559,7 +1586,8 @@
       "watchQuestion": {
         "watchCue": "Look at the vast glowing dome rising above the empty desert floor at dawn.",
         "question": "Why did a secret test photograph soon become a psychological warning aimed far beyond Japan?"
-      }
+      },
+      "audioHash": "0b83ad228a92"
     },
     "wb_l14_banner": {
       "mode": "banner_intro",
@@ -1603,7 +1631,8 @@
           "originY": 50,
           "subtitle": "By January 1916, horrific trench casualties forced Parliament into Britain’s first compulsory Military Service Act—pulling both reluctant men and conscientious objectors into tribunals."
         }
-      ]
+      ],
+      "audioHash": "9942c9ad9d97"
     },
     "wb_l14_src": {
       "mode": "source_tour",
@@ -1652,7 +1681,8 @@
       "watchQuestion": {
         "watchCue": "Notice the plain civilian coats and steady faces lined up beside rough split granite.",
         "question": "What does an official camp photograph hide about the social stigma and prison treatment objectors faced?"
-      }
+      },
+      "audioHash": "08ef1da466a4"
     },
     "wb_l15_banner": {
       "mode": "banner_intro",
@@ -1697,7 +1727,8 @@
           "originY": 50,
           "subtitle": "When General Haig blew whistles on 1 July 1916 after a week-long barrage, why did fifty-seven thousand British soldiers fall by dusk?"
         }
-      ]
+      ],
+      "audioHash": "fec9b1379e0a"
     },
     "wb_l15_src": {
       "mode": "source_tour",
@@ -1747,7 +1778,8 @@
       "watchQuestion": {
         "watchCue": "Look down at the narrow wooden track laid across deep waterlogged craters and splintered earth.",
         "question": "Why might official Western Front photographs showing sheer endurance still obscure the true scale of losses?"
-      }
+      },
+      "audioHash": "00baf48cdea0"
     },
     "wb_l16_banner": {
       "mode": "banner_intro",
@@ -1791,7 +1823,8 @@
           "originY": 54,
           "subtitle": "Once Baghdad fell cleanly, why did improvised roadside bombs and televised insurgency drag small high-tech armies into years of bitter street patrols?"
         }
-      ]
+      ],
+      "audioHash": "83216689f8f9"
     },
     "wb_l16_src": {
       "mode": "source_tour",
@@ -1840,7 +1873,8 @@
       "watchQuestion": {
         "watchCue": "Look across the unbroken tide of placards and winter coats filling the entire city avenue.",
         "question": "What does the size of a peaceful protest tell us about the limits of public pressure on wartime governments?"
-      }
+      },
+      "audioHash": "bdf536e3f9eb"
     },
     "wb_l17_banner": {
       "mode": "banner_intro",
@@ -1884,7 +1918,8 @@
           "originY": 44,
           "subtitle": "With Whitehall, over forty percent of dock imports, and German bombers barely thirty minutes away, why did half those evacuees trickle home before winter?"
         }
-      ]
+      ],
+      "audioHash": "8a76815a2a55"
     },
     "wb_l17_src": {
       "mode": "source_tour",
@@ -1933,7 +1968,8 @@
       "watchQuestion": {
         "watchCue": "Notice the rows of identical rubber masks and string-tied cardboard boxes across wooden classroom desks.",
         "question": "How did rehearsing gas drills in school try to build civilian discipline against an unseen threat?"
-      }
+      },
+      "audioHash": "7e0f6a2c5d8a"
     },
     "wb_l18_banner": {
       "mode": "banner_intro",
@@ -1978,7 +2014,8 @@
           "originY": 50,
           "subtitle": "From blazing magnesium fires in September 1940 to noisy flying bombs and silent supersonic V2 rockets hitting Deptford, how did London survive thirty thousand dead?"
         }
-      ]
+      ],
+      "audioHash": "c94eeeadc205"
     },
     "wb_l18_src": {
       "mode": "source_tour",
@@ -2028,7 +2065,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the pale pulverised circle punching cleanly through neat rows of brick terraced streets.",
         "question": "Why did wartime censors keep aerial damage photographs restricted while civilians lived amidst unannounced rocket strikes?"
-      }
+      },
+      "audioHash": "758304a08988"
     },
     "wb_l19_banner": {
       "mode": "banner_intro",
@@ -2073,7 +2111,8 @@
           "originY": 46,
           "subtitle": "From Stepney cleanups at Mickey’s shelter to tragic losses at South Hallsville School and Bethnal Green, how did citizen defiance force government reform?"
         }
-      ]
+      ],
+      "audioHash": "51fd12af0456"
     },
     "wb_l19_src": {
       "mode": "source_tour",
@@ -2123,7 +2162,8 @@
       "watchQuestion": {
         "watchCue": "Look down the narrow stone steps divided by central metal rails descending from the pavement.",
         "question": "Why did officials suppress full public details of the Bethnal Green tragedy until after the war?"
-      }
+      },
+      "audioHash": "088918da8989"
     },
     "wb_l20_banner": {
       "mode": "banner_intro",
@@ -2167,7 +2207,8 @@
           "originY": 44,
           "subtitle": "Even as theatres, piano recitals, and factories stayed open beside bitter anger over unequal shelter safety, how strong was London’s real wartime morale?"
         }
-      ]
+      ],
+      "audioHash": "d28ec0ac561c"
     },
     "wb_l20_src": {
       "mode": "source_tour",
@@ -2216,7 +2257,8 @@
       "watchQuestion": {
         "watchCue": "Notice the upright shelves of intact books standing beneath shattered ceiling rafters and open sky.",
         "question": "How can a staged morale photograph still provide genuine evidence about Londoners’ wartime values?"
-      }
+      },
+      "audioHash": "6f757c44fdbc"
     },
     "wb_l21_banner": {
       "mode": "banner_intro",
@@ -2260,7 +2302,8 @@
           "originY": 52,
           "subtitle": "As concrete slabs fortified Churchill’s secret Cabinet War Rooms underground, how did Londoners turn royal parks and castle moats into urgent vegetable plots?"
         }
-      ]
+      ],
+      "audioHash": "128612099da8"
     },
     "wb_l21_src": {
       "mode": "source_tour",
@@ -2309,7 +2352,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the heavy steel-tipped boot pressing a bright spade firmly into dark green turf.",
         "question": "Why did turning private lawns into vegetable plots help the government rally morale beyond calories alone?"
-      }
+      },
+      "audioHash": "67163b4e7ca5"
     },
     "wb_l22_banner": {
       "mode": "banner_intro",
@@ -2353,7 +2397,8 @@
           "originY": 56,
           "subtitle": "When historians combine upbeat newsreels with bitter Mass Observation notes and local Stepney council files, how do we separate staged Blitz spin from truth?"
         }
-      ]
+      ],
+      "audioHash": "6c04f4856904"
     },
     "wb_l22_src": {
       "mode": "source_tour",
@@ -2402,7 +2447,8 @@
       "watchQuestion": {
         "watchCue": "Scan the bold reassuring headlines arranged cleanly beside practical household tips on the front sheet.",
         "question": "Why must historians cross-check cheerful Ministry broadsheets against private diaries or Mass Observation reports?"
-      }
+      },
+      "audioHash": "284a021e046e"
     }
   }
 }

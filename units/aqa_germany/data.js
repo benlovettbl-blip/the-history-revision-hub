@@ -6526,8 +6526,8 @@ window.UNIT_DATA = {
           "level_4": "Major bank failures in 1931 wiped out savings again, while mass unemployment reached 6 million by early 1932, driving evicted families into shantytown homelessness and breadlines.",
           "isReversed": true,
           "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
-          "image_alt": "Archival 1930 photograph of a long line of unemployed German men standing in dark overcoats waiting outside a Berlin municipal labour exchange",
-          "caption": "Unemployed German men queuing outside a Berlin municipal labour exchange in 1930 as joblessness spiralled toward six million (Public Domain)."
+          "image_alt": "Archival May 1932 photograph of a long line of unemployed German men standing in dark overcoats outside a Berlin municipal labour exchange",
+          "caption": "Unemployed German men queuing outside a Berlin municipal labour exchange on 4 May 1932 as joblessness neared six million (Bundesarchiv, Public Domain)."
         },
         {
           "stage": 3,

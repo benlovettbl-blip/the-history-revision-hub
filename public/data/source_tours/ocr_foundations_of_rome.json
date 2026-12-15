@@ -354,7 +354,9 @@
           "originY": 54,
           "subtitle": "From thatched Palatine huts to written Republican law—what truly built early Rome, and where does Augustan storytelling end and historical proof begin? Across four Key Topics, you decide."
         }
-      ]
+      ],
+      "audioHash": "0a2ef32e83f3",
+      "scoreHash": "fa58e69552c5"
     },
     "ocr_rome_l1_1_banner": {
       "mode": "banner_intro",
@@ -398,7 +400,8 @@
           "originY": 42,
           "subtitle": "Livy and Dionysius traced Rome to Trojan Aeneas and twin brothers Romulus and Remus. Why did Romans weld Greek Trojan legend onto local Italian shepherd myths—and what does archaeology confirm?"
         }
-      ]
+      ],
+      "audioHash": "71db3252a4e1"
     },
     "ocr_rome_l1_1_cameo": {
       "mode": "cameo_intro",
@@ -442,7 +445,8 @@
           "subtitle": "High on the rocky crag stand amazed herdsmen beneath Jupiter’s eagle. If Rome began in fratricide when Romulus killed Remus, what dark warning haunted Roman politics from day one?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "3a015f7bdd9e"
     },
     "ocr_rome_l1_2_banner": {
       "mode": "banner_intro",
@@ -486,7 +490,8 @@
           "originY": 56,
           "subtitle": "Surrounding communities scorned marriage alliances with Romulus’s rough newcomers. How did a festival kidnap of Sabine daughters end not in ruin, but a shared dual state?"
         }
-      ]
+      ],
+      "audioHash": "f653b0369164"
     },
     "ocr_rome_l1_2_cameo": {
       "mode": "cameo_intro",
@@ -530,7 +535,8 @@
           "subtitle": "At Hersilia’s feet mothers hold up newborn grandchildren beneath the battlements of the Capitol. Why did Roman historians place female peacemaking at the heart of citizenship myths?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "f58b6f20ae40"
     },
     "ocr_rome_l1_3_banner": {
       "mode": "banner_intro",
@@ -574,7 +580,8 @@
           "originY": 42,
           "subtitle": "Notice the pattern across Rome’s early kings: pious Numa builds priesthoods, warlike Tullus razes Alba Longa, and Ancus blends both. Are we reading real seventh-century history, or schematic folklore?"
         }
-      ]
+      ],
+      "audioHash": "90a3f2ad2349"
     },
     "ocr_rome_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -618,7 +625,8 @@
           "subtitle": "Minted six centuries after Numa and Ancus supposedly reigned, coins like this flatter aristocratic Marcian politicians. How much did late Republican families reshape early regal memory?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "6c49969cb787"
     },
     "ocr_rome_l2_1_banner": {
       "mode": "banner_intro",
@@ -662,7 +670,8 @@
           "originY": 34,
           "subtitle": "Son of Corinthian exile Demaratus and ambitious Etruscan noblewoman Tanaquil, Tarquin won Rome’s elective throne as an outsider. Did Etruscans conquer Rome—or migrate into a booming Latin city?"
         }
-      ]
+      ],
+      "audioHash": "3723883bc95c"
     },
     "ocr_rome_l2_1_cameo": {
       "mode": "cameo_intro",
@@ -706,7 +715,8 @@
           "subtitle": "Unlike Athens, Etruscan society gave elite women prominent public status at banquets and games. Does Tarquinia’s culture explain why Roman writers remembered Tanaquil as kingmaker?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "0fda312c625d"
     },
     "ocr_rome_l2_2_banner": {
       "mode": "banner_intro",
@@ -750,7 +760,8 @@
           "originY": 46,
           "subtitle": "Roman tradition credited Servius with dividing citizens into property classes, hoplite centuries, and urban tribes—while Etruscan tomb paintings call him Mastarna. Who was the real Servius Tullius?"
         }
-      ]
+      ],
+      "audioHash": "e06e931987ca"
     },
     "ocr_rome_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -794,7 +805,8 @@
           "subtitle": "Wealthier citizens shouldered front-line battle duty, yet their voting centuries outnumbered everyone else combined. Was Servius Tullius a popular reformer—or architect of timocracy?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "ae67bcf5aa6f"
     },
     "ocr_rome_l2_3_banner": {
       "mode": "banner_intro",
@@ -838,7 +850,8 @@
           "originY": 68,
           "subtitle": "Grand temples, Latin hegemony, and forced labour marked Tarquin the Proud’s reign until outrage over Lucretia sparked palace coup in 509 BC. Was Rome expelling tyranny—or staging an aristocratic revolt?"
         }
-      ]
+      ],
+      "audioHash": "c7d037e4217d"
     },
     "ocr_rome_l2_3_cameo": {
       "mode": "cameo_intro",
@@ -882,7 +895,8 @@
           "subtitle": "Archaeology reveals sixth-century Rome as a thriving, monumental city connected across central Italy. Why, then, did later Republican writers paint its final king in pure Greek tyrant colours?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "7856eff0e122"
     },
     "ocr_rome_l3_1_banner": {
       "mode": "banner_intro",
@@ -926,7 +940,8 @@
           "originY": 66,
           "subtitle": "In 509 BC Lucius Junius Brutus made citizens swear never again to tolerate a rex in Rome, splitting royal imperium between two annual consuls. How sudden—or messy—was that transition?"
         }
-      ]
+      ],
+      "audioHash": "9c8d7204e775"
     },
     "ocr_rome_l3_1_cameo": {
       "mode": "cameo_intro",
@@ -970,7 +985,8 @@
           "subtitle": "Tradition held that Brutus watched those very axes execute his own sons for plotting Tarquin’s return. Caesar’s future assassin minted this coin ten years before the Ides of March."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "f5194ccec315"
     },
     "ocr_rome_l3_2_banner": {
       "mode": "banner_intro",
@@ -1014,7 +1030,8 @@
           "originY": 42,
           "subtitle": "Livy’s tales of Horatius, Mucius Scaevola, and Cloelia turn defeat into moral triumph—yet Pliny and Tacitus admit Porsenna actually captured Rome. What really happened between 508 and Lake Regillus?"
         }
-      ]
+      ],
+      "audioHash": "733354438726"
     },
     "ocr_rome_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -1058,7 +1075,8 @@
           "subtitle": "Beating Tarquin’s Latin allies did not make Rome unchallenged master; instead, Consul Spurius Cassius signed a mutual defence treaty in 493 BC. Why did Rome desperately need Latin partners?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "6469f4fed06a"
     },
     "ocr_rome_l3_3_banner": {
       "mode": "banner_intro",
@@ -1102,7 +1120,8 @@
           "originY": 58,
           "subtitle": "Returning from frontier wars to find farms ruined and creditors chaining veterans in nexum debt-bondage, plebeians demanded protection. What revolutionary new office forced patricians to compromise?"
         }
-      ]
+      ],
+      "audioHash": "d98b8db23816"
     },
     "ocr_rome_l3_3_cameo": {
       "mode": "cameo_intro",
@@ -1146,7 +1165,8 @@
           "subtitle": "When Volscian or Sabine raids burned a smallholder’s crop, borrowing bronze from a patrician landlord meant pledging his own body under nexum. How could sacrosanct tribunes shield ordinary citizens?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "648e173334bc"
     },
     "ocr_rome_l4_1_banner": {
       "mode": "banner_intro",
@@ -1190,7 +1210,8 @@
           "originY": 54,
           "subtitle": "Almost every summer, Volscian and Aequian hill fighters swooped down onto Latin farms while Etruscan Veii threatened the Tiber. How did external danger sharpen internal battles over land and written law?"
         }
-      ]
+      ],
+      "audioHash": "a5960a493bfe"
     },
     "ocr_rome_l4_1_cameo": {
       "mode": "cameo_intro",
@@ -1234,7 +1255,8 @@
           "subtitle": "Whenever consuls set up tribunal chairs to enrol men wearing helmets like these against Volscian raiders or Cincinnatus’s Aequian foes, tribunes blocked the levy until patricians listened."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "a4228a704b63"
     },
     "ocr_rome_l4_2_banner": {
       "mode": "banner_intro",
@@ -1278,7 +1300,8 @@
           "originY": 60,
           "subtitle": "Yet in 450 BC a second board led by Appius Claudius refused to step down, paraded twelve axes apiece, and seized young Verginia in the Forum. Would Rome face a Second Secession?"
         }
-      ]
+      ],
+      "audioHash": "539df92551d9"
     },
     "ocr_rome_l4_2_cameo": {
       "mode": "cameo_intro",
@@ -1322,7 +1345,8 @@
           "subtitle": "Roman schoolchildren still memorised the Twelve Tables in Cicero’s youth as the fountainhead of public law. Did written statutes empower ordinary plebeians—or lock harsh inequalities in stone?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "9470a0a63229"
     },
     "ocr_rome_l4_3_banner": {
       "mode": "banner_intro",
@@ -1366,7 +1390,8 @@
           "originY": 62,
           "subtitle": "Within four years Tribune Canuleius challenged the marriage ban itself, while wealthy plebeians demanded access to supreme command. Had Rome solved class strife—or forged a new patrician-plebeian elite?"
         }
-      ]
+      ],
+      "audioHash": "3c6f7dc8f666"
     },
     "ocr_rome_l4_3_cameo": {
       "mode": "cameo_intro",
@@ -1410,7 +1435,8 @@
           "subtitle": "Reaffirmed by the Valerio-Horatian Laws of 449 BC, provocatio forbade any magistrate from scourging or executing a citizen without popular appeal. How durable had Rome’s republic become by 440 BC?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "60eb04410c3e"
     },
     "ocr_rome_l1_1_she_wolf": {
       "mode": "source_tour",
@@ -1460,7 +1486,8 @@
       "watchQuestion": {
         "watchCue": "Compare the wolf’s rigid bronze stance with the softer Renaissance infants placed beneath her belly.",
         "question": "Why should historians hesitate before using this famous bronze statue as sixth-century BC evidence for Rome’s foundation?"
-      }
+      },
+      "audioHash": "0f3979822375"
     },
     "ocr_rome_l1_2_sabine_denarius": {
       "mode": "source_tour",
@@ -1510,7 +1537,8 @@
       "watchQuestion": {
         "watchCue": "Notice the bold tribal name behind the bearded king’s neck opposite the small victory palm.",
         "question": "Why would a Roman politician in 89 BC mint coins celebrating an ancient Sabine enemy turned joint king?"
-      }
+      },
+      "audioHash": "28d3af49c2f4"
     },
     "ocr_rome_l1_3_alba_longa": {
       "mode": "source_tour",
@@ -1560,7 +1588,8 @@
       "watchQuestion": {
         "watchCue": "Trace the steep, narrow ridge rising high above the sunken volcanic rim of Lake Albano.",
         "question": "How does landscape archaeology around Lake Albano challenge Livy’s dramatic tale of Rome destroying a mighty mother-city?"
-      }
+      },
+      "audioHash": "beed869f5ee8"
     },
     "ocr_rome_l2_1_capitoline_podium": {
       "mode": "source_tour",
@@ -1610,7 +1639,8 @@
       "watchQuestion": {
         "watchCue": "Compare the visitors beside the railing with the stacked rows of mortarless grey tufa blocks.",
         "question": "If Roman historians branded the Tarquins corrupt tyrants, what story do these surviving temple foundations tell instead?"
-      }
+      },
+      "audioHash": "d60fae9feda9"
     },
     "ocr_rome_l2_2_francois_tomb": {
       "mode": "source_tour",
@@ -1660,7 +1690,8 @@
       "watchQuestion": {
         "watchCue": "Look above the fighting warriors for the faint painted labels preserved along the upper border.",
         "question": "Why did Roman tradition remember Servius Tullius as a miracle-born reformer when Etruscan art portrayed armed warlord coups?"
-      }
+      },
+      "audioHash": "d8c0e054a332"
     },
     "ocr_rome_l2_3_pyrgi_kingship": {
       "mode": "source_tour",
@@ -1707,7 +1738,8 @@
       "watchQuestion": {
         "watchCue": "Notice the tiny pin-holes pierced around the edges of these thin inscribed gold sheets.",
         "question": "Why are contemporary inscriptions from neighbouring Etruscan ports so valuable when testing Livy’s stories about Tarquinius Superbus?"
-      }
+      },
+      "audioHash": "114ecf566550"
     },
     "ocr_rome_l3_1_capitoline_brutus": {
       "mode": "source_tour",
@@ -1754,7 +1786,8 @@
       "watchQuestion": {
         "watchCue": "Study the inlaid ivory eyes, furrowed brow, and tightly set jaw of this bronze portrait.",
         "question": "How could portraits celebrating the overthrow of kings serve the political ambitions of later Republican noble families?"
-      }
+      },
+      "audioHash": "ff022b8a5d7a"
     },
     "ocr_rome_l3_2_pyrgi_treaty": {
       "mode": "source_tour",
@@ -1801,7 +1834,8 @@
       "watchQuestion": {
         "watchCue": "Compare the angular Phoenician script on the left sheet with the Etruscan script beside it.",
         "question": "Why did finding Carthaginian diplomacy right beside Rome’s coast rescue Polybius’ early treaty date from modern doubt?"
-      }
+      },
+      "audioHash": "b0e7d53871d3"
     },
     "ocr_rome_l3_3_satricum_publicola": {
       "mode": "source_tour",
@@ -1848,7 +1882,8 @@
       "watchQuestion": {
         "watchCue": "Trace the deeply chiselled archaic letters running across the upper face of this yellow stone.",
         "question": "How does an inscription reused inside a later temple foundation confirm real figures behind Rome’s early Republican legends?"
-      }
+      },
+      "audioHash": "badc967bd7a1"
     },
     "ocr_rome_l4_1_temple_saturn": {
       "mode": "source_tour",
@@ -1898,7 +1933,8 @@
       "watchQuestion": {
         "watchCue": "Drop your gaze from the tall granite columns to the heavy stone treasury podium underneath.",
         "question": "Why did patrician control over the state treasury turn famine relief into a political weapon against plebeians?"
-      }
+      },
+      "audioHash": "b203f2123035"
     },
     "ocr_rome_l4_2_satricum_suodales": {
       "mode": "source_tour",
@@ -1945,7 +1981,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the lower line of carved letters cut beneath Publius Valerius’ family name above.",
         "question": "Why would private patrician warbands threaten plebeian liberty inside Rome’s early voting assemblies as much as on frontiers?"
-      }
+      },
+      "audioHash": "7935ed971b5b"
     },
     "ocr_rome_l4_3_brutus_memory": {
       "mode": "source_tour",
@@ -1992,7 +2029,8 @@
       "watchQuestion": {
         "watchCue": "Observe the severe, timeless expression that later Romans read as ancestral hatred of royal tyranny.",
         "question": "If Roman families reshaped 449 BC to mirror 509 BC, why can historians still trust the Second Secession’s laws?"
-      }
+      },
+      "audioHash": "888500f9223d"
     }
   }
 }

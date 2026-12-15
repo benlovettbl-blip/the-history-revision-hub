@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:18)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:20)",
       "matchSourceIds": [
         "interwar_ww2_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1919–1945",
       "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
       "audio": "/audio/source_tours/interwar_ww2_unit_cover_voice.mp3",
+      "audioHash": "9c198de84c30",
       "scoreAudio": "/audio/source_tours/interwar_ww2_unit_cover_score.mp3",
+      "scoreHash": "e04d1de7343e",
       "credit": "Archival plates & museum artefacts: Imperial War Museums (IWM), US National Archives (NARA), BnF Gallica, British Museum, Thinktank Birmingham Science Museum, Commonwealth Postal Archive, Hiroshima Peace Memorial Museum & Public Domain archives",
-      "durationSec": 137.7,
+      "durationSec": 139.6,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1919–1945",
         "title": "Interwar Dictatorships & The Second World War",
@@ -82,13 +84,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 11.95,
-          "durSec": 11.95,
+          "speechEndSec": 13.91,
+          "durSec": 13.91,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 44,
           "originY": 36,
-          "subtitle": "Picture how dictators seized Europe after 1919. Armed stormtroopers smashing parliament doors down by force—right?"
+          "subtitle": "How did dictators capture Europe after 1919? Most imagine armed stormtroopers smashing parliament doors down by brute force."
         },
         {
           "id": "b2",
@@ -99,10 +101,10 @@
           "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 44%",
-          "startSec": 12.03,
-          "speechStartSec": 12.03,
-          "speechEndSec": 22.92,
-          "durSec": 10.89,
+          "startSec": 13.99,
+          "speechStartSec": 13.99,
+          "speechEndSec": 24.89,
+          "durSec": 10.9,
           "isPullBack": true,
           "scale": 1.04,
           "originX": 50,
@@ -120,9 +122,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "51% 45%",
           "startScale": 1.06,
-          "startSec": 22.92,
-          "speechStartSec": 23.06,
-          "speechEndSec": 35.48,
+          "startSec": 24.89,
+          "speechStartSec": 25.03,
+          "speechEndSec": 37.45,
           "durSec": 12.56,
           "isPullBack": false,
           "scale": 1.24,
@@ -152,10 +154,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 36.14,
-          "speechStartSec": 36.2,
-          "speechEndSec": 47.54,
-          "durSec": 11.4,
+          "startSec": 38.11,
+          "speechStartSec": 38.17,
+          "speechEndSec": 49.5,
+          "durSec": 11.39,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -173,9 +175,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "50% 24%",
           "startScale": 1.06,
-          "startSec": 47.58,
-          "speechStartSec": 47.64,
-          "speechEndSec": 57.03,
+          "startSec": 49.54,
+          "speechStartSec": 49.6,
+          "speechEndSec": 58.99,
           "durSec": 9.45,
           "isPullBack": false,
           "scale": 1.25,
@@ -195,9 +197,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 57.05,
-          "speechStartSec": 57.11,
-          "speechEndSec": 67.66,
+          "startSec": 59.01,
+          "speechStartSec": 59.07,
+          "speechEndSec": 69.62,
           "durSec": 10.61,
           "isPullBack": false,
           "scale": 1.03,
@@ -216,9 +218,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "48% 54%",
           "startScale": 1.12,
-          "startSec": 67.72,
-          "speechStartSec": 67.78,
-          "speechEndSec": 77.86,
+          "startSec": 69.68,
+          "speechStartSec": 69.74,
+          "speechEndSec": 79.82,
           "durSec": 10.14,
           "isPullBack": false,
           "scale": 1.32,
@@ -248,9 +250,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 77.9,
-          "speechStartSec": 77.96,
-          "speechEndSec": 88.77,
+          "startSec": 79.86,
+          "speechStartSec": 79.92,
+          "speechEndSec": 90.73,
           "durSec": 10.87,
           "isPullBack": false,
           "scale": 1,
@@ -280,10 +282,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 88.85,
-          "speechStartSec": 88.91,
-          "speechEndSec": 102.27,
-          "durSec": 13.42,
+          "startSec": 90.81,
+          "speechStartSec": 90.87,
+          "speechEndSec": 104.24,
+          "durSec": 13.43,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -303,10 +305,10 @@
           "objectPosition": "50% 48%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 102.75,
-          "speechStartSec": 103.07,
-          "speechEndSec": 117.59,
-          "durSec": 14.84,
+          "startSec": 104.72,
+          "speechStartSec": 105.04,
+          "speechEndSec": 119.55,
+          "durSec": 14.83,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
@@ -324,9 +326,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 42%",
           "startScale": 1.65,
-          "startSec": 117.89,
-          "speechStartSec": 118.44,
-          "speechEndSec": 133.87,
+          "startSec": 119.85,
+          "speechStartSec": 120.4,
+          "speechEndSec": 135.83,
           "durSec": 15.98,
           "isPullBack": true,
           "scale": 1,
@@ -384,7 +386,8 @@
           "originY": 76,
           "subtitle": "Drop your eyes to the damp concrete platform below. Families lie packed head-to-foot beside blanketing and theatre posters, reminding us that Ministry cameras framed tidy order—even when nights underground were cramped, noisy, and exhausting."
         }
-      ]
+      ],
+      "audioHash": "2ef5953d9b76"
     },
     "iww2_cf_indian_african_1944": {
       "mode": "source_tour",
@@ -434,7 +437,8 @@
           "originY": 26,
           "subtitle": "Step back to take in slung rifles, worn uniforms, and shared smiles. After fighting side by side to defeat Imperial Japan at Kohima and Imphal in 1944, returning soldiers carried home fresh resolve to demand freedom from colonial rule itself."
         }
-      ]
+      ],
+      "audioHash": "86ea8a07ba40"
     },
     "iww2_l1_banner": {
       "mode": "banner_intro",
@@ -478,7 +482,8 @@
           "originY": 50,
           "subtitle": "Italy’s regular army outnumbered these marchers easily. Yet King Victor Emmanuel still handed Mussolini power — why did European democracies collapse so fast?"
         }
-      ]
+      ],
+      "audioHash": "c471defffae3"
     },
     "iww2_l1_cameo": {
       "mode": "cameo_intro",
@@ -521,7 +526,8 @@
           "originY": 68,
           "subtitle": "With arms locked across his chest, he promised order after wartime chaos. How did this pose become the blueprint for interwar dictatorships?"
         }
-      ]
+      ],
+      "audioHash": "332b970b4134"
     },
     "iww2_l1_src": {
       "mode": "source_tour",
@@ -567,7 +573,8 @@
           "originY": 74,
           "subtitle": "Notice that solemn handshake while a steel-helmeted soldier watches between them. Just two days after this staged ceremony, the Enabling Act handed Hitler absolute dictatorship."
         }
-      ]
+      ],
+      "audioHash": "5248778614a1"
     },
     "iww2_l2_banner": {
       "mode": "banner_intro",
@@ -611,7 +618,8 @@
           "originY": 62,
           "subtitle": "German troops had already marched into Austria weeks before this referendum. As Britain and France watched from afar, was giving Hitler what he wanted buying time — or inviting war?"
         }
-      ]
+      ],
+      "audioHash": "6aace31690b9"
     },
     "iww2_l2_cameo": {
       "mode": "cameo_intro",
@@ -654,7 +662,8 @@
           "originY": 32,
           "subtitle": "Yet behind that sunlit doorway at Number Ten, Chamberlain was secretly racing to build radar stations and Spitfires. Was he naive — or gambling desperately for time?"
         }
-      ]
+      ],
+      "audioHash": "e16e2f0cd479"
     },
     "iww2_l2_src": {
       "mode": "source_tour",
@@ -700,7 +709,8 @@
           "originY": 75,
           "subtitle": "Drop your eyes to the wedding cake decorated with alternating Nazi and Soviet emblems. Cartoonist Clifford Berryman spotted immediately that this cynical 1939 marriage could never survive."
         }
-      ]
+      ],
+      "audioHash": "b0e10937fb56"
     },
     "iww2_l3_banner": {
       "mode": "banner_intro",
@@ -744,7 +754,8 @@
           "originY": 80,
           "subtitle": "Ministry cameras wanted calm courage on the front page. Yet East Enders first had to force station gates open themselves — did the ‘Blitz Spirit’ really unite everyone equally?"
         }
-      ]
+      ],
+      "audioHash": "3643e9370ee9"
     },
     "iww2_l3_cameo": {
       "mode": "cameo_intro",
@@ -787,7 +798,8 @@
           "originY": 46,
           "subtitle": "When France fell and Britain stood facing invasion, Parliament turned to the one man who refused to negotiate with Hitler. Was it his speeches — or radar and pilots — that saved 1940?"
         }
-      ]
+      ],
+      "audioHash": "8e7d7d7c0e61"
     },
     "iww2_l3_src": {
       "mode": "source_tour",
@@ -833,7 +845,8 @@
           "originY": 36,
           "subtitle": "After escaping defeated Poland and France, these exiled airmen knew exactly what Nazi occupation meant. Number 303 Squadron scored 126 victories — proving Britain never fought 1940 truly alone."
         }
-      ]
+      ],
+      "audioHash": "b92e2b652ca9"
     },
     "iww2_l4_banner": {
       "mode": "banner_intro",
@@ -877,7 +890,8 @@
           "originY": 28,
           "subtitle": "High in the blasted frame, a third scout peers through open sky. Between Stalingrad, El Alamein, and Normandy, where was Hitler’s war machine truly broken?"
         }
-      ]
+      ],
+      "audioHash": "b3bfaf99b2b8"
     },
     "iww2_l4_cameo": {
       "mode": "cameo_intro",
@@ -920,7 +934,8 @@
           "originY": 45,
           "subtitle": "By steering supply ships away from hidden wolf packs, codebreakers kept Britain and the D-Day build-up alive. How much did secret science matter beside battlefield courage?"
         }
-      ]
+      ],
+      "audioHash": "d43ed5847e36"
     },
     "iww2_l4_src": {
       "mode": "source_tour",
@@ -966,7 +981,8 @@
           "originY": 70,
           "subtitle": "Down in the foreground sits a shrapnel-pocked bronze statue amidst brick dust. Twelve years after the Reichstag Fire handed Hitler power, his Thousand-Year Reich lay in ruins."
         }
-      ]
+      ],
+      "audioHash": "78bcf35f44e8"
     },
     "iww2_l5_banner": {
       "mode": "banner_intro",
@@ -1010,7 +1026,8 @@
           "originY": 42,
           "subtitle": "Two and a half million Indian volunteers fought across Africa, Italy, and Asia without conscription. Why could Britain never have defeated the Axis without its global Empire and Commonwealth?"
         }
-      ]
+      ],
+      "audioHash": "35e152a2088d"
     },
     "iww2_l5_cameo": {
       "mode": "cameo_intro",
@@ -1053,7 +1070,8 @@
           "originY": 86,
           "subtitle": "In 1941, Ethiopian patriots alongside East African, West African, South African, and Indian troops drove Italy out — scoring the Allies’ very first major liberation of the war."
         }
-      ]
+      ],
+      "audioHash": "50e6f799610d"
     },
     "iww2_l5_src": {
       "mode": "source_tour",
@@ -1099,7 +1117,8 @@
           "originY": 78,
           "subtitle": "Catch the steady stare of the African corporal in the bottom-left corner. Over forty thousand East African soldiers fought to crush Japanese fascism — and carried home tough questions about colonial equality."
         }
-      ]
+      ],
+      "audioHash": "5447cdf1d37a"
     },
     "iww2_l6_banner": {
       "mode": "banner_intro",
@@ -1144,7 +1163,8 @@
           "originY": 84,
           "subtitle": "Just submerged gun barrels break the calm water on the left. Pearl Harbor pulled America’s full industrial might into global war — setting in motion the road to Hiroshima and 1945."
         }
-      ]
+      ],
+      "audioHash": "6ac174051c93"
     },
     "iww2_l6_cameo": {
       "mode": "cameo_intro",
@@ -1188,7 +1208,8 @@
           "originY": 46,
           "subtitle": "Betrayed and executed at Dachau in September 1944, she gave away nothing — reminding us that hidden courage across empires shaped victory alongside great battles."
         }
-      ]
+      ],
+      "audioHash": "2a62dcf0f17c"
     },
     "iww2_l6_src": {
       "mode": "source_tour",
@@ -1234,7 +1255,8 @@
           "originY": 58,
           "subtitle": "Days earlier, Truman received coded word that America’s atomic test had succeeded. When he casually mentioned a ‘new weapon’, Stalin barely blinked — Soviet spies had already told him everything."
         }
-      ]
+      ],
+      "audioHash": "b8a21d93a2f8"
     }
   }
 }

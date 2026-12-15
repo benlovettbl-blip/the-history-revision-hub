@@ -518,18 +518,24 @@ async function compileUnitOverture(unitId) {
     );
 
     const totalDur = getDurationSec(voiceMp3Path);
-    console.log(`   ✅ Voice stem built: ${voiceMp3Path} (${totalDur.toFixed(1)}s)`);
+    const audioHash = crypto
+      .createHash('sha256')
+      .update(fs.readFileSync(voiceMp3Path))
+      .digest('hex')
+      .slice(0, 12);
+    console.log(`   ✅ Voice stem built: ${voiceMp3Path} (${totalDur.toFixed(1)}s, hash=${audioHash})`);
 
     // 3. Generate & shape instrumental score via Lyria 3.5 (skipped cleanly for zero-score solemn units)
     const hasScore = !spec.noScore && Boolean(String(spec.scorePrompt || '').trim());
     const scoreMp3Path = path.join(AUDIO_DIR, `${spec.id}_score.mp3`);
+    let scoreHash = '';
     if (hasScore) {
-      const scoreHash = crypto
+      const promptHash = crypto
         .createHash('sha256')
         .update(spec.scorePrompt)
         .digest('hex')
         .slice(0, 16);
-      const rawScorePath = path.join(SCORE_CACHE_DIR, `${spec.id}_raw_${scoreHash}.mp3`);
+      const rawScorePath = path.join(SCORE_CACHE_DIR, `${spec.id}_raw_${promptHash}.mp3`);
       if (!fs.existsSync(rawScorePath)) {
         console.log(`   🎻 Composing period instrumental score via Lyria 3.5...`);
         await generateLyriaScoreRaw(apiKey, spec.scorePrompt, rawScorePath);
@@ -563,7 +569,12 @@ async function compileUnitOverture(unitId) {
       );
       execFileSync('ffmpeg', ffArgs, { stdio: 'pipe' });
       const shapedScoreDur = getDurationSec(scoreMp3Path);
-      console.log(`   ✅ Score stem shaped: ${scoreMp3Path} (${shapedScoreDur.toFixed(1)}s, raw was ${rawScoreDur.toFixed(1)}s)`);
+      scoreHash = crypto
+        .createHash('sha256')
+        .update(fs.readFileSync(scoreMp3Path))
+        .digest('hex')
+        .slice(0, 12);
+      console.log(`   ✅ Score stem shaped: ${scoreMp3Path} (${shapedScoreDur.toFixed(1)}s, raw was ${rawScoreDur.toFixed(1)}s, hash=${scoreHash})`);
     } else {
       if (fs.existsSync(scoreMp3Path)) {
         fs.unlinkSync(scoreMp3Path);
@@ -593,7 +604,8 @@ async function compileUnitOverture(unitId) {
       eyebrow: spec.eyebrow,
       image: spec.image,
       audio: `/audio/source_tours/${spec.id}_voice.mp3`,
-      ...(hasScore ? { scoreAudio: `/audio/source_tours/${spec.id}_score.mp3` } : {}),
+      audioHash,
+      ...(hasScore ? { scoreAudio: `/audio/source_tours/${spec.id}_score.mp3`, ...(scoreHash ? { scoreHash } : {}) } : {}),
       credit: spec.credit,
       durationSec: Number(totalDur.toFixed(1)),
       ...(spec.openingTitle ? { openingTitle: spec.openingTitle } : {}),

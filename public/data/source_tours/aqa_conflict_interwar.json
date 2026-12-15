@@ -355,7 +355,9 @@
           "originY": 56,
           "subtitle": "In 1919, a cartoonist sketched a child labelled the ‘1940 Class’ weeping beside the Versailles Treaty. Was war inevitable from Paris, caused by the League’s collapse and Appeasement, or driven above all by Hitler’s ambition? You decide."
         }
-      ]
+      ],
+      "audioHash": "5a3414794dcf",
+      "scoreHash": "d9076321c684"
     },
     "aqaci_l01_banner": {
       "mode": "banner_intro",
@@ -399,7 +401,8 @@
           "originY": 38,
           "subtitle": "On the right stands American President Woodrow Wilson, preaching Fourteen Points and self-determination. How could three allies with rival aims write one lasting peace?"
         }
-      ]
+      ],
+      "audioHash": "f26e4a263afe"
     },
     "aqaci_l01_src": {
       "mode": "source_tour",
@@ -448,7 +451,8 @@
       "watchQuestion": {
         "watchCue": "Compare Wilson’s confident smile with the tiny alarmed dove perched beneath the heavy wooden bough.",
         "question": "What does a British satirical magazine’s scepticism in March 1919 reveal about Allied doubts over Wilson’s idealism?"
-      }
+      },
+      "audioHash": "45a79054988f"
     },
     "aqaci_l02_banner": {
       "mode": "banner_intro",
@@ -492,7 +496,8 @@
           "originY": 56,
           "subtitle": "Summoned without negotiation under threat of renewed invasion, two German delegates signed 440 clauses that stripped Germany’s borders, treasury, and armed forces."
         }
-      ]
+      ],
+      "audioHash": "fa5f1f045cf0"
     },
     "aqaci_l02_src": {
       "mode": "source_tour",
@@ -541,7 +546,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the rusted beached U-boat in the foreground with the warships looming through the mist.",
         "question": "Why would a British naval painter depict surrendered U-131 stranded like this for an audience at home?"
-      }
+      },
+      "audioHash": "42243931c7b9"
     },
     "aqaci_l03_banner": {
       "mode": "banner_intro",
@@ -585,7 +591,8 @@
           "originY": 70,
           "subtitle": "Sealed in red wax over red-white-red ribbons, the treaty shrank Austria to a tiny landlocked republic and barred union with Germany."
         }
-      ]
+      ],
+      "audioHash": "ea850b823ce0"
     },
     "aqaci_l03_src": {
       "mode": "source_tour",
@@ -634,7 +641,8 @@
       "watchQuestion": {
         "watchCue": "Compare the helmeted French patrol beside the tram tracks with the passing German civilians.",
         "question": "How could occupying an industrial city backfire on France even when its soldiers held total military control?"
-      }
+      },
+      "audioHash": "66126aa1f3da"
     },
     "aqaci_l04_banner": {
       "mode": "banner_intro",
@@ -678,7 +686,8 @@
           "originY": 80,
           "subtitle": "In the tilted mirror panes below, daylight fractures into crooked angles, asking whether human peacemakers could ever master the war’s vast wreckage."
         }
-      ]
+      ],
+      "audioHash": "87c270cb51f1"
     },
     "aqaci_l04_src": {
       "mode": "source_tour",
@@ -727,7 +736,8 @@
       "watchQuestion": {
         "watchCue": "Follow the leaders striding past the stone pillar toward the weeping child left behind.",
         "question": "Why was a socialist British newspaper warning about a future 1940 war before Versailles was even signed?"
-      }
+      },
+      "audioHash": "d8b93a80cf77"
     },
     "aqaci_l05_banner": {
       "mode": "banner_intro",
@@ -771,7 +781,8 @@
           "originY": 52,
           "subtitle": "Spot the builders’ scaffolding still framing the side wing. Even as Geneva opened for business, the League lacked its own army and vital great powers."
         }
-      ]
+      ],
+      "audioHash": "0b3292922f96"
     },
     "aqaci_l05_src": {
       "mode": "source_tour",
@@ -820,7 +831,8 @@
       "watchQuestion": {
         "watchCue": "Look from the wooden noticeboard on the left to Uncle Sam beside the missing keystone.",
         "question": "How does portraying Uncle Sam lounging casually beside the gap blame American politics for Europe’s post-war weakness?"
-      }
+      },
+      "audioHash": "c429e83f2ecf"
     },
     "aqaci_l06_banner": {
       "mode": "banner_intro",
@@ -864,7 +876,8 @@
           "originY": 62,
           "subtitle": "Trace the bold black League line threading the industrial south-east. Paired with shared water and rail rules, it became Geneva’s finest early border settlement."
         }
-      ]
+      ],
+      "audioHash": "cd58a5dde2d5"
     },
     "aqaci_l06_src": {
       "mode": "source_tour",
@@ -913,7 +926,8 @@
       "watchQuestion": {
         "watchCue": "Compare Uncle Sam’s eyes fixed on his baseball scorecard with the bursting bag beneath him.",
         "question": "What does an American cartoonist’s use of baseball suggest about why ordinary US voters rejected global commitments?"
-      }
+      },
+      "audioHash": "e2a2aa34f818"
     },
     "aqaci_l07_banner": {
       "mode": "banner_intro",
@@ -957,7 +971,8 @@
           "originY": 50,
           "subtitle": "Relaxed in lounge suits with cigars in hand, they guaranteed western borders voluntarily—yet how long could this Locarno honeymoon survive an economic crash?"
         }
-      ]
+      ],
+      "audioHash": "1fba4ac39b58"
     },
     "aqaci_l07_src": {
       "mode": "source_tour",
@@ -1006,7 +1021,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the packed floor of sixty delegations with the small rostrum at the upper right.",
         "question": "Why could formal diplomatic gatherings like this actually expose the League’s weakness rather than build collective security?"
-      }
+      },
+      "audioHash": "00bb98f7bf4b"
     },
     "aqaci_l08_banner": {
       "mode": "banner_intro",
@@ -1050,7 +1066,8 @@
           "originY": 42,
           "subtitle": "Past shuttered wooden shopfronts, Japan occupied an entire Chinese province—handing the League of Nations its first test against a permanent Council power."
         }
-      ]
+      ],
+      "audioHash": "fc9b87929a26"
     },
     "aqaci_l08_src": {
       "mode": "source_tour",
@@ -1099,7 +1116,8 @@
       "watchQuestion": {
         "watchCue": "Observe Haile Selassie standing upright beneath the bright desk lamp before the seated Assembly.",
         "question": "Why was Haile Selassie’s speech remembered as a moral turning point even though the League failed to save Ethiopia?"
-      }
+      },
+      "audioHash": "ae464385b894"
     },
     "aqaci_l09_banner": {
       "mode": "banner_intro",
@@ -1143,7 +1161,8 @@
           "originY": 60,
           "subtitle": "Spot the winged Luftwaffe pilot badge below his Iron Cross. Versailles banned every German warplane, yet by 1935 Hitler paraded conscription and bombers unchallenged."
         }
-      ]
+      ],
+      "audioHash": "b88006495795"
     },
     "aqaci_l09_src": {
       "mode": "source_tour",
@@ -1192,7 +1211,8 @@
       "watchQuestion": {
         "watchCue": "Note Hitler’s civilian evening tailcoat and clasped hands as he greets the diplomats before him.",
         "question": "How might formal diplomatic scenes like this help Hitler persuade foreign governments that Germany posed no threat?"
-      }
+      },
+      "audioHash": "e60bcfce39a6"
     },
     "aqaci_l10_banner": {
       "mode": "banner_intro",
@@ -1236,7 +1256,8 @@
           "originY": 64,
           "subtitle": "Along the pavement stretches a quiet Vienna queue. With opponents arrested and Mussolini now Hitler’s Axis ally, Versailles’s ban on Austro-German union lay shattered."
         }
-      ]
+      ],
+      "audioHash": "7dedb67b55f1"
     },
     "aqaci_l10_src": {
       "mode": "source_tour",
@@ -1285,7 +1306,8 @@
       "watchQuestion": {
         "watchCue": "Compare the size and central placement of the Ja circle against the tiny Nein circle.",
         "question": "If Austria was already occupied by German troops, why did Nazi officials still stage a rigged ballot?"
-      }
+      },
+      "audioHash": "ba2a3dd16d42"
     },
     "aqaci_l11_banner": {
       "mode": "banner_intro",
@@ -1329,7 +1351,8 @@
           "originY": 42,
           "subtitle": "Notice who is missing from the lineup: neither Czechoslovakia, losing its fortified Sudetenland border, nor Joseph Stalin’s Soviet Union was invited inside."
         }
-      ]
+      ],
+      "audioHash": "4d37e3767478"
     },
     "aqaci_l11_src": {
       "mode": "source_tour",
@@ -1378,7 +1401,8 @@
       "watchQuestion": {
         "watchCue": "Compare Chamberlain’s weary posture with Hitler’s rigid stare across the flower-decked table.",
         "question": "Why did Chamberlain’s willingness to fly directly to Germany carry both diplomatic promise and fatal strategic risk?"
-      }
+      },
+      "audioHash": "7a04eeea7fd7"
     },
     "aqaci_l12_banner": {
       "mode": "banner_intro",
@@ -1422,7 +1446,8 @@
           "originY": 28,
           "subtitle": "Facing him with a Nazi lapel badge stands Joachim von Ribbentrop. Their secret protocol partitioned Poland, clearing Hitler’s path to invade nine days later."
         }
-      ]
+      ],
+      "audioHash": "5553c4d8528d"
     },
     "aqaci_l12_src": {
       "mode": "source_tour",
@@ -1471,7 +1496,8 @@
       "watchQuestion": {
         "watchCue": "Look from Stalin’s bridal veil down to the competing symbols iced onto their wedding cake.",
         "question": "Why would an American cartoonist treat the Nazi-Soviet Pact as a cynical marriage doomed to collapse?"
-      }
+      },
+      "audioHash": "8ac212f397c6"
     },
     "aqaci_l01_cameo": {
       "mode": "cameo_intro",
@@ -1515,7 +1541,8 @@
           "subtitle": "Across the Paris table sat France’s Georges Clemenceau demanding permanent security on the Rhine, and Britain’s David Lloyd George torn between voters shouting “Make Germany Pay” and reviving European trade. Whose vision would prevail?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "d3043b5453b8"
     },
     "aqaci_l02_cameo": {
       "mode": "cameo_intro",
@@ -1559,7 +1586,8 @@
           "subtitle": "Stripped of thirteen percent of territory, all overseas colonies, conscription, tanks, submarines, and the Polish Corridor—with reparations still unnumbered—Germany received a five-day ultimatum. Sign, or face Allied invasion?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "4d5d8b3b5ed7"
     },
     "aqaci_l03_cameo": {
       "mode": "cameo_intro",
@@ -1603,7 +1631,8 @@
           "subtitle": "German newspapers framed their front pages in black mourning, Economist John Maynard Keynes warned reparations would ruin Europe, yet French voters voted Clemenceau out for leaving Germany united! Could any treaty have satisfied 1919?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "0d921bc81c8b"
     },
     "aqaci_l04_cameo": {
       "mode": "cameo_intro",
@@ -1647,7 +1676,8 @@
           "subtitle": "Sister treaties carved Austria-Hungary, Bulgaria, and Ottoman lands into fragile states—until Turkish nationalists overturned Sèvres by force at Lausanne. What precedent had been set?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "10e28e6862ba"
     },
     "aqaci_l05_cameo": {
       "mode": "cameo_intro",
@@ -1691,7 +1721,8 @@
           "subtitle": "Yet the US Senate rejected League membership, Russia and Germany stood excluded, Council votes required unanimity, and Geneva possessed no army of its own."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "0cd1e4054be6"
     },
     "aqaci_l06_cameo": {
       "mode": "cameo_intro",
@@ -1735,7 +1766,8 @@
           "subtitle": "Yet when Poland seized Vilna in 1920 and Mussolini bombarded Corfu in 1923, Britain and France sidelined Geneva. Could the League restrain great powers?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "44f0fbb82f8e"
     },
     "aqaci_l07_cameo": {
       "mode": "cameo_intro",
@@ -1779,7 +1811,8 @@
           "subtitle": "Notice what Locarno omitted: Germany gave zero guarantee over Poland’s or Czechoslovakia’s borders—and both pacts were negotiated completely outside the League!"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "07ec5f6fca2d"
     },
     "aqaci_l08_cameo": {
       "mode": "cameo_intro",
@@ -1823,7 +1856,8 @@
           "subtitle": "Looking straight at delegates hoping to keep Mussolini against Hitler, Selassie issued a stark prophecy: “It is us today. It will be you tomorrow.”"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "b4b3eac58d29"
     },
     "aqaci_l09_cameo": {
       "mode": "cameo_intro",
@@ -1867,7 +1901,8 @@
           "subtitle": "Two months later Hitler unveiled open conscription and won the Anglo-German Naval Agreement. Why did Britain help revise Versailles behind France’s back?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "dd8ab1059221"
     },
     "aqaci_l10_cameo": {
       "mode": "cameo_intro",
@@ -1911,7 +1946,8 @@
           "subtitle": "With Mussolini now his partner rather than rival, Hitler bullied Austrian leaders and marched into Vienna in March 1938. Who could stop him next?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "86867cc398f7"
     },
     "aqaci_l11_cameo": {
       "mode": "cameo_intro",
@@ -1955,7 +1991,8 @@
           "subtitle": "Forced to surrender the Sudeten forts or fight alone while Chamberlain hailed “Peace for our time,” Beneš resigned. Was Appeasement betrayal—or buying vital rearmament time?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "775b9937669f"
     },
     "aqaci_l12_cameo": {
       "mode": "cameo_intro",
@@ -1999,7 +2036,8 @@
           "subtitle": "On 23 August 1939 arch-enemies signed the Nazi–Soviet Non-Aggression Pact with a secret protocol carving up Poland. Nine days later, German tanks crossed the border."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "4ee29cbc20fe"
     }
   }
 }

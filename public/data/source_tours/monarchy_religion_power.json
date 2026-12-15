@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1517–1689",
       "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
       "audio": "/audio/source_tours/mrp_unit_cover_voice.mp3",
+      "audioHash": "3a14a66d3862",
       "scoreAudio": "/audio/source_tours/mrp_unit_cover_score.mp3",
+      "scoreHash": "0639ca91e9b3",
       "credit": "Archival plates & museum artefacts: Royal Collection (Embarkation at Dover), Church of the Gesù (Rome), Sir Thomas Wriothesley (Garter Book, 1523), Robert Peake the Elder (c. 1601), National Maritime Museum (Armada Fireships at Calais, 1588), Andrew Carrick Gow (Tate Britain, 1886), William Miller after J. M. W. Turner (1688), Wenceslaus Hollar (1647), Edward Matthew Ward (Declaration of Rights) & Portable Antiquities Scheme / Met Museum CC0 artefacts",
-      "durationSec": 138.6,
+      "durationSec": 138.5,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1517–1689",
         "title": "Crown, Church, or Parliament",
@@ -77,13 +79,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 12.67,
-          "durSec": 12.67,
+          "speechEndSec": 12.58,
+          "durSec": 12.58,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 68,
           "originY": 28,
-          "subtitle": "Picture Tudor and Stuart monarchs. Cloth-of-gold warships and absolute kings commanding Church and Parliament unchallenged—right?"
+          "subtitle": "Cloth-of-gold warships and absolute monarchs commanding Church and Parliament without question—that is the Tudor myth."
         },
         {
           "id": "b2",
@@ -94,9 +96,9 @@
           "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 50%",
-          "startSec": 12.75,
-          "speechStartSec": 12.75,
-          "speechEndSec": 22.16,
+          "startSec": 12.66,
+          "speechStartSec": 12.66,
+          "speechEndSec": 22.07,
           "durSec": 9.41,
           "isPullBack": true,
           "scale": 1.04,
@@ -115,10 +117,10 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "52% 48%",
           "startScale": 1.06,
-          "startSec": 22.16,
-          "speechStartSec": 22.3,
-          "speechEndSec": 33.81,
-          "durSec": 11.65,
+          "startSec": 22.07,
+          "speechStartSec": 22.21,
+          "speechEndSec": 33.73,
+          "durSec": 11.66,
           "isPullBack": false,
           "scale": 1.24,
           "originX": 52,
@@ -148,9 +150,9 @@
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
           "fit": "contain",
-          "startSec": 34.47,
-          "speechStartSec": 34.53,
-          "speechEndSec": 45.9,
+          "startSec": 34.39,
+          "speechStartSec": 34.45,
+          "speechEndSec": 45.82,
           "durSec": 11.43,
           "isPullBack": false,
           "scale": 1,
@@ -169,9 +171,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "58% 36%",
           "startScale": 1.06,
-          "startSec": 45.94,
-          "speechStartSec": 46,
-          "speechEndSec": 58.58,
+          "startSec": 45.86,
+          "speechStartSec": 45.92,
+          "speechEndSec": 58.5,
           "durSec": 12.64,
           "isPullBack": false,
           "scale": 1.24,
@@ -191,9 +193,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 58.6,
-          "speechStartSec": 58.66,
-          "speechEndSec": 69.7,
+          "startSec": 58.52,
+          "speechStartSec": 58.58,
+          "speechEndSec": 69.62,
           "durSec": 11.1,
           "isPullBack": false,
           "scale": 1.03,
@@ -212,9 +214,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "48% 56%",
           "startScale": 1.06,
-          "startSec": 69.76,
-          "speechStartSec": 69.82,
-          "speechEndSec": 80.51,
+          "startSec": 69.68,
+          "speechStartSec": 69.74,
+          "speechEndSec": 80.43,
           "durSec": 10.75,
           "isPullBack": false,
           "scale": 1.26,
@@ -245,9 +247,9 @@
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
           "fit": "contain",
-          "startSec": 80.55,
-          "speechStartSec": 80.61,
-          "speechEndSec": 92.3,
+          "startSec": 80.47,
+          "speechStartSec": 80.53,
+          "speechEndSec": 92.22,
           "durSec": 11.75,
           "isPullBack": false,
           "scale": 1,
@@ -278,10 +280,10 @@
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
           "fit": "contain",
-          "startSec": 92.38,
-          "speechStartSec": 92.44,
-          "speechEndSec": 104.56,
-          "durSec": 12.18,
+          "startSec": 92.3,
+          "speechStartSec": 92.36,
+          "speechEndSec": 104.47,
+          "durSec": 12.17,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -300,9 +302,9 @@
           "pauseAfterSec": 0.85,
           "objectPosition": "34% 52%",
           "startScale": 1.18,
-          "startSec": 105.04,
-          "speechStartSec": 105.36,
-          "speechEndSec": 119.87,
+          "startSec": 104.95,
+          "speechStartSec": 105.27,
+          "speechEndSec": 119.78,
           "durSec": 14.83,
           "isPullBack": false,
           "scale": 1.32,
@@ -321,9 +323,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 32%",
           "startScale": 1.42,
-          "startSec": 120.17,
-          "speechStartSec": 120.72,
-          "speechEndSec": 134.8,
+          "startSec": 120.08,
+          "speechStartSec": 120.63,
+          "speechEndSec": 134.71,
           "durSec": 14.63,
           "isPullBack": true,
           "scale": 1,
@@ -375,7 +377,8 @@
           "originY": 46,
           "subtitle": "With St George banners snapping above bristling bronze cannon, England’s king was ready to defy the Pope, whatever the cost."
         }
-      ]
+      ],
+      "audioHash": "2157f15d4afd"
     },
     "mrp_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "Down at the bottom edge, his ringed fingers clench tight around kidskin gloves: a ruler who crushed ministers, wives, and monks alike."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "0c67f8dcc5d1"
     },
     "mrp_l1_src": {
       "mode": "source_tour",
@@ -468,7 +472,8 @@
       "watchQuestion": {
         "watchCue": "Trace the flow of authority downward from the sky, through the King, to the crowd.",
         "question": "Placed inside every English parish church by royal order, what warning did the prisoners at the bottom send to ordinary worshippers?"
-      }
+      },
+      "audioHash": "dde5c04c718b"
     },
     "mrp_l2_banner": {
       "mode": "banner_intro",
@@ -512,7 +517,8 @@
           "originY": 66,
           "subtitle": "Riding close behind on the left is her favourite, Lord Robert Dudley. Tomorrow she will be crowned in a kingdom torn by faith."
         }
-      ]
+      ],
+      "audioHash": "25a0b0c8ea0e"
     },
     "mrp_l2_cameo": {
       "mode": "cameo_intro",
@@ -556,7 +562,8 @@
           "subtitle": "Tucked quietly on the crimson cushion behind her elbow rests England’s imperial crown, reminding Catholic rivals across Europe who truly ruled."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "5a3c6b2725cf"
     },
     "mrp_l2_src": {
       "mode": "source_tour",
@@ -605,7 +612,8 @@
       "watchQuestion": {
         "watchCue": "Look past the raised axe toward the doorway fire on the left edge.",
         "question": "This print was engraved for Dutch Protestants soon after 1587. Why did Elizabeth’s officials dread Mary’s memory becoming more dangerous in death than in life?"
-      }
+      },
+      "audioHash": "6febd400ddca"
     },
     "mrp_l3_banner": {
       "mode": "banner_intro",
@@ -649,7 +657,8 @@
           "originY": 54,
           "subtitle": "With gunfire flashing to the west and winds driving them north, how had Europe’s mightiest invasion fleet unravelled so fast?"
         }
-      ]
+      ],
+      "audioHash": "1190008e7b4f"
     },
     "mrp_l3_cameo": {
       "mode": "cameo_intro",
@@ -693,7 +702,8 @@
           "subtitle": "Even on his tomb, Tudors could not resist mocking Philip’s defeated fleet, spelling out how Howard beat Spain’s so-called Invincible Navy."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "2ee6749b93c1"
     },
     "mrp_l3_src": {
       "mode": "source_tour",
@@ -742,7 +752,8 @@
       "watchQuestion": {
         "watchCue": "Notice the tiny orange flames near Calais and the pale sandbanks beside England’s royal crest.",
         "question": "Published two years after 1588 with Elizabeth’s royal coat of arms, how does this chart credit both English tactics and the sea itself?"
-      }
+      },
+      "audioHash": "630db3516caf"
     },
     "mrp_l4_banner": {
       "mode": "banner_intro",
@@ -786,7 +797,8 @@
           "originY": 76,
           "subtitle": "Yet English leaders had secretly invited this foreign army in, determined that no Stuart king would ever rule above Parliament again."
         }
-      ]
+      ],
+      "audioHash": "85936f1e3fcd"
     },
     "mrp_l4_cameo": {
       "mode": "cameo_intro",
@@ -830,7 +842,8 @@
           "subtitle": "Yet this country squire who helped execute Charles the First ended up dismissing MPs by force, ruling Britain as Lord Protector."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "4a41251320cc"
     },
     "mrp_l4_src": {
       "mode": "source_tour",
@@ -879,7 +892,8 @@
       "watchQuestion": {
         "watchCue": "Look near the scratched parchment lines at the top before scanning the dark wax seals.",
         "question": "Why do those scraped alterations and uneven signatures tell us more about January 1649 than a neat printed copy of the verdict ever could?"
-      }
+      },
+      "audioHash": "f630acc7ed2d"
     },
     "mrp_l5_banner": {
       "mode": "banner_intro",
@@ -923,7 +937,8 @@
           "originY": 68,
           "subtitle": "Across one hundred and seventy turbulent years, authority slowly moved from royal thrones into this busy yard of statutes, courts, and elected MPs."
         }
-      ]
+      ],
+      "audioHash": "36a621d4f87d"
     },
     "mrp_l5_cameo": {
       "mode": "cameo_intro",
@@ -967,7 +982,8 @@
           "subtitle": "Published in 1689, his books argued a revolutionary truth: governments rule only by the people’s consent, and citizens may remove a tyrant."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "0725292a0dde"
     },
     "mrp_l5_src": {
       "mode": "source_tour",
@@ -1016,7 +1032,8 @@
       "watchQuestion": {
         "watchCue": "Look closely at the giant ruler’s arms and the tiny upturned faces forming his body.",
         "question": "Published just two years after Charles I’s execution, why did Thomas Hobbes argue that ordinary citizens must surrender freedom to one all-powerful sovereign?"
-      }
+      },
+      "audioHash": "a7043539206f"
     }
   }
 }

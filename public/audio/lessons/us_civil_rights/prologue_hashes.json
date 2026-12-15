@@ -2,53 +2,53 @@
   "version": 1,
   "clips": {
     "l1_jim_crow_brown_till_prologue": {
-      "hash": "afd4d02b55f4c57a",
-      "bytes": 72236,
+      "hash": "ebb93a47b69853b4",
+      "bytes": 59468,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:48:21.909Z"
+      "updatedAt": "2026-12-15T11:36:33.390Z"
     },
     "l2_montgomery_little_rock_prologue": {
-      "hash": "be09f63fd19d1ffb",
-      "bytes": 81644,
+      "hash": "76ce34ce8abe430e",
+      "bytes": 57452,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:48:26.739Z"
+      "updatedAt": "2026-12-15T11:36:33.891Z"
     },
     "l3_sit_ins_freedom_rides_prologue": {
-      "hash": "9f58aa38a89709cc",
-      "bytes": 82028,
+      "hash": "45f35496f6372e0c",
+      "bytes": 59756,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:48:29.016Z"
+      "updatedAt": "2026-12-15T11:36:34.317Z"
     },
     "l4_birmingham_march_washington_prologue": {
-      "hash": "a5dc87f7666cbc9f",
-      "bytes": 78476,
+      "hash": "afb19337dff32e06",
+      "bytes": 60236,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:48:37.936Z"
+      "updatedAt": "2026-12-15T11:36:34.595Z"
     },
     "l5_selma_voting_rights_prologue": {
-      "hash": "0c39f7c0ee2fd7b2",
-      "bytes": 89804,
+      "hash": "d40a6bc60340e46e",
+      "bytes": 53228,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:48:41.406Z"
+      "updatedAt": "2026-12-15T11:36:34.864Z"
     },
     "l6_malcolm_x_black_power_prologue": {
-      "hash": "211f5955ab265d93",
-      "bytes": 96140,
+      "hash": "3b15397b7deb244b",
+      "bytes": 64172,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:48:58.773Z"
+      "updatedAt": "2026-12-15T11:36:35.140Z"
     },
     "l7_global_protest_bristol_mexico_prologue": {
-      "hash": "3edaaadac413008d",
-      "bytes": 87116,
+      "hash": "4b3cbe1eefd4eb12",
+      "bytes": 57164,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T21:49:01.775Z"
+      "updatedAt": "2026-12-15T11:36:35.398Z"
     }
   }
 }

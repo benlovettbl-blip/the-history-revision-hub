@@ -331,7 +331,9 @@
           "originY": 50,
           "subtitle": "So was Queen Victoria’s sixty-three-year reign driven mostly by proud machines and iron rails—or by reformers, factory workers, and children changing daily life? Step onto the Victorian platform and test who really built the modern world."
         }
-      ]
+      ],
+      "audioHash": "beea4bc6a6b7",
+      "scoreHash": "c32002922c13"
     },
     "vb_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 58,
           "subtitle": "Painter Joseph Turner captured this thrilling new speed in 1844. How did fast steam railways change everyday life across Britain?"
         }
-      ]
+      ],
+      "audioHash": "91f35a5b6a2b"
     },
     "vb_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "Her ringed hand rests calmly on a folded fan. During her long reign, steam and new inventions transformed Britain."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "91efb7b77319"
     },
     "vb_l1_src": {
       "mode": "source_tour",
@@ -468,7 +472,8 @@
           "originY": 48,
           "subtitle": "Spot the tiny letters in the bottom corners. Every stamp had its own pair to stop cheats copying them."
         }
-      ]
+      ],
+      "audioHash": "fa645536a663"
     },
     "vb_l2_banner": {
       "mode": "banner_intro",
@@ -512,7 +517,8 @@
           "originY": 56,
           "subtitle": "People nicknamed Manchester Cottonopolis. What was work really like for children inside those noisy mills and coal mines?"
         }
-      ]
+      ],
+      "audioHash": "691c4be07470"
     },
     "vb_l2_cameo": {
       "mode": "cameo_intro",
@@ -556,7 +562,8 @@
           "subtitle": "Spot the shipyard mud splashed on his trousers. Brunel inspected building sites himself rather than sitting in an office."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "f6edf09f7263"
     },
     "vb_l2_src": {
       "mode": "source_tour",
@@ -605,7 +612,8 @@
           "originY": 46,
           "subtitle": "Behind the cart, two younger children push with all their strength. This 1842 picture shocked Parliament into changing the law."
         }
-      ]
+      ],
+      "audioHash": "d4b6cc058fec"
     },
     "vb_l3_banner": {
       "mode": "banner_intro",
@@ -649,7 +657,8 @@
           "originY": 82,
           "subtitle": "Artist Gustave Doré drew East London’s poorest streets in 1872. How did bold reformers rescue hungry children living here?"
         }
-      ]
+      ],
+      "audioHash": "47464b336aa4"
     },
     "vb_l3_cameo": {
       "mode": "cameo_intro",
@@ -693,7 +702,8 @@
           "subtitle": "He also led free Ragged Schools for barefoot street children. Thousands of Londoners cheered him as their truest friend."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "ac8e053d27a2"
     },
     "vb_l3_src": {
       "mode": "source_tour",
@@ -742,7 +752,8 @@
           "originY": 42,
           "subtitle": "At the bench, starving boys lick their fingers clean. Charles Dickens used this story to expose cruel workhouse rules."
         }
-      ]
+      ],
+      "audioHash": "f181ff7904cd"
     },
     "vb_l4_banner": {
       "mode": "banner_intro",
@@ -786,7 +797,8 @@
           "originY": 48,
           "subtitle": "On the high wooden desk sit counting beads and a cane. Would you have survived a strict Victorian school day?"
         }
-      ]
+      ],
+      "audioHash": "9ae4fe081f2e"
     },
     "vb_l4_cameo": {
       "mode": "cameo_intro",
@@ -830,7 +842,8 @@
           "subtitle": "Spot his neat ink signature at the bottom corner. Barnardo promised that no homeless child would ever be turned away."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "641db082f4fb"
     },
     "vb_l4_src": {
       "mode": "source_tour",
@@ -879,7 +892,8 @@
           "originY": 86,
           "subtitle": "Notice the clean white pinafores and thick leather boots below. New board schools finally brought lessons to poorer city children."
         }
-      ]
+      ],
+      "audioHash": "f78232b139d2"
     },
     "vb_l5_banner": {
       "mode": "banner_intro",
@@ -923,7 +937,8 @@
           "originY": 55,
           "subtitle": "The hall even arched right over living park trees! Why did Britain’s new machines amaze visitors in 1851?"
         }
-      ]
+      ],
+      "audioHash": "d4dc3b3b1db9"
     },
     "vb_l5_cameo": {
       "mode": "cameo_intro",
@@ -967,7 +982,8 @@
           "subtitle": "Wearing her bright red scarf, she funded her own trip to nurse sick and wounded troops near the battlefield."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "9d7050752097"
     },
     "vb_l5_src": {
       "mode": "source_tour",
@@ -1016,7 +1032,8 @@
           "originY": 56,
           "subtitle": "Clerks scribbled each message on this sloped wooden rest. Suddenly news flashed between cities in seconds instead of days."
         }
-      ]
+      ],
+      "audioHash": "ecd57621ea2b"
     },
     "vb_l6_banner": {
       "mode": "banner_intro",
@@ -1060,7 +1077,8 @@
           "originY": 55,
           "subtitle": "On the right, little wheeled huts roll into the shallow surf. Cheap train tickets had given workers real seaside holidays!"
         }
-      ]
+      ],
+      "audioHash": "a03f2551f832"
     },
     "vb_l6_cameo": {
       "mode": "cameo_intro",
@@ -1104,7 +1122,8 @@
           "subtitle": "In 1843, Ada wrote step-by-step instructions for that machine, imagining modern computers a whole century before electronics!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "24ca9a1b4d3b"
     },
     "vb_l6_src": {
       "mode": "source_tour",
@@ -1153,7 +1172,8 @@
           "originY": 76,
           "subtitle": "Check their striped socks and heavy leather boots without shin pads. Saturday half-holidays made football Britain’s favourite game."
         }
-      ]
+      ],
+      "audioHash": "667a5dad34d5"
     }
   }
 }

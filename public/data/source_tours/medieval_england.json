@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1066–1485",
       "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
       "audio": "/audio/source_tours/med_unit_cover_voice.mp3",
+      "audioHash": "0b7cd3fd5c29",
       "scoreAudio": "/audio/source_tours/med_unit_cover_score.mp3",
+      "scoreHash": "f0065c058b71",
       "credit": "Archival plates & museum artefacts: Bayeux Tapestry Scene 52 (c. 1070s), White Tower (CC BY-SA), Great Domesday Book (The National Archives), Harley MS 5102 & Cotton MS Augustus II.106 (British Library), King John’s Great Seal, Tournai Plague Chronicle (KBR MS 13076–77), Froissart’s Chroniques (Royal MS 18 E I) & Winchester / Salisbury / St Albans / North Lincolnshire / Frankfurt & PAS Museum artefacts",
-      "durationSec": 129.3,
+      "durationSec": 129.5,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1066–1485",
         "title": "Medieval England",
@@ -77,13 +79,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 13.21,
-          "durSec": 13.21,
+          "speechEndSec": 13.4,
+          "durSec": 13.4,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 42,
           "originY": 40,
-          "subtitle": "Picture Medieval England. Armoured knights, stone castles, and all-powerful kings commanding every village from above—right?"
+          "subtitle": "Stone castles, armoured knights, and all-powerful medieval kings commanding every English village from above—it sounds simple."
         },
         {
           "id": "b2",
@@ -94,9 +96,9 @@
           "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 48%",
-          "startSec": 13.29,
-          "speechStartSec": 13.29,
-          "speechEndSec": 23.52,
+          "startSec": 13.48,
+          "speechStartSec": 13.48,
+          "speechEndSec": 23.71,
           "durSec": 10.23,
           "isPullBack": true,
           "scale": 1.04,
@@ -115,9 +117,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "50% 38%",
           "startScale": 1.08,
-          "startSec": 23.52,
-          "speechStartSec": 23.66,
-          "speechEndSec": 34.45,
+          "startSec": 23.71,
+          "speechStartSec": 23.85,
+          "speechEndSec": 34.64,
           "durSec": 10.93,
           "isPullBack": false,
           "scale": 1.24,
@@ -148,9 +150,9 @@
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
           "fit": "contain",
-          "startSec": 35.11,
-          "speechStartSec": 35.17,
-          "speechEndSec": 47.28,
+          "startSec": 35.3,
+          "speechStartSec": 35.36,
+          "speechEndSec": 47.47,
           "durSec": 12.17,
           "isPullBack": false,
           "scale": 1,
@@ -169,9 +171,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "42% 58%",
           "startScale": 1.03,
-          "startSec": 47.32,
-          "speechStartSec": 47.38,
-          "speechEndSec": 58.26,
+          "startSec": 47.51,
+          "speechStartSec": 47.57,
+          "speechEndSec": 58.45,
           "durSec": 10.94,
           "isPullBack": false,
           "scale": 1.15,
@@ -191,9 +193,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 58.28,
-          "speechStartSec": 58.34,
-          "speechEndSec": 68.21,
+          "startSec": 58.47,
+          "speechStartSec": 58.53,
+          "speechEndSec": 68.4,
           "durSec": 9.93,
           "isPullBack": false,
           "scale": 1.03,
@@ -212,9 +214,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "50% 58%",
           "startScale": 1.12,
-          "startSec": 68.27,
-          "speechStartSec": 68.33,
-          "speechEndSec": 78.87,
+          "startSec": 68.46,
+          "speechStartSec": 68.52,
+          "speechEndSec": 79.06,
           "durSec": 10.6,
           "isPullBack": false,
           "scale": 1.32,
@@ -245,10 +247,10 @@
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
           "fit": "contain",
-          "startSec": 78.91,
-          "speechStartSec": 78.97,
-          "speechEndSec": 89.45,
-          "durSec": 10.54,
+          "startSec": 79.1,
+          "speechStartSec": 79.16,
+          "speechEndSec": 89.65,
+          "durSec": 10.55,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -277,10 +279,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 89.53,
-          "speechStartSec": 89.59,
-          "speechEndSec": 99.93,
-          "durSec": 10.4,
+          "startSec": 89.73,
+          "speechStartSec": 89.79,
+          "speechEndSec": 100.12,
+          "durSec": 10.39,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -300,10 +302,10 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 100.41,
-          "speechStartSec": 100.73,
-          "speechEndSec": 113.83,
-          "durSec": 13.42,
+          "startSec": 100.6,
+          "speechStartSec": 100.92,
+          "speechEndSec": 114.03,
+          "durSec": 13.43,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
@@ -321,10 +323,10 @@
           "scoreGain": 0.14,
           "objectPosition": "48% 28%",
           "startScale": 1.65,
-          "startSec": 114.13,
-          "speechStartSec": 114.68,
-          "speechEndSec": 125.49,
-          "durSec": 11.36,
+          "startSec": 114.33,
+          "speechStartSec": 114.88,
+          "speechEndSec": 125.68,
+          "durSec": 11.35,
           "isPullBack": true,
           "scale": 1,
           "originX": 48,
@@ -378,7 +380,8 @@
       "watchQuestion": "This embroidery shows English warriors wearing the same heavy chainmail and kite shields as the Normans. If both armies were so evenly matched, what could decide the crown by sunset?",
       "matchSourceIds": [
         "medieval_england_lesson_1_banner"
-      ]
+      ],
+      "audioHash": "eb9b863c1304"
     },
     "med_l2_white_tower_banner": {
       "mode": "banner_intro",
@@ -425,7 +428,8 @@
       "watchQuestion": "Why would Norman rulers ship pale limestone across the Channel and plaster this huge tower bright white above a city of wooden houses?",
       "matchSourceIds": [
         "medieval_england_lesson_2_banner"
-      ]
+      ],
+      "audioHash": "e1100907d198"
     },
     "med_l2_william_brothers_cameo": {
       "mode": "cameo_intro",
@@ -472,7 +476,8 @@
       "matchSourceIds": [
         "medieval_england_lesson_2_cameo"
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "cd58cd542b14"
     },
     "med_l3_canterbury_cloisters_banner": {
       "mode": "banner_intro",
@@ -519,7 +524,8 @@
       "watchQuestion": "Four armed royal knights were coming for Becket, yet he ordered the cathedral doors unlocked. What can we infer about him — and why would a king’s men hunt an archbishop?",
       "matchSourceIds": [
         "medieval_england_lesson_3_banner"
-      ]
+      ],
+      "audioHash": "478f5caa6193"
     },
     "med_l3_becket_glass_cameo": {
       "mode": "cameo_intro",
@@ -566,7 +572,8 @@
       "matchSourceIds": [
         "medieval_england_lesson_3_cameo"
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "a840446dcd80"
     },
     "med_l4_runnymede_banner": {
       "mode": "banner_intro",
@@ -613,7 +620,8 @@
       "watchQuestion": "King John and his rebel barons chose a boggy riverside marsh where horses could not charge. What can we infer about their trust — and who really drove this 1215 deal?",
       "matchSourceIds": [
         "medieval_england_lesson_4_banner"
-      ]
+      ],
+      "audioHash": "162ce8c5a9ac"
     },
     "med_l4_king_john_cameo": {
       "mode": "cameo_intro",
@@ -660,7 +668,8 @@
       "matchSourceIds": [
         "medieval_england_lesson_4_cameo"
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "60cb8e6f8a88"
     },
     "med_l5_danse_macabre_banner": {
       "mode": "banner_intro",
@@ -707,7 +716,8 @@
       "watchQuestion": "In this church painting, skeletons take the hand of a beggar and a velvet-clad merchant alike. What dangerous idea might surviving peasants draw once plague spared neither rich nor poor?",
       "matchSourceIds": [
         "medieval_england_lesson_5_banner"
-      ]
+      ],
+      "audioHash": "e3419b1ad822"
     },
     "med_l5_richard_ii_cameo": {
       "mode": "cameo_intro",
@@ -754,7 +764,8 @@
       "matchSourceIds": [
         "medieval_england_lesson_5_cameo"
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "1bdfdb88f79e"
     },
     "bayeux_scene30_coronation": {
       "mode": "cameo_intro",
@@ -801,7 +812,8 @@
       "matchSourceIds": [
         "medieval_england_lesson_1_cameo"
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "6861fccf3db8"
     },
     "bayeux_scene23": {
       "mode": "source_tour",
@@ -859,7 +871,8 @@
       "watchQuestion": {
         "watchCue": "Watch Duke William’s posture beside Harold’s outstretched hands — who looks in charge?",
         "question": "Norman patrons paid for this tapestry after 1066. How does this scene make Harold look guilty while leaving out his side of the story?"
-      }
+      },
+      "audioHash": "277acdf0356e"
     },
     "med_l2_domesday_src_d": {
       "mode": "source_tour",
@@ -908,7 +921,8 @@
       "watchQuestion": {
         "watchCue": "Look at how every pig, manor, and pound is compressed into tight Latin shorthand.",
         "question": "Why would an ordinary Anglo-Saxon villager in 1086 feel uneasy watching royal clerks record every pig and plough like this?"
-      }
+      },
+      "audioHash": "010452eb3e6f"
     },
     "med_l3_becket_murder_src_e": {
       "mode": "source_tour",
@@ -957,7 +971,8 @@
       "watchQuestion": {
         "watchCue": "Compare the gold-leaf figure at the altar with the men carrying steel behind him.",
         "question": "Monks painted this 80 years after the murder. What details did the artist exaggerate or leave out to turn a brutal clash into holy martyrdom?"
-      }
+      },
+      "audioHash": "933aa774a4d7"
     },
     "med_l4_magna_carta_src_d": {
       "mode": "source_tour",
@@ -1006,7 +1021,8 @@
       "watchQuestion": {
         "watchCue": "Compare this crammed, rushed sheepskin with the famous image of a neat royal poster.",
         "question": "Why did scribes cram 3,500 words onto one rushed sheepskin with no numbered clauses, and what does that reveal about June 1215?"
-      }
+      },
+      "audioHash": "c43d676bf425"
     },
     "med_l5_wat_tyler_src_e": {
       "mode": "source_tour",
@@ -1055,7 +1071,8 @@
       "watchQuestion": {
         "watchCue": "Compare the calm boy king in blue velvet against the rebel falling to the left.",
         "question": "Painted nearly a century later for wealthy nobles, how does this scene glorify a 14-year-old king while silencing the rebels’ own story?"
-      }
+      },
+      "audioHash": "c647b4fcb45a"
     }
   }
 }

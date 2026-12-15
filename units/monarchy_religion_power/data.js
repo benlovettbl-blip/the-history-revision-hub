@@ -459,7 +459,7 @@ export default {
           }
         ]
       },
-      "prologue": "In 1517, both England’s king and its Church still answered spiritually to the Pope in Rome, even as Martin Luther’s protests split western Christendom. When Henry VIII sought an annulment to secure a male heir, a personal crisis collided with Europe’s Reformation.",
+      "prologue": "In early Tudor England, kings and parish priests alike answered to the Pope in Rome. Soon, fierce protests over belief spread across Europe, testing how long royal loyalty could last.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -2303,7 +2303,7 @@ export default {
           }
         ]
       },
-      "prologue": "When twenty-five-year-old Elizabeth Tudor took the throne in November 1558, England was scarred by decades of violent swings between Catholic and Protestant rule. Facing ardent reformers at home and Catholic rivals abroad, the new queen walked a perilous religious tightrope.",
+      "prologue": "By the late 1550s, sudden swings in faith since Henry VIII had left English towns fearful and split. Now a young queen took the throne, forced to calm angry rivals without sparking fresh bloodshed.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -4178,7 +4178,7 @@ export default {
           }
         ]
       },
-      "prologue": "By 1585, King Philip II of Spain was preparing a vast Catholic invasion fleet to topple Protestant England and depose Elizabeth I. When 130 Spanish warships entered the English Channel in July 1588, the survival of the Tudor realm hung in the balance.",
+      "prologue": "By the 1580s, long quarrels over faith drew England towards a deadly clash at sea. Against a vast foreign power, English crews had to prove smaller ships could guard their shores.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -6136,7 +6136,7 @@ export default {
           }
         ]
       },
-      "prologue": "Crowned in 1625, King Charles I insisted he ruled by Divine Right, answerable to God alone rather than Parliament. After eleven years of ruling without MPs, bitter disputes over taxes, religion, and royal authority pushed England towards open civil war.",
+      "prologue": "By the late 1620s, Tudor rule had passed, and a new royal house clashed with Parliament. As crown and Commons argued over money and faith, no one knew where final power should lie.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -7920,7 +7920,7 @@ export default {
           }
         ]
       },
-      "prologue": "Between 1517 and 1689, England endured religious reformation, foreign invasion threats, civil war, and the execution of an anointed king. Across every upheaval, rival claimants wrestled over the same fundamental struggle: where supreme authority over the nation truly lay.",
+      "prologue": "From Tudor times to the late 1600s, England faced sharp battles over faith and law. Behind each storm lay one deep puzzle over how power moved between crown, church, and Parliament.",
       "narrative_blocks": [
         {
           "act": 1,

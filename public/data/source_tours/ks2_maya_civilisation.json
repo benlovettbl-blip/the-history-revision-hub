@@ -331,7 +331,9 @@
           "originY": 48,
           "subtitle": "So did ancient Maya genius rest only in steep pyramid steps—or in farming, calendar maths, trade canoes, and living communities? Climb past the rainforest canopy and uncover what the Maya still carry today."
         }
-      ]
+      ],
+      "audioHash": "76c4249c1d4d",
+      "scoreHash": "6676b9519cc1"
     },
     "maya_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 28,
           "subtitle": "Across the leaves rises another temple. How did Maya builders raise stone cities without horses, carts, or metal tools?"
         }
-      ]
+      ],
+      "audioHash": "edee4378fcd4"
     },
     "maya_l1_src": {
       "mode": "source_tour",
@@ -424,7 +427,8 @@
           "originY": 64,
           "subtitle": "Out front runs a neat wall of white limestone rocks. Maya families built clever homes like this for centuries."
         }
-      ]
+      ],
+      "audioHash": "5a845767022b"
     },
     "maya_l2_banner": {
       "mode": "banner_intro",
@@ -468,7 +472,8 @@
           "originY": 22,
           "subtitle": "Spot the four-storey stone tower above the Royal Palace. From up there, rulers watched the stars and their kingdom."
         }
-      ]
+      ],
+      "audioHash": "bd612aaa3401"
     },
     "maya_l2_cameo": {
       "mode": "cameo_intro",
@@ -512,7 +517,8 @@
           "subtitle": "Check his beaded wrist cuffs and chunky jade finger rings! Buried inside a pyramid, they showed Pakal’s royal power."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "2679c9a2847f"
     },
     "maya_l2_src": {
       "mode": "source_tour",
@@ -561,7 +567,8 @@
           "originY": 48,
           "subtitle": "Down the right side sweep long green-painted tail feathers. Rare quetzal bird plumes were saved strictly for royal crowns."
         }
-      ]
+      ],
+      "audioHash": "69d4c1747e97"
     },
     "maya_l3_banner": {
       "mode": "banner_intro",
@@ -605,7 +612,8 @@
           "originY": 58,
           "subtitle": "How did Maya thinkers measure centuries so neatly? Let’s explore their bark books, stone writing, and clever sign for zero!"
         }
-      ]
+      ],
+      "audioHash": "5d812242e85d"
     },
     "maya_l3_cameo": {
       "mode": "cameo_intro",
@@ -649,7 +657,8 @@
           "subtitle": "Beside the numbers kneels a painted god holding sharp darts. These star tables predicted eclipses and rainy planting seasons."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "d11d16dbf46d"
     },
     "maya_l3_src": {
       "mode": "source_tour",
@@ -698,7 +707,8 @@
           "originY": 83,
           "subtitle": "Spot that criss-cross pattern below! Maya readers read down two columns at a time, from top to bottom."
         }
-      ]
+      ],
+      "audioHash": "7fac1b75962a"
     },
     "maya_l4_banner": {
       "mode": "banner_intro",
@@ -742,7 +752,8 @@
           "originY": 42,
           "subtitle": "Atop the wall perches a stone royal box. Kings watched fierce games here while markets traded maize and cacao."
         }
-      ]
+      ],
+      "audioHash": "7d3a645596dc"
     },
     "maya_l4_cameo": {
       "mode": "cameo_intro",
@@ -786,7 +797,8 @@
           "subtitle": "Scientists found real chocolate traces inside Maya vessels! Dried cacao beans were so valuable that traders spent them like coins."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "bcdac15a0f26"
     },
     "maya_l4_src": {
       "mode": "source_tour",
@@ -835,7 +847,8 @@
           "originY": 45,
           "subtitle": "Spot the ridged rattlesnake tail carved on the left! Fixed high on the court wall, one goal won instant glory."
         }
-      ]
+      ],
+      "audioHash": "de6c9522c6eb"
     },
     "maya_l5_banner": {
       "mode": "banner_intro",
@@ -879,7 +892,8 @@
           "originY": 28,
           "subtitle": "Spot the stone serpent head high on the stairs! How did beliefs about maize, rain, and sun shape Maya temples?"
         }
-      ]
+      ],
+      "audioHash": "806204f7e341"
     },
     "maya_l5_cameo": {
       "mode": "cameo_intro",
@@ -923,7 +937,8 @@
           "subtitle": "Above rises a tall crown of carved creatures. Fragrant smoke curled upwards to carry prayers to the sky gods."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "7afaee9d2228"
     },
     "maya_l5_src": {
       "mode": "source_tour",
@@ -972,7 +987,8 @@
           "originY": 28,
           "subtitle": "Trace those curving feathers above. Jade is harder than steel, so artists rubbed every line using stone and wet sand!"
         }
-      ]
+      ],
+      "audioHash": "e06d6cf2386c"
     },
     "maya_l6_banner": {
       "mode": "banner_intro",
@@ -1016,7 +1032,8 @@
           "originY": 88,
           "subtitle": "Down among these tiled roofs, millions of Maya people still speak Maya languages and keep proud traditions thriving!"
         }
-      ]
+      ],
+      "audioHash": "00cd37b89452"
     },
     "maya_l6_src": {
       "mode": "source_tour",
@@ -1065,7 +1082,8 @@
           "originY": 52,
           "subtitle": "Look at the bright birds and diamonds along the line. Maya families have shared these patterns for two thousand years!"
         }
-      ]
+      ],
+      "audioHash": "2f6696e3375e"
     }
   }
 }

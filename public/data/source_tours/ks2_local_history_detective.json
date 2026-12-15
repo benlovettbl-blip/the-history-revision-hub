@@ -331,7 +331,9 @@
           "originY": 50,
           "subtitle": "So which clues uncover your town’s past fastest—place-names and brick walls, census registers, or family photographs? Start reading your own street like a detective—the evidence is waiting outdoors."
         }
-      ]
+      ],
+      "audioHash": "23d09919758e",
+      "scoreHash": "279b9d043588"
     },
     "ks2_lhd_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 72,
           "subtitle": "Even better, Chester comes from castra, the Latin word for a Roman fort! Every town name hides clues."
         }
-      ]
+      ],
+      "audioHash": "9e56bf1d2eb6"
     },
     "ks2_lhd_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "His clerks rode across England, recording over thirteen thousand place-names, mills, and farms inside the Domesday Book!"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "3bfbaa879a45"
     },
     "ks2_lhd_l1_src": {
       "mode": "source_tour",
@@ -469,7 +473,8 @@
           "originY": 63,
           "subtitle": "Spot the code B.M. 68.6 near the centre! That marks a carved stone arrow measuring height above sea level."
         }
-      ]
+      ],
+      "audioHash": "e58a556b4c83"
     },
     "ks2_lhd_l2_banner": {
       "mode": "banner_intro",
@@ -513,7 +518,8 @@
           "originY": 22,
           "subtitle": "See the grey slate roofs touching overhead? One short High Street walk lets detectives read whole centuries!"
         }
-      ]
+      ],
+      "audioHash": "cfbcf21020c2"
     },
     "ks2_lhd_l2_cameo": {
       "mode": "cameo_intro",
@@ -557,7 +563,8 @@
           "subtitle": "Inside the round base sits a three-foot brass circle for measuring angles, founding Britain’s Ordnance Survey maps!"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "5e062a082162"
     },
     "ks2_lhd_l2_src": {
       "mode": "source_tour",
@@ -607,7 +614,8 @@
           "originY": 55,
           "subtitle": "Spot the curling letters V and R below! Victoria Regina means Queen Victoria, dating this postbox right away."
         }
-      ]
+      ],
+      "audioHash": "f5d45e6ca728"
     },
     "ks2_lhd_l3_banner": {
       "mode": "banner_intro",
@@ -651,7 +659,8 @@
           "originY": 88,
           "subtitle": "Glance down at the weathered headstones along the grass. Carved names and ages turn churchyards into family clues."
         }
-      ]
+      ],
+      "audioHash": "92bc60126384"
     },
     "ks2_lhd_l3_cameo": {
       "mode": "cameo_intro",
@@ -695,7 +704,8 @@
           "subtitle": "Each census stayed locked for one hundred years for privacy — before opening up to local history detectives!"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "4cf666acd559"
     },
     "ks2_lhd_l3_src": {
       "mode": "source_tour",
@@ -745,7 +755,8 @@
           "originY": 84,
           "subtitle": "Read the bottom job column: Joiner, Governess, and Carpenter, right beside the towns where each neighbour was born!"
         }
-      ]
+      ],
+      "audioHash": "b2a1dc1d9542"
     },
     "ks2_lhd_l4_banner": {
       "mode": "banner_intro",
@@ -789,7 +800,8 @@
           "originY": 44,
           "subtitle": "Spot the stone towpath and iron railing on the right. Canals, mills, and stations show how towns worked."
         }
-      ]
+      ],
+      "audioHash": "8b85c14f625c"
     },
     "ks2_lhd_l4_cameo": {
       "mode": "cameo_intro",
@@ -833,7 +845,8 @@
           "subtitle": "Spot Edward Clifford’s 1877 signature on the right. In 1895, Octavia co-founded the National Trust to protect heritage!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "a2a482660056"
     },
     "ks2_lhd_l4_src": {
       "mode": "source_tour",
@@ -883,7 +896,8 @@
           "originY": 76,
           "subtitle": "Check the iron water spout and stone trough below — a welcome drink stop for tired coaching horses!"
         }
-      ]
+      ],
+      "audioHash": "a6c771482669"
     },
     "ks2_lhd_l5_banner": {
       "mode": "banner_intro",
@@ -927,7 +941,8 @@
           "originY": 78,
           "subtitle": "Above the white roses read the words: SHALL NOT BE FORGOTTEN. Every carved surname unlocks a neighbour’s story."
         }
-      ]
+      ],
+      "audioHash": "49c06d7e0125"
     },
     "ks2_lhd_l5_cameo": {
       "mode": "cameo_intro",
@@ -971,7 +986,8 @@
           "subtitle": "See the wooden cross in front? Ware’s Commission gave generals and privates identical white headstones for equal honour."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "79aad4eae71b"
     },
     "ks2_lhd_l5_src": {
       "mode": "source_tour",
@@ -1021,7 +1037,8 @@
           "originY": 63,
           "subtitle": "Below strides a proud lion with the words HE DIED FOR FREEDOM AND HONOUR, sent to grieving families."
         }
-      ]
+      ],
+      "audioHash": "03776652df1b"
     },
     "ks2_lhd_l6_banner": {
       "mode": "banner_intro",
@@ -1065,7 +1082,8 @@
           "originY": 68,
           "subtitle": "Down by the stone bridge flows the mill stream. Conservation charities rescue working places like this from bulldozers!"
         }
-      ]
+      ],
+      "audioHash": "a67785a1c0dd"
     },
     "ks2_lhd_l6_cameo": {
       "mode": "cameo_intro",
@@ -1109,7 +1127,8 @@
           "subtitle": "Inside acid-free boxes rest Victorian school logbooks, old street maps, and written records of spoken local memories!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "c50143dac34e"
     },
     "ks2_lhd_l6_src": {
       "mode": "source_tour",
@@ -1159,7 +1178,8 @@
           "originY": 58,
           "subtitle": "Follow the dusty road to the distant clock tower! Detectives use surviving landmarks to match old street photos."
         }
-      ]
+      ],
+      "audioHash": "752383f172bf"
     }
   }
 }

@@ -14,9 +14,11 @@
       "eyebrow": "EDEXCEL GCSE PAPER 2 (1HI0/P5) • 1945–1995",
       "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
       "audio": "/audio/source_tours/cme_new_unit_cover_voice.mp3",
+      "audioHash": "f771176d79ec",
       "scoreAudio": "/audio/source_tours/cme_new_unit_cover_score.mp3",
+      "scoreHash": "13f6f380fde9",
       "credit": "Archival plates & museum artefacts: American Colony / Library of Congress (Damascus Gate, PD), Warren K. Leffler / Library of Congress (1974 Rationing Coupons, PD), Fred Csasznik (1948 Refugees, PD), Israel GPO (Tel Aviv 1948, Suez 1973, PD), Yehezkel Rahamim (Sinai 1967, CC0), Egyptian Press Archive (Cairo 1956, PD), Anglo-Palestine Bank Issue (PD), Simon Villeneuve / Musée de la Défense aérienne (UNEF Badge, CC BY-SA 4.0), Efi Sharir / Dan Hadani Archive (Gaza 1987, CC BY 4.0), Ma’moun Othman / Palestinian Cultural Heritage Collection (CC BY-SA 4.0), Clinton Presidential Library (Oslo 1993, PD) & Andrew Shiva (Jerusalem, CC BY-SA 4.0)",
-      "durationSec": 145.6,
+      "durationSec": 146.4,
       "openingTitle": {
         "eyebrow": "EDEXCEL GCSE PAPER 2 • 1945–1995",
         "title": "Conflict in the Middle East",
@@ -67,13 +69,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 10.01,
-          "durSec": 10.01,
+          "speechEndSec": 10.75,
+          "durSec": 10.75,
           "isPullBack": false,
           "scale": 1.76,
           "originX": 50,
           "originY": 66,
-          "subtitle": "Picture the Middle East conflict. Two sides locked in an ancient quarrel that outsiders merely watched—right?"
+          "subtitle": "Too many people dismiss the Middle East conflict as an ancient quarrel that outside powers merely watched from afar."
         },
         {
           "id": "b2",
@@ -84,9 +86,9 @@
           "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 54%",
-          "startSec": 10.09,
-          "speechStartSec": 10.09,
-          "speechEndSec": 22.27,
+          "startSec": 10.83,
+          "speechStartSec": 10.83,
+          "speechEndSec": 23.01,
           "durSec": 12.18,
           "isPullBack": true,
           "scale": 1.04,
@@ -105,9 +107,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "52% 58%",
           "startScale": 1.06,
-          "startSec": 22.27,
-          "speechStartSec": 22.41,
-          "speechEndSec": 34.18,
+          "startSec": 23.01,
+          "speechStartSec": 23.15,
+          "speechEndSec": 34.92,
           "durSec": 11.91,
           "isPullBack": false,
           "scale": 1.22,
@@ -137,10 +139,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 34.84,
-          "speechStartSec": 34.9,
-          "speechEndSec": 45.24,
-          "durSec": 10.4,
+          "startSec": 35.58,
+          "speechStartSec": 35.64,
+          "speechEndSec": 45.99,
+          "durSec": 10.41,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -158,9 +160,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "56% 42%",
           "startScale": 1.06,
-          "startSec": 45.28,
-          "speechStartSec": 45.34,
-          "speechEndSec": 57.24,
+          "startSec": 46.03,
+          "speechStartSec": 46.09,
+          "speechEndSec": 57.99,
           "durSec": 11.96,
           "isPullBack": false,
           "scale": 1.24,
@@ -180,9 +182,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 57.26,
-          "speechStartSec": 57.32,
-          "speechEndSec": 69.22,
+          "startSec": 58.01,
+          "speechStartSec": 58.07,
+          "speechEndSec": 69.97,
           "durSec": 11.96,
           "isPullBack": false,
           "scale": 1.03,
@@ -201,10 +203,10 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "44% 48%",
           "startScale": 1.06,
-          "startSec": 69.28,
-          "speechStartSec": 69.34,
-          "speechEndSec": 81.98,
-          "durSec": 12.7,
+          "startSec": 70.03,
+          "speechStartSec": 70.09,
+          "speechEndSec": 82.72,
+          "durSec": 12.69,
           "isPullBack": false,
           "scale": 1.24,
           "originX": 44,
@@ -233,9 +235,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 82.02,
-          "speechStartSec": 82.08,
-          "speechEndSec": 94.76,
+          "startSec": 82.76,
+          "speechStartSec": 82.82,
+          "speechEndSec": 95.5,
           "durSec": 12.74,
           "isPullBack": false,
           "scale": 1,
@@ -265,9 +267,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 94.84,
-          "speechStartSec": 94.9,
-          "speechEndSec": 109.66,
+          "startSec": 95.58,
+          "speechStartSec": 95.64,
+          "speechEndSec": 110.4,
           "durSec": 14.82,
           "isPullBack": false,
           "scale": 1,
@@ -287,9 +289,9 @@
           "pauseAfterSec": 0.85,
           "objectPosition": "50% 36%",
           "startScale": 1.05,
-          "startSec": 110.14,
-          "speechStartSec": 110.46,
-          "speechEndSec": 127.92,
+          "startSec": 110.88,
+          "speechStartSec": 111.2,
+          "speechEndSec": 128.66,
           "durSec": 17.78,
           "isPullBack": false,
           "scale": 1.16,
@@ -308,9 +310,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 48%",
           "startScale": 1.65,
-          "startSec": 128.22,
-          "speechStartSec": 128.77,
-          "speechEndSec": 141.85,
+          "startSec": 128.96,
+          "speechStartSec": 129.51,
+          "speechEndSec": 142.59,
           "durSec": 13.63,
           "isPullBack": true,
           "scale": 1,
@@ -362,7 +364,8 @@
           "originY": 76,
           "subtitle": "Britain now governed Palestine under a League of Nations Mandate, caught between incompatible First World War promises made to both Arabs and Jews."
         }
-      ]
+      ],
+      "audioHash": "9577e8a52f6b"
     },
     "cme_l0_cameo": {
       "mode": "cameo_intro",
@@ -406,7 +409,8 @@
           "subtitle": "Between sightseeing excursions in Cairo, Churchill’s forty British advisers mapped new borders and monarchies across Iraq and Transjordan without a single Palestinian delegate."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "aa6f0b817704"
     },
     "cme_l0_src": {
       "mode": "source_tour",
@@ -455,7 +459,8 @@
       "watchQuestion": {
         "watchCue": "Follow the straight ink ruler lines and stamped letters drawn across desert borders.",
         "question": "Why would British and French diplomats treat imperial zones on paper as settled, while Arab leaders saw the exposed map as a betrayal of wartime promises?"
-      }
+      },
+      "audioHash": "c93c6e9ecdbf"
     },
     "cme_l1_banner": {
       "mode": "banner_intro",
@@ -499,7 +504,8 @@
           "originY": 54,
           "subtitle": "By 1945, war-bankrupted Britain stationed a hundred thousand troops across Palestine, facing Holocaust survivors demanding entry, Arab opposition, and escalating underground insurgency."
         }
-      ]
+      ],
+      "audioHash": "e858f11a6075"
     },
     "cme_l1_cameo": {
       "mode": "cameo_intro",
@@ -543,7 +549,8 @@
           "subtitle": "Notice the heavy telephone in the foreground. President Truman’s public calls to admit a hundred thousand Jewish refugees left Bevin squeezed between Washington and Palestine."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "6342bb2deee8"
     },
     "cme_l1_src": {
       "mode": "source_tour",
@@ -592,7 +599,8 @@
       "watchQuestion": {
         "watchCue": "Notice the splintered wooden midships deck beside the dark iron hull in port.",
         "question": "Why could Britain view stopping the ship as enforcing Mandate immigration quotas, while Zionist and international observers saw the deportation as morally indefensible?"
-      }
+      },
+      "audioHash": "523c3b38207d"
     },
     "cme_l2_banner": {
       "mode": "banner_intro",
@@ -636,7 +644,8 @@
           "originY": 32,
           "subtitle": "When the last British High Commissioner departed in May 1948 and Israel declared independence, five neighbouring Arab armies crossed Palestine’s borders within hours."
         }
-      ]
+      ],
+      "audioHash": "b87c3cd7198e"
     },
     "cme_l2_cameo": {
       "mode": "cameo_intro",
@@ -680,7 +689,8 @@
           "subtitle": "A fine watch chain crosses his waistcoat pocket. Having won President Truman’s swift diplomatic recognition, Weizmann held ceremonial office while David Ben-Gurion directed the war."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "80e9837f54d5"
     },
     "cme_l2_src": {
       "mode": "source_tour",
@@ -731,7 +741,8 @@
       "watchQuestion": {
         "watchCue": "Look at the mother’s hand shielding her eyes before the rows of canvas tents.",
         "question": "Why does this relief photograph communicate the human permanence of displacement in ways official armistice maps and casualty tables leave unseen?"
-      }
+      },
+      "audioHash": "1922b99b0c27"
     },
     "cme_l3_banner": {
       "mode": "banner_intro",
@@ -775,7 +786,8 @@
           "originY": 42,
           "subtitle": "Although dug by Egyptian labour across Egyptian soil, foreign shareholders in Paris and London still controlled the canal when President Nasser challenged them in July 1956."
         }
-      ]
+      ],
+      "audioHash": "ffba8318ef54"
     },
     "cme_l3_cameo": {
       "mode": "cameo_intro",
@@ -819,7 +831,8 @@
           "subtitle": "Look up at the crowded apartment balconies overhead. After America and Britain cancelled funding for his Aswan High Dam, Nasser seized canal tolls to build it himself."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "4fba909de7d7"
     },
     "cme_l3_src": {
       "mode": "source_tour",
@@ -868,7 +881,8 @@
       "watchQuestion": {
         "watchCue": "Follow the thick black arrows curving around orchard symbols toward the railway line.",
         "question": "How does a classified operational diagram explain Israel’s deterrence aim without revealing why Cairo and border communities experienced the raid as an escalation?"
-      }
+      },
+      "audioHash": "5278a6cc42ee"
     },
     "cme_l4_banner": {
       "mode": "banner_intro",
@@ -912,7 +926,8 @@
           "originY": 64,
           "subtitle": "Notice the winding valley roads and kibbutz fields directly beneath these slopes. Disputes over River Jordan headwaters, guerrilla raids, and artillery duels soon turned deadly."
         }
-      ]
+      ],
+      "audioHash": "7c1f5b7d5c83"
     },
     "cme_l4_cameo": {
       "mode": "cameo_intro",
@@ -956,7 +971,8 @@
           "subtitle": "Look at Eshkol’s hand braced firmly on the rail alongside Rabin’s wristwatch. Publicly mocked as hesitant, Eshkol quietly modernised the army with American tanks and French jets."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "8d039706d45c"
     },
     "cme_l4_src": {
       "mode": "source_tour",
@@ -1005,7 +1021,8 @@
       "watchQuestion": {
         "watchCue": "Compare the cramped half-track armour with the quiet stone courtyard walls beside it.",
         "question": "Why did the same raid satisfy Israeli demands for retaliation yet leave Jordan’s King Hussein squeezed between Palestinian anger and Arab pressure?"
-      }
+      },
+      "audioHash": "695e933ec37b"
     },
     "cme_l5_banner": {
       "mode": "banner_intro",
@@ -1049,7 +1066,8 @@
           "originY": 62,
           "subtitle": "After false Soviet warnings of an Israeli troop build-up against Syria in May 1967, Nasser expelled United Nations peacekeepers and blockaded the narrow Straits of Tiran."
         }
-      ]
+      ],
+      "audioHash": "5c62be293c66"
     },
     "cme_l5_cameo": {
       "mode": "cameo_intro",
@@ -1093,7 +1111,8 @@
           "subtitle": "Beside Dayan smiles Central Command chief General Uzi Narkiss in dark sunglasses while an aide holds a microphone, broadcasting triumph after weeks of public panic."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "b8010267f99c"
     },
     "cme_l5_src": {
       "mode": "source_tour",
@@ -1142,7 +1161,8 @@
       "watchQuestion": {
         "watchCue": "Compare King Hussein’s combat fatigues beside President Nasser’s dark diplomatic business suit.",
         "question": "Why could Cairo present this corridor photograph as Arab solidarity, while Israeli ministers read the identical image as proof of imminent encirclement?"
-      }
+      },
+      "audioHash": "8b5c81518cbf"
     },
     "cme_l6_banner": {
       "mode": "banner_intro",
@@ -1186,7 +1206,8 @@
           "originY": 36,
           "subtitle": "Holding Sinai, Gaza, the West Bank, East Jerusalem, and the Golan raised a stark choice: trade land for peace, or keep it?"
         }
-      ]
+      ],
+      "audioHash": "63adecda5691"
     },
     "cme_l6_cameo": {
       "mode": "cameo_intro",
@@ -1230,7 +1251,8 @@
           "subtitle": "Thousands pack the stone amphitheatre behind him. Within weeks, Arab leaders at Khartoum vowed no negotiations while Israelis argued fiercely over settling captured land."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "0d9601b17cd5"
     },
     "cme_l6_src": {
       "mode": "source_tour",
@@ -1279,7 +1301,8 @@
       "watchQuestion": {
         "watchCue": "Trace how the shaded blue frontier wraps completely around the pale green hills.",
         "question": "Why did Israeli planners see this partition as protecting security without annexing Arab cities, while Palestinian and Jordanian leaders rejected it as losing sovereignty?"
-      }
+      },
+      "audioHash": "5b1a2df95942"
     },
     "cme_l7_banner": {
       "mode": "banner_intro",
@@ -1323,7 +1346,8 @@
           "originY": 16,
           "subtitle": "Before dawn on 5 September 1972, armed militants from Black September scaled the village fence, forcing the Palestinian struggle onto live global television through terror."
         }
-      ]
+      ],
+      "audioHash": "feca4ea27917"
     },
     "cme_l7_cameo": {
       "mode": "cameo_intro",
@@ -1367,7 +1391,8 @@
           "subtitle": "Notice the dark-suited palace official watching closely behind him. Having survived assassination attempts, Hussein would use his army in September 1970 to drive the PLO out."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "b9cdd09fe4fa"
     },
     "cme_l7_src": {
       "mode": "source_tour",
@@ -1416,7 +1441,8 @@
       "watchQuestion": {
         "watchCue": "Observe how both leaders lean inward across the low table in conversation.",
         "question": "What does this staged White House meeting leave unspoken about the civil conflict inside Jordan and the competing superpower interests behind US support?"
-      }
+      },
+      "audioHash": "c81e23897e9a"
     },
     "cme_l8_banner": {
       "mode": "banner_intro",
@@ -1460,7 +1486,8 @@
           "originY": 24,
           "subtitle": "Days after Egypt’s shock assault smashed eastward across this canal on Yom Kippur, Israeli armour crossed westward toward those trees, threatening a superpower collision."
         }
-      ]
+      ],
+      "audioHash": "3c10d3c9c8a7"
     },
     "cme_l8_cameo": {
       "mode": "cameo_intro",
@@ -1504,7 +1531,8 @@
           "subtitle": "On the right stands a helmeted military policeman wearing an Arabic armband, reflecting the deception plan that disguised Egypt’s real attack as routine autumn exercises."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "b4aeb919e800"
     },
     "cme_l8_src": {
       "mode": "source_tour",
@@ -1553,7 +1581,8 @@
       "watchQuestion": {
         "watchCue": "Notice Golda Meir’s tightly braced posture opposite Nixon and Kissinger’s relaxed lean.",
         "question": "How does the body language inside this room hint at conflicting priorities between Israel’s survival needs and Washington’s wider Cold War oil diplomacy?"
-      }
+      },
+      "audioHash": "e07e1ec09f4d"
     },
     "cme_l9_banner": {
       "mode": "banner_intro",
@@ -1597,7 +1626,8 @@
           "originY": 42,
           "subtitle": "Yet look at Begin turned halfway from the cameras. Before we read on, ask yourself: what broke the deadlock between sworn enemies — and what price would peace demand?"
         }
-      ]
+      ],
+      "audioHash": "411a875fb81c"
     },
     "cme_l9_cameo": {
       "mode": "cameo_intro",
@@ -1641,7 +1671,8 @@
           "subtitle": "Beside him, Anwar Sadat clutches his pipe and spectacle case with a guarded smile. Locked away in the woods for thirteen days, could Carter even keep them talking?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "3aa564124f1a"
     },
     "cme_l9_src": {
       "mode": "source_tour",
@@ -1690,7 +1721,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the tiny gap between both leaders’ faces across the candlelit tablecloth.",
         "question": "Why did this cordial Jerusalem banquet photograph inspire Western hopes for peace while triggering fierce anger across Arab capitals and scepticism over Palestinian self-rule?"
-      }
+      },
+      "audioHash": "d3db47b09d1e"
     },
     "cme_l10_banner": {
       "mode": "banner_intro",
@@ -1753,7 +1785,8 @@
           "originY": 56,
           "subtitle": "Israel sent tanks north promising a swift forty-kilometre push to stop PLO rockets. Why instead did the war end in a Beirut siege, global outrage, and new enemies?"
         }
-      ]
+      ],
+      "audioHash": "6242687b4a99"
     },
     "cme_l10_cameo": {
       "mode": "cameo_intro",
@@ -1798,7 +1831,8 @@
           "subtitle": "Behind them gapes a concrete house stripped of its front wall. Why did the PLO’s move from Jordan into Lebanon trap civilian families at the centre of war?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "be5031e8fb3d"
     },
     "cme_l10_src_b": {
       "mode": "source_tour",
@@ -1847,7 +1881,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the height of the steel armoured carrier with the crouching villagers below.",
         "question": "How might Israeli and Lebanese viewers draw opposite conclusions from this single street frame about security, civilian vulnerability, and the limits of military force?"
-      }
+      },
+      "audioHash": "77ab4a556197"
     },
     "cme_l10_src_c": {
       "mode": "source_tour",
@@ -1896,7 +1931,8 @@
       "watchQuestion": {
         "watchCue": "Look past Sharon’s plain white shirt toward the dense apartment skyline behind him.",
         "question": "What tension does framing Sharon as a calm civilian strategist above a crowded capital reveal about how the 1982 siege was justified versus judged abroad?"
-      }
+      },
+      "audioHash": "fbad65592a45"
     },
     "cme_l10_src_e": {
       "mode": "source_tour",
@@ -1945,7 +1981,8 @@
       "watchQuestion": {
         "watchCue": "Notice the coils of razor wire separating the Marine outpost from the distant hills.",
         "question": "Why does this fortified airport perimeter reveal how easily an international peacekeeping deployment became drawn into Lebanon’s wider civil and regional conflicts?"
-      }
+      },
+      "audioHash": "b03b04ff8149"
     },
     "cme_l11_banner": {
       "mode": "banner_intro",
@@ -1999,7 +2036,8 @@
           "originY": 60,
           "subtitle": "With Yasser Arafat exiled far away in Tunis, how did an unplanned grassroots uprising of local youths and shopkeepers force world diplomacy to shift within a year?"
         }
-      ]
+      ],
+      "audioHash": "abfcd61187ce"
     },
     "cme_l11_cameo": {
       "mode": "cameo_intro",
@@ -2043,7 +2081,8 @@
           "subtitle": "Beside the conference water bottles, a huge decision loomed: would Arafat publicly accept Israel’s right to exist and renounce terrorism to unlock talks with America?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "0d9971f725a3"
     },
     "cme_l11_src_a": {
       "mode": "source_tour",
@@ -2092,7 +2131,8 @@
       "watchQuestion": {
         "watchCue": "Compare the compact coastal strip of Gaza with the jagged hills around Jerusalem.",
         "question": "What does an official intelligence map show clearly about land and borders, yet fail to capture about daily life for both Israelis and Palestinians by 1987?"
-      }
+      },
+      "audioHash": "d8af7be98a26"
     },
     "cme_l11_src_c": {
       "mode": "source_tour",
@@ -2141,7 +2181,8 @@
       "watchQuestion": {
         "watchCue": "Look at the coiled wire dividing uniformed soldiers from youths raising victory signs.",
         "question": "Why did street-level camera footage like this challenge Israeli security narratives abroad while encouraging Palestinians that unarmed civil defiance could gain diplomatic attention?"
-      }
+      },
+      "audioHash": "77f77ed3393d"
     },
     "cme_l12_banner": {
       "mode": "banner_intro",
@@ -2185,7 +2226,8 @@
           "originY": 16,
           "subtitle": "High at the back rises a towering wall of television cameras broadcasting to millions. Yet behind the applause, why did both hopes and deep fears collide over what came next?"
         }
-      ]
+      ],
+      "audioHash": "098549cf24fd"
     },
     "cme_l12_cameo": {
       "mode": "cameo_intro",
@@ -2229,7 +2271,8 @@
           "subtitle": "Across from President Clinton stands PLO Chairman Yasser Arafat in his chequered keffiyeh. With hardliners on both sides furious at every compromise, could this fragile deal possibly hold?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "68304855b7bf"
     },
     "cme_l12_src": {
       "mode": "source_tour",
@@ -2278,7 +2321,8 @@
       "watchQuestion": {
         "watchCue": "Notice how the brown and yellow patches form disconnected islands inside pale terrain.",
         "question": "Why could Israeli and American negotiators celebrate these zones as staged progress in 1995, while Palestinian critics argued the map entrenched division instead of statehood?"
-      }
+      },
+      "audioHash": "e222d44b98c3"
     }
   }
 }

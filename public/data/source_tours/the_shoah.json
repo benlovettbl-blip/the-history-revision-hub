@@ -179,7 +179,8 @@
           "originY": 44,
           "subtitle": "Behind every historical statistic stands a family like the Kracowskis. Across seven enquiries, ask how ordinary societies slid toward genocide, what was lost, and why witness testimony endures."
         }
-      ]
+      ],
+      "audioHash": "3fb9b3e82a2e"
     },
     "shoah_l1_banner": {
       "mode": "banner_intro",
@@ -224,7 +225,8 @@
           "originY": 28,
           "subtitle": "Behind them, an electric Route One tram rattled past busy pavements, capturing a diverse city of three hundred and fifty thousand Jewish citizens."
         }
-      ]
+      ],
+      "audioHash": "40ddaf468432"
     },
     "shoah_l1_cameo": {
       "mode": "cameo_intro",
@@ -269,7 +271,8 @@
           "subtitle": "Yet within twelve years, Nazi racial decrees forced Einstein into permanent exile, proving that neither fame nor service protected German Jews from persecution."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "5a799e2d8e78"
     },
     "shoah_l1_src": {
       "mode": "source_tour",
@@ -317,7 +320,8 @@
       "watchQuestion": {
         "watchCue": "Observe the Jewish chaplain, the Hebrew snow carving, and the German uniforms standing together.",
         "question": "Why did Jewish veterans treasure photographs like this during the 1930s, even as Nazi propaganda tried to erase their military service?"
-      }
+      },
+      "audioHash": "d853098aef5f"
     },
     "shoah_l2_banner": {
       "mode": "banner_intro",
@@ -362,7 +366,8 @@
           "originY": 82,
           "subtitle": "Over fourteen hundred synagogues were torched or wrecked during the November Pogrom, marking the violent shift from legal exclusion to open state terror."
         }
-      ]
+      ],
+      "audioHash": "a92320f1e549"
     },
     "shoah_l2_cameo": {
       "mode": "cameo_intro",
@@ -407,7 +412,8 @@
           "subtitle": "Repeatedly offered safe university posts overseas, Baeck declined to leave while a single Jew remained in Germany, enduring deportation to Theresienstadt in 1943."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "d365ec597254"
     },
     "shoah_l2_src": {
       "mode": "source_tour",
@@ -455,7 +461,8 @@
       "watchQuestion": {
         "watchCue": "Examine the shaded circles, neat columns, and official legal paragraphs printed across this chart.",
         "question": "Why did Nazi lawmakers present antisemitic persecution as an orderly legal diagram rather than relying only on street violence?"
-      }
+      },
+      "audioHash": "1c9cefb7e082"
     },
     "shoah_l3_banner": {
       "mode": "banner_intro",
@@ -500,7 +507,8 @@
           "originY": 66,
           "subtitle": "Over four hundred thousand people were crowded behind Warsaw's walls on starvation rations, turning an entire urban district into an enclosed prison."
         }
-      ]
+      ],
+      "audioHash": "46966e9da4b3"
     },
     "shoah_l3_cameo": {
       "mode": "cameo_intro",
@@ -545,7 +553,8 @@
           "subtitle": "When SS guards ordered the orphanage deported to Treblinka in August 1942, Korczak refused personal rescue so his children would not face terror alone."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "f3dc9f587fc6"
     },
     "shoah_l3_src": {
       "mode": "source_tour",
@@ -593,7 +602,8 @@
       "watchQuestion": {
         "watchCue": "Look closely at the rusted metal seams and humble everyday containers preserved here.",
         "question": "Why did people starving inside the Warsaw Ghetto risk their lives gathering diaries and ration cards to bury beneath rubble for future readers?"
-      }
+      },
+      "audioHash": "43b6c6076c29"
     },
     "shoah_l4_banner": {
       "mode": "banner_intro",
@@ -638,7 +648,8 @@
           "originY": 68,
           "subtitle": "Immediately behind these advancing armies followed mobile SS killing squads and police battalions, turning invasion routes into sites of systematic mass shootings."
         }
-      ]
+      ],
+      "audioHash": "5f5a0a378263"
     },
     "shoah_l4_cameo": {
       "mode": "cameo_intro",
@@ -683,7 +694,8 @@
           "subtitle": "Addressing the courtroom microphone, Ferencz called no eyewitnesses, proving from the perpetrators' own signed dispatches the murder of over one million civilians."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "7686b2337f55"
     },
     "shoah_l4_src": {
       "mode": "source_tour",
@@ -731,7 +743,8 @@
       "watchQuestion": {
         "watchCue": "Observe the small printed coffin symbols and typed totals arranged neatly across each territory.",
         "question": "Why does reading a perpetrator document stamped Top Secret matter alongside survivor testimony when historians establish the scale of Nazi mass murder?"
-      }
+      },
+      "audioHash": "7bd5e51833aa"
     },
     "shoah_l5_banner": {
       "mode": "banner_intro",
@@ -776,7 +789,8 @@
           "originY": 58,
           "subtitle": "Flanked by timber guard towers and electrified wire, Birkenau combined industrial murder with forced labour, where prisoners nonetheless organised secret resistance networks."
         }
-      ]
+      ],
+      "audioHash": "29ffd41bef48"
     },
     "shoah_l5_cameo": {
       "mode": "cameo_intro",
@@ -821,7 +835,8 @@
           "subtitle": "After escaping through flooded sewers, Edelman became a cardiologist in Poland, remaining behind to honour fallen comrades and defend human rights."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "6ea87cecc8c6"
     },
     "shoah_l5_src": {
       "mode": "source_tour",
@@ -869,7 +884,8 @@
       "watchQuestion": {
         "watchCue": "Look past the quiet birch trees toward the shattered red brick ruins on the ground.",
         "question": "Even when escape seemed almost impossible, why did prisoners risk everything to smuggle gunpowder and destroy Crematorium IV from within?"
-      }
+      },
+      "audioHash": "1e49e35eb296"
     },
     "shoah_l6_banner": {
       "mode": "banner_intro",
@@ -914,7 +930,8 @@
           "originY": 44,
           "subtitle": "Though rescuers were a rare minority amid widespread collaboration and fear, their choices proved that ordinary individuals still possessed moral agency."
         }
-      ]
+      ],
+      "audioHash": "3d05ca969f10"
     },
     "shoah_l6_cameo": {
       "mode": "cameo_intro",
@@ -959,7 +976,8 @@
           "subtitle": "Wallenberg personally climbed onto deportation trains and marched beside forced labour columns to hand out papers, saving tens of thousands before vanishing in 1945."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "182ab1c5e386"
     },
     "shoah_l6_src": {
       "mode": "source_tour",
@@ -1007,7 +1025,8 @@
       "watchQuestion": {
         "watchCue": "Notice the handwritten Japanese brush script beside the purple consulate seal and border stamps.",
         "question": "What does a single stamped transit visa reveal about how individual moral courage inside a government office could still save human lives?"
-      }
+      },
+      "audioHash": "e905e28242c5"
     },
     "shoah_l7_banner": {
       "mode": "banner_intro",
@@ -1052,7 +1071,8 @@
           "originY": 36,
           "subtitle": "Here international law established a permanent principle: state officials were held personally accountable for crimes against humanity and could not plead superior orders."
         }
-      ]
+      ],
+      "audioHash": "add2f0f79c42"
     },
     "shoah_l7_cameo": {
       "mode": "cameo_intro",
@@ -1097,7 +1117,8 @@
           "subtitle": "Insisting on documented proof rather than summary executions, Jackson built a public evidentiary record so future generations could never deny Nazi crimes."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "59b84bad5a7c"
     },
     "shoah_l7_src": {
       "mode": "source_tour",
@@ -1145,7 +1166,8 @@
       "watchQuestion": {
         "watchCue": "Look along the splintered wooden railings and crowded upper deck in Haifa harbour.",
         "question": "Why did images of Holocaust survivors aboard a damaged ship being turned back toward Germany shock international opinion in July 1947?"
-      }
+      },
+      "audioHash": "b7b8ffdf3d39"
     }
   }
 }

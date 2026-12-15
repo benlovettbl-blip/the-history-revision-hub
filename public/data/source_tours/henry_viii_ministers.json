@@ -352,7 +352,9 @@
           "originY": 36,
           "subtitle": "Between 1509 and 1540, who truly drove Tudor transformation—a ruthless monarch bending servants to his will, or Wolsey and Cromwell reshaping crown, law, and faith from within? You decide."
         }
-      ]
+      ],
+      "audioHash": "aad72939ea0e",
+      "scoreHash": "489211fed485"
     },
     "h8_l1_banner": {
       "mode": "banner_intro",
@@ -396,7 +398,8 @@
           "originY": 52,
           "subtitle": "Beneath silk knightly banners stepped an athletic eighteen-year-old heir, determined to swap his father’s thrifty caution for chivalric glory and foreign war."
         }
-      ]
+      ],
+      "audioHash": "d2fcc7569189"
     },
     "h8_l1_src": {
       "mode": "source_tour",
@@ -445,7 +448,8 @@
       "watchQuestion": {
         "watchCue": "Look at the two giant floral badges pressed side by side above the thrones.",
         "question": "Why would a cheap London coronation print advertise dynastic unity through roses and pomegranates while ignoring earlier doubts about Henry marrying his brother’s widow?"
-      }
+      },
+      "audioHash": "8c681cab36d6"
     },
     "h8_l2_banner": {
       "mode": "banner_intro",
@@ -489,7 +493,8 @@
           "originY": 66,
           "subtitle": "Yet behind these sunlit courtyards lay a dangerous bargain: Wolsey stayed supreme only while he funded Henry’s wars without provoking rebellion at home."
         }
-      ]
+      ],
+      "audioHash": "15019ad5eb6d"
     },
     "h8_l2_src": {
       "mode": "source_tour",
@@ -538,7 +543,8 @@
       "watchQuestion": {
         "watchCue": "Notice the cardinal’s tasselled hat and royal Tudor rose sharing one sculpted plaque.",
         "question": "Why did blending royal and papal badges on his own palace masonry strengthen Wolsey’s authority with subjects yet deepen hatred among ancient English nobles?"
-      }
+      },
+      "audioHash": "2233473a1c63"
     },
     "h8_l3_banner": {
       "mode": "banner_intro",
@@ -582,7 +588,8 @@
           "originY": 84,
           "subtitle": "Cardinal Wolsey had staged Europe’s grandest diplomatic spectacle, yet could glittering theatre really stop Valois France and Habsburg Spain from tearing Christendom apart?"
         }
-      ]
+      ],
+      "audioHash": "cbc999b488a8"
     },
     "h8_l3_src": {
       "mode": "source_tour",
@@ -631,7 +638,8 @@
       "watchQuestion": {
         "watchCue": "Look from the Imperial black eagle banner down into the crowded pike crush.",
         "question": "Why did an Emperor’s total victory over France leave England’s king sidelined and Wolsey’s expensive European peacemaking in ruins?"
-      }
+      },
+      "audioHash": "a4b6c967bf88"
     },
     "h8_l4_banner": {
       "mode": "banner_intro",
@@ -675,7 +683,8 @@
           "originY": 80,
           "subtitle": "That very summer Henry VIII asked Clement to annul his marriage to Catherine of Aragon — Emperor Charles V’s own beloved aunt."
         }
-      ]
+      ],
+      "audioHash": "6371c295baa7"
     },
     "h8_l4_src": {
       "mode": "source_tour",
@@ -724,7 +733,8 @@
       "watchQuestion": {
         "watchCue": "Drop your gaze from the jewelled gold cross down to the green sprig.",
         "question": "How do the deliberate religious and marital symbols in Catherine’s portrait help explain why Henry could not quietly bully her out of court?"
-      }
+      },
+      "audioHash": "3e8687a2f0ca"
     },
     "h8_l5_banner": {
       "mode": "banner_intro",
@@ -768,7 +778,8 @@
           "originY": 66,
           "subtitle": "Across the river stands Lambeth Palace, home to reformist Archbishop Thomas Cranmer: together, statute law and a compliant archbishop would sever England from Rome."
         }
-      ]
+      ],
+      "audioHash": "145705b1d36f"
     },
     "h8_l5_src": {
       "mode": "source_tour",
@@ -817,7 +828,8 @@
       "watchQuestion": {
         "watchCue": "Notice the heavy golden Garter collar and his hand resting near his hilt.",
         "question": "Why did aristocratic portraits emphasise royal collars and martial rank at a Tudor court increasingly dominated by low-born administrators?"
-      }
+      },
+      "audioHash": "2b28b6a98117"
     },
     "h8_l6_banner": {
       "mode": "banner_intro",
@@ -861,7 +873,8 @@
           "originY": 86,
           "subtitle": "Seventeen days after Anne entered the Tower, a French swordsman beheaded her — and within twenty-four hours Henry VIII was formally betrothed to Jane Seymour."
         }
-      ]
+      ],
+      "audioHash": "ab94667c3af9"
     },
     "h8_l6_src": {
       "mode": "source_tour",
@@ -910,7 +923,8 @@
       "watchQuestion": {
         "watchCue": "Look from her curved French hood down to the letter pendant at her neck.",
         "question": "Why does a portrait copied secretly decades after Anne’s execution complicate historians’ attempts to judge what contemporaries saw in her during the 1530s?"
-      }
+      },
+      "audioHash": "a66a13fc15ea"
     },
     "h8_l7_banner": {
       "mode": "banner_intro",
@@ -954,7 +968,8 @@
           "originY": 74,
           "subtitle": "Between 1534 and 1540, Cromwell reshaped royal finance departments and slimmed down the Privy Council — sparking a classic debate over how modern Tudor government really became."
         }
-      ]
+      ],
+      "audioHash": "abe55f08fd19"
     },
     "h8_l7_src": {
       "mode": "source_tour",
@@ -1003,7 +1018,8 @@
       "watchQuestion": {
         "watchCue": "Trace how the long forked cross slices straight through the outer Latin lettering.",
         "question": "Why did maintaining trustworthy silver coinage matter desperately to Cromwell’s new financial courts before Henry’s later wars forced currency debasement?"
-      }
+      },
+      "audioHash": "b23ddbfde38b"
     },
     "h8_l8_banner": {
       "mode": "banner_intro",
@@ -1047,7 +1063,8 @@
           "originY": 48,
           "subtitle": "Watching from the shadows stood Catholic conservative Thomas Howard, Duke of Norfolk, parading his teenage niece Catherine Howard to destroy Cromwell for good."
         }
-      ]
+      ],
+      "audioHash": "6bcbdbf6de48"
     },
     "h8_l8_src": {
       "mode": "source_tour",
@@ -1096,7 +1113,8 @@
       "watchQuestion": {
         "watchCue": "Notice the heavily barred water gate cut straight beneath the cannon-lined stone wharf.",
         "question": "Why was Parliament’s willingness to pass an Act of Attainder against Cromwell himself proof that royal survival counted for more than legal precedent?"
-      }
+      },
+      "audioHash": "91c650654108"
     },
     "h8_l9_banner": {
       "mode": "banner_intro",
@@ -1140,7 +1158,8 @@
           "originY": 76,
           "subtitle": "Yet within thirteen years, preachers in this same cathedral precinct were commanded by law to denounce the Bishop of Rome and hail Henry VIII as Supreme Head on earth."
         }
-      ]
+      ],
+      "audioHash": "24870753d6ba"
     },
     "h8_l9_src": {
       "mode": "source_tour",
@@ -1189,7 +1208,8 @@
       "watchQuestion": {
         "watchCue": "Look past Pope Leo’s magnifying glass toward the dark-haired cardinal standing quietly behind.",
         "question": "How does a Renaissance papal portrait full of luxury and family dynastic power help explain why Clement VII later resisted Henry’s annulment?"
-      }
+      },
+      "audioHash": "96b33933fab0"
     },
     "h8_l10_banner": {
       "mode": "banner_intro",
@@ -1233,7 +1253,8 @@
           "originY": 76,
           "subtitle": "From Kentish visionary Elizabeth Barton to Bishop John Fisher and Sir Thomas More, anyone refusing to swear to Royal Supremacy faced the executioner’s block."
         }
-      ]
+      ],
+      "audioHash": "15fc546d6259"
     },
     "h8_l10_src": {
       "mode": "source_tour",
@@ -1282,7 +1303,8 @@
       "watchQuestion": {
         "watchCue": "Look down at her jewelled fingers holding open the small green-bound pocket book.",
         "question": "Why was a tiny private miniature of a scholar’s daughter preserved carefully by Catholic descendants long after Thomas More’s execution?"
-      }
+      },
+      "audioHash": "802d0516179d"
     },
     "h8_l11_banner": {
       "mode": "banner_intro",
@@ -1326,7 +1348,8 @@
           "originY": 62,
           "subtitle": "Once Rievaulx surrendered in December 1538, royal workmen stripped the lead roofs into ingots using timber torn from the abbey’s own rafters, transforming England’s landscape forever."
         }
-      ]
+      ],
+      "audioHash": "c861e2355a07"
     },
     "h8_l11_src": {
       "mode": "source_tour",
@@ -1375,7 +1398,8 @@
       "watchQuestion": {
         "watchCue": "Compare the towering pale transept walls with the empty mown grass beside them.",
         "question": "Why did even devout local Catholics rush to strip abbey stone and timber in 1538 rather than defending monastic ruins for the Church?"
-      }
+      },
+      "audioHash": "60b153284fd7"
     },
     "h8_l12_banner": {
       "mode": "banner_intro",
@@ -1419,7 +1443,8 @@
           "originY": 54,
           "subtitle": "Outnumbered five to one, Henry VIII’s generals promised pardons to scatter the host — before returning in spring 1537 to hang Robert Aske in chains from York’s walls."
         }
-      ]
+      ],
+      "audioHash": "c155ac064e78"
     },
     "h8_l12_src": {
       "mode": "source_tour",
@@ -1468,7 +1493,8 @@
       "watchQuestion": {
         "watchCue": "Trace how the two separate red rebellion zones converge toward the river crossing.",
         "question": "If rebel numbers easily outnumbered royal troops in late 1536, why does this map help explain how Norfolk defeated the Pilgrimage through negotiation?"
-      }
+      },
+      "audioHash": "75de0b34385c"
     },
     "h8_l1_cameo": {
       "mode": "cameo_intro",
@@ -1512,7 +1538,8 @@
           "subtitle": "Eighteen-year-old Henry VIII immediately arrested his father’s hated tax collectors, married Catherine of Aragon, and dreamed of Agincourt glory. Who would do the grinding paperwork while the young king jousted?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "81c2c9f26daf"
     },
     "h8_l2_cameo": {
       "mode": "cameo_intro",
@@ -1556,7 +1583,8 @@
           "subtitle": "As Lord Chancellor and Cardinal Legate, Wolsey hauled arrogant nobles before Star Chamber and investigated enclosures. Yet what happened in 1525 when his Amicable Grant demanded unparliamentary cash?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "4d1a8ec6198d"
     },
     "h8_l3_cameo": {
       "mode": "cameo_intro",
@@ -1600,7 +1628,8 @@
           "subtitle": "Dwarfed by Francis I’s Valois France and Charles V’s Habsburg Empire, Wolsey staged glittering treaties at London in 1518 and the Field of Cloth of Gold. Could England stay kingmaker once Charles V crushed France at Pavia?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "5701bac3dc32"
     },
     "h8_l4_cameo": {
       "mode": "cameo_intro",
@@ -1644,7 +1673,8 @@
           "subtitle": "Look at Wolsey’s fatal bad timing: in May 1527 mutinous troops of Emperor Charles V—Catherine’s devoted nephew—sacked Rome and trapped Clement VII inside Castel Sant’Angelo. How could Clement possibly grant Henry’s wish?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "555eea61684d"
     },
     "h8_l5_cameo": {
       "mode": "cameo_intro",
@@ -1688,7 +1718,8 @@
           "subtitle": "When Campeggio suddenly adjourned Blackfriars in July for the Roman summer recess, Anne Boleyn and aristocratic rivals blamed Wolsey. How fast would praemunire charges strip the Cardinal of York?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "8ca5305aea9d"
     },
     "h8_l6_cameo": {
       "mode": "cameo_intro",
@@ -1732,7 +1763,8 @@
           "subtitle": "While Cranmer declared Catherine’s marriage void and crowned pregnant Anne Boleyn, lawyer Thomas Cromwell drafted the Act in Restraint of Appeals declaring England an “Empire.” How did Parliament replace the Pope?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "4098c8f95278"
     },
     "h8_l7_cameo": {
       "mode": "cameo_intro",
@@ -1776,7 +1808,8 @@
           "subtitle": "In April 1536 Anne clashed openly with Thomas Cromwell over foreign alliances and monastery revenues. Within weeks, musician Mark Smeaton and four courtiers stood accused of treasonous adultery. Was Cromwell orchestrating a judicial coup?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "71fc830983bd"
     },
     "h8_l8_cameo": {
       "mode": "cameo_intro",
@@ -1820,7 +1853,8 @@
           "subtitle": "Just weeks after being created Earl of Essex in April 1540, Cromwell had the Captain of the Guard rip the George medal from his neck in Council. How did Norfolk exploit Cleves and religion to destroy him?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "cac4e23fa1da"
     },
     "h8_l9_cameo": {
       "mode": "cameo_intro",
@@ -1864,7 +1898,8 @@
           "subtitle": "Cromwell and Cranmer placed English Great Bibles in every parish church in 1538—yet in 1539 Norfolk championed the Act of Six Articles defending transubstantiation by fire. What did Henry VIII himself actually believe?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "71822e980615"
     },
     "h8_l10_cameo": {
       "mode": "cameo_intro",
@@ -1908,7 +1943,8 @@
           "subtitle": "In 1534 More refused to swear the Oath of Succession repudiating papal authority, trusting legal silence would save his life. How did Cromwell’s 1534 Treason Act turn even unspoken refusal into high treason?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "41d9fe96b2c3"
     },
     "h8_l11_cameo": {
       "mode": "cameo_intro",
@@ -1952,7 +1988,8 @@
           "subtitle": "Between 1536 and 1540 Cromwell’s Valor Ecclesiasticus surveyors and commissioners closed over eight hundred monasteries, doubling Crown income overnight. Were abbeys dissolved for godly reform—or royal cash?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "01591cb83a11"
     },
     "h8_l12_cameo": {
       "mode": "cameo_intro",
@@ -1996,7 +2033,8 @@
           "subtitle": "Outnumbering Norfolk’s royal army five to one at Doncaster in December 1536, Aske accepted Henry’s pardon and promise of a northern Parliament. Why did disbanding peacefully seal the Pilgrims’ doom?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "fccffa110f50"
     }
   }
 }

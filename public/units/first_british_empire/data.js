@@ -1323,7 +1323,7 @@ export default {
         "safeguarding_impartiality": "Foreground Mughal Bengal's wealth, courtly sophistication, and political sovereignty before 1757 so South Asian history is never reduced to colonial victimhood, and handle the 1770 Bengal famine (up to ten million deaths worsened by unyielding Company tax extraction) with sober historical dignity.",
         "cornell_cue_prompt": "1600 Royal Charter • Mughal Firman & Factories • Plassey Bribe (Mir Jafar, 1757) • 1765 Bengal Diwani"
       },
-      "prologue": "In 1600, England was a minor island kingdom bowing humbly to Mughal emperors who ruled one of the richest realms on earth. Within 165 years, a private London trading firm raised armies and seized Bengal itself.",
+      "prologue": "In 1600, England was a small island kingdom far poorer than India’s mighty Mughal Empire. English crews came just to buy and sell, yet rising ambition soon tested how long peace could hold.",
       "video": [
         {
           "id": "oNWTXaOotEA",
@@ -3415,7 +3415,7 @@ export default {
         "safeguarding_impartiality": "Use humanising historical terminology throughout ('enslaved Africans' or 'captives' rather than defining people solely as 'slaves'). Never use classroom roleplay, physical space-cramping simulations, or mock auctions; examine the Charleston broadside (Source B), Brookes stowage plan (Source C), and 1781 Zong massacre forensically as historical indictments of planter greed while centring Olaudah Equiano's lived voice and dignity.",
         "cornell_cue_prompt": "Triangular Trade • Royal African Company Guineas • Middle Passage • 1781 Zong & Granville Sharp (1783)"
       },
-      "prologue": "For nearly two centuries, a three-legged Atlantic trade linked British metal workshops to West African ports and Caribbean sugar estates. Built on royal charters, chained holds, and courtroom law, that ruthless system turned human lives into cargo.",
+      "prologue": "From 1619, English estates across the sea craved cheap labour to clear land and tend crops. Soon British ports chased fast wealth in stolen lives, forcing a clash between profit and justice.",
       "video": [
         {
           "id": "PmQvofAiZGA",
@@ -5450,7 +5450,7 @@ export default {
         "safeguarding_impartiality": "Frame Edward Long's 1774 History of Jamaica extract explicitly as self-serving slaveholder ideology so pupils interrogate its provenance critically without internalising colonial stereotypes, and balance the harsh reality of sugar-mill mortality with proud emphasis on African tactical brilliance, music, and Queen Nanny's leadership.",
         "cornell_cue_prompt": "1655 Jamaica Seizure • Sugar Gang System • Everyday Sabotage • Queen Nanny & 1739 Maroon Treaty"
       },
-      "prologue": "After seizing Jamaica in 1655, Britain built a vast sugar machine driven by whips, boiling houses, and early death. Yet from cane fields to steep rainforest peaks, enslaved Africans forged defiance that humbled redcoat armies.",
+      "prologue": "By 1655, people taken across the ocean faced harsh forced labour on Britain’s warm new estates. Armed masters ruled through fear and pain, yet captives soon tested the limits of their power.",
       "video": [
         {
           "id": "MrJsmMpedQY",
@@ -7476,7 +7476,7 @@ export default {
         "stretch_challenge": "Ask higher-attaining pupils to connect Lesson 4 directly back to Lesson 1: how did the East India Company's corporate crisis in London and Bengal directly trigger the 1773 Tea Act crisis across the Atlantic in Boston Harbour?",
         "cornell_cue_prompt": "£133m War Debt & 1763 Line • 1765 Stamp Act Boycott • 1770 Boston Massacre • 342 Tea Chests (Dec 1773)"
       },
-      "prologue": "Beating France in 1763 left Britain deeply in debt and keen to tighten its grip across North America. Yet distant settlers with no elected MPs saw every new Westminster tax and boundary as an attack on their rights.",
+      "prologue": "By 1763, proud towns along the far Atlantic shore ran their own courts and daily affairs. Yet leaders in London soon moved to tighten their grip, testing how far royal rule could reach.",
       "video": [
         {
           "id": "3enVp7RVLFY",
@@ -9442,7 +9442,7 @@ export default {
         "safeguarding_impartiality": "Contextualise the historical archive title The Book of Negroes (1783, Source D) clearly as the original eighteenth-century military register of 3,000 emancipated Black Loyalists signed by Brigadier-General Samuel Birch, modelling modern respectful language ('Black Loyalists') in classroom discussion while celebrating their self-determined pursuit of freedom in Nova Scotia and Freetown.",
         "cornell_cue_prompt": "1775 Dunmore Proclamation • 1776 Jefferson Paradox • 1777 Saratoga & France • 1781 Yorktown & 3,000 Black Loyalists"
       },
-      "prologue": "Between 1775 and 1783, an uprising over tax turned into a global war that birthed the United States. Yet lofty claims of human equality collided directly with slavery—driving thousands of Black Loyalists toward British lines.",
+      "prologue": "By spring 1775, bitter rows over London rule had pushed New England to the brink of war. Weak local forces faced a vast empire, leaving all sides unsure whose freedom would survive the clash.",
       "video": [
         {
           "id": "LKJMWHCUoiw",
@@ -10611,7 +10611,7 @@ export default {
         "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg",
         "caption": "January Suchodolski, Legionaries at San Domingo (1845, National Museum in Warsaw MP 2606) — soldiers of the 1802 Saint-Domingue campaign during the birth of independent Haiti."
       },
-      "prologue": "Ending Britain’s slave trade took twenty fierce years across three connected fronts. From London print shops and family sugar bowls to rebel camps in Saint-Domingue, relentless pressure finally broke the planters’ grip in 1807.",
+      "prologue": "After 1783, Britain still drew great wealth from captive labour on its island estates. Yet bold voices at home and unrest abroad soon began to shake the planters’ world.",
       "did_you_know": "Britain lost more soldiers trying to re-enslave Saint-Domingue between 1793 and 1798—around 40,000 dead or incapacitated, mostly from yellow fever and guerrilla ambushes—than it had lost across the entire American Revolutionary War.",
       "do_now": {
         "type": "questions",
@@ -12140,7 +12140,7 @@ export default {
         "image": "/images/ks3_fbe/fbe_l7_banner_antislavery_convention_haydon.jpg",
         "caption": "Benjamin Robert Haydon, The Anti-Slavery Society Convention, 1840 (NPG 599) — Thomas Clarkson and emancipated Jamaican delegate Henry Beckford in London."
       },
-      "prologue": "Banning slave ships in 1807 left seven hundred thousand people trapped on British estates. It took three more decades of Caribbean strikes, massive petitions, and a shocking parliamentary payout to win full freedom in 1838.",
+      "prologue": "In 1807, Britain passed a new law to halt the buying and selling of people. Yet stopping that trade was only a start, with fierce battles ahead to win real freedom.",
       "did_you_know": "To fund the £20 million compensation payout to 46,000 slave-owners in 1833 (roughly 40% of the government’s entire annual budget), Britain took out a massive state loan that British taxpayers—including descendants of enslaved Caribbean citizens—did not finish paying off until 2015.",
       "do_now": {
         "type": "questions",

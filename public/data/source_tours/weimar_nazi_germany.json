@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:15)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:17)",
       "matchSourceIds": [
         "weimar_nazi_germany_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "EDEXCEL GCSE PAPER 3 • 1918–1939",
       "image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
       "audio": "/audio/source_tours/weimar_nazi_germany_unit_cover_voice.mp3",
+      "audioHash": "b96ac5aee616",
       "scoreAudio": "/audio/source_tours/weimar_nazi_germany_unit_cover_score.mp3",
+      "scoreHash": "34efa1514f3b",
       "credit": "Archival plates & museum artefacts: Bundesarchiv (Potsdam 1933 CC BY-SA 3.0 DE; Berlin-Spandau 1932), US National Archives NARA (Berlin 1918–19; Nuremberg 1937), BnF Gallica (Berlin 1923), Narodowe Archiwum Cyfrowe (Nuremberg 1935), Blohm+Voss Hamburg (1936), State Porcelain Manufactory Meissen, HL-senteret Oslo (CC BY-SA 4.0), The Olympic Museum Lausanne (CC BY-SA 4.0), Auckland War Memorial Museum (CC BY 4.0), USHMM (Public Domain) & Wikimedia Commons (Reichstag Fire 1933, Public Domain)",
-      "durationSec": 135.2,
+      "durationSec": 136.8,
       "openingTitle": {
         "eyebrow": "EDEXCEL GCSE PAPER 3 • 1918–1939",
         "title": "Weimar and Nazi Germany",
@@ -72,13 +74,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 10.74,
-          "durSec": 10.74,
+          "speechEndSec": 12.37,
+          "durSec": 12.37,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 83,
           "originY": 26,
-          "subtitle": "Picture Germany’s Weimar democracy falling. Brownshirt gangs blasting an army field marshal out of office—right?"
+          "subtitle": "When Weimar democracy collapsed, it is easy to imagine Brownshirt gangs blasting an old army field marshal out of office."
         },
         {
           "id": "b2",
@@ -89,9 +91,9 @@
           "image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "56% 14%",
-          "startSec": 10.82,
-          "speechStartSec": 10.82,
-          "speechEndSec": 19.23,
+          "startSec": 12.45,
+          "speechStartSec": 12.45,
+          "speechEndSec": 20.86,
           "durSec": 8.41,
           "isPullBack": true,
           "scale": 1.04,
@@ -110,9 +112,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "36% 38%",
           "startScale": 1.06,
-          "startSec": 19.23,
-          "speechStartSec": 19.37,
-          "speechEndSec": 29.14,
+          "startSec": 20.86,
+          "speechStartSec": 21,
+          "speechEndSec": 30.77,
           "durSec": 9.91,
           "isPullBack": false,
           "scale": 1.24,
@@ -142,9 +144,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 29.8,
-          "speechStartSec": 29.86,
-          "speechEndSec": 41.06,
+          "startSec": 31.43,
+          "speechStartSec": 31.49,
+          "speechEndSec": 42.69,
           "durSec": 11.26,
           "isPullBack": false,
           "scale": 1,
@@ -163,9 +165,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "48% 58%",
           "startScale": 1.08,
-          "startSec": 41.1,
-          "speechStartSec": 41.16,
-          "speechEndSec": 50.89,
+          "startSec": 42.73,
+          "speechStartSec": 42.79,
+          "speechEndSec": 52.52,
           "durSec": 9.79,
           "isPullBack": false,
           "scale": 1.26,
@@ -185,9 +187,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 50.91,
-          "speechStartSec": 50.97,
-          "speechEndSec": 63.13,
+          "startSec": 52.54,
+          "speechStartSec": 52.6,
+          "speechEndSec": 64.76,
           "durSec": 12.22,
           "isPullBack": false,
           "scale": 1.03,
@@ -206,9 +208,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "50% 26%",
           "startScale": 1.04,
-          "startSec": 63.19,
-          "speechStartSec": 63.25,
-          "speechEndSec": 74.83,
+          "startSec": 64.82,
+          "speechStartSec": 64.88,
+          "speechEndSec": 76.46,
           "durSec": 11.64,
           "isPullBack": false,
           "scale": 1.2,
@@ -238,10 +240,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 74.87,
-          "speechStartSec": 74.93,
-          "speechEndSec": 85,
-          "durSec": 10.13,
+          "startSec": 76.5,
+          "speechStartSec": 76.56,
+          "speechEndSec": 86.64,
+          "durSec": 10.14,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -270,10 +272,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 85.08,
-          "speechStartSec": 85.14,
-          "speechEndSec": 97.21,
-          "durSec": 12.13,
+          "startSec": 86.72,
+          "speechStartSec": 86.78,
+          "speechEndSec": 98.84,
+          "durSec": 12.12,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -293,9 +295,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 97.69,
-          "speechStartSec": 98.01,
-          "speechEndSec": 115.27,
+          "startSec": 99.32,
+          "speechStartSec": 99.64,
+          "speechEndSec": 116.9,
           "durSec": 17.58,
           "isPullBack": false,
           "scale": 1.03,
@@ -314,9 +316,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 44%",
           "startScale": 1.72,
-          "startSec": 115.57,
-          "speechStartSec": 116.12,
-          "speechEndSec": 131.36,
+          "startSec": 117.2,
+          "speechStartSec": 117.75,
+          "speechEndSec": 132.99,
           "durSec": 15.79,
           "isPullBack": true,
           "scale": 1,
@@ -368,7 +370,8 @@
           "originY": 68,
           "subtitle": "Scan the hats filling Unter den Linden: demobilised soldiers in flat army caps press shoulder to shoulder with civilians, unsure whether democracy can survive."
         }
-      ]
+      ],
+      "audioHash": "992b1b493558"
     },
     "wng_l01_cameo": {
       "mode": "cameo_intro",
@@ -411,7 +414,8 @@
           "originY": 50,
           "subtitle": "Yet Ebert's calm expression hid fierce anxiety. Within twenty-four hours, he struck the Ebert-Groener Pact, relying on conservative army generals to prevent communist revolution."
         }
-      ]
+      ],
+      "audioHash": "dd2c5607adb3"
     },
     "wng_l01_src": {
       "mode": "source_tour",
@@ -460,7 +464,8 @@
           "originY": 56,
           "subtitle": "Beside him crouch armed civilians in felt hats and flat caps. Street gunfire like this forced Germany's elected National Assembly to meet in quiet Weimar instead."
         }
-      ]
+      ],
+      "audioHash": "dae4471cdc03"
     },
     "wng_l02_banner": {
       "mode": "banner_intro",
@@ -504,7 +509,8 @@
           "originY": 58,
           "subtitle": "Watch the German townsfolk walking silently along the wet tramlines. Ordered into passive resistance, workers went on strike—while Berlin printed money to pay their wages."
         }
-      ]
+      ],
+      "audioHash": "b927fcba5e6c"
     },
     "wng_l02_cameo": {
       "mode": "cameo_intro",
@@ -547,7 +553,8 @@
           "originY": 26,
           "subtitle": "Behind him rise stone conference steps. Five months after this photograph, far-right Organisation Consul gunmen ambushed his open car in Berlin with grenades and submachine guns."
         }
-      ]
+      ],
+      "audioHash": "125c71c3f417"
     },
     "wng_l02_src": {
       "mode": "source_tour",
@@ -596,7 +603,8 @@
           "originY": 73,
           "subtitle": "Below, the reverse carries the same billion-mark surcharge. By November 1923, one loaf of bread cost two hundred billion marks, destroying middle-class life savings overnight."
         }
-      ]
+      ],
+      "audioHash": "6f5c5e5ad80f"
     },
     "wng_l03_banner": {
       "mode": "banner_intro",
@@ -640,7 +648,8 @@
           "originY": 52,
           "subtitle": "Alongside European envoys in tailored lounge suits, Stresemann guaranteed France and Belgium's western borders, paving Germany's entry into the League of Nations."
         }
-      ]
+      ],
+      "audioHash": "5aba6786851d"
     },
     "wng_l03_cameo": {
       "mode": "cameo_intro",
@@ -683,7 +692,8 @@
           "originY": 66,
           "subtitle": "Look at the long evening shadows slanting across the carpet. Stresemann himself warned that Germany was 'dancing on a volcano' built on short-term American loans."
         }
-      ]
+      ],
+      "audioHash": "64fd6035a0e7"
     },
     "wng_l03_src": {
       "mode": "source_tour",
@@ -732,7 +742,8 @@
           "originY": 85,
           "subtitle": "At the foot, New York's Bankers Trust countersigns beside the red Reich eagle seal. Eight hundred million gold marks rebuilt German factories—until Wall Street crashed."
         }
-      ]
+      ],
+      "audioHash": "36134f279bf2"
     },
     "wng_l04_banner": {
       "mode": "banner_intro",
@@ -776,7 +787,8 @@
           "originY": 62,
           "subtitle": "Commuters, cyclists, and shoppers hurry past smart department stores on the right—yet outside booming cities, struggling farmers and conservatives resented modern Berlin."
         }
-      ]
+      ],
+      "audioHash": "5680b4cc4985"
     },
     "wng_l04_cameo": {
       "mode": "cameo_intro",
@@ -819,7 +831,8 @@
           "originY": 28,
           "subtitle": "Notice the stark, unadorned white backdrop. While Weimar's constitution freed artists from censorship, nationalist critics attacked Bauhaus modernism as rootless and 'degenerate'."
         }
-      ]
+      ],
+      "audioHash": "98c41e6a07e9"
     },
     "wng_l04_src": {
       "mode": "source_tour",
@@ -868,7 +881,8 @@
           "originY": 14,
           "subtitle": "Spot the human skull glowing inside the yellow lamp beside hanging Dresden newspapers. Weimar's 'New Objectivity' painters refused to glorify war—infuriating Nazi nationalists."
         }
-      ]
+      ],
+      "audioHash": "39a522cd2bb7"
     },
     "wng_l05_banner": {
       "mode": "banner_intro",
@@ -912,7 +926,8 @@
           "originY": 22,
           "subtitle": "Behind them stands Munich's royal square. Four months later, army intelligence sent Corporal Adolf Hitler to monitor a tiny fringe group: Anton Drexler's German Workers' Party."
         }
-      ]
+      ],
+      "audioHash": "92378609ba13"
     },
     "wng_l05_cameo": {
       "mode": "cameo_intro",
@@ -955,7 +970,8 @@
           "originY": 88,
           "subtitle": "Down on his dark lapel glints a small party pin. By July 1921, Hitler had ousted Anton Drexler and imposed the Führerprinzip—unchallenged personal command."
         }
-      ]
+      ],
+      "audioHash": "1d553e8c2faf"
     },
     "wng_l05_src": {
       "mode": "source_tour",
@@ -1004,7 +1020,8 @@
           "originY": 28,
           "subtitle": "Behind the table stand uniformed SA stormtroopers wearing war medals beside a party standard. Founded in August 1921, these 'Brownshirts' beat up rival speakers."
         }
-      ]
+      ],
+      "audioHash": "eb980806375c"
     },
     "wng_l06_banner": {
       "mode": "banner_intro",
@@ -1048,7 +1065,8 @@
           "originY": 86,
           "subtitle": "Gleaming brass tubas blare in the foreground. With fifty-five thousand party members itching for action, Hitler gambled on seizing power by force four nights later."
         }
-      ]
+      ],
+      "audioHash": "8507076a487a"
     },
     "wng_l06_cameo": {
       "mode": "cameo_intro",
@@ -1091,7 +1109,8 @@
           "originY": 75,
           "subtitle": "Look at the long ribbon bar on his chest. Even after marching straight into police gunfire, conservative treason judges acquitted Ludendorff completely in April 1924."
         }
-      ]
+      ],
+      "audioHash": "625046d39667"
     },
     "wng_l06_src": {
       "mode": "source_tour",
@@ -1140,7 +1159,8 @@
           "originY": 82,
           "subtitle": "Notice the halted Route 6 tram and trilby-hatted bystanders merely watching. Minutes later, state police bullets killed sixteen Nazis, teaching Hitler to seek power through elections."
         }
-      ]
+      ],
+      "audioHash": "c24b1e216860"
     },
     "wng_l07_banner": {
       "mode": "banner_intro",
@@ -1184,7 +1204,8 @@
           "originY": 46,
           "subtitle": "Walking on Hitler's right is a young female youth organiser. By tailoring messages to youth, farmers, the middle classes, and women, the Nazis won 230 Reichstag seats."
         }
-      ]
+      ],
+      "audioHash": "954dcf17e919"
     },
     "wng_l07_cameo": {
       "mode": "cameo_intro",
@@ -1227,7 +1248,8 @@
           "originY": 56,
           "subtitle": "Lacking a Reichstag majority, Brüning bypassed parliament using President Hindenburg's Article 48 decrees—sixty-six times by 1932—weakening democracy before Hitler ever took office."
         }
-      ]
+      ],
+      "audioHash": "1006ca1d557b"
     },
     "wng_l07_src": {
       "mode": "source_tour",
@@ -1276,7 +1298,8 @@
           "originY": 84,
           "subtitle": "Across the bottom stands a single giant word: 'HITLER'. By leaving promises deliberately vague, propaganda turned millions of desperate voters toward one strongman saviour."
         }
-      ]
+      ],
+      "audioHash": "d5b3676ba038"
     },
     "wng_l08_banner": {
       "mode": "banner_intro",
@@ -1320,7 +1343,8 @@
           "originY": 56,
           "subtitle": "Look at these pinstriped landowners and diplomats on their patterned rug. Determined to topple Schleicher in revenge, Papen secretly plotted to bring Hitler into coalition."
         }
-      ]
+      ],
+      "audioHash": "a4a1fc804312"
     },
     "wng_l08_cameo": {
       "mode": "cameo_intro",
@@ -1363,7 +1387,8 @@
           "originY": 84,
           "subtitle": "Reassured by Papen that conservatives would outnumber Nazis in cabinet and 'push Hitler into a corner', Hindenburg appointed him Chancellor on 30 January 1933."
         }
-      ]
+      ],
+      "audioHash": "84717e745451"
     },
     "wng_l08_src": {
       "mode": "source_tour",
@@ -1412,7 +1437,8 @@
           "originY": 88,
           "subtitle": "Below, both elites sing 'For he's a jolly good fellow' while muttering 'Confound him!'—spotting immediately that Papen's 'temporary' puppet could not be tamed."
         }
-      ]
+      ],
+      "audioHash": "f19653ef9107"
     },
     "wng_l09_banner": {
       "mode": "banner_intro",
@@ -1456,7 +1482,8 @@
           "originY": 28,
           "subtitle": "Before the charred wood cooled, Hitler persuaded Hindenburg to sign the Reichstag Fire Decree—suspending free speech, press freedom, and trial before arrest."
         }
-      ]
+      ],
+      "audioHash": "e9b90ee53f83"
     },
     "wng_l09_cameo": {
       "mode": "cameo_intro",
@@ -1499,7 +1526,8 @@
           "originY": 50,
           "subtitle": "Between them watches a steel-helmeted Reichswehr soldier. Staged by Goebbels, this show of humility helped persuade Centre and Nationalist deputies to pass the Enabling Act."
         }
-      ]
+      ],
+      "audioHash": "f1a9a4a424eb"
     },
     "wng_l09_src": {
       "mode": "source_tour",
@@ -1548,7 +1576,8 @@
           "originY": 66,
           "subtitle": "With Communist deputies barred and stormtroopers chanting outside, the Centre Party yielded. Only ninety-four Social Democrats voted no against 444, ending Weimar democracy."
         }
-      ]
+      ],
+      "audioHash": "58fd08803d5c"
     },
     "wng_l10_banner": {
       "mode": "banner_intro",
@@ -1592,7 +1621,8 @@
           "originY": 68,
           "subtitle": "Silver inkstands rest beside the treaty sheets. In return, Catholic bishops stayed out of German politics—yet within years the Nazis harassed priests and closed church schools."
         }
-      ]
+      ],
+      "audioHash": "fb5792cba095"
     },
     "wng_l10_cameo": {
       "mode": "cameo_intro",
@@ -1636,7 +1666,8 @@
           "originY": 58,
           "subtitle": "Together they expanded Dachau into a nationwide concentration camp network, using 'protective custody' and neighbourly denunciations to silence political and religious dissent."
         }
-      ]
+      ],
+      "audioHash": "7bdb2113dae3"
     },
     "wng_l10_src": {
       "mode": "source_tour",
@@ -1685,7 +1716,8 @@
           "originY": 22,
           "subtitle": "Beneath Nuremberg's Gothic church spire, crowds raise the Nazi salute. Yet six thousand Protestant pastors rejected Müller's interference, founding the rival Confessing Church."
         }
-      ]
+      ],
+      "audioHash": "2498c6a95f24"
     },
     "wng_l11_banner": {
       "mode": "banner_intro",
@@ -1729,7 +1761,8 @@
           "originY": 52,
           "subtitle": "Above marching columns with rolled packs, medieval timbered windows overflow with garlands, eagles, and onlookers—choreographed by Joseph Goebbels to make Nazi power feel irresistible."
         }
-      ]
+      ],
+      "audioHash": "6d96b7382496"
     },
     "wng_l11_cameo": {
       "mode": "cameo_intro",
@@ -1773,7 +1806,8 @@
           "originY": 52,
           "subtitle": "Look left at loose white pages littering the stones. Works by Jewish, pacifist, and socialist thinkers—from Albert Einstein to Erich Maria Remarque—were consigned to ash."
         }
-      ]
+      ],
+      "audioHash": "a88616b75e4e"
     },
     "wng_l11_src": {
       "mode": "source_tour",
@@ -1822,7 +1856,8 @@
           "originY": 71,
           "subtitle": "Read the city names printed across the tuning scale—Berlin, Munich, Cologne, Königsberg. Deliberately weak circuitry blocked distant foreign broadcasts like the BBC."
         }
-      ]
+      ],
+      "audioHash": "0bcb5bdba2de"
     },
     "wng_l12_banner": {
       "mode": "banner_intro",
@@ -1866,7 +1901,8 @@
           "originY": 82,
           "subtitle": "Just rows below stand uniformed party officials in peaked caps, showing why quiet non-conformity took immense courage when informers watched every workplace."
         }
-      ]
+      ],
+      "audioHash": "d0c336a3320e"
     },
     "wng_l12_cameo": {
       "mode": "cameo_intro",
@@ -1909,7 +1945,8 @@
           "originY": 88,
           "subtitle": "At the foot sits the bold ink signature 'Niemöller'. Former U-boat commander Pastor Martin Niemöller was arrested in 1937 and held in Sachsenhausen and Dachau."
         }
-      ]
+      ],
+      "audioHash": "4bd132531f5b"
     },
     "wng_l12_src": {
       "mode": "source_tour",
@@ -1958,7 +1995,8 @@
           "originY": 76,
           "subtitle": "Look closely at the round monogram and toothed border: only tiny type shifts betray the forgery. Being caught smuggling one meant prison or a concentration camp."
         }
-      ]
+      ],
+      "audioHash": "8ebd19bb48ea"
     },
     "wng_l13_banner": {
       "mode": "banner_intro",
@@ -2002,7 +2040,8 @@
           "originY": 52,
           "subtitle": "Notice the pinned-back hair, plain skirts, and absence of cosmetics, enforcing the Nazi slogan Kinder, Küche, Kirche—Children, Kitchen, and Church."
         }
-      ]
+      ],
+      "audioHash": "6c4f51ea837e"
     },
     "wng_l13_cameo": {
       "mode": "cameo_intro",
@@ -2045,7 +2084,8 @@
           "originY": 88,
           "subtitle": "Red lettering urges Germans to donate for 'Mother and Child'—yet marriage loans and welfare grants excluded Jewish families and those judged 'hereditarily diseased'."
         }
-      ]
+      ],
+      "audioHash": "c04e798277aa"
     },
     "wng_l13_src": {
       "mode": "source_tour",
@@ -2094,7 +2134,8 @@
           "originY": 48,
           "subtitle": "Beside the blue case rests a miniature everyday pin bar. Uniformed Hitler Youth members were ordered to salute any mother wearing it—even as rearmament pulled women back into factories."
         }
-      ]
+      ],
+      "audioHash": "f30d7a9ddf33"
     },
     "wng_l14_banner": {
       "mode": "banner_intro",
@@ -2138,7 +2179,8 @@
           "originY": 56,
           "subtitle": "Spot the sheathed belt knives and canvas water flasks strapped to their hips. Camping, map-reading, and rifle practice prepared these boys directly for the Wehrmacht."
         }
-      ]
+      ],
+      "audioHash": "56ab01205524"
     },
     "wng_l14_cameo": {
       "mode": "cameo_intro",
@@ -2181,7 +2223,8 @@
           "originY": 22,
           "subtitle": "Behind them rise packed stadium tiers. By March 1939, compulsory Youth Service decrees forced reluctant teenagers—though secret Edelweiss Pirates and Swing Youth still rebelled."
         }
-      ]
+      ],
+      "audioHash": "4b9ffa42b615"
     },
     "wng_l14_src": {
       "mode": "source_tour",
@@ -2230,7 +2273,8 @@
           "originY": 38,
           "subtitle": "While boys atop the podium trained for combat, BDM gymnastics, cooking, and racial hygiene lessons prepared girls aged fourteen to eighteen to bear healthy Aryan children."
         }
-      ]
+      ],
+      "audioHash": "238c3a9930af"
     },
     "wng_l15_banner": {
       "mode": "banner_intro",
@@ -2274,7 +2318,8 @@
           "originY": 46,
           "subtitle": "Yet glance along the upper deck rail: uniformed officials still supervise the voyage, and most ocean cruise berths actually went to middle-class officials rather than factory labourers."
         }
-      ]
+      ],
+      "audioHash": "826b00a13016"
     },
     "wng_l15_cameo": {
       "mode": "cameo_intro",
@@ -2317,7 +2362,8 @@
           "originY": 88,
           "subtitle": "While Autobahn builds and rearmament cut official joblessness near zero, Nazi figures hid sacked Jewish citizens, young men in labour service, and women."
         }
-      ]
+      ],
+      "audioHash": "1c4f659fff5c"
     },
     "wng_l15_src": {
       "mode": "source_tour",
@@ -2366,7 +2412,8 @@
           "originY": 68,
           "subtitle": "Hundreds of thousands paid five marks weekly under this emblem toward a 'People's Car'—yet factories switched to military vehicles in 1939 without delivering a single civilian car."
         }
-      ]
+      ],
+      "audioHash": "215b0500c203"
     },
     "wng_l16_banner": {
       "mode": "banner_intro",
@@ -2411,7 +2458,8 @@
           "originY": 74,
           "subtitle": "Nationwide, thousands of Jewish shops were smashed and thirty thousand Jewish men entered concentration camps. Days later, the regime fined Germany's Jewish community one billion marks."
         }
-      ]
+      ],
+      "audioHash": "2e8fc9f92478"
     },
     "wng_l16_cameo": {
       "mode": "cameo_intro",
@@ -2455,7 +2503,8 @@
           "originY": 42,
           "subtitle": "Beside the gangway waits a British policeman. Nearly ten thousand children reached safety before war broke out, while persecution inside Germany intensified relentlessly."
         }
-      ]
+      ],
+      "audioHash": "286c5780add2"
     },
     "wng_l16_src": {
       "mode": "source_tour",
@@ -2506,7 +2555,8 @@
           "originY": 66,
           "subtitle": "Their printed placards claim Germans are merely 'defending themselves'. From this 1933 boycott, state persecution escalated step by step to the 1935 Nuremberg Laws and 'Aryanisation' seizures."
         }
-      ]
+      ],
+      "audioHash": "c0789d210cc4"
     },
     "wng_kt1_wb_src_b": {
       "mode": "source_tour",
@@ -2558,7 +2608,8 @@
           "originY": 50,
           "subtitle": "Yet one crowded street snapshot cannot tell you why the army refused to fire—or how Berlin workers broke the putsch days later. How far does this photo capture Weimar’s 1919–23 crisis?"
         }
-      ]
+      ],
+      "audioHash": "9fec095b19c0"
     },
     "wng_kt1_wb_src_c": {
       "mode": "source_tour",
@@ -2610,7 +2661,8 @@
           "originY": 74,
           "subtitle": "A playful courtyard scene hides both the Ruhr trigger and who actually won or lost—from ruined savers to debt-free industrialists. How useful is it alongside Source B?"
         }
-      ]
+      ],
+      "audioHash": "33d0a495593f"
     },
     "wng_kt2_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -2640,7 +2692,8 @@
           "originY": 50,
           "subtitle": "Check Source B’s legal authority: an official Fourth Emergency Decree signed under Article 48 and printed in December 1931. Cutting civil salaries and unemployment relief proves democratic breakdown and why voters loathed the \"Hunger Chancellor.\" Yet a dry law only explains anger at Weimar. What own knowledge explains why desperate voters turned to the Nazis?"
         }
-      ]
+      ],
+      "audioHash": "e2c8cb1942e2"
     },
     "wng_kt2_wb_src_c": {
       "mode": "source_tour",
@@ -2692,7 +2745,8 @@
           "originY": 52,
           "subtitle": "Ordinary families watch from the pavement, yet faces alone never prove whether bystanders felt reassured or intimidated—nor why rural farmers backed Hitler. How useful is this alongside Source B?"
         }
-      ]
+      ],
+      "audioHash": "13ce2daea8d7"
     },
     "wng_kt3_wb_src_b": {
       "mode": "source_tour",
@@ -2744,7 +2798,8 @@
           "originY": 76,
           "subtitle": "Stamped VE 301 for 30 January 1933 beneath the Reich eagle, this state artefact proves propaganda reach—yet owning a radio never proves listeners believed every speech. How does it balance Source C?"
         }
-      ]
+      ],
+      "audioHash": "be7ecd6531fc"
     },
     "wng_kt3_wb_src_c_note": {
       "mode": "written_utility_note",
@@ -2774,7 +2829,8 @@
           "originY": 50,
           "subtitle": "Notice why this May 1936 Düsseldorf Gestapo file carries rare weight: it was an internal police record written for state eyes only, not public propaganda. Grocer Friedrich K.’s arrest after a neighbour’s tip-off proves how denunciations fed terror and Esterwegen camp. Yet one harsh case file shows how fear silenced critics, not how many Germans genuinely supported the regime—how do you weigh that limit?"
         }
-      ]
+      ],
+      "audioHash": "ec40fa2271d7"
     },
     "wng_kt4_wb_src_b": {
       "mode": "source_tour",
@@ -2826,7 +2882,8 @@
           "originY": 50,
           "subtitle": "Bold slogans and emblems reveal Nazi promises clearly, while hiding frozen hourly wages, longer shifts, and unbuilt People’s Cars. How far can you trust it beside Source C?"
         }
-      ]
+      ],
+      "audioHash": "31e5d9e9c4f4"
     },
     "wng_kt4_wb_src_c_note": {
       "mode": "written_utility_note",
@@ -2856,7 +2913,8 @@
           "originY": 50,
           "subtitle": "These July 1937 details—frozen hourly pay, heavy compulsory deductions, and 48-to-54-hour shifts—came from smuggled shop-floor informants across central Germany, compiled confidentially by Sopade to brief analysts rather than persuade crowds. Even so, outlawed Social Democrats in Prague wanted to highlight worker resentment over Nazi leisure schemes. How does testing that motive sharpen your Q3(a) judgement?"
         }
-      ]
+      ],
+      "audioHash": "dd912a4c464f"
     }
   }
 }

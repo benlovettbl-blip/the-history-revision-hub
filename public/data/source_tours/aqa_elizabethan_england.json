@@ -365,7 +365,9 @@
           "originY": 38,
           "subtitle": "Between 1568 and 1603, did Elizabeth’s reign truly forge a confident Golden Age—or a narrow survival built on propaganda, spies, and storm-tossed luck? Across four parts, you decide."
         }
-      ]
+      ],
+      "audioHash": "2bc969073595",
+      "scoreHash": "51f17eb5dc5e"
     },
     "aqaeliz_l01_banner": {
       "mode": "banner_intro",
@@ -408,7 +410,8 @@
           "originY": 50,
           "subtitle": "Without an all-powerful standing army, how did a young unmarried queen use palaces, patronage, and rival ministers to command England?"
         }
-      ]
+      ],
+      "audioHash": "a847f3d1874f"
     },
     "aqaeliz_l01_src_b": {
       "mode": "source_tour",
@@ -453,7 +456,8 @@
           "originY": 50,
           "subtitle": "Controlling who crossed those guarded corridors made Whitehall’s Presence Chamber the true marketplace of Elizabethan politics and ambition."
         }
-      ]
+      ],
+      "audioHash": "e133d58393f7"
     },
     "aqaeliz_l02_banner": {
       "mode": "banner_intro",
@@ -496,7 +500,8 @@
           "originY": 50,
           "subtitle": "Only MPs could vote extraordinary taxes—yet Elizabeth summoned Parliament just thirteen times in forty-four years. When did cooperation snap?"
         }
-      ]
+      ],
+      "audioHash": "3fa732ccdd64"
     },
     "aqaeliz_l02_src_d": {
       "mode": "source_tour",
@@ -541,7 +546,8 @@
           "originY": 50,
           "subtitle": "Lord Burghley ordered this pioneering survey so Westminster councillors could picture coasts, beacons, and Justice of the Peace jurisdictions at a glance."
         }
-      ]
+      ],
+      "audioHash": "3d501eb06cbd"
     },
     "aqaeliz_l03_banner": {
       "mode": "banner_intro",
@@ -584,7 +590,8 @@
           "originY": 50,
           "subtitle": "Yet courtiers whispered that a woman without a husband or son courted disaster. Why did Elizabeth refuse every royal match?"
         }
-      ]
+      ],
+      "audioHash": "e5288bf912a8"
     },
     "aqaeliz_l03_src_b": {
       "mode": "source_tour",
@@ -629,7 +636,8 @@
           "originY": 50,
           "subtitle": "Commissioned by disgraced courtier Sir Henry Lee when Elizabeth was nearly sixty, this timeless ivory icon turned royal ageing into ageless majesty."
         }
-      ]
+      ],
+      "audioHash": "a579c5ec22d0"
     },
     "aqaeliz_l04_banner": {
       "mode": "banner_intro",
@@ -672,7 +680,8 @@
           "originY": 50,
           "subtitle": "As old councillors died in the 1590s, did fierce faction fighting paralyse Elizabeth’s closing years—or prove her throne’s enduring resilience?"
         }
-      ]
+      ],
+      "audioHash": "3ecbe748a600"
     },
     "aqaeliz_l04_src_b": {
       "mode": "source_tour",
@@ -717,7 +726,8 @@
           "originY": 50,
           "subtitle": "Painted right around Essex’s desperate 1601 London revolt, this triumphant wedding cortege projected serene aristocratic harmony—hiding bitter monopolies and succession anxiety."
         }
-      ]
+      ],
+      "audioHash": "9871d777dfcb"
     },
     "aqaeliz_l05_banner": {
       "mode": "banner_intro",
@@ -760,7 +770,8 @@
           "originY": 50,
           "subtitle": "If gentry women built glass palaces across peaceful shires, did cottagers and labourers truly share England’s Elizabethan Golden Age?"
         }
-      ]
+      ],
+      "audioHash": "beb77750af37"
     },
     "aqaeliz_l05_src_b": {
       "mode": "source_tour",
@@ -805,7 +816,8 @@
           "originY": 50,
           "subtitle": "Over seventy new grammar schools opened under Elizabeth, lifting middling merchants’ sons toward law and court office—while leaving poor girls completely excluded."
         }
-      ]
+      ],
+      "audioHash": "98e64a2dd97c"
     },
     "aqaeliz_l05_src_d": {
       "mode": "source_tour",
@@ -850,7 +862,8 @@
           "originY": 50,
           "subtitle": "Painted in 1585 on the brink of Spanish war, this dazzling black-and-gold image proclaimed domestic stability and burgeoning merchant luxury at court."
         }
-      ]
+      ],
+      "audioHash": "10e268caf495"
     },
     "aqaeliz_l06_banner": {
       "mode": "banner_intro",
@@ -893,7 +906,8 @@
           "originY": 50,
           "subtitle": "Puritans damned plays as dens of sin and London’s Lord Mayor barred them inside city walls—so how did Bankside theatres become wildly popular?"
         }
-      ]
+      ],
+      "audioHash": "5955cec5ef31"
     },
     "aqaeliz_l06_plate_3": {
       "mode": "source_tour",
@@ -938,7 +952,8 @@
           "originY": 50,
           "subtitle": "Notice how three curved tiers of bench galleries rose above the standing yard—making Tudor drama affordable mass entertainment for apprentices and nobles alike."
         }
-      ]
+      ],
+      "audioHash": "9328c881654a"
     },
     "aqaeliz_l07_banner": {
       "mode": "banner_intro",
@@ -981,7 +996,8 @@
           "originY": 50,
           "subtitle": "When four catastrophic 1590s harvests rotted in endless rain while populations surged, why did Tudor fear of homeless wanderers rewrite charity law?"
         }
-      ]
+      ],
+      "audioHash": "c0dcce2ce793"
     },
     "aqaeliz_l07_src_b": {
       "mode": "source_tour",
@@ -1026,7 +1042,8 @@
           "originY": 50,
           "subtitle": "Sold in London’s Fleet Street bookshops, sensational pamphlets like Harman’s convinced alarmed magistrates that workless wanderers were organised tricksters rather than starving labourers."
         }
-      ]
+      ],
+      "audioHash": "faf9e3aef2ee"
     },
     "aqaeliz_l07_src_d": {
       "mode": "source_tour",
@@ -1071,7 +1088,8 @@
           "originY": 50,
           "subtitle": "Spenser’s verses satirised greedy landlords enclosing open grain fields for profitable sheep pasture—capturing genuine Tudor anger over rural evictions."
         }
-      ]
+      ],
+      "audioHash": "0f73dd9a0cbb"
     },
     "aqaeliz_l08_banner": {
       "mode": "banner_intro",
@@ -1114,7 +1132,8 @@
           "originY": 50,
           "subtitle": "What actually pulled Hawkins, Drake, and Raleigh into uncharted waters—patriotic exploration, Spanish silver coins, or human trafficking?"
         }
-      ]
+      ],
+      "audioHash": "36a3486ffc5a"
     },
     "aqaeliz_l08_src_b": {
       "mode": "source_tour",
@@ -1159,7 +1178,8 @@
           "originY": 50,
           "subtitle": "Drake mistook hospitality for native submission claiming New Albion for Elizabeth—making this 1599 European engraving vital evidence of cultural misunderstanding."
         }
-      ]
+      ],
+      "audioHash": "2ba76cfa845d"
     },
     "aqaeliz_l08_src_d": {
       "mode": "source_tour",
@@ -1204,7 +1224,8 @@
           "originY": 50,
           "subtitle": "Granted royal sanction on 31 December 1600, this corporate emblem signals England shifting from lone sea-dog piracy toward organised joint-stock Asian commerce."
         }
-      ]
+      ],
+      "audioHash": "5c1b988a1085"
     },
     "aqaeliz_l09_banner": {
       "mode": "banner_intro",
@@ -1247,7 +1268,8 @@
           "originY": 50,
           "subtitle": "Crowds cheered Elizabeth into Westminster—yet nearly every Catholic bishop voted against her new Church. Could her Middle Way silence Catholic resistance?"
         }
-      ]
+      ],
+      "audioHash": "602cdedf7abb"
     },
     "aqaeliz_l09_src_b": {
       "mode": "source_tour",
@@ -1292,7 +1314,8 @@
           "originY": 50,
           "subtitle": "When Pius V issued Regnans in Excelsis excommunicating Elizabeth in 1570, every loyal English Catholic suddenly faced an agonising choice between faith and treason."
         }
-      ]
+      ],
+      "audioHash": "43bf7138c7b2"
     },
     "aqaeliz_l09_src_d": {
       "mode": "source_tour",
@@ -1337,7 +1360,8 @@
           "originY": 50,
           "subtitle": "Allen’s seminary at Douai trained over four hundred young English missionaries after 1568, keeping Catholic devotion alive while terrifying Walsingham’s spies."
         }
-      ]
+      ],
+      "audioHash": "6b4d120644e1"
     },
     "aqaeliz_l10_banner": {
       "mode": "banner_intro",
@@ -1380,7 +1404,8 @@
           "originY": 50,
           "subtitle": "Horrified by European religious riots like Antwerp, Elizabeth drew an iron line against Puritan demands to strip bishops and robes. Could Puritans ever win?"
         }
-      ]
+      ],
+      "audioHash": "550d049da33b"
     },
     "aqaeliz_l10_src_a": {
       "mode": "source_tour",
@@ -1425,7 +1450,8 @@
           "originY": 50,
           "subtitle": "Printed just four years into Elizabeth’s reign, this bestselling Protestant woodcut showed Puritans what preaching-centred worship looked like—explaining why prophesyings mattered so fiercely."
         }
-      ]
+      ],
+      "audioHash": "8682f1e5c5c4"
     },
     "aqaeliz_l11_banner": {
       "mode": "banner_intro",
@@ -1468,7 +1494,8 @@
           "originY": 50,
           "subtitle": "Why did welcoming her dangerous Catholic cousin trap Elizabeth in nineteen agonising years of plots before ordering the executioner’s axe at Fotheringhay?"
         }
-      ]
+      ],
+      "audioHash": "4d6a68ae76fe"
     },
     "aqaeliz_l11_src_b": {
       "mode": "source_tour",
@@ -1513,7 +1540,8 @@
           "originY": 50,
           "subtitle": "Chivalric fantasies led elite Catholic youths like Babington into fatal traps—feeding directly into Walsingham’s 1586 beer-barrel sting that sealed Mary’s doom."
         }
-      ]
+      ],
+      "audioHash": "22c5e617d0e4"
     },
     "aqaeliz_l11_src_e": {
       "mode": "source_tour",
@@ -1558,7 +1586,8 @@
           "originY": 50,
           "subtitle": "Paying spies and codebreakers like Thomas Phelippes often from his own pocket, Walsingham uncovered both Throckmorton and Babington before assassins ever reached Whitehall."
         }
-      ]
+      ],
+      "audioHash": "115a34848121"
     },
     "aqaeliz_l12_banner": {
       "mode": "banner_intro",
@@ -1601,7 +1630,8 @@
           "originY": 50,
           "subtitle": "Philip II launched one hundred and thirty warships in July 1588—so why did superior English cannon, midnight fireships, or furious northern winds break his enterprise?"
         }
-      ]
+      ],
+      "audioHash": "a47fb4a29da0"
     },
     "aqaeliz_l12_src_b": {
       "mode": "source_tour",
@@ -1646,7 +1676,8 @@
           "originY": 50,
           "subtitle": "Though Elizabeth actually arrived at Tilbury after the Battle of Gravelines, this famous patriotic memory captures how vital national morale felt before storm news returned."
         }
-      ]
+      ],
+      "audioHash": "1a406a6599e0"
     },
     "aqaeliz_l12_src_d": {
       "mode": "source_tour",
@@ -1691,7 +1722,8 @@
           "originY": 50,
           "subtitle": "Because Spain’s crescent held unbroken across a whole Channel week, England could only shatter that steel shield once eight blazing fireships struck off Calais."
         }
-      ]
+      ],
+      "audioHash": "e8e66edbe39e"
     },
     "aqaeliz_l13_banner": {
       "mode": "banner_intro",
@@ -1734,7 +1766,8 @@
           "originY": 50,
           "subtitle": "How do physical sites—from Channel sandbanks to Kenilworth ruins and Stamford almshouses—expose Elizabethan power, faith, and fashion for Question 4?"
         }
-      ]
+      ],
+      "audioHash": "2756f4b9d09b"
     },
     "aqaeliz_l13_src_b": {
       "mode": "source_tour",
@@ -1779,7 +1812,8 @@
           "originY": 50,
           "subtitle": "From the air you trace Question 4’s core theme instantly: Dudley wrapped fragile glass Renaissance display around medieval military strength to court Queen Elizabeth."
         }
-      ]
+      ],
+      "audioHash": "e10a5f9ed9bc"
     },
     "aqaeliz_l13_src_c": {
       "mode": "source_tour",
@@ -1824,7 +1858,8 @@
           "originY": 50,
           "subtitle": "Modern 2027 study stresses Medina Sidonia begged Philip II for a fitter admiral, yet held Spain’s crescent intact until shallow Calais waters trapped Parma ashore."
         }
-      ]
+      ],
+      "audioHash": "4138a2926b93"
     }
   }
 }

@@ -331,7 +331,9 @@
           "originY": 48,
           "subtitle": "So how did tiny, arguing city-states change democracy, sport, medicine, and science forever? Follow the evidence across six enquiries and decide."
         }
-      ]
+      ],
+      "audioHash": "3871357b0a0a",
+      "scoreHash": "96cd23128bab"
     },
     "ks2_greece_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 54,
           "subtitle": "Spot those rugged ridges across the bay! Why did mountains split Ancient Greece into fierce rival city-states?"
         }
-      ]
+      ],
+      "audioHash": "9a82b9fedb71"
     },
     "ks2_greece_l1_src": {
       "mode": "source_tour",
@@ -424,7 +427,8 @@
           "originY": 18,
           "subtitle": "Spot the tiny peg-holes on their necks! Separate bronze or stone heads once stared straight down at approaching visitors."
         }
-      ]
+      ],
+      "audioHash": "445e0ded8ae4"
     },
     "ks2_greece_l2_banner": {
       "mode": "banner_intro",
@@ -468,7 +472,8 @@
           "originY": 62,
           "subtitle": "Yet rival Sparta had zero citizen voting and trained children for battle instead. Where would you rather grow up?"
         }
-      ]
+      ],
+      "audioHash": "4c35c0ebe780"
     },
     "ks2_greece_l2_cameo": {
       "mode": "cameo_intro",
@@ -512,7 +517,8 @@
           "subtitle": "Chiselled capital letters on the stone pillar spell out 'Pericles, son of Xanthippus, the Athenian'."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "01867171d9be"
     },
     "ks2_greece_l2_src": {
       "mode": "source_tour",
@@ -561,7 +567,8 @@
           "originY": 76,
           "subtitle": "Tiny pinholes around the cheek-guards held soft leather padding, though solid bronze walls made hearing orders tricky!"
         }
-      ]
+      ],
+      "audioHash": "f4ed939d2b15"
     },
     "ks2_greece_l3_banner": {
       "mode": "banner_intro",
@@ -605,7 +612,8 @@
           "originY": 38,
           "subtitle": "Forty thousand spectators packed these grassy banks every four years, pausing wars to honour Zeus on Mount Olympus!"
         }
-      ]
+      ],
+      "audioHash": "d9252de68b00"
     },
     "ks2_greece_l3_src": {
       "mode": "source_tour",
@@ -654,7 +662,8 @@
           "originY": 35,
           "subtitle": "Before firing the pot, the artist scratched fine lines through glossy black slip to draw manes, scales, and chariot horses."
         }
-      ]
+      ],
+      "audioHash": "0e08f28c7000"
     },
     "ks2_greece_l4_banner": {
       "mode": "banner_intro",
@@ -698,7 +707,8 @@
           "originY": 42,
           "subtitle": "On land and narrow sea straits, outnumbered Greeks used tight bottlenecks to trap Persia’s giant invading forces!"
         }
-      ]
+      ],
+      "audioHash": "30a5c282cfe9"
     },
     "ks2_greece_l4_cameo": {
       "mode": "cameo_intro",
@@ -742,7 +752,8 @@
           "subtitle": "Carved around 480 BC, people linked this statue to Spartan King Leonidas, who stood firm at Thermopylae."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "358027fc5d59"
     },
     "ks2_greece_l4_src": {
       "mode": "source_tour",
@@ -791,7 +802,8 @@
           "originY": 88,
           "subtitle": "Look at the silver ball balancing each spear! Whenever one guard fell, another stepped up so ten thousand stayed ready."
         }
-      ]
+      ],
+      "audioHash": "b423e6e7cbfc"
     },
     "ks2_greece_l5_banner": {
       "mode": "banner_intro",
@@ -835,7 +847,8 @@
           "originY": 32,
           "subtitle": "Across Greece, curious thinkers began testing maths, medicine, and human drama instead of blaming every mystery on angry gods!"
         }
-      ]
+      ],
+      "audioHash": "86b048af60b8"
     },
     "ks2_greece_l5_cameo": {
       "mode": "cameo_intro",
@@ -879,7 +892,8 @@
           "subtitle": "His name carved below still inspires the Hippocratic Oath, promising never to harm a patient on purpose!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "5611cfd69851"
     },
     "ks2_greece_l5_src": {
       "mode": "source_tour",
@@ -928,7 +942,8 @@
           "originY": 22,
           "subtitle": "Because only men acted on stage, moulded wavy hair like this turned male performers into queens and heroines."
         }
-      ]
+      ],
+      "audioHash": "4c8ffcc25604"
     },
     "ks2_greece_l6_banner": {
       "mode": "banner_intro",
@@ -972,7 +987,8 @@
           "originY": 78,
           "subtitle": "After Alexander the Great’s marches, Greek columns, language, and learning spread across three continents—and still shape our towns today!"
         }
-      ]
+      ],
+      "audioHash": "36361a0a0dbe"
     },
     "ks2_greece_l6_cameo": {
       "mode": "cameo_intro",
@@ -1016,7 +1032,8 @@
           "subtitle": "Millions of coins like this carried twenty-something King Alexander’s fearless image from Greece all the way to Egypt and India."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "5cd267dda23e"
     },
     "ks2_greece_l6_src": {
       "mode": "source_tour",
@@ -1065,7 +1082,8 @@
           "originY": 48,
           "subtitle": "Most ancient bronzes were melted down, yet this masterpiece survived two thousand years hidden beneath Aegean waves!"
         }
-      ]
+      ],
+      "audioHash": "d25541636ef6"
     }
   }
 }

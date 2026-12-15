@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1770–1901",
       "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
       "audio": "/audio/source_tours/aus_unit_cover_voice.mp3",
+      "audioHash": "4a88bcf2e7df",
       "scoreAudio": "/audio/source_tours/aus_unit_cover_score.mp3",
+      "scoreHash": "64c47fb3fb02",
       "credit": "Archival plates & museum artefacts: E. Phillips Fox (1902, NGV), Eora Rock Engraving (Sydney), Nathaniel Dance-Holland (1776, NMM), Lt. William Bradley (1788, SLNSW), Joseph Lycett (c. 1820, NLA), John Glover (1837, NGV), John Black Henderson (1854, SLNSW), Day of Mourning (1938, AIATSIS / SLNSW), National Museum of Australia, Libraries Tasmania & Field Museum (Public Domain / CC BY / CC BY-SA)",
-      "durationSec": 137.2,
+      "durationSec": 137.3,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1770–1901",
         "title": "The History of Australia",
@@ -77,13 +79,13 @@
           "startScale": 2.08,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 12.24,
-          "durSec": 12.24,
+          "speechEndSec": 12.36,
+          "durSec": 12.36,
           "isPullBack": false,
           "scale": 1.82,
           "originX": 40,
           "originY": 34,
-          "subtitle": "Picture Australia in 1770. A British captain stepping onto an empty beach to claim nobody’s land—right?"
+          "subtitle": "April 1770, Botany Bay. British textbooks long told this landing as a lone captain stepping onto an empty beach."
         },
         {
           "id": "b2",
@@ -94,9 +96,9 @@
           "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "44% 36%",
-          "startSec": 12.32,
-          "speechStartSec": 12.32,
-          "speechEndSec": 22.06,
+          "startSec": 12.44,
+          "speechStartSec": 12.44,
+          "speechEndSec": 22.18,
           "durSec": 9.74,
           "isPullBack": true,
           "scale": 1.03,
@@ -115,9 +117,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "55% 54%",
           "startScale": 1.08,
-          "startSec": 22.06,
-          "speechStartSec": 22.2,
-          "speechEndSec": 35.96,
+          "startSec": 22.18,
+          "speechStartSec": 22.32,
+          "speechEndSec": 36.08,
           "durSec": 13.9,
           "isPullBack": false,
           "scale": 1.24,
@@ -147,9 +149,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 36.62,
-          "speechStartSec": 36.68,
-          "speechEndSec": 46.95,
+          "startSec": 36.74,
+          "speechStartSec": 36.8,
+          "speechEndSec": 47.07,
           "durSec": 10.33,
           "isPullBack": false,
           "scale": 1,
@@ -168,9 +170,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "46% 62%",
           "startScale": 1.08,
-          "startSec": 46.99,
-          "speechStartSec": 47.05,
-          "speechEndSec": 58.03,
+          "startSec": 47.11,
+          "speechStartSec": 47.17,
+          "speechEndSec": 58.15,
           "durSec": 11.04,
           "isPullBack": false,
           "scale": 1.26,
@@ -190,9 +192,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 58.05,
-          "speechStartSec": 58.11,
-          "speechEndSec": 68.79,
+          "startSec": 58.17,
+          "speechStartSec": 58.23,
+          "speechEndSec": 68.91,
           "durSec": 10.74,
           "isPullBack": false,
           "scale": 1.03,
@@ -211,9 +213,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "52% 54%",
           "startScale": 1.08,
-          "startSec": 68.85,
-          "speechStartSec": 68.91,
-          "speechEndSec": 79.04,
+          "startSec": 68.97,
+          "speechStartSec": 69.03,
+          "speechEndSec": 79.16,
           "durSec": 10.19,
           "isPullBack": false,
           "scale": 1.28,
@@ -243,9 +245,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 79.08,
-          "speechStartSec": 79.14,
-          "speechEndSec": 90.24,
+          "startSec": 79.2,
+          "speechStartSec": 79.26,
+          "speechEndSec": 90.36,
           "durSec": 11.16,
           "isPullBack": false,
           "scale": 1,
@@ -275,9 +277,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 90.32,
-          "speechStartSec": 90.38,
-          "speechEndSec": 102.69,
+          "startSec": 90.44,
+          "speechStartSec": 90.5,
+          "speechEndSec": 102.81,
           "durSec": 12.37,
           "isPullBack": false,
           "scale": 1,
@@ -298,9 +300,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 103.17,
-          "speechStartSec": 103.49,
-          "speechEndSec": 118.43,
+          "startSec": 103.29,
+          "speechStartSec": 103.61,
+          "speechEndSec": 118.55,
           "durSec": 15.26,
           "isPullBack": false,
           "scale": 1.03,
@@ -319,9 +321,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 15%",
           "startScale": 1.46,
-          "startSec": 118.73,
-          "speechStartSec": 119.28,
-          "speechEndSec": 133.39,
+          "startSec": 118.85,
+          "speechStartSec": 119.4,
+          "speechEndSec": 133.51,
           "durSec": 14.66,
           "isPullBack": true,
           "scale": 1,
@@ -373,7 +375,8 @@
           "originY": 34,
           "subtitle": "High on the distant ridge, two Gweagal warriors raise spears to defend Country — showing this land was never empty when Britain claimed it."
         }
-      ]
+      ],
+      "audioHash": "54734b81bcfc"
     },
     "aus_l1_cameo": {
       "mode": "cameo_intro",
@@ -415,7 +418,8 @@
           "originY": 46,
           "subtitle": "Yet nine years later, Banks ignored what he saw at Kamay and told Parliament that Botany Bay would make an ideal convict colony."
         }
-      ]
+      ],
+      "audioHash": "9c48631da2ff"
     },
     "aus_l1_src": {
       "mode": "source_tour",
@@ -464,7 +468,8 @@
           "originY": 41,
           "subtitle": "Drawn aboard Endeavour without European clocks or compasses, Tupaia’s chart proves Pacific peoples possessed deep geographical science long before British arrival."
         }
-      ]
+      ],
+      "audioHash": "273528b275b8"
     },
     "aus_l2_banner": {
       "mode": "banner_intro",
@@ -508,7 +513,8 @@
           "originY": 64,
           "subtitle": "Beyond those headlands lay sheltered coves cared for by the Gadigal people of the Eora Nation — whose homeland was about to become a prison colony."
         }
-      ]
+      ],
+      "audioHash": "5a763be063e9"
     },
     "aus_l2_cameo": {
       "mode": "cameo_intro",
@@ -550,7 +556,8 @@
           "originY": 83,
           "subtitle": "Now read the unrolled paper in Phillip’s hand: labelled New South Wales 1787, it sketches fortress walls for Eora land Britain had barely seen."
         }
-      ]
+      ],
+      "audioHash": "2687aaea9920"
     },
     "aus_l2_src": {
       "mode": "source_tour",
@@ -599,7 +606,8 @@
           "originY": 74,
           "subtitle": "Down by the bay, neat striped fields labelled Farm cut straight into ancestral Gadigal hunting and fishing grounds without treaty or consent."
         }
-      ]
+      ],
+      "audioHash": "72248defb977"
     },
     "aus_l3_banner": {
       "mode": "banner_intro",
@@ -644,7 +652,8 @@
           "originY": 85,
           "subtitle": "In the bottom-right corner, an armed colonist cradles a flintlock musket beside a campfire, hinting at the violent Frontier Wars fought along this river."
         }
-      ]
+      ],
+      "audioHash": "376a184e8f4e"
     },
     "aus_l3_cameo": {
       "mode": "cameo_intro",
@@ -686,7 +695,8 @@
           "originY": 78,
           "subtitle": "In May 1801, King issued a government order offering a reward for Bidjigal warrior Pemulwuy dead or alive, before Pemulwuy was shot in 1802."
         }
-      ]
+      ],
+      "audioHash": "64d6b59a5e03"
     },
     "aus_l3_src": {
       "mode": "source_tour",
@@ -735,7 +745,8 @@
           "originY": 50,
           "subtitle": "Though British writers claimed European dress had assimilated him, Bennelong used diplomacy to navigate empire before returning home to lead his clan on Country."
         }
-      ]
+      ],
+      "audioHash": "19ac2f7b9db1"
     },
     "aus_l4_banner": {
       "mode": "banner_intro",
@@ -780,7 +791,8 @@
           "originY": 76,
           "subtitle": "Yet by 1837 this scene was an elegy from memory: Tasmania’s Black War and forced removals had already exiled Palawa clans from these hunting grounds."
         }
-      ]
+      ],
+      "audioHash": "a1b639f5c311"
     },
     "aus_l4_cameo": {
       "mode": "cameo_intro",
@@ -824,7 +836,8 @@
           "originY": 52,
           "subtitle": "Gripping his hunting spear in 1834, Woureddy negotiated peace to save his people — only for British officials to exile them to Wybalenna on Flinders Island."
         }
-      ]
+      ],
+      "audioHash": "6fd92661d994"
     },
     "aus_l4_src": {
       "mode": "source_tour",
@@ -875,7 +888,8 @@
           "originY": 80,
           "subtitle": "Below it, a white gunman is also hanged for shooting an Aboriginal man — yet in reality martial law shielded armed roving parties across Tasmania."
         }
-      ]
+      ],
+      "audioHash": "29941a8cb944"
     },
     "aus_l5_banner": {
       "mode": "banner_intro",
@@ -919,7 +933,8 @@
           "originY": 72,
           "subtitle": "The Eureka Stockade fell in twenty minutes, yet public anger forced colonial Victoria to abolish the hated licence and grant white male suffrage."
         }
-      ]
+      ],
+      "audioHash": "eb811f6dba06"
     },
     "aus_l5_cameo": {
       "mode": "cameo_intro",
@@ -961,7 +976,8 @@
           "originY": 68,
           "subtitle": "Shattered by a musket ball at Eureka, Lalor’s left arm was amputated in hiding — yet within a year, voters elected this former outlaw to Parliament."
         }
-      ]
+      ],
+      "audioHash": "4e9f19e897c2"
     },
     "aus_l5_src": {
       "mode": "source_tour",
@@ -1012,7 +1028,8 @@
           "originY": 52,
           "subtitle": "Shut out of colonial democracy and facing forced child removals, First Nations leaders launched Australia’s modern campaign for equal citizenship and land justice."
         }
-      ]
+      ],
+      "audioHash": "64dfc15287b2"
     },
     "aus_cf_macarthur_estate_1824": {
       "mode": "source_tour",
@@ -1059,7 +1076,8 @@
           "originY": 48,
           "subtitle": "Now scan right along the timber post-and-rail fences cutting across the cleared hillside. Every fenced acre of Merino sheep pasture replaced Darug yam fields and hunting Country."
         }
-      ]
+      ],
+      "audioHash": "e02361ada8e4"
     },
     "aus_cf_conciliation_1840": {
       "mode": "source_tour",
@@ -1107,7 +1125,8 @@
           "originY": 66,
           "subtitle": "Look right to Nuenonne diplomat Truganini gesturing beside a seated elder, kangaroo, and hunting dogs. Officials soon broke this promised temporary truce, locking families in permanent exile at Wybalenna."
         }
-      ]
+      ],
+      "audioHash": "936c48aef462"
     }
   }
 }

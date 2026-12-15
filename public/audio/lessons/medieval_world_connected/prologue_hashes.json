@@ -1,47 +1,47 @@
 {
   "version": 1,
   "clips": {
-    "l6_connected_worlds_before_1500_prologue": {
-      "hash": "0875dcfa48ea02cc",
-      "bytes": 95468,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T19:28:34.530Z"
-    },
-    "l1_baghdad_cairo_cordoba_prologue": {
-      "hash": "8f9bef0d7914a09e",
-      "bytes": 86156,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T10:27:55.842Z"
-    },
-    "l2_silk_roads_indian_ocean_prologue": {
-      "hash": "9ff9386b03d96268",
-      "bytes": 104396,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T19:28:34.146Z"
-    },
-    "l3_first_crusade_1095_1099_prologue": {
-      "hash": "58c7a351ccb85217",
-      "bytes": 75884,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T10:27:56.656Z"
-    },
     "l4_crusader_states_coexistence_prologue": {
-      "hash": "715187427dd5264e",
-      "bytes": 86060,
+      "hash": "9a4a3646229a4832",
+      "bytes": 68876,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T10:27:57.052Z"
+      "updatedAt": "2026-12-15T11:36:17.576Z"
     },
     "l5_mansa_musa_mali_timbuktu_prologue": {
-      "hash": "ac46bb4813f6aada",
-      "bytes": 89228,
+      "hash": "a51f2c0d4abc522f",
+      "bytes": 59372,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T10:27:57.467Z"
+      "updatedAt": "2026-12-15T11:36:17.907Z"
+    },
+    "l6_connected_worlds_before_1500_prologue": {
+      "hash": "ed95a18799a1be05",
+      "bytes": 67916,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:18.242Z"
+    },
+    "l1_baghdad_cairo_cordoba_prologue": {
+      "hash": "4d4a09a5c1cd1a7f",
+      "bytes": 61676,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:21.875Z"
+    },
+    "l2_silk_roads_indian_ocean_prologue": {
+      "hash": "dbe3d03dce8c1b5f",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:22.165Z"
+    },
+    "l3_first_crusade_1095_1099_prologue": {
+      "hash": "3d94533e29db5d6d",
+      "bytes": 67244,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:22.457Z"
     }
   }
 }

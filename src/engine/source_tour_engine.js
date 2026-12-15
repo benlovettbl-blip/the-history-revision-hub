@@ -1818,13 +1818,14 @@ export function openSourceTour(tourId) {
   modal.setAttribute('aria-labelledby', 'hrh-tour-modal-title');
 
   const imgUrl = getAssetUrl(tour.image);
-  const audioCacheBust = tour.durationSec ? `v=${encodeURIComponent(String(tour.durationSec))}` : '';
-  const withAudioVersion = (u) =>
-    !u || !audioCacheBust || u.startsWith('blob:') || u.startsWith('data:')
+  const voiceVer = tour.audioHash || tour.durationSec;
+  const scoreVer = tour.scoreHash || tour.audioHash || tour.durationSec;
+  const withAudioVersion = (u, ver) =>
+    !u || !ver || u.startsWith('blob:') || u.startsWith('data:')
       ? u
-      : `${u}${u.includes('?') ? '&' : '?'}${audioCacheBust}`;
-  const audioUrl = withAudioVersion(getAssetUrl(tour.audio));
-  const scoreAudioUrl = hasScore ? withAudioVersion(getAssetUrl(tour.scoreAudio)) : '';
+      : `${u}${u.includes('?') ? '&' : '?'}v=${encodeURIComponent(String(ver))}`;
+  const audioUrl = withAudioVersion(getAssetUrl(tour.audio), voiceVer);
+  const scoreAudioUrl = hasScore ? withAudioVersion(getAssetUrl(tour.scoreAudio), scoreVer) : '';
   const canFullscreen = Boolean(
     document.fullscreenEnabled ||
       document.webkitFullscreenEnabled ||
@@ -3759,9 +3760,10 @@ export function playWrittenUtilityNote(tourId, btnEl = null) {
   stopActiveSourceTourAudio();
 
   const rawNoteAudioUrl = getAssetUrl(tour.audio);
+  const noteVer = tour.audioHash || tour.durationSec;
   const noteAudioUrl =
-    tour.durationSec && rawNoteAudioUrl && !rawNoteAudioUrl.startsWith('blob:') && !rawNoteAudioUrl.startsWith('data:')
-      ? `${rawNoteAudioUrl}${rawNoteAudioUrl.includes('?') ? '&' : '?'}v=${encodeURIComponent(String(tour.durationSec))}`
+    noteVer && rawNoteAudioUrl && !rawNoteAudioUrl.startsWith('blob:') && !rawNoteAudioUrl.startsWith('data:')
+      ? `${rawNoteAudioUrl}${rawNoteAudioUrl.includes('?') ? '&' : '?'}v=${encodeURIComponent(String(noteVer))}`
       : rawNoteAudioUrl;
   const audio = new Audio(noteAudioUrl);
   audio.dataset.tourId = tourId;

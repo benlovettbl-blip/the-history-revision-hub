@@ -181,7 +181,7 @@
       "title": "Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)",
       "card_image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
       "card_position": "center 25%",
-      "prologue": "Between the two world wars, economic shock and street violence tested Europe’s young parliaments to breaking point. Across Italy, Russia, and Germany, millions surrendered hard-won democratic rights to ruthless dictators who promised order, work, and national pride.",
+      "prologue": "In 1918, four fallen empires gave way to young parliaments across a tired Europe. As street fights and hunger grew, rival strongmen tested what people would give up for order.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -1665,7 +1665,7 @@
       "title": "Enquiry 2: Appeasement & The Road to War (1933–1939)",
       "card_image": "/images/interwar_ww2/l02_b3_munich_conference_1938.jpg",
       "card_position": "center 25%",
-      "prologue": "Still haunted by the trenches of 1914, British and French leaders faced aggressive dictators while rearming late. From Geneva to Munich, ministers gambled on appeasement to spare Europe another war, leaving historians fiercely divided over their choices.",
+      "prologue": "By 1933, dictators ruled Rome and Berlin while London and Paris feared another trench war. Soon, British and French leaders faced a grim choice between giving way and risking fresh bloodshed.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -3158,7 +3158,7 @@
       "title": "Enquiry 3: 1940 Survival, Battle of Britain & The Blitz (1940–1941)",
       "card_image": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
       "card_position": "center 25%",
-      "prologue": "During 1940 and 1941, Britain faced Nazi Germany across a narrow strip of sea while cities braced for night raids. Behind official slogans of unity, survival rested on radar rooms, factories, secret codebreakers, and deeply unequal shelters.",
+      "prologue": "Since September 1939, Britain had stood under arms while the French border stayed strangely still. Soon that calm would break, testing how a small island could hold out against a ruthless enemy.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -4647,7 +4647,7 @@
       "title": "Enquiry 4: Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1944)",
       "card_image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
       "card_position": "center 25%",
-      "prologue": "What began as a European war expanded in 1941 into a global clash stretching from frozen Russian cities to Pacific seas. Over four relentless years, battles across land, desert, and ocean finally broke Nazi Germany’s military power.",
+      "prologue": "By the spring of 1941, German forces held mainland Europe from the Arctic coast to Greece. Soon the conflict spread across the globe, testing whether the Allies could ever turn the tide.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -6112,7 +6112,7 @@
       "title": "Enquiry 5: Global Empire & Commonwealth Forces in WWII (1939–1945)",
       "card_image": "/images/interwar_ww2/l05_b3_indian_west_african_training_1944.jpg",
       "card_position": "center 25%",
-      "prologue": "Britain’s war effort drew strength from five hundred million subjects across Asia, Africa, the Caribbean, and the Dominions. Their sacrifice proved vital to Allied victory from Burma to Normandy, yet wartime hardship also speeded the end of British rule.",
+      "prologue": "Behind the great battles from 1939 lay vast lands ruled from London across four oceans. Their courage shaped the fight, yet serving an empire raised sharp doubts about whose freedom came first.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -7590,7 +7590,7 @@
       "title": "Enquiry 6: The Pacific War, Hiroshima & 1945 Aftermath (1941–1945)",
       "card_image": "/images/interwar_ww2/l06_b4_hiroshima_cloud_1945.jpg",
       "card_position": "center 25%",
-      "prologue": "After Germany surrendered in May 1945, ferocious fighting still raged across Pacific islands until two atomic blasts flattened Hiroshima and Nagasaki. Those August days brought the Second World War to a devastating end and opened the nuclear Cold War.",
+      "prologue": "As war raged across Europe in late 1941, a new storm gathered over the Pacific. That clash would stretch across half the globe and leave hard questions over how peace was won.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,

@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1914–1919",
       "image": "/images/great_war_part2/gw2_l2_b2_flooded_trench_western_front_q4665.jpg",
       "audio": "/audio/source_tours/gw2_unit_cover_voice.mp3",
+      "audioHash": "6de6da25204c",
       "scoreAudio": "/audio/source_tours/gw2_unit_cover_score.mp3",
+      "scoreHash": "3739febb6a39",
       "credit": "Archival plates & museum artefacts: Imperial War Museums (Q 4665, Q 53285, Q 30069, Q 1302, Q 30018, Indian MG Crew), CWGC Thiepval Memorial (CC BY-SA 4.0), U.S. National Archives (Hall of Mirrors, 1919), Auckland War Memorial Museum (CC BY 4.0), Europeana 1914–1918 Sheffield Archive (CC BY-SA 3.0) & Kreis Wittlich Municipal Archive (Public Domain)",
-      "durationSec": 145.5,
+      "durationSec": 145.2,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1914–1919",
         "title": "The Great War: Apocalypse & Aftermath",
@@ -77,13 +79,13 @@
           "startScale": 1.95,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 11.23,
-          "durSec": 11.23,
+          "speechEndSec": 11,
+          "durSec": 11,
           "isPullBack": false,
           "scale": 1.65,
           "originX": 37,
           "originY": 38,
-          "subtitle": "Picture the First World War. Muddy trenches in France, barbed wire, and British Tommies enduring stalemate—right?"
+          "subtitle": "Say the First World War, and minds rush straight to muddy French trenches, barbed wire, and endless stalemate."
         },
         {
           "id": "b2",
@@ -94,9 +96,9 @@
           "image": "/images/great_war_part2/gw2_l2_b2_flooded_trench_western_front_q4665.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "40% 36%",
-          "startSec": 11.31,
-          "speechStartSec": 11.31,
-          "speechEndSec": 20.52,
+          "startSec": 11.08,
+          "speechStartSec": 11.08,
+          "speechEndSec": 20.29,
           "durSec": 9.21,
           "isPullBack": true,
           "scale": 1.04,
@@ -115,9 +117,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "52% 56%",
           "startScale": 1.06,
-          "startSec": 20.52,
-          "speechStartSec": 20.66,
-          "speechEndSec": 32.38,
+          "startSec": 20.29,
+          "speechStartSec": 20.43,
+          "speechEndSec": 32.15,
           "durSec": 11.86,
           "isPullBack": false,
           "scale": 1.24,
@@ -147,9 +149,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 33.04,
-          "speechStartSec": 33.1,
-          "speechEndSec": 46.02,
+          "startSec": 32.81,
+          "speechStartSec": 32.87,
+          "speechEndSec": 45.79,
           "durSec": 12.98,
           "isPullBack": false,
           "scale": 1,
@@ -168,9 +170,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "48% 52%",
           "startScale": 1.06,
-          "startSec": 46.06,
-          "speechStartSec": 46.12,
-          "speechEndSec": 59.32,
+          "startSec": 45.83,
+          "speechStartSec": 45.89,
+          "speechEndSec": 59.09,
           "durSec": 13.26,
           "isPullBack": false,
           "scale": 1.26,
@@ -190,9 +192,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 59.34,
-          "speechStartSec": 59.4,
-          "speechEndSec": 71.96,
+          "startSec": 59.11,
+          "speechStartSec": 59.17,
+          "speechEndSec": 71.73,
           "durSec": 12.62,
           "isPullBack": false,
           "scale": 1.03,
@@ -211,9 +213,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "44% 48%",
           "startScale": 1.08,
-          "startSec": 72.02,
-          "speechStartSec": 72.08,
-          "speechEndSec": 85.91,
+          "startSec": 71.79,
+          "speechStartSec": 71.85,
+          "speechEndSec": 85.68,
           "durSec": 13.89,
           "isPullBack": false,
           "scale": 1.26,
@@ -243,9 +245,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 85.95,
-          "speechStartSec": 86.01,
-          "speechEndSec": 97.29,
+          "startSec": 85.72,
+          "speechStartSec": 85.78,
+          "speechEndSec": 97.06,
           "durSec": 11.34,
           "isPullBack": false,
           "scale": 1,
@@ -275,9 +277,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 97.37,
-          "speechStartSec": 97.43,
-          "speechEndSec": 108.53,
+          "startSec": 97.14,
+          "speechStartSec": 97.2,
+          "speechEndSec": 108.3,
           "durSec": 11.16,
           "isPullBack": false,
           "scale": 1,
@@ -297,9 +299,9 @@
           "pauseAfterSec": 0.85,
           "objectPosition": "45% 22%",
           "startScale": 1.16,
-          "startSec": 109.01,
-          "speechStartSec": 109.33,
-          "speechEndSec": 123.64,
+          "startSec": 108.78,
+          "speechStartSec": 109.1,
+          "speechEndSec": 123.41,
           "durSec": 14.63,
           "isPullBack": false,
           "scale": 1.34,
@@ -318,9 +320,9 @@
           "scoreGain": 0.14,
           "objectPosition": "52% 54%",
           "startScale": 1.65,
-          "startSec": 123.94,
-          "speechStartSec": 124.49,
-          "speechEndSec": 141.68,
+          "startSec": 123.71,
+          "speechStartSec": 124.26,
+          "speechEndSec": 141.45,
           "durSec": 17.74,
           "isPullBack": true,
           "scale": 1,
@@ -372,7 +374,8 @@
           "originY": 61,
           "subtitle": "Clutching white canvas kitbags in everyday suits and flat caps, what persuaded these ordinary workers to leave home so eagerly?"
         }
-      ]
+      ],
+      "audioHash": "807c0fda1013"
     },
     "gw2_l1_cameo": {
       "mode": "cameo_intro",
@@ -416,7 +419,8 @@
           "subtitle": "While politicians promised victory by Christmas, this veteran soldier shocked the Cabinet by warning that Britain faced a brutal three-year war needing millions of men."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "d68edeb61d1a"
     },
     "gw2_l1_src": {
       "mode": "source_tour",
@@ -462,7 +466,8 @@
       "watchQuestion": {
         "watchCue": "Look at the wax seals and formal signatures before reading the bold bottom headline.",
         "question": "Britain actually had wider strategic fears about German naval power in 1914. Why did recruiters focus so heavily on broken promises to small Belgium instead?"
-      }
+      },
+      "audioHash": "25f62ba21791"
     },
     "gw2_l2_banner": {
       "mode": "banner_intro",
@@ -506,7 +511,8 @@
           "originY": 84,
           "subtitle": "Down in the foreground, steel-helmeted support troops crouch under heavy packs, waiting for the whistle that sends them into the barrage."
         }
-      ]
+      ],
+      "audioHash": "fd9915d65cb4"
     },
     "gw2_l2_cameo": {
       "mode": "cameo_intro",
@@ -550,7 +556,8 @@
           "subtitle": "Beneath his gleaming campaign stars lies our central debate: was Haig a callous butcher on the Somme, or a general learning industrial combined-arms warfare?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "fb762c4167d5"
     },
     "gw2_l2_src": {
       "mode": "source_tour",
@@ -596,7 +603,8 @@
       "watchQuestion": {
         "watchCue": "Notice the clean straight edges, dry drain, and calm soldier in this official diagram.",
         "question": "Why would using only an official army training manual give a misleading picture of daily life on the Western Front?"
-      }
+      },
+      "audioHash": "ecc7ef72db7d"
     },
     "gw2_l3_banner": {
       "mode": "banner_intro",
@@ -640,7 +648,8 @@
           "originY": 92,
           "subtitle": "Inscribed right onto the glass negative below, this landing opened a global war fought far beyond France by millions of troops across Britain’s empire."
         }
-      ]
+      ],
+      "audioHash": "d580e3a466cf"
     },
     "gw2_l3_cameo": {
       "mode": "cameo_intro",
@@ -684,7 +693,8 @@
           "subtitle": "Already sixty-nine in 1914, he refused to stay home, sailing to Flanders alongside over a million Indian soldiers who served across the war."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "6f88a1c13dd3"
     },
     "gw2_l3_src": {
       "mode": "source_tour",
@@ -730,7 +740,8 @@
       "watchQuestion": {
         "watchCue": "Look at the size of those stacked shells beside the men and supervising corporal.",
         "question": "Official war photographers carefully recorded Chinese labourers at Boulogne in 1917. Why were their contributions largely left out of post-war British memorials and parades?"
-      }
+      },
+      "audioHash": "aa92d45c5969"
     },
     "gw2_l4_banner": {
       "mode": "banner_intro",
@@ -774,7 +785,8 @@
           "originY": 31,
           "subtitle": "Spot the fire-and-explosion warning sign on the far-left pillar. Exactly one year later, an accidental blast inside this very factory killed 134 workers."
         }
-      ]
+      ],
+      "audioHash": "b0a3f36779c9"
     },
     "gw2_l4_cameo": {
       "mode": "cameo_intro",
@@ -818,7 +830,8 @@
           "subtitle": "Notice how the artist left the lower coat unfinished, capturing the restless speed of a Prime Minister governing every workplace, farm, and kitchen."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "0bf29fe64708"
     },
     "gw2_l4_src": {
       "mode": "source_tour",
@@ -864,7 +877,8 @@
       "watchQuestion": {
         "watchCue": "Look closely at the child’s name, village address, and printed rules on the cover.",
         "question": "Why did Britain’s government extend strict food rationing even to rural villages and small children just weeks before the war ended?"
-      }
+      },
+      "audioHash": "20f311814fad"
     },
     "gw2_l5_banner": {
       "mode": "banner_intro",
@@ -908,7 +922,8 @@
           "originY": 78,
           "subtitle": "Watch the crowd craning over chairs for a glimpse: were they witnessing a lasting world peace, or merely a twenty-year ceasefire?"
         }
-      ]
+      ],
+      "audioHash": "af4310a97405"
     },
     "gw2_l5_cameo": {
       "mode": "cameo_intro",
@@ -952,7 +967,8 @@
           "subtitle": "Having lived through two devastating German invasions of France, in 1870 and 1914, Clemenceau demanded harsh reparations and a permanently weakened neighbour."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "298fba6b1d1c"
     },
     "gw2_l5_src": {
       "mode": "source_tour",
@@ -998,7 +1014,8 @@
       "watchQuestion": {
         "watchCue": "Follow Clemenceau’s backward glance toward the weeping child hidden behind the heavy stone pillar.",
         "question": "Most British newspapers cheered harsh punishment for Germany in May 1919. Why did socialist cartoonist Will Dyson publish such a bleak warning instead?"
-      }
+      },
+      "audioHash": "1db004f15e7f"
     }
   }
 }

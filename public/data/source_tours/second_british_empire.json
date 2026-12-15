@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:17)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:20)",
       "matchSourceIds": [
         "second_british_empire_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1783–1965",
       "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
       "audio": "/audio/source_tours/sbe_unit_cover_voice.mp3",
+      "audioHash": "79f579a8d960",
       "scoreAudio": "/audio/source_tours/sbe_unit_cover_score.mp3",
+      "scoreHash": "cb545ed46a37",
       "credit": "Archival plates & museum artefacts: Walter Crane (1886, Boston Public Library / Leventhal Map Center), Royal Collection Trust (Portsmouth Fleet), Wellcome Collection (Indian Weaver, Rani Lakshmibai, Bellary Famine 1877), Adalbert von Rößler (Berlin Conference 1884), National Portrait Gallery (King Cetshwayo), Egyptian Press Archive (Cairo 1956), Birmingham Soho Mint, Royal Arsenal Woolwich, Science Museum / Wellcome Collection & Cooper Hewitt Smithsonian artefacts (Public Domain / CC0 / CC BY 4.0)",
-      "durationSec": 136.7,
+      "durationSec": 139.7,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1783–1965",
         "title": "The Second British Empire",
@@ -82,13 +84,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 11.35,
-          "durSec": 11.35,
+          "speechEndSec": 14.3,
+          "durSec": 14.3,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 48,
           "originY": 26,
-          "subtitle": "Picture the British Empire at its height. Neat pink borders on a world map—peaceful, tidy, permanent, right?"
+          "subtitle": "Neat pink borders painted across a Victorian world map—peaceful, orderly, permanent. That was the empire’s favourite illusion."
         },
         {
           "id": "b2",
@@ -99,9 +101,9 @@
           "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 72%",
-          "startSec": 11.43,
-          "speechStartSec": 11.43,
-          "speechEndSec": 20.64,
+          "startSec": 14.38,
+          "speechStartSec": 14.38,
+          "speechEndSec": 23.59,
           "durSec": 9.21,
           "isPullBack": true,
           "scale": 1.02,
@@ -120,9 +122,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "50% 64%",
           "startScale": 1.06,
-          "startSec": 20.64,
-          "speechStartSec": 20.78,
-          "speechEndSec": 32.3,
+          "startSec": 23.59,
+          "speechStartSec": 23.73,
+          "speechEndSec": 35.25,
           "durSec": 11.66,
           "isPullBack": false,
           "scale": 1.24,
@@ -152,9 +154,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 32.96,
-          "speechStartSec": 33.02,
-          "speechEndSec": 44.61,
+          "startSec": 35.91,
+          "speechStartSec": 35.97,
+          "speechEndSec": 47.56,
           "durSec": 11.65,
           "isPullBack": false,
           "scale": 1,
@@ -173,9 +175,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "62% 22%",
           "startScale": 1.08,
-          "startSec": 44.65,
-          "speechStartSec": 44.71,
-          "speechEndSec": 54.76,
+          "startSec": 47.6,
+          "speechStartSec": 47.66,
+          "speechEndSec": 57.71,
           "durSec": 10.11,
           "isPullBack": false,
           "scale": 1.28,
@@ -195,9 +197,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 54.78,
-          "speechStartSec": 54.84,
-          "speechEndSec": 64.37,
+          "startSec": 57.73,
+          "speechStartSec": 57.79,
+          "speechEndSec": 67.32,
           "durSec": 9.59,
           "isPullBack": false,
           "scale": 1.03,
@@ -216,9 +218,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "42% 36%",
           "startScale": 1.08,
-          "startSec": 64.43,
-          "speechStartSec": 64.49,
-          "speechEndSec": 74.54,
+          "startSec": 67.38,
+          "speechStartSec": 67.44,
+          "speechEndSec": 77.49,
           "durSec": 10.11,
           "isPullBack": false,
           "scale": 1.28,
@@ -248,9 +250,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 74.58,
-          "speechStartSec": 74.64,
-          "speechEndSec": 86.57,
+          "startSec": 77.53,
+          "speechStartSec": 77.59,
+          "speechEndSec": 89.52,
           "durSec": 11.99,
           "isPullBack": false,
           "scale": 1,
@@ -280,9 +282,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 86.65,
-          "speechStartSec": 86.71,
-          "speechEndSec": 99.1,
+          "startSec": 89.6,
+          "speechStartSec": 89.66,
+          "speechEndSec": 102.05,
           "durSec": 12.45,
           "isPullBack": false,
           "scale": 1,
@@ -303,9 +305,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 99.58,
-          "speechStartSec": 99.9,
-          "speechEndSec": 115.27,
+          "startSec": 102.53,
+          "speechStartSec": 102.85,
+          "speechEndSec": 118.22,
           "durSec": 15.69,
           "isPullBack": false,
           "scale": 1.03,
@@ -324,9 +326,9 @@
           "scoreGain": 0.14,
           "objectPosition": "62% 36%",
           "startScale": 1.65,
-          "startSec": 115.57,
-          "speechStartSec": 116.12,
-          "speechEndSec": 132.91,
+          "startSec": 118.52,
+          "speechStartSec": 119.07,
+          "speechEndSec": 135.86,
           "durSec": 17.34,
           "isPullBack": true,
           "scale": 1,
@@ -378,7 +380,8 @@
           "originY": 80,
           "subtitle": "Behind the red-hulled ship on the right sit Portsmouth’s stone storehouses and roperies — the industrial machine that kept Britain’s global trade lanes open."
         }
-      ]
+      ],
+      "audioHash": "00755db4e0cd"
     },
     "sbe_l1_cameo": {
       "mode": "cameo_intro",
@@ -421,7 +424,8 @@
           "originY": 68,
           "subtitle": "Eight years later, wearing the silver star on his coat, Nelson won Cape Trafalgar and gave Britain a century of unchallenged sea power."
         }
-      ]
+      ],
+      "audioHash": "7835df74a8bf"
     },
     "sbe_l1_src": {
       "mode": "source_tour",
@@ -470,7 +474,8 @@
           "originY": 76,
           "subtitle": "On the lower left, bent Indian porters haul heavy bales past an armed British soldier — quietly asking whose sweat truly sustained this empire."
         }
-      ]
+      ],
+      "audioHash": "0b5ba61ca04c"
     },
     "sbe_l2_banner": {
       "mode": "banner_intro",
@@ -514,7 +519,8 @@
           "originY": 84,
           "subtitle": "In the foreground, barefoot Bengali bearers carry shaded palanquins past tall palms, as Company rule reshapes India’s rich textile economy to serve Britain."
         }
-      ]
+      ],
+      "audioHash": "80cae655c27f"
     },
     "sbe_l2_cameo": {
       "mode": "cameo_intro",
@@ -557,7 +563,8 @@
           "originY": 64,
           "subtitle": "Clive shipped vast personal treasure back to Britain, sparking fierce parliamentary inquiries into how a private trading company plundered a whole province."
         }
-      ]
+      ],
+      "audioHash": "ce9d2724af89"
     },
     "sbe_l2_src": {
       "mode": "source_tour",
@@ -606,7 +613,8 @@
           "originY": 54,
           "subtitle": "Indian historian Ghulam Husain Khan recorded the truth: defeated in war, the Emperor was forced to sign inside Clive’s canvas army tent."
         }
-      ]
+      ],
+      "audioHash": "98e5a39916ce"
     },
     "sbe_l3_banner": {
       "mode": "banner_intro",
@@ -650,7 +658,8 @@
           "originY": 66,
           "subtitle": "Notice the Indian orderlies standing beside British officers: within months of this uprising, Parliament abolished the East India Company and imposed direct Crown rule."
         }
-      ]
+      ],
+      "audioHash": "0087cd8bc1e4"
     },
     "sbe_l3_cameo": {
       "mode": "cameo_intro",
@@ -693,7 +702,8 @@
           "originY": 58,
           "subtitle": "Astride her rearing white charger, she defied Company annexation to the death — becoming an enduring Indian symbol of resistance to British rule."
         }
-      ]
+      ],
+      "audioHash": "ea8558bdc503"
     },
     "sbe_l3_src": {
       "mode": "source_tour",
@@ -742,7 +752,8 @@
           "originY": 63,
           "subtitle": "Near Calcutta, short hatched lines show how little railway existed in 1857, prompting the Raj to expand rail tracks to rush troops inland."
         }
-      ]
+      ],
+      "audioHash": "bc032744804e"
     },
     "sbe_l4_banner": {
       "mode": "banner_intro",
@@ -786,7 +797,8 @@
           "originY": 55,
           "subtitle": "Just hours earlier at Isandlwana, Zulu regiments had wiped out a British column — fierce African resistance soon met with industrial machine guns."
         }
-      ]
+      ],
+      "audioHash": "018b62765c2b"
     },
     "sbe_l4_cameo": {
       "mode": "cameo_intro",
@@ -829,7 +841,8 @@
           "originY": 90,
           "subtitle": "Beneath the portrait sits his bold signature: Rhodes even stamped his own surname across southern African lands, naming his company colony Rhodesia."
         }
-      ]
+      ],
+      "audioHash": "538096dcbca5"
     },
     "sbe_l4_src": {
       "mode": "source_tour",
@@ -878,7 +891,8 @@
           "originY": 54,
           "subtitle": "Scan every seat around that table: not a single African ruler or envoy was invited while strangers drew borders across their continent."
         }
-      ]
+      ],
+      "audioHash": "2e3aa105016c"
     },
     "sbe_l5_banner": {
       "mode": "banner_intro",
@@ -922,7 +936,8 @@
           "originY": 80,
           "subtitle": "Tens of thousands of Egyptian labourers dug this canal in the foreground’s desert sands, yet six years later Britain bought control of Egypt’s shares."
         }
-      ]
+      ],
+      "audioHash": "af39b61d3671"
     },
     "sbe_l5_cameo": {
       "mode": "cameo_intro",
@@ -965,7 +980,8 @@
           "originY": 62,
           "subtitle": "Curzon praised British railways and administration as a civilising mission, even as severe famines and Indian nationalists challenged who empire truly served."
         }
-      ]
+      ],
+      "audioHash": "a8bf81a45438"
     },
     "sbe_l5_src": {
       "mode": "source_tour",
@@ -1014,7 +1030,8 @@
           "originY": 70,
           "subtitle": "On the lower left, a stout guard sits on sacks marked Gold behind a padlocked door, locking winged Hope away from Britain’s own workers."
         }
-      ]
+      ],
+      "audioHash": "199a889e59c6"
     },
     "sbe_cf_east_riches_1778": {
       "mode": "source_tour",
@@ -1065,7 +1082,8 @@
           "originY": 50,
           "subtitle": "On the right, Mercury directs porters carrying corded bales past an East Indiaman ship. Painted for Company directors, it hides tax force behind a myth of willing gifts."
         }
-      ]
+      ],
+      "audioHash": "7544d959558f"
     },
     "sbe_cf_bellary_famine_1877": {
       "mode": "source_tour",
@@ -1117,7 +1135,8 @@
           "originY": 62,
           "subtitle": "Scan right beneath the thatched huts. Hungry mothers, infants, and slumped villagers wait in the dust—engraved in 1877 while Indian wheat sailed for Britain."
         }
-      ]
+      ],
+      "audioHash": "e569e70f6431"
     },
     "sbe_l6_banner": {
       "mode": "banner_intro",
@@ -1161,7 +1180,8 @@
           "originY": 74,
           "subtitle": "Down around the car, army berets and ordinary street crowds surge together. President Nasser has just seized the Suez Canal — how will Britain answer?"
         }
-      ]
+      ],
+      "audioHash": "abb0f538b7be"
     },
     "sbe_l6_cameo": {
       "mode": "cameo_intro",
@@ -1204,7 +1224,8 @@
           "originY": 62,
           "subtitle": "In March 1957, Ghana became the first sub-Saharan colony to break free from British rule. Could London stop the wave that followed?"
         }
-      ]
+      ],
+      "audioHash": "e4188734dcce"
     },
     "sbe_l6_src": {
       "mode": "source_tour",
@@ -1250,7 +1271,8 @@
           "originY": 44,
           "subtitle": "Yet that towering black plume hides a political disaster. Furious American financial pressure forced Britain to retreat within days — ending its days as a solo superpower."
         }
-      ]
+      ],
+      "audioHash": "dd1f5bdfb3b9"
     }
   }
 }

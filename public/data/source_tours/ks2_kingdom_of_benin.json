@@ -331,7 +331,9 @@
           "originY": 48,
           "subtitle": "So how did the Kingdom of Benin earn admiration across West Africa and the world—and why do its stolen bronzes and living Edo craft still matter today? Look past foreign sketches and trace how Edo craft kept a living heritage alive."
         }
-      ]
+      ],
+      "audioHash": "3946c1e97dfc",
+      "scoreHash": "9c26d41c32ae"
     },
     "benin_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 66,
           "subtitle": "Over a thousand years ago, villagers dug huge red-earth ditches and walls here, uniting into the Kingdom of Benin."
         }
-      ]
+      ],
+      "audioHash": "1e4563018be7"
     },
     "benin_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "Around AD 1440, Ewuare rebuilt Benin City with wide streets, nine guarded gates, and royal craft guilds."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "1dcb1b565550"
     },
     "benin_l1_src": {
       "mode": "source_tour",
@@ -468,7 +472,8 @@
           "originY": 82,
           "subtitle": "Stacked clay bead rings circle the neck. Brass-casters placed terracotta heads on special altars to remember past leaders."
         }
-      ]
+      ],
+      "audioHash": "029ea147e71f"
     },
     "benin_l2_banner": {
       "mode": "banner_intro",
@@ -512,7 +517,8 @@
           "originY": 80,
           "subtitle": "At the front walk court handlers leading tame leopards on chains! How did Benin City grow so grand?"
         }
-      ]
+      ],
+      "audioHash": "5c59d9eb8625"
     },
     "benin_l2_cameo": {
       "mode": "cameo_intro",
@@ -556,7 +562,8 @@
           "subtitle": "Dozens of tight coral-bead rings form her royal collar, celebrating the first woman granted her own palace court."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "a173a5a4cd23"
     },
     "benin_l2_src": {
       "mode": "source_tour",
@@ -605,7 +612,8 @@
           "originY": 20,
           "subtitle": "Tucked into the top-right corner, a miniature horn-blower puffs a side-blown horn to announce the court’s arrival!"
         }
-      ]
+      ],
+      "audioHash": "993e102d52c1"
     },
     "benin_l3_banner": {
       "mode": "banner_intro",
@@ -649,7 +657,8 @@
           "originY": 36,
           "subtitle": "Every warrior, musician, and sword was sculpted first in soft beeswax. How did Igun Street masters turn wax into metal?"
         }
-      ]
+      ],
+      "audioHash": "f607ed1c0913"
     },
     "benin_l3_cameo": {
       "mode": "cameo_intro",
@@ -693,7 +702,8 @@
           "subtitle": "Under Oba Esigie in the 1500s, booming overseas trade brought tons of fresh brass to Benin’s royal workshops."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "2647eecb02d3"
     },
     "benin_l3_src": {
       "mode": "source_tour",
@@ -742,7 +752,8 @@
           "originY": 84,
           "subtitle": "Notice the braided ribbon pattern around its square base. Brass cockerels stood exclusively on royal altars honouring Benin’s Queen Mothers."
         }
-      ]
+      ],
+      "audioHash": "491e64823790"
     },
     "benin_l4_banner": {
       "mode": "banner_intro",
@@ -786,7 +797,8 @@
           "originY": 52,
           "subtitle": "During grand palace festivals, brass leopards stood beside the Oba. What was court and village life like across Benin?"
         }
-      ]
+      ],
+      "audioHash": "6e676d7094e6"
     },
     "benin_l4_cameo": {
       "mode": "cameo_intro",
@@ -830,7 +842,8 @@
           "subtitle": "Working solely by royal command, this hereditary guild shaped Benin’s greatest treasures across the centuries."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "f4c314c4e3cf"
     },
     "benin_l4_src": {
       "mode": "source_tour",
@@ -879,7 +892,8 @@
           "originY": 78,
           "subtitle": "Delicate loops pierce her collar below. Oba Esigie wore this mask at his waist to honour his mother’s protective wisdom."
         }
-      ]
+      ],
+      "audioHash": "dd6e28944c8e"
     },
     "benin_l5_banner": {
       "mode": "banner_intro",
@@ -923,7 +937,8 @@
           "originY": 46,
           "subtitle": "Inside Benin, the Oba strictly controlled every foreign deal. What goods made European visitors marvel at Benin City?"
         }
-      ]
+      ],
+      "audioHash": "ff4fbce66e57"
     },
     "benin_l5_cameo": {
       "mode": "cameo_intro",
@@ -968,7 +983,8 @@
           "subtitle": "Photographed here in a woven royal wrapper aboard ship, he faced forced British exile to Calabar with quiet dignity."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "96fb2e22c9db"
     },
     "benin_l5_src": {
       "mode": "source_tour",
@@ -1017,7 +1033,8 @@
           "originY": 45,
           "subtitle": "Benin’s smiths melted those very brass manillas down to cast royal plaques just like this one!"
         }
-      ]
+      ],
+      "audioHash": "ab3b30aed05e"
     },
     "benin_l6_banner": {
       "mode": "banner_intro",
@@ -1061,7 +1078,8 @@
           "originY": 57,
           "subtitle": "Along the shaded porch, visitors still gather at the living heart of Edo culture. Should Benin’s looted bronzes come home?"
         }
-      ]
+      ],
+      "audioHash": "2448920ec632"
     },
     "benin_l6_cameo": {
       "mode": "cameo_intro",
@@ -1105,7 +1123,8 @@
           "subtitle": "Surrounded by palace chiefs, the Oba leads Edo calls for stolen royal artworks to return to Nigeria."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "ec9919afdd7d"
     },
     "benin_l6_src": {
       "mode": "source_tour",
@@ -1156,7 +1175,8 @@
           "originY": 76,
           "subtitle": "Across the dusty ground lie hundreds of Benin’s historical brass plaques, soon shipped away and sold overseas."
         }
-      ]
+      ],
+      "audioHash": "bf16452fa5e0"
     }
   }
 }

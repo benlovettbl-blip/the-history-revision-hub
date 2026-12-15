@@ -331,7 +331,9 @@
           "originY": 42,
           "subtitle": "So did justice change through harsher fear—or through tithings, fairer courts, Peel’s Bobbies, and modern forensics? Examine every twist from curse tablets to crime labs—and judge what changed justice most."
         }
-      ]
+      ],
+      "audioHash": "e4a1c42fc435",
+      "scoreHash": "0e7abdcf1cb0"
     },
     "ks2_cp_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 50,
           "subtitle": "Here is our detective puzzle: Roman Britain had grand judges, yet zero police officers to chase thieves!"
         }
-      ]
+      ],
+      "audioHash": "bb656dacc3a1"
     },
     "ks2_cp_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "They dropped it into Bath’s steaming spring, begging goddess Sulis Minerva to punish whoever stole their cloak!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "54b7cd6656dd"
     },
     "ks2_cp_l1_src": {
       "mode": "source_tour",
@@ -469,7 +473,8 @@
           "originY": 49,
           "subtitle": "Spot the round bronze knob on the right tip. It stopped weights slipping while inspectors caught cheating traders!"
         }
-      ]
+      ],
+      "audioHash": "11670aac8b5d"
     },
     "ks2_cp_l2_banner": {
       "mode": "banner_intro",
@@ -513,7 +518,8 @@
           "originY": 57,
           "subtitle": "See the open doorway on the right? If someone shouted thief, ten neighbours had to drop everything and chase!"
         }
-      ]
+      ],
+      "audioHash": "05bb96c32dc5"
     },
     "ks2_cp_l2_cameo": {
       "mode": "cameo_intro",
@@ -557,7 +563,8 @@
           "subtitle": "Beside his knee rests a bossed shield. Alfred used silver wergild fines to stop angry family blood feuds."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "85d7341cce06"
     },
     "ks2_cp_l2_src": {
       "mode": "source_tour",
@@ -607,7 +614,8 @@
           "originY": 56,
           "subtitle": "Scan the brown ink lines below. They list exact shilling fines for hurts, from broken teeth to bruises!"
         }
-      ]
+      ],
+      "audioHash": "9ce3cc3f34a7"
     },
     "ks2_cp_l3_banner": {
       "mode": "banner_intro",
@@ -651,7 +659,8 @@
           "originY": 31,
           "subtitle": "From beneath these oak wings, royal judges rode out so every English county followed one shared Common Law."
         }
-      ]
+      ],
+      "audioHash": "933346b3a617"
     },
     "ks2_cp_l3_cameo": {
       "mode": "cameo_intro",
@@ -695,7 +704,8 @@
           "subtitle": "Check the bottom fold — there is zero pen signature! King John pressed a heavy beeswax seal instead."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "7fd9f87d9253"
     },
     "ks2_cp_l3_src": {
       "mode": "source_tour",
@@ -745,7 +755,8 @@
           "originY": 78,
           "subtitle": "Any runaway suspect who grabbed this heavy ring won thirty-seven days of safe church sanctuary before standing trial!"
         }
-      ]
+      ],
+      "audioHash": "b37f45b66bad"
     },
     "ks2_cp_l4_banner": {
       "mode": "banner_intro",
@@ -789,7 +800,8 @@
           "originY": 53,
           "subtitle": "Look along the River Thames to the low water-gate arch. Boats rowed prisoners straight beneath Traitors’ Gate!"
         }
-      ]
+      ],
+      "audioHash": "beff0b61c476"
     },
     "ks2_cp_l4_cameo": {
       "mode": "cameo_intro",
@@ -833,7 +845,8 @@
           "subtitle": "Beside it lies the detached candle cap. Fawkes needed hidden light near thirty-six barrels of explosive gunpowder!"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "ab5c6b31e7bc"
     },
     "ks2_cp_l4_src": {
       "mode": "source_tour",
@@ -883,7 +896,8 @@
           "originY": 76,
           "subtitle": "Spot the horned creature labelled Vinegar Tom below! Cheap printed pamphlets spread fearful rumours across 1640s villages."
         }
-      ]
+      ],
+      "audioHash": "c6aceb21441e"
     },
     "ks2_cp_l5_banner": {
       "mode": "banner_intro",
@@ -927,7 +941,8 @@
           "originY": 22,
           "subtitle": "See the steep wooded hills behind the ruins? Thick bushland and cold sea hemmed prisoners in naturally."
         }
-      ]
+      ],
+      "audioHash": "7faea6500622"
     },
     "ks2_cp_l5_cameo": {
       "mode": "cameo_intro",
@@ -971,7 +986,8 @@
           "subtitle": "Spot her calm folded hand. She started sewing work and a prison schoolroom so women and children had hope."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "925d4fcab932"
     },
     "ks2_cp_l5_src": {
       "mode": "source_tour",
@@ -1021,7 +1037,8 @@
           "originY": 49,
           "subtitle": "Follow the smooth barrel right to the muzzle. It fired just one shot, and rain could ruin the powder!"
         }
-      ]
+      ],
+      "audioHash": "85569e69a4fb"
     },
     "ks2_cp_l6_banner": {
       "mode": "banner_intro",
@@ -1065,7 +1082,8 @@
           "originY": 56,
           "subtitle": "Since 1829, uniformed police, reformed prisons, fingerprints, and DNA science have transformed how Britain solves crime!"
         }
-      ]
+      ],
+      "audioHash": "27d6087d254e"
     },
     "ks2_cp_l6_cameo": {
       "mode": "cameo_intro",
@@ -1109,7 +1127,8 @@
           "subtitle": "Read his name engraved along the bottom. Londoners nicknamed officers Peelers and Bobbies straight after Robert Peel!"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "bc95105995ee"
     },
     "ks2_cp_l6_src": {
       "mode": "source_tour",
@@ -1159,7 +1178,8 @@
           "originY": 24,
           "subtitle": "Spot the eight-sided tower on the left. From its windows, the governor watched every prison yard at once!"
         }
-      ]
+      ],
+      "audioHash": "d1785d288027"
     }
   }
 }

@@ -357,7 +357,9 @@
           "originY": 48,
           "subtitle": "From Cyrus’s rise in 559 BC to the end of Xerxes’ reign in 465 BC: how did four Persian kings build and govern such a vast empire—and whose evidence should we trust most? You decide."
         }
-      ]
+      ],
+      "audioHash": "bb4a23336a1b",
+      "scoreHash": "f35d234b6cef"
     },
     "ocr_persia_l1_2_cyrus_cylinder": {
       "mode": "source_tour",
@@ -408,7 +410,8 @@
       "watchQuestion": {
         "watchCue": "Look for the pale triangular fragment slotted cleanly back into the broken right-hand clay surface.",
         "question": "Why did Cyrus bury a Babylonian-language boast praising Marduk inside city walls rather than writing in Old Persian?"
-      }
+      },
+      "audioHash": "5302b3dba6c5"
     },
     "ocr_persia_l1_1_croesus_pyre": {
       "mode": "source_tour",
@@ -458,7 +461,8 @@
       "watchQuestion": {
         "watchCue": "Compare King Croesus’ calm wine offering above with his servant lighting the wooden pyre below.",
         "question": "Why might Athenian vase-painters around 500 BC portray a defeated Lydian king choosing dignified death over Persian captivity?"
-      }
+      },
+      "audioHash": "b885658f8f1f"
     },
     "ocr_persia_l1_3_pasargadae_guardian": {
       "mode": "source_tour",
@@ -508,7 +512,8 @@
       "watchQuestion": {
         "watchCue": "Look from the tall Egyptian crown above down across the four sweeping Mesopotamian stone wings.",
         "question": "What political message did borrowing Egyptian, Mesopotamian, and Elamite symbols send to visitors entering Cyrus’ Persian capital?"
-      }
+      },
+      "audioHash": "d1fe610feddd"
     },
     "ocr_persia_l2_1_phoenician_warship": {
       "mode": "source_tour",
@@ -558,7 +563,8 @@
       "watchQuestion": {
         "watchCue": "Follow the double banks of oarsmen beneath the row of shields and sharp bronze ram.",
         "question": "What strengths and hidden vulnerabilities did relying on conquered Phoenician and Ionian fleets create for Persian kings?"
-      }
+      },
+      "audioHash": "4ae3dcf96852"
     },
     "ocr_persia_l2_2_udjahorresnet": {
       "mode": "source_tour",
@@ -608,7 +614,8 @@
       "watchQuestion": {
         "watchCue": "Look closely at the lion-headed Persian bracelet clasped around this Egyptian priest’s left wrist.",
         "question": "Why should historians weigh an Egyptian collaborator’s self-praise carefully alongside Herodotus’ hostile tales of Cambyses?"
-      }
+      },
+      "audioHash": "b96c5e672cc7"
     },
     "ocr_persia_l2_3_bisitun_relief": {
       "mode": "source_tour",
@@ -658,7 +665,8 @@
       "watchQuestion": {
         "watchCue": "Compare Darius’ towering upright figure above fallen Gaumata with the row of smaller roped prisoners.",
         "question": "Why did Darius carve his version of 522 BC high up an unreachable cliff rather than inside a palace?"
-      }
+      },
+      "audioHash": "986779fb23a7"
     },
     "ocr_persia_l3_1_gold_daric": {
       "mode": "source_tour",
@@ -708,7 +716,8 @@
       "watchQuestion": {
         "watchCue": "Notice the crowned king kneeling in rapid motion while gripping both a bow and spear.",
         "question": "Why was striking a uniform gold coin across Lydia and Asia vital for Persian diplomacy as well as taxation?"
-      }
+      },
+      "audioHash": "e1131a449535"
     },
     "ocr_persia_l3_2_hoplite_kylix": {
       "mode": "source_tour",
@@ -758,7 +767,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the hoplite’s heavy round shield and bronze helmet with the Persian’s patterned cloth sleeve.",
         "question": "How does knowing this scene decorated an Athenian drinking cup affect how historians use it as battlefield evidence?"
-      }
+      },
+      "audioHash": "e870aa99c6c4"
     },
     "ocr_persia_l3_3_corinthian_helmet": {
       "mode": "source_tour",
@@ -808,7 +818,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the narrow eye slits and heavy nose-guard hammered from a single bronze sheet.",
         "question": "What does this helmet’s restricted vision and hearing reveal about the discipline a Greek phalanx needed at Marathon?"
-      }
+      },
+      "audioHash": "70f6b53507f4"
     },
     "ocr_persia_l4_1_xerxes_relief": {
       "mode": "source_tour",
@@ -858,7 +869,8 @@
       "watchQuestion": {
         "watchCue": "Compare Xerxes’ towering height and calm stride with the two smaller parasol bearers behind him.",
         "question": "How does Xerxes’ own serene palace image challenge the arrogant tyrant portrayed by Greek writers after Salamis?"
-      }
+      },
+      "audioHash": "2ed61db6900d"
     },
     "ocr_persia_l4_2_thermopylae_weapons": {
       "mode": "source_tour",
@@ -908,7 +920,8 @@
       "watchQuestion": {
         "watchCue": "Compare the heavy central spearheads with the dozens of small three-bladed arrowheads grouped above them.",
         "question": "What can excavated weapon shapes confirm about Thermopylae, and what questions must archaeology leave unanswered?"
-      }
+      },
+      "audioHash": "82299772a664"
     },
     "ocr_persia_l4_3_lenormant_trireme": {
       "mode": "source_tour",
@@ -958,7 +971,8 @@
       "watchQuestion": {
         "watchCue": "Trace the three stacked tiers of oar-shafts slicing downward beneath the synchronised upper rowers.",
         "question": "What does a marble monument glorifying Athenian citizen rowers suggest about how Salamis reshaped democracy inside Athens itself?"
-      }
+      },
+      "audioHash": "b5a0fd4d1b88"
     },
     "ocr_persia_l1_1_banner": {
       "mode": "banner_intro",
@@ -1002,7 +1016,8 @@
           "originY": 38,
           "subtitle": "Yet an obscure Persian ruler named Cyrus was marching straight towards these walls in winter. How could mountain horsemen topple the richest monarchy in Asia Minor?"
         }
-      ]
+      ],
+      "audioHash": "d740946fbd89"
     },
     "ocr_persia_l1_1_cameo": {
       "mode": "cameo_intro",
@@ -1046,7 +1061,8 @@
           "subtitle": "Before Cyrus rode out of Anshan, Persia was a modest highland kingdom. Where did the early Achaemenids acquire the gold, artisans, and ambition behind luxury like this?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "0aeeb2cf3da6"
     },
     "ocr_persia_l1_2_banner": {
       "mode": "banner_intro",
@@ -1090,7 +1106,8 @@
           "originY": 54,
           "subtitle": "Babylon’s baked-brick ramparts seemed impregnable, yet Cyrus’s troops entered the capital almost without fighting inside the walls. Why did Babylon’s own priesthood turn against King Nabonidus?"
         }
-      ]
+      ],
+      "audioHash": "4247bdb83ed4"
     },
     "ocr_persia_l1_2_cameo": {
       "mode": "cameo_intro",
@@ -1134,7 +1151,8 @@
           "subtitle": "By exalting the moon god Sin and spending ten years at desert Tayma, Nabonidus alienated Marduk’s powerful temple elite. Could Cyrus exploit that religious rift?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "2b04fa8d1315"
     },
     "ocr_persia_l1_3_banner": {
       "mode": "banner_intro",
@@ -1178,7 +1196,8 @@
           "originY": 56,
           "subtitle": "Though master of Sardis and Babylon, Cyrus refused to rest here in peace. What drove the aging conqueror north across the Jaxartes into nomadic steppe territory?"
         }
-      ]
+      ],
+      "audioHash": "e4b5ac1269fd"
     },
     "ocr_persia_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -1222,7 +1241,8 @@
           "subtitle": "Herodotus writes that Queen Tomyris of the Massagetae warned Cyrus never to cross into nomadic grazing lands. How reliable is that famous tale of royal hubris?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "f79d9228a8b2"
     },
     "ocr_persia_l2_1_banner": {
       "mode": "banner_intro",
@@ -1266,7 +1286,8 @@
           "originY": 36,
           "subtitle": "Cyrus’s son Cambyses II needed both desert guides and a Mediterranean battle fleet. How did Arabian camel caravans and Greek defectors crack Egypt’s defences wide open?"
         }
-      ]
+      ],
+      "audioHash": "5090a9b53be7"
     },
     "ocr_persia_l2_1_cameo": {
       "mode": "cameo_intro",
@@ -1310,7 +1331,8 @@
           "subtitle": "Polycrates had long been allied to Pharaoh Amasis, yet in 525 BC he abruptly offered forty triremes to Cambyses. Why did Aegean sea-lords abandon Egypt?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "967c7c30f889"
     },
     "ocr_persia_l2_2_banner": {
       "mode": "banner_intro",
@@ -1354,7 +1376,8 @@
           "originY": 52,
           "subtitle": "Yet Greek stories portray Cambyses in Egypt as a sacrilegious madman stabbing sacred bulls. Does Egyptian temple evidence confirm Herodotus, or expose hostile slander?"
         }
-      ]
+      ],
+      "audioHash": "f2ac5853c4de"
     },
     "ocr_persia_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -1398,7 +1421,8 @@
           "subtitle": "Herodotus claims Cambyses stabbed the living Apis bull in fury and mocked its priests. What did archaeologists actually find carved inside the underground Serapeum vaults?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "61465772a3ec"
     },
     "ocr_persia_l2_3_banner": {
       "mode": "banner_intro",
@@ -1442,7 +1466,8 @@
           "originY": 62,
           "subtitle": "Cambyses was dead, and Darius had just killed the reigning monarch inside a Median fortress. Did Darius unmask a Magian lookalike, or murder Cyrus’s real son?"
         }
-      ]
+      ],
+      "audioHash": "82b2b523cb37"
     },
     "ocr_persia_l2_3_cameo": {
       "mode": "cameo_intro",
@@ -1486,7 +1511,8 @@
           "subtitle": "Rebellions erupted across nine provinces the moment Darius seized power in 522 BC. How did a distant cousin of Cyrus turn crisis into a brand-new imperial dynasty?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "8cbebac0bad3"
     },
     "ocr_persia_l3_1_banner": {
       "mode": "banner_intro",
@@ -1530,7 +1556,8 @@
           "originY": 54,
           "subtitle": "Stretching from the Indus to the Aegean, Darius’s realm dwarfed every earlier empire. What administrative machinery kept satraps, taxes, and royal couriers under tight control?"
         }
-      ]
+      ],
+      "audioHash": "4ccc4e6ba88d"
     },
     "ocr_persia_l3_1_cameo": {
       "mode": "cameo_intro",
@@ -1574,7 +1601,8 @@
           "subtitle": "Greek writers imagined Persian subjects as voiceless slaves of the King. What do Persia’s own ration tablets reveal about paid labour, women supervisors, and state organisation?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "a85a2ef265b9"
     },
     "ocr_persia_l3_2_banner": {
       "mode": "banner_intro",
@@ -1618,7 +1646,8 @@
           "originY": 56,
           "subtitle": "Darius proclaimed that Ahura Mazda granted him dominion over “this wide earth.” Yet what happened when he bridged the Bosphorus in 513 BC to hunt Scythian nomads?"
         }
-      ]
+      ],
+      "audioHash": "4de1d4ec5422"
     },
     "ocr_persia_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -1662,7 +1691,8 @@
           "subtitle": "Two tapered incense burners separate the sacred monarch from a bowing official’s breath. How did ceremony, truth, and divine favour justify endless frontier expansion?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "6a4b7ca0e950"
     },
     "ocr_persia_l3_3_banner": {
       "mode": "banner_intro",
@@ -1706,7 +1736,8 @@
           "originY": 62,
           "subtitle": "After a botched expedition to Naxos left him facing Persian disgrace, Miletus’s deputy ruler Aristagoras sparked open rebellion. Why did Athens risk sending twenty ships to help?"
         }
-      ]
+      ],
+      "audioHash": "a0bc3163a911"
     },
     "ocr_persia_l3_3_cameo": {
       "mode": "cameo_intro",
@@ -1750,7 +1781,8 @@
           "subtitle": "Before leading Athens against Persia, Miltiades had ruled the Thracian Chersonese under Darius’s own authority. How did the Ionian Revolt turn frontier insiders into mortal enemies?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "1a12027f492c"
     },
     "ocr_persia_l4_1_banner": {
       "mode": "banner_intro",
@@ -1794,7 +1826,8 @@
           "originY": 42,
           "subtitle": "Outnumbered Athenian hoplites camped on the rocky Pentelic slopes above, split over whether to fight or wait for Sparta. Why did they suddenly charge at a run?"
         }
-      ]
+      ],
+      "audioHash": "e3384a2d10d7"
     },
     "ocr_persia_l4_1_cameo": {
       "mode": "cameo_intro",
@@ -1838,7 +1871,8 @@
           "subtitle": "Darius died in 486 BC while Egypt was in revolt and Athens remained unpunished. Would his son Xerxes abandon western expansion, or muster the whole empire?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "c11f848804eb"
     },
     "ocr_persia_l4_2_banner": {
       "mode": "banner_intro",
@@ -1882,7 +1916,8 @@
           "originY": 66,
           "subtitle": "King Leonidas held this bottleneck while Greek triremes guarded nearby Artemisium. Could geography blunt Xerxes’ vast numerical advantage, or only buy precious days?"
         }
-      ]
+      ],
+      "audioHash": "c2541bd7f5f0"
     },
     "ocr_persia_l4_2_cameo": {
       "mode": "cameo_intro",
@@ -1926,7 +1961,8 @@
           "subtitle": "Greek tragedy remembered Xerxes as an arrogant despot whipping the Hellespont waters. Yet how carefully had Persian engineers dug canals, bridged straits, and stockpiled grain?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "5761b8807ada"
     },
     "ocr_persia_l4_3_banner": {
       "mode": "banner_intro",
@@ -1970,7 +2006,8 @@
           "originY": 56,
           "subtitle": "From Salamis across the water, Greek sailors watched their city burn and argued fiercely over retreating to Corinth. How did Themistocles lure Persia’s fleet into narrow straits?"
         }
-      ]
+      ],
+      "audioHash": "3c0015db1782"
     },
     "ocr_persia_l4_3_cameo": {
       "mode": "cameo_intro",
@@ -2014,7 +2051,8 @@
           "subtitle": "When terrified Athenian envoys consulted Delphi in 480 BC, the oracle promised safety only inside a “wooden wall.” Did Apollo mean a thorn-palisade—or warships?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "1ba8be1da529"
     }
   }
 }

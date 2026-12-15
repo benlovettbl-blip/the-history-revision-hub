@@ -279,7 +279,7 @@ export default {
       "title": "Votes for Women: Suffragists, Suffragettes & 1918",
       "card_image": "/images/post_war_britain/canary_girls_chilwell_1917.jpg",
       "card_position": "center 20%",
-      "prologue": "At the start of the twentieth century, millions of British women paid taxes and raised families yet held zero parliamentary votes. Over two turbulent decades, peaceful lobbying, fierce street defiance, and total war forced Westminster to redraw British democracy.",
+      "prologue": "As Victoria's reign neared its end, women in Britain paid taxes yet held no vote at all. When polite requests failed to move MPs, campaigners had to choose how far they would go.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -2168,7 +2168,7 @@ export default {
       "title": "1945: Building the Welfare State & The NHS",
       "card_image": "/images/bevan_first_day_nhs_1948.jpg",
       "card_position": "center 30%",
-      "prologue": "Six years of total war shattered old Victorian beliefs that poverty and sickness were private failings. Between 1939 and 1948, wartime unity and a historic Labour landslide transformed Britain by building a universal Welfare State and free healthcare.",
+      "prologue": "Two decades after women won the vote, war once more threw rich and poor Britons together. As the fighting wore on, people began to ask whether peace should bring back the harsh old order.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -4113,7 +4113,7 @@ export default {
       "title": "The Empire Windrush & Caribbean Pioneers (1948–1959)",
       "card_image": "/images/empire_windrush_1948.jpg",
       "card_position": "center 40%",
-      "prologue": "Bombed-out post-war Britain urgently needed workers to rebuild its railways, buses, and new hospitals. Between 1948 and 1959, thousands of Caribbean citizens answered that call, testing the promise of equal British citizenship against everyday prejudice.",
+      "prologue": "As Britain built its new welfare state after the war, the country lacked people to run daily life. Turning to the Empire for help would soon test what sort of welcome awaited those who came.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -6194,7 +6194,7 @@ export default {
       "title": "The 1963 Bristol Bus Boycott & Race Relations Laws",
       "card_image": "/images/bristol_bus_boycott_mural.jpg",
       "card_position": "center 30%",
-      "prologue": "In 1963, refusing to hire a qualified Black or Asian worker broke no British law. When a state-owned bus company in Bristol defended its colour bar, local citizens launched a peaceful four-month boycott that shook Westminster and reshaped civil rights.",
+      "prologue": "Fifteen years after those first newcomers landed, Black and Asian Britons still met closed doors in daily work. Turning workers away by race broke no law, so campaigners faced a hard fight to win change.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -8085,7 +8085,7 @@ export default {
       "title": "Nuclear Fear, CND & Cold War Culture in Britain (1952–1983)",
       "card_image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
       "card_position": "center center",
-      "prologue": "During the Cold War, Britain joined the nuclear club as both a proud atomic power and a vulnerable island target. Between 1952 and 1983, secret state bunkers and survival leaflets collided with mass peace marches and women’s protest camps.",
+      "prologue": "While post-war Britain argued over rights at home, Cold War fear grew across the island. Leaders claimed new weapons kept the peace, yet many people feared they brought ruin closer.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -10152,7 +10152,7 @@ export default {
       "enquiry": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
       "enquiry_question": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
       "enquiryQuestion": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
-      "prologue": "Between 1967 and 1995, waves of ordinary Britons refused to wait patiently for Westminster to grant equality. Across car factories, Pride marches, picket lines, and London bus stops, grassroots solidarity forced Parliament to rewrite the law.",
+      "prologue": "By the late sixties, calls for civil rights in Britain stretched far beyond race alone. People held back by unfair pay and harsh rules now had to test how far the country would change.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "do_now": {

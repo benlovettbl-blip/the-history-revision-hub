@@ -3,29 +3,29 @@
   "unitId": "great_war_part2",
   "clips": {
     "lesson_1_enlistment_prologue": {
-      "hash": "402059eb649b890b8e52ca181686159655366f33cbbe61d178703d23f2e827db",
-      "bytes": 77228,
-      "updatedAt": "2026-12-12T22:41:13.549Z"
+      "hash": "f3ce5e3f4384fc6ec5d678daedfec8715d1d6194128ae4dab643931e115b67c4",
+      "bytes": 60332,
+      "updatedAt": "2026-12-15T11:40:59.673Z"
     },
     "lesson_2_trenches_haig_prologue": {
-      "hash": "4ed02c9367e7b345759289253af454f6dc567a7850833f4b45748a2212943947",
-      "bytes": 85868,
-      "updatedAt": "2026-12-12T22:41:14.078Z"
+      "hash": "f96cbc2bd66158cd0942810a71b8ec341515323ec277d9a7917af21534c6dee3",
+      "bytes": 63788,
+      "updatedAt": "2026-12-15T11:40:59.969Z"
     },
     "lesson_3_empire_troops_prologue": {
-      "hash": "79ae4f6816f8de78d6a08fc718b2796a320b2ff5c2ed22ecb4c367cda65ce566",
-      "bytes": 87308,
-      "updatedAt": "2026-12-12T22:41:15.242Z"
+      "hash": "9ade33b7129b6acd1787f364d55146446c1780f180528778659a5f1586851dad",
+      "bytes": 64076,
+      "updatedAt": "2026-12-15T11:41:00.245Z"
     },
     "lesson_4_home_front_dora_prologue": {
-      "hash": "7cd50a219e229d30e901d49ccd417442da032c7840a50758d0be4baad879204e",
-      "bytes": 86828,
-      "updatedAt": "2026-12-12T22:41:16.157Z"
+      "hash": "7aafbe4a6a7abb48b4c530ce5daa3304c77606783891ca296598a9b36fcacb08",
+      "bytes": 56588,
+      "updatedAt": "2026-12-15T11:41:00.518Z"
     },
     "lesson_5_versailles_prologue": {
-      "hash": "def4cab097a228e8ee28bb08911ca9fafb537cc7740c105c55ebe659683c2a44",
-      "bytes": 101420,
-      "updatedAt": "2026-12-12T22:41:17.208Z"
+      "hash": "ab671a7d88c6012425a28309392d3f3302b05bbbe2fd5324f09a1c2876cf04a0",
+      "bytes": 65036,
+      "updatedAt": "2026-12-15T11:41:00.824Z"
     }
   }
 }

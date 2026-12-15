@@ -1224,7 +1224,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
       "banner_position": "center 28%",
       "banner_caption": "Separate \"COLORED ADM. 10c\" outside staircase at a segregated cinema in Belzoni, Mississippi (FSA photograph, Public Domain).",
-      "prologue": "In 1954, state laws across the American South kept Black and white citizens apart from cradle to grave. When a Supreme Court ruling clashed with a teenager’s brutal murder in Mississippi, millions saw that paper rights alone could not bring justice.",
+      "prologue": "After the Second World War, harsh customs across the Deep South still ruled daily life. When people pushed back against that system, fierce anger tested whether the law could keep them safe.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l1_jim_crow_brown_till_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -1523,7 +1523,8 @@ window.UNIT_DATA = {
             "discussion_question": "Why did railway and bus signs humiliate travellers even before anyone spoke a word?"
           },
           "image": "/units/usa/assets/sources/colored-waiting-room-sign.jpg",
-          "caption": "Library of Congress Prints and Photographs Division, c. 1950s (Public Domain)."
+          "caption": "Library of Congress Prints and Photographs Division, c. 1950s (Public Domain).",
+          "studio_voice_label": "\"COLORED WAITING ROOM\" Sign at a…"
         },
         {
           "id": "l1_jim_crow_brown_till_source_b",
@@ -1544,7 +1545,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "All nine Supreme Court justices backed Warren’s short, plain-English ruling so state politicians could not claim the court was divided. **Class Discussion:** Why did Warren choose clear, direct language instead of complicated legal Latin?",
             "discussion_question": "Why did Warren choose clear, direct language instead of complicated legal Latin?"
-          }
+          },
+          "studio_voice_label": "Chief Justice Earl Warren in Bro…"
         },
         {
           "id": "l1_jim_crow_brown_till_source_c",
@@ -1567,7 +1569,8 @@ window.UNIT_DATA = {
             "discussion_question": "Why were trained lawyers like Marshall essential—yet unable to defeat Jim Crow on their own?"
           },
           "image": "/units/usa/assets/sources/thurgood_marshall_naacp_counsel.jpg",
-          "caption": "Adapted from Thurgood Marshall’s address as NAACP Chief Legal Counsel (1953); photograph from Library of Congress (Public Domain)."
+          "caption": "Adapted from Thurgood Marshall’s address as NAACP Chief Legal Counsel (1953); photograph from Library of Congress (Public Domain).",
+          "studio_voice_label": "Thurgood Marshall on Ending Segr…"
         },
         {
           "id": "l1_jim_crow_brown_till_source_d",
@@ -1588,7 +1591,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "No Black person had publicly accused a white person in a Tallahatchie County murder trial in living memory. **Class Discussion:** How does the jury’s 67-minute acquittal show the limits of Southern courts in 1955?",
             "discussion_question": "How does the jury’s 67-minute acquittal show the limits of Southern courts in 1955?"
-          }
+          },
+          "studio_voice_label": "Mose Wright Identifies the Kidna…"
         },
         {
           "id": "l1_jim_crow_brown_till_source_e",
@@ -1609,7 +1613,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "More than 50,000 people queued past Roberts Temple Church in Chicago before Jet magazine published the photographs. **Class Discussion:** Why did photographs in newspapers and magazines change public feeling faster than written speeches?",
             "discussion_question": "Why did photographs in newspapers and magazines change public feeling faster than written speeches?"
-          }
+          },
+          "studio_voice_label": "Mamie Till-Mobley Explains Why S…"
         }
       ],
       "tasks": [
@@ -2483,7 +2488,8 @@ window.UNIT_DATA = {
           "summary": "Insisted on an open-casket funeral for her fourteen-year-old son Emmett Till in September 1955, forcing America to confront racial terror."
         }
       ],
-      "cornell_cue_prompt": "Why was segregation so hard to break, and why did 1954–55 spark mass anger?"
+      "cornell_cue_prompt": "Why was segregation so hard to break, and why did 1954–55 spark mass anger?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_montgomery_little_rock",
@@ -2503,7 +2509,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
       "banner_position": "center 28%",
       "banner_caption": "Little Rock Central High School, Arkansas — focus of the September 1957 constitutional showdown (Library of Congress, Public Domain).",
-      "prologue": "In December 1955, one arrest on a Montgomery bus sparked a 381-day citywide boycott. Two years later, nine Black teenagers walking up the steps of Little Rock Central High forced a reluctant President to send in army paratroopers.",
+      "prologue": "By late 1955, court wins had still not changed everyday life in Southern towns. Local groups turned to bold protest, waiting to see if city halls or the White House would bend.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l2_montgomery_little_rock_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -2825,7 +2831,8 @@ window.UNIT_DATA = {
             "discussion_question": "Why did the famous later bus photograph of Parks (Dec 1956) and this Feb 1956 police photo send two very different messages?"
           },
           "image": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
-          "caption": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain)."
+          "caption": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+          "studio_voice_label": "Rosa Parks Being Fingerprinted a…"
         },
         {
           "id": "l2_montgomery_little_rock_source_b",
@@ -2846,7 +2853,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Robinson stayed up through the night with two students at Alabama State College running off thousands of flyers on college machines. **Class Discussion:** Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?",
             "discussion_question": "Why are women organisers like Jo Ann Robinson often left out of short summaries of the boycott?"
-          }
+          },
+          "studio_voice_label": "Women’s Political Council Boycot…"
         },
         {
           "id": "l2_montgomery_little_rock_source_c",
@@ -2869,7 +2877,8 @@ window.UNIT_DATA = {
             "discussion_question": "Does asking Black passengers to stay \"calm and friendly\" show tactical wisdom, unfair pressure, or both?"
           },
           "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
-          "caption": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain)."
+          "caption": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
+          "studio_voice_label": "MIA Instructions for Riding Inte…"
         },
         {
           "id": "l2_montgomery_little_rock_source_d",
@@ -2890,7 +2899,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Because Eckford’s family had no home telephone, she had not heard Daisy Bates’s message telling the nine students to arrive together with ministers. **Class Discussion:** How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?",
             "discussion_question": "How might this memory differ from a 1957 Arkansas newspaper editorial defending Governor Faubus?"
-          }
+          },
+          "studio_voice_label": "Elizabeth Eckford Faces the Mob…"
         },
         {
           "id": "l2_montgomery_little_rock_source_e",
@@ -2911,7 +2921,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Earlier that month, Eisenhower had told Southern leaders he personally worried about forcing integration too quickly. **Class Discussion:** Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?",
             "discussion_question": "Even if Eisenhower acted mainly to stop mob rule, why was sending the 101st Airborne still vital for civil rights?"
-          }
+          },
+          "studio_voice_label": "President Dwight Eisenhower Expl…"
         }
       ],
       "tasks": [
@@ -3784,7 +3795,8 @@ window.UNIT_DATA = {
           "summary": "Twenty-six-year-old Montgomery Baptist minister elected MIA spokesman who championed disciplined non-violent protest."
         }
       ],
-      "cornell_cue_prompt": "How did a city bus boycott and nine teenagers force Washington to intervene?"
+      "cornell_cue_prompt": "How did a city bus boycott and nine teenagers force Washington to intervene?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_sit_ins_freedom_rides",
@@ -3804,7 +3816,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
       "banner_position": "center 28%",
       "banner_caption": "The historic F. W. Woolworth building in Greensboro, North Carolina, where four student freshmen began the 1960 sit-in movement (Public Domain).",
-      "prologue": "In February 1960, four college freshmen sat down at a whites-only lunch counter in Greensboro and refused to leave. Within months, thousands of young activists launched sit-ins, formed SNCC, and rode segregated buses straight into Alabama mobs.",
+      "prologue": "By early 1960, promised reforms across the South still moved far too slowly. A new wave of students stepped forward, determined to see if calm courage could beat fierce hatred.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l3_sit_ins_freedom_rides_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -4117,7 +4129,8 @@ window.UNIT_DATA = {
             "discussion_question": "Why did student organisers tell sit-in volunteers to wear smart coats and carry school books?"
           },
           "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
-          "caption": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain)."
+          "caption": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain).",
+          "studio_voice_label": "Student Sit-In at a Woolworth Co…"
         },
         {
           "id": "l3_sit_ins_freedom_rides_source_b",
@@ -4138,7 +4151,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Before sitting at counters, Nashville students practised keeping calm while fellow students blew smoke or shouted insults at them. **Class Discussion:** How hard would it have been to follow these rules inside a hostile cafe in 1960?",
             "discussion_question": "How hard would it have been to follow these rules inside a hostile cafe in 1960?"
-          }
+          },
+          "studio_voice_label": "SNCC Statement of Purpose & Non-…"
         },
         {
           "id": "l3_sit_ins_freedom_rides_source_c",
@@ -4159,7 +4173,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Ella Baker had spent decades organising NAACP branches across the South before mentoring SNCC students in 1960. **Class Discussion:** Why did Baker worry that having one famous leader could weaken local protest groups?",
             "discussion_question": "Why did Baker worry that having one famous leader could weaken local protest groups?"
-          }
+          },
+          "studio_voice_label": "Ella Baker Urges \"More Than a Ha…"
         },
         {
           "id": "l3_sit_ins_freedom_rides_source_d",
@@ -4180,7 +4195,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Walter Bergman suffered permanent brain injury from the beating, while Jim Peck needed more than fifty stitches. **Class Discussion:** Why did interracial teams of Black and white riders riding together enrage Southern segregationists?",
             "discussion_question": "Why did interracial teams of Black and white riders riding together enrage Southern segregationists?"
-          }
+          },
+          "studio_voice_label": "Freedom Rider Jim Peck on the Bi…"
         },
         {
           "id": "l3_sit_ins_freedom_rides_source_e",
@@ -4201,7 +4217,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Robert Kennedy petitioned the ICC in May 1961 after the Anniston firebombing and Parchman arrests embarrassed the United States. **Class Discussion:** Would the ICC have acted in September 1961 without the 300+ Freedom Riders filling Parchman prison?",
             "discussion_question": "Would the ICC have acted in September 1961 without the 300+ Freedom Riders filling Parchman prison?"
-          }
+          },
+          "studio_voice_label": "Interstate Commerce Commission O…"
         }
       ],
       "tasks": [
@@ -5083,7 +5100,8 @@ window.UNIT_DATA = {
           "summary": "Led the 1960 Nashville sit-ins to victory and kept the 1961 Freedom Rides rolling after the Anniston firebombing."
         }
       ],
-      "cornell_cue_prompt": "Why did students and young activists transform the pace of civil rights protest?"
+      "cornell_cue_prompt": "Why did students and young activists transform the pace of civil rights protest?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_birmingham_march_washington",
@@ -5103,7 +5121,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/usa_march_on_washington_leaders.jpg",
       "banner_position": "center 28%",
       "banner_caption": "Civil rights leaders linking arms during the March on Washington for Jobs and Freedom, 28 August 1963 (NARA, Public Domain).",
-      "prologue": "In spring 1963, Martin Luther King entered Birmingham—the most fiercely segregated city in America—and gambled on a bold march of schoolchildren. Months later, a quarter of a million Americans stood before the Lincoln Memorial demanding Jobs and Freedom.",
+      "prologue": "By spring 1963, early wins on travel had still left big cities locked in fear. Campaigners now took on a fierce stronghold, gambling that mass protest could wake the nation.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l4_birmingham_march_washington_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -5413,7 +5431,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Eight white moderate clergymen had published a newspaper letter calling King’s Birmingham campaign \"unwise and untimely\". **Class Discussion:** How does King’s phrase \"justice too long delayed is justice denied\" echo the failure of Brown II (1955)?",
             "discussion_question": "How does King’s phrase \"justice too long delayed is justice denied\" echo the failure of Brown II (1955)?"
-          }
+          },
+          "studio_voice_label": "Martin Luther King Jr."
         },
         {
           "id": "l4_birmingham_march_washington_source_b",
@@ -5434,7 +5453,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Over 1,000 children were arrested in Birmingham in May 1963, packing city jails and juvenile holding pens. **Class Discussion:** Did civil rights leaders take an unfair risk using children in Birmingham, or was it the only way to save the campaign?",
             "discussion_question": "Did civil rights leaders take an unfair risk using children in Birmingham, or was it the only way to save the campaign?"
-          }
+          },
+          "studio_voice_label": "Teenager Audrey Faye Hendricks o…"
         },
         {
           "id": "l4_birmingham_march_washington_source_c",
@@ -5455,7 +5475,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Organisers asked 23-year-old John Lewis minutes before he spoke to trim sharper attacks on Kennedy’s Justice Department. **Class Discussion:** Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?",
             "discussion_question": "Why did older March leaders and young SNCC activists sometimes clash even on the day of \"I Have a Dream\"?"
-          }
+          },
+          "studio_voice_label": "John Lewis’s SNCC Warning at the…"
         },
         {
           "id": "l4_birmingham_march_washington_source_d",
@@ -5478,7 +5499,8 @@ window.UNIT_DATA = {
             "discussion_question": "Note that women activists received only a short \"Tribute\" on the Washington stage—what does that reveal about movement leadership in 1963?"
           },
           "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
-          "caption": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain)."
+          "caption": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
+          "studio_voice_label": "The March on Washington Crowd Al…"
         },
         {
           "id": "l4_birmingham_march_washington_source_e",
@@ -5499,7 +5521,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Southern senators talked for 83 days in a filibuster before northern Republicans and Democrats voted to close debate. **Class Discussion:** Why did civil rights activists celebrate on 2 July 1964 yet immediately return south to fight for the vote?",
             "discussion_question": "Why did civil rights activists celebrate on 2 July 1964 yet immediately return south to fight for the vote?"
-          }
+          },
+          "studio_voice_label": "Title II of the Civil Rights Act…"
         }
       ],
       "tasks": [
@@ -6364,7 +6387,8 @@ window.UNIT_DATA = {
           "summary": "Texan president who broke an 83-day Southern Senate filibuster to sign the landmark Civil Rights Act on 2 July 1964."
         }
       ],
-      "cornell_cue_prompt": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?"
+      "cornell_cue_prompt": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_selma_voting_rights",
@@ -6384,7 +6408,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
       "banner_position": "center 28%",
       "banner_caption": "Dr Martin Luther King Jr., Coretta Scott King, clergy, and children marching in Selma, Alabama (March 1965, Public Domain).",
-      "prologue": "The 1964 Civil Rights Act opened restaurants and buses, yet white officials in Alabama and Mississippi still blocked millions of Black citizens from the ballot box. It took Freedom Summer murders, Fannie Lou Hamer’s courage, and Bloody Sunday in Selma to force the 1965 Voting Rights Act.",
+      "prologue": "A landmark law had passed in Washington, yet power in the South barely moved. Without a fair voice at the ballot box, campaigners faced a dangerous struggle for real change.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l5_selma_voting_rights_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -6698,7 +6722,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "President Johnson called an unscheduled White House press conference to pull TV networks off Hamer’s live speech, yet stations replayed her words that evening. **Class Discussion:** Why was a Mississippi sharecropper speaking on national television such a shock to white party bosses in 1964?",
             "discussion_question": "Why was a Mississippi sharecropper speaking on national television such a shock to white party bosses in 1964?"
-          }
+          },
+          "studio_voice_label": "Fannie Lou Hamer Addresses the D…"
         },
         {
           "id": "l5_selma_voting_rights_source_b",
@@ -6719,7 +6744,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Some SNCC workers feared white students might dominate local groups, yet Moses judged the press spotlight essential. **Class Discussion:** What does Bob Moses’s bitter prediction—proven right when Goodman and Schwerner were killed alongside James Chaney—reveal about 1964 America?",
             "discussion_question": "What does Bob Moses’s bitter prediction—proven right when Goodman and Schwerner were killed alongside James Chaney—reveal about 1964 America?"
-          }
+          },
+          "studio_voice_label": "SNCC Organiser Bob Moses Explain…"
         },
         {
           "id": "l5_selma_voting_rights_source_c",
@@ -6740,7 +6766,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Lewis marched beside Hosea Williams at the front of 600 non-violent demonstrators intending to walk 54 miles to Montgomery. **Class Discussion:** Why did ABC television interrupting its Sunday night broadcast with footage from Selma change Congress’s mind?",
             "discussion_question": "Why did ABC television interrupting its Sunday night broadcast with footage from Selma change Congress’s mind?"
-          }
+          },
+          "studio_voice_label": "John Lewis on Bloody Sunday"
         },
         {
           "id": "l5_selma_voting_rights_source_d",
@@ -6761,7 +6788,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Martin Luther King Jr. watched the televised speech in Selma and reportedly wiped away a tear when Johnson spoke those four words. **Class Discussion:** How had Lyndon Johnson’s position shifted since President Eisenhower’s quiet caution in 1957?",
             "discussion_question": "How had Lyndon Johnson’s position shifted since President Eisenhower’s quiet caution in 1957?"
-          }
+          },
+          "studio_voice_label": "President Lyndon B. Johnson Addr…"
         },
         {
           "id": "l5_selma_voting_rights_source_e",
@@ -6784,7 +6812,8 @@ window.UNIT_DATA = {
             "discussion_question": "How much money was $3.00 to a poor Alabama family in 1966—and why were receipts like Alice Irby’s still a victory?"
           },
           "image": "/images/us_civil_rights/uscr_l5_s5_alice_irby_poll_tax_receipt_1966.jpg",
-          "caption": "United States Civil Service Commission Poll Tax Payment Certificate for Alice Irby, Selma, Alabama, 29 January 1966 (Smithsonian NMAAHC, CC0)."
+          "caption": "United States Civil Service Commission Poll Tax Payment Certificate for Alice Irby, Selma, Alabama, 29 January 1966 (Smithsonian NMAAHC, CC0).",
+          "studio_voice_label": "Alice Irby’s Selma Poll Tax Paym…"
         }
       ],
       "tasks": [
@@ -7675,7 +7704,8 @@ window.UNIT_DATA = {
           "summary": "Freedom Rider and SNCC chair beaten unconscious while leading marchers across Selma’s Edmund Pettus Bridge on Bloody Sunday."
         }
       ],
-      "cornell_cue_prompt": "Why was winning the vote even harder than passing the 1964 Civil Rights Act?"
+      "cornell_cue_prompt": "Why was winning the vote even harder than passing the 1964 Civil Rights Act?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l6_malcolm_x_black_power",
@@ -7695,7 +7725,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
       "banner_position": "center 28%",
       "banner_caption": "Dr Martin Luther King Jr. and Malcolm X meeting briefly at the US Capitol during the Civil Rights Bill debate (26 March 1964, Library of Congress, Public Domain).",
-      "prologue": "In northern cities like Chicago, Detroit, and Los Angeles, there were no \"White\" and \"Colored\" signs—yet poverty, rundown schools, and harsh policing trapped Black families in segregated districts. As urban riots erupted from 1965 to 1967, Malcolm X and the Black Power movement challenged King’s non-violence.",
+      "prologue": "After 1965, new laws still left deep poverty and raw anger across the land. Rival voices now asked whether peaceful marches could ever win jobs, safety, and respect.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l6_malcolm_x_black_power_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -8010,7 +8040,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Delivered weeks after leaving the Nation of Islam, this speech urged Black voters to unite politically instead of trusting white party promises. **Class Discussion:** Why did Malcolm X’s speech appeal especially to young people living in northern industrial cities?",
             "discussion_question": "Why did Malcolm X’s speech appeal especially to young people living in northern industrial cities?"
-          }
+          },
+          "studio_voice_label": "Malcolm X"
         },
         {
           "id": "l6_malcolm_x_black_power_source_b",
@@ -8033,7 +8064,8 @@ window.UNIT_DATA = {
             "discussion_question": "Why did newspapers in 1965 often focus only on the smoke and fires rather than the housing and policing causes underneath?"
           },
           "image": "/images/usa/kt2/usa_l2_4_s0_watts_avalon_blvd_fire_1965.jpg",
-          "caption": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0)."
+          "caption": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0).",
+          "studio_voice_label": "Aerial View of the Watts Uprisin…"
         },
         {
           "id": "l6_malcolm_x_black_power_source_c",
@@ -8054,7 +8086,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "By 1969, Panther breakfast programmes fed roughly 20,000 schoolchildren across American cities each week. **Class Discussion:** Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?",
             "discussion_question": "Why did FBI chief J. Edgar Hoover fear the Panthers’ free breakfast clubs almost as much as their rifles?"
-          }
+          },
+          "studio_voice_label": "Black Panther Party Ten-Point Pr…"
         },
         {
           "id": "l6_malcolm_x_black_power_source_d",
@@ -8077,7 +8110,8 @@ window.UNIT_DATA = {
             "discussion_question": "Compare this 25 July 1967 front page with the later Kerner Commission warning about \"white racism\"—how did their explanations differ?"
           },
           "image": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg",
-          "caption": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain)."
+          "caption": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
+          "studio_voice_label": "Detroit Free Press Reports Feder…"
         },
         {
           "id": "l6_malcolm_x_black_power_source_e",
@@ -8098,7 +8132,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Johnson felt furious that the report ignored his 1964 and 1965 laws and refused to thank the commission publicly. **Class Discussion:** Why did many Americans find it easier to cheer King’s 1963 \"Dream\" in Alabama than to fund fair housing in their own northern suburbs?",
             "discussion_question": "Why did many Americans find it easier to cheer King’s 1963 \"Dream\" in Alabama than to fund fair housing in their own northern suburbs?"
-          }
+          },
+          "studio_voice_label": "Summary of the Kerner Commission…"
         }
       ],
       "tasks": [
@@ -8999,7 +9034,8 @@ window.UNIT_DATA = {
           "summary": "Led SNCC away from slow appeals in June 1966, coining \"Black Power\" for Black political control and cultural dignity."
         }
       ],
-      "cornell_cue_prompt": "Why did many Black Americans challenge non-violence after 1965?"
+      "cornell_cue_prompt": "Why did many Black Americans challenge non-violence after 1965?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l7_global_protest_bristol_mexico",
@@ -9019,7 +9055,7 @@ window.UNIT_DATA = {
       "hero_image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
       "banner_position": "center 28%",
       "banner_caption": "University of Bristol students marching with \"NO COLOUR BAR — BOYCOTT THE BUSES\" placards in support of the 1963 Bristol Bus Boycott (Public Domain).",
-      "prologue": "In 1963, young Black and Asian Britons in Bristol borrowed Rosa Parks’s bus boycott—and won the very day Martin Luther King spoke in Washington. From Claudia Jones’s London carnival to the 1968 Mexico City Olympics, civil rights became a shared transatlantic struggle.",
+      "prologue": "The fight for equal rights stretched far beyond America's borders after the war. In lands with quiet barriers, groups debated whether outside ideas or local grit drove real change.",
       "prologue_audio": "/audio/lessons/us_civil_rights/l7_global_protest_bristol_mexico_prologue.mp3",
       "do_now": {
         "type": "questions",
@@ -9334,7 +9370,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Guy Bailey, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown led the West Indian Development Council alongside Stephenson. **Class Discussion:** Why was testing the job interview directly more effective than complaining privately to city councillors?",
             "discussion_question": "Why was testing the job interview directly more effective than complaining privately to city councillors?"
-          }
+          },
+          "studio_voice_label": "Paul Stephenson Explains Testing…"
         },
         {
           "id": "l7_global_protest_bristol_mexico_source_b",
@@ -9355,7 +9392,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Before being deported from the United States in 1955 for her political beliefs, Claudia Jones had fought alongside American civil rights pioneers. **Class Discussion:** How does Claudia Jones’s life itself connect US civil rights and Black British history?",
             "discussion_question": "How does Claudia Jones’s life itself connect US civil rights and Black British history?"
-          }
+          },
+          "studio_voice_label": "Claudia Jones’s West Indian Gaze…"
         },
         {
           "id": "l7_global_protest_bristol_mexico_source_c",
@@ -9378,7 +9416,8 @@ window.UNIT_DATA = {
             "discussion_question": "Compare Tony Benn’s support in Bristol with white students joining Freedom Summer in Mississippi—when do allies help most without taking over?"
           },
           "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-          "caption": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0)."
+          "caption": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0).",
+          "studio_voice_label": "Tony Benn MP Backs the Bristol B…"
         },
         {
           "id": "l7_global_protest_bristol_mexico_source_d",
@@ -9399,7 +9438,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "British campaigners in CARD immediately pointed out that without job and housing bans, the 1965 Act could not stop a workplace colour bar. **Class Discussion:** Why do laws often arrive in stages only after campaigners expose their early gaps?",
             "discussion_question": "Why do laws often arrive in stages only after campaigners expose their early gaps?"
-          }
+          },
+          "studio_voice_label": "UK Race Relations Act 1965"
         },
         {
           "id": "l7_global_protest_bristol_mexico_source_e",
@@ -9420,7 +9460,8 @@ window.UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Both US sprinters were expelled from the Olympic Village, while Australian officials left Peter Norman off the 1972 Olympic team. **Class Discussion:** Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?",
             "discussion_question": "Why did a silent 90-second protest on an Olympic podium echo around the globe for decades?"
-          }
+          },
+          "studio_voice_label": "Tommie Smith Explains the 1968 M…"
         }
       ],
       "tasks": [
@@ -10317,7 +10358,8 @@ window.UNIT_DATA = {
           "summary": "Black British youth worker who exposed Bristol Omnibus’s colour bar in April 1963 and led the four-month boycott to victory."
         }
       ],
-      "cornell_cue_prompt": "How far did US Civil Rights inspire—and connect with—protest beyond America?"
+      "cornell_cue_prompt": "How far did US Civil Rights inspire—and connect with—protest beyond America?",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 };

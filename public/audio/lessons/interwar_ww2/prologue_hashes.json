@@ -1,47 +1,47 @@
 {
   "version": 1,
   "clips": {
-    "l5_empire_commonwealth_victory_prologue": {
-      "hash": "713eb1781a8d01a6",
-      "bytes": 81836,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-14T14:43:56.590Z"
-    },
-    "l6_pacific_atomic_aftermath_prologue": {
-      "hash": "543b5824de706b58",
-      "bytes": 86924,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-14T14:43:56.942Z"
-    },
-    "l3_1940_survival_and_blitz_prologue": {
-      "hash": "1617b8b6ad083bf6",
-      "bytes": 84236,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-14T14:43:55.900Z"
-    },
-    "l4_global_turning_points_prologue": {
-      "hash": "ca4fddd9a5b53eaf",
-      "bytes": 78188,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-14T14:43:56.240Z"
-    },
     "l1_collapse_of_democracy_prologue": {
-      "hash": "ef705d275a3d61e8",
-      "bytes": 80684,
+      "hash": "cf68d0f32562c36b",
+      "bytes": 63500,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-14T14:43:55.208Z"
+      "updatedAt": "2026-12-15T11:36:38.154Z"
     },
     "l2_appeasement_road_to_war_prologue": {
-      "hash": "dcd395f56986e236",
-      "bytes": 81548,
+      "hash": "94ea5d7430937684",
+      "bytes": 67436,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-14T14:43:55.560Z"
+      "updatedAt": "2026-12-15T11:36:42.554Z"
+    },
+    "l3_1940_survival_and_blitz_prologue": {
+      "hash": "16f34e86211f4e25",
+      "bytes": 63980,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:43.039Z"
+    },
+    "l4_global_turning_points_prologue": {
+      "hash": "9ec484a9b2975021",
+      "bytes": 59276,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:43.378Z"
+    },
+    "l5_empire_commonwealth_victory_prologue": {
+      "hash": "4db2f119edbfcf58",
+      "bytes": 70316,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:43.775Z"
+    },
+    "l6_pacific_atomic_aftermath_prologue": {
+      "hash": "35894768fd95667e",
+      "bytes": 58988,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:44.094Z"
     }
   }
 }

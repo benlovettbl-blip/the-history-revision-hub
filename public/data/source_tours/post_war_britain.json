@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:20)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:19)",
       "matchSourceIds": [
         "post_war_britain_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1897–1995",
       "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
       "audio": "/audio/source_tours/pwb_unit_cover_voice.mp3",
+      "audioHash": "2ed1a5b1b2ec",
       "scoreAudio": "/audio/source_tours/pwb_unit_cover_score.mp3",
+      "scoreHash": "82725e2aecdd",
       "credit": "Archival plates & museum artefacts: The Women’s Library at LSE (1911; c. 1913), NHS Historic Archive (1948), Imperial War Museums D 24584 & D 11310 (Public Domain), HMT Empire Windrush (1948, Public Domain), UK Foreign Office (1945), Bristol Archives (1963), US National Archives DF-ST-85-13445, Royal Observer Corps Heritage Archive (CC BY 3.0), Geograph / A J Paxton (CC BY-SA 2.0), Kalexander2010 / Wikimedia Commons (CC BY-SA 2.0) & Social History Pin Collection (CC BY-SA 4.0)",
-      "durationSec": 139.8,
+      "durationSec": 139.5,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1897–1995",
         "title": "Rights, Protest & Post-War Britain",
@@ -82,13 +84,13 @@
           "startScale": 2.16,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 14.21,
-          "durSec": 14.21,
+          "speechEndSec": 13.88,
+          "durSec": 13.88,
           "isPullBack": false,
           "scale": 1.94,
           "originX": 85,
           "originY": 70,
-          "subtitle": "Picture how modern British rights arrived. Polite petitions, neat rows, and MPs voting kindly in Westminster—right?"
+          "subtitle": "It is tempting to imagine modern British rights arriving neatly—polite petitions, tidy rows, and MPs kindly granting reform."
         },
         {
           "id": "b2",
@@ -99,9 +101,9 @@
           "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "52% 42%",
-          "startSec": 14.29,
-          "speechStartSec": 14.29,
-          "speechEndSec": 27.34,
+          "startSec": 13.96,
+          "speechStartSec": 13.96,
+          "speechEndSec": 27.01,
           "durSec": 13.05,
           "isPullBack": true,
           "scale": 1.03,
@@ -120,9 +122,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "45% 44%",
           "startScale": 1.06,
-          "startSec": 27.34,
-          "speechStartSec": 27.48,
-          "speechEndSec": 40.98,
+          "startSec": 27.01,
+          "speechStartSec": 27.15,
+          "speechEndSec": 40.65,
           "durSec": 13.64,
           "isPullBack": false,
           "scale": 1.24,
@@ -152,9 +154,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 41.64,
-          "speechStartSec": 41.7,
-          "speechEndSec": 51.99,
+          "startSec": 41.31,
+          "speechStartSec": 41.37,
+          "speechEndSec": 51.66,
           "durSec": 10.35,
           "isPullBack": false,
           "scale": 1,
@@ -173,9 +175,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "52% 54%",
           "startScale": 1.06,
-          "startSec": 52.03,
-          "speechStartSec": 52.09,
-          "speechEndSec": 63.5,
+          "startSec": 51.7,
+          "speechStartSec": 51.76,
+          "speechEndSec": 63.17,
           "durSec": 11.47,
           "isPullBack": false,
           "scale": 1.24,
@@ -195,9 +197,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 63.52,
-          "speechStartSec": 63.58,
-          "speechEndSec": 72.6,
+          "startSec": 63.19,
+          "speechStartSec": 63.25,
+          "speechEndSec": 72.27,
           "durSec": 9.08,
           "isPullBack": false,
           "scale": 1.03,
@@ -216,9 +218,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "44% 44%",
           "startScale": 1,
-          "startSec": 72.66,
-          "speechStartSec": 72.72,
-          "speechEndSec": 82.65,
+          "startSec": 72.33,
+          "speechStartSec": 72.39,
+          "speechEndSec": 82.32,
           "durSec": 9.99,
           "isPullBack": false,
           "scale": 1.08,
@@ -248,9 +250,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 82.69,
-          "speechStartSec": 82.75,
-          "speechEndSec": 93.77,
+          "startSec": 82.36,
+          "speechStartSec": 82.42,
+          "speechEndSec": 93.44,
           "durSec": 11.08,
           "isPullBack": false,
           "scale": 1,
@@ -280,9 +282,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 93.85,
-          "speechStartSec": 93.91,
-          "speechEndSec": 107.44,
+          "startSec": 93.52,
+          "speechStartSec": 93.58,
+          "speechEndSec": 107.11,
           "durSec": 13.59,
           "isPullBack": false,
           "scale": 1,
@@ -303,9 +305,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 107.92,
-          "speechStartSec": 108.24,
-          "speechEndSec": 121.32,
+          "startSec": 107.59,
+          "speechStartSec": 107.91,
+          "speechEndSec": 120.99,
           "durSec": 13.4,
           "isPullBack": false,
           "scale": 1.03,
@@ -324,9 +326,9 @@
           "scoreGain": 0.14,
           "objectPosition": "62% 40%",
           "startScale": 1.48,
-          "startSec": 121.62,
-          "speechStartSec": 122.17,
-          "speechEndSec": 136,
+          "startSec": 121.29,
+          "speechStartSec": 121.84,
+          "speechEndSec": 135.67,
           "durSec": 14.38,
           "isPullBack": true,
           "scale": 1,
@@ -378,7 +380,8 @@
           "originY": 46,
           "subtitle": "Mounted police flank the calm column while bowler-hatted crowds stare, capturing a movement torn between peaceful persuasion and militant defiance."
         }
-      ]
+      ],
+      "audioHash": "a27fe418d5bf"
     },
     "pwb_l1_cameo": {
       "mode": "cameo_intro",
@@ -421,7 +424,8 @@
           "originY": 71,
           "subtitle": "Her hands rest quietly around folded eyeglasses, projecting calm resolve even while police repeatedly arrested her under the Cat and Mouse Act."
         }
-      ]
+      ],
+      "audioHash": "f40cb411482a"
     },
     "pwb_l1_src": {
       "mode": "source_tour",
@@ -470,7 +474,8 @@
           "originY": 17,
           "subtitle": "Above, gold lettering on cream silk praises endurance to the last extremity of hunger, turning painful prison punishment into proud political defiance."
         }
-      ]
+      ],
+      "audioHash": "d435e30509d0"
     },
     "pwb_l2_banner": {
       "mode": "banner_intro",
@@ -514,7 +519,8 @@
           "originY": 44,
           "subtitle": "After six years of rationing and Blitz bombs, these crowds demanded a fairer Britain that would never return to pre-war hunger and slums."
         }
-      ]
+      ],
+      "audioHash": "6e20e9b280ee"
     },
     "pwb_l2_cameo": {
       "mode": "cameo_intro",
@@ -557,7 +563,8 @@
           "originY": 74,
           "subtitle": "Seated listeners on the left look up intently as he defends a bold promise: medical care paid through taxes, free when you need it."
         }
-      ]
+      ],
+      "audioHash": "3aa93a6ff505"
     },
     "pwb_l2_src": {
       "mode": "source_tour",
@@ -606,7 +613,8 @@
           "originY": 55,
           "subtitle": "Before 1948, millions squinted or bought cheap store lenses without sight tests. Overnight, over five million free pairs were ordered in year one."
         }
-      ]
+      ],
+      "audioHash": "784e5f690474"
     },
     "pwb_l3_banner": {
       "mode": "banner_intro",
@@ -650,7 +658,8 @@
           "originY": 64,
           "subtitle": "Shut out by landlords’ racist signs across these surrounding streets, West Indian families pooled savings to build their own churches, papers, and markets."
         }
-      ]
+      ],
+      "audioHash": "09ad4a1c341f"
     },
     "pwb_l3_cameo": {
       "mode": "cameo_intro",
@@ -693,7 +702,8 @@
           "originY": 18,
           "subtitle": "Behind her hangs a busy office wall calendar. In Brixton, she founded the West Indian Gazette and launched London’s first Caribbean Carnival."
         }
-      ]
+      ],
+      "audioHash": "5abfe8383ffa"
     },
     "pwb_l3_src": {
       "mode": "source_tour",
@@ -742,7 +752,8 @@
           "originY": 93,
           "subtitle": "Down at the bottom right, clerks pencilled tallies of skilled mechanics, nurses, and ex-servicemen arriving to rebuild shattered post-war Britain."
         }
-      ]
+      ],
+      "audioHash": "ecbaa9817c3e"
     },
     "pwb_l4_banner": {
       "mode": "banner_intro",
@@ -786,7 +797,8 @@
           "originY": 54,
           "subtitle": "Look at that open folding doorway. After qualified applicant Guy Bailey was rejected because of his race, thousands walked to work rather than ride."
         }
-      ]
+      ],
+      "audioHash": "9f1ab4de6cf2"
     },
     "pwb_l4_cameo": {
       "mode": "cameo_intro",
@@ -829,7 +841,8 @@
           "originY": 50,
           "subtitle": "Once elected Prime Minister, his government passed the 1965 and 1968 Race Relations Acts, making racial discrimination illegal in jobs and housing."
         }
-      ]
+      ],
+      "audioHash": "8466445a34e8"
     },
     "pwb_l4_src": {
       "mode": "source_tour",
@@ -878,7 +891,8 @@
           "originY": 68,
           "subtitle": "Spot the double-decker bus lurking on the far left behind smartly dressed marchers — empty seats finally forced managers to drop the ban."
         }
-      ]
+      ],
+      "audioHash": "c160979a2959"
     },
     "pwb_l5_banner": {
       "mode": "banner_intro",
@@ -922,7 +936,8 @@
           "originY": 36,
           "subtitle": "Tiny airmen on the tarmac reveal the bomber’s vast scale, showing why millions argued over whether nuclear weapons protected Britain or risked ruin."
         }
-      ]
+      ],
+      "audioHash": "8bf7dd663e8b"
     },
     "pwb_l5_cameo": {
       "mode": "cameo_intro",
@@ -965,7 +980,8 @@
           "originY": 62,
           "subtitle": "Though dressed like a quiet professor in pinstripes, Russell co-founded CND in 1958 and went to prison aged eighty-nine for anti-nuclear sit-downs."
         }
-      ]
+      ],
+      "audioHash": "707d1481c5fd"
     },
     "pwb_l5_src": {
       "mode": "source_tour",
@@ -1014,7 +1030,8 @@
           "originY": 50,
           "subtitle": "Beneath that grass mound and steel radio mast lay three underground floors, where sixty volunteers trained to track deadly nuclear fallout across Britain."
         }
-      ]
+      ],
+      "audioHash": "ce51ebb7159b"
     },
     "pwb_cf_festival_britain_1951": {
       "mode": "source_tour",
@@ -1064,7 +1081,8 @@
           "originY": 70,
           "subtitle": "Notice bright red, white, and blue flags fluttering along the lower edge above crisp modern letters spelling Festival of Britain 1951. Millions still carried meat and butter ration books, yet Attlee’s government used colour and public pride to celebrate the Welfare State."
         }
-      ]
+      ],
+      "audioHash": "550eeb7852cb"
     },
     "pwb_cf_bristol_march_1963": {
       "mode": "source_tour",
@@ -1115,7 +1133,8 @@
           "originY": 48,
           "subtitle": "Notice bystanders lining shopfronts while a calm column walks without fighting police. Peaceful economic pressure hit bus ticket takings for four months until the ban fell in August 1963, paving the way for Britain’s Race Relations Acts."
         }
-      ]
+      ],
+      "audioHash": "fd58a5a8042c"
     },
     "pwb_l6_banner": {
       "mode": "banner_intro",
@@ -1158,7 +1177,8 @@
           "originY": 55,
           "subtitle": "When those women walked out in June 1968, car output ground to a halt, forcing Westminster to write Britain’s Equal Pay Act 1970."
         }
-      ]
+      ],
+      "audioHash": "ce3006c9d0ec"
     },
     "pwb_l6_cameo": {
       "mode": "cameo_intro",
@@ -1201,7 +1221,8 @@
           "originY": 52,
           "subtitle": "Boothroyd’s rise inside Westminster ran alongside strikes by Dagenham machinists, Jayaben Desai at Grunwick, and DAN wheelchair activists outside Parliament’s gates."
         }
-      ]
+      ],
+      "audioHash": "ae08d01cc57f"
     },
     "pwb_l6_src_d": {
       "mode": "source_tour",
@@ -1247,7 +1268,8 @@
           "originY": 54,
           "subtitle": "Far from coal valleys, city trade unionists and Mark Ashton’s Lesbians and Gays Support the Miners raised food and cash throughout a gruelling year-long strike."
         }
-      ]
+      ],
+      "audioHash": "6366c79eccac"
     }
   }
 }

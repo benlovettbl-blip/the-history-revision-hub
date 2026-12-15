@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:11)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:12)",
       "matchSourceIds": [
         "medieval_world_connected_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • c. 900–1500",
       "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
       "audio": "/audio/source_tours/medieval_world_connected_unit_cover_voice.mp3",
+      "audioHash": "a8ecf7d0fac3",
       "scoreAudio": "/audio/source_tours/medieval_world_connected_unit_cover_score.mp3",
+      "scoreHash": "b0d2a1048409",
       "credit": "Archival plates & museum artefacts: Catalan Atlas (1375), Great Mosque of Córdoba, al-Hariri Maqamat (1237), Mongol Siege of Baghdad, Krak des Chevaliers, Great Zimbabwe, Fra Mauro Map (c. 1450) & Met Museum CC0 / Public Domain artefacts",
-      "durationSec": 130.7,
+      "durationSec": 132.5,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • c. 900–1500",
         "title": "The Medieval World Connected",
@@ -82,13 +84,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 9.19,
-          "durSec": 9.19,
+          "speechEndSec": 10.94,
+          "durSec": 10.94,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 38,
           "originY": 31,
-          "subtitle": "Picture the Middle Ages. Mud, knights, stone castles in Western Europe—right?"
+          "subtitle": "Mention the Middle Ages, and textbooks often stop at mud, knights, and stone castles in Western Europe."
         },
         {
           "id": "b2",
@@ -99,9 +101,9 @@
           "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 44%",
-          "startSec": 9.27,
-          "speechStartSec": 9.27,
-          "speechEndSec": 20.14,
+          "startSec": 11.02,
+          "speechStartSec": 11.02,
+          "speechEndSec": 21.89,
           "durSec": 10.87,
           "isPullBack": true,
           "scale": 1.04,
@@ -120,9 +122,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "55% 46%",
           "startScale": 1.06,
-          "startSec": 20.14,
-          "speechStartSec": 20.28,
-          "speechEndSec": 33.36,
+          "startSec": 21.89,
+          "speechStartSec": 22.03,
+          "speechEndSec": 35.11,
           "durSec": 13.22,
           "isPullBack": false,
           "scale": 1.24,
@@ -152,9 +154,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 34.02,
-          "speechStartSec": 34.08,
-          "speechEndSec": 44.92,
+          "startSec": 35.77,
+          "speechStartSec": 35.83,
+          "speechEndSec": 46.67,
           "durSec": 10.9,
           "isPullBack": false,
           "scale": 1,
@@ -173,9 +175,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "48% 54%",
           "startScale": 1.06,
-          "startSec": 44.96,
-          "speechStartSec": 45.02,
-          "speechEndSec": 56.87,
+          "startSec": 46.71,
+          "speechStartSec": 46.77,
+          "speechEndSec": 58.62,
           "durSec": 11.91,
           "isPullBack": false,
           "scale": 1.26,
@@ -195,9 +197,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 56.89,
-          "speechStartSec": 56.95,
-          "speechEndSec": 64.33,
+          "startSec": 58.64,
+          "speechStartSec": 58.7,
+          "speechEndSec": 66.08,
           "durSec": 7.44,
           "isPullBack": false,
           "scale": 1.03,
@@ -216,10 +218,10 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "48% 42%",
           "startScale": 1.12,
-          "startSec": 64.39,
-          "speechStartSec": 64.45,
-          "speechEndSec": 73.89,
-          "durSec": 9.5,
+          "startSec": 66.14,
+          "speechStartSec": 66.2,
+          "speechEndSec": 75.63,
+          "durSec": 9.49,
           "isPullBack": false,
           "scale": 1.32,
           "originX": 48,
@@ -248,10 +250,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 73.93,
-          "speechStartSec": 73.99,
-          "speechEndSec": 84.34,
-          "durSec": 10.41,
+          "startSec": 75.67,
+          "speechStartSec": 75.73,
+          "speechEndSec": 86.09,
+          "durSec": 10.42,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -280,9 +282,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 84.42,
-          "speechStartSec": 84.48,
-          "speechEndSec": 95.89,
+          "startSec": 86.17,
+          "speechStartSec": 86.23,
+          "speechEndSec": 97.64,
           "durSec": 11.47,
           "isPullBack": false,
           "scale": 1,
@@ -302,9 +304,9 @@
           "pauseAfterSec": 0.85,
           "objectPosition": "50% 68%",
           "startScale": 1.52,
-          "startSec": 96.37,
-          "speechStartSec": 96.69,
-          "speechEndSec": 111.38,
+          "startSec": 98.12,
+          "speechStartSec": 98.44,
+          "speechEndSec": 113.13,
           "durSec": 15.01,
           "isPullBack": false,
           "scale": 1.72,
@@ -323,9 +325,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 50%",
           "startScale": 1.65,
-          "startSec": 111.68,
-          "speechStartSec": 112.23,
-          "speechEndSec": 126.93,
+          "startSec": 113.43,
+          "speechStartSec": 113.98,
+          "speechEndSec": 128.68,
           "durSec": 15.25,
           "isPullBack": true,
           "scale": 1,
@@ -380,7 +382,8 @@
           "originY": 68,
           "subtitle": "Now inspect the narrow boxes painted down the right-hand rim, south of the bright red strip marking the Red Sea. Because English monks knew almost nothing firsthand beyond the Mediterranean, they filled distant southern lands with fourteen imagined marvels—before later travellers and al-Idrisi’s maps challenged those boundaries."
         }
-      ]
+      ],
+      "audioHash": "ec88d0468667"
     },
     "mwc_cf_al_idrisi_1154": {
       "mode": "source_tour",
@@ -427,7 +430,8 @@
           "originY": 74,
           "subtitle": "Sweep east across the blue-painted Red Sea, Arabian coast, and island-filled Indian Ocean toward India and China. Long before European oceanic empires, al-Idrisi pictured Afro-Eurasian seas as practical trading highways linking East Africa, the Middle East, and East Asia."
         }
-      ]
+      ],
+      "audioHash": "2dd54e2a3bd1"
     },
     "mwc_l1_banner": {
       "mode": "banner_intro",
@@ -471,7 +475,8 @@
           "originY": 62,
           "subtitle": "Behind the marble arches inside lies Córdoba’s great prayer niche. While Muslim dynasties split into rival caliphates, why did their trade and ideas keep expanding?"
         }
-      ]
+      ],
+      "audioHash": "e08d3b2b4838"
     },
     "mwc_l1_cameo": {
       "mode": "cameo_intro",
@@ -514,7 +519,8 @@
           "originY": 56,
           "subtitle": "Those delicate curved brass spikes in the centre each point to a bright star — helping scholars across Baghdad, Cairo, and Córdoba track time, latitude, and prayer."
         }
-      ]
+      ],
+      "audioHash": "b04a300c491a"
     },
     "mwc_l1_src": {
       "mode": "source_tour",
@@ -560,7 +566,8 @@
           "originY": 69,
           "subtitle": "Zoom right below the eagle’s left talon. A master potter named Muslim proudly signed his own name — proving urban workshops thrived on skilled rivalry."
         }
-      ]
+      ],
+      "audioHash": "69381fa1abec"
     },
     "mwc_l2_banner": {
       "mode": "banner_intro",
@@ -604,7 +611,8 @@
           "originY": 55,
           "subtitle": "Not a single iron nail holds this hull together — builders sewed the planks with coconut-fibre cord. Did ships carry more world trade than camel caravans?"
         }
-      ]
+      ],
+      "audioHash": "d7feeece824f"
     },
     "mwc_l2_cameo": {
       "mode": "cameo_intro",
@@ -647,7 +655,8 @@
           "originY": 48,
           "subtitle": "With this pass in hand, merchants claimed fresh horses and safe lodging at relay stations. How did violent Mongol conquests accidentally supercharge Eurasian trade?"
         }
-      ]
+      ],
+      "audioHash": "fa6b3d855caf"
     },
     "mwc_l3_banner": {
       "mode": "banner_intro",
@@ -691,7 +700,8 @@
           "originY": 90,
           "subtitle": "Drop your eyes to the dark strip at the very bottom. Armed knights are already filing off to war — why would that march mean salvation to some and catastrophe to others?"
         }
-      ]
+      ],
+      "audioHash": "e8390db54226"
     },
     "mwc_l3_cameo": {
       "mode": "cameo_intro",
@@ -734,7 +744,8 @@
           "originY": 36,
           "subtitle": "Instead of hired soldiers, tens of thousands of armed pilgrims and rival European lords arrived outside Constantinople’s walls. How did his diplomatic gamble spiral out of control?"
         }
-      ]
+      ],
+      "audioHash": "eacb5e5ef39a"
     },
     "mwc_l3_src": {
       "mode": "source_tour",
@@ -781,7 +792,8 @@
           "originY": 46,
           "subtitle": "Yet Source D — an urgent ransom letter written just months later by Jewish elders sheltering survivors — proves the slaughter was real and brutal, while many captives also survived to be ransomed."
         }
-      ]
+      ],
+      "audioHash": "862c3859ee29"
     },
     "mwc_l4_banner": {
       "mode": "banner_intro",
@@ -825,7 +837,8 @@
           "originY": 66,
           "subtitle": "Now look left across the fertile Homs Gap trade road. For nearly two centuries, did Christians and Muslims here live in constant battle — or uneasy, everyday compromise?"
         }
-      ]
+      ],
+      "audioHash": "26293166c7a7"
     },
     "mwc_l4_cameo": {
       "mode": "cameo_intro",
@@ -868,7 +881,8 @@
           "originY": 50,
           "subtitle": "Her Mamluk troops captured French King Louis the Ninth in Egypt — launching the dynasty that would finally bring Crusader Outremer to an end."
         }
-      ]
+      ],
+      "audioHash": "52053423b6b1"
     },
     "mwc_l4_src": {
       "mode": "source_tour",
@@ -914,7 +928,8 @@
           "originY": 48,
           "subtitle": "Here is the catch: Richard and Saladin never once fought face-to-face — they exchanged diplomatic gifts and fruit. A century later, English storytellers preferred clash to compromise."
         }
-      ]
+      ],
+      "audioHash": "51118a5449ae"
     },
     "mwc_l5_banner": {
       "mode": "banner_intro",
@@ -958,7 +973,8 @@
           "originY": 42,
           "subtitle": "Seated at the centre is Mansa Musa of Mali, lifting a gleaming golden orb. Yet was his empire really famous only for gold — or for faith and learning too?"
         }
-      ]
+      ],
+      "audioHash": "c9f3735708da"
     },
     "mwc_l5_cameo": {
       "mode": "cameo_intro",
@@ -1001,7 +1017,8 @@
           "originY": 74,
           "subtitle": "Drop your eyes to the mathematical worked notes below it. Generations of scholars copied science across Timbuktu’s family libraries — proving Mali’s fame rested on deep learning, not just gold."
         }
-      ]
+      ],
+      "audioHash": "86f92df34192"
     },
     "mwc_l5_src": {
       "mode": "source_tour",
@@ -1047,7 +1064,8 @@
           "originY": 66,
           "subtitle": "During the annual replastering festival, whole neighbourhoods resurface these walls by hand before the rains arrive — proving Mali’s architecture relied on shared civic pride, not imported stone."
         }
-      ]
+      ],
+      "audioHash": "280506165bdf"
     },
     "mwc_l6_banner": {
       "mode": "banner_intro",
@@ -1091,7 +1109,8 @@
           "originY": 52,
           "subtitle": "Archaeologists have dug up Persian glass and Chinese porcelain right inside these walls. Before 1500, was Western Europe really at the centre of the world?"
         }
-      ]
+      ],
+      "audioHash": "62304772a9fb"
     },
     "mwc_l6_cameo": {
       "mode": "cameo_intro",
@@ -1134,7 +1153,8 @@
           "originY": 52,
           "subtitle": "When traveller Ibn Battuta sailed into Kilwa in 1331, he called it one of the finest towns on earth. What happens when we redraw the medieval map around places like this?"
         }
-      ]
+      ],
+      "audioHash": "26169d6370c6"
     }
   }
 }

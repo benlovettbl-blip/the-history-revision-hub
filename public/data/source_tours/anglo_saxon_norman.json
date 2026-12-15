@@ -341,7 +341,9 @@
           "originY": 45,
           "subtitle": "How did a few thousand Normans conquer and reshape England—by battlefield victory at Hastings, or by castles, Church reform, and Domesday administration? You decide."
         }
-      ]
+      ],
+      "audioHash": "388b74820123",
+      "scoreHash": "d77d04f56b7c"
     },
     "asn_l1_banner": {
       "mode": "banner_intro",
@@ -385,7 +387,8 @@
           "originY": 53,
           "subtitle": "These humble timber farms look simple, yet their wool, grain, and silver taxes made England one of the richest kingdoms in eleventh-century Europe."
         }
-      ]
+      ],
+      "audioHash": "023144e2e721"
     },
     "asn_l1_src": {
       "mode": "source_tour",
@@ -434,7 +437,8 @@
       "watchQuestion": {
         "watchCue": "Look at the tiny helmeted portrait and raised sceptre stamped into rough silver.",
         "question": "Why was regular nationwide recoinage a clearer proof of Edward the Confessor’s real authority than royal ceremonies at Westminster alone?"
-      }
+      },
+      "audioHash": "b5a4ecba6d70"
     },
     "asn_l2_banner": {
       "mode": "banner_intro",
@@ -478,7 +482,8 @@
           "originY": 52,
           "subtitle": "Yet look beside him at Archbishop Stigand: Rome condemned Stigand as unlawful, handing Norman propagandists the excuse that Harold’s crowning was tainted from day one."
         }
-      ]
+      ],
+      "audioHash": "9270412cf098"
     },
     "asn_l2_src": {
       "mode": "source_tour",
@@ -527,7 +532,8 @@
       "watchQuestion": {
         "watchCue": "Compare Duke William’s enthroned posture and unsheathed sword with Harold’s stretched arms.",
         "question": "What does the Bayeux Embroidery leave out about Harold’s own likely version of events in Normandy, and why did Odo’s designers stage it this way?"
-      }
+      },
+      "audioHash": "6bcda7d2ad05"
     },
     "asn_l3_banner": {
       "mode": "banner_intro",
@@ -571,7 +577,8 @@
           "originY": 50,
           "subtitle": "Why was the southern coast unguarded? Because Harold had dissolved his exhausted southern levy and marched north to fight Harald Hardrada at Stamford Bridge."
         }
-      ]
+      ],
+      "audioHash": "06aae8fa0320"
     },
     "asn_l3_src": {
       "mode": "source_tour",
@@ -620,7 +627,8 @@
       "watchQuestion": {
         "watchCue": "Trace the action left to right from seated commanders to shipwrights riveting hulls.",
         "question": "Why would Norman patrons devote an entire crowded embroidery sequence to tree-felling and shipbuilding rather than only showing the battlefield victory?"
-      }
+      },
+      "audioHash": "5cc993259caf"
     },
     "asn_l4_banner": {
       "mode": "banner_intro",
@@ -664,7 +672,8 @@
           "originY": 50,
           "subtitle": "Trapped on steep Senlac Hill, Harold locked his exhausted housecarls into a tight shield wall that William’s knights and archers had to break before dusk."
         }
-      ]
+      ],
+      "audioHash": "e0a4eb82b9d4"
     },
     "asn_l4_src": {
       "mode": "source_tour",
@@ -713,7 +722,8 @@
       "watchQuestion": {
         "watchCue": "Look down beneath the two standing figures toward the lower margin of soldiers.",
         "question": "Why do historians hesitate to treat either dying figure as simple photographic proof of how Harold fell at Hastings?"
-      }
+      },
+      "audioHash": "a86b07530415"
     },
     "asn_l5_banner": {
       "mode": "banner_intro",
@@ -757,7 +767,8 @@
           "originY": 47,
           "subtitle": "Spot the sly English embroiderer’s joke on the left: behind the supervisor’s back, two exhausted labourers swing their spades at each other’s heads."
         }
-      ]
+      ],
+      "audioHash": "b7d10781fc2d"
     },
     "asn_l5_src": {
       "mode": "source_tour",
@@ -806,7 +817,8 @@
       "watchQuestion": {
         "watchCue": "Compare the cramped inner earthen circle with the wide outer rampart enclosing it.",
         "question": "What does planting both a royal castle and a cathedral inside an ancient English town tell us about how Normans reshaped local loyalty?"
-      }
+      },
+      "audioHash": "fac3d428c1a8"
     },
     "asn_l6_banner": {
       "mode": "banner_intro",
@@ -850,7 +862,8 @@
           "originY": 52,
           "subtitle": "Armoured Norman warhorses sank helplessly in the mud, forcing King William to build a two-mile timber causeway and bribe local monks to break in."
         }
-      ]
+      ],
+      "audioHash": "3923b1e7ffd9"
     },
     "asn_l6_src": {
       "mode": "source_tour",
@@ -899,7 +912,8 @@
       "watchQuestion": {
         "watchCue": "Count the stacked rows of round Romanesque arches rising up the tall stone tower.",
         "question": "Why was tearing down an ancient English abbey and rebuilding it in Norman stone as politically effective as hanging rebels?"
-      }
+      },
+      "audioHash": "0bfe12ee3b3d"
     },
     "asn_l7_banner": {
       "mode": "banner_intro",
@@ -943,7 +957,8 @@
           "originY": 65,
           "subtitle": "Scorched earth and famine broke northern resistance in 1070; this parchment finished the job, wiping Anglo-Saxon earls and thegns off England’s rent rolls forever."
         }
-      ]
+      ],
+      "audioHash": "d05919672aa2"
     },
     "asn_l7_src": {
       "mode": "source_tour",
@@ -989,7 +1004,8 @@
       "watchQuestion": {
         "watchCue": "Look down at Robert’s hands resting by his scabbard beside the seated ruler.",
         "question": "Why did William scatter his own half-brother’s huge landed reward across twenty separate shires instead of granting him one solid earldom?"
-      }
+      },
+      "audioHash": "d6630ad3d281"
     },
     "asn_l8_banner": {
       "mode": "banner_intro",
@@ -1033,7 +1049,8 @@
           "originY": 25,
           "subtitle": "Even while William stayed across the Channel in Normandy, Archbishop Lanfranc and English shire levies crushed two Norman earls before Danish ships arrived."
         }
-      ]
+      ],
+      "audioHash": "0d63f3e9121f"
     },
     "asn_l8_src": {
       "mode": "source_tour",
@@ -1079,7 +1096,8 @@
       "watchQuestion": {
         "watchCue": "Compare the seated robed figure on the left with the charging rider opposite.",
         "question": "Why did King William need two contradictory royal images stamped back-to-back on every official English writ after 1069?"
-      }
+      },
+      "audioHash": "58a2f5b231e5"
     },
     "asn_l9_banner": {
       "mode": "banner_intro",
@@ -1123,7 +1141,8 @@
           "originY": 28,
           "subtitle": "More than a fortress, it housed a royal chapel, council hall, and garrison, reminding wealthy Londoners and Norman barons alike that all land belonged to the King."
         }
-      ]
+      ],
+      "audioHash": "d01f2dceaba7"
     },
     "asn_l9_src": {
       "mode": "source_tour",
@@ -1172,7 +1191,8 @@
       "watchQuestion": {
         "watchCue": "Notice the front-facing royal crown beside the Latin letters divided across the cross.",
         "question": "What does finding an Anglo-Saxon craftsman’s name on William’s late coinage reveal about the practical limits of the Norman replacement of elites?"
-      }
+      },
+      "audioHash": "8966246e241f"
     },
     "asn_l10_banner": {
       "mode": "banner_intro",
@@ -1216,7 +1236,8 @@
           "originY": 20,
           "subtitle": "By 1080 only one English bishop, Wulfstan of Worcester, kept his seat, as Norman prelates reshaped parish discipline, church courts, and Latin liturgy."
         }
-      ]
+      ],
+      "audioHash": "11fe817499be"
     },
     "asn_l10_src": {
       "mode": "source_tour",
@@ -1265,7 +1286,8 @@
       "watchQuestion": {
         "watchCue": "Look down in front of the curved banquet table at the kneeling servant’s hands.",
         "question": "Why did Norman elites care so deeply about displaying shaved-nape hairstyles and courtly table manners in an invasion tapestry?"
-      }
+      },
+      "audioHash": "0dd6b05356fc"
     },
     "asn_l11_banner": {
       "mode": "banner_intro",
@@ -1309,7 +1331,8 @@
           "originY": 57,
           "subtitle": "Drop to line eight for the sting: Croydon’s yearly value jumped from twelve pounds under Edward to twenty-seven pounds, pushing up royal geld and feudal dues."
         }
-      ]
+      ],
+      "audioHash": "6cdd051c6cc5"
     },
     "asn_l11_src": {
       "mode": "source_tour",
@@ -1358,7 +1381,8 @@
       "watchQuestion": {
         "watchCue": "Compare the tall trimmed binding in the back with the thicker unedited volume.",
         "question": "Why does leaving Little Domesday unedited reveal the frantic administrative urgency behind William’s 1086 survey?"
-      }
+      },
+      "audioHash": "0e6891be4004"
     },
     "asn_l12_banner": {
       "mode": "banner_intro",
@@ -1402,7 +1426,8 @@
           "originY": 79,
           "subtitle": "Worse still, William’s deathbed split Normandy for rebellious eldest son Robert Curthose and England for William Rufus, sparking Bishop Odo’s baronial revolt within months."
         }
-      ]
+      ],
+      "audioHash": "4cf64b7bed98"
     },
     "asn_l12_src": {
       "mode": "source_tour",
@@ -1451,7 +1476,8 @@
       "watchQuestion": {
         "watchCue": "Look beside the king’s right cheek at the upright blade stamped into silver.",
         "question": "Why was winning ordinary English taxpayers and fyrd soldiers essential for William Rufus to survive the 1088 rebellion by his own Norman barons?"
-      }
+      },
+      "audioHash": "80bdc1ad498c"
     },
     "asn_l1_cameo": {
       "mode": "cameo_intro",
@@ -1495,7 +1521,8 @@
           "subtitle": "Norman chroniclers dismissed pre-1066 England as rustic and backward. Yet what kind of society forged silverwork, shire courts, and royal mints coveted across eleventh-century Europe?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "7dd97c819fd4"
     },
     "asn_l2_cameo": {
       "mode": "cameo_intro",
@@ -1539,7 +1566,8 @@
           "subtitle": "Weapons of this status belonged to wealthy thegns and earls sworn to pious King Edward the Confessor. When childless Edward died in January 1066, whose sword would claim the crown?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "4d16668cc6af"
     },
     "asn_l3_cameo": {
       "mode": "cameo_intro",
@@ -1583,7 +1611,8 @@
           "subtitle": "Stamford Bridge shattered the last great Viking invasion of England—yet just three days later, the Channel wind turned south. Could Harold’s battered housecarls race back in time?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "37831b43c5e3"
     },
     "asn_l4_cameo": {
       "mode": "cameo_intro",
@@ -1627,7 +1656,8 @@
           "subtitle": "All morning English housecarls held the high ridge against uphill cavalry charges. How did feigned retreats finally lure defenders out of their unbreakable wall?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "024dce28f98a"
     },
     "asn_l5_cameo": {
       "mode": "cameo_intro",
@@ -1671,7 +1701,8 @@
           "subtitle": "Even after Hastings, the Witan proclaimed young Edgar Aetheling king in London. Why did English earls and bishops submit at Berkhamsted instead of defending the Thames?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "92e8bb02407f"
     },
     "asn_l6_cameo": {
       "mode": "cameo_intro",
@@ -1715,7 +1746,8 @@
           "subtitle": "Barely eight thousand Normans occupied a kingdom of two million Anglo-Saxons, sparking revolts from Exeter and Mercia to Hereward’s Ely marshes. How did motte-and-bailey castles tip the balance?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "2a50f7efb875"
     },
     "asn_l7_cameo": {
       "mode": "cameo_intro",
@@ -1759,7 +1791,8 @@
           "subtitle": "Sixteen years later Domesday Book still listed hundreds of Yorkshire manors as “waste.” Why did William unleash scorched-earth terror in the North—and why did Anglo-Norman chronicler Orderic Vitalis condemn it?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "be658e230b81"
     },
     "asn_l8_cameo": {
       "mode": "cameo_intro",
@@ -1803,7 +1836,8 @@
           "subtitle": "By 1070 Stigand was deposed and imprisoned while four thousand Anglo-Saxon thegns lost their estates to fewer than two hundred Norman barons. How did feudal land tenure remake England from top to bottom?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "b400ac035d3e"
     },
     "asn_l9_cameo": {
       "mode": "cameo_intro",
@@ -1847,7 +1881,8 @@
           "subtitle": "Without waiting for the king’s return, Lanfranc coordinated royal garrisons, excommunicated rebel earls, and saw Anglo-Saxon fyrdmen fight alongside Normans. Why had rebellion’s character changed completely by 1075?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "ef1a5a303ab2"
     },
     "asn_l10_cameo": {
       "mode": "cameo_intro",
@@ -1891,7 +1926,8 @@
           "subtitle": "Under Archbishop Lanfranc, wooden Saxon minsters gave way to towering Romanesque cathedrals, married village priests faced celibacy rules, and church courts split from hundred courts. Who gained most—Pope, or King?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "0939570af5e1"
     },
     "asn_l11_cameo": {
       "mode": "cameo_intro",
@@ -1935,7 +1971,8 @@
           "subtitle": "By Christmas 1085, fear of Danish invasion drove William to survey every hide, mill, sheriff’s fee, and plough-team across England. Was Domesday Book a tax squeeze—or legal title deed?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "2e94114e9635"
     },
     "asn_l12_cameo": {
       "mode": "cameo_intro",
@@ -1979,7 +2016,8 @@
           "subtitle": "Dying in Rouen, William I left Normandy to eldest son Robert Curthose and England to Rufus. How would barons holding cross-Channel lands react in Bishop Odo’s 1088 revolt?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "cc62eaeec56b"
     }
   }
 }

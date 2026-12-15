@@ -355,7 +355,9 @@
           "originY": 28,
           "subtitle": "From Ford’s assembly lines and Dust Bowl roads to Washington’s Mall—who truly shared the American Dream between 1920 and 1973, and who had to fight to claim it? You decide."
         }
-      ]
+      ],
+      "audioHash": "1e14ef64d090",
+      "scoreHash": "61d4d1a0b111"
     },
     "aqa_ao_l01_banner": {
       "mode": "banner_intro",
@@ -400,7 +402,8 @@
           "originY": 38,
           "subtitle": "Notice the relentless pace along the line. Mass production slashed car prices and enriched millions—yet raised an urgent question about the farmers, miners, and mill hands left outside this boom."
         }
-      ]
+      ],
+      "audioHash": "22d9b6004adc"
     },
     "aqa_ao_l01_src_a": {
       "mode": "source_tour",
@@ -449,7 +452,8 @@
       "watchQuestion": {
         "watchCue": "Compare the idyllic garden cottage with the bold brand seal printed underneath.",
         "question": "Why would a 1922 mail-order catalogue emphasise suburban comfort while keeping hire-purchase risks off the cover?"
-      }
+      },
+      "audioHash": "825ab9920c9d"
     },
     "aqa_ao_l02_banner": {
       "mode": "banner_intro",
@@ -494,7 +498,8 @@
           "originY": 16,
           "subtitle": "Read the line mocking a staid rival: King Oliver taught Isham Jones’ cornet player plenty. Yet while urban clubs celebrated jazz and flappers, did rural and working-class women share that freedom?"
         }
-      ]
+      ],
+      "audioHash": "56bd1f746c49"
     },
     "aqa_ao_l02_src_c": {
       "mode": "source_tour",
@@ -543,7 +548,8 @@
       "watchQuestion": {
         "watchCue": "Observe the women’s uniform seating beside the supervisor’s desk at the far left.",
         "question": "How does this carefully posed company photograph conceal the limits placed on women’s careers in the 1920s?"
-      }
+      },
+      "audioHash": "f954ffb97f9b"
     },
     "aqa_ao_l03_banner": {
       "mode": "banner_intro",
@@ -588,7 +594,8 @@
           "originY": 28,
           "subtitle": "Check the stacked crates numbered five-seven-five-four-five behind the police van. For every barrel dumped in daylight, millions of gallons slipped through speakeasies, corrupt officials, and Al Capone’s gangs."
         }
-      ]
+      ],
+      "audioHash": "e715c8b3510d"
     },
     "aqa_ao_l03_src_e": {
       "mode": "source_tour",
@@ -637,7 +644,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the formal bow-tie guest with the crowded barroom revellers behind the piano.",
         "question": "Does a staged celebration photo like this prove Prohibition had lost all public support by 1933?"
-      }
+      },
+      "audioHash": "763d6cf29db5"
     },
     "aqa_ao_l04_banner": {
       "mode": "banner_intro",
@@ -683,7 +691,8 @@
           "originY": 38,
           "subtitle": "Watch the uniformed officer measuring the line of anxious faces. Behind the glittering jazz and consumer wealth of the nineteen twenties lay intense fear of immigrants, radicals, and Black citizens."
         }
-      ]
+      ],
+      "audioHash": "362384516626"
     },
     "aqa_ao_l04_src_a": {
       "mode": "source_tour",
@@ -732,7 +741,8 @@
       "watchQuestion": {
         "watchCue": "Compare the overflowing tin funnel on the left with Uncle Sam’s narrow metal gate.",
         "question": "How does drawing migrants as an undifferentiated flood reveal American fears about who deserved entry in 1921?"
-      }
+      },
+      "audioHash": "b0b58dcca526"
     },
     "aqa_ao_l05_banner": {
       "mode": "banner_intro",
@@ -778,7 +788,8 @@
           "originY": 78,
           "subtitle": "Watch pedestrians hurrying across the wet stone crosswalks below. Why did a stockbroker panic trigger bank failures, twenty-five percent unemployment, and Hoovervilles nationwide?"
         }
-      ]
+      ],
+      "audioHash": "da17cc17cc0f"
     },
     "aqa_ao_l05_src_b": {
       "mode": "source_tour",
@@ -828,7 +839,8 @@
       "watchQuestion": {
         "watchCue": "Observe the smart hats, collars, and quiet queue beneath the handwritten shopfront banner.",
         "question": "What does the contrast between respectable working dress and private charity reveal about federal inaction in 1931?"
-      }
+      },
+      "audioHash": "82587b1e8f23"
     },
     "aqa_ao_l06_banner": {
       "mode": "banner_intro",
@@ -873,7 +885,8 @@
           "originY": 62,
           "subtitle": "Notice the heavy wool blanket tucked neatly over Roosevelt’s paralysed legs inside the open tourer. Within one hundred days, fifteen landmark laws would remake the role of federal government."
         }
-      ]
+      ],
+      "audioHash": "fe9d2a66b962"
     },
     "aqa_ao_l06_src_c": {
       "mode": "source_tour",
@@ -922,7 +935,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the clasped hands meeting across the glowing wheat stalk stamped Prosperity.",
         "question": "Why was it politically vital for Roosevelt’s New Deal posters to link urban builders with rural labourers?"
-      }
+      },
+      "audioHash": "bccaf827c6aa"
     },
     "aqa_ao_l07_banner": {
       "mode": "banner_intro",
@@ -968,7 +982,8 @@
           "originY": 62,
           "subtitle": "Pull back to read the whole frame. Lange’s photograph forced Washington to rush twenty thousand pounds of food to Nipomo—yet exposed millions of migrant workers, women, and minorities still left behind."
         }
-      ]
+      ],
+      "audioHash": "bf8fb9e7fcd5"
     },
     "aqa_ao_l07_src_b": {
       "mode": "source_tour",
@@ -1018,7 +1033,8 @@
       "watchQuestion": {
         "watchCue": "Note the mother’s braced posture in the rough doorway beside her barefoot children.",
         "question": "Why would a government photography agency publish harsh images of poverty alongside New Deal success posters?"
-      }
+      },
+      "audioHash": "57c4a8f35acf"
     },
     "aqa_ao_l08_banner": {
       "mode": "banner_intro",
@@ -1063,7 +1079,8 @@
           "originY": 22,
           "subtitle": "Step back to ask how far wartime industry transformed society. Six million women entered factories and shipyards—yet most earned lower pay than men and faced pressure to surrender their jobs in nineteen forty-five."
         }
-      ]
+      ],
+      "audioHash": "9fb28f44da8b"
     },
     "aqa_ao_l08_src_c": {
       "mode": "source_tour",
@@ -1112,7 +1129,8 @@
       "watchQuestion": {
         "watchCue": "Follow the receding assembly rows beneath the overhead steel crane and bright glass roof.",
         "question": "What does this industrial scale suggest about why war orders ended unemployment faster than New Deal relief?"
-      }
+      },
+      "audioHash": "61e11995d08e"
     },
     "aqa_ao_l09_banner": {
       "mode": "banner_intro",
@@ -1157,7 +1175,8 @@
           "originY": 24,
           "subtitle": "Trace those neat green plots toward the distant highway. Racial covenants written into original deeds barred African American veterans from buying homes in Levittown—exposing deep divisions beneath the American Dream."
         }
-      ]
+      ],
+      "audioHash": "a5d1087630d2"
     },
     "aqa_ao_l09_src_b": {
       "mode": "source_tour",
@@ -1206,7 +1225,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the cluster of newsreel microphones angled toward Reagan’s face at the witness table.",
         "question": "How did the presence of press microphones turn Congressional loyalty hearings into a weapon against political dissent?"
-      }
+      },
+      "audioHash": "c0db13dbf74a"
     },
     "aqa_ao_l10_banner": {
       "mode": "banner_intro",
@@ -1251,7 +1271,8 @@
           "originY": 46,
           "subtitle": "Notice the calm discipline on every face before the Lincoln Memorial. From Rosa Parks’s bus boycott to Birmingham and Selma, grassroots discipline forced hesitant federal politicians to dismantle legal Jim Crow."
         }
-      ]
+      ],
+      "audioHash": "6710189734e3"
     },
     "aqa_ao_l10_src_a": {
       "mode": "source_tour",
@@ -1300,7 +1321,8 @@
       "watchQuestion": {
         "watchCue": "Compare the schoolgirl’s clutched books with the paratrooper’s helmet and stencilled army jeep beside her.",
         "question": "Why did it take armed federal paratroopers to enforce a Supreme Court ruling already made three years earlier?"
-      }
+      },
+      "audioHash": "9a6be9eecb15"
     },
     "aqa_ao_l11_banner": {
       "mode": "banner_intro",
@@ -1345,7 +1367,8 @@
           "originY": 52,
           "subtitle": "Notice silver medallist Peter Norman on the left, wearing an Olympic human rights badge in solidarity. Even after nineteen sixty-five voting laws, northern poverty and police brutality fuelled Malcolm X’s challenge and Black Power."
         }
-      ]
+      ],
+      "audioHash": "dad317701e1d"
     },
     "aqa_ao_l11_src_c": {
       "mode": "source_tour",
@@ -1395,7 +1418,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the burned-out brick chimneys in the foreground with the untouched house standing next door.",
         "question": "Why might images of urban destruction harden white backlash even while the Kerner Report blamed systemic inequality?"
-      }
+      },
+      "audioHash": "dca4d3ffff3f"
     },
     "aqa_ao_l12_banner": {
       "mode": "banner_intro",
@@ -1440,7 +1464,8 @@
           "originY": 48,
           "subtitle": "Look left along the marching ranks under the banner Women Demand Equality. From Kennedy’s New Frontier and Johnson’s Great Society to NOW, the Equal Rights Amendment, and Roe v. Wade, nineteen seventy-three marked both triumph and fierce backlash."
         }
-      ]
+      ],
+      "audioHash": "7e57a1b7fcef"
     },
     "aqa_ao_l12_src_e": {
       "mode": "source_tour",
@@ -1489,7 +1514,8 @@
       "watchQuestion": {
         "watchCue": "Look from the carved motto above the pillars down toward the tall bronze courtroom doors.",
         "question": "Why could Supreme Court rulings like Roe v. Wade accelerate equality yet deepen America’s culture wars?"
-      }
+      },
+      "audioHash": "50c7fad86a02"
     }
   }
 }

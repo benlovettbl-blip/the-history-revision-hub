@@ -332,7 +332,9 @@
           "originY": 44,
           "subtitle": "From Tiananmen in 1949 to Nixon’s 1972 handshake and Mao’s death in 1976—what drove his revolution most: hopes for land and equality, or fear, purges, and personal power? You decide."
         }
-      ]
+      ],
+      "audioHash": "31701cceacf0",
+      "scoreHash": "6c74da367885"
     },
     "mc_l01_banner": {
       "mode": "banner_intro",
@@ -376,7 +378,8 @@
           "originY": 50,
           "subtitle": "Four years earlier, Chiang’s armies outnumbered the Communists and held American arms—yet by April 1949 Nanjing had fallen without a final siege. What turned the Civil War?"
         }
-      ]
+      ],
+      "audioHash": "638557378654"
     },
     "mc_l01_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "originY": 66,
           "subtitle": "Gripping white gloves and a ceremonial sword, Chiang entered 1945 holding the cities and railways—yet within four years his forces shattered from within."
         }
-      ]
+      ],
+      "audioHash": "f6702cf08f8f"
     },
     "mc_l01_src_a": {
       "mode": "source_tour",
@@ -465,7 +469,8 @@
           "originY": 46,
           "subtitle": "Merchants had feared street looting when Nationalist troops retreated; instead, strict PLA discipline persuaded wary city residents to accept new rulers calmly."
         }
-      ]
+      ],
+      "audioHash": "416582036f96"
     },
     "mc_l01_src_c": {
       "mode": "source_tour",
@@ -511,7 +516,8 @@
           "originY": 56,
           "subtitle": "Circulated across northern cities on 1 November 1948, this calculated wedge encouraged demoralised Guomindang regiments to surrender intact rather than fight to the last."
         }
-      ]
+      ],
+      "audioHash": "110a3733636a"
     },
     "mc_l02_banner": {
       "mode": "banner_intro",
@@ -555,7 +561,8 @@
           "originY": 50,
           "subtitle": "Why invite non-Communist scholars and minor parties onto the stage when Mao’s armies already held Beijing—and who really took the decisions behind closed doors?"
         }
-      ]
+      ],
+      "audioHash": "ecbf8fc45293"
     },
     "mc_l02_cameo": {
       "mode": "cameo_intro",
@@ -598,7 +605,8 @@
           "originY": 48,
           "subtitle": "Named Vice-Chairwoman in 1949, her famous name reassured cautious professionals and foreign observers—yet could united-front prestige shield anyone from Party discipline?"
         }
-      ]
+      ],
+      "audioHash": "cc09471718d3"
     },
     "mc_l02_src_a": {
       "mode": "source_tour",
@@ -644,7 +652,8 @@
           "originY": 50,
           "subtitle": "Staged seminars projected broad national consultation before the National People’s Congress met—yet democratic centralism kept every decisive vote inside the Communist Party."
         }
-      ]
+      ],
+      "audioHash": "2cfa8fc391df"
     },
     "mc_l02_src_c": {
       "mode": "source_tour",
@@ -690,7 +699,8 @@
           "originY": 56,
           "subtitle": "Pan across the heavy tanks and dense bayonet rows on the right: setting 1949’s parade into stone rooted the new state’s authority in armed strength."
         }
-      ]
+      ],
+      "audioHash": "ec411bf09ab4"
     },
     "mc_l03_banner": {
       "mode": "banner_intro",
@@ -735,7 +745,8 @@
           "originY": 34,
           "subtitle": "Scan the thousands packed across the stadium slopes behind them: why turn executions of Party insiders into giant open theatre across China’s cities?"
         }
-      ]
+      ],
+      "audioHash": "bedd8bad4697"
     },
     "mc_l03_cameo": {
       "mode": "cameo_intro",
@@ -778,7 +789,8 @@
           "originY": 50,
           "subtitle": "Once open rebels were swept away, how did Mao turn those same mass accusation rallies against his own bureaucrats and Shanghai’s private factory owners?"
         }
-      ]
+      ],
+      "audioHash": "1581a10be941"
     },
     "mc_l03_src_a": {
       "mode": "source_tour",
@@ -825,7 +837,8 @@
           "originY": 50,
           "subtitle": "Printed inside the state picture magazine China Pictorial, displaying foreign conspirators framed every internal crackdown as urgent wartime self-defence during Korea."
         }
-      ]
+      ],
+      "audioHash": "c1b1fdd1d879"
     },
     "mc_l03_src_d": {
       "mode": "source_tour",
@@ -871,7 +884,8 @@
           "originY": 66,
           "subtitle": "Photographed in April 1952 during the Five Antis audits, firms like Daxin survived by paying crippling fines and bowing under state contracts and Party committees."
         }
-      ]
+      ],
+      "audioHash": "7f619a9fd935"
     },
     "mc_l04_banner": {
       "mode": "banner_intro",
@@ -915,7 +929,8 @@
           "originY": 52,
           "subtitle": "Yet once China’s students and writers took Mao’s Hundred Flowers invitation seriously in spring 1957, what turned polite host into ruthless prosecutor within weeks?"
         }
-      ]
+      ],
+      "audioHash": "ea035b067a36"
     },
     "mc_l04_cameo": {
       "mode": "cameo_intro",
@@ -958,7 +973,8 @@
           "originY": 38,
           "subtitle": "When Mao struck back in June 1957, that trust cost Ding Ling her career—expelled as a Rightist into two decades of northern farm labour and prison."
         }
-      ]
+      ],
+      "audioHash": "93732ba9fca3"
     },
     "mc_l04_src_a": {
       "mode": "source_tour",
@@ -1004,7 +1020,8 @@
           "originY": 38,
           "subtitle": "See the handwritten name Chen Yecan inked straight into the form: one political stamp kept families marked in jobs, housing, and schools for an entire generation."
         }
-      ]
+      ],
+      "audioHash": "aabe29794bae"
     },
     "mc_l05_banner": {
       "mode": "banner_intro",
@@ -1048,7 +1065,8 @@
           "originY": 50,
           "subtitle": "Handing private deeds to peasants won desperate rural loyalty in 1950—so why had Beijing forced almost every farmer into state collectives just seven years later?"
         }
-      ]
+      ],
+      "audioHash": "ed676b2d0f9a"
     },
     "mc_l05_cameo": {
       "mode": "cameo_intro",
@@ -1091,7 +1109,8 @@
           "originY": 46,
           "subtitle": "Once villages held their own plots, Liu favoured slow, voluntary farm teamwork—a cautious timetable that soon clashed sharply with Mao’s hunger for rapid socialism."
         }
-      ]
+      ],
+      "audioHash": "9b1cd2348599"
     },
     "mc_l05_src_a": {
       "mode": "source_tour",
@@ -1138,7 +1157,8 @@
           "originY": 78,
           "subtitle": "Look at the slashing black characters crying Tragic, Tragic, Tragic. Circulated by the US Information Service, it documents real village violence packaged as Cold War propaganda."
         }
-      ]
+      ],
+      "audioHash": "0bd7217b72a1"
     },
     "mc_l06_banner": {
       "mode": "banner_intro",
@@ -1182,7 +1202,8 @@
           "originY": 50,
           "subtitle": "Coal and steel output surged during China’s First Five-Year Plan—yet who paid for those Russian loans and machines in crowded hostels and thin grain rations?"
         }
-      ]
+      ],
+      "audioHash": "993fe0db76ac"
     },
     "mc_l06_cameo": {
       "mode": "cameo_intro",
@@ -1225,7 +1246,8 @@
           "originY": 42,
           "subtitle": "Yet even as heavy steel targets beat forecasts, Zhou warned privately that starving light industry and consumer shops risked alienating ordinary working families."
         }
-      ]
+      ],
+      "audioHash": "cfabb5b84d47"
     },
     "mc_l06_src_a": {
       "mode": "source_tour",
@@ -1271,7 +1293,8 @@
           "originY": 50,
           "subtitle": "Published in China Pictorial in January 1953, this staged laboratory shot reveals how strongly early Soviet-style planning relied on university-trained specialists—before Mao turned against them."
         }
-      ]
+      ],
+      "audioHash": "12d37f6cbdc5"
     },
     "mc_l06_src_c": {
       "mode": "source_tour",
@@ -1317,7 +1340,8 @@
           "originY": 48,
           "subtitle": "Moving refineries inland showed smart defence planning—yet relying on intricate Soviet equipment left plants stranded whenever Moscow experts packed up and went home."
         }
-      ]
+      ],
+      "audioHash": "99d2ff7a4ab4"
     },
     "mc_l07_banner": {
       "mode": "banner_intro",
@@ -1361,7 +1385,8 @@
           "originY": 50,
           "subtitle": "Public kitchens promised instant abundance without household cooking—so what reckless choices turned these brimming tables into China’s deadliest famine by 1960?"
         }
-      ]
+      ],
+      "audioHash": "36efb7bcd89c"
     },
     "mc_l07_cameo": {
       "mode": "cameo_intro",
@@ -1404,7 +1429,8 @@
           "originY": 48,
           "subtitle": "After visiting starving home villages in 1959, Peng wrote Mao a private warning at Lushan—an honest act that ended his career and silenced every critic."
         }
-      ]
+      ],
+      "audioHash": "4c3cf78cedde"
     },
     "mc_l07_src_a": {
       "mode": "source_tour",
@@ -1450,7 +1476,8 @@
           "originY": 52,
           "subtitle": "Unlike distant Beijing newspapers, folk murals painted straight onto outer cottage walls surrounded rural families with Great Leap optimism while real grain bins emptied."
         }
-      ]
+      ],
+      "audioHash": "6a099e0d4e29"
     },
     "mc_l07_src_c": {
       "mode": "source_tour",
@@ -1496,7 +1523,8 @@
           "originY": 50,
           "subtitle": "Recruiting schoolchildren to bang gongs and slaughter sparrows wiped out natural predators—allowing swarms of crop-devouring locusts to ravage Great Leap harvests."
         }
-      ]
+      ],
+      "audioHash": "6476f7546cea"
     },
     "mc_l08_banner": {
       "mode": "banner_intro",
@@ -1540,7 +1568,8 @@
           "originY": 48,
           "subtitle": "Reopening family plots and restoring factory wages pulled China back from collapse—so why did rescuing the economy convince Mao that socialism was being betrayed?"
         }
-      ]
+      ],
+      "audioHash": "32f8d2ec1cbf"
     },
     "mc_l08_cameo": {
       "mode": "cameo_intro",
@@ -1583,7 +1612,8 @@
           "originY": 46,
           "subtitle": "In July 1962, Deng joked that whether a cat is black or white matters nothing if it catches mice—a pragmatic line Mao never forgave."
         }
-      ]
+      ],
+      "audioHash": "f4fa57299462"
     },
     "mc_l08_src_a": {
       "mode": "source_tour",
@@ -1629,7 +1659,8 @@
           "originY": 50,
           "subtitle": "After Soviet advisers walked out in 1960, Daqing’s strikes ended reliance on Russian fuel—combining Liu and Deng’s technical incentives with patriotic grit."
         }
-      ]
+      ],
+      "audioHash": "3c23c6652d33"
     },
     "mc_l08_src_c": {
       "mode": "source_tour",
@@ -1675,7 +1706,8 @@
           "originY": 52,
           "subtitle": "While useless backyard furnaces cooled, engineered canals like Linxian’s redirected rural labour toward dependable harvests that slowly lifted China out of famine."
         }
-      ]
+      ],
+      "audioHash": "1c041cfe8f61"
     },
     "mc_l09_banner": {
       "mode": "banner_intro",
@@ -1719,7 +1751,8 @@
           "originY": 50,
           "subtitle": "Party moderates thought Mao was fading peacefully into old age—so why did this staged riverside swim signal that Beijing’s leadership was about to be torn apart?"
         }
-      ]
+      ],
+      "audioHash": "858ac2aa5c47"
     },
     "mc_l09_cameo": {
       "mode": "cameo_intro",
@@ -1762,7 +1795,8 @@
           "originY": 50,
           "subtitle": "Why did Mao and Jiang Qing treat a play set four hundred years in the past as an attack on Mao—and use it to trigger the Cultural Revolution?"
         }
-      ]
+      ],
+      "audioHash": "abed420a384a"
     },
     "mc_l09_src_a": {
       "mode": "source_tour",
@@ -1808,7 +1842,8 @@
           "originY": 84,
           "subtitle": "Signed by Shanghai Red Guards, the bold red headline screams Get out of the Party Central Committee—turning dry policy disputes into an unmistakable street purge."
         }
-      ]
+      ],
+      "audioHash": "dfae8f3668da"
     },
     "mc_l09_src_c": {
       "mode": "source_tour",
@@ -1854,7 +1889,8 @@
           "originY": 50,
           "subtitle": "Once Mao ordered state radio to broadcast that campus poster nationwide, students everywhere gained his green light to attack local officials and school principals."
         }
-      ]
+      ],
+      "audioHash": "3d9e3592e42b"
     },
     "mc_l10_banner": {
       "mode": "banner_intro",
@@ -1898,7 +1934,8 @@
           "originY": 48,
           "subtitle": "Ordered by Mao to smash the Four Olds—old ideas, culture, customs, and habits—how quickly did tearing down shopfronts escalate into house raids, beatings, and anarchy?"
         }
-      ]
+      ],
+      "audioHash": "6190b3ee60d0"
     },
     "mc_l10_cameo": {
       "mode": "cameo_intro",
@@ -1941,7 +1978,8 @@
           "originY": 46,
           "subtitle": "Speaking directly to eager Red Guards, how did Jiang Qing steer teenager fury against veteran ministers—and settle bitter personal scores?"
         }
-      ]
+      ],
+      "audioHash": "2f5ee2cdbd9a"
     },
     "mc_l10_src_a": {
       "mode": "source_tour",
@@ -1987,7 +2025,8 @@
           "originY": 54,
           "subtitle": "Far from spontaneous teenage rebellion alone, senior Politburo figures toured packed stadiums in PLA jeeps deliberately fanning Red Guard loyalty and street violence."
         }
-      ]
+      ],
+      "audioHash": "392487963575"
     },
     "mc_l10_src_c": {
       "mode": "source_tour",
@@ -2033,7 +2072,8 @@
           "originY": 50,
           "subtitle": "By early 1967, competing Red Guard factions plastered rival demands across entire avenues before turning from wall ink to street brawls and raids on army depots."
         }
-      ]
+      ],
+      "audioHash": "afea190af3e3"
     },
     "mc_l11_banner": {
       "mode": "banner_intro",
@@ -2078,7 +2118,8 @@
           "originY": 50,
           "subtitle": "Turning river ships, docks, and factories into permanent November 1967 struggle arenas shattered managers’ authority—so what became of China’s economy and classrooms?"
         }
-      ]
+      ],
+      "audioHash": "de7ce7896ed4"
     },
     "mc_l11_cameo": {
       "mode": "cameo_intro",
@@ -2121,7 +2162,8 @@
           "originY": 48,
           "subtitle": "Yet just two years later in September 1971, China’s chosen heir died in a fiery plane crash over Mongolia—shaking citizens’ faith in Mao’s entire Cultural Revolution."
         }
-      ]
+      ],
+      "audioHash": "b638947abe10"
     },
     "mc_l11_src_a": {
       "mode": "source_tour",
@@ -2167,7 +2209,8 @@
           "originY": 88,
           "subtitle": "Reading Smash Economism along the base, this March 1967 poster shows Shanghai radicals crushing rail strikes and wage demands as selfish bribes—crippling industrial morale."
         }
-      ]
+      ],
+      "audioHash": "d38ea45989f0"
     },
     "mc_l11_src_c": {
       "mode": "source_tour",
@@ -2214,7 +2257,8 @@
           "originY": 50,
           "subtitle": "Denounced after sending Mao a seventy-thousand-character report exposing starvation in Tibet, he endured weeks of public humiliation before nearly a decade in prison."
         }
-      ]
+      ],
+      "audioHash": "eb16c1cf86f9"
     },
     "mc_l12_banner": {
       "mode": "banner_intro",
@@ -2258,7 +2302,8 @@
           "originY": 50,
           "subtitle": "Barely four weeks after Mao Zedong died in September 1976, his radical widow and allies were seized without a shot—who held the real strength by 1976?"
         }
-      ]
+      ],
+      "audioHash": "cfad15fed037"
     },
     "mc_l12_cameo": {
       "mode": "cameo_intro",
@@ -2301,7 +2346,8 @@
           "originY": 46,
           "subtitle": "Purged once more by Jiang Qing’s radicals in April 1976, how did Deng’s army and Party allies prepare his final return?"
         }
-      ]
+      ],
+      "audioHash": "fde65b653897"
     },
     "mc_l12_src_a": {
       "mode": "source_tour",
@@ -2347,7 +2393,8 @@
           "originY": 50,
           "subtitle": "Awarding bright honour cloth helped mask an urgent political clean-up—exiling seventeen million Red Guards to frozen border farms while PLA soldiers restored urban order."
         }
-      ]
+      ],
+      "audioHash": "13151f7f8015"
     },
     "mc_l13_banner": {
       "mode": "banner_intro",
@@ -2391,7 +2438,8 @@
           "originY": 50,
           "subtitle": "Waving this red book on buses and in workshops signalled instant devotion—yet what waited inside dossiers and desert camps for anyone who doubted a word?"
         }
-      ]
+      ],
+      "audioHash": "de240f6b064e"
     },
     "mc_l13_cameo": {
       "mode": "cameo_intro",
@@ -2435,7 +2483,8 @@
           "originY": 50,
           "subtitle": "Lin Zhao’s smuggled notebooks survived her execution in April 1968, posing a sharp question about where state thought control met silent inner courage."
         }
-      ]
+      ],
+      "audioHash": "afca10625793"
     },
     "mc_l13_src_a": {
       "mode": "source_tour",
@@ -2481,7 +2530,8 @@
           "originY": 50,
           "subtitle": "Factories produced billions of badges between 1966 and 1971. Pinned daily over citizens’ chests, leaving a coat bare invited immediate suspicion from street committees."
         }
-      ]
+      ],
+      "audioHash": "6e10dc27fe43"
     },
     "mc_l13_src_c": {
       "mode": "source_tour",
@@ -2527,7 +2577,8 @@
           "originY": 48,
           "subtitle": "Trace down the far-right margin where Roman Pinyin letters sit beside Chinese characters, ensuring even beginner readers could chant the Party slogan word for word."
         }
-      ]
+      ],
+      "audioHash": "263f3bd3f8b7"
     },
     "mc_l14_banner": {
       "mode": "banner_intro",
@@ -2571,7 +2622,8 @@
           "originY": 50,
           "subtitle": "Outlawing foot binding and granting equal votes transformed Chinese law overnight—yet inside rural communes and urban mills, how equal did everyday work and wages stay?"
         }
-      ]
+      ],
+      "audioHash": "d29293bd07d5"
     },
     "mc_l14_cameo": {
       "mode": "cameo_intro",
@@ -2614,7 +2666,8 @@
           "originY": 50,
           "subtitle": "Women’s share of urban factory jobs climbed sharply under Mao—yet how many women ever held top Party power or equal daily pay?"
         }
-      ]
+      ],
+      "audioHash": "c73a887957a9"
     },
     "mc_l14_src_c": {
       "mode": "source_tour",
@@ -2660,7 +2713,8 @@
           "originY": 50,
           "subtitle": "Magazines glorified Dazhai’s Iron Girls teams carving stone terraces without state money—yet rural brigade ledgers still awarded women fewer daily work-points than men."
         }
-      ]
+      ],
+      "audioHash": "84b17076f1d5"
     },
     "mc_l15_banner": {
       "mode": "banner_intro",
@@ -2704,7 +2758,8 @@
           "originY": 50,
           "subtitle": "Trained in just three to six months, over a million rural medics lifted life expectancy toward sixty-five—even as 1966 purges shut China’s universities for years."
         }
-      ]
+      ],
+      "audioHash": "cccfdf22ee8b"
     },
     "mc_l15_cameo": {
       "mode": "cameo_intro",
@@ -2747,7 +2802,8 @@
           "originY": 46,
           "subtitle": "When Mao’s Cultural Revolution condemned grades and exams as elitist, how much damage had already scarred China’s lost generation of students?"
         }
-      ]
+      ],
+      "audioHash": "b031c8383b4f"
     },
     "mc_l15_src_a": {
       "mode": "source_tour",
@@ -2793,7 +2849,8 @@
           "originY": 46,
           "subtitle": "With over eighty percent of villagers unable to read in 1949, picture books paired with winter night classes and Pinyin pushed literacy near seventy percent by the 1970s."
         }
-      ]
+      ],
+      "audioHash": "16a2ccb4671b"
     },
     "mc_l15_src_c": {
       "mode": "source_tour",
@@ -2839,7 +2896,8 @@
           "originY": 50,
           "subtitle": "Expanding piped drinking water, covered sewers, and clean-well drives cut deadly cholera and water parasites dramatically—even while hospitals lacked advanced surgical kit."
         }
-      ]
+      ],
+      "audioHash": "5266d7754fbc"
     },
     "mc_l16_banner": {
       "mode": "banner_intro",
@@ -2883,7 +2941,8 @@
           "originY": 50,
           "subtitle": "After 1966, Mozart, Shakespeare, and ancient emperors vanished from stage and radio—leaving just eight approved revolutionary productions. Why attack old art and religion together?"
         }
-      ]
+      ],
+      "audioHash": "95d587bd7ccd"
     },
     "mc_l16_cameo": {
       "mode": "cameo_intro",
@@ -2926,7 +2985,8 @@
           "originY": 46,
           "subtitle": "Loudspeakers filled village squares with heroic choruses—yet how completely could Red Guards stamp out hidden family prayers, ancestors, and shrines?"
         }
-      ]
+      ],
+      "audioHash": "ae658b3b6ac0"
     },
     "mc_l16_src_a": {
       "mode": "source_tour",
@@ -2972,7 +3032,8 @@
           "originY": 50,
           "subtitle": "To 1966 Red Guards hunting the Four Olds, sacred statues like these were feudal superstition competing with Mao—leading raiders to smash shrines and expel resident monks."
         }
-      ]
+      ],
+      "audioHash": "ba77655f5096"
     },
     "mc_l16_src_c": {
       "mode": "source_tour",
@@ -3018,7 +3079,8 @@
           "originY": 50,
           "subtitle": "In 1950 Beijing showed careful restraint in border provinces like Xinjiang, Ningxia, and Tibet—yet by 1966 Red Guards padlocked mosques, burned Qurans, and drove worship indoors."
         }
-      ]
+      ],
+      "audioHash": "e50763769268"
     }
   }
 }

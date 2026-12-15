@@ -464,7 +464,7 @@ export default {
       "enquiryQuestion": "Why did rival ideas turn the USA and USSR into enemies after 1945?",
       "card_image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
       "card_position": "center 25%",
-      "prologue": "From 1945 to 1991, two armed giants split Europe and the wider world into rival camps. Deep clashes over trade, votes, and atomic bombs had already turned wartime allies into bitter foes.",
+      "prologue": "In May 1945, wartime allies stood face to face across Europe as Nazi rule fell. With Hitler gone, sharp splits over trade, freedom, and old fears threatened to break their peace.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -2204,7 +2204,7 @@ export default {
       "enquiryQuestion": "Why did wartime allies turn into bitter rivals between Yalta and Potsdam?",
       "card_image": "/images/gcse_cold_war/kt1/cw_l1_banner_cecilienhof_potsdam.jpg",
       "card_position": "center 30%",
-      "prologue": "Within five short months of 1945, warm smiles in Crimea turned to cold distrust outside ruined Berlin. New leaders, Soviet troops in Poland, and US atomic bombs broke the wartime alliance for good.",
+      "prologue": "As war neared its end in early 1945, allied chiefs met to shape the coming peace. Yet firm handshakes hid deep doubts over borders, power, and whether wary partners could stay united.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -3967,7 +3967,7 @@ export default {
       "enquiryQuestion": "How did containment and the Berlin Blockade divide Europe into rival blocs?",
       "card_image": "/images/ks3_cold_war/cw_l3_b4_eisenhower_shape_nato_nara.jpg",
       "card_position": "center center",
-      "prologue": "From 1946 to 1955, speeches, aid ships, and cargo planes locked post-war borders into two armed camps. Nowhere did this Cold War bite deeper than inside cut-off West Berlin, deep in Soviet land.",
+      "prologue": "By 1946, allied trust had broken down, and Europe was fast splitting into two armed camps. As borders hardened, both sides faced a dangerous test of how to hold ground without sparking war.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -5844,7 +5844,7 @@ export default {
       "enquiryQuestion": "How close did Cuba bring nuclear war in 1962—and how was it avoided?",
       "card_image": "/images/gcse_cold_war/kt2/cw_l6_banner_us_navy_quarantine_1962.jpg",
       "card_position": "center center",
-      "prologue": "For thirteen tense days in October 1962, Soviet missiles in Cuba pushed the world to the edge of atomic war. Quiet back-channel talks and calm choices at sea pulled both sides back.",
+      "prologue": "By the late 1950s, Cold War tensions reached a small island close to the American coast. When that island shifted sides, both superpowers faced a test of nerve with nuclear war on the line.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -7758,7 +7758,7 @@ export default {
       "enquiryQuestion": "Why did the Cold War turn into deadly wars in Korea and Vietnam?",
       "card_image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
       "card_position": "center center",
-      "prologue": "Nuclear fear kept tanks still in Europe, yet turned Asia into blood-soaked war zones from 1950 to 1975. Millions died in Korea and Vietnam as US firepower clashed with tough local fighters.",
+      "prologue": "From 1950, fear of global ruin froze Europe, yet hot wars soon flared across eastern Asia. Giant powers poured troops and arms into split nations, testing whether sheer might could crush fierce local foes.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -9637,7 +9637,7 @@ export default {
       "enquiryQuestion": "Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?",
       "card_image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
       "card_position": "center 25%",
-      "prologue": "By 1989, empty Soviet shops, huge arms costs, and war in Afghanistan had drained Moscow’s strength. Once Soviet troops stood down, crowds broke the Berlin Wall and the USSR collapsed in 1991.",
+      "prologue": "By the 1960s, Europe’s divide seemed set in stone, cutting one shared capital right down the middle. Yet locked borders could not hide growing strain in the East, threatening to break Moscow’s rule from within.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -11387,7 +11387,7 @@ export default {
       "enquiryQuestion": "Why do historians argue the ‘Cold War’ was never truly cold outside Europe?",
       "card_image": "/images/gcse_cold_war/kt3/cw_l9_b2_apollo_soyuz_docked_1975.jpg",
       "card_position": "center 40%",
-      "prologue": "Some writers call 1945 to 1991 a Long Peace because no tanks fought across Europe. Looking beyond Europe exposes covert coups, space rockets, and twenty million dead in brutal proxy wars.",
+      "prologue": "When the Cold War ended in 1991, the two rival camps had never fought a direct battle. Yet looking past quiet streets at home raised a stark doubt over whether this era was ever cold.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,

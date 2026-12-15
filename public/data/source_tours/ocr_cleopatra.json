@@ -369,7 +369,9 @@
           "originY": 56,
           "subtitle": "From Alexandria’s throne room to the flames of Actium—how far was Cleopatra’s downfall caused by her own ambition, Rome’s civil wars, or Octavian’s relentless pen? Across four Key Topics, you decide."
         }
-      ]
+      ],
+      "audioHash": "2430091b60c3",
+      "scoreHash": "0f129c715d9c"
     },
     "ocr_cleo_l1_1_banner": {
       "mode": "banner_intro",
@@ -413,7 +415,8 @@
           "originY": 42,
           "subtitle": "Yet by Cleopatra VII’s childhood, sibling murders, urban riots, and crushing debts to Roman moneylenders threatened Alexandria’s independence. Could any Ptolemaic monarch survive without Rome—or with it?"
         }
-      ]
+      ],
+      "audioHash": "ac76aff9fcc8"
     },
     "ocr_cleo_l1_1_cameo": {
       "mode": "cameo_intro",
@@ -457,7 +460,8 @@
           "subtitle": "Unlike Roman matrons barred from office, Ptolemaic queens minted gold, commanded fleets, and co-ruled Egypt—often violently. What survival lessons did Cleopatra inherit from her royal foremothers?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "b62033fe11ee"
     },
     "ocr_cleo_l1_2_banner": {
       "mode": "banner_intro",
@@ -501,7 +505,8 @@
           "originY": 56,
           "subtitle": "When Rome annexed Ptolemaic Cyprus in 58 BC, furious Alexandrians chased Ptolemy XII into exile and crowned his daughter Berenice IV. What happened when Roman legions marched him back?"
         }
-      ]
+      ],
+      "audioHash": "ae2f205c5999"
     },
     "ocr_cleo_l1_2_cameo": {
       "mode": "cameo_intro",
@@ -545,7 +550,8 @@
           "subtitle": "Roman orators sneered at Auletes bribing senators on loan from banker Rabirius Postumus, yet he kept Egypt un-annexed and named Rome executor of his will in 51 BC. Was bribery smart statecraft?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "d38b3daa9b95"
     },
     "ocr_cleo_l1_3_banner": {
       "mode": "banner_intro",
@@ -589,7 +595,8 @@
           "originY": 24,
           "subtitle": "At eighteen, Cleopatra rode south to install the sacred Buchis bull and became the first ruler of her line to learn native Egyptian. Why, then, did court regents drive her into desert exile by 48 BC?"
         }
-      ]
+      ],
+      "audioHash": "46ee50bda5b5"
     },
     "ocr_cleo_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -633,7 +640,8 @@
           "subtitle": "Plutarch insists Cleopatra’s power lay not in matchless beauty, but in irresistible wit, multi-lingual charm, and political nerve. How would she turn exile into comeback in 48 BC?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "95f3c6ee7e5d"
     },
     "ocr_cleo_l2_1_banner": {
       "mode": "banner_intro",
@@ -677,7 +685,8 @@
           "originY": 56,
           "subtitle": "Days later Caesar landed with just four thousand troops, disgusted by Pompey’s killing and besieged inside the palace quarter. How did twenty-one-year-old Cleopatra slip past her brother’s sentries to reach him?"
         }
-      ]
+      ],
+      "audioHash": "cb457b2ffbc7"
     },
     "ocr_cleo_l2_1_cameo": {
       "mode": "cameo_intro",
@@ -721,7 +730,8 @@
           "subtitle": "As former patron of Cleopatra’s father, Pompey expected gratitude from Egypt’s boy-king. Why did Pothinus and Theodotus gamble that killing Pompey would win Julius Caesar’s favour?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "e7d657790a97"
     },
     "ocr_cleo_l2_2_banner": {
       "mode": "banner_intro",
@@ -765,7 +775,8 @@
           "originY": 48,
           "subtitle": "Lodged openly in Caesar’s Transtiberim villa with her infant son Caesarion, Cleopatra received humbled Roman senators like Cicero. What formal recognition was she seeking in Rome?"
         }
-      ]
+      ],
+      "audioHash": "ef7512bcaa54"
     },
     "ocr_cleo_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -809,7 +820,8 @@
           "subtitle": "Caesar restored Cyprus to Ptolemaic rule, recognised Cleopatra as Friend and Ally of Rome, and stationed three legions in Egypt. Who needed whom more between 47 and 44 BC?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "0e36e31f614c"
     },
     "ocr_cleo_l2_3_banner": {
       "mode": "banner_intro",
@@ -853,7 +865,8 @@
           "originY": 46,
           "subtitle": "Across the river sat Cleopatra—suddenly stripped of her protector, omitted from Caesar’s Roman will, and surrounded by hostile Republicans. How fast could she escape back to Alexandria and secure Caesarion’s throne?"
         }
-      ]
+      ],
+      "audioHash": "987ad8ec6227"
     },
     "ocr_cleo_l2_3_cameo": {
       "mode": "cameo_intro",
@@ -897,7 +910,8 @@
           "subtitle": "Rumours swirled that Caesar planned to wear a royal diadem abroad—or move power east toward Alexandria. How did his murder plunge Cleopatra straight into Rome’s next civil war?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "5ca3e786ae71"
     },
     "ocr_cleo_l3_1_banner": {
       "mode": "banner_intro",
@@ -941,7 +955,8 @@
           "originY": 38,
           "subtitle": "Reclining beneath gold-spangled cloth dressed as Aphrodite-Isis, she invited Antony aboard as Dionysus-Osiris. Was Tarsus romantic seduction—or calculated diplomatic theatre between two rulers who needed each other?"
         }
-      ]
+      ],
+      "audioHash": "1b741a47c1f8"
     },
     "ocr_cleo_l3_1_cameo": {
       "mode": "cameo_intro",
@@ -985,7 +1000,8 @@
           "subtitle": "What delighted Ephesus and Alexandria handed Octavian potent ammunition back in Italy. Could Antony rule the Hellenistic East effectively without alienating traditional Roman opinion?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "ecfc716ba24a"
     },
     "ocr_cleo_l3_2_banner": {
       "mode": "banner_intro",
@@ -1029,7 +1045,8 @@
           "originY": 62,
           "subtitle": "Yet by late 37 BC Antony sent pregnant Octavia back to Italy, summoned Cleopatra to Antioch, and granted her cedar-rich coasts for ship-timber. Did passion lure him back—or Parthian logistics?"
         }
-      ]
+      ],
+      "audioHash": "d097abd48c41"
     },
     "ocr_cleo_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -1073,7 +1090,8 @@
           "subtitle": "When Octavia sailed east in 35 BC with troops and supplies only for Antony to order her home from Athens, Octavian gained a priceless moral grievance. Had Octavian set a political trap?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "482ecafc6894"
     },
     "ocr_cleo_l3_3_banner": {
       "mode": "banner_intro",
@@ -1117,7 +1135,8 @@
           "originY": 58,
           "subtitle": "In Alexandria’s Gymnasium, Antony had already hailed Cleopatra “Queen of Kings” and Caesarion “King of Kings.” How shrewdly did Octavian declare war on Cleopatra alone—avoiding the stigma of civil war?"
         }
-      ]
+      ],
+      "audioHash": "a3d347380ce9"
     },
     "ocr_cleo_l3_3_cameo": {
       "mode": "cameo_intro",
@@ -1161,7 +1180,8 @@
           "subtitle": "While Roman poets painted a drunken sorceress, this working decree shows an acute administrator binding Roman generals to Egypt’s treasury on the eve of Actium."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "4f6f3fa93703"
     },
     "ocr_cleo_l4_1_banner": {
       "mode": "banner_intro",
@@ -1205,7 +1225,8 @@
           "originY": 48,
           "subtitle": "When Cleopatra’s sixty Egyptian ships hoisted full sails and sliced south through a gap with the war chest aboard, Augustan poets cried female treachery. Why were war galleys carrying heavy sails at all?"
         }
-      ]
+      ],
+      "audioHash": "aee91266a4a7"
     },
     "ocr_cleo_l4_1_cameo": {
       "mode": "cameo_intro",
@@ -1249,7 +1270,8 @@
           "subtitle": "Roman officers demanded Cleopatra leave Greece; yet without Egyptian ships, grain, and silver coins like this, Antony’s campaign collapsed immediately. Could he satisfy both camps?"
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "313a9aa4d2a7"
     },
     "ocr_cleo_l4_2_banner": {
       "mode": "banner_intro",
@@ -1293,7 +1315,8 @@
           "originY": 46,
           "subtitle": "Locked inside her stone mausoleum beside royal treasure, Cleopatra faced being paraded in chains down Rome’s Sacred Way. How would she deny Octavian his living prize?"
         }
-      ]
+      ],
+      "audioHash": "acd3e05c2a43"
     },
     "ocr_cleo_l4_2_cameo": {
       "mode": "cameo_intro",
@@ -1337,7 +1360,8 @@
           "subtitle": "Ancient writers admit nobody knew whether a cobra or hairpin poison killed Cleopatra, while young Caesarion was swiftly hunted down. Why couldn’t Octavian spare Julius Caesar’s son?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "cf50c11349fc"
     },
     "ocr_cleo_l4_3_banner": {
       "mode": "banner_intro",
@@ -1381,7 +1405,8 @@
           "originY": 68,
           "subtitle": "Augustus kept Egypt as his personal province to feed Rome, while Horace, Propertius, and Virgil reshaped Cleopatra’s memory. Why did even hostile Roman poets grant her grandeur in death?"
         }
-      ]
+      ],
+      "audioHash": "23f3a6a69823"
     },
     "ocr_cleo_l4_3_cameo": {
       "mode": "cameo_intro",
@@ -1425,7 +1450,8 @@
           "subtitle": "Down by his right ankle rides tiny Cupid on a sea-dolphin, reminding viewers of Venus’s divine blood—and naval victory at Actium. By destroying Egypt’s last monarch, had Rome inadvertently crowned an emperor of its own?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "0b41176d5510"
     },
     "ocr_cleo_l1_1_auletes_coin": {
       "mode": "source_tour",
@@ -1475,7 +1501,8 @@
       "watchQuestion": {
         "watchCue": "Observe the ivy-woven royal headband and Zeus’s scaled cloak around Ptolemy XII’s throat.",
         "question": "What gap does testing this coin’s metal purity expose between Auletes’ royal image and Egypt’s real finances?"
-      }
+      },
+      "audioHash": "4c33f52595ce"
     },
     "ocr_cleo_l1_2_nile_mosaic": {
       "mode": "source_tour",
@@ -1525,7 +1552,8 @@
       "watchQuestion": {
         "watchCue": "Contrast the Greek garrison soldiers beneath the colonnade with the flooded Egyptian landscape behind them.",
         "question": "Why was controlling both Alexandria’s Greek garrison and Egypt’s Nile harvests essential for surviving civil war in 49 BC?"
-      }
+      },
+      "audioHash": "16013506d173"
     },
     "ocr_cleo_l1_3_pharos_coin": {
       "mode": "source_tour",
@@ -1575,7 +1603,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the towering lighthouse doorway and twin sea-gods flanking its summit above the harbour.",
         "question": "Why did Caesar risk burning Egypt’s fleet beside the Pharos rather than marching his small army inland?"
-      }
+      },
+      "audioHash": "3bb5fc5e1e0e"
     },
     "ocr_cleo_l2_1_ascalon_coin": {
       "mode": "source_tour",
@@ -1625,7 +1654,8 @@
       "watchQuestion": {
         "watchCue": "Compare Cleopatra’s hooked profile and firm chin with the Greek royal diadem binding her hair.",
         "question": "Why would Cleopatra choose sharp, uncompromising realism on her coins when Roman enemies mocked her as a seductress?"
-      }
+      },
+      "audioHash": "386c534ad5ee"
     },
     "ocr_cleo_l2_2_dendera_relief": {
       "mode": "source_tour",
@@ -1675,7 +1705,8 @@
       "watchQuestion": {
         "watchCue": "Follow the height and Double Crown of young Caesarion stepping directly ahead of his mother.",
         "question": "How does Cleopatra’s Egyptian temple image contrast with the Roman propaganda that later portrayed her as an alien threat?"
-      }
+      },
+      "audioHash": "36089fa9fe66"
     },
     "ocr_cleo_l2_3_eid_mar_coin": {
       "mode": "source_tour",
@@ -1725,7 +1756,8 @@
       "watchQuestion": {
         "watchCue": "Examine the punched suspension hole above the two daggers and freedman’s cap on the reverse.",
         "question": "Why did Brutus mint an assassin’s coin in gold, and how did Caesar’s murder reshape Cleopatra’s survival strategy?"
-      }
+      },
+      "audioHash": "cf733f741507"
     },
     "ocr_cleo_l3_1_tarsus_gate": {
       "mode": "source_tour",
@@ -1775,7 +1807,8 @@
       "watchQuestion": {
         "watchCue": "Look through the heavy stone arch linking the old river harbour toward the city centre.",
         "question": "Why did Cleopatra stage a lavish theatrical arrival at Tarsus instead of pleading quietly as a Roman client queen?"
-      }
+      },
+      "audioHash": "6de6d2bd0ff7"
     },
     "ocr_cleo_l3_2_antioch_coin": {
       "mode": "source_tour",
@@ -1825,7 +1858,8 @@
       "watchQuestion": {
         "watchCue": "Note Antony’s bare head without a royal diadem alongside the Greek titles circling the rim.",
         "question": "What can a coin pairing a Roman magistrate with an Egyptian queen tell us about their balanced partnership?"
-      }
+      },
+      "audioHash": "52cc2018ec0f"
     },
     "ocr_cleo_l3_3_armenia_denarius": {
       "mode": "source_tour",
@@ -1875,7 +1909,8 @@
       "watchQuestion": {
         "watchCue": "Search behind Antony’s neck for the faint pointed Armenian crown stamped beside the Latin legend.",
         "question": "Why could a silver coin meant to pay Antony’s own Roman soldiers end up helping Octavian’s propaganda war?"
-      }
+      },
+      "audioHash": "0621e8864236"
     },
     "ocr_cleo_l4_1_prima_porta": {
       "mode": "source_tour",
@@ -1925,7 +1960,8 @@
       "watchQuestion": {
         "watchCue": "Compare Octavian’s raised commanding arm with the winged Cupid riding a dolphin beside his leg.",
         "question": "Why was it politically crucial for Octavian to present a Roman civil war as a crusade against Cleopatra?"
-      }
+      },
+      "audioHash": "4235133399a1"
     },
     "ocr_cleo_l4_2_praeneste_bireme": {
       "mode": "source_tour",
@@ -1975,7 +2011,8 @@
       "watchQuestion": {
         "watchCue": "Look near the curving prow for the sculpted crocodile beneath the tall wooden fighting tower.",
         "question": "How does a Roman victory monument from Italy help test conflicting ancient claims about Cleopatra’s escape at Actium?"
-      }
+      },
+      "audioHash": "f40663f5257f"
     },
     "ocr_cleo_l4_3_chained_crocodile": {
       "mode": "source_tour",
@@ -2025,7 +2062,8 @@
       "watchQuestion": {
         "watchCue": "Compare the twin portraits on the left with the crocodile chained to a palm branch.",
         "question": "Why did Augustus’ regime continue broadcasting the conquest of Egypt to Roman veterans in Gaul years after Actium?"
-      }
+      },
+      "audioHash": "ac56bee6715f"
     }
   }
 }

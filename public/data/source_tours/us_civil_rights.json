@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:15)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:17)",
       "matchSourceIds": [
         "us_civil_rights_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1954–1968",
       "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
       "audio": "/audio/source_tours/us_civil_rights_unit_cover_voice.mp3",
+      "audioHash": "9f671c835423",
       "scoreAudio": "/audio/source_tours/us_civil_rights_unit_cover_score.mp3",
+      "scoreHash": "6402675fecf1",
       "credit": "Archival plates & museum artefacts: FSA / Library of Congress (Belzoni, MS & Oklahoma City, 1939), Library of Congress (US Capitol, 1964), US National Archives & US Army (Little Rock, 1957; March on Washington, 1963), US Justice Department (Selma, 1965), NYPL Schomburg Center (CC0), Smithsonian NMAH (CC BY 2.0 / CC0) & Bristol Transport Collection (CC BY-SA 4.0)",
-      "durationSec": 135.1,
+      "durationSec": 137.1,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1954–1968",
         "title": "US Civil Rights & Global Protest",
@@ -87,13 +89,13 @@
           "startScale": 2.08,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 12.74,
-          "durSec": 12.74,
+          "speechEndSec": 14.75,
+          "durSec": 14.75,
           "isPullBack": false,
           "scale": 1.82,
           "originX": 62,
           "originY": 20,
-          "subtitle": "Picture the civil rights story. One cheerful soda sign—and one famous Washington speech that ended racism overnight, right?"
+          "subtitle": "A cheerful soda advert, a famous Washington speech—sometimes the civil rights struggle gets shrunk down to one triumphant afternoon."
         },
         {
           "id": "b2",
@@ -104,9 +106,9 @@
           "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 52%",
-          "startSec": 12.82,
-          "speechStartSec": 12.82,
-          "speechEndSec": 23.33,
+          "startSec": 14.83,
+          "speechStartSec": 14.83,
+          "speechEndSec": 25.34,
           "durSec": 10.51,
           "isPullBack": true,
           "scale": 1.03,
@@ -125,9 +127,9 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "48% 38%",
           "startScale": 1.06,
-          "startSec": 23.33,
-          "speechStartSec": 23.47,
-          "speechEndSec": 36.05,
+          "startSec": 25.34,
+          "speechStartSec": 25.48,
+          "speechEndSec": 38.06,
           "durSec": 12.72,
           "isPullBack": false,
           "scale": 1.24,
@@ -157,9 +159,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 36.71,
-          "speechStartSec": 36.77,
-          "speechEndSec": 47.58,
+          "startSec": 38.72,
+          "speechStartSec": 38.78,
+          "speechEndSec": 49.59,
           "durSec": 10.87,
           "isPullBack": false,
           "scale": 1,
@@ -178,10 +180,10 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "42% 12%",
           "startScale": 1.04,
-          "startSec": 47.62,
-          "speechStartSec": 47.68,
-          "speechEndSec": 60.16,
-          "durSec": 12.54,
+          "startSec": 49.63,
+          "speechStartSec": 49.69,
+          "speechEndSec": 62.18,
+          "durSec": 12.55,
           "isPullBack": false,
           "scale": 1.16,
           "originX": 42,
@@ -200,9 +202,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 60.18,
-          "speechStartSec": 60.24,
-          "speechEndSec": 72.22,
+          "startSec": 62.2,
+          "speechStartSec": 62.26,
+          "speechEndSec": 74.24,
           "durSec": 12.04,
           "isPullBack": false,
           "scale": 1.03,
@@ -221,9 +223,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "48% 32%",
           "startScale": 1.06,
-          "startSec": 72.28,
-          "speechStartSec": 72.34,
-          "speechEndSec": 81.37,
+          "startSec": 74.3,
+          "speechStartSec": 74.36,
+          "speechEndSec": 83.39,
           "durSec": 9.09,
           "isPullBack": false,
           "scale": 1.24,
@@ -253,9 +255,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 81.41,
-          "speechStartSec": 81.47,
-          "speechEndSec": 92.36,
+          "startSec": 83.43,
+          "speechStartSec": 83.49,
+          "speechEndSec": 94.38,
           "durSec": 10.95,
           "isPullBack": false,
           "scale": 1,
@@ -285,9 +287,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 92.44,
-          "speechStartSec": 92.5,
-          "speechEndSec": 104.02,
+          "startSec": 94.46,
+          "speechStartSec": 94.52,
+          "speechEndSec": 106.04,
           "durSec": 11.58,
           "isPullBack": false,
           "scale": 1,
@@ -307,9 +309,9 @@
           "pauseAfterSec": 0.85,
           "objectPosition": "52% 10%",
           "startScale": 1.04,
-          "startSec": 104.5,
-          "speechStartSec": 104.82,
-          "speechEndSec": 117.36,
+          "startSec": 106.52,
+          "speechStartSec": 106.84,
+          "speechEndSec": 119.38,
           "durSec": 12.86,
           "isPullBack": false,
           "scale": 1.18,
@@ -328,9 +330,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 42%",
           "startScale": 1.62,
-          "startSec": 117.66,
-          "speechStartSec": 118.21,
-          "speechEndSec": 131.33,
+          "startSec": 119.68,
+          "speechStartSec": 120.23,
+          "speechEndSec": 133.35,
           "durSec": 13.67,
           "isPullBack": true,
           "scale": 1,
@@ -385,7 +387,8 @@
           "originY": 48,
           "subtitle": "Look left toward the wooden doorframes inside the Oklahoma City terminal. Photographed by Russell Lee in July 1939, this streetcar station reveals why Brown v. Board in 1954 could not erase daily Southern segregation on paper alone."
         }
-      ]
+      ],
+      "audioHash": "8949ac0bf411"
     },
     "uscr_r2_parks_bus_diagram_1955": {
       "mode": "source_tour",
@@ -432,7 +435,8 @@
           "originY": 52,
           "subtitle": "Notice the rear door on the right. Bus drivers forced Black passengers to pay at the front, step back into the rain, and re-board from behind. Federal lawyers used this exact diagram in Browder v. Gayle to win integrated buses in 1956."
         }
-      ]
+      ],
+      "audioHash": "db12bb0a5856"
     },
     "uscr_r3_durham_sitin_1960": {
       "mode": "source_tour",
@@ -479,7 +483,8 @@
           "originY": 38,
           "subtitle": "Look behind the counter on the left: the row stands deserted because managers refused service rather than integrate. Guided soon after by Ella Baker into SNCC, calm sit-in teams cost Southern chain stores thousands of dollars until counters opened."
         }
-      ]
+      ],
+      "audioHash": "b7877bc12944"
     },
     "uscr_r4_birmingham_jail_1963": {
       "mode": "source_tour",
@@ -526,7 +531,8 @@
           "originY": 42,
           "subtitle": "Notice the watching officers and bystanders on the right. President John F. Kennedy later admitted this single image made him 'sick', helping persuade the White House to propose the sweeping Civil Rights Bill weeks later."
         }
-      ]
+      ],
+      "audioHash": "8994aad8c8b1"
     },
     "uscr_r5_edmund_pettus_1965": {
       "mode": "source_tour",
@@ -573,7 +579,8 @@
           "originY": 55,
           "subtitle": "Glance right toward the waiting vehicles and mounted possemen standing ready along Highway 80. Minutes after this standoff, ABC cut into Sunday night television with footage of the Bloody Sunday charge, forcing Congress toward the August 1965 Voting Rights Act."
         }
-      ]
+      ],
+      "audioHash": "e97c4611ff7c"
     },
     "uscr_r6_mlk_malcolm_1964": {
       "mode": "source_tour",
@@ -620,7 +627,8 @@
           "originY": 55,
           "subtitle": "Look at the crowded corridor of photographers and reporters around them. Weeks later Malcolm X warned of 'The Ballot or the Bullet', while after 1965 King himself moved north into Chicago slums—proving both saw Southern laws could not heal northern poverty alone."
         }
-      ]
+      ],
+      "audioHash": "5c65304cd700"
     },
     "uscr_r7_bristol_march_1963": {
       "mode": "source_tour",
@@ -667,7 +675,8 @@
           "originY": 72,
           "subtitle": "Notice the British terraced shops and coats along the pavement. Inspired by Rosa Parks yet organised by Paul Stephenson, Roy Hackett, and Owen Henry, Bristol Omnibus ended its ban on 28 August 1963—the same day King spoke in Washington."
         }
-      ]
+      ],
+      "audioHash": "c9196b42dd64"
     },
     "uscr_cf_little_rock_1957": {
       "mode": "source_tour",
@@ -714,7 +723,8 @@
           "originY": 45,
           "subtitle": "Compare this 1957 scene with Selma eight years later in your centrefold: whether defending nine teenagers or 25,000 voting marchers, federal force moved only when local courage exposed crisis on world television."
         }
-      ]
+      ],
+      "audioHash": "4c4a4e4f6ed9"
     },
     "uscr_cf_selma_frontline_1965": {
       "mode": "source_tour",
@@ -761,7 +771,8 @@
           "originY": 58,
           "subtitle": "Compare this joyful column with the tense bayonets at Little Rock in 1957. Eight years of grassroots boycotts, sit-ins, and bravery turned lonely federal protection of nine pupils into 250,000 newly registered Black voters."
         }
-      ]
+      ],
+      "audioHash": "3bc02ca9637e"
     },
     "uscr_l1_banner": {
       "mode": "banner_intro",
@@ -805,7 +816,8 @@
           "originY": 82,
           "subtitle": "Peek at the tiny door directly beneath those stairs — ‘White Men Only’. When segregation was nailed into every street corner like this, why did 1954 and 1955 ignite mass anger?"
         }
-      ]
+      ],
+      "audioHash": "f01065c99309"
     },
     "uscr_l1_cameo": {
       "mode": "cameo_intro",
@@ -848,7 +860,8 @@
           "originY": 50,
           "subtitle": "In May 1954, his Brown v. Board victory declared segregated schools unlawful. Yet why did winning in court prove only the opening round?"
         }
-      ]
+      ],
+      "audioHash": "a296c9970157"
     },
     "uscr_l2_banner": {
       "mode": "banner_intro",
@@ -892,7 +905,8 @@
           "originY": 82,
           "subtitle": "In September 1957, armed state guards blocked nine Black students right at these front steps. How did a bus boycott and nine brave pupils force Washington to act?"
         }
-      ]
+      ],
+      "audioHash": "9c742c344f5f"
     },
     "uscr_l2_cameo": {
       "mode": "cameo_intro",
@@ -935,7 +949,8 @@
           "originY": 48,
           "subtitle": "When she refused to give up her middle-row seat, an entire community was ready overnight. How did ordinary walkers bring a segregated bus company to its knees?"
         }
-      ]
+      ],
+      "audioHash": "4a50a15f3952"
     },
     "uscr_l3_banner": {
       "mode": "banner_intro",
@@ -979,7 +994,8 @@
           "originY": 56,
           "subtitle": "On 1 February 1960, they sat politely at the lunch counter and refused to leave. Within weeks, thousands of students copied them — why did young people suddenly set the pace?"
         }
-      ]
+      ],
+      "audioHash": "67fba0c11259"
     },
     "uscr_l3_cameo": {
       "mode": "cameo_intro",
@@ -1022,7 +1038,8 @@
           "originY": 48,
           "subtitle": "‘Strong people don’t need strong leaders,’ she insisted. How did Baker’s grassroots belief transform sit-ins and Freedom Rides into a fearless national campaign?"
         }
-      ]
+      ],
+      "audioHash": "a135f3b12a61"
     },
     "uscr_l4_banner": {
       "mode": "banner_intro",
@@ -1066,7 +1083,8 @@
           "originY": 36,
           "subtitle": "Even the march’s full title demanded both jobs and freedom. How did Birmingham’s children and a quarter-million marchers here finally force a federal Civil Rights Bill?"
         }
-      ]
+      ],
+      "audioHash": "774a626b835b"
     },
     "uscr_l4_cameo": {
       "mode": "cameo_intro",
@@ -1109,7 +1127,8 @@
           "originY": 50,
           "subtitle": "Remembered most for his ‘I Have a Dream’ speech, King was also a shrewd tactician who knew television cameras could expose brutality to the entire world."
         }
-      ]
+      ],
+      "audioHash": "751218edc2bc"
     },
     "uscr_l4_src": {
       "mode": "source_tour",
@@ -1155,7 +1174,8 @@
           "originY": 56,
           "subtitle": "President Kennedy had feared riots and begged organisers to cancel. Instead, this disciplined, joyful sea of American flags on live television made blocking civil rights far harder for Congress."
         }
-      ]
+      ],
+      "audioHash": "40df05668ce2"
     },
     "uscr_l5_banner": {
       "mode": "banner_intro",
@@ -1199,7 +1219,8 @@
           "originY": 30,
           "subtitle": "The 1964 Civil Rights Act had already outlawed segregated cafes and hotels. So why did Black voters in Selma still face clubs, gas, and rigged tests just to register?"
         }
-      ]
+      ],
+      "audioHash": "9137e72fc5e7"
     },
     "uscr_l5_cameo": {
       "mode": "cameo_intro",
@@ -1242,7 +1263,8 @@
           "originY": 48,
           "subtitle": "In March 1965, Lewis walked at the very front across Selma’s Edmund Pettus Bridge — where state troopers fractured his skull on national television."
         }
-      ]
+      ],
+      "audioHash": "58b465c570bb"
     },
     "uscr_l5_src": {
       "mode": "source_tour",
@@ -1288,7 +1310,8 @@
           "originY": 74,
           "subtitle": "Now read the neat cursive below: Alice Irby of 1119 Morgan Alley, Selma — paying hard-earned cash on 29 January 1966 so nobody could keep her off the ballot."
         }
-      ]
+      ],
+      "audioHash": "a45acbd03d6d"
     },
     "uscr_l6_banner": {
       "mode": "banner_intro",
@@ -1332,7 +1355,8 @@
           "originY": 42,
           "subtitle": "Malcolm X smiles warmly down at King — yet sharply questioned turning the other cheek while northern cities boiled with poverty. Why did many Black Americans challenge non-violence after 1965?"
         }
-      ]
+      ],
+      "audioHash": "1abd44ef8aa4"
     },
     "uscr_l6_cameo": {
       "mode": "cameo_intro",
@@ -1375,7 +1399,8 @@
           "originY": 50,
           "subtitle": "Assassinated in February 1965, his insistence on Black pride and self-defence lit the fuse for Black Power — and changed how a whole generation saw freedom."
         }
-      ]
+      ],
+      "audioHash": "b1f6f877cbed"
     },
     "uscr_l6_src": {
       "mode": "source_tour",
@@ -1421,7 +1446,8 @@
           "originY": 75,
           "subtitle": "Now spot the bold pull-quote underneath: the white-run newspaper claimed the uprising had ‘less to do with race than with color TV sets’ — ignoring decades of housing segregation and police raids."
         }
-      ]
+      ],
+      "audioHash": "0ae368518cdf"
     },
     "uscr_l7_banner": {
       "mode": "banner_intro",
@@ -1465,7 +1491,8 @@
           "originY": 66,
           "subtitle": "Look at the double-decker bus glimpsed on the far left. Organised by local Caribbean campaigners inspired by Montgomery, how far did US Civil Rights connect with protest across Britain and the wider world?"
         }
-      ]
+      ],
+      "audioHash": "3ed28f45b628"
     },
     "uscr_l7_cameo": {
       "mode": "cameo_intro",
@@ -1508,7 +1535,8 @@
           "originY": 48,
           "subtitle": "Following the 1958 Notting Hill racist riots, Jones launched London’s first Caribbean Carnival to heal and unite communities — proving civil rights was always a transatlantic story."
         }
-      ]
+      ],
+      "audioHash": "a5c5c0471425"
     },
     "uscr_l7_src": {
       "mode": "source_tour",
@@ -1554,7 +1582,8 @@
           "originY": 48,
           "subtitle": "Bristol Omnibus surrendered on 28 August 1963 — the very day Martin Luther King spoke in Washington — helping pave the road to Britain’s first Race Relations Act in 1965."
         }
-      ]
+      ],
+      "audioHash": "ec1ac966f51a"
     }
   }
 }

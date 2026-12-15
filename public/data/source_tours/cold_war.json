@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • 1945–1991",
       "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
       "audio": "/audio/source_tours/cold_war_unit_cover_voice.mp3",
+      "audioHash": "afb9b661c349",
       "scoreAudio": "/audio/source_tours/cold_war_unit_cover_score.mp3",
+      "scoreHash": "7c83e47b647d",
       "credit": "Archival plates & museum artefacts: US National Archives / Signal Corps (Torgau 1945, C-54 Berlin Airlift 1948, Korea 1951, Vietnam Hueys 1967, Bikini Atoll 1946), Wikimedia Commons (Potsdam 1945 CC BY-SA 4.0; Berlin Wall 1989 CC0), US Navy (1962), Smithsonian NMAH (CARE Parcel), US Civil Defense (CC0), Vietnam Military History Museum (CC0), NATO / US DoD & NASA History Archive (Public Domain)",
-      "durationSec": 133,
+      "durationSec": 133.1,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1945–1991",
         "title": "The Cold War & Global Flashpoints",
@@ -87,13 +89,13 @@
           "startScale": 1.96,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 12.02,
-          "durSec": 12.02,
+          "speechEndSec": 12.17,
+          "durSec": 12.17,
           "isPullBack": false,
           "scale": 1.66,
           "originX": 50,
           "originY": 22,
-          "subtitle": "Picture the Cold War. Allies shake hands, build a wall, then wait out forty-six quiet years without fighting—right?"
+          "subtitle": "Two allied armies shake hands across the Elbe—and people assume forty-six quiet years of frozen stalemate simply followed."
         },
         {
           "id": "b2",
@@ -104,9 +106,9 @@
           "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 10%",
-          "startSec": 12.1,
-          "speechStartSec": 12.1,
-          "speechEndSec": 23.81,
+          "startSec": 12.25,
+          "speechStartSec": 12.25,
+          "speechEndSec": 23.96,
           "durSec": 11.71,
           "isPullBack": true,
           "scale": 1.04,
@@ -125,10 +127,10 @@
           "pauseAfterSec": 0.72,
           "objectPosition": "51% 42%",
           "startScale": 1.06,
-          "startSec": 23.81,
-          "speechStartSec": 23.95,
-          "speechEndSec": 35.13,
-          "durSec": 11.32,
+          "startSec": 23.96,
+          "speechStartSec": 24.1,
+          "speechEndSec": 35.29,
+          "durSec": 11.33,
           "isPullBack": false,
           "scale": 1.24,
           "originX": 51,
@@ -157,10 +159,10 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 35.79,
-          "speechStartSec": 35.85,
-          "speechEndSec": 47.94,
-          "durSec": 12.15,
+          "startSec": 35.95,
+          "speechStartSec": 36.01,
+          "speechEndSec": 48.09,
+          "durSec": 12.14,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -178,9 +180,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "48% 58%",
           "startScale": 1.12,
-          "startSec": 47.98,
-          "speechStartSec": 48.04,
-          "speechEndSec": 57.23,
+          "startSec": 48.13,
+          "speechStartSec": 48.19,
+          "speechEndSec": 57.38,
           "durSec": 9.25,
           "isPullBack": false,
           "scale": 1.28,
@@ -200,9 +202,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 57.25,
-          "speechStartSec": 57.31,
-          "speechEndSec": 66.66,
+          "startSec": 57.4,
+          "speechStartSec": 57.46,
+          "speechEndSec": 66.81,
           "durSec": 9.41,
           "isPullBack": false,
           "scale": 1.03,
@@ -221,9 +223,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "46% 78%",
           "startScale": 1.15,
-          "startSec": 66.72,
-          "speechStartSec": 66.78,
-          "speechEndSec": 76.69,
+          "startSec": 66.87,
+          "speechStartSec": 66.93,
+          "speechEndSec": 76.84,
           "durSec": 9.97,
           "isPullBack": false,
           "scale": 1.32,
@@ -253,9 +255,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 76.73,
-          "speechStartSec": 76.79,
-          "speechEndSec": 86.26,
+          "startSec": 76.88,
+          "speechStartSec": 76.94,
+          "speechEndSec": 86.41,
           "durSec": 9.53,
           "isPullBack": false,
           "scale": 1,
@@ -285,9 +287,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 86.34,
-          "speechStartSec": 86.4,
-          "speechEndSec": 97.25,
+          "startSec": 86.49,
+          "speechStartSec": 86.55,
+          "speechEndSec": 97.4,
           "durSec": 10.91,
           "isPullBack": false,
           "scale": 1,
@@ -308,9 +310,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 97.73,
-          "speechStartSec": 98.05,
-          "speechEndSec": 113.75,
+          "startSec": 97.88,
+          "speechStartSec": 98.2,
+          "speechEndSec": 113.9,
           "durSec": 16.02,
           "isPullBack": false,
           "scale": 1.03,
@@ -329,9 +331,9 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 48%",
           "startScale": 1.62,
-          "startSec": 114.05,
-          "speechStartSec": 114.6,
-          "speechEndSec": 129.16,
+          "startSec": 114.2,
+          "speechStartSec": 114.75,
+          "speechEndSec": 129.31,
           "durSec": 15.11,
           "isPullBack": true,
           "scale": 1,
@@ -383,7 +385,8 @@
           "originY": 64,
           "subtitle": "Look at Sylvashko’s bandaged finger and combat medal as their hands clasp. Once Hitler fell days later, rival capitalist and communist visions turned allies into enemies."
         }
-      ]
+      ],
+      "audioHash": "b7af18425cac"
     },
     "cw_l1_cameo": {
       "mode": "cameo_intro",
@@ -426,7 +429,8 @@
           "originY": 31,
           "subtitle": "Beside his wooden desk rack sits neat paperwork. Circulated to Western allies in 1942, this reassuring 'Uncle Joe' portrait masked ruthless one-party police terror."
         }
-      ]
+      ],
+      "audioHash": "d923b7fc01de"
     },
     "cw_l1_src": {
       "mode": "source_tour",
@@ -475,7 +479,8 @@
           "originY": 78,
           "subtitle": "Packed soldiers and workers listen across the square. By replacing multi-party democracy with iron one-party rule, Lenin forged the system Western capitalism feared."
         }
-      ]
+      ],
+      "audioHash": "3fc2da95fd56"
     },
     "cw_l2_banner": {
       "mode": "banner_intro",
@@ -519,7 +524,8 @@
           "originY": 42,
           "subtitle": "Opposite them sit American negotiators holding a transformative secret from the New Mexico desert: the world’s first atomic bomb had just been detonated."
         }
-      ]
+      ],
+      "audioHash": "164a5886b4c7"
     },
     "cw_l2_cameo": {
       "mode": "cameo_intro",
@@ -562,7 +568,8 @@
           "originY": 44,
           "subtitle": "Look at the firm, unsmiling set of his mouth. Armed with atomic power at Potsdam, Truman vowed to stop Soviet expansion in Eastern Europe."
         }
-      ]
+      ],
+      "audioHash": "19b1beb5479c"
     },
     "cw_l2_src": {
       "mode": "source_tour",
@@ -611,7 +618,8 @@
           "originY": 52,
           "subtitle": "On the right, Stalin smiles calmly in his greatcoat and boots. With Red Army tanks already standing across Poland, promises made at Yalta soon unravelled."
         }
-      ]
+      ],
+      "audioHash": "1b2e99d032e7"
     },
     "cw_l3_banner": {
       "mode": "banner_intro",
@@ -655,7 +663,8 @@
           "originY": 78,
           "subtitle": "When Stalin cut every road, railway, and canal into West Berlin, round-the-clock Western flights kept two and a half million citizens free without firing a shot."
         }
-      ]
+      ],
+      "audioHash": "cd7713e3ef1e"
     },
     "cw_l3_cameo": {
       "mode": "cameo_intro",
@@ -698,7 +707,8 @@
           "originY": 75,
           "subtitle": "Below the railing hangs the Capitol badge of the Baltimore and Ohio Special. Next afternoon in Fulton, Churchill declared an Iron Curtain had split Europe."
         }
-      ]
+      ],
+      "audioHash": "5c79fcbd70d5"
     },
     "cw_l3_src": {
       "mode": "source_tour",
@@ -747,7 +757,8 @@
           "originY": 20,
           "subtitle": "Spare parachute silk hangs from the ceiling rafters above. Dropping twenty-three tons of sweets over blockaded Berlin turned former wartime foes into lifelong Western allies."
         }
-      ]
+      ],
+      "audioHash": "60609409d8af"
     },
     "cw_l4_banner": {
       "mode": "banner_intro",
@@ -791,7 +802,8 @@
           "originY": 56,
           "subtitle": "To the right, a weary official rubs his brow over stacked folders. Unknown to almost everyone seated here, hidden microphones recorded every word of debate."
         }
-      ]
+      ],
+      "audioHash": "99f272ecb21a"
     },
     "cw_l4_cameo": {
       "mode": "cameo_intro",
@@ -834,7 +846,8 @@
           "originY": 40,
           "subtitle": "Notice the fine tension lines around his eyes. Judging young Kennedy inexperienced, Khrushchev gambled on sneaking Soviet nuclear missiles ninety miles from Florida."
         }
-      ]
+      ],
+      "audioHash": "56a666f370b7"
     },
     "cw_l4_src": {
       "mode": "source_tour",
@@ -883,7 +896,8 @@
           "originY": 56,
           "subtitle": "On the right, tidy rows labelled 'TENT AREAS' betray secret Red Army crews. Shown to Kennedy two mornings later, this photograph ignited the Cuban Missile Crisis."
         }
-      ]
+      ],
+      "audioHash": "ca84f67356d9"
     },
     "cw_l5_banner": {
       "mode": "banner_intro",
@@ -927,7 +941,8 @@
           "originY": 42,
           "subtitle": "While nuclear standoffs froze borders across Europe, proxy battlefields in Korea and Vietnam unleashed devastating conventional and guerrilla warfare across Asia."
         }
-      ]
+      ],
+      "audioHash": "2769d2fe38b2"
     },
     "cw_l5_cameo": {
       "mode": "cameo_intro",
@@ -970,7 +985,8 @@
           "originY": 46,
           "subtitle": "Turned away by Western democracies, he embraced Lenin’s anti-colonial communism—building a movement that defeated both French empire and American containment."
         }
-      ]
+      ],
+      "audioHash": "d36b9e2bb697"
     },
     "cw_l5_src": {
       "mode": "source_tour",
@@ -1019,7 +1035,8 @@
           "originY": 48,
           "subtitle": "Beside the scrub, another soldier readies spare charges. Stretching over a hundred miles underground with hospitals and kitchens, Viet Cong tunnels blunted American airpower."
         }
-      ]
+      ],
+      "audioHash": "f600bc527b04"
     },
     "cw_l6_banner": {
       "mode": "banner_intro",
@@ -1063,7 +1080,8 @@
           "originY": 54,
           "subtitle": "Right inside the newly smashed gap stands an East German border guard in his peaked cap—watching calmly as peaceful people power ends twenty-eight years of division."
         }
-      ]
+      ],
+      "audioHash": "45cb1fab3c3f"
     },
     "cw_l6_cameo": {
       "mode": "cameo_intro",
@@ -1106,7 +1124,8 @@
           "originY": 42,
           "subtitle": "Crucially, when Eastern Europeans marched for freedom in 1989, Gorbachev refused to send Red Army tanks—ending the Cold War peacefully before the USSR itself dissolved."
         }
-      ]
+      ],
+      "audioHash": "c3d54e909b0a"
     },
     "cw_l6_src": {
       "mode": "source_tour",
@@ -1155,7 +1174,8 @@
           "originY": 31,
           "subtitle": "Peer a hundred yards up the misty street: Soviet tanks wait with live shells loaded—showing how close divided Berlin came to World War Three."
         }
-      ]
+      ],
+      "audioHash": "3eabec6df383"
     },
     "cw_l7_banner": {
       "mode": "banner_intro",
@@ -1199,7 +1219,8 @@
           "originY": 84,
           "subtitle": "Across the lagoon sway quiet palm trees and island huts. Nuclear terror kept Europe locked in uneasy peace while displacing superpower bloodshed across the globe."
         }
-      ]
+      ],
+      "audioHash": "82ee6679d941"
     },
     "cw_l7_cameo": {
       "mode": "cameo_intro",
@@ -1242,7 +1263,8 @@
           "originY": 54,
           "subtitle": "Yet Gagarin rode into space atop a modified R-7 intercontinental ballistic missile—proving every Space Race triumph also measured nuclear strike reach."
         }
-      ]
+      ],
+      "audioHash": "1874d0718d35"
     },
     "cw_l7_src": {
       "mode": "source_tour",
@@ -1291,7 +1313,8 @@
           "originY": 70,
           "subtitle": "Below, earth bags barricade the under-stairs cupboard. Against multi-megaton hydrogen bombs, such fragile household shelters brought Cold War dread straight indoors."
         }
-      ]
+      ],
+      "audioHash": "2645a687c74e"
     },
     "cw_cf_stalin_poster_1946": {
       "mode": "source_tour",
@@ -1341,7 +1364,8 @@
           "originY": 85,
           "subtitle": "Read the bold white Cyrillic lettering stamped across the crimson band below: Long live our teacher, our father, our leader, Comrade Stalin! Printed for the February 1946 elections, where only Communist-approved candidates stood on each ballot, this poster reveals an authoritarian state tolerating zero political rivals."
         }
-      ]
+      ],
+      "audioHash": "5fb66fa0eebb"
     },
     "cw_cf_berryman_aid_1947": {
       "mode": "source_tour",
@@ -1391,7 +1415,8 @@
           "originY": 50,
           "subtitle": "Step back to notice the medium itself. Unlike Moscow’s reverent state posters, an independent American newspaper could openly caricature the sitting President, Senators, and critics at once—yet Wallace’s ridicule also proves how sharply American public opinion had turned against Stalin by spring 1947."
         }
-      ]
+      ],
+      "audioHash": "af7145cf2717"
     }
   }
 }

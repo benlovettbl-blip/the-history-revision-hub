@@ -1,54 +1,54 @@
 {
   "version": 1,
   "clips": {
-    "l5_petitions_to_deeds_not_words_prologue": {
-      "hash": "92e8fe381b60d2d5",
-      "bytes": 86924,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T17:36:26.008Z"
-    },
-    "l6_militancy_martyrdom_backlash_prologue": {
-      "hash": "1f2825f14486d709",
-      "bytes": 91148,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T17:36:26.375Z"
-    },
-    "l4_revolution_abroad_reform_home_prologue": {
-      "hash": "372c0dab15ff52e0",
-      "bytes": 82220,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T17:36:25.664Z"
-    },
-    "l7_war_1918_and_equal_vote_prologue": {
-      "hash": "a06daee33fbdea95",
-      "bytes": 91148,
-      "voiceKey": "female_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T17:36:26.774Z"
-    },
     "l1_fall_of_old_regime_prologue": {
-      "hash": "7ca651222a44e26b",
-      "bytes": 84812,
+      "hash": "abbd2f2c51d7d822",
+      "bytes": 63116,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T17:36:24.571Z"
+      "updatedAt": "2026-12-15T11:36:28.147Z"
     },
     "l2_liberty_equality_or_terror_prologue": {
-      "hash": "33cb00e738b46d17",
-      "bytes": 88364,
+      "hash": "d3d89759c32bf7eb",
+      "bytes": 68780,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T19:32:42.238Z"
+      "updatedAt": "2026-12-15T11:36:28.438Z"
     },
     "l3_napoleon_bonaparte_prologue": {
-      "hash": "cf3c2a49fdaf0023",
-      "bytes": 88076,
+      "hash": "bd77c81ff4e9ac0c",
+      "bytes": 69548,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-13T17:36:25.331Z"
+      "updatedAt": "2026-12-15T11:36:28.750Z"
+    },
+    "l4_revolution_abroad_reform_home_prologue": {
+      "hash": "dc4faf6109f86e9e",
+      "bytes": 71564,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:29.053Z"
+    },
+    "l5_petitions_to_deeds_not_words_prologue": {
+      "hash": "949922748d94fe41",
+      "bytes": 63116,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:29.340Z"
+    },
+    "l6_militancy_martyrdom_backlash_prologue": {
+      "hash": "1d94432368a2506d",
+      "bytes": 63980,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:29.718Z"
+    },
+    "l7_war_1918_and_equal_vote_prologue": {
+      "hash": "25dec053e6098019",
+      "bytes": 61580,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:30.120Z"
     }
   }
 }

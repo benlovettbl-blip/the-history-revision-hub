@@ -1,40 +1,40 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_prologue": {
-      "hash": "bfe95803be241ad1",
-      "bytes": 79532,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:46:45.372Z"
-    },
-    "lesson_2_prologue": {
-      "hash": "11865e9f55d0352f",
-      "bytes": 81932,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:46:47.982Z"
-    },
-    "lesson_3_prologue": {
-      "hash": "92b8d55719f314e7",
-      "bytes": 84716,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:46:48.457Z"
-    },
     "lesson_4_prologue": {
-      "hash": "f5160364d5f17f9e",
-      "bytes": 83756,
+      "hash": "9ad348b6d22988cd",
+      "bytes": 58220,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:46:50.069Z"
+      "updatedAt": "2026-12-15T11:36:38.994Z"
     },
     "lesson_5_prologue": {
-      "hash": "c72a49f6746029fe",
-      "bytes": 92108,
+      "hash": "baf8d13bf39ec05d",
+      "bytes": 62156,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:46:39.002Z"
+      "updatedAt": "2026-12-15T11:36:39.467Z"
+    },
+    "lesson_1_prologue": {
+      "hash": "717b9b612cf40aa6",
+      "bytes": 61292,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:44.425Z"
+    },
+    "lesson_2_prologue": {
+      "hash": "450d88edbf0f8b7a",
+      "bytes": 63980,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:44.740Z"
+    },
+    "lesson_3_prologue": {
+      "hash": "1f73dd5c7a4711e0",
+      "bytes": 63404,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:36:45.046Z"
     }
   }
 }

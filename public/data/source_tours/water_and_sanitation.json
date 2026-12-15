@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:15)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:14)",
       "matchSourceIds": [
         "water_and_sanitation_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "KS3 DEPTH STUDY • c. AD 43–PRESENT",
       "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
       "audio": "/audio/source_tours/was_unit_cover_voice.mp3",
+      "audioHash": "e11400f52736",
       "scoreAudio": "/audio/source_tours/was_unit_cover_score.mp3",
+      "scoreHash": "8623c3ccab6b",
       "credit": "Archival plates & museum artefacts: Great Roman Bath at Aquae Sulis (CC BY-SA), Pont du Gard (CC BY-SA), Housesteads Roman Fort, Giuseppe Maria Crespi (c. 1735), Wenceslaus Hollar (1647), John Dunstall (1665–1666), William Heath (1828), The Illustrated London News (1867), Metropolitan Museum of Art (CC0) & Wellcome Collection / Science Museum Group (CC BY 4.0)",
-      "durationSec": 134.7,
+      "durationSec": 134.2,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • c. AD 43–PRESENT",
         "title": "Water & Sanitation Through Time",
@@ -82,13 +84,13 @@
           "startScale": 2.05,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 12.15,
-          "durSec": 12.15,
+          "speechEndSec": 11.74,
+          "durSec": 11.74,
           "isPullBack": false,
           "scale": 1.72,
           "originX": 38,
           "originY": 58,
-          "subtitle": "Picture clean water in Britain. One straight climb from muddy medieval huts to modern bathroom taps—right?"
+          "subtitle": "People often treat clean water in Britain as one straight climb from muddy medieval huts to modern bathroom taps."
         },
         {
           "id": "b2",
@@ -99,9 +101,9 @@
           "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 52%",
-          "startSec": 12.23,
-          "speechStartSec": 12.23,
-          "speechEndSec": 22.55,
+          "startSec": 11.82,
+          "speechStartSec": 11.82,
+          "speechEndSec": 22.14,
           "durSec": 10.32,
           "isPullBack": true,
           "scale": 1.04,
@@ -120,9 +122,9 @@
           "pauseAfterSec": 0.78,
           "objectPosition": "50% 45%",
           "startScale": 1.06,
-          "startSec": 22.55,
-          "speechStartSec": 22.69,
-          "speechEndSec": 35.6,
+          "startSec": 22.14,
+          "speechStartSec": 22.28,
+          "speechEndSec": 35.19,
           "durSec": 13.05,
           "isPullBack": false,
           "scale": 1.24,
@@ -152,9 +154,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 36.32,
-          "speechStartSec": 36.38,
-          "speechEndSec": 46.96,
+          "startSec": 35.91,
+          "speechStartSec": 35.97,
+          "speechEndSec": 46.55,
           "durSec": 10.64,
           "isPullBack": false,
           "scale": 1,
@@ -173,10 +175,10 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "56% 48%",
           "startScale": 1.06,
-          "startSec": 47,
-          "speechStartSec": 47.06,
-          "speechEndSec": 58.08,
-          "durSec": 11.08,
+          "startSec": 46.59,
+          "speechStartSec": 46.65,
+          "speechEndSec": 57.66,
+          "durSec": 11.07,
           "isPullBack": false,
           "scale": 1.24,
           "originX": 56,
@@ -195,9 +197,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 58.1,
-          "speechStartSec": 58.16,
-          "speechEndSec": 67.52,
+          "startSec": 57.68,
+          "speechStartSec": 57.74,
+          "speechEndSec": 67.1,
           "durSec": 9.42,
           "isPullBack": false,
           "scale": 1.03,
@@ -216,9 +218,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "54% 52%",
           "startScale": 1.08,
-          "startSec": 67.58,
-          "speechStartSec": 67.64,
-          "speechEndSec": 77.78,
+          "startSec": 67.16,
+          "speechStartSec": 67.22,
+          "speechEndSec": 77.36,
           "durSec": 10.2,
           "isPullBack": false,
           "scale": 1.28,
@@ -248,9 +250,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 77.82,
-          "speechStartSec": 77.88,
-          "speechEndSec": 90.67,
+          "startSec": 77.4,
+          "speechStartSec": 77.46,
+          "speechEndSec": 90.25,
           "durSec": 12.85,
           "isPullBack": false,
           "scale": 1,
@@ -280,9 +282,9 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 90.75,
-          "speechStartSec": 90.81,
-          "speechEndSec": 103.93,
+          "startSec": 90.33,
+          "speechStartSec": 90.39,
+          "speechEndSec": 103.51,
           "durSec": 13.18,
           "isPullBack": false,
           "scale": 1,
@@ -303,10 +305,10 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 104.41,
-          "speechStartSec": 104.73,
-          "speechEndSec": 118.15,
-          "durSec": 13.74,
+          "startSec": 103.99,
+          "speechStartSec": 104.31,
+          "speechEndSec": 117.74,
+          "durSec": 13.75,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
@@ -324,10 +326,10 @@
           "scoreGain": 0.14,
           "objectPosition": "56% 58%",
           "startScale": 1.65,
-          "startSec": 118.45,
-          "speechStartSec": 119,
-          "speechEndSec": 130.86,
-          "durSec": 12.41,
+          "startSec": 118.04,
+          "speechStartSec": 118.59,
+          "speechEndSec": 130.44,
+          "durSec": 12.4,
           "isPullBack": true,
           "scale": 1,
           "originX": 56,
@@ -378,7 +380,8 @@
           "originY": 72,
           "subtitle": "Roman engineers lined this entire pool with heavy lead sheets. Did such dazzling water engineering protect ordinary Britons, or mainly showcase imperial power?"
         }
-      ]
+      ],
+      "audioHash": "78fb5d63fdbb"
     },
     "was_l1_cameo": {
       "mode": "cameo_intro",
@@ -422,7 +425,8 @@
           "subtitle": "To prove his strength, Claudius invaded Britain in AD 43 — and his governors built stone aqueducts and bathhouses to win conquered chiefs over."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "46bcc39d90da"
     },
     "was_l1_src": {
       "mode": "source_tour",
@@ -471,7 +475,8 @@
       "watchQuestion": {
         "watchCue": "Look beneath the marble bath floor toward the roaring furnace and copper tanks.",
         "question": "Roman writers praised public baths as proof of civilised luxury. What hidden human reality does this cutaway reveal below the warm floor?"
-      }
+      },
+      "audioHash": "f16f1003a4a5"
     },
     "was_l2_banner": {
       "mode": "banner_intro",
@@ -515,7 +520,8 @@
           "originY": 78,
           "subtitle": "At their feet, a small child clings to a fallen mother. Why were monasteries so much cleaner than the towns outside their walls?"
         }
-      ]
+      ],
+      "audioHash": "0e387896299c"
     },
     "was_l2_cameo": {
       "mode": "cameo_intro",
@@ -559,7 +565,8 @@
           "subtitle": "Edward believed rotting filth poisoned the air with deadly miasma. Even without knowing about germs, why couldn't town councils enforce his clean-up law?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "98a8638981fc"
     },
     "was_l2_src": {
       "mode": "source_tour",
@@ -608,7 +615,8 @@
       "watchQuestion": {
         "watchCue": "Follow the bold red pipe lines winding from outside the wall into the monastery buildings.",
         "question": "If medieval monks at Canterbury could engineer piped water and flushing toilets in 1165, why did ordinary English towns wait centuries for similar systems?"
-      }
+      },
+      "audioHash": "987b741a11a2"
     },
     "was_l3_banner": {
       "mode": "banner_intro",
@@ -652,7 +660,8 @@
           "originY": 52,
           "subtitle": "Beneath those packed cellars lay leaky brick cesspits, while chamber pots splashed into narrow alleys — priming London for the Great Plague of 1665."
         }
-      ]
+      ],
+      "audioHash": "1f71032de2df"
     },
     "was_l3_cameo": {
       "mode": "cameo_intro",
@@ -696,7 +705,8 @@
           "subtitle": "Even royal palaces grew so foul from overflowing cesspits that Elizabeth’s entire court packed up every few weeks so servants could scrub them clean."
         }
       ],
-      "targetStage": 2
+      "targetStage": 2,
+      "audioHash": "f83217ddd3c9"
     },
     "was_l3_src": {
       "mode": "source_tour",
@@ -745,7 +755,8 @@
       "watchQuestion": {
         "watchCue": "Look inside the upper tank for the swimming fish above the numbered brass pipes.",
         "question": "Why could one clever Elizabethan invention not improve London’s public health without wider changes in housing, pipes, and town planning?"
-      }
+      },
+      "audioHash": "8c6c57a94bd0"
     },
     "was_l4_banner": {
       "mode": "banner_intro",
@@ -789,7 +800,8 @@
           "originY": 62,
           "subtitle": "And on the left, a steam train puffs through an underground railway tunnel — built in one bold stroke once Parliament finally smelled the Thames."
         }
-      ]
+      ],
+      "audioHash": "4f8426684d62"
     },
     "was_l4_cameo": {
       "mode": "cameo_intro",
@@ -833,7 +845,8 @@
           "subtitle": "Every white card vanished before sinking an inch. Faraday warned The Times immediately, three full years before the Great Stink forced MPs to act."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "cc2c90b26ea7"
     },
     "was_l4_src": {
       "mode": "source_tour",
@@ -882,7 +895,8 @@
       "watchQuestion": {
         "watchCue": "Look past the playful boy on the left toward the dark doorway on the right.",
         "question": "Middle-class Punch readers rarely walked down slum alleys themselves. Why did John Leech pack so many grim details into one crowded street?"
-      }
+      },
+      "audioHash": "1c1fd53f51eb"
     },
     "was_l5_banner": {
       "mode": "banner_intro",
@@ -926,7 +940,8 @@
           "originY": 50,
           "subtitle": "Yet most doctors still blamed bad air, not water. How would hard evidence finally prove invisible water-borne germs were the real killers?"
         }
-      ]
+      ],
+      "audioHash": "403ad0b13147"
     },
     "was_l5_cameo": {
       "mode": "cameo_intro",
@@ -970,7 +985,8 @@
           "subtitle": "Using chemical dyes and glass slides in 1884, Koch finally isolated the comma-shaped cholera bacterium in polluted water, silencing miasma doubters forever."
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "e50668f38873"
     },
     "was_l5_src": {
       "mode": "source_tour",
@@ -1019,7 +1035,8 @@
       "watchQuestion": {
         "watchCue": "Compare the thick black bars around Broad Street with the empty brewery block nearby.",
         "question": "Most doctors in 1854 blamed bad smells in the air for cholera. Why was Snow’s door-to-door map so persuasive even before germs were seen?"
-      }
+      },
+      "audioHash": "19423beb9bc1"
     },
     "was_l6_banner": {
       "mode": "banner_intro",
@@ -1063,7 +1080,8 @@
           "originY": 58,
           "subtitle": "Flags fly near Lambeth Bridge on the right. Was this Victorian transformation driven most by bold engineering, new germ science, or government laws?"
         }
-      ]
+      ],
+      "audioHash": "95a98b17a2bb"
     },
     "was_l6_cameo": {
       "mode": "cameo_intro",
@@ -1107,7 +1125,8 @@
           "subtitle": "Disraeli’s landmark 1875 Public Health Act finally ended government laissez-faire, forcing every local council in Britain by law to provide clean water and sewers."
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "a1f869105c02"
     },
     "was_l6_src": {
       "mode": "source_tour",
@@ -1156,7 +1175,8 @@
       "watchQuestion": {
         "watchCue": "Follow the curved glass neck down to its low bend before the open tip.",
         "question": "Why did leaving the flask’s tip open to ordinary air make Pasteur’s experiment far harder for defenders of miasma theory to dismiss?"
-      }
+      },
+      "audioHash": "05de9dc19bb5"
     },
     "was_cf_lieferinxe_1497": {
       "mode": "source_tour",
@@ -1207,7 +1227,8 @@
       "watchQuestion": {
         "watchCue": "Compare the praying crowd beside the stone gate with the frantic burial foreground.",
         "question": "How does this 1497 altarpiece show medieval Europeans trying to make sense of deadly plague without knowing anything about bacteria or fleas?"
-      }
+      },
+      "audioHash": "bfc7b49d4bac"
     },
     "was_cf_pasteur_1885": {
       "mode": "source_tour",
@@ -1258,7 +1279,8 @@
       "watchQuestion": {
         "watchCue": "Look at the sunlit glassware, neat notebooks, and Pasteur’s quiet focus on the sealed bottle.",
         "question": "Painted to honour Pasteur’s triumph in 1885, how does this calm laboratory portrait build public trust in science differently from earlier medical debates?"
-      }
+      },
+      "audioHash": "85b55db6c088"
     }
   }
 }

@@ -331,7 +331,9 @@
           "originY": 48,
           "subtitle": "So did Baghdad shine because powerful caliphs drew a circular city—or because curious translators, glassmakers, and Silk Road travellers shared ideas across three continents? Step through Baghdad’s gates and trace the ideas that outlasted empires."
         }
-      ]
+      ],
+      "audioHash": "236094ab16cd",
+      "scoreHash": "54fc8246d01f"
     },
     "baghdad_l1_banner": {
       "mode": "banner_intro",
@@ -375,7 +377,8 @@
           "originY": 64,
           "subtitle": "Beside it stretch huge brick mosque walls. How did the Abbasid caliphs build cities on such a grand scale?"
         }
-      ]
+      ],
+      "audioHash": "6925e5e89528"
     },
     "baghdad_l1_cameo": {
       "mode": "cameo_intro",
@@ -419,7 +422,8 @@
           "subtitle": "Around the rim runs the year AD 787. Merchants trusted Baghdad’s pure gold coins thousands of miles away."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "9169275809a6"
     },
     "baghdad_l1_src": {
       "mode": "source_tour",
@@ -468,7 +472,8 @@
           "originY": 34,
           "subtitle": "Spot the notched battlements along the top. Guards here checked every traveller entering the walled capital."
         }
-      ]
+      ],
+      "audioHash": "e82dee87edd4"
     },
     "baghdad_l2_banner": {
       "mode": "banner_intro",
@@ -512,7 +517,8 @@
           "originY": 75,
           "subtitle": "Above the quiet water rises a turquoise-tiled tower. How did cheap rag paper help Baghdad save world knowledge?"
         }
-      ]
+      ],
+      "audioHash": "d48e55625bff"
     },
     "baghdad_l2_src": {
       "mode": "source_tour",
@@ -561,7 +567,8 @@
           "originY": 50,
           "subtitle": "Tiny Arabic letters label the stars along his curved sleeve. Many star names in modern astronomy come from books like this."
         }
-      ]
+      ],
+      "audioHash": "9e107fb2c832"
     },
     "baghdad_l3_banner": {
       "mode": "banner_intro",
@@ -605,7 +612,8 @@
           "originY": 48,
           "subtitle": "Digging deep into solid rock stopped the instrument shaking. How accurate do you think Islamic scientists could get?"
         }
-      ]
+      ],
+      "audioHash": "72151f6c8179"
     },
     "baghdad_l3_cameo": {
       "mode": "cameo_intro",
@@ -649,7 +657,8 @@
           "subtitle": "Look at the red ink headings above. Al-Khwarizmi also championed zero and the digits zero to nine."
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "cbec18de4a19"
     },
     "baghdad_l3_src": {
       "mode": "source_tour",
@@ -698,7 +707,8 @@
           "originY": 68,
           "subtitle": "Below the trees, red and black Arabic lines record exact doses for Baghdad’s free hospital pharmacies."
         }
-      ]
+      ],
+      "audioHash": "9daf98c557d4"
     },
     "baghdad_l4_banner": {
       "mode": "banner_intro",
@@ -742,7 +752,8 @@
           "originY": 60,
           "subtitle": "Camel caravans linked Asia’s overland trails to ocean ports. How far west did Baghdad’s trade goods actually travel?"
         }
-      ]
+      ],
+      "audioHash": "f2ee57dee167"
     },
     "baghdad_l4_cameo": {
       "mode": "cameo_intro",
@@ -786,7 +797,8 @@
           "subtitle": "Here is the big surprise: archaeologists have dug up thousands of these Arabic silver coins inside Viking hoards in Yorkshire!"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "11639202c90e"
     },
     "baghdad_l4_src": {
       "mode": "source_tour",
@@ -835,7 +847,8 @@
           "originY": 29,
           "subtitle": "Up top, a lookout scans the horizon while the captain steers across Indian Ocean trade winds."
         }
-      ]
+      ],
+      "audioHash": "9b6d001df34d"
     },
     "baghdad_l5_banner": {
       "mode": "banner_intro",
@@ -879,7 +892,8 @@
           "originY": 91,
           "subtitle": "Beside the central water pool, neighbours gather to talk. What games, food, and crafts filled homes in Baghdad?"
         }
-      ]
+      ],
+      "audioHash": "4b937ace73a6"
     },
     "baghdad_l5_cameo": {
       "mode": "cameo_intro",
@@ -923,7 +937,8 @@
           "subtitle": "Inside sat a small cup of water and olive oil. When lit, a floating wick made the gold patterns glow."
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "8da35ec0bc6e"
     },
     "baghdad_l5_src": {
       "mode": "source_tour",
@@ -972,7 +987,8 @@
           "originY": 52,
           "subtitle": "The tallest piece is the ruler, or Shah. Trapping it brought the cry ‘Shah Mat’, giving us our word checkmate!"
         }
-      ]
+      ],
+      "audioHash": "7db225221c76"
     },
     "baghdad_l6_banner": {
       "mode": "banner_intro",
@@ -1016,7 +1032,8 @@
           "originY": 60,
           "subtitle": "Here scholars translated Arabic science into Latin. Even when Baghdad’s libraries fell, how did its discoveries live on?"
         }
-      ]
+      ],
+      "audioHash": "9769283e41cd"
     },
     "baghdad_l6_src": {
       "mode": "source_tour",
@@ -1065,7 +1082,8 @@
           "originY": 52,
           "subtitle": "Copied from Baghdad scholar Hunayn ibn Ishaq’s guide, eye diagrams like this taught doctors across continents for centuries."
         }
-      ]
+      ],
+      "audioHash": "91f62d948942"
     }
   }
 }

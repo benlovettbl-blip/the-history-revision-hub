@@ -346,7 +346,9 @@
           "originY": 48,
           "subtitle": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in 1945—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide."
         }
-      ]
+      ],
+      "audioHash": "e0ff14fec0e8",
+      "scoreHash": "81a1a6784bc9"
     },
     "aqag_l1_banner": {
       "mode": "banner_intro",
@@ -390,7 +392,8 @@
           "originY": 58,
           "subtitle": "Dated in ink below the fountain, this cheerful souvenir hides an explosive question: how could Kaiser Wilhelm II govern a booming industrial nation demanding real democracy?"
         }
-      ]
+      ],
+      "audioHash": "9a8d5b84e1fe"
     },
     "aqag_l1_src": {
       "mode": "source_tour",
@@ -439,7 +442,8 @@
       "watchQuestion": {
         "watchCue": "Compare the Kaiser’s confident grin beside his Zeppelin with the anxious faces across the table.",
         "question": "Why did an American satirical magazine view Germany’s naval build-up as dangerous to global stability by 1909?"
-      }
+      },
+      "audioHash": "4f922a1ff01a"
     },
     "aqag_l2_banner": {
       "mode": "banner_intro",
@@ -483,7 +487,8 @@
           "originY": 38,
           "subtitle": "Behind the sign, brass horns blare into the cold mist. How did four years of total war topple the Kaiser and birth this embattled republic?"
         }
-      ]
+      ],
+      "audioHash": "09565e0f486d"
     },
     "aqag_l2_src": {
       "mode": "source_tour",
@@ -532,7 +537,8 @@
       "watchQuestion": {
         "watchCue": "Contrast Marshal Foch’s standing military posture with civilian delegate Matthias Erzberger holding his hat.",
         "question": "How did the absence of Germany’s top generals from this carriage shape politics inside the Weimar Republic?"
-      }
+      },
+      "audioHash": "c820f3b66728"
     },
     "aqag_l3_banner": {
       "mode": "banner_intro",
@@ -576,7 +582,8 @@
           "originY": 58,
           "subtitle": "Watch local German workers in flat caps walk past without a glance. Within months of this standoff, Weimar’s currency and democracy nearly collapsed together."
         }
-      ]
+      ],
+      "audioHash": "81c3b757f816"
     },
     "aqag_l3_src": {
       "mode": "source_tour",
@@ -625,7 +632,8 @@
       "watchQuestion": {
         "watchCue": "Compare the original black Gothic numeral with the bold crimson sum stamped diagonally over it.",
         "question": "Why would an overprinted banknote destroy middle-class trust in Weimar democracy even after currency stabilisation?"
-      }
+      },
+      "audioHash": "3f1c6863d940"
     },
     "aqag_l4_banner": {
       "mode": "banner_intro",
@@ -669,7 +677,8 @@
           "originY": 22,
           "subtitle": "Beneath sunlit Swiss palms, Germany looked prosperous and respected again — yet how deep did Weimar’s recovery really run beneath the surface?"
         }
-      ]
+      ],
+      "audioHash": "42b226fe9bd4"
     },
     "aqag_l4_src": {
       "mode": "source_tour",
@@ -718,7 +727,8 @@
       "watchQuestion": {
         "watchCue": "Notice the glowing robotic face towering above the jagged skyline and tiny studio imprint below.",
         "question": "Why could dazzling cultural achievements like Metropolis sharpen hostility toward the Weimar Republic among traditional Germans?"
-      }
+      },
+      "audioHash": "6692a327d348"
     },
     "aqag_l5_banner": {
       "mode": "banner_intro",
@@ -762,7 +772,8 @@
           "originY": 50,
           "subtitle": "Notice the shako-helmeted police holding back the doorway. How did the Wall Street Crash trigger mass unemployment and shatter faith in Weimar democracy?"
         }
-      ]
+      ],
+      "audioHash": "1c40d936856b"
     },
     "aqag_l5_src": {
       "mode": "source_tour",
@@ -811,7 +822,8 @@
       "watchQuestion": {
         "watchCue": "Look past Schleicher’s civilian coat and hat to the military flag mounted on his car.",
         "question": "What does a general operating behind closed doors suggest about who truly held power before Hitler’s appointment?"
-      }
+      },
+      "audioHash": "03021255dcfd"
     },
     "aqag_l6_banner": {
       "mode": "banner_intro",
@@ -855,7 +867,8 @@
           "originY": 28,
           "subtitle": "Captured by Nazi photographer Heinrich Hoffmann to project order amid chaos, this image raises our central question: why did millions vote for Hitler by 1932?"
         }
-      ]
+      ],
+      "audioHash": "228ca07a3615"
     },
     "aqag_l6_src": {
       "mode": "source_tour",
@@ -904,7 +917,8 @@
       "watchQuestion": {
         "watchCue": "Scan the varied ages and occupations packed tightly behind the stark white slogan above them.",
         "question": "Why was promising vague emotional salvation more effective in 1932 than publishing detailed Nazi economic policies?"
-      }
+      },
+      "audioHash": "b0e5d0d0974d"
     },
     "aqag_l7_banner": {
       "mode": "banner_intro",
@@ -948,7 +962,8 @@
           "originY": 78,
           "subtitle": "Yet Nazi votes had actually fallen two months earlier. Why did conservative insiders hand Hitler the Chancellorship just when his electoral tide was ebbing?"
         }
-      ]
+      ],
+      "audioHash": "549b1e2d2e1b"
     },
     "aqag_l7_src": {
       "mode": "source_tour",
@@ -997,7 +1012,8 @@
       "watchQuestion": {
         "watchCue": "Compare Hitler’s elevated grip on their heads with Hindenburg and Papen’s strained expressions below.",
         "question": "How accurately did British cartoonists judge the balance of power inside Germany’s coalition cabinet in February 1933?"
-      }
+      },
+      "audioHash": "5a4593f59bee"
     },
     "aqag_l8_banner": {
       "mode": "banner_intro",
@@ -1041,7 +1057,8 @@
           "originY": 32,
           "subtitle": "Before these ashes even cooled, Hitler persuaded Hindenburg to suspend civil liberties. How did he turn emergency decrees into total dictatorship within eighteen months?"
         }
-      ]
+      ],
+      "audioHash": "5ad994c4d426"
     },
     "aqag_l8_src": {
       "mode": "source_tour",
@@ -1090,7 +1107,8 @@
       "watchQuestion": {
         "watchCue": "Observe the metal head-clamp behind van der Lubbe’s neck beside his numbered police custody card.",
         "question": "Why was proving a wider Communist plot more useful to Nazi leaders than blaming one lone arsonist?"
-      }
+      },
+      "audioHash": "fe0b353015d4"
     },
     "aqag_l9_banner": {
       "mode": "banner_intro",
@@ -1134,7 +1152,8 @@
           "originY": 56,
           "subtitle": "Propaganda promised workers better lives — yet behind these holiday snapshots, were wages really rising, or was Germany’s economy being wired for total war?"
         }
-      ]
+      ],
+      "audioHash": "e33520df5a78"
     },
     "aqag_l9_src": {
       "mode": "source_tour",
@@ -1183,7 +1202,8 @@
       "watchQuestion": {
         "watchCue": "Examine the tiny perforated fifty-gram squares beside the official municipal seal and bottom warning text.",
         "question": "What does turning a torn paper coupon into a crime reveal about civilian morale and state control by 1942?"
-      }
+      },
+      "audioHash": "9509eb399ccc"
     },
     "aqag_l10_banner": {
       "mode": "banner_intro",
@@ -1227,7 +1247,8 @@
           "originY": 16,
           "subtitle": "Beneath fluttering stadium pennants, Nazi leaders claimed total loyalty from childhood upward — yet how completely did they remould families, schools, and Christian churches?"
         }
-      ]
+      ],
+      "audioHash": "289319a1356e"
     },
     "aqag_l10_src": {
       "mode": "source_tour",
@@ -1276,7 +1297,8 @@
       "watchQuestion": {
         "watchCue": "Compare the kneeling mother’s plain dress with the flags held aloft by the young boy.",
         "question": "Why did Nazi welfare propaganda link family charity directly to military strength rather than individual wellbeing?"
-      }
+      },
+      "audioHash": "a9f7892bf189"
     },
     "aqag_l11_banner": {
       "mode": "banner_intro",
@@ -1321,7 +1343,8 @@
           "originY": 72,
           "subtitle": "Through that smoke-stained brick doorway, firefighters had been ordered only to protect neighbouring non-Jewish property — marking a terrifying escalation toward mass murder."
         }
-      ]
+      ],
+      "audioHash": "102d8fc93212"
     },
     "aqag_l11_src": {
       "mode": "source_tour",
@@ -1372,7 +1395,8 @@
       "watchQuestion": {
         "watchCue": "Study the ordered columns of black and white grandparent circles beneath the red official heading.",
         "question": "How did presenting racial persecution as a neat legal diagram help ordinary officials enforce antisemitic exclusion?"
-      }
+      },
+      "audioHash": "3b8d6a655dd1"
     },
     "aqag_l12_banner": {
       "mode": "banner_intro",
@@ -1416,7 +1440,8 @@
           "originY": 66,
           "subtitle": "Notice the uniformed Nazi officers watching from the front rail below. How did terror and propaganda make organised opposition inside Germany so dangerous?"
         }
-      ]
+      ],
+      "audioHash": "4cb3fa32fe0d"
     },
     "aqag_l12_src": {
       "mode": "source_tour",
@@ -1465,7 +1490,8 @@
       "watchQuestion": {
         "watchCue": "Focus on the narrow tuning dial framed between two embossed eagles above the control knobs.",
         "question": "Why could an affordable household object like a radio prove more effective for control than open street terror?"
-      }
+      },
+      "audioHash": "85194b43761f"
     },
     "aqag_l1_cameo": {
       "mode": "cameo_intro",
@@ -1509,7 +1535,8 @@
           "subtitle": "Yet inside the Reichstag, the Social Democratic Party grew into Germany’s largest bloc while indirect taxes pushed up food prices for workers. Could foreign naval pride paper over class conflict at home?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "2df72e7c8a4a"
     },
     "aqag_l2_cameo": {
       "mode": "cameo_intro",
@@ -1553,7 +1580,8 @@
           "subtitle": "Signing the Armistice and drafting Europe’s most democratic constitution at Weimar gave Germany proportional voting and emergency Article 48 powers. Had Ebert saved democracy—or handed nationalists a “stab-in-the-back” myth?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "93376527c216"
     },
     "aqag_l3_cameo": {
       "mode": "cameo_intro",
@@ -1597,7 +1625,8 @@
           "subtitle": "Soon Freikorps brigades staged the 1920 Kapp Putsch, France occupied the Ruhr in 1923, and hyperinflation wiped out savings. How could the young Weimar Republic possibly survive?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "7ab321d7df1f"
     },
     "aqag_l4_cameo": {
       "mode": "cameo_intro",
@@ -1641,7 +1670,8 @@
           "subtitle": "Yet outside big cities, traditionalists condemned cabaret modernity as moral decay—and Stresemann himself warned Germany was “dancing on a volcano” of short-term US debt. What happened if Wall Street crashed?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "1bcff5a643b1"
     },
     "aqag_l5_cameo": {
       "mode": "cameo_intro",
@@ -1685,7 +1715,8 @@
           "subtitle": "Dubbed the “Hunger Chancellor” as unemployment climbed toward six million, Brüning watched Communist and Nazi seats surge overnight. Had Article 48 killed parliamentary democracy before Hitler even took office?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "1d7864f3ffee"
     },
     "aqag_l6_cameo": {
       "mode": "cameo_intro",
@@ -1729,7 +1760,8 @@
           "subtitle": "Yet in January 1933 ousted ex-Chancellor Franz von Papen assured Hindenburg that conservative ministers could hire Hitler and “push him into a corner until he squeaks.” Why did Germany’s elite miscalculate so fatally?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "c2d9b62fe77a"
     },
     "aqag_l7_cameo": {
       "mode": "cameo_intro",
@@ -1773,7 +1805,8 @@
           "subtitle": "Ninety-four SPD deputies voted No, yet Centre Party support passed the Enabling Act. How did Hitler turn legal emergency decrees into total dictatorship by August 1934?"
         }
       ],
-      "targetStage": 4
+      "targetStage": 4,
+      "audioHash": "85be02be24ae"
     },
     "aqag_l8_cameo": {
       "mode": "cameo_intro",
@@ -1817,7 +1850,8 @@
           "subtitle": "Yet behind Goebbels stood Himmler’s SS, People’s Courts, concentration camps, and neighbourly denunciations to a surprisingly small Gestapo force. Did Nazi control rest more on fear—or genuine consent?"
         }
       ],
-      "targetStage": 3
+      "targetStage": 3,
+      "audioHash": "9c0b508a1a12"
     },
     "aqag_l9_cameo": {
       "mode": "cameo_intro",
@@ -1861,7 +1895,8 @@
           "subtitle": "Official unemployment fell to near zero via Autobahn shovels, conscription, and removing women and Jews from statistics—before Göring’s Four-Year Plan demanded guns over butter. Did ordinary workers actually live better?"
         }
       ],
-      "targetStage": 1
+      "targetStage": 1,
+      "audioHash": "ad92163a7924"
     },
     "aqag_l10_cameo": {
       "mode": "cameo_intro",
@@ -1905,7 +1940,8 @@
           "subtitle": "Arrested in 1937 while Nazis reshaped family roles, school textbooks, and compulsory Hitler Youth, Niemöller spent eight years in Sachsenhausen and Dachau. Why did churches resist intrusion into doctrine—yet hesitate so long elsewhere?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "5748319fd8e9"
     },
     "aqag_l11_cameo": {
       "mode": "cameo_intro",
@@ -1950,7 +1986,8 @@
           "subtitle": "“I shall bear witness, precise witness, to the very end,” he wrote. How did 1933 boycotts and Nuremberg Laws escalate through Kristallnacht into ghettos and death camps?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "52f6b09f044b"
     },
     "aqag_l12_cameo": {
       "mode": "cameo_intro",
@@ -1994,7 +2031,8 @@
           "subtitle": "Spotted by a caretaker, tried by Roland Freisler’s People’s Court, and executed four days later, the Scholls stood alongside Edelweiss Pirates, Bishop Galen, and Colonel Stauffenberg’s July Bomb Plot. Why was German resistance so fragmented—yet never extinguished?"
         }
       ],
-      "targetStage": 5
+      "targetStage": 5,
+      "audioHash": "aa63d4b553fc"
     }
   }
 }
