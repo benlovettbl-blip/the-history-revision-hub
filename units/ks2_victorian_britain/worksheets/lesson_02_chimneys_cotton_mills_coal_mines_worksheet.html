@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,50 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Compare the jobs of &quot;piecers&quot; and &quot;scavengers&quot; in cotton mills with &quot;trappers&quot; in coal mines.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Both Victorian cotton mills and underground coal pits gave exhausting, risky jobs to young children because..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>piecers</span> <span class="wb-chip"><span class="wb-box"></span>scavengers</span> <span class="wb-chip"><span class="wb-box"></span>trappers</span> <span class="wb-chip"><span class="wb-box"></span>Sarah Gooder</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">VICTORIAN CHILD LABOUR JOBS</text>
+  <rect x="14" y="46" width="93" height="142" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="60" y="62" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">COTTON MILL</text>
+  <rect x="22" y="72" width="77" height="48" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.3"/>
+  <text x="60" y="87" text-anchor="middle" font-size="7.4" font-weight="800" fill="#111827">PIECER</text>
+  <text x="60" y="99" text-anchor="middle" font-size="6.5" fill="#334155">Walks 20+ miles tying</text>
+  <text x="60" y="109" text-anchor="middle" font-size="6.5" fill="#334155">snapped threads fast</text>
+  <rect x="22" y="126" width="77" height="52" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.3"/>
+  <text x="60" y="141" text-anchor="middle" font-size="7.4" font-weight="800" fill="#111827">SCAVENGER</text>
+  <text x="60" y="153" text-anchor="middle" font-size="6.5" fill="#334155">Crawls under heavy</text>
+  <text x="60" y="163" text-anchor="middle" font-size="6.5" fill="#334155">moving iron looms</text>
+  <rect x="113" y="46" width="93" height="142" rx="6" fill="#111827"/>
+  <text x="159" y="62" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">COAL MINE</text>
+  <rect x="123" y="78" width="73" height="72" rx="4" fill="#1e293b" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="159" y="97" text-anchor="middle" font-size="7.8" font-weight="800" fill="#ffffff">TRAPPER</text>
+  <text x="159" y="114" text-anchor="middle" font-size="6.8" fill="#e2e8f0">12 hrs alone</text>
+  <text x="159" y="126" text-anchor="middle" font-size="6.8" fill="#e2e8f0">in pitch dark</text>
+  <text x="159" y="138" text-anchor="middle" font-size="6.8" fill="#e2e8f0">pulling air door</text>
+  <text x="159" y="169" text-anchor="middle" font-size="6.8" font-weight="700" fill="#cbd5e1">Stops gas explosions</text>
+  <rect x="14" y="196" width="192" height="34" rx="5" fill="#f1f5f9" stroke="#111827" stroke-width="1.4"/>
+  <text x="110" y="217" text-anchor="middle" font-size="7.3" font-weight="800" fill="#111827">Tiny fingers, low pay &amp; deadly danger every day</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Child Jobs — Mill Piecer &amp; Scavenger vs Mine Trapper</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Compare the jobs of &quot;piecers&quot; and &quot;scavengers&quot; in cotton mills with &quot;trappers&quot; in coal mines.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Both Victorian cotton mills and underground coal pits gave exhausting, risky jobs to young children because..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>piecers</span> <span class="wb-chip"><span class="wb-box"></span>scavengers</span> <span class="wb-chip"><span class="wb-box"></span>trappers</span> <span class="wb-chip"><span class="wb-box"></span>Sarah Gooder</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +453,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Cotton-Mill Child Scavenger</div>
           <div class="head-prompt">What dangers do you face crawling beneath moving iron power looms all day?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Crawling beneath heavy moving iron power looms as a mill scavenger is terrifying because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Eight-Year-Old Coal-Mine Trapper</div>
           <div class="head-prompt">What is it like sitting alone in pitch darkness opening pit air doors?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Sitting twelve hours alone in pitch darkness pulling a trapdoor string inside the coal pit feels...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +494,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

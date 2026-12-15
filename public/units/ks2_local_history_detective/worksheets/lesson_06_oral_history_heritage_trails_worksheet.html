@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -364,7 +390,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -381,18 +407,42 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Explain how Octavia Hill (1895), Blue Plaques, and 1947 Listed Building laws protect local heritage across Britain.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Without conservation pioneers and protective laws, huge parts of Britain’s local heritage would vanish because..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Octavia Hill</span> <span class="wb-chip"><span class="wb-box"></span>National Trust</span> <span class="wb-chip"><span class="wb-box"></span>Blue Plaque</span> <span class="wb-chip"><span class="wb-box"></span>Listed Building</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">PROTECTING LOCAL HERITAGE</text>
+  <rect x="16" y="48" width="188" height="52" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">1. OCTAVIA HILL &amp; NATIONAL TRUST (1895)</text>
+  <text x="110" y="79" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Saved historic buildings &amp; open green parks</text>
+  <text x="110" y="91" text-anchor="middle" font-size="6.8" fill="#475569">so town families always had fresh air</text>
+  <rect x="16" y="108" width="188" height="52" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="124" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">2. BLUE PLAQUES ON STREET WALLS</text>
+  <text x="110" y="139" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Mark where pioneers, poets &amp; everyday</text>
+  <text x="110" y="151" text-anchor="middle" font-size="6.8" fill="#475569">heroes lived &amp; changed local communities</text>
+  <rect x="16" y="168" width="188" height="60" rx="6" fill="#111827"/>
+  <text x="110" y="185" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">3. 1947 LISTED BUILDING LAWS</text>
+  <text x="110" y="200" text-anchor="middle" font-size="7" font-weight="700" fill="#e2e8f0">Illegal to knock down or spoil Grades I, II* &amp; II</text>
+  <text x="110" y="213" text-anchor="middle" font-size="6.8" fill="#cbd5e1">+ Oral history interviews save living memory</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Three Ways Britain Protects Local Heritage Today</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Explain how Octavia Hill (1895), Blue Plaques, and 1947 Listed Building laws protect local heritage across Britain.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Without conservation pioneers and protective laws, huge parts of Britain’s local heritage would vanish because..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Octavia Hill</span> <span class="wb-chip"><span class="wb-box"></span>National Trust</span> <span class="wb-chip"><span class="wb-box"></span>Blue Plaque</span> <span class="wb-chip"><span class="wb-box"></span>Listed Building</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -403,14 +453,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Octavia Hill (January 1895)</div>
           <div class="head-prompt">Why do town families need protected historic buildings and green open-air sitting rooms?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Founding the National Trust in 1895 mattered for crowded town families because old cottages and green hills give...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Older Resident in an Oral History Interview</div>
           <div class="head-prompt">What do you remember about corner grocers and spending shillings before 1971?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Remembering our high street before 1971, corner grocers and old shillings felt completely different because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -444,7 +494,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

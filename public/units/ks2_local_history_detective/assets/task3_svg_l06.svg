@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">PROTECTING LOCAL HERITAGE</text>
+  <rect x="16" y="48" width="188" height="52" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">1. OCTAVIA HILL &amp; NATIONAL TRUST (1895)</text>
+  <text x="110" y="79" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Saved historic buildings &amp; open green parks</text>
+  <text x="110" y="91" text-anchor="middle" font-size="6.8" fill="#475569">so town families always had fresh air</text>
+  <rect x="16" y="108" width="188" height="52" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="124" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">2. BLUE PLAQUES ON STREET WALLS</text>
+  <text x="110" y="139" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Mark where pioneers, poets &amp; everyday</text>
+  <text x="110" y="151" text-anchor="middle" font-size="6.8" fill="#475569">heroes lived &amp; changed local communities</text>
+  <rect x="16" y="168" width="188" height="60" rx="6" fill="#111827"/>
+  <text x="110" y="185" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">3. 1947 LISTED BUILDING LAWS</text>
+  <text x="110" y="200" text-anchor="middle" font-size="7" font-weight="700" fill="#e2e8f0">Illegal to knock down or spoil Grades I, II* &amp; II</text>
+  <text x="110" y="213" text-anchor="middle" font-size="6.8" fill="#cbd5e1">+ Oral history interviews save living memory</text>
+</svg>

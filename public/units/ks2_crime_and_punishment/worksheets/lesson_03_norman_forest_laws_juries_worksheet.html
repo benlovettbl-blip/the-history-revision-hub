@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,47 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Explain what changed and what stayed the same in English law after the Norman Conquest of 1066.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "After 1066, William the Conqueror sensibly kept some Anglo-Saxon rules, yet he also changed English law sharply by..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>tithings</span> <span class="wb-chip"><span class="wb-box"></span>Hue and Cry</span> <span class="wb-chip"><span class="wb-box"></span>Forest Laws</span> <span class="wb-chip"><span class="wb-box"></span>poaching</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">1066: STAYED SAME vs CHANGED</text>
+  <rect x="14" y="48" width="93" height="142" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="60" y="63" text-anchor="middle" font-size="7.8" font-weight="800" fill="#111827">STAYED SAME</text>
+  <text x="60" y="83" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">• 10-man Tithings</text>
+  <text x="60" y="101" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">• Hue and Cry chase</text>
+  <text x="60" y="119" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">• Manor &amp; Shire</text>
+  <text x="60" y="131" text-anchor="middle" font-size="6.8" fill="#334155">  local courts</text>
+  <text x="60" y="150" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">• Trial by Hot Iron</text>
+  <text x="60" y="162" text-anchor="middle" font-size="6.8" fill="#334155">  (until 1215)</text>
+  <rect x="113" y="48" width="93" height="142" rx="6" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="159" y="63" text-anchor="middle" font-size="7.8" font-weight="800" fill="#111827">NEW NORMAN</text>
+  <text x="159" y="83" text-anchor="middle" font-size="6.8" font-weight="700" fill="#111827">• Harsh Forest Laws</text>
+  <text x="159" y="101" text-anchor="middle" font-size="6.8" font-weight="700" fill="#111827">• Murdrum fine</text>
+  <text x="159" y="119" text-anchor="middle" font-size="6.8" font-weight="700" fill="#111827">• Trial by Combat</text>
+  <text x="159" y="137" text-anchor="middle" font-size="6.8" font-weight="700" fill="#111827">• Fines paid to King</text>
+  <text x="159" y="149" text-anchor="middle" font-size="6.8" fill="#334155">  not family</text>
+  <rect x="14" y="198" width="192" height="32" rx="5" fill="#111827"/>
+  <text x="110" y="217" text-anchor="middle" font-size="7.2" font-weight="800" fill="#ffffff">Later Henry II added Royal Judges &amp; 12-man Juries!</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Law After 1066 — Continuity vs Norman Changes</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Explain what changed and what stayed the same in English law after the Norman Conquest of 1066.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "After 1066, William the Conqueror sensibly kept some Anglo-Saxon rules, yet he also changed English law sharply by..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>tithings</span> <span class="wb-chip"><span class="wb-box"></span>Hue and Cry</span> <span class="wb-chip"><span class="wb-box"></span>Forest Laws</span> <span class="wb-chip"><span class="wb-box"></span>poaching</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +450,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> New Forest Villager (c. 1085)</div>
           <div class="head-prompt">Why do ordinary families hate William the Conqueror’s royal deer Forest Laws?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Ordinary families in the New Forest bitterly hated William’s strict royal Forest Laws because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Henry II’s Royal Assize Judge</div>
           <div class="head-prompt">How do Common Law, twelve-person juries, and 1215 Magna Carta make trials fairer?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Sending out travelling royal judges, twelve-person juries, and 1215 Magna Carta made trials fairer because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +491,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

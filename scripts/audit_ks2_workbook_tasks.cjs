@@ -154,6 +154,10 @@ for (const u of EXPECTED_UNITS) {
         if (!t.sourceImage || !fs.existsSync(path.join(ROOT, 'public', String(t.sourceImage).replace(/^\/+/, '')))) {
           errors.push(`${tCtx}.sourceImage: missing or non-existent "${t.sourceImage}"`);
         }
+      } else if (t.type === 'investigation') {
+        if (!t.visualSvgUrl || !fs.existsSync(path.join(ROOT, 'public', String(t.visualSvgUrl).replace(/^\/+/, '')))) {
+          errors.push(`${tCtx}.visualSvgUrl: missing or non-existent "${t.visualSvgUrl}"`);
+        }
       } else if (t.type === 'visual_investigation') {
         if (!t.visualSvgUrl || !fs.existsSync(path.join(ROOT, 'public', String(t.visualSvgUrl).replace(/^\/+/, '')))) {
           errors.push(`${tCtx}.visualSvgUrl: missing or non-existent "${t.visualSvgUrl}"`);
@@ -167,6 +171,12 @@ for (const u of EXPECTED_UNITS) {
       } else if (t.type === 'thinking_heads') {
         if (!Array.isArray(t.personas) || t.personas.length !== 2) {
           errors.push(`${tCtx}.personas: expected 2 personas`);
+        } else {
+          t.personas.forEach((p, pIdx) => {
+            checkCleanPlainString(`${tCtx}.personas[${pIdx}].name`, p.name);
+            checkCleanPlainString(`${tCtx}.personas[${pIdx}].prompt`, p.prompt);
+            checkCleanPlainString(`${tCtx}.personas[${pIdx}].starter`, p.starter);
+          });
         }
         if (!Array.isArray(t.viewpoints) || t.viewpoints.length !== 2) {
           errors.push(`${tCtx}.viewpoints: expected 2 viewpoints`);
@@ -209,4 +219,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`AUDIT PASSED: 12/12 KS2 units, ${checkedLessons}/77 lessons, 100% Illustrated (5 tasks, 77/77 sourceImage, 11/11 ks2_ww2 Task 3 SVGs & 100% EQ/Stage parity) + PDFs verified.`);
+console.log(`AUDIT PASSED: 12/12 KS2 units, ${checkedLessons}/77 lessons, 100% Illustrated (5 tasks, 77/77 sourceImage, 77/77 Task 3 SVGs, 77/77 dual Thinking Head starters & 100% EQ/Stage parity) + PDFs verified.`);

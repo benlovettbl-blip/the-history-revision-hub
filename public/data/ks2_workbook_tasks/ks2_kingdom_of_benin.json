@@ -15,19 +15,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
-            "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_terracotta_head_early.jpg",
-            "sourceAlt": "Source A: Sculpted Terracotta Head From Benin City’s Brass-Casters’ Quarter",
-            "sourceCaption": "Source A: Sculpted Terracotta Head From Benin City’s Brass-Casters’ Quarter (16th–17th Century Tradition, Rooted in Early Edo Clay Art)",
-            "sourceClue": "Rainforest Craft Clue: Long before European ships arrived, Edo sculptors modelled lifelike terracotta and metal heads for sacred altars!",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_ceremonial_eben_swords.jpg",
+            "sourceAlt": "Source B: Pair of Ceremonial Leaf-Shaped Iron Eben Swords From Benin (18th–19th Century, Ancient Ogiso and Oba Regalia Form)",
+            "sourceCaption": "Source B: Pair of Ceremonial Leaf-Shaped Iron Eben Swords From Benin (18th–19th Century, Ancient Ogiso and Oba Regalia Form)",
+            "sourceClue": "Clue: Two wide, flat iron blades shaped like giant forest leaves hang side by side, each pierced with geometric rows of tiny decorative holes above a round iron loop handle.",
             "prompt": "Look at Source B. How can you tell these iron eben swords were made for royal ceremonies rather than battlefield fighting?",
             "starter": "Looking closely at Source B, historians can tell these iron eben swords were ceremonial symbols of royal power because...",
-            "wordBank": [
-              "leaf-shaped",
-              "iron blacksmiths",
-              "Ogiso",
-              "royal authority"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source B, historians can tell these iron eben swords were ceremonial symbols of royal power because their wide, flat leaf-shaped blades are pierced with neat decorative holes rather than thick battle edges. Forged by skilled iron blacksmiths with looped handles for spinning in salute, they honoured royal authority under Benin’s Ogiso and Oba rulers!"
           },
           {
@@ -35,7 +30,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Linked red-clay Iya ditches and banks stretch across 500+ Edo rainforest settlements (c. AD 1100)",
@@ -49,7 +44,7 @@
               2,
               4
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -75,16 +70,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_kingdom_of_benin/assets/task3_svg_l01.svg",
+            "visualCaption": "Diagram Clue: Building 16,000 km of Red-Earth Iya Walls & Moats",
             "prompt": "Explain how Edo communities built 16,000 kilometres of Iya earthworks without modern machines.",
             "starter": "Even without modern diggers or wheeled carts, Edo communities constructed 16,000 kilometres of Iya earthworks by...",
-            "wordBank": [
-              "iron hoes",
-              "reed baskets",
-              "red laterite clay",
-              "five hundred settlements"
-            ],
+            "wordBank": [],
             "modelAnswer": "Even without modern diggers or wheeled carts, Edo communities constructed 16,000 kilometres of Iya earthworks by chopping deep trenches with iron hoes and passing woven reed baskets of damp soil up human chains. Once hot sun baked the red laterite clay rock-hard, steep banks protected over five hundred settlements across southern Nigeria’s rainforest!"
           },
           {
@@ -92,16 +84,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Edo Iya Earthwork Builder (c. AD 950)",
-                "prompt": "How do iron hoes, reed baskets, and sun-baked red clay build walls round your village?"
+                "name": "Edo Iya Earthwork Builder (c. AD 950)",
+                "prompt": "How do iron hoes, reed baskets, and sun-baked red clay build walls round your village?",
+                "starter": "Using only iron hoes and woven reed baskets, our community dug deep trenches and packed red clay walls so..."
               },
               {
-                "name": "Person B: Anglo-Saxon Villager in Britain (c. AD 950)",
-                "prompt": "How does your small timber burh compare with Edo’s 16,000 km of rainforest moats?"
+                "name": "Anglo-Saxon Villager in Britain (c. AD 950)",
+                "prompt": "How does your small timber burh compare with Edo’s 16,000 km of rainforest moats?",
+                "starter": "Compared with our smaller timber burh back in England, Edo’s 16,000-kilometre rainforest earthworks look..."
               }
             ],
             "viewpoints": [
@@ -121,14 +115,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Edo communities build a vast rainforest kingdom by AD 900?",
             "starter": "Around AD 900, both early Benin in West Africa and Anglo-Saxon Britain built defences, yet they differed sharply because...",
             "wordBank": [
-              "southern Nigeria",
-              "Ogiso",
-              "Iya",
-              "timber burhs"
+              "southern Nigeria Ogiso Iya timber burhs"
             ],
             "modelAnswer": "By AD 900 in southern Nigeria’s tropical rainforest, Edo communities harvested oil palms and yams, united under Ogiso rulers, and dug 16,000 kilometres of linked red-clay Iya earthworks—creating monumental engineering far larger than contemporary Anglo-Saxon timber forts."
           }
@@ -147,19 +138,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
-            "sourceAlt": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
+            "sourceAlt": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower (16th–17th Century)",
             "sourceCaption": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower (16th–17th Century)",
             "sourceClue": "Coral Weight Clue: Polished red sea-coral crowns, collars, and tunics were so heavy and sacred that attendants supported the Oba’s arms!",
             "prompt": "Inspect Source A. How did the artist show who held the highest rank on this brass court plaque?",
             "starter": "Looking closely at Source A, the Benin sculptor showed who held the highest royal authority by...",
-            "wordBank": [
-              "centre",
-              "largest scale",
-              "eben sword",
-              "attendants"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, the Benin sculptor showed who held the highest royal authority by casting the main leader right in the centre at the largest scale. Wearing a tall coral-and-leopard-tooth headdress and raising a ceremonial eben sword, he is protected on both sides by smaller shield-bearing guards and attendants!"
           },
           {
@@ -167,7 +153,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Oba Ewuare the Great digs the giant inner city moat with nine guarded gates and palm-oil lamps (c. AD 1440)",
@@ -181,7 +167,7 @@
               2,
               4
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -207,16 +193,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_kingdom_of_benin/assets/task3_svg_l02.svg",
+            "visualCaption": "Diagram Clue: From Ogiso Chiefs to Royal Dynasty of Obas (c. AD 1180)",
             "prompt": "Explain how the Kingdom of Benin switched from Ogiso rulers to the royal dynasty of Obas around AD 1180.",
             "starter": "Around AD 1180, the Kingdom of Benin moved from the Ogiso era to the new Oba dynasty because...",
-            "wordBank": [
-              "Uzama elders",
-              "sacred Ife",
-              "Prince Oranmiyan",
-              "Oba Eweka I"
-            ],
+            "wordBank": [],
             "modelAnswer": "Around AD 1180, the Kingdom of Benin moved from the Ogiso era to the new Oba dynasty because senior Uzama elders banished the last cruel Ogiso and asked sacred Ife for wise help. Prince Oranmiyan came from Ife and married an Edo noblewoman, and their Edo-born son Oba Eweka I founded the sacred Oba line that still endures today!"
           },
           {
@@ -224,16 +207,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Guard at One of Benin’s Nine Gates",
-                "prompt": "How do Oba Ewuare’s inner moat, toll gates, and palm-oil lamps keep Edo safe?"
+                "name": "Guard at One of Benin’s Nine Gates",
+                "prompt": "How do Oba Ewuare’s inner moat, toll gates, and palm-oil lamps keep Edo safe?",
+                "starter": "With Oba Ewuare’s deep inner moat, nine guarded toll gates, and palm-oil street lamps, Edo stays safe because..."
               },
               {
-                "name": "Person B: Palace Singer Wearing Coral Beads",
-                "prompt": "Why do Edo people honour the Oba as sacred link back to Ife and Oba Eweka I?"
+                "name": "Palace Singer Wearing Coral Beads",
+                "prompt": "Why do Edo people honour the Oba as sacred link back to Ife and Oba Eweka I?",
+                "starter": "Wearing royal coral beads, we praise the Oba in song because our kingdom traces its sacred crown back to..."
               }
             ],
             "viewpoints": [
@@ -253,14 +238,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Oba Ewuare the Great turn Benin City into a golden capital?",
             "starter": "After AD 1440, Oba Ewuare the Great transformed Benin City into one of the world’s best-planned capitals by...",
             "wordBank": [
-              "nine fortified gates",
-              "palm-oil lamps",
-              "red coral beads",
-              "craft guilds"
+              "nine fortified gates palm-oil lamps red coral beads craft guilds"
             ],
             "modelAnswer": "Following the founding of the Oba dynasty from Ife under Oba Eweka I around AD 1180, Oba Ewuare the Great transformed fifteenth-century Benin City with nine fortified gates, broad straight avenues lit by palm-oil lamps, red coral regalia, and royal craft guilds."
           }
@@ -279,19 +261,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
-            "sourceAlt": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box",
+            "sourceAlt": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box (16th Century)",
             "sourceCaption": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box (16th Century)",
             "sourceClue": "Visual Archive Clue: Over 900 cast brass plaques nailed onto palace pillars recorded kings, chiefs, armour, and court ceremonies!",
             "prompt": "Inspect Source A. What physical clue on the corners proves how this brass plaque was displayed inside the Oba’s palace?",
             "starter": "Looking closely at the corners of Source A, we can tell how this brass plaque was displayed because...",
-            "wordBank": [
-              "nail holes",
-              "wooden palace pillars",
-              "nine hundred",
-              "visual history archive"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at the corners of Source A, we can tell how this brass plaque was displayed because round nail holes were pierced right through the metal. Over nine hundred cast brass plaques were nailed onto tall wooden palace pillars around the Oba’s courtyards, creating a shining visual history archive of kings, officials, and ceremonies!"
           },
           {
@@ -299,7 +276,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Over 900 cast brass plaques line the wooden pillars of the Oba’s palace courtyards (c. AD 1550–1650)",
@@ -313,7 +290,7 @@
               2,
               3
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -339,16 +316,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_kingdom_of_benin/assets/task3_svg_l03.svg",
+            "visualCaption": "Diagram Clue: 4-Step \"Lost-Wax\" Brass Casting on Igun Street",
             "prompt": "Explain step by step how the royal guild on Igun Street made a \"lost-wax\" brass sculpture.",
             "starter": "On Igun Street in Benin City, master sculptors used the clever lost-wax method step by step: first,...",
-            "wordBank": [
-              "beeswax model",
-              "wet clay",
-              "clay crucible",
-              "unique"
-            ],
+            "wordBank": [],
             "modelAnswer": "On Igun Street in Benin City, master sculptors used the clever lost-wax method step by step: first, they shaped a clay core and carved every tiny bead into a warm beeswax model. Next, they packed wet clay around it and heated the dried mould until the melted wax poured out. Finally, they poured glowing brass from a clay crucible into the hollow space and cracked the cool clay open—making every sculpture unique!"
           },
           {
@@ -356,16 +330,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Igun Street Master Brass-Caster",
-                "prompt": "How do beeswax, baked clay, and liquid brass create unique palace plaques?"
+                "name": "Igun Street Master Brass-Caster",
+                "prompt": "How do beeswax, baked clay, and liquid brass create unique palace plaques?",
+                "starter": "On Igun Street, sculpting details in warm beeswax inside layers of baked clay lets us pour liquid brass so..."
               },
               {
-                "name": "Person B: Igbesanmwan Royal Ivory-Carver",
-                "prompt": "Why do carved white elephant tusks and brass plaques work like Benin’s history books?"
+                "name": "Igbesanmwan Royal Ivory-Carver",
+                "prompt": "Why do carved white elephant tusks and brass plaques work like Benin’s history books?",
+                "starter": "Unlike written paper books, our carved elephant tusks and brass palace plaques record Benin’s history by..."
               }
             ],
             "viewpoints": [
@@ -385,14 +361,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Igun Street artists cast brass plaques to record Benin’s history?",
             "starter": "Even without printed paper books, the Kingdom of Benin preserved rich historical records for centuries by...",
             "wordBank": [
-              "Igun Street",
-              "wooden palace pillars",
-              "carved ivory tusks",
-              "court singers"
+              "Igun Street wooden palace pillars carved ivory tusks court singers"
             ],
             "modelAnswer": "Mastering complex beeswax-and-clay lost-wax casting long before European contact, Benin’s hereditary Igun Street guild cast over 900 brass plaques and royal heads that partnered with carved ivory tusks as the palace’s shining visual history archive."
           }
@@ -411,19 +384,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_kingdom_of_benin/assets/queen_mother_idia_ivory_mask_bm.jpg",
-            "sourceAlt": "Source A: Sixteenth-Century Carved Ivory Pendant Mask of Queen Mother Idia",
+            "sourceAlt": "Source A: Sixteenth-Century Carved Ivory Pendant Mask of Queen Mother Idia (Early 16th Century, Reign of Oba Esigie)",
             "sourceCaption": "Source A: Sixteenth-Century Carved Ivory Pendant Mask of Queen Mother Idia (Early 16th Century, Reign of Oba Esigie)",
             "sourceClue": "Symbolism Clue: Creamy white ivory represented purity and sea-god Olokun, honouring Iyoba Idia’s wisdom beside her son Oba Esigie!",
             "prompt": "Inspect Source A. Why did Oba Esigie commission this carved ivory mask of his mother Idia, and what is carved along her crown?",
             "starter": "Looking closely at Source A, Oba Esigie ordered this pale carved ivory pendant mask to honour his mother Idia because...",
-            "wordBank": [
-              "Iyoba",
-              "Idah",
-              "Portuguese",
-              "Olokun"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, Oba Esigie ordered this pale carved ivory pendant mask to honour his mother Idia because her wise counsel helped him defeat rival armies from Idah. Naming her Benin’s first Iyoba (Queen Mother), Esigie wore her mask on his hip—carved from white ivory sacred to sea-god Olokun and topped with tiny bearded Portuguese sailors!"
           },
           {
@@ -431,7 +399,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Oba Esigie creates the royal office of Iyoba (Queen Mother) and honours Idia with an ivory mask (c. AD 1515)",
@@ -445,7 +413,7 @@
               2,
               4
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -471,16 +439,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_kingdom_of_benin/assets/task3_svg_l04.svg",
+            "visualCaption": "Diagram Clue: Royal Power Symbols — Leopard & Mudfish in Benin Art",
             "prompt": "Explain why both spotted leopards AND river mudfish appeared so often in royal Benin art.",
             "starter": "Royal Benin artists carved both spotted leopards and coiled mudfish onto palace sculptures because...",
-            "wordBank": [
-              "Leopard of the House",
-              "forest",
-              "mudfish",
-              "Olokun"
-            ],
+            "wordBank": [],
             "modelAnswer": "Royal Benin artists carved both spotted leopards and coiled mudfish onto palace sculptures because together they showed the Oba’s complete spiritual authority. Calling the king \"Leopard of the House\" matched his fearless rule over dry land to the king of the forest, while coiled mudfish—able to swim in rivers and cross damp land—linked the Oba to water-god Olokun!"
           },
           {
@@ -488,16 +453,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Queen Mother (Iyoba) Idia at Uselu",
-                "prompt": "How did your wise counsel help Oba Esigie, and what does your ivory mask show?"
+                "name": "Queen Mother (Iyoba) Idia at Uselu",
+                "prompt": "How did your wise counsel help Oba Esigie, and what does your ivory mask show?",
+                "starter": "As Queen Mother Idia at Uselu, I advised my son Oba Esigie, and this carved ivory pendant mask shows..."
               },
               {
-                "name": "Person B: Edo Rainforest Yam Farmer & Weaver",
-                "prompt": "What crops and crafts does your village produce for markets and the Igue festival?"
+                "name": "Edo Rainforest Yam Farmer & Weaver",
+                "prompt": "What crops and crafts does your village produce for markets and the Igue festival?",
+                "starter": "Out in the rainforest villages, our yams, palm oil, and woven cloth support markets and the royal Igue festival by..."
               }
             ],
             "viewpoints": [
@@ -517,14 +484,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "What was life like inside the Oba’s court and Edo rainforest villages?",
             "starter": "During Benin’s Golden Age, sacred palace rituals and everyday village families depended closely on one another because...",
             "wordBank": [
-              "Iyoba",
-              "white yams",
-              "cotton cloth",
-              "Igue festival"
+              "Iyoba white yams cotton cloth Igue festival"
             ],
             "modelAnswer": "Sixteenth-century Benin combined sacred court leadership—led by Oba Esigie and wise Queen Mother Idia, symbolised by royal leopards and Olokun’s mudfish—with thriving rainforest villages where families farmed yams, pressed palm oil, and wove cotton cloth."
           }
@@ -543,19 +507,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_portuguese_merchant_manilla_plaque.jpg",
-            "sourceAlt": "Source A: Benin Brass Plaque of Two Portuguese Merchants Holding Manillas",
+            "sourceAlt": "Source A: Benin Brass Plaque of Two Portuguese Merchants Holding Manillas (16th–17th Century)",
             "sourceCaption": "Source A: Benin Brass Plaque of Two Portuguese Merchants Holding Manillas (16th–17th Century)",
             "sourceClue": "Trade Metal Clue: Benin exported pepper, cloth, and ivory in exchange for European brass manillas—then melted manillas into African art!",
             "prompt": "Inspect Source A. What trade goods are the two bearded Portuguese visitors holding, and how did these boost Benin’s art?",
             "starter": "Looking closely at Source A, the two bearded Portuguese merchants are holding stacks of...",
-            "wordBank": [
-              "brass manillas",
-              "Benin pepper",
-              "Igun Street",
-              "lost-wax casting"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, the two bearded Portuguese merchants are holding stacks of heavy horseshoe-shaped brass manillas. By trading fiery Benin pepper, cotton cloth, and ivory for tens of thousands of manillas, the Oba gave Igun Street furnaces huge supplies of metal to melt down for lost-wax casting—sparking a Golden Age of palace plaques!"
           },
           {
@@ -563,7 +522,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Dutch scholar Olfert Dapper publishes merchant accounts praising Benin’s 30 wide clean streets (AD 1668)",
@@ -577,7 +536,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -603,16 +562,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_kingdom_of_benin/assets/task3_svg_l05.svg",
+            "visualCaption": "Diagram Clue: Equal Trade Control at Gwato Port (1485–1850)",
             "prompt": "Explain what evidence proves the Kingdom of Benin traded with Europe as a strong, independent equal after 1485.",
             "starter": "After Portuguese ships arrived in AD 1485, clear evidence proves Benin traded as a powerful equal because...",
-            "wordBank": [
-              "Gwato port",
-              "royal licence",
-              "Lisbon ambassadors",
-              "Portuguese"
-            ],
+            "wordBank": [],
             "modelAnswer": "After Portuguese ships arrived in AD 1485, clear evidence proves Benin traded as a powerful equal because foreign merchants had to wait at Gwato port for the Oba’s royal licence and agreed prices. Furthermore, Benin banned selling male Edo citizens, sent royal Lisbon ambassadors to Portugal, and educated princes who greeted 1553 English visitors in fluent Portuguese!"
           },
           {
@@ -620,16 +576,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Oba’s Official at Gwato River Port",
-                "prompt": "How do you control European ships trading brass manillas and cowries for pepper?"
+                "name": "Oba’s Official at Gwato River Port",
+                "prompt": "How do you control European ships trading brass manillas and cowries for pepper?",
+                "starter": "Here at Gwato river port, European traders may only swap brass manillas and cowries for pepper when..."
               },
               {
-                "name": "Person B: Dutch Trader Read by Dapper (1668)",
-                "prompt": "Why did Benin City’s thirty 120-foot clean avenues amaze visitors from Europe?"
+                "name": "Dutch Trader Read by Dapper (1668)",
+                "prompt": "Why did Benin City’s thirty 120-foot clean avenues amaze visitors from Europe?",
+                "starter": "Walking into Benin City, Europeans were amazed by the thirty 120-foot-wide clean avenues because..."
               }
             ],
             "viewpoints": [
@@ -649,14 +607,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why were European visitors so amazed by Benin’s trade and wide streets?",
             "starter": "Published in Amsterdam in 1668, Olfert Dapper’s book amazed European readers because...",
             "wordBank": [
-              "thirty straight streets",
-              "town of Haarlem",
-              "polished clay walls",
-              "eyewitness diaries"
+              "thirty straight streets town of Haarlem polished clay walls eyewitness diaries"
             ],
             "modelAnswer": "From Portuguese arrival in 1485 through the 1600s, the Oba strictly regulated foreign ships at Gwato port, trading pepper, ivory, and cotton cloth for cowrie shells and brass manillas melted into plaques—while Olfert Dapper’s 1668 book praised Benin City’s thirty wide, spotless streets."
           }
@@ -675,19 +630,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_kingdom_of_benin/assets/british_officers_looted_benin_bronzes_1897.jpg",
             "sourceAlt": "Source A: British Expedition Officers Seated Amidst Seized Benin Bronzes (Feb 1897)",
             "sourceCaption": "Source A: British Expedition Officers Seated Amidst Seized Benin Bronzes (Feb 1897)",
             "sourceClue": "1897 Looting Clue: Over 4,000 royal works seized in February 1897 were sold in London to pay expedition costs—sparking modern restitution!",
             "prompt": "Inspect Source A. What does this 18 February 1897 photograph prove about how the Benin Bronzes ended up in foreign museums?",
             "starter": "Looking closely at Source A taken inside the Oba’s palace on 18 February 1897, this photograph proves...",
-            "wordBank": [
-              "British Invasion",
-              "burned palace",
-              "four thousand artworks",
-              "London"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A taken inside the Oba’s palace on 18 February 1897, this photograph proves Benin’s royal bronzes were seized by military force during the 1897 British invasion. Sitting beneath scorched beams in the burned palace, officers gathered over four thousand artworks to ship and sell in London—scattering Benin’s sacred history archive abroad!"
           },
           {
@@ -695,7 +645,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Cambridge, London’s Horniman Museum, and Germany begin formal restitution of bronzes to Nigeria (AD 2021–2026)",
@@ -709,7 +659,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -735,16 +685,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_kingdom_of_benin/assets/task3_svg_l06.svg",
+            "visualCaption": "Diagram Clue: Escalation to the February 1897 British Invasion",
             "prompt": "Explain why British Empire officials clashed with Oba Ovonramwen in the 1890s, leading to the February 1897 invasion.",
             "starter": "In the 1890s, tension grew between the expanding British Empire and Oba Ovonramwen because...",
-            "wordBank": [
-              "palm oil and rubber",
-              "customs tolls",
-              "January 1897",
-              "Calabar"
-            ],
+            "wordBank": [],
             "modelAnswer": "In the 1890s, tension grew between the expanding British Empire and Oba Ovonramwen because Britain wanted unrestricted control over southern Nigeria’s valuable palm oil and rubber, whereas Ovonramwen defended Benin’s customs tolls and independence. After chiefs ambushed an uninvited British column during Igue rituals in January 1897, 1,200 British troops invaded in February 1897 and exiled Oba Ovonramwen to Calabar."
           },
           {
@@ -752,16 +699,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Oba Ovonramwen Defending Benin (1897)",
-                "prompt": "Why did British palm-oil demands threaten Benin’s independence before February 1897?"
+                "name": "Oba Ovonramwen Defending Benin (1897)",
+                "prompt": "Why did British palm-oil demands threaten Benin’s independence before February 1897?",
+                "starter": "Before February 1897, British demands over palm-oil prices threatened Benin’s independence because..."
               },
               {
-                "name": "Person B: Curator in Benin City Today",
-                "prompt": "Why does returning 1897 looted bronzes matter so deeply to living Edo people?"
+                "name": "Curator in Benin City Today",
+                "prompt": "Why does returning 1897 looted bronzes matter so deeply to living Edo people?",
+                "starter": "Returning the royal brass and ivory treasures looted in 1897 matters deeply to Edo families today because..."
               }
             ],
             "viewpoints": [
@@ -781,14 +730,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why did Britain invade Benin in 1897, and should looted bronzes return?",
             "starter": "Historians and museum curators debating the restitution of the 1897 Benin Bronzes weigh powerful points because...",
             "wordBank": [
-              "four thousand artworks",
-              "restitution",
-              "Oba Ewuare II",
-              "Igun Street"
+              "four thousand artworks restitution Oba Ewuare II Igun Street"
             ],
             "modelAnswer": "In February 1897, British empire-building over palm-oil and rubber trade led troops to exile Oba Ovonramwen and loot over 4,000 sacred bronzes—yet today Edo royal culture and Igun Street casting thrive in Nigeria as museums worldwide begin rightful restitution."
           }

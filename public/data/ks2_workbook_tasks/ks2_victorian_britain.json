@@ -15,19 +15,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
-            "sourceImage": "/units/ks2_victorian_britain/assets/src_l1_a_stephenson_rocket_locomotive.jpg",
-            "sourceAlt": "Source A: George and Robert Stephenson’s Steam Locomotive Rocket (Science Museum, London)",
-            "sourceCaption": "Source A: George and Robert Stephenson’s Steam Locomotive Rocket (Science Museum, London)",
-            "sourceClue": "Steam & Time Clue: Fast inter-city locomotives forced Britain to adopt shared Greenwich Railway Time and carried 1840 Penny Black mail overnight!",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceImage": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
+            "sourceAlt": "Source B: Sheet of 1840 \"Penny Black\" Postage Stamps Bearing Young Queen Victoria’s Profile (May 1840)",
+            "sourceCaption": "Source B: Sheet of 1840 \"Penny Black\" Postage Stamps Bearing Young Queen Victoria’s Profile (May 1840)",
+            "sourceClue": "Clue: Neat rows of black-inked rectangular stamps repeat young Queen Victoria’s crowned side profile above the capital words ONE PENNY.",
             "prompt": "Look closely at Source B. How did Rowland Hill’s 1840 Penny Black make posting letters fairer for poor families?",
             "starter": "Looking closely at Source B, Rowland Hill’s 1840 Penny Black stamp transformed letter-writing for poor families because...",
-            "wordBank": [
-              "May 1840",
-              "Penny Black",
-              "one penny",
-              "V.R. pillar boxes"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source B, Rowland Hill’s 1840 Penny Black stamp transformed letter-writing for poor families because receivers no longer had to pay costly mileage fees on the doorstep. From May 1840, anyone could stick on a one-penny Penny Black stamp, drop their letter into a red V.R. pillar box, and send news across Britain by fast mail train!"
           },
           {
@@ -35,7 +30,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Queen Victoria becomes the first British monarch to ride a steam train from Slough to Paddington (June 1842)",
@@ -49,7 +44,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -75,16 +70,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_victorian_britain/assets/task3_svg_l01.svg",
+            "visualCaption": "Diagram Clue: Brunel’s Railways & Standard Railway Time (1840s)",
             "prompt": "Explain how Isambard Kingdom Brunel and 1840s \"Railway Mania\" changed everyday travel and clocks.",
             "starter": "During the 1840s, Isambard Kingdom Brunel and Railway Mania transformed everyday British life by...",
-            "wordBank": [
-              "Isambard Kingdom Brunel",
-              "Box Tunnel",
-              "fresh milk",
-              "Railway Time"
-            ],
+            "wordBank": [],
             "modelAnswer": "During the 1840s, Isambard Kingdom Brunel and Railway Mania transformed everyday British life by replacing day-long horse coach journeys with smooth four-hour steam runs. Brunel blasted Box Tunnel, designed Bristol’s Clifton Suspension Bridge, and hauled coal, newspapers, and fresh milk into cities—forcing every town to swap local sun clocks for one shared Greenwich Railway Time!"
           },
           {
@@ -92,16 +84,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Isambard Kingdom Brunel (GWR)",
-                "prompt": "How do your broad-gauge tracks, tunnels, and Railway Time connect Britain?"
+                "name": "Isambard Kingdom Brunel (GWR)",
+                "prompt": "How do your broad-gauge tracks, tunnels, and Railway Time connect Britain?",
+                "starter": "Building broad-gauge tracks, tunnels, and synchronised Railway Time meant towns across Britain could..."
               },
               {
-                "name": "Person B: Mill Worker Buying a Penny Black",
-                "prompt": "Why does posting a letter home for just one penny matter to your family?"
+                "name": "Mill Worker Buying a Penny Black",
+                "prompt": "Why does posting a letter home for just one penny matter to your family?",
+                "starter": "Buying a one-penny Penny Black stamp changed life for a mill worker’s family because..."
               }
             ],
             "viewpoints": [
@@ -121,14 +115,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did steam railways and penny post shrink Queen Victoria’s Britain?",
             "starter": "Between 1837 and 1860, steam railways and the Penny Post made Queen Victoria’s Britain feel much smaller because...",
             "wordBank": [
-              "Queen Victoria",
-              "navvies",
-              "Railway Time",
-              "Penny Black"
+              "Queen Victoria navvies Railway Time Penny Black"
             ],
             "modelAnswer": "Between 1837 and 1860, Queen Victoria’s Britain seemed to shrink as Isambard Kingdom Brunel’s bridges and Railway Mania slashed slow stagecoach journeys into fast steam hours, forced towns onto shared Railway Time, and carried one-penny Penny Black letters overnight."
           }
@@ -147,19 +138,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
-            "sourceImage": "/units/ks2_victorian_britain/assets/src_l2_a_lancashire_power_loom_weaving_shed.jpg",
-            "sourceAlt": "Source A: Thomas Allom’s Engraving of a Lancashire Power-Loom Weaving Shed (1835)",
-            "sourceCaption": "Source A: Thomas Allom’s Engraving of a Lancashire Power-Loom Weaving Shed (1835)",
-            "sourceClue": "1842 Mines Clue: Printed woodcuts of chained child hurriers and eight-year-old trappers persuaded MPs to ban all females and boys under ten underground!",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceImage": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
+            "sourceAlt": "Source B: Official Royal Commission Woodcut of Child \"Hurriers\" Hauling a Coal Tub (1842)",
+            "sourceCaption": "Source B: Official Royal Commission Woodcut of Child \"Hurriers\" Hauling a Coal Tub (1842)",
+            "sourceClue": "Clue: Inside a rough black rock tunnel barely higher than a coal wagon, a harnessed child crawls forward on hands and feet while two young helpers push behind.",
             "prompt": "Study Source B. What does this 1842 woodcut reveal about the work of child \"hurriers\" underground?",
             "starter": "Looking closely at Source B, the 1842 Royal Commission woodcut reveals that child hurriers underground...",
-            "wordBank": [
-              "hurriers",
-              "corves",
-              "leather belt and chain",
-              "low coal seam"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source B, the 1842 Royal Commission woodcut reveals that child hurriers underground had to crawl bent double through a cramped, low coal seam. Wearing a tight leather belt and chain between the legs, the older child pulls heavy wooden coal corves uphill while two smaller children push from behind—shocking MPs who had never seen inside a pit!"
           },
           {
@@ -167,7 +153,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Victorian Census reveals more Britons live in towns and cities than in the countryside for the first time (1851)",
@@ -181,7 +167,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -207,16 +193,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_victorian_britain/assets/task3_svg_l02.svg",
+            "visualCaption": "Diagram Clue: Child Jobs — Mill Piecer & Scavenger vs Mine Trapper",
             "prompt": "Compare the jobs of \"piecers\" and \"scavengers\" in cotton mills with \"trappers\" in coal mines.",
             "starter": "Both Victorian cotton mills and underground coal pits gave exhausting, risky jobs to young children because...",
-            "wordBank": [
-              "piecers",
-              "scavengers",
-              "trappers",
-              "Sarah Gooder"
-            ],
+            "wordBank": [],
             "modelAnswer": "Both Victorian cotton mills and underground coal pits gave exhausting, risky jobs to young children because owners paid them tiny wages and their small bodies fitted tight spaces. In deafening mills, piecers twisted snapped threads and barefoot scavengers risked crushed fingers under moving looms, whereas eight-year-old trappers like Sarah Gooder sat terrified and alone for twelve hours in pitch-black tunnels!"
           },
           {
@@ -224,16 +207,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Cotton-Mill Child Scavenger",
-                "prompt": "What dangers do you face crawling beneath moving iron power looms all day?"
+                "name": "Cotton-Mill Child Scavenger",
+                "prompt": "What dangers do you face crawling beneath moving iron power looms all day?",
+                "starter": "Crawling beneath heavy moving iron power looms as a mill scavenger is terrifying because..."
               },
               {
-                "name": "Person B: Eight-Year-Old Coal-Mine Trapper",
-                "prompt": "What is it like sitting alone in pitch darkness opening pit air doors?"
+                "name": "Eight-Year-Old Coal-Mine Trapper",
+                "prompt": "What is it like sitting alone in pitch darkness opening pit air doors?",
+                "starter": "Sitting twelve hours alone in pitch darkness pulling a trapdoor string inside the coal pit feels..."
               }
             ],
             "viewpoints": [
@@ -253,14 +238,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why was factory and coal-mine work so dangerous for Victorian children?",
             "starter": "Between 1837 and 1850, factory and coal-mine work put Victorian children in daily danger because...",
             "wordBank": [
-              "Cottonopolis",
-              "power looms",
-              "corves",
-              "firedamp"
+              "Cottonopolis power looms corves firedamp"
             ],
             "modelAnswer": "Between 1837 and 1850, booming mill towns and coal pits relied on cheap child labour: barefoot scavengers crawled beneath deafening cotton looms, eight-year-old trappers sat alone in pitch-black tunnels, and hurriers dragged heavy coal tubs on chains."
           }
@@ -279,19 +261,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_victorian_britain/assets/src_l3_a_victorian_workhouse_dining_hall.jpg",
             "sourceAlt": "Source A: George Cruikshank’s Etching \"Oliver Asking for More\" in Oliver Twist (1838)",
             "sourceCaption": "Source A: George Cruikshank’s Etching \"Oliver Asking for More\" in Oliver Twist (1838)",
             "sourceClue": "Workhouse Clue: Splitting husbands, wives, and children onto watery gruel and tarred oakum-picking made the 1834 workhouse deeply feared!",
             "prompt": "Inspect Source A. How did Cruikshank and Dickens make readers feel sympathy for workhouse children?",
             "starter": "Looking closely at Source A, George Cruikshank and Charles Dickens stirred sympathy for workhouse children by...",
-            "wordBank": [
-              "1834 Poor Law",
-              "Oliver Twist",
-              "gruel",
-              "separate wards"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, George Cruikshank and Charles Dickens stirred sympathy for workhouse children by contrasting tiny, starving Oliver Twist asking for more watery gruel against a plump, angry master. Under the harsh 1834 Poor Law, destitute families were split into separate wards, dressed in rough uniforms, and forced to unpick tarred oakum rope!"
           },
           {
@@ -299,7 +276,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Ten-year-old orphan Jim Jarvis leads Thomas Barnardo across freezing East London rooftops, inspiring Barnardo’s Homes (1870)",
@@ -313,7 +290,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -339,16 +316,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_victorian_britain/assets/task3_svg_l03.svg",
+            "visualCaption": "Diagram Clue: Shaftesbury’s Reform Laws & Factory Inspectors",
             "prompt": "Explain how Lord Shaftesbury and Parliament used new laws and inspectors to protect working children.",
             "starter": "In Parliament, Lord Shaftesbury and fellow reformers protected working children step by step through...",
-            "wordBank": [
-              "Factory Inspectors",
-              "1842 Mines Act",
-              "under ten",
-              "1847 Ten Hours Act"
-            ],
+            "wordBank": [],
             "modelAnswer": "In Parliament, Lord Shaftesbury and fellow reformers protected working children step by step through strict laws backed by real checks. Paid Factory Inspectors hired from 1833 stopped mill owners hiding under-nines, Shaftesbury’s 1842 Mines Act banned all females and boys under ten from underground pits, and the 1847 Ten Hours Act shortened exhausting textile shifts."
           },
           {
@@ -356,16 +330,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: 7th Earl of Shaftesbury (1842)",
-                "prompt": "How did Royal Commission pit drawings help pass your 1842 Mines Act?"
+                "name": "7th Earl of Shaftesbury (1842)",
+                "prompt": "How did Royal Commission pit drawings help pass your 1842 Mines Act?",
+                "starter": "Showing MPs the Royal Commission drawings of children down coal mines helped pass the 1842 Mines Act because..."
               },
               {
-                "name": "Person B: Dr Thomas Barnardo in Stepney",
-                "prompt": "Why did meeting orphan Jim Jarvis inspire 'No Destitute Child Ever Refused'?"
+                "name": "Dr Thomas Barnardo in Stepney",
+                "prompt": "Why did meeting orphan Jim Jarvis inspire 'No Destitute Child Ever Refused'?",
+                "starter": "Meeting orphaned Jim Jarvis in Stepney showed me I had to open shelters with the promise..."
               }
             ],
             "viewpoints": [
@@ -385,14 +361,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How did Victorian reformers rescue children from workhouses, pits, and streets?",
             "starter": "Between 1834 and 1880, writers, politicians, and charities worked together to rescue Victorian children by...",
             "wordBank": [
-              "Charles Dickens",
-              "1842 Mines Act",
-              "Ragged Schools",
-              "Thomas Barnardo"
+              "Charles Dickens 1842 Mines Act Ragged Schools Thomas Barnardo"
             ],
             "modelAnswer": "While 1834 workhouses cruelly separated poor families on gruel and oakum-picking, reformers fought back: Lord Shaftesbury’s 1842 Mines Act banned under-tens underground, Factory Inspectors enforced shorter mill shifts, and Ragged Schools plus Dr Barnardo’s Homes sheltered destitute children."
           }
@@ -411,19 +384,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_victorian_britain/assets/src_l4_a_victorian_writing_slate_pencil.jpg",
             "sourceAlt": "Source A: Wooden-Framed Victorian Classroom Writing Slate (c. 1890–1900)",
             "sourceCaption": "Source A: Wooden-Framed Victorian Classroom Writing Slate (c. 1890–1900)",
             "sourceClue": "Classroom Clue: Reusable Welsh slates saved costly paper and ink until older pupils mastered neat right-handed copperplate handwriting!",
             "prompt": "Inspect Source A. Why did Victorian schools give younger children framed slates instead of paper books?",
             "starter": "Looking closely at Source A, Victorian teachers gave younger pupils wooden-framed Welsh slates because...",
-            "wordBank": [
-              "Welsh slates",
-              "paper",
-              "inkwells",
-              "copperplate"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, Victorian teachers gave younger pupils wooden-framed Welsh slates because paper cost scarce money and wet ink blotched easily. Beginners scratched letters and sums with a slate pencil and wiped mistakes clean hundreds of times, only graduating to desk inkwells and steel dip pens once they could write neat right-handed copperplate!"
           },
           {
@@ -431,7 +399,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Parliament abolishes weekly 'school pence' fees so elementary Board Schools become free (1891)",
@@ -445,7 +413,7 @@
               4,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -471,16 +439,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_victorian_britain/assets/task3_svg_l04.svg",
+            "visualCaption": "Diagram Clue: Three Education Acts Giving Free Schools (1870–1891)",
             "prompt": "Explain the three legal steps in 1870, 1880, and 1891 that gave every British child a free school place.",
             "starter": "Between 1870 and 1891, Parliament passed three landmark Education Acts so every child attended school: first...",
-            "wordBank": [
-              "1870 Education Act",
-              "Board Schools",
-              "1880",
-              "1891"
-            ],
+            "wordBank": [],
             "modelAnswer": "Between 1870 and 1891, Parliament passed three landmark Education Acts so every child attended school: first, William Forster’s 1870 Education Act built tall red-brick Board Schools wherever places were missing. Second, the 1880 Act made attendance compulsory for ages five to ten, and third, the 1891 Act abolished weekly school pence so primary school became completely free!"
           },
           {
@@ -488,16 +453,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Strict 1885 Board School Teacher",
-                "prompt": "Why do sixty pupils chant the Three Rs on slates beneath high windows?"
+                "name": "Strict 1885 Board School Teacher",
+                "prompt": "Why do sixty pupils chant the Three Rs on slates beneath high windows?",
+                "starter": "Inside our strict 1885 Board School, sixty children chant the Three Rs on slates under high windows because..."
               },
               {
-                "name": "Person B: Ten-Year-Old Left-Handed Pupil",
-                "prompt": "What do you love—and fear—most inside your Victorian classroom?"
+                "name": "Ten-Year-Old Left-Handed Pupil",
+                "prompt": "What do you love—and fear—most inside your Victorian classroom?",
+                "starter": "Sitting on wooden benches, the best part of Victorian school is reading, yet I worry most about..."
               }
             ],
             "viewpoints": [
@@ -517,14 +484,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "What was daily life really like inside a strict Victorian classroom?",
             "starter": "Stepping inside an 1885 Victorian Board School would feel very different from our classroom today because...",
             "wordBank": [
-              "Three Rs",
-              "copperplate",
-              "Dunce’s Cap",
-              "iron hoops"
+              "Three Rs copperplate Dunce’s Cap iron hoops"
             ],
             "modelAnswer": "After the 1870, 1880, and 1891 Education Acts brought free compulsory schooling, Victorian pupils sat in silent rows of sixty chanting the Three Rs with Welsh slates and copperplate dip pens under strict cane discipline and separate boys’ and girls’ lessons."
           }
@@ -543,19 +507,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_victorian_britain/assets/src_l5_a_crystal_palace_transept_interior_1851.jpg",
             "sourceAlt": "Source A: Colour Lithograph of the Great Exhibition Transept Inside the Crystal Palace (1851)",
             "sourceCaption": "Source A: Colour Lithograph of the Great Exhibition Transept Inside the Crystal Palace (1851)",
             "sourceClue": "1851 Clue: Cheap shilling excursion trains let working families see 100,000 inventions—and profits funded South Kensington’s great museums!",
             "prompt": "Inspect Source A. What made Joseph Paxton’s 1851 Crystal Palace building seem almost magical to visitors?",
             "starter": "Looking closely at Source A, Joseph Paxton’s 1851 Crystal Palace in Hyde Park amazed six million visitors because...",
-            "wordBank": [
-              "Joseph Paxton",
-              "300,000 glass panes",
-              "100,000",
-              "Science Museum"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, Joseph Paxton’s 1851 Crystal Palace in Hyde Park amazed six million visitors because its prefab iron ribs and 300,000 glass panes arched right over living elm trees! Cheap one-shilling tickets let working families inspect 100,000 global inventions in the Workshop of the World, and ticket profits funded London’s great Science Museum and Natural History Museum."
           },
           {
@@ -563,7 +522,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Sir Joseph Swan demonstrates his glowing incandescent carbon-filament electric lightbulb in Newcastle (1878–1879)",
@@ -577,7 +536,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -603,16 +562,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_victorian_britain/assets/task3_svg_l05.svg",
+            "visualCaption": "Diagram Clue: Victorian Pioneers — Ada Lovelace & Mary Seacole",
             "prompt": "Explain why historians celebrate both Ada Lovelace (1843) and Mary Seacole (1855) as Victorian pioneers.",
             "starter": "Historians celebrate both Ada Lovelace and Mary Seacole because they overcame strict barriers to achieve...",
-            "wordBank": [
-              "Ada Lovelace",
-              "Analytical Engine",
-              "algorithm",
-              "Mary Seacole"
-            ],
+            "wordBank": [],
             "modelAnswer": "Historians celebrate both Ada Lovelace and Mary Seacole because they overcame strict barriers to achieve lasting breakthroughs in science and nursing. In 1843, Ada Lovelace wrote the world’s first computer algorithm for Charles Babbage’s Analytical Engine and foresaw modern multi-purpose computers, while in 1855 Jamaican-Scottish nurse Mary Seacole bravely ran the British Hotel caring for sick and wounded soldiers!"
           },
           {
@@ -620,16 +576,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: 1851 Shilling-Day Rail Visitor",
-                "prompt": "What amazed you most under the glass-and-iron roof of the Crystal Palace?"
+                "name": "1851 Shilling-Day Rail Visitor",
+                "prompt": "What amazed you most under the glass-and-iron roof of the Crystal Palace?",
+                "starter": "Stepping under the sparkling glass-and-iron roof of the Crystal Palace on Shilling Day amazed me because..."
               },
               {
-                "name": "Person B: Ada Lovelace & Sir Joseph Swan",
-                "prompt": "How did computing notes (1843) and electric bulbs (1878) point to the future?"
+                "name": "Ada Lovelace & Sir Joseph Swan",
+                "prompt": "How did computing notes (1843) and electric bulbs (1878) point to the future?",
+                "starter": "Writing computer algorithm notes in 1843 and building glowing electric bulbs in 1878 changed our future by..."
               }
             ],
             "viewpoints": [
@@ -649,14 +607,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "Why did the 1851 Crystal Palace and new inventions amaze the world?",
             "starter": "Between 1851 and 1901, Victorian Britain amazed the world with dazzling inventions that still shape our lives because...",
             "wordBank": [
-              "Crystal Palace",
-              "electric telegraph",
-              "Joseph Swan",
-              "Ada Lovelace"
+              "Crystal Palace electric telegraph Joseph Swan Ada Lovelace"
             ],
             "modelAnswer": "Showcased at Prince Albert’s 1851 Crystal Palace before six million visitors, Victorian ingenuity transformed daily life through electric telegraphs, Bell’s 1876 telephone, Joseph Swan’s lightbulb, Mary Seacole’s nursing, and Ada Lovelace’s visionary 1843 computer algorithm."
           }
@@ -675,19 +630,14 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Historical Evidence Detective • Inspect the Clue",
+            "title": "Source Detective — Inspect the Clue",
             "sourceImage": "/units/ks2_victorian_britain/assets/src_l6_a_victorian_penny_farthing_bicycle.jpg",
-            "sourceAlt": "Source A: High-Wheeled Victorian \"Penny-Farthing\" Bicycle (Coventry Transport Museum)",
-            "sourceCaption": "Source A: High-Wheeled Victorian \"Penny-Farthing\" Bicycle (Coventry Transport Museum)",
+            "sourceAlt": "Source A: High-Wheeled Victorian \"Penny-Farthing\" Bicycle (Coventry Transport Museum) (c. 1878–1884)",
+            "sourceCaption": "Source A: High-Wheeled Victorian \"Penny-Farthing\" Bicycle (Coventry Transport Museum) (c. 1878–1884)",
             "sourceClue": "Leisure Clue: Equal-wheeled chain-driven safety bicycles, 1871 Bank Holidays, and Saturday FA Cup football opened outdoor leisure to millions!",
             "prompt": "Inspect Source A. Why did 1885 chain-driven \"safety bicycles\" quickly replace this tall penny-farthing?",
             "starter": "Looking closely at Source A, the high-wheeled penny-farthing was soon replaced by the 1885 safety bicycle because...",
-            "wordBank": [
-              "penny-farthing",
-              "five feet high",
-              "safety bicycle",
-              "1885"
-            ],
+            "wordBank": [],
             "modelAnswer": "Looking closely at Source A, the high-wheeled penny-farthing was soon replaced by the 1885 safety bicycle because sitting five feet high above the front axle made hitting any stone a dangerous headfirst crash! In 1885, John Kemp Starley’s chain-driven safety bicycle with two equal wheels made cycling far safer and gave Victorian women and men joyful outdoor freedom."
           },
           {
@@ -695,7 +645,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Queen Victoria dies at Osborne House aged 81 after a 63-year reign over a transformed Britain (22 Jan 1901)",
@@ -709,7 +659,7 @@
               3,
               2
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why?",
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
             "chronoOrder": [
               {
                 "num": 1,
@@ -735,16 +685,13 @@
             "taskNum": 3,
             "side": "Side 2",
             "type": "investigation",
-            "badge": "Investigation",
-            "title": "Historical Investigation • Cause, Consequence & Significance",
+            "badge": "Visual Investigation",
+            "title": "Visual Investigation — Inspect the Diagram Clue",
+            "visualSvgUrl": "/units/ks2_victorian_britain/assets/task3_svg_l06.svg",
+            "visualCaption": "Diagram Clue: Rich Victorian Villa vs Back-to-Back Terrace",
             "prompt": "Compare daily home life in a wealthy Victorian villa with life in a working-class back-to-back terrace.",
             "starter": "Even near the end of Queen Victoria’s reign, home life for rich and poor families differed sharply because...",
-            "wordBank": [
-              "villas",
-              "servants",
-              "back-to-back houses",
-              "courtyard tap"
-            ],
+            "wordBank": [],
             "modelAnswer": "Even near the end of Queen Victoria’s reign, home life for rich and poor families differed sharply because wealthy villas enjoyed piped hot water, indoor flushing bathrooms, and downstairs servants answering wall bells. By contrast, working families in cramped back-to-back houses shared three brick walls with no garden, washed in a tin bath before the coal grate, and queued outdoors at one cold courtyard tap!"
           },
           {
@@ -752,16 +699,18 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "\"Thinking Heads\" • Two Different Viewpoints",
+            "title": "Two Points of View — Thinking Heads",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Person A: Back-to-Back Terrace Mother",
-                "prompt": "How does your crowded courtyard life differ from a servant-run rich villa?"
+                "name": "Back-to-Back Terrace Mother",
+                "prompt": "How does your crowded courtyard life differ from a servant-run rich villa?",
+                "starter": "Raising our children inside a cramped back-to-back terrace sharing one street pump feels very different from..."
               },
               {
-                "name": "Person B: Bank Holiday Day-Tripper (1890)",
-                "prompt": "How did cheap steam trains, piers, football, and bicycles brighten leisure?"
+                "name": "Bank Holiday Day-Tripper (1890)",
+                "prompt": "How did cheap steam trains, piers, football, and bicycles brighten leisure?",
+                "starter": "Catching an 1890 excursion train to the seaside pier, football grounds, or cycling club turned Sundays into..."
               }
             ],
             "viewpoints": [
@@ -781,14 +730,11 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
+            "title": "Big Question Challenge — Show What You Know",
             "prompt": "How much had daily life changed across Britain by January 1901?",
             "starter": "Across Queen Victoria’s 63-year reign from 1837 to 1901, Britain transformed almost beyond recognition, although...",
             "wordBank": [
-              "1842 Mines Act",
-              "Board Schools",
-              "Bank Holidays",
-              "back-to-back houses"
+              "1842 Mines Act Board Schools Bank Holidays back-to-back houses"
             ],
             "modelAnswer": "By Queen Victoria’s death in 1901 after a 63-year reign, steam railways, the 1842 Mines Act, free 1891 schools, electric lightbulbs, and 1871 Bank Holiday seaside trips had transformed childhood and leisure—even though stark inequality still divided servant-run villas from back-to-back terraces."
           }

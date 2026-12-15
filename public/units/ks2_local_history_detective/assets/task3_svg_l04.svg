@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">STREET SIGNS = WORK FOSSILS</text>
+  <rect x="18" y="48" width="184" height="36" rx="4" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="110" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">MILL LANE / WINDMILL HILL</text>
+  <text x="110" y="76" text-anchor="middle" font-size="6.8" fill="#334155">→ Corn grinding or water-powered cloth weaving</text>
+  <rect x="18" y="92" width="184" height="36" rx="4" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+  <text x="110" y="108" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">WHARF ROAD / LOCK GATE</text>
+  <text x="110" y="120" text-anchor="middle" font-size="6.8" fill="#334155">→ 1790s canal barges unloading coal, stone &amp; pots</text>
+  <rect x="18" y="136" width="184" height="36" rx="4" fill="#f1f5f9" stroke="#111827" stroke-width="2"/>
+  <text x="110" y="152" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">STATION APPROACH</text>
+  <text x="110" y="164" text-anchor="middle" font-size="6.8" fill="#334155">→ Steam rail bringing fish, milk &amp; seaside visitors</text>
+  <rect x="18" y="180" width="184" height="46" rx="4" fill="#111827"/>
+  <text x="110" y="198" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">TANNERY / FOUNDRY / KILN STREET</text>
+  <text x="110" y="213" text-anchor="middle" font-size="6.8" fill="#e2e8f0">Names outlive factories — check old 1885 OS maps!</text>
+</svg>
