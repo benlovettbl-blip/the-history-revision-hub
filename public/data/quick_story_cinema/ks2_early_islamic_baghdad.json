@@ -1,0 +1,1684 @@
+{
+  "unitId": "ks2_early_islamic_baghdad",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "The Round City of Baghdad",
+      "takeaway": "Founded beside the River Tigris by Caliph al-Mansur in AD 762, circular Baghdad grew to nearly one million residents—dwarfing Anglo-Saxon timber towns.",
+      "cover": {
+        "title": "Why Was the Round City of Baghdad Built, and How Big Did It Grow?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was the Round City of Baghdad built, and how big did it grow?",
+        "hookSub": "Press Play to study Baghdad's circular design on the Silk Road map, meet round wicker river boats on the Tigris, and read an Abbasid gold dinar.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Giant spiralling brick Malwiya Minaret at Samarra near Abbasid Baghdad, Iraq (Public Domain).",
+        "image": "/images/upgraded/ks2-world/baghdad_l1_banner_samarra_malwiya_minaret.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Founded in AD 762",
+          "date": "AD 750–762",
+          "top": {
+            "kicker": "CALIPH AL-MANSUR",
+            "title": "Chosen Bend Beside the River Tigris",
+            "sub": "Deep **irrigation canals** watered dates and linked ships to Persia and India",
+            "tone": "green"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CROSSROADS OF THE WORLD",
+            "title": "Silk Road & Ocean Gateway",
+            "sub": "Camel caravans and river barges met inside **the new Abbasid capital**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "The Round City Plan",
+          "date": "AD 762–766",
+          "kicker": "MADINAT AL-SALAM ('CITY OF PEACE')",
+          "num": "2 km Circle",
+          "sub": "Al-Mansur traced Baghdad's perfect **circular mud-brick walls** with glowing cotton seeds",
+          "tone": "gold",
+          "bullets": [
+            "**Four Iron Gates:** opened straight toward Syria, Khorasan, Kufa, and Damascus",
+            "**Central Green Dome:** Caliph's palace and Great Mosque stood safely at the heart"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Busy River Tigris",
+          "date": "AD 762–900",
+          "kicker": "QUFFA BOATS & CANALS",
+          "num": "River Highway",
+          "sub": "Canals criss-crossed suburbs feeding **grain markets, bakers, and brickmakers**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · WOVEN QUFFA BOATS",
+              "title": "Round Tigris Basket Boats",
+              "sub": "Coated with **waterproof dark bitumen**, circular boats carried reeds and melons smoothly",
+              "tone": "green"
+            },
+            {
+              "label": "2 · TRUSTED GOLD COINS",
+              "title": "Gold Dinars With Clean Script",
+              "sub": "Baghdad struck **pure gold dinars** accepted across three continents",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Around AD 900: Giant Contrast",
+          "date": "c. AD 900",
+          "top": {
+            "num": "NEARLY 1,000,000 PEOPLE",
+            "label": "Baghdad's Paved Streets, Hospitals & Bookshops",
+            "sub": "Nearly one million residents enjoyed canals, paved lanes, and 100+ paper stalls",
+            "tone": "green"
+          },
+          "bot": {
+            "num": "5,000–10,000 PEOPLE",
+            "label": "Anglo-Saxon London & Wessex Burhs",
+            "sub": "Around the exact same year in Britain, small timber burhs held far fewer families",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 1 Verdict",
+          "cards": [
+            {
+              "kicker": "SMART GEOGRAPHY",
+              "title": "River Tigris & Silk Roads",
+              "sub": "Canals fed farms while **ocean ships and camel caravans** met at Baghdad's gates",
+              "stat": "AD 762",
+              "tone": "green"
+            },
+            {
+              "kicker": "PERFECT CIRCLE",
+              "title": "Round City Kept Order & Markets",
+              "sub": "Double walls and four **trade gates** made the City of Peace rich and safe",
+              "stat": "CITY OF PEACE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "WORLD CAPITAL",
+              "title": "100× Larger Than Saxon London",
+              "sub": "Nearly **one million people** filled Baghdad's libraries and bazaars around AD 900",
+              "stat": "~1 MILLION",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Dawn of Abbasid Baghdad",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l1_banner_samarra_malwiya_minaret.jpg",
+          "caption": "Spiralling brick Malwiya Minaret near Baghdad, built under the Abbasid Caliphate.",
+          "sourceTag": "Abbasid Architecture",
+          "sourceMeta": "Samarra Great Mosque Minaret · CC BY 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.38,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Why was the Round City of Baghdad built in AD 762, and how big did it grow? Gaze at this soaring brick spiral near the Abbasid heartland."
+        },
+        {
+          "id": "b1",
+          "label": "2. Mud-Brick Wonders",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l1_banner_samarra_malwiya_minaret.jpg",
+          "caption": "Close-up of baked sun-dried bricks rising in a gentle spiral staircase.",
+          "sourceTag": "Brickwork Focus",
+          "sourceMeta": "Samarra Great Mosque Minaret · CC BY 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.38,
+          "durSec": 19.14,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Follow that curving baked-brick ramp circling upward into the Iraqi sky! In AD 762, Caliph al-Mansur chose the fertile River Tigris nearby, linking river boats cleanly to global overland trails."
+        },
+        {
+          "id": "b2",
+          "label": "3. Perfect Circle & Four Gates",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/baghdad_round_city_silk_road_map_ks2.png",
+          "caption": "Inset diagram of Baghdad's 2km circular Round City and four Silk Road gates.",
+          "sourceTag": "Reference Map",
+          "sourceMeta": "Early Islamic Baghdad Atlas",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 33.52,
+          "durSec": 16.43,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "Zoom right onto the inset plan in the top corner! Al-Mansur outlined a two-kilometre circle in burning cotton seeds—four iron gates pointing straight toward roads serving his central Green-Dome Palace."
+        },
+        {
+          "id": "b3",
+          "label": "4. Woven Boats & Gold Dinars",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/quffa_round_boats_tigris_baghdad.jpg",
+          "caption": "Historic circular woven reed quffa boats carrying cargo beside Baghdad's Tigris bank.",
+          "sourceTag": "River Craft",
+          "sourceMeta": "Library of Congress Baghdad Archive",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 49.95,
+          "durSec": 16.68,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 54,
+          "subtitle": "Look at these giant round basket boats called quffas floating on the Tigris! Coated in sticky natural tar, fishermen ferried melons across deep canals feeding brickmakers, bakers, and golden coin workshops."
+        },
+        {
+          "id": "b4",
+          "label": "5. One Million Citizens",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
+          "caption": "Pure gold Abbasid dinar minted during Caliph Harun al-Rashid's golden reign.",
+          "sourceTag": "Gold Coin",
+          "sourceMeta": "Abbasid Gold Dinar Coinage · CC BY-SA 4.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 66.63,
+          "durSec": 17.3,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 28,
+          "originY": 50,
+          "subtitle": "By AD 900, pure gold dinars like this buzzed across nearly one million citizens inside Baghdad! Meanwhile in Britain at the exact same time, King Alfred's timber London held barely ten thousand people."
+        },
+        {
+          "id": "b5",
+          "label": "6. Crossroads of Three Continents",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l1_banner_samarra_malwiya_minaret.jpg",
+          "caption": "By AD 900, the City of Peace ranked among the largest, richest cities on Earth.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Samarra Great Mosque Minaret · CC BY 2.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 83.93,
+          "durSec": 14.94,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Built on fertile canals at the Silk Road crossroads, circular Baghdad grew to nearly one million residents. It towered over tiny Saxon towns as a City of Peace."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Caliph al-Mansur build Baghdad beside the River Tigris in AD 762?",
+          "opts": [
+            "Fertile canals watered farms while river boats linked Silk Road merchants to the sea",
+            "High snowy mountains kept all foreign traders away",
+            "He wanted a small wooden hillfort just like Dorset"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Rich farmland and global river-and-land trade routes made Baghdad boom."
+        },
+        {
+          "q": "How was the inside of al-Mansur's Round City ('Madinat al-Salam') organised?",
+          "opts": [
+            "Square wooden rows beside a harbour",
+            "Two-kilometre circular walls with four trade gates pointing directly to the central Mosque and Palace",
+            "Three pyramids guarding sunken tombs"
+          ],
+          "ans": 1,
+          "fb": "Yes! Four straight roads connected four named gates straight to the royal heart."
+        },
+        {
+          "q": "How did Baghdad around AD 900 compare in size with Anglo-Saxon London?",
+          "opts": [
+            "Baghdad was ten times smaller than London",
+            "Both held about 8,000 timber-hut farmers",
+            "Baghdad held nearly one million citizens—around a hundred times bigger than London"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Baghdad was a giant cosmopolitan capital while British burhs had 5,000 to 10,000 people."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_early_islamic_baghdad/l01_cinema.mp3?v=33d70151",
+      "durationSec": 98.9
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Paper & House of Wisdom",
+      "takeaway": "Cheap cotton-rag paper, Baghdad's House of Wisdom Translation Movement, and patrons like Fatima al-Fihri preserved ancient books and sparked new scientific inquiry.",
+      "cover": {
+        "title": "How Did Cheap Paper and Baghdad's House of Wisdom Save World Knowledge?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did cheap paper and Baghdad's House of Wisdom save world knowledge?",
+        "hookSub": "Press Play to gaze into a Baghdad courtyard library reflected in clear water, read carved brick calligraphy arches, and explore four scholarly breakthroughs.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Brickwork arcade and courtyard pool of Baghdad's historic Mustansiriya Madrasa beside the Tigris (CC BY-SA 4.0).",
+        "image": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Cheap Rag Paper Revolution",
+          "date": "c. AD 786–833",
+          "top": {
+            "kicker": "SAMARKAND PAPER MILLS",
+            "title": "Cotton & Linen Replaced Calfskin",
+            "sub": "Cheaper paper let Baghdad open **over one hundred busy bookshops** beside mosques",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "ROYAL BAYT AL-HIKMA",
+            "title": "Baghdad's House of Wisdom",
+            "sub": "Caliphs **Harun al-Rashid and al-Ma'mun** funded royal libraries, ink, and scholars",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Carved Libraries & Patrons",
+          "date": "9th–13th Century",
+          "kicker": "GENEROUS LEARNING PATRONS",
+          "num": "100+ Shops",
+          "sub": "Public libraries, **madrasah colleges**, and scholars welcomed eager readers",
+          "tone": "blue",
+          "bullets": [
+            "**Queen Zubayda:** built desert wells and hostels along pilgrimage roads",
+            "**Fatima al-Fihri (AD 859):** founded al-Qarawiyyin library and school in Fez, still open today!"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "The Translation Movement",
+          "date": "c. AD 830–900",
+          "kicker": "SHARED SCHOLARS",
+          "num": "3 Languages",
+          "sub": "Muslim, **Christian, and Jewish translators** rescued ancient scrolls from crumbling",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · HUNAYN IBN ISHAQ",
+              "title": "Greek Medicine Into Arabic",
+              "sub": "Christian doctor Hunayn checked old Greek manuscripts and **corrected messy errors**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · CHECK & IMPROVE",
+              "title": "Test Old Claims With Proof",
+              "sub": "Translators didn't just copy blindly—they **tested stars, numbers, and herbs** afresh",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Golden Scrolls & Beauty",
+          "date": "c. AD 800–1000",
+          "rows": [
+            {
+              "kicker": "ELEGANT KUFIC SCRIPT",
+              "title": "Calligraphy Treated Like Jewellery",
+              "sub": "Scribes brushed bold **black Kufic letters and gold medallions** onto prized pages",
+              "tone": "gold"
+            },
+            {
+              "kicker": "GREEK, PERSIAN & INDIAN",
+              "title": "World Ideas Under One Roof",
+              "sub": "Euclid's triangles met Persian star tables and **Indian 0–9 digits** in Baghdad",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CHEAP NOTEBOOKS",
+              "title": "Far More Affordable Than Vellum",
+              "sub": "While European monks needed costly calfskin herds, **Baghdad students scribbled freely**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 2 Verdict",
+          "cards": [
+            {
+              "kicker": "PAPER ADVANTAGE",
+              "title": "100+ Bookshops Sparked Reading",
+              "sub": "Rag paper from **Samarkand** made copying whole libraries affordable across the city",
+              "stat": "PAPER MILLS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SAVED WISDOM",
+              "title": "House of Wisdom Rescued Scrolls",
+              "sub": "Translators of **multiple faiths** turned ancient Greek, Persian, and Indian books into Arabic",
+              "stat": "TRANSLATORS",
+              "tone": "green"
+            },
+            {
+              "kicker": "TESTING IDEAS",
+              "title": "Patrons Built Colleges Like Fez",
+              "sub": "Leaders like **Fatima al-Fihri** kept knowledge growing long after Baghdad's prime",
+              "stat": "AD 859 FEZ",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Courtyards of Learning",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg",
+          "caption": "Historic brick arcade and courtyard pool of Baghdad's Mustansiriya Madrasa.",
+          "sourceTag": "Baghdad College",
+          "sourceMeta": "Mustansiriya Madrasa, Baghdad · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 15.94,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "How did cheap paper and Baghdad's House of Wisdom save world knowledge? Imagine busy scholarly courtyards filled with hundreds of books while Europe scraped costly skins."
+        },
+        {
+          "id": "b1",
+          "label": "2. 100+ City Bookshops",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg",
+          "caption": "Close-up of the tall pointed brick iwan hall and turquoise minaret above.",
+          "sourceTag": "Gateway Focus",
+          "sourceMeta": "Mustansiriya Madrasa, Baghdad · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 15.94,
+          "durSec": 13.53,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Gaze straight into that grand arched brickwork hall! Baghdad opened over one hundred bookshops, and Caliphs Harun al-Rashid and al-Ma'mun backed a House of Wisdom."
+        },
+        {
+          "id": "b2",
+          "label": "3. Carved Walls & Fatima al-Fihri",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/mustansiriya_madrasa_brick_portal.jpg",
+          "caption": "Carved geometric stars and flowing calligraphy framing a Baghdad scholarly gateway.",
+          "sourceTag": "Carved Brick",
+          "sourceMeta": "Baghdad Madrasa Portal",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 29.47,
+          "durSec": 15.15,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Admire those finely carved geometric stars above the doorway! Learning spread everywhere, from Queen Zubayda's pilgrim wells to Fatima al-Fihri's Fez college in AD 859."
+        },
+        {
+          "id": "b3",
+          "label": "4. Translating Ancient Books",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/house_of_wisdom_inventions_ks2.png",
+          "caption": "Diagram of key House of Wisdom breakthroughs across paper, maths, astronomy, and medicine.",
+          "sourceTag": "Study Guide",
+          "sourceMeta": "House of Wisdom Graphic",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 44.62,
+          "durSec": 17.66,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Inside Baghdad's Translation Movement, Muslim, Christian, and Jewish scholars worked side by side! Christian physician Hunayn ibn Ishaq translated Greek medicine into Arabic, testing old ideas and fixing ancient errors."
+        },
+        {
+          "id": "b4",
+          "label": "5. Gold Calligraphy Pages",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/eleventh_century_kufic_quran_page.jpg",
+          "caption": "Historic Arabic manuscript page decorated with bold Kufic calligraphy and golden roundels.",
+          "sourceTag": "Calligraphy Folio",
+          "sourceMeta": "Chester Beatty / Museum Folio",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 62.28,
+          "durSec": 18.23,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Look at the gleaming gold medallions and sweeping black ink strokes! Greek triangles, Persian star charts, and Indian zero numerals were all copied safely on crisp paper—waiting to spark brand-new science."
+        },
+        {
+          "id": "b5",
+          "label": "6. Books Saved for Humanity",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg",
+          "caption": "Paper books and the House of Wisdom saved ancient texts and launched new science.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Mustansiriya Madrasa, Baghdad · CC BY-SA 4.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 80.51,
+          "durSec": 15.05,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Cheap cotton-rag paper, House of Wisdom translators, and Fatima al-Fihri's library rescued world books. Together they launched bold breakthroughs across science and maths."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why could Baghdad open over 100 bookshops while European monasteries had tiny libraries?",
+          "opts": [
+            "Baghdad learned cheaper cotton-rag paper-making via Samarkand instead of costly animal skin parchment",
+            "Egyptian pyramids delivered free papyrus rolls every Tuesday",
+            "Baghdad banned students from borrowing any books"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Rag paper made copying books far cheaper, faster, and accessible to everyday readers."
+        },
+        {
+          "q": "Who worked together during the Translation Movement inside the House of Wisdom?",
+          "opts": [
+            "Only Roman legionaries from Britain",
+            "Muslim, Christian, and Jewish scholars turning Greek, Persian, and Indian texts into Arabic",
+            "Only stone carvers from Chichén Itzá"
+          ],
+          "ans": 1,
+          "fb": "Yes! Multi-faith teams led by scholars like Hunayn ibn Ishaq rescued ancient science and corrected old mistakes."
+        },
+        {
+          "q": "What historic milestone did Fatima al-Fihri achieve in Fez in AD 859?",
+          "opts": [
+            "She drew the first map of Doggerland",
+            "She commanded a fleet of Viking cargo knarrs",
+            "She founded al-Qarawiyyin, a famous college and library where students still learn today"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Fatima al-Fihri's generosity created one of the oldest continuously running universities in the world."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_early_islamic_baghdad/l02_cinema.mp3?v=8adafefd",
+      "durationSec": 95.6
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Zero, Stars & Free Hospitals",
+      "takeaway": "Baghdad scholars like al-Khwarizmi, Ibn al-Haytham, al-Razi, and al-Zahrawi transformed maths and medicine with zero, algebra, eye optics, surgical tools, and free hospitals.",
+      "cover": {
+        "title": "What Amazing Discoveries Did Baghdad's Doctors and Scientists Make?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What amazing discoveries did Baghdad's doctors and scientists make?",
+        "hookSub": "Press Play to study red geometric squares inside Al-Khwarizmi's algebra book, inspect an ancient eye diagram, and view two hundred surgical tools.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Historic Arabic manuscript of Muhammad ibn Musa al-Khwarizmi's treatise on algebra ('Al-Jabr') showing geometric proof squares (Public Domain).",
+        "image": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Arabic Maths & Coding",
+          "date": "c. AD 820",
+          "kicker": "MUHAMMAD AL-KHWARIZMI",
+          "num": "0 to 9",
+          "sub": "Championing **Indian digits 0–9** made addition far simpler than clunky Roman letters",
+          "tone": "blue",
+          "bullets": [
+            "**'Algebra' (Al-Jabr):** clear step-by-step book showing how to balance and solve unknowns",
+            "**'Algorithm' From His Name:** step-by-step computer recipes today honour **Al-Khwarizmi**!"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Stars, Clocks & Astrolabes",
+          "date": "c. AD 820–1206",
+          "top": {
+            "kicker": "MARIAM AL-ASTURLABI & STARS",
+            "title": "Precision Brass Star-Finders",
+            "sub": "Skilled makers built handheld **astrolabes** while giant observatories tracked eclipses",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "AL-JAZARI'S ENGINEERING",
+            "title": "Mechanical Elephant Water Clock",
+            "sub": "Clever hidden floats and gears chimed hours using designs from **India, China, and Greece**",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Experiments With Light",
+          "date": "c. AD 965–1040",
+          "kicker": "IBN AL-HAYTHAM",
+          "num": "Camera Obscura",
+          "sub": "Rather than guessing about eye beams, he tested **light through a dark pinhole room**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · SCIENTIFIC METHOD",
+              "title": "Test, Measure & Check Evidence",
+              "sub": "He proved rays travel straight **INTO our eyes**, founding modern optics and cameras",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · FREE BIMARISTANS",
+              "title": "Clean City Hospital Wards",
+              "sub": "Islamic hospitals welcomed **rich and poor free of charge**, sorted by illness type",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Surgeons & Physicians",
+          "date": "c. AD 900–1013",
+          "rows": [
+            {
+              "kicker": "CHIEF DOCTOR AL-RAZI",
+              "title": "Fresh-Air Ward Tests & Diagnosis",
+              "sub": "Hung meat across Baghdad districts to build hospitals in **cleanest air**, separating smallpox and measles",
+              "tone": "green"
+            },
+            {
+              "kicker": "AL-ZAHRAWI IN SPAIN",
+              "title": "200 Surgical Tools & Catgut Stitches",
+              "sub": "Designed forceps, scalpels, and **dissolving stitches** inside his 30-volume medical encyclopedia",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LATER TRANSLATIONS",
+              "title": "Guided European Universities",
+              "sub": "Arabic hospital guides served as Europe's top **medical textbooks for five centuries**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 3 Verdict",
+          "cards": [
+            {
+              "kicker": "0–9 & ALGEBRA",
+              "title": "Maths Inside Every Phone",
+              "sub": "Digits **0–9, algebra, and algorithms** all trace back to Al-Khwarizmi's desk",
+              "stat": "ALGEBRA",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LIGHT & LENSES",
+              "title": "Pinhole Proofs Launched Cameras",
+              "sub": "Ibn al-Haytham proved **light enters our eyes** using repeatable dark-room experiments",
+              "stat": "CAMERA OBSCURA",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CARE & SURGERY",
+              "title": "Free Clean Bimaristans",
+              "sub": "Free city hospitals, **clean wards, and dissolving stitches** reshaped medicine worldwide",
+              "stat": "200+ TOOLS",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Solving Unknown Numbers",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg",
+          "caption": "Handwritten Arabic manuscript of Al-Khwarizmi's pioneering book on algebra.",
+          "sourceTag": "Maths Manuscript",
+          "sourceMeta": "Al-Khwarizmi Algebra Codex",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.73,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "What amazing discoveries did Baghdad's scientists and doctors make? Open this ancient maths book by Al-Khwarizmi—whose ideas still run modern computers."
+        },
+        {
+          "id": "b1",
+          "label": "2. Zero, Algebra & Algorithms",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg",
+          "caption": "Zoom in on the red geometric square diagrams explaining balanced equations.",
+          "sourceTag": "Proof Focus",
+          "sourceMeta": "Al-Khwarizmi Algebra Codex",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.73,
+          "durSec": 17.57,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 24,
+          "originY": 76,
+          "subtitle": "Zoom onto those neat red geometric squares below the ink lines! Around AD 820, Al-Khwarizmi championed digits zero to nine, giving us the word algebra—and from his own name, computer algorithms!"
+        },
+        {
+          "id": "b2",
+          "label": "3. Star Tracks & Water Clocks",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/images/upgraded/ks2-world/baghdad_l3_banner_ulugh_beg_observatory.jpg",
+          "caption": "Giant underground marble meridian arc of a medieval Islamic star observatory.",
+          "sourceTag": "Star Observatory",
+          "sourceMeta": "Samarkand Ulugh Beg Observatory · CC BY-SA 2.5",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 32.3,
+          "durSec": 17.79,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Walk down these deep marble star-measuring tracks! Scientists like Mariam al-Asturlabi built brass astrolabes for sailors, while engineer al-Jazari invented mechanical water clocks shaped like towering wooden elephants."
+        },
+        {
+          "id": "b3",
+          "label": "4. How Light Enters Our Eyes",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg",
+          "caption": "Detailed Arabic medical manuscript diagram showing layers of the human eye and optic nerve.",
+          "sourceTag": "Optics Diagram",
+          "sourceMeta": "Islamic Medical Eye Diagram",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 50.09,
+          "durSec": 18.27,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 28,
+          "originY": 54,
+          "subtitle": "Inspect this detailed medical drawing of the human eye! Using a dark pinhole camera obscura, Ibn al-Haytham proved light travels straight into our eyes—while Islamic cities built free clean bimaristan hospitals."
+        },
+        {
+          "id": "b4",
+          "label": "5. Surgeons & Fresh-Air Wards",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/al_zahrawi_surgical_tools_page.jpg",
+          "caption": "Illustrated surgical manual page by Andalusian surgeon Al-Zahrawi depicting scalpels and hooks.",
+          "sourceTag": "Surgical Tools",
+          "sourceMeta": "Museo Vivo de al-Andalus (Al-Zahrawi)",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 68.36,
+          "durSec": 17.72,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Stare at those drawn hooks, forceps, and surgical blades! In Cordoba, Al-Zahrawi sketched two hundred tools and discovered dissolving stitches—while Baghdad doctor al-Razi built hospitals where Baghdad's air stayed freshest."
+        },
+        {
+          "id": "b5",
+          "label": "6. Foundations of Modern Science",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg",
+          "caption": "Testing real evidence in maths, light, and medicine powered modern science.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Al-Khwarizmi Algebra Codex",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 86.08,
+          "durSec": 16.45,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Digits zero to nine, camera optics, clean free hospitals, and dissolving stitches began here! Baghdad's scholars tested real experiments, shaping modern phones and medicine."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which modern computer and maths ideas trace directly back to Muhammad al-Khwarizmi?",
+          "opts": [
+            "Digits 0–9, the word 'algebra' (al-jabr), and step-by-step 'algorithms'",
+            "Steam railways and Roman numerals",
+            "Chalk solstice calendars at Stonehenge"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Al-Khwarizmi's textbook gave us algebra, while his Latinised name gave us algorithm."
+        },
+        {
+          "q": "What did Ibn al-Haytham prove using his dark pinhole 'camera obscura' experiments?",
+          "opts": [
+            "Eyes shoot invisible lightning beams out to stars",
+            "Light rays travel in straight lines and bounce into our eyes",
+            "Glass cannot bend sunlight at all"
+          ],
+          "ans": 1,
+          "fb": "Yes! Checking repeatable experiments launched modern optics, glasses, and cameras."
+        },
+        {
+          "q": "What was special about Islamic 'bimaristan' hospitals like Baghdad's?",
+          "opts": [
+            "Only wealthy Caliphs could enter for silver coins",
+            "They banned doctors from writing notes",
+            "They treated both rich and poor patients free of charge inside clean, separated wards"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Bimaristans combined clean wards, pharmacies, medical teaching, and free public care."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_early_islamic_baghdad/l03_cinema.mp3?v=0cbaee0d",
+      "durationSec": 102.5
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Silk Road & World Trade",
+      "takeaway": "Camel caravans, stitched Indian Ocean dhow ships, paper sakk cheques, and trusted silver dirhams connected Baghdad markets from China all the way to Viking Britain.",
+      "cover": {
+        "title": "How Did Baghdad's Traders Connect the World All the Way to Britain?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Baghdad's traders connect the world all the way to Britain?",
+        "hookSub": "Press Play to walk beside a painted 1237 Silk Road camel caravan, step inside a brick desert caravanserai inn, and follow silver coins right to York.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Twelfth-century Iraqi artist Yahya ibn Mahmud al-Wasiti's painting of travelling merchants and camels from Maqamat al-Hariri (Public Domain).",
+        "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Silk Road Bazaars",
+          "date": "c. AD 850–1000",
+          "top": {
+            "kicker": "EAST & WEST TRAILS",
+            "title": "Camels Carried Silk, Porcelain & Tea",
+            "sub": "Spiced markets traded **Indian pepper, Chinese silk, and blown Baghdad glass**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "FORTIFIED DESERT INNS",
+            "title": "Walled Caravanserai Every 30 km",
+            "sub": "One day's camel march apart, inns sheltered **merchants, packs, and stables safely**",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Over Golden Dunes",
+          "date": "c. AD 850–1000",
+          "kicker": "PACK CARAVANS & DHOWS",
+          "num": "2 Routes",
+          "sub": "Merchants travelled both **scorching desert trails** and **monsoon sea routes**",
+          "tone": "blue",
+          "bullets": [
+            "**Camel Caravans:** wide cushioned feet crossed sand carrying heavy silk and spice bundles",
+            "**Stitched Oak Dhows:** Indian Ocean sailors stitched coconut-fibre ropes and guided sails with astrolabes"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Smart Desert Banking",
+          "date": "c. AD 850–1000",
+          "kicker": "CARAVANSERAIS & SAKK CHEQUES",
+          "num": "Paper Cheques",
+          "sub": "Why haul heavy **treasure bags across bandit roads** when signed paper worked better?",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · SIGNED SAKK NOTES",
+              "title": "Early Banking Cheques",
+              "sub": "Traders banked gold in Baghdad and **cashed paper sakk notes** miles away",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · TRUSTED SILVER COIN",
+              "title": "Pure Weight & Kufic Stamps",
+              "sub": "Merchants trusted **Abbasid silver dirhams** from Basra to northern Scandinavia",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Right to Viking Britain",
+          "date": "c. AD 774–1000",
+          "rows": [
+            {
+              "kicker": "RUSSIAN RIVER RUSH",
+              "title": "Furs & Amber Swapped for Dirhams",
+              "sub": "Norse longships rowed eastern rivers to **swap furs for Baghdad silver**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "JORVIK & CURE-DALE HOARDS",
+              "title": "Hundreds of Arabic Coins in Britain",
+              "sub": "British archaeologists dug up **Islamic dirhams** right inside Viking Yorkshire",
+              "tone": "gold"
+            },
+            {
+              "kicker": "KING OFFA'S GOLD COIN",
+              "title": "Mercia Copied Islamic Gold Style",
+              "sub": "Saxon King Offa even struck a gold coin **imitating Arabic dinar script**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 4 Verdict",
+          "cards": [
+            {
+              "kicker": "CARAVANS & DHOWS",
+              "title": "Land & Ocean Network Linked",
+              "sub": "Camels, walled caravanserai inns, and **stitched dhows** moved spices and silk smoothly",
+              "stat": "30 KM INNS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BANKING CHEQUES",
+              "title": "Paper Sakk Notes Kept Wealth Safe",
+              "sub": "Signed cheques gave English **our modern word 'cheque'** while guarding merchants",
+              "stat": "SAKK NOTES",
+              "tone": "blue"
+            },
+            {
+              "kicker": "BAGHDAD TO YORK",
+              "title": "Dirhams Reached Saxon & Viking Britain",
+              "sub": "Silver hoards in **Jorvik** prove medieval Baghdad connected three whole continents",
+              "stat": "WORLD LINK",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Travelling With Caravans",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg",
+          "caption": "Al-Wasiti's 1237 painting of merchants leading loaded camels along trade trails.",
+          "sourceTag": "Medieval Art",
+          "sourceMeta": "BnF Paris, Maqamat al-Hariri",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.97,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "How did Baghdad's traders connect the world all the way to Britain? Join this bright twelfth-century camel train setting off into bustling Silk Road markets."
+        },
+        {
+          "id": "b1",
+          "label": "2. Silk, Spices & Caravans",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg",
+          "caption": "Close-up of camels swaying side-by-side beside their bearded merchant guide.",
+          "sourceTag": "Caravan Focus",
+          "sourceMeta": "BnF Paris, Maqamat al-Hariri",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.97,
+          "durSec": 16.78,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "Spot the camels straining forward beside their robed merchant guide! Caravans brought Chinese silk and Indian pepper straight into Baghdad bazaars while stitched wooden dhow ships rode Indian Ocean winds."
+        },
+        {
+          "id": "b2",
+          "label": "3. Crossing Shifting Dunes",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg",
+          "caption": "Camels crossing open desert dunes carrying wrapped merchant packs.",
+          "sourceTag": "Desert Trail",
+          "sourceMeta": "Silk Road Camel Caravan · CC BY-SA 4.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 29.75,
+          "durSec": 13.96,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Stretching across burning golden dunes took months! Smart traders banked coins safely and carried signed paper sakk notes — giving us our English word 'cheque'!"
+        },
+        {
+          "id": "b3",
+          "label": "4. Walled Caravanserai Inns",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/brick_silk_road_caravanserai.jpg",
+          "caption": "Brick courtyard arches of a fortified Silk Road caravanserai inn.",
+          "sourceTag": "Roadside Inn",
+          "sourceMeta": "Caravanserai Courtyard Archive",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 43.71,
+          "durSec": 17.34,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 60,
+          "subtitle": "Every thirty kilometres along Silk Road highways stood walled brick caravanserais just like this! Safe gates locked shut at night while tired camels rested downstairs and distant merchants swapped stories upstairs."
+        },
+        {
+          "id": "b4",
+          "label": "5. Silver Coins to York",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/viking_europe_dirham_hoard_map.jpg",
+          "caption": "Map plotting hundreds of Islamic silver dirham coin hoards found across northern Europe and Britain.",
+          "sourceTag": "Hoard Trail Map",
+          "sourceMeta": "Viking-Baghdad Dirham Distribution",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 61.05,
+          "durSec": 17.67,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Every black dot marks real Islamic silver dirhams dug up across northern Europe—right to Viking York! Longships swapped Russian furs for pure Baghdad silver, while Saxon King Offa even copied Arabic gold script!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Three Continents Linked",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg",
+          "caption": "Caravans, ocean dhows, cheques, and dirhams linked Baghdad markets across continents.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "BnF Paris, Maqamat al-Hariri",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 78.72,
+          "durSec": 14.3,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Camel caravans, stitched dhows, paper sakk cheques, and trusted silver dirhams linked Asia, Africa, and Europe. Baghdad's trade even reached medieval Britain."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Silk Road kings build walled 'caravanserais' roughly every 30 kilometres?",
+          "opts": [
+            "One day's camel march apart, they offered safe stables, water, and rooms for merchants overnight",
+            "To store broken Roman chariots underground",
+            "To flood desert roads every summer"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Guarded brick inns kept valuable silk and spice caravans safe along lonely trails."
+        },
+        {
+          "q": "How did signed paper 'sakk' notes make long-distance trade safer?",
+          "opts": [
+            "They replaced wooden camel saddles",
+            "Merchants avoided carrying heavy bags of gold coin and cashed safe paper cheques afar",
+            "Sailors folded them into ocean dhow oars"
+          ],
+          "ans": 1,
+          "fb": "Yes! That Abbasid banking invention even gave English the modern word 'cheque'."
+        },
+        {
+          "q": "What proves Baghdad trade actually reached Britain around AD 900?",
+          "opts": [
+            "Chinese silk banners hanging inside Stonehenge",
+            "Egyptian mummies buried at Skara Brae",
+            "Abbasid silver dirhams unearthed in Viking hoards near York and King Offa's gold copy coin"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Hundreds of Arabic coins travelled up eastern rivers straight to Viking Britain."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_early_islamic_baghdad/l04_cinema.mp3?v=95ea6b24",
+      "durationSec": 93
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Life, Tiles & Chess in Baghdad",
+      "takeaway": "Around AD 900, Baghdad families enjoyed windcatcher-cooled courtyards, rosewater hammam bathhouses, citrus foods, glazed star tilework, and shatranj chess.",
+      "cover": {
+        "title": "What Was Everyday Family Life Like in Baghdad Around AD 900?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What was everyday family life like in Baghdad around AD 900?",
+        "hookSub": "Press Play to wander into a shimmering blue-tiled courtyard, look up at a breeze-catching rooftop windtower, and challenge a medieval chess board.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "19th-century architectural study of an Islamic tiled courtyard with central fountain pool (Public Domain).",
+        "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Keeping Cool & Clean",
+          "date": "c. AD 900",
+          "kicker": "WINDCATCHERS & HAMMAMS",
+          "num": "Natural AC",
+          "sub": "Baghdad homes used **smart airflow and water** to beat blazing 45-degree heat",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · ROOF WINDCATCHERS",
+              "title": "Scooping Cool Breezes Downstairs",
+              "sub": "Tall rooftop towers directed cool wind past **shady courtyard fountain pools**",
+              "tone": "green"
+            },
+            {
+              "label": "2 · PUBLIC HAMMAMS",
+              "title": "Olive-Oil Soap & Rosewater Steam",
+              "sub": "Everyone enjoyed steaming baths with **barrels of sweet rosewater** and clean towels",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Shady Living Architecture",
+          "date": "c. AD 900",
+          "top": {
+            "kicker": "COOL COURTYARD WALLS",
+            "title": "Fruit Trees & Shady Porticoes",
+            "sub": "Thick mud-brick outer walls blocked sun while **citron and pomegranate scents** cooled gardens",
+            "tone": "green"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "SWEET CITRUS & LUSTREWARE",
+            "title": "Lemons, Oranges, Sugar & Silk",
+            "sub": "Baghdad families pioneered **flavoured sorbets**, cane sugar treats, and shiny lustre bowls",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Beauty Without Statues",
+          "date": "c. AD 900",
+          "kicker": "GEOMETRIC STAR ART",
+          "num": "3 Patterns",
+          "sub": "Sacred mosques avoided lifelike statues, inspiring **stunning mathematical art**",
+          "tone": "gold",
+          "bullets": [
+            "**Geometric Stars:** repeating 8-point mosaics showing the infinite order of creation",
+            "**Arabesques & Calligraphy:** swirling vines paired with flowing **Kufic stone script**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Evenings in Baghdad",
+          "date": "c. AD 900",
+          "rows": [
+            {
+              "kicker": "SHATRANJ CHESS",
+              "title": "'Shah Mat!' Became 'Checkmate!'",
+              "sub": "Glazed **ceramic chess pieces** delighted neighbours playing late into breezy evenings",
+              "tone": "blue"
+            },
+            {
+              "kicker": "GILDED GLASS LAMPS",
+              "title": "Silk Tiraz & Glow After Sunset",
+              "sub": "Craftworkers wove bright embroidered **silk tiraz** beside gilded mosque oil lamps",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SHARED PLEASURES",
+              "title": "Hygiene, Comfort & Everyday Joy",
+              "sub": "Everyday foods, soap, and board games travelled west into **European homes later**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "thematic_change",
+          "badge": "Detective Summary",
+          "date": "Lesson 5 Verdict",
+          "cards": [
+            {
+              "kicker": "CLEVER ENGINEERING",
+              "title": "Windcatchers & Hammams Kept Clean",
+              "sub": "Baghdad enjoyed **natural air-cooling** and fragrant public steam baths centuries early",
+              "stat": "NO ELECTRICITY",
+              "tone": "blue"
+            },
+            {
+              "kicker": "MATHEMATICAL ART",
+              "title": "Tiles, Citrus Fruits & Lustre Bowls",
+              "sub": "Geometric stars, sweet **oranges, and cane sugar** brightened lively family tables",
+              "stat": "STAR MOSAICS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "GLOBAL PASTIMES",
+              "title": "Checkmate Chess & Soft Silk",
+              "sub": "Shah mat chess sets, **rosewater soap, and silk weavers** left a lasting cultural glow",
+              "stat": "SHATRANJ CHESS",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Courtyards of Light & Tile",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
+          "caption": "Glazed tiled courtyard with pointed arches and central cooling fountain pool.",
+          "sourceTag": "Courtyard Design",
+          "sourceMeta": "Pascal Coste Architectural Archive",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 15.97,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "What was everyday family life like in Baghdad around AD 900? Step inside breezy tiled courtyards filled with fountains, oranges, and shimmering star patterns."
+        },
+        {
+          "id": "b1",
+          "label": "2. Blue Tilework & Pools",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
+          "caption": "Close-up of vibrant blue arabesque tilework above the central fountain square.",
+          "sourceTag": "Courtyard Focus",
+          "sourceMeta": "Pascal Coste Architectural Archive",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 15.97,
+          "durSec": 17.53,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 34,
+          "originY": 44,
+          "subtitle": "Zoom onto that gleaming blue tile arch above the quiet pool! Neighbours escaped blazing midday heat inside shady courtyard gardens—and washed with olive-oil soap and rosewater in tiled hammam baths."
+        },
+        {
+          "id": "b2",
+          "label": "3. Rooftop Windcatcher Towers",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/courtyard_house_windcatcher_tower.jpg",
+          "caption": "Traditional Middle Eastern courtyard house with a tall rooftop windcatcher cooling shaft.",
+          "sourceTag": "Desert Cooling",
+          "sourceMeta": "Windcatcher Architecture Archive · CC BY 2.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 33.51,
+          "durSec": 17.4,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 72,
+          "originY": 30,
+          "subtitle": "Look up at that tall slotted tower above the courtyard roof! Builders scooped cool upper air straight down windcatcher shafts into living rooms—creating natural air-conditioning while families ate sweet oranges and lemon sorbets!"
+        },
+        {
+          "id": "b3",
+          "label": "4. Eight-Pointed Star Mosaic",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/islamic_geometric_star_tilework.jpg",
+          "caption": "Glazed green, burgundy, and cream Islamic geometric star tilework beneath Kufic lettering.",
+          "sourceTag": "Tile Craft",
+          "sourceMeta": "Islamic Geometric Ceramic Tiles",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 50.91,
+          "durSec": 16.42,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Count the repeating eight-pointed stars and leafy vines below carved Arabic letters! Because sacred mosques avoided human statues, Islamic artists turned pure geometry and flowing calligraphy into dazzling architecture."
+        },
+        {
+          "id": "b4",
+          "label": "5. 'Shah Mat' Means Checkmate!",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/medieval_islamic_ceramic_chess_set.jpg",
+          "caption": "Twelfth-century turquoise and brown glazed Nishapur ceramic shatranj chess set.",
+          "sourceTag": "Board Game",
+          "sourceMeta": "Metropolitan Museum of Art",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 67.33,
+          "durSec": 17.97,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Look at these turquoise and brown glazed ceramic pawns and kings! At dusk under glowing glass lamps, Baghdad families sipped fruit syrups and played shatranj chess—shouting 'Shah mat!', our modern word checkmate!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Comfort, Art & Joy",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
+          "caption": "Cooling towers, clean baths, citrus foods, star art, and chess enriched Baghdad life.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Pascal Coste Architectural Archive",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 85.3,
+          "durSec": 18.76,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Rooftop windcatchers, fragrant hammam baths, citrus sweets, eight-pointed geometric stars, and shatranj chess filled AD 900 Baghdad. Daily life sparkled with comfort, science, and creativity."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did Baghdad houses naturally stay cooler during blistering hot summers?",
+          "opts": [
+            "Tall rooftop windcatchers guided cool breezes down to shady courtyard fountain pools",
+            "Builders painted every outer brick wall solid black",
+            "Families burned turf hearths inside windowless huts"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Windcatcher towers, thick brick walls, and courtyard pools cooled homes naturally."
+        },
+        {
+          "q": "Why did Islamic mosques feature dazzling geometric stars and calligraphy instead of statues?",
+          "opts": [
+            "Artists had forgotten how to chisel stone shapes",
+            "Sacred traditions avoided statues of people or animals, lifting geometry and script into fine art",
+            "Glass mosaic cubes were banned across Asia"
+          ],
+          "ans": 1,
+          "fb": "Yes! Repeating geometric stars, floral arabesques, and calligraphy became hallmarks of Islamic art."
+        },
+        {
+          "q": "Which popular strategy board game phrase comes straight from Persian and Arabic 'Shah mat!'?",
+          "opts": [
+            "Ostrakon vote",
+            "Burh patrol",
+            "Checkmate in chess!"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! 'Shah mat'—meaning 'the king is helpless'—became 'checkmate' around the world."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_early_islamic_baghdad/l05_cinema.mp3?v=9a67a5e0",
+      "durationSec": 104.1
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "1258 Siege & Living Legacy",
+      "takeaway": "Hulagu Khan's Mongol siege smashed Baghdad in 1258, yet paper books saved in Cairo, Córdoba, and Toledo carried Islamic maths, science, and words right to today.",
+      "cover": {
+        "title": "Why Did Baghdad Fall in 1258, and How Did Its Ideas Survive?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Baghdad fall in 1258, and how did its ideas survive?",
+        "hookSub": "Press Play to examine an illuminated siege painting of Hulagu Khan's trebuchets outside Baghdad's gates, then travel west to Córdoba and Toledo in Spain.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Fifteenth-century illuminated manuscript miniature showing Hulagu Khan's Mongol siege of Baghdad in AD 1258 (Public Domain).",
+        "image": "/units/ks2_early_islamic_baghdad/assets/hulagu_mongol_siege_baghdad_1258.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Jan–Feb 1258: The Fall",
+          "date": "AD 1258",
+          "top": {
+            "kicker": "HULAGU KHAN'S MONGOL ARMY",
+            "title": "Trebuchets Smashed Brick Walls",
+            "sub": "In January 1258, fierce Mongol siege engines surrounded **weakened Baghdad**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "LIBRARIES & CANALS RUINED",
+            "title": "House of Wisdom Shattered",
+            "sub": "Fires wrecked Tigris canals and burned priceless scrolls, **ending five centuries of Abbasids**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Cities That Saved Books",
+          "date": "11th–14th Century",
+          "kicker": "COPIES ACROSS THREE CONTINENTS",
+          "num": "70 Libraries",
+          "sub": "Paper copies printed centuries earlier stayed safe in **Egypt and Islamic Spain**",
+          "tone": "green",
+          "bullets": [
+            "**Cairo & Samarkand:** bustling colleges guarded Arabic hospitals, stars, and maths books",
+            "**Córdoba (Al-Andalus):** boasted **seventy libraries** and street lanterns when London had muddy lanes"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Toledo Translation Bridge",
+          "date": "12th–13th Century",
+          "kicker": "ARABIC INTO LATIN",
+          "num": "Toledo Bridge",
+          "sub": "In Spanish **Toledo**, diverse teams translated Arabic breakthroughs into European languages",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · SHARED SCHOLARS",
+              "title": "Muslim, Jewish & Christian Teams",
+              "sub": "Translators passed **Ibn al-Haytham's optics** and Al-Khwarizmi's digits across Europe",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · EUROPE'S RENAISSANCE",
+              "title": "Rebuilding Universities & Science",
+              "sub": "Oxford, Paris, and Padua **studied Arabic medical and maths textbooks** eagerly",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Baghdad Clues in Daily Life",
+          "date": "1258 – Today",
+          "rows": [
+            {
+              "kicker": "0–9 NUMERALS & COMPUTERS",
+              "title": "Zero, Algebra & Algorithms",
+              "sub": "Every calculator sum and **phone code** relies on Golden Age maths",
+              "tone": "blue"
+            },
+            {
+              "kicker": "ENGLISH WORDS FROM ARABIC",
+              "title": "Zero, Sugar, Lemon & Sofa",
+              "sub": "Everyday kitchen and living-room words like **cotton, orange, chemistry, and sofa** hail from Arabic",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CLEAN HOSPITALS & OPTICS",
+              "title": "Spectacles, Cameras & Care",
+              "sub": "Separate wards, **surgical stitches, and telescope lenses** carry Golden Age science forward",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "thematic_change",
+          "badge": "Unit Verdict",
+          "date": "Early Baghdad",
+          "cards": [
+            {
+              "kicker": "1258 TRAGEDY",
+              "title": "Mongol Siege Ended Baghdad's Reign",
+              "sub": "Hulagu Khan broke **bricks and canals**, closing the Abbasid Caliphate in 1258",
+              "stat": "AD 1258",
+              "tone": "blue"
+            },
+            {
+              "kicker": "BOOKS ENDURED",
+              "title": "Cairo, Córdoba & Toledo Saved It",
+              "sub": "Multiple paper copies in Egypt and **Spain bridged East and West** cleanly",
+              "stat": "TOLEDO BRIDGE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "LIVING LEGACY",
+              "title": "Maths, Words & Medicine Today",
+              "sub": "Walls fell—yet **zero, cameras, sugar, sofa, and clean wards** shape every single day",
+              "stat": "SHARED SCIENCE",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. 1258: Siege of Baghdad",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/hulagu_mongol_siege_baghdad_1258.jpg",
+          "caption": "Miniature painting showing Mongol warriors and wooden trebuchets besieging Baghdad in AD 1258.",
+          "sourceTag": "Illuminated Siege",
+          "sourceMeta": "BnF Paris Miniature",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.01,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Why did Baghdad fall in 1258, and how did its ideas still survive? Look at this dramatic painting capturing the tragic Mongol siege."
+        },
+        {
+          "id": "b1",
+          "label": "2. Trebuchets at the Brick Walls",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/hulagu_mongol_siege_baghdad_1258.jpg",
+          "caption": "Close-up of timber Mongol throwing engines battering Baghdad's outer ramparts.",
+          "sourceTag": "Siege Focus",
+          "sourceMeta": "BnF Paris Miniature",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.01,
+          "durSec": 17.45,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 58,
+          "originY": 76,
+          "subtitle": "Zoom down onto those wooden trebuchets and armoured Mongol horsemen! In January 1258, Hulagu Khan smashed weakened Baghdad, wrecking Tigris canals and burning priceless libraries inside the House of Wisdom."
+        },
+        {
+          "id": "b2",
+          "label": "3. Gold Arches of Córdoba",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_early_islamic_baghdad/assets/cordoba_great_mosque_gold_arches.jpg",
+          "caption": "Glittering gold glass mosaic arches inside the Great Mosque of Córdoba, Islamic Spain.",
+          "sourceTag": "Al-Andalus",
+          "sourceMeta": "Great Mosque of Córdoba",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 31.46,
+          "durSec": 15.9,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Did Baghdad's learning die in those flames? No! Because paper had created copies everywhere from Cairo to Cordoba in Islamic Spain—where seventy bright libraries shone centuries earlier."
+        },
+        {
+          "id": "b3",
+          "label": "4. Translators Cross at Toledo",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/toledo_medieval_bridge_spain.jpg",
+          "caption": "Stone medieval Alcantara Bridge crossing into Toledo, Spain's great translation hub.",
+          "sourceTag": "Knowledge Bridge",
+          "sourceMeta": "Toledo Alcantara Bridge, Spain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 47.36,
+          "durSec": 18.01,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Across stone bridges into Spanish Toledo walked eager European scholars! Working alongside Jewish and Muslim thinkers, translators turned Arabic books on eyes, algebra, and stars into Latin—sparking Europe's Renaissance."
+        },
+        {
+          "id": "b4",
+          "label": "5. Glowing Legacy Into Modern Days",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/images/upgraded/ks2-world/baghdad_l6_banner_cordoba_bridge_mezquita.jpg",
+          "caption": "Illuminated arched bridge leading toward Cordoba's illuminated Mezquita across the Guadalquivir.",
+          "sourceTag": "Enduring Light",
+          "sourceMeta": "Roman-Andalusian Bridge, Córdoba · CC BY-SA 2.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 65.37,
+          "durSec": 16,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 62,
+          "originY": 54,
+          "subtitle": "Look at golden arches glowing above Spain's river today! Whenever we calculate with digits zero to nine, tap camera lenses, or say sugar, zero, lemon, or sofa, Baghdad's wisdom speaks again."
+        },
+        {
+          "id": "b5",
+          "label": "6. Walls Fell, Wisdom Lived On",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_early_islamic_baghdad/assets/hulagu_mongol_siege_baghdad_1258.jpg",
+          "caption": "Saved paper copies carried Baghdad's science safely onward to modern life worldwide.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "BnF Paris Miniature",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 81.37,
+          "durSec": 14.14,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hulagu Khan's siege broke Baghdad's walls in 1258! Yet libraries in Cairo, Cordoba, and Toledo carried Islamic maths and medicine straight into our world."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who led the Mongol army whose siege destroyed the House of Wisdom in AD 1258?",
+          "opts": [
+            "Hulagu Khan",
+            "Caliph al-Mansur",
+            "King Cnut of Denmark"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Hulagu Khan's trebuchets broke weakened Baghdad's brick walls in January 1258."
+        },
+        {
+          "q": "Why did Baghdad's scientific discoveries NOT vanish completely after 1258?",
+          "opts": [
+            "Romans hid iron tablets beneath Hadrian's Wall",
+            "Earlier paper copies survived safely across Cairo, Córdoba, and Toledo for European scholars to translate",
+            "Mongol soldiers rebuilt every library the same afternoon"
+          ],
+          "ans": 1,
+          "fb": "Yes! Affordable paper had multiplied copies across Africa and Spain long before 1258."
+        },
+        {
+          "q": "Which everyday English words originally entered our language from Arabic?",
+          "opts": [
+            "Thursday, sky, and window",
+            "Flint, mammoth, and henge",
+            "Zero, sugar, lemon, cotton, chemistry, and sofa"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Everyday maths, science, kitchen, and home words still link directly to the Islamic Golden Age."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_early_islamic_baghdad/l06_cinema.mp3?v=044f29ff",
+      "durationSec": 95.5
+    }
+  ]
+}
