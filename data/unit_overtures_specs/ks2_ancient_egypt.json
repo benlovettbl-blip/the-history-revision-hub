@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY DETECTIVES • ANCIENT EGYPT",
   "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
   "credit": "Archival site photography & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), NASA Earth Observatory (Public Domain), Howard Carter / Griffith Institute & Historic Temple Sites (CC BY-SA)",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • c. 3500–30 BC",
     "title": "Ancient Egypt",
@@ -73,41 +73,38 @@
       "id": "b1",
       "label": "1. Riddle of Giza",
       "eraBadge": "ANCIENT EGYPT • c. 2550 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "intrigued, wonder-filled British documentary narrator opening with an exciting riddle for young learners, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
       "objectPosition": "56% 42%",
       "startScale": 1.82,
       "scale": 1.46,
       "originX": 56,
       "originY": 42,
-      "pauseAfterSec": 0.1,
-      "text": "How did builders without iron cranes, steel saws, or lorries stack over two million giant limestone blocks into a gleaming desert mountain?",
-      "ttsText": "How did builders without iron cranes, steel saws, or lorries stack over two million giant limestone blocks into a gleaming desert mountain?"
+      "text": "How did ancient builders stack two million giant limestone blocks into a desert pyramid without cranes or lorries?"
     },
     {
       "id": "b2",
-      "label": "2. Clue #2 • Builder’s Mallet",
+      "label": "2. Builder’s Mallet",
       "eraBadge": "OLD KINGDOM • c. 2500 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "bright, sharp British female curator revealing a humble wooden tool against giant stone, clear warm volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_ancient_egypt/museum/museum_02_old_kingdom_mallet_met_cc0.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Look closely—no golden crown sits here, just this battered acacia-wood mallet worn flat on one edge. Whose blistered hands swung it every morning?"
+      "text": "No gold crown sits here—just this worn wooden mallet. Whose blistered hands swung it every morning?"
     },
     {
       "id": "b3",
       "label": "3. Gift of the Nile",
       "eraBadge": "NILE RIVER • c. 3500 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, sweeping British documentary narrator pulling high above Africa's green ribbon, steady warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
       "objectPosition": "50% 44%",
       "startScale": 1.06,
@@ -115,79 +112,29 @@
       "originX": 50,
       "originY": 44,
       "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "Seen from space, a narrow ribbon of rich dark mud cuts straight across golden desert sand. Every summer flood fed grain, reeds, and river highways linking villages together."
+      "text": "From space, the Nile cuts a bright green ribbon across golden sand, feeding crops, reed boats, and whole cities."
     },
     {
       "id": "b4",
-      "label": "4. Clue #1 • Desert Boat Jar",
-      "eraBadge": "PREDYNASTIC • c. 3400 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "curious, lively British female curator pairing towering Karnak temples with an early clay jar, brisk clear pace, zero whispering",
-      "image": "/images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
-      "compareImages": [
-        {
-          "image": "/images/upgraded/ks2-world/egypt_l3_banner_karnak_panorama.jpg",
-          "label": "Grand Temple Walls",
-          "objectPosition": "50% 45%"
-        },
-        {
-          "image": "/images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
-          "label": "Painted Boat Jar • c. 3400 BC",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Long before pharaohs raised huge stone columns at Karnak, artists painted a twenty-oar reed boat circling this little clay jar. Why pack a riverboat inside a desert grave?"
-    },
-    {
-      "id": "b5",
-      "label": "5. Clue #3 • Scribes & Ink",
+      "label": "4. Scribes & Ink",
       "eraBadge": "SCRIBES & INK • c. 1000 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "engaged, brisk British documentary narrator zooming onto ancient ink pots and brushes, clear steady volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_ancient_egypt/museum/museum_03_scribe_palette_brushes_met_cc0.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Running a whole kingdom took more than farmers—it needed clever scribes who trained for years. Notice the two dried ink cakes on this cedar board: black soot for lists, and bright red ochre for what?"
+      "text": "Running Egypt took clever scribes, too. On this cedar palette sit two dried ink cakes: black for lists, and red for what?"
     },
     {
-      "id": "b6",
-      "label": "6. Clue #4 • Protective Eye",
-      "eraBadge": "AFTERLIFE & BELIEFS • c. 1000 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "warm, intriguing British female curator balancing tomb cliffs with a glowing blue charm, steady volume, zero whispering",
-      "image": "/images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
-      "compareImages": [
-        {
-          "image": "/images/upgraded/ks2-world/egypt_l6_banner_valley_of_the_kings.jpg",
-          "label": "Valley of the Kings",
-          "objectPosition": "50% 48%"
-        },
-        {
-          "image": "/images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
-          "label": "Wedjat Eye Amulet • c. 1000 BC",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Egyptians dreamed of a safe afterlife beyond silent desert cliffs. Why slip a shiny blue faience eye bead between linen mummy wrappings?"
-    },
-    {
-      "id": "b7",
-      "label": "7. Hatshepsut’s Reign",
+      "id": "b5",
+      "label": "5. Hatshepsut’s Reign",
       "eraBadge": "NEW KINGDOM • c. 1473–1213 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "majestic, vivid British narrator showcasing cliffside temples and great rulers, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -195,73 +142,30 @@
       "originX": 50,
       "originY": 48,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "Centuries later, woman pharaoh Hatshepsut sent trading ships sailing down the Red Sea and carved terraced limestone temples straight into western cliffs.",
-      "ttsText": "Centuries later, woman pharaoh Hat-shep-sut sent trading ships sailing down the Red Sea and carved terraced limestone temples straight into western cliffs."
+      "text": "Centuries later, woman pharaoh Hatshepsut sent trading ships down the Red Sea and carved terraced temples straight into cliffs."
     },
     {
-      "id": "b8",
-      "label": "8. Clue #5 • Hidden Adze",
-      "eraBadge": "TEMPLE FOUNDATIONS • c. 1470 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "excited, sharp British female curator sharing a secret temple pit discovery, clear crisp volume, zero whispering",
-      "image": "/images/ks2_ancient_egypt/museum/museum_05_hatshepsut_foundation_adze_met_cc0.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Wait—why was a tiny wooden tool inscribed with Queen Hatshepsut’s royal name buried deliberately in a secret pit beneath her temple floor?",
-      "ttsText": "Wait—why was a tiny wooden tool inscribed with Queen Hat-shep-sut’s royal name buried deliberately in a secret pit beneath her temple floor?"
-    },
-    {
-      "id": "b9",
-      "label": "9. Tutankhamun to Cleopatra",
-      "eraBadge": "TOMBS & LEGACY • 1332–30 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "dramatic, warm British documentary narrator moving from Carter's 1923 discovery to Egypt's final queen, clear steady volume, zero whispering",
-      "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-      "compareImages": [
-        {
-          "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-          "label": "Howard Carter • 1923",
-          "objectPosition": "48% 42%"
-        },
-        {
-          "image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
-          "label": "Monuments of Pharaohs",
-          "objectPosition": "52% 48%"
-        }
-      ],
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "Gold shrines, Ramesses statues, and Cleopatra’s Mediterranean world all dazzle us—yet archaeologists’ best clues often look surprisingly delicate."
-    },
-    {
-      "id": "b10",
-      "label": "10. Clue #6 • Dried Flowers",
+      "id": "b6",
+      "label": "6. Dried Flowers",
       "eraBadge": "TUTANKHAMUN • c. 1323 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "gentle, deeply attentive British female curator lowering the music around fragile olive leaves, warm clear volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "dip-black",
       "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Look closely at this fragile wreath of dried berries, cornflowers, and olive leaves from Tutankhamun’s funeral feast. Even three thousand years later, it pinpoints the exact season the boy king was buried."
+      "text": "Even dried flowers from Tutankhamun’s funeral collar tell detectives the exact season the boy king was buried."
     },
     {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "NILE TO PYRAMIDS • LOOK CLOSER",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "resonant, inspiring British documentary narrator posing the central unit question, warm steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.46,
@@ -271,7 +175,7 @@
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So what kept Ancient Egypt thriving for three thousand years—famous pharaohs on their thrones, or farmers, mallet-carvers, scribes, and weavers along the Nile? Open your detective notebook and look closer."
+      "text": "So what kept Ancient Egypt thriving for three thousand years—famous pharaohs, or Nile farmers, builders, and scribes? Open your notebook and investigate!"
     }
   ]
 }

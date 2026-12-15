@@ -40,30 +40,6 @@ function escHtml(val) {
     .replace(/'/g, '&#39;');
 }
 
-function stopSpeech() {
-  try {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-    }
-  } catch (_) {}
-}
-
-function speakTextUk(text) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window) || !text) return;
-  try {
-    window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(String(text));
-    const voices = window.speechSynthesis.getVoices?.() || [];
-    const ukVoice =
-      voices.find((v) => /^en-GB/i.test(v.lang) && /female|libby|sonia|ryan|george|hazel|daniel/i.test(v.name)) ||
-      voices.find((v) => /^en-GB/i.test(v.lang));
-    if (ukVoice) utter.voice = ukVoice;
-    utter.lang = 'en-GB';
-    utter.rate = 0.96;
-    window.speechSynthesis.speak(utter);
-  } catch (_) {}
-}
-
 export async function loadCausalBridgeTimeline(unitId) {
   const cleanId = String(unitId || '').trim();
   if (!cleanId) return null;
@@ -130,7 +106,6 @@ function getOrCreateDialog() {
   }
 
   dlg.addEventListener('close', () => {
-    stopSpeech();
     if (activeKeyHandler && typeof document !== 'undefined') {
       document.removeEventListener('keydown', activeKeyHandler);
       activeKeyHandler = null;
@@ -171,7 +146,6 @@ function getOrCreateDialog() {
 
 export function closeCausalBridgeModal({ fromPopstate = false } = {}) {
   const dlg = dialogEl;
-  stopSpeech();
   if (!dlg || !dlg.open) return;
   if (fromPopstate && activeRestoreContext) {
     activeRestoreContext.fromPopstate = true;
@@ -292,7 +266,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
   let isComfortSpacing = false;
   let hideDatesIwb = false;
   let showThinkPromptIwb = false;
-  let isSpeaking = false;
 
   const roundStates = new Map();
   const getRound = () => rounds[activeRoundIdx] || rounds[0];
@@ -358,28 +331,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
         })
         .join('')}
     `;
-  };
-
-  const getSpeakableText = (round, st) => {
-    const useExamChain = activeRung === 3 && Array.isArray(round.examChain) && round.examChain.length === 5;
-    const activeChain = useExamChain ? round.examChain : round.chain;
-    if (!st.sequenceVerified) {
-      const startMs = activeChain[0];
-      const endMs = activeChain[activeChain.length - 1];
-      const midCount = activeChain.length - 2;
-      return `Step 1. Anchor and sequence ${round.eraTitle}. Start anchor: ${startMs.shortTitle}. ${startMs.catalyst}. End outcome: ${endMs.shortTitle}. Place the ${midCount} middle milestones in causal order.`;
-    }
-    const bridgeIdx = st.activeBridgeIdx;
-    const bridge = round.bridges[bridgeIdx];
-    const allBridgesDone = [0, 1, 2].every((idx) => st.bridgesSolved[idx] && st.chosenVerbs[idx]);
-    if (!allBridgesDone && bridge) {
-      return `Step 2, Bridge ${bridgeIdx + 1} of 3. From ${bridge.fromTitle} to ${bridge.toTitle}. Choose the causal link that explains how conditions changed.`;
-    }
-    if ((activeRung === 3 || st.showBonusStimulus) && !st.stimulusSolved) {
-      return `Step 3. Beat the stimulus cap. Which missing milestone bridges ${round.stimulusChallenge.stimulusA.shortTitle} to ${round.stimulusChallenge.stimulusB.shortTitle}?`;
-    }
-    const paras = buildModelNarrativeParagraph(round, st.chosenVerbs);
-    return `Completed causal narrative for ${round.eraTitle}. ${paras.map((p) => `${p.sentence} ${p.connectorText}`).join(' ')}`;
   };
 
   const renderModal = () => {
@@ -856,17 +807,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
             <i class="fa-solid fa-text-height" aria-hidden="true"></i>
             <span class="hh-cb-btn-label">Comfort Spacing</span>
           </button>
-          <button
-            type="button"
-            class="hh-cb-icon-btn ${isSpeaking ? 'is-active' : ''}"
-            data-cb-toggle-audio
-            aria-pressed="${isSpeaking ? 'true' : 'false'}"
-            aria-label="${isSpeaking ? 'Stop Audio' : 'Read Aloud'}"
-            title="Read current step aloud"
-          >
-            <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
-            <span class="hh-cb-btn-label">${isSpeaking ? 'Stop Audio' : 'Read Aloud'}</span>
-          </button>
           <button type="button" class="hh-cb-icon-btn" data-cb-share aria-label="Share round" title="Copy direct link">
             <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
             <span class="hh-cb-btn-label">Share</span>
@@ -1052,17 +992,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
       renderModal();
     });
 
-    dlg.querySelector('[data-cb-toggle-audio]')?.addEventListener('click', () => {
-      if (isSpeaking) {
-        stopSpeech();
-        isSpeaking = false;
-      } else {
-        isSpeaking = true;
-        speakTextUk(getSpeakableText(round, st));
-      }
-      renderModal();
-    });
-
     dlg.querySelector('[data-cb-iwb-dates]')?.addEventListener('click', () => {
       hideDatesIwb = !hideDatesIwb;
       renderModal();
@@ -1076,8 +1005,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
     dlg.querySelectorAll('[data-cb-set-rung]').forEach((btn) => {
       btn.addEventListener('click', () => {
         activeRung = Number(btn.dataset.cbSetRung || 1);
-        stopSpeech();
-        isSpeaking = false;
         renderModal();
       });
     });
@@ -1087,8 +1014,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
         const nextIdx = Number(btn.dataset.cbSwitchEra || 0);
         if (nextIdx >= 0 && nextIdx < rounds.length) {
           activeRoundIdx = nextIdx;
-          stopSpeech();
-          isSpeaking = false;
           renderModal();
         }
       });
@@ -1099,8 +1024,6 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
         const nextIdx = Number(btn.dataset.cbNextEra || 0);
         if (nextIdx >= 0 && nextIdx < rounds.length) {
           activeRoundIdx = nextIdx;
-          stopSpeech();
-          isSpeaking = false;
           dlg.querySelector('.hh-cb-body')?.scrollTo?.({ top: 0, behavior: 'smooth' });
           renderModal();
         }

@@ -7,7 +7,7 @@
  */
 
 import { state } from './state.js';
-import { resolvePdfUrl } from './engine/assets.js';
+import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
 
 function makeKs2TwelvePageBook(unitId, shortTitle, title, period, enquiryTitles) {
   return {
@@ -2140,8 +2140,9 @@ export function getLessonTextbookLocator(unitId, lessonIndex = 0, lesson = null)
   return null;
 }
 
-// Internal Cache for Parsed Textbook Documents
+// Internal Cache for Parsed Textbook Documents & Unit JSON Data
 const parsedBookCache = new Map();
+const unitDataCache = new Map();
 
 // Active Reader State
 let currentReader = {
@@ -2156,7 +2157,10 @@ let currentReader = {
   panY: 0,
   isAudioPlaying: false,
   isAudioPaused: false,
-  audioUtterance: null,
+  audioEl: null,
+  audioPlaylist: [],
+  audioTrackIdx: 0,
+  audioRunId: 0,
   iframeLoaded: false,
   returnView: 'lessons',
   returnLessonIndex: null,
@@ -3415,23 +3419,201 @@ function applyIframeZoom(isAutoFit = false, immediate = false) {
   }
 }
 
-function toggleAudioNarration() {
-  const btnAudio = document.getElementById('reader-btn-audio');
-  const audioLabel = document.getElementById('reader-audio-label');
+async function loadReaderUnitData(unitId) {
+  const cleanId = String(unitId || '').trim();
+  if (!cleanId) return null;
+  if (typeof window !== 'undefined' && window.currentUnitData && window.currentUnitData.id === cleanId) {
+    return window.currentUnitData;
+  }
+  if (unitDataCache.has(cleanId)) return unitDataCache.get(cleanId);
+  try {
+    const res = await fetch(getAssetUrl(`/data/${encodeURIComponent(cleanId)}.json`));
+    if (!res.ok) {
+      unitDataCache.set(cleanId, null);
+      return null;
+    }
+    const json = await res.json();
+    unitDataCache.set(cleanId, json);
+    return json;
+  } catch (_) {
+    unitDataCache.set(cleanId, null);
+    return null;
+  }
+}
 
-  if (!('speechSynthesis' in window)) {
-    alert('Audio read-aloud is not supported on this web browser.');
+function normReaderTitle(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function resolveSpreadLessonAudioUrls(unitData) {
+  const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
+  if (!lessons.length) return [];
+
+  const ktData = TEXTBOOK_CATALOG[currentReader.unitId]?.keyTopics?.[currentReader.ktId];
+  if (!ktData || !Array.isArray(ktData.spreads)) return [];
+  const spreadObj =
+    currentReader.viewMode === 'single'
+      ? ktData.spreads.find((s) => Array.isArray(s.pages) && s.pages.includes(currentReader.singlePageIndex))
+      : ktData.spreads[currentReader.spreadIndex];
+  if (!spreadObj) return [];
+
+  const label = String(spreadObj.label || '').trim();
+  const subtitle = String(spreadObj.subtitle || '').trim();
+  const ktMatch = String(currentReader.ktId || '').match(/^KT(\d+)$/i);
+  const ktNum = ktMatch ? Number(ktMatch[1]) : null;
+  const pages = Array.isArray(spreadObj.pages) ? spreadObj.pages : [];
+  const isSingleLeft = currentReader.viewMode === 'single' && pages.length >= 2 && currentReader.singlePageIndex === pages[0];
+  const isSingleRight = currentReader.viewMode === 'single' && pages.length >= 2 && currentReader.singlePageIndex === pages[1];
+
+  let matchedLessons = [];
+
+  const ktDotMatch = label.match(/^KT\s*(\d+)\.(\d+)$/i);
+  const pairMatch = label.match(/^Enquiries?\s+0?(\d+)\s*[–-]\s*0?(\d+)$/i);
+  const spineEnqMatch = label.match(/^Spine\s*&\s*Enq\s+0?(\d+)$/i);
+  const singleMatch = label.match(/^(?:Lesson|Enquiry)\s+0?(\d+)$/i);
+  const spreadMatch = label.match(/^Spread\s+0?(\d+)$/i);
+
+  if (ktDotMatch) {
+    const k = Number(ktDotMatch[1]);
+    const n = Number(ktDotMatch[2]);
+    const byId = lessons.find((l) => new RegExp(`^lesson_${k}_${n}(?:$|_)`, 'i').test(String(l.id || '')));
+    if (byId) matchedLessons = [byId];
+  } else if (pairMatch) {
+    const a = Number(pairMatch[1]);
+    const b = Number(pairMatch[2]);
+    if (isSingleLeft && lessons[a - 1]) matchedLessons = [lessons[a - 1]];
+    else if (isSingleRight && lessons[b - 1]) matchedLessons = [lessons[b - 1]];
+    else matchedLessons = [lessons[a - 1], lessons[b - 1]].filter(Boolean);
+  } else if (spineEnqMatch) {
+    const n = Number(spineEnqMatch[1]);
+    if (!isSingleLeft && lessons[n - 1]) matchedLessons = [lessons[n - 1]];
+  } else if (singleMatch) {
+    const n = Number(singleMatch[1]);
+    if (ktNum) {
+      const byId = lessons.find((l) => new RegExp(`^lesson_${ktNum}_${n}(?:$|_)`, 'i').test(String(l.id || '')));
+      if (byId) matchedLessons = [byId];
+      else {
+        const ktPrefixLessons = lessons.filter((l) => new RegExp(`^lesson_${ktNum}_`, 'i').test(String(l.id || '')));
+        if (ktPrefixLessons[n - 1]) matchedLessons = [ktPrefixLessons[n - 1]];
+      }
+    }
+    if (!matchedLessons.length && lessons[n - 1]) matchedLessons = [lessons[n - 1]];
+  } else if (spreadMatch) {
+    const n = Number(spreadMatch[1]);
+    if (ktNum) {
+      const byId = lessons.find((l) => new RegExp(`^lesson_${ktNum}_${n}(?:$|_)`, 'i').test(String(l.id || '')));
+      if (byId) matchedLessons = [byId];
+    }
+    if (!matchedLessons.length && lessons[n - 1]) matchedLessons = [lessons[n - 1]];
+  }
+
+  if (!matchedLessons.length && subtitle) {
+    const normSub = normReaderTitle(subtitle);
+    const byTitle = lessons.find((l) => {
+      const nt = normReaderTitle(l.title);
+      return nt && (normSub.includes(nt) || nt.includes(normSub));
+    });
+    if (byTitle) matchedLessons = [byTitle];
+  }
+
+  const urls = [];
+  for (const lesson of matchedLessons) {
+    const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
+    for (let i = 0; i < blocks.length; i++) {
+      urls.push(getAssetUrl(`/audio/lessons/${currentReader.unitId}/${lesson.id}_b${i + 1}.mp3`));
+    }
+  }
+  return urls;
+}
+
+function pauseAllOtherAudioForReader(exceptEl = null) {
+  if (typeof window === 'undefined') return;
+  if (window.speechSynthesis && window.speechSynthesis.speaking) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch (_) {}
+  }
+  if (typeof document !== 'undefined') {
+    document.querySelectorAll('audio').forEach((el) => {
+      if (el !== exceptEl && !el.paused) {
+        try {
+          el.pause();
+        } catch (_) {}
+      }
+    });
+  }
+  for (const k of ['currentNarrativeAudio', '_activeStudioAudio', '__hrhCurrentAudio', '__hrhActiveTourAudio']) {
+    const a = window[k];
+    if (a && a !== exceptEl && typeof a.pause === 'function') {
+      try {
+        a.pause();
+      } catch (_) {}
+    }
+  }
+}
+
+function playReaderTrackAtIndex(idx, runId) {
+  if (runId !== currentReader.audioRunId) return;
+  const playlist = currentReader.audioPlaylist || [];
+  if (idx < 0 || idx >= playlist.length) {
+    stopAudioNarration();
     return;
   }
 
-  if (currentReader.isAudioPlaying) {
+  currentReader.audioTrackIdx = idx;
+  const btnAudio = document.getElementById('reader-btn-audio');
+  const audioLabel = document.getElementById('reader-audio-label');
+
+  if (currentReader.audioEl) {
+    try {
+      currentReader.audioEl.pause();
+    } catch (_) {}
+  }
+
+  const audio = new Audio(playlist[idx]);
+  currentReader.audioEl = audio;
+  pauseAllOtherAudioForReader(audio);
+  if (typeof window !== 'undefined') window.__hrhCurrentAudio = audio;
+
+  audio.addEventListener('play', () => {
+    if (runId !== currentReader.audioRunId) return;
+    currentReader.isAudioPlaying = true;
+    currentReader.isAudioPaused = false;
+    if (btnAudio) btnAudio.classList.add('audio-playing');
+    if (audioLabel) audioLabel.textContent = 'Reading...';
+  });
+
+  audio.addEventListener('ended', () => {
+    if (runId !== currentReader.audioRunId) return;
+    playReaderTrackAtIndex(idx + 1, runId);
+  });
+
+  audio.addEventListener('error', () => {
+    if (runId !== currentReader.audioRunId) return;
+    playReaderTrackAtIndex(idx + 1, runId);
+  });
+
+  audio.play().catch(() => {
+    if (runId === currentReader.audioRunId) stopAudioNarration();
+  });
+}
+
+async function toggleAudioNarration() {
+  const btnAudio = document.getElementById('reader-btn-audio');
+  const audioLabel = document.getElementById('reader-audio-label');
+
+  if (currentReader.isAudioPlaying && currentReader.audioEl) {
     if (currentReader.isAudioPaused) {
-      window.speechSynthesis.resume();
+      pauseAllOtherAudioForReader(currentReader.audioEl);
+      currentReader.audioEl.play().catch(() => stopAudioNarration());
       currentReader.isAudioPaused = false;
       if (audioLabel) audioLabel.textContent = 'Reading...';
       if (btnAudio) btnAudio.classList.add('audio-playing');
     } else {
-      window.speechSynthesis.pause();
+      currentReader.audioEl.pause();
       currentReader.isAudioPaused = true;
       if (audioLabel) audioLabel.textContent = 'Paused';
       if (btnAudio) btnAudio.classList.remove('audio-playing');
@@ -3439,55 +3621,46 @@ function toggleAudioNarration() {
     return;
   }
 
-  const iframe = document.getElementById('readerStageIframe');
-  if (!iframe || !iframe.contentDocument) return;
-
-  const doc = iframe.contentDocument;
-  const readableNodes = Array.from(
-    doc.querySelectorAll(
-      '.hdr-h2, .tb-lesson-banner h2, .enquiry-main-title, .lesson-title, .eq-txt, .tb-eq-line, .block-title, .act-kicker, .tb-act-title, .spread-stage-q, .tb-stage-q, .block-workbook-question, .prose-p, .prose-para, .single-reading-col p, .numbered-para, .section-title, .archival-body, .overview-blurb p, .cover-lead',
-    ),
-  )
-    .map((el) => el.textContent.replace(/\s+/g, ' ').trim())
-    .filter((txt) => txt.length > 0);
-
-  const fullText = readableNodes.join('. ');
-  if (!fullText) {
-    alert('No readable narrative prose found on this page.');
+  const unitData = await loadReaderUnitData(currentReader.unitId);
+  const playlist = resolveSpreadLessonAudioUrls(unitData);
+  if (!playlist.length) {
+    if (audioLabel) {
+      const resetLabel = currentReader.viewMode === 'dual' ? 'Read Spread' : 'Read Page';
+      audioLabel.textContent = 'Open an Enquiry spread';
+      setTimeout(() => {
+        if (!currentReader.isAudioPlaying && audioLabel) {
+          audioLabel.textContent = resetLabel;
+        }
+      }, 2200);
+    }
     return;
   }
 
-  window.speechSynthesis.cancel();
-
-  const utterance = new SpeechSynthesisUtterance(fullText);
-  utterance.rate = 0.95;
-  utterance.pitch = 1.0;
-
-  const voices = window.speechSynthesis.getVoices();
-  const gbVoice = voices.find((v) => v.lang.includes('en-GB') || v.lang.includes('en_GB'));
-  if (gbVoice) utterance.voice = gbVoice;
-
-  utterance.onstart = () => {
-    currentReader.isAudioPlaying = true;
-    currentReader.isAudioPaused = false;
-    if (btnAudio) btnAudio.classList.add('audio-playing');
-    if (audioLabel) audioLabel.textContent = 'Reading...';
-  };
-
-  utterance.onend = () => stopAudioNarration();
-  utterance.onerror = () => stopAudioNarration();
-
-  currentReader.audioUtterance = utterance;
-  window.speechSynthesis.speak(utterance);
+  currentReader.audioRunId += 1;
+  currentReader.audioPlaylist = playlist;
+  currentReader.audioTrackIdx = 0;
+  currentReader.isAudioPlaying = true;
+  currentReader.isAudioPaused = false;
+  if (btnAudio) btnAudio.classList.add('audio-playing');
+  if (audioLabel) audioLabel.textContent = 'Reading...';
+  playReaderTrackAtIndex(0, currentReader.audioRunId);
 }
 
 function stopAudioNarration() {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
+  currentReader.audioRunId += 1;
+  if (currentReader.audioEl) {
+    try {
+      currentReader.audioEl.pause();
+    } catch (_) {}
+    if (typeof window !== 'undefined' && window.__hrhCurrentAudio === currentReader.audioEl) {
+      window.__hrhCurrentAudio = null;
+    }
+    currentReader.audioEl = null;
   }
+  currentReader.audioPlaylist = [];
+  currentReader.audioTrackIdx = 0;
   currentReader.isAudioPlaying = false;
   currentReader.isAudioPaused = false;
-  currentReader.audioUtterance = null;
 
   const btnAudio = document.getElementById('reader-btn-audio');
   const audioLabel = document.getElementById('reader-audio-label');

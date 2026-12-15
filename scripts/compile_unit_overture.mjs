@@ -69,7 +69,7 @@ function validateOvertureSpec(unitId, spec) {
         checkImg(ci.image, `beat ${b.id || i + 1} compareImages[${ciIdx}]`);
       });
     }
-    if (!['male_historian', 'female_historian'].includes(b.voiceKey)) {
+    if (!['male_historian', 'female_historian', 'ks2_storyteller_male', 'ks2_storyteller_female'].includes(b.voiceKey)) {
       throw new Error(`[${unitId}] Beat ${b.id || i + 1}: invalid voiceKey ${b.voiceKey}`);
     }
     const text = String(b.text || '');
@@ -326,10 +326,11 @@ async function compileUnitOverture(unitId) {
 
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) throw new Error('No GEMINI_API_KEY resolved.');
-  const voiceIds = {
-    male_historian: await ensureHouseVoiceId(apiKey, 'male_historian'),
-    female_historian: await ensureHouseVoiceId(apiKey, 'female_historian'),
-  };
+  const usedVoiceKeys = [...new Set(spec.beats.map((b) => b.voiceKey))];
+  const voiceIds = {};
+  for (const vk of usedVoiceKeys) {
+    voiceIds[vk] = await ensureHouseVoiceId(apiKey, vk);
+  }
 
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   fs.mkdirSync(BEAT_CACHE_DIR, { recursive: true });
@@ -593,11 +594,12 @@ async function compileUnitOverture(unitId) {
     const secs = Math.round(totalDur) % 60;
     const durFmt = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
 
+    const usesKs2Voices = spec.beats.some((b) => String(b.voiceKey || '').startsWith('ks2_storyteller_'));
     const overtureTour = {
       mode: spec.mode || 'unit_cover_intro',
       isOverture: true,
       ...(spec.tone ? { tone: spec.tone } : {}),
-      voice: 'Two-Voice Documentary Overture',
+      voice: usesKs2Voices ? 'Two-Voice KS2 Storyteller Overture' : 'Two-Voice Documentary Overture',
       ctaLabel: `${spec.ctaLabel || 'Unit Trailer · The Big Story'} (${durFmt})`,
       matchSourceIds: spec.matchSourceIds,
       title: spec.title,
@@ -631,13 +633,67 @@ async function compileUnitOverture(unitId) {
   }
 }
 
-const unitArg = process.argv[2];
-if (!unitArg) {
-  console.error('Usage: node scripts/compile_unit_overture.mjs <unit_id>');
+async function prewarmMultiUnitOvertures(unitIds) {
+  const apiKey = resolveGeminiApiKey();
+  if (!apiKey) throw new Error('No GEMINI_API_KEY resolved.');
+  fs.mkdirSync(BEAT_CACHE_DIR, { recursive: true });
+  const voiceCache = {};
+  const byVoice = new Map();
+
+  for (const unitId of unitIds) {
+    const specPath = path.join(ROOT, 'data', 'unit_overtures_specs', `${unitId}.json`);
+    if (!fs.existsSync(specPath)) throw new Error(`Missing overture spec: ${specPath}`);
+    const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
+    validateOvertureSpec(unitId, spec);
+    for (let i = 0; i < spec.beats.length; i++) {
+      const b = spec.beats[i];
+      if (!voiceCache[b.voiceKey]) {
+        voiceCache[b.voiceKey] = await ensureHouseVoiceId(apiKey, b.voiceKey);
+      }
+      const vId = voiceCache[b.voiceKey];
+      const spokenSource = String(b.ttsText || b.text || '');
+      const hash = crypto
+        .createHash('sha256')
+        .update(JSON.stringify({ vId, style: b.style, text: spokenSource }))
+        .digest('hex')
+        .slice(0, 16);
+      const cachedWav = path.join(BEAT_CACHE_DIR, `${spec.id}_${b.id}_${hash}.wav`);
+      if (fs.existsSync(cachedWav)) continue;
+      if (!byVoice.has(vId)) byVoice.set(vId, { voiceKey: b.voiceKey, jobs: [] });
+      byVoice.get(vId).jobs.push({
+        id: `${unitId}:${b.id}`,
+        voiceKey: b.voiceKey,
+        style: b.style,
+        spokenText: expandBritishDatesForSpeech(spokenSource),
+        outWavPath: cachedWav,
+      });
+    }
+  }
+
+  if (byVoice.size > 0) {
+    const total = Array.from(byVoice.values()).reduce((sum, x) => sum + x.jobs.length, 0);
+    console.log(`🚀 Multi-Unit Overture Batch Pre-warm: ${total} beat(s) across ${byVoice.size} voice(s)...`);
+    await Promise.all(
+      Array.from(byVoice.entries()).map(([vId, entry]) =>
+        synthesizeBatchBeats(apiKey, vId, entry.jobs, `multi-${entry.voiceKey}`)
+      )
+    );
+    console.log('✅ Multi-Unit Overture Batch Pre-warm complete!');
+  }
+
+  for (const unitId of unitIds) {
+    await compileUnitOverture(unitId);
+  }
+}
+
+const unitArgs = process.argv.slice(2).filter((a) => !a.startsWith('-'));
+if (unitArgs.length === 0) {
+  console.error('Usage: node scripts/compile_unit_overture.mjs <unit_id> [<unit_id_2> ...]');
   process.exit(1);
 }
 
-compileUnitOverture(unitArg).catch((err) => {
+const runner = unitArgs.length > 1 ? prewarmMultiUnitOvertures(unitArgs) : compileUnitOverture(unitArgs[0]);
+runner.catch((err) => {
   console.error('ERROR:', err.message);
   process.exit(1);
 });

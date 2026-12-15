@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "voicePair": [
+    "ks2_storyteller_female",
+    "ks2_storyteller_male"
+  ],
+  "cards": {
+    "ks2_stone_to_iron_age::cheddar man (c. 8000 bc)": {
+      "audio": "/audio/ks2_cards/ks2_stone_to_iron_age__cheddar_man_c_8000_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 52.8
+    },
+    "ks2_stone_to_iron_age::the star carr hunter-gatherers (c. 9000 bc)": {
+      "audio": "/audio/ks2_cards/ks2_stone_to_iron_age__the_star_carr_hunter_gatherers_c_9000_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 43.9
+    },
+    "ks2_stone_to_iron_age::the skara brae villagers (c. 3100–2500 bc)": {
+      "audio": "/audio/ks2_cards/ks2_stone_to_iron_age__the_skara_brae_villagers_c_3100_2500_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 47.7
+    },
+    "ks2_stone_to_iron_age::the amesbury archer (c. 2300 bc)": {
+      "audio": "/audio/ks2_cards/ks2_stone_to_iron_age__the_amesbury_archer_c_2300_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 49.5
+    },
+    "ks2_stone_to_iron_age::the must farm families (c. 900 bc)": {
+      "audio": "/audio/ks2_cards/ks2_stone_to_iron_age__the_must_farm_families_c_900_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 47.9
+    },
+    "ks2_stone_to_iron_age::iron age celtic craftworkers & chieftains (c. 400 bc–ad 43)": {
+      "audio": "/audio/ks2_cards/ks2_stone_to_iron_age__iron_age_celtic_craftworkers_chieftains_c_400_bc_ad_43.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 55.9
+    },
+    "ks2_ancient_egypt::king narmer (c. 3100 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_egypt__king_narmer_c_3100_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 42.4
+    },
+    "ks2_ancient_egypt::pharaoh khufu & architect imhotep (c. 2670–2560 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_egypt__pharaoh_khufu_architect_imhotep_c_2670_2560_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 52.5
+    },
+    "ks2_ancient_egypt::pharaoh hatshepsut (c. 1507–1458 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_egypt__pharaoh_hatshepsut_c_1507_1458_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 43.9
+    },
+    "ks2_ancient_egypt::pharaoh ramesses ii (c. 1303–1213 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_egypt__pharaoh_ramesses_ii_c_1303_1213_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 45
+    },
+    "ks2_ancient_egypt::pharaoh tutankhamun (c. 1341–1323 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_egypt__pharaoh_tutankhamun_c_1341_1323_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 48.5
+    },
+    "ks2_ancient_egypt::queen cleopatra vii (69–30 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_egypt__queen_cleopatra_vii_69_30_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 41.5
+    },
+    "ks2_ancient_greece::pericles of athens (c. 495–429 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_greece__pericles_of_athens_c_495_429_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 52.8
+    },
+    "ks2_ancient_greece::king leonidas & themistocles (480 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_greece__king_leonidas_themistocles_480_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 53
+    },
+    "ks2_ancient_greece::socrates (c. 470–399 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_greece__socrates_c_470_399_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 44.6
+    },
+    "ks2_ancient_greece::aristotle (384–322 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_greece__aristotle_384_322_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 47
+    },
+    "ks2_ancient_greece::hippocrates of kos (c. 460–370 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_greece__hippocrates_of_kos_c_460_370_bc.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 49.2
+    },
+    "ks2_ancient_greece::alexander the great (356–323 bc)": {
+      "audio": "/audio/ks2_cards/ks2_ancient_greece__alexander_the_great_356_323_bc.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 46.7
+    },
+    "ks2_romans::julius caesar": {
+      "audio": "/audio/ks2_cards/ks2_romans__julius_caesar.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 45.5
+    },
+    "ks2_romans::emperor claudius": {
+      "audio": "/audio/ks2_cards/ks2_romans__emperor_claudius.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 40.3
+    },
+    "ks2_romans::queen boudicca": {
+      "audio": "/audio/ks2_cards/ks2_romans__queen_boudicca.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 44.7
+    },
+    "ks2_romans::emperor hadrian": {
+      "audio": "/audio/ks2_cards/ks2_romans__emperor_hadrian.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 29.4
+    },
+    "ks2_romans::claudia severa": {
+      "audio": "/audio/ks2_cards/ks2_romans__claudia_severa.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 32.3
+    },
+    "ks2_romans::regina & barates of palmyra": {
+      "audio": "/audio/ks2_cards/ks2_romans__regina_barates_of_palmyra.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 28.4
+    },
+    "ks2_anglo_saxons_vikings::king raedwald of east anglia & edith pretty": {
+      "audio": "/audio/ks2_cards/ks2_anglo_saxons_vikings__king_raedwald_of_east_anglia_edith_pretty.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 69.8
+    },
+    "ks2_anglo_saxons_vikings::the venerable bede": {
+      "audio": "/audio/ks2_cards/ks2_anglo_saxons_vikings__the_venerable_bede.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 50.2
+    },
+    "ks2_anglo_saxons_vikings::king alfred the great": {
+      "audio": "/audio/ks2_cards/ks2_anglo_saxons_vikings__king_alfred_the_great.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 49.9
+    },
+    "ks2_anglo_saxons_vikings::aethelflaed, lady of the mercians": {
+      "audio": "/audio/ks2_cards/ks2_anglo_saxons_vikings__aethelflaed_lady_of_the_mercians.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 46.6
+    },
+    "ks2_anglo_saxons_vikings::king athelstan": {
+      "audio": "/audio/ks2_cards/ks2_anglo_saxons_vikings__king_athelstan.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 48.9
+    },
+    "ks2_anglo_saxons_vikings::king cnut & queen emma": {
+      "audio": "/audio/ks2_cards/ks2_anglo_saxons_vikings__king_cnut_queen_emma.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 58.1
+    },
+    "ks2_early_islamic_baghdad::caliph abu ja'far al-mansur (ad 714–775)": {
+      "audio": "/audio/ks2_cards/ks2_early_islamic_baghdad__caliph_abu_ja_far_al_mansur_ad_714_775.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 49
+    },
+    "ks2_early_islamic_baghdad::caliph harun al-rashid & queen zubayda (c. ad 766–831)": {
+      "audio": "/audio/ks2_cards/ks2_early_islamic_baghdad__caliph_harun_al_rashid_queen_zubayda_c_ad_766_831.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 55
+    },
+    "ks2_early_islamic_baghdad::muhammad ibn musa al-khwarizmi (c. ad 780–850)": {
+      "audio": "/audio/ks2_cards/ks2_early_islamic_baghdad__muhammad_ibn_musa_al_khwarizmi_c_ad_780_850.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 49.5
+    },
+    "ks2_early_islamic_baghdad::fatima al-fihri & mariam al-asturlabi (9th–10th century ad)": {
+      "audio": "/audio/ks2_cards/ks2_early_islamic_baghdad__fatima_al_fihri_mariam_al_asturlabi_9th_10th_century_ad.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 54.8
+    },
+    "ks2_early_islamic_baghdad::ibn al-haytham (alhazen, c. ad 965–1040)": {
+      "audio": "/audio/ks2_cards/ks2_early_islamic_baghdad__ibn_al_haytham_alhazen_c_ad_965_1040.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 51.5
+    },
+    "ks2_early_islamic_baghdad::al-razi & al-zahrawi (9th–10th century ad)": {
+      "audio": "/audio/ks2_cards/ks2_early_islamic_baghdad__al_razi_al_zahrawi_9th_10th_century_ad.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 48.5
+    },
+    "ks2_maya_civilisation::king k'inich janaab' pakal of palenque (ad 603–683)": {
+      "audio": "/audio/ks2_cards/ks2_maya_civilisation__king_k_inich_janaab_pakal_of_palenque_ad_603_683.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 51.3
+    },
+    "ks2_maya_civilisation::lady six sky & royal maya queens (7th–8th century ad)": {
+      "audio": "/audio/ks2_cards/ks2_maya_civilisation__lady_six_sky_royal_maya_queens_7th_8th_century_ad.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 49.8
+    },
+    "ks2_maya_civilisation::jasaw chan k'awiil i of tikal (r. ad 682–734)": {
+      "audio": "/audio/ks2_cards/ks2_maya_civilisation__jasaw_chan_k_awiil_i_of_tikal_r_ad_682_734.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 51.6
+    },
+    "ks2_maya_civilisation::classic maya scribes & astronomers (c. ad 300–900)": {
+      "audio": "/audio/ks2_cards/ks2_maya_civilisation__classic_maya_scribes_astronomers_c_ad_300_900.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 43.2
+    },
+    "ks2_maya_civilisation::frederick catherwood & maya rediscovery (1799–1854)": {
+      "audio": "/audio/ks2_cards/ks2_maya_civilisation__frederick_catherwood_maya_rediscovery_1799_1854.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 51.7
+    },
+    "ks2_maya_civilisation::living maya weavers, farmers & scholars today": {
+      "audio": "/audio/ks2_cards/ks2_maya_civilisation__living_maya_weavers_farmers_scholars_today.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 49.4
+    },
+    "ks2_kingdom_of_benin::oba ewuare the great (r. c. ad 1440–1473)": {
+      "audio": "/audio/ks2_cards/ks2_kingdom_of_benin__oba_ewuare_the_great_r_c_ad_1440_1473.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 47.1
+    },
+    "ks2_kingdom_of_benin::queen mother (iyoba) idia (c. ad 1500–1550)": {
+      "audio": "/audio/ks2_cards/ks2_kingdom_of_benin__queen_mother_iyoba_idia_c_ad_1500_1550.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 41.3
+    },
+    "ks2_kingdom_of_benin::oba esigie (r. c. ad 1504–1550)": {
+      "audio": "/audio/ks2_cards/ks2_kingdom_of_benin__oba_esigie_r_c_ad_1504_1550.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 47.7
+    },
+    "ks2_kingdom_of_benin::the royal brass-casters’ guild of igun street (igun eronmwon)": {
+      "audio": "/audio/ks2_cards/ks2_kingdom_of_benin__the_royal_brass_casters_guild_of_igun_street_igun_eronmwon.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 45
+    },
+    "ks2_kingdom_of_benin::oba ovonramwen nogbaisi (r. ad 1888–1914)": {
+      "audio": "/audio/ks2_cards/ks2_kingdom_of_benin__oba_ovonramwen_nogbaisi_r_ad_1888_1914.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 52.1
+    },
+    "ks2_kingdom_of_benin::oba ewuare ii and living edo restitution champions (2016–present)": {
+      "audio": "/audio/ks2_cards/ks2_kingdom_of_benin__oba_ewuare_ii_and_living_edo_restitution_champions_2016_present.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 45.4
+    },
+    "ks2_victorian_britain::queen victoria (1819–1901)": {
+      "audio": "/audio/ks2_cards/ks2_victorian_britain__queen_victoria_1819_1901.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 47.8
+    },
+    "ks2_victorian_britain::isambard kingdom brunel (1806–1859)": {
+      "audio": "/audio/ks2_cards/ks2_victorian_britain__isambard_kingdom_brunel_1806_1859.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 39.4
+    },
+    "ks2_victorian_britain::anthony ashley-cooper, 7th earl of shaftesbury (1801–1885)": {
+      "audio": "/audio/ks2_cards/ks2_victorian_britain__anthony_ashley_cooper_7th_earl_of_shaftesbury_1801_1885.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 52.9
+    },
+    "ks2_victorian_britain::dr thomas john barnardo (1845–1905)": {
+      "audio": "/audio/ks2_cards/ks2_victorian_britain__dr_thomas_john_barnardo_1845_1905.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 42.5
+    },
+    "ks2_victorian_britain::mary seacole (1805–1881)": {
+      "audio": "/audio/ks2_cards/ks2_victorian_britain__mary_seacole_1805_1881.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 49.7
+    },
+    "ks2_victorian_britain::ada lovelace (1815–1852)": {
+      "audio": "/audio/ks2_cards/ks2_victorian_britain__ada_lovelace_1815_1852.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 37.9
+    },
+    "ks2_crime_and_punishment::king alfred the great (ad 849–899)": {
+      "audio": "/audio/ks2_cards/ks2_crime_and_punishment__king_alfred_the_great_ad_849_899.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 44.5
+    },
+    "ks2_crime_and_punishment::king henry ii (ad 1133–1189)": {
+      "audio": "/audio/ks2_cards/ks2_crime_and_punishment__king_henry_ii_ad_1133_1189.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 44.5
+    },
+    "ks2_crime_and_punishment::guy fawkes and the 1605 conspirators (1570–1606)": {
+      "audio": "/audio/ks2_cards/ks2_crime_and_punishment__guy_fawkes_and_the_1605_conspirators_1570_1606.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 52.7
+    },
+    "ks2_crime_and_punishment::elizabeth fry (1780–1845)": {
+      "audio": "/audio/ks2_cards/ks2_crime_and_punishment__elizabeth_fry_1780_1845.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 43.1
+    },
+    "ks2_crime_and_punishment::sir robert peel (1788–1850)": {
+      "audio": "/audio/ks2_cards/ks2_crime_and_punishment__sir_robert_peel_1788_1850.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 45.3
+    },
+    "ks2_crime_and_punishment::professor sir alec jeffreys (b. 1950)": {
+      "audio": "/audio/ks2_cards/ks2_crime_and_punishment__professor_sir_alec_jeffreys_b_1950.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 46.5
+    },
+    "ks2_local_history_detective::king william i and the 1086 domesday commissioners": {
+      "audio": "/audio/ks2_cards/ks2_local_history_detective__king_william_i_and_the_1086_domesday_commissioners.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 56.4
+    },
+    "ks2_local_history_detective::major-general william roy (1726–1790)": {
+      "audio": "/audio/ks2_cards/ks2_local_history_detective__major_general_william_roy_1726_1790.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 47.6
+    },
+    "ks2_local_history_detective::dr william farr (1807–1883)": {
+      "audio": "/audio/ks2_cards/ks2_local_history_detective__dr_william_farr_1807_1883.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 53.2
+    },
+    "ks2_local_history_detective::octavia hill (1838–1912)": {
+      "audio": "/audio/ks2_cards/ks2_local_history_detective__octavia_hill_1838_1912.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 48.2
+    },
+    "ks2_local_history_detective::major-general sir fabian ware (1869–1949)": {
+      "audio": "/audio/ks2_cards/ks2_local_history_detective__major_general_sir_fabian_ware_1869_1949.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 47.7
+    },
+    "ks2_local_history_detective::community archivists and oral historians (1947–present)": {
+      "audio": "/audio/ks2_cards/ks2_local_history_detective__community_archivists_and_oral_historians_1947_present.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 48
+    },
+    "ks2_ww2::neville chamberlain": {
+      "audio": "/audio/ks2_cards/ks2_ww2__neville_chamberlain.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 51.1
+    },
+    "ks2_ww2::winston churchill": {
+      "audio": "/audio/ks2_cards/ks2_ww2__winston_churchill.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 29
+    },
+    "ks2_ww2::adolf hitler": {
+      "audio": "/audio/ks2_cards/ks2_ww2__adolf_hitler.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 35
+    },
+    "ks2_ww2::vera schaufeld (vera löwyová)": {
+      "audio": "/audio/ks2_cards/ks2_ww2__vera_schaufeld_vera_l_wyov.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 38.2
+    },
+    "ks2_ww2::sir nicholas winton": {
+      "audio": "/audio/ks2_cards/ks2_ww2__sir_nicholas_winton.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 42.2
+    },
+    "ks2_ww2::trevor chadwick & doreen warriner": {
+      "audio": "/audio/ks2_cards/ks2_ww2__trevor_chadwick_doreen_warriner.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 36
+    },
+    "ks2_ww2::princess elizabeth": {
+      "audio": "/audio/ks2_cards/ks2_ww2__princess_elizabeth.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 32.7
+    },
+    "ks2_ww2::maureen dunlop": {
+      "audio": "/audio/ks2_cards/ks2_ww2__maureen_dunlop.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 34.4
+    },
+    "ks2_ww2::alan turing": {
+      "audio": "/audio/ks2_cards/ks2_ww2__alan_turing.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 29.2
+    },
+    "ks2_ww2::sir ben helfgott & arek hersh mbe": {
+      "audio": "/audio/ks2_cards/ks2_ww2__sir_ben_helfgott_arek_hersh_mbe.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 43.9
+    },
+    "ks2_ww2::air raid precautions (arp), afs & wvs": {
+      "audio": "/audio/ks2_cards/ks2_ww2__air_raid_precautions_arp_afs_wvs.mp3",
+      "voiceKey": "ks2_storyteller_female",
+      "durationSec": 30.4
+    },
+    "ks2_ww2::women's land army (wla) & wartime women workers": {
+      "audio": "/audio/ks2_cards/ks2_ww2__women_s_land_army_wla_wartime_women_workers.mp3",
+      "voiceKey": "ks2_storyteller_male",
+      "durationSec": 41.4
+    }
+  }
+}

@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY • VICTORIAN BRITAIN",
   "image": "/units/ks2_victorian_britain/assets/banner_unit_hero.jpg",
   "credit": "Archival prints, photography & museum artefacts: Auckland War Memorial Museum (CC BY 2.0 / 4.0), Queen Street Mill Burnley (CC BY-SA 3.0), Portable Antiquities Scheme (CC BY 2.0), Bremerhaven School Historical Museum (CC BY 3.0) & UK Heritage Collections",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • 1837–1901",
     "title": "Victorian Britain",
@@ -36,12 +36,36 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Victoria, Railways & Shrinking Britain" },
-      { "index": 1, "num": "2", "title": "Cotton Mills & Children Underground" },
-      { "index": 2, "num": "3", "title": "Workhouses, Ragged Schools & Reform" },
-      { "index": 3, "num": "4", "title": "Inside a Victorian Classroom" },
-      { "index": 4, "num": "5", "title": "Crystal Palace & Inventions" },
-      { "index": 5, "num": "6", "title": "Rich & Poor Homes & Seaside" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Victoria, Railways & Shrinking Britain"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Cotton Mills & Children Underground"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Workhouses, Ragged Schools & Reform"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Inside a Victorian Classroom"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Crystal Palace & Inventions"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Rich & Poor Homes & Seaside"
+      }
     ]
   },
   "beats": [
@@ -49,41 +73,38 @@
       "id": "b1",
       "label": "1. Steaming Out of Paddington",
       "eraBadge": "RAILWAY AGE • 1837–1901",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "energetic, vivid British documentary storyteller amid swirling station crowds and steam locomotives, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_victorian_britain/assets/banner_unit_hero.jpg",
       "objectPosition": "38% 52%",
       "startScale": 1.82,
       "scale": 1.44,
       "originX": 38,
       "originY": 52,
-      "pauseAfterSec": 0.1,
-      "text": "Hissing iron locomotives roar beneath glass arches at Paddington Station. When Queen Victoria took the throne in 1837, journeys still moved at walking pace—yet within one lifetime, steel rails shrank Britain forever.",
-      "ttsText": "Hissing iron locomotives roar beneath glass arches at Paddington Station. When Queen Victoria took the throne in eighteen thirty-seven, journeys still moved at walking pace—yet within one lifetime, steel rails shrank Britain forever."
+      "text": "Hissing iron trains roar beneath glass arches at Paddington Station. When Queen Victoria took the throne in 1837, journeys moved at walking pace—not for long!"
     },
     {
       "id": "b2",
       "label": "2. Keeping Railway Time",
       "eraBadge": "NEW CLOCKS • POCKET WATCH",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "sharp, lively British female curator highlighting a Birmingham silver pocket watch and brass key, crisp broadcast volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_victorian_britain/museum/museum_01_silver_pocket_watch_chain.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Before trains arrived, Bristol kept a different time from London by ten minutes. Look closely at the little brass key dangling beside this 1872 silver pocket watch—why did timetables force every town in Britain onto one single clock?"
+      "text": "Before trains arrived, Bristol kept a different time from London by ten minutes. Why did railway timetables put every British town onto one single clock?"
     },
     {
       "id": "b3",
       "label": "3. Mills & Flying Shuttles",
       "eraBadge": "FACTORIES • COTTONOPOLIS",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "brisk, steady British documentary narrator contrasting smoking Lancashire chimneys with a polished hardwood shuttle, clear volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
       "compareImages": [
         {
@@ -98,16 +119,15 @@
         }
       ],
       "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "Inside deafening Cottonopolis weaving sheds, wooden shuttles like this blurred back and forth faster than eyes could follow—while children crawled beneath clattering looms and pulled coal tubs underground."
+      "text": "Inside roaring cotton mills, wooden shuttles flew faster than eyes could follow—while children crawled under looms and pulled coal tubs underground."
     },
     {
       "id": "b4",
       "label": "4. Workhouses & Reformers",
       "eraBadge": "THE WORKHOUSE • THREE PENCE",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "thoughtful, compassionate British female curator pairing brick workhouse wings with a worn Birmingham relief token, warm steady volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_victorian_britain/museum/museum_03_birmingham_workhouse_token.jpg",
       "compareImages": [
         {
@@ -122,16 +142,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "When hardship struck, families feared the stern brick gates of the workhouse. Why stamp copper tokens reading “One Pound of Bread for the Poor” instead of handing out ordinary silver shillings?"
+      "text": "When hard times hit, families feared the brick gates of the workhouse. Why stamp copper bread tokens instead of paying ordinary silver coins?"
     },
     {
       "id": "b5",
       "label": "5. Schools & Stitched Samplers",
       "eraBadge": "SCHOOLS • 1838–1870",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "warm, attentive British documentary narrator pairing tall schoolroom windows with ten-year-old Eliza's 1838 needlework, clear volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_victorian_britain/museum/museum_04_eliza_griffiths_sampler_1838.jpg",
       "compareImages": [
         {
@@ -146,16 +165,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Thanks to Lord Shaftesbury, Dr Barnardo, and the 1870 Education Act, millions swapped factory shifts for school desks—yet decades earlier, ten-year-old Eliza Griffiths stitched her whole alphabet and poetry by hand onto linen."
+      "text": "Thanks to reformers and the 1870 Education Act, millions swapped factory shifts for school desks. Ten-year-old Eliza Griffiths stitched this alphabet sampler in school."
     },
     {
       "id": "b6",
       "label": "6. Crystal Palace, 1851",
       "eraBadge": "GREAT EXHIBITION • 1851",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "dazzled, bright British female curator gazing down Hyde Park's giant glass hall, energetic crisp volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -163,91 +181,25 @@
       "originX": 50,
       "originY": 48,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "In 1851, six million visitors stepped inside the glittering Crystal Palace to marvel at steam engines, electric telegraphs, and Ada Lovelace’s age of invention."
+      "text": "In 1851, six million visitors stepped inside the glittering Crystal Palace to marvel at steam engines, electric telegraphs, and bold new inventions."
     },
     {
       "id": "b7",
-      "label": "7. Twin Photos in 3-D",
-      "eraBadge": "NEW MEDIA • STEREOSCOPE",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "delighted, curious British documentary narrator inspecting twin-lens wooden parlour viewers, clear steady volume, zero whispering",
-      "image": "/images/ks2_victorian_britain/museum/museum_05_victorian_stereoscope_cards.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Even Victorian living rooms went high-tech! Slide two nearly matching photographs behind these twin glass lenses—how did a simple wooden viewer trick human eyes into seeing distant mountains in three dimensions?"
-    },
-    {
-      "id": "b8",
-      "label": "8. Brass Bands & Seaside Piers",
-      "eraBadge": "SEASIDE • 1870s–1901",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "cheerful, nostalgic British female curator strolling out across Victorian seaside piers, bright clear volume, zero whispering",
-      "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.06,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 50,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Cheap weekend trains and new Bank Holidays carried mill families all the way to Blackpool and Brighton piers, turning fish and chips, football, and brass bands into everyday British life."
-    },
-    {
-      "id": "b9",
-      "label": "9. Gaslight & Back-to-Backs",
-      "eraBadge": "TWO BRITAIN WORLDS • 1850–1901",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "measured, empathetic British documentary narrator viewing crowded brick courtyard terraces, steady warm volume, zero whispering",
-      "image": "/units/ks2_victorian_britain/assets/birmingham_back_to_backs_courtyard.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.06,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 50,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "Yet behind grand town halls, cramped back-to-back brick courtyards and soot-darkened kitchens reminded everyone how sharply rich and poor lives differed."
-    },
-    {
-      "id": "b10",
-      "label": "10. Ironing Without Sockets",
-      "eraBadge": "HOME LABOUR • CAST-IRON BOX",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "quiet, thoughtful British female curator slowing down over a heavy cast-iron laundry iron, warm steady volume, zero whispering",
-      "image": "/images/ks2_victorian_britain/museum/museum_06_victorian_box_flat_iron.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Notice the swinging gate at the back of this heavy cast-iron laundry box. Before electric plugs existed anywhere, glowing iron slugs baked inside coal fires kept shirts crisp—showing how exhausting ordinary Victorian housework stayed."
-    },
-    {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "label": "7. The Big Question",
       "eraBadge": "1837–1901 • STEP ONTO THE PLATFORM",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "resonant, encouraging British documentary narrator returning to Paddington platform, clear warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_victorian_britain/assets/banner_unit_hero.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.44,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 50,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So was Queen Victoria’s sixty-three-year reign driven mostly by proud machines and iron rails—or by reformers, factory workers, and children changing daily life? Step onto the Victorian platform and test who really built the modern world."
+      "text": "So was Victorian Britain shaped mostly by roaring machines—or by reformers, workers, and children changing everyday life? Step onto the platform and decide!"
     }
   ]
 }

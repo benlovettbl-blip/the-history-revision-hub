@@ -120,7 +120,7 @@ function auditVisualIntegrity(unitId, spec, rightsByPath, strictVisuals) {
       if (Array.isArray(b.compareImages)) {
         b.compareImages.forEach((ci, cIdx) => checkReg(ci?.src, `b${idx}.compareImages[${cIdx}]`));
       }
-      if (idx >= 2 && idx <= 6) {
+      if (idx >= 2 && idx < lesson.beats.length - 1) {
         if (b.image === heroImg) {
           errors.push(`[${unitId}/${lesson.lessonId}] b${idx}: reuses hero b0 image (${heroImg})`);
         }
@@ -187,9 +187,11 @@ function validateCinemaUnitSpec(unitId, spec) {
   if (!spec || !Array.isArray(spec.lessons) || spec.lessons.length === 0) {
     throw new Error(`[${unitId}] Invalid spec: expected non-empty lessons array.`);
   }
+  const isKs2 = String(unitId || '').startsWith('ks2_');
+  const minBeats = isKs2 ? 6 : 9;
   for (const lesson of spec.lessons) {
-    if (!lesson.lessonId || !lesson.num || !Array.isArray(lesson.beats) || lesson.beats.length < 9 || lesson.beats.length > 10) {
-      throw new Error(`[${unitId}/${lesson.lessonId || '?'}] Must define num and 9 or 10 beats.`);
+    if (!lesson.lessonId || !lesson.num || !Array.isArray(lesson.beats) || lesson.beats.length < minBeats || lesson.beats.length > 10) {
+      throw new Error(`[${unitId}/${lesson.lessonId || '?'}] Must define num and ${minBeats}..10 beats.`);
     }
     const coverImg = String(lesson.cover?.image || '').trim();
     if (!coverImg) throw new Error(`[${unitId}/${lesson.lessonId}] Missing cover.image`);
@@ -202,7 +204,7 @@ function validateCinemaUnitSpec(unitId, spec) {
       throw new Error(`[${unitId}/${lesson.lessonId}] Forbidden term detected in spec.`);
     }
     lesson.beats.forEach((b, idx) => {
-      if (!['female_historian', 'male_historian'].includes(b.voiceKey)) {
+      if (!['female_historian', 'male_historian', 'ks2_storyteller_female', 'ks2_storyteller_male'].includes(b.voiceKey)) {
         throw new Error(`[${unitId}/${lesson.lessonId}] Beat ${idx + 1}: invalid voiceKey '${b.voiceKey}'`);
       }
       if (!b.style || !b.text) {
@@ -401,7 +403,15 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map(), versionTag = 
       return {
         id: b.id || `b${idx + 1}`,
         label: b.label,
-        speaker: b.speaker || (b.voiceKey === 'male_historian' ? 'Historian' : 'Close Eye'),
+        speaker:
+          b.speaker ||
+          (b.voiceKey === 'male_historian'
+            ? 'Historian'
+            : b.voiceKey === 'ks2_storyteller_male'
+              ? 'Explorer'
+              : b.voiceKey === 'ks2_storyteller_female'
+                ? 'Storyteller'
+                : 'Close Eye'),
         voiceKey: b.voiceKey,
         image: b.image,
         caption: b.caption,
@@ -441,7 +451,7 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map(), versionTag = 
   }
 }
 
-async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisuals = false) {
+async function compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals = false) {
   const specPath = path.join(ROOT, 'data', 'quick_story_cinema', `${unitId}.json`);
   if (!fs.existsSync(specPath)) {
     throw new Error(`Cinema spec not found: ${specPath}`);
@@ -500,12 +510,20 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
   if (dryRun) return 0;
 
   if (missingJobs.length > 0) {
-    const maleJobs = missingJobs.filter((j) => j.vKey === 'male_historian');
-    const femaleJobs = missingJobs.filter((j) => j.vKey !== 'male_historian');
-    await Promise.all([
-      runBatchQueue(apiKey, maleId, maleJobs, `${unitId}-M`),
-      runBatchQueue(apiKey, femaleId, femaleJobs, `${unitId}-F`),
-    ]);
+    const byVoiceKey = new Map();
+    for (const j of missingJobs) {
+      if (!byVoiceKey.has(j.vKey)) byVoiceKey.set(j.vKey, []);
+      byVoiceKey.get(j.vKey).push(j);
+    }
+    const entries = Array.from(byVoiceKey.entries());
+    for (const [vKey] of entries) {
+      if (!voiceIdMap.has(vKey)) {
+        voiceIdMap.set(vKey, await ensureHouseVoiceId(apiKey, vKey));
+      }
+    }
+    await Promise.all(
+      entries.map(([vKey, jobs]) => runBatchQueue(apiKey, voiceIdMap.get(vKey), jobs, `${unitId}-${vKey}`))
+    );
   }
 
   const nextUnitHashes = {};
@@ -601,18 +619,15 @@ async function main() {
   }
 
   let apiKey = null;
-  let maleId = null;
-  let femaleId = null;
+  const voiceIdMap = new Map();
   if (!dryRun) {
     apiKey = resolveGeminiApiKey();
     if (!apiKey) throw new Error('Missing GEMINI_API_KEY.');
-    maleId = await ensureHouseVoiceId(apiKey, 'male_historian');
-    femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
   }
 
   let totalRebuilt = 0;
   for (const unitId of unitIds) {
-    totalRebuilt += await compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisuals);
+    totalRebuilt += await compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals);
   }
 
   if (!dryRun && !noR2 && totalRebuilt > 0) {

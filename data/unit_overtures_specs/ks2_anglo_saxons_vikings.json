@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY • ANGLO-SAXONS & VIKINGS",
   "image": "/units/ks2_anglo_saxons_vikings/assets/banner_unit_hero.jpg",
   "credit": "Archival site photography & museum artefacts: The British Museum (CC BY-SA 2.0 / 4.0), Swedish History Museum (CC BY 2.0 / CC BY-SA 4.0), Bayeux Museum (PD) & Historic British Heritage Sites",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • AD 410–1066",
     "title": "Anglo-Saxons & Vikings",
@@ -36,12 +36,36 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Angles, Saxons & Jutes Settle" },
-      { "index": 1, "num": "2", "title": "Sutton Hoo & Monasteries" },
-      { "index": 2, "num": "3", "title": "Viking Longships & Lindisfarne" },
-      { "index": 3, "num": "4", "title": "Alfred the Great & The Danelaw" },
-      { "index": 4, "num": "5", "title": "Everyday Viking Life in Jorvik" },
-      { "index": 5, "num": "6", "title": "Aethelflaed, Cnut & 1066" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Angles, Saxons & Jutes Settle"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Sutton Hoo & Monasteries"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Viking Longships & Lindisfarne"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Alfred the Great & The Danelaw"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Everyday Viking Life in Jorvik"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Aethelflaed, Cnut & 1066"
+      }
     ]
   },
   "beats": [
@@ -49,65 +73,38 @@
       "id": "b1",
       "label": "1. North Sea Sail",
       "eraBadge": "AD 410–1066",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "dramatic, brisk British documentary storyteller watching an oak longship cut across mist, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_anglo_saxons_vikings/assets/banner_unit_hero.jpg",
       "objectPosition": "38% 45%",
       "startScale": 1.82,
       "scale": 1.44,
       "originX": 38,
       "originY": 45,
-      "pauseAfterSec": 0.1,
-      "text": "When Rome’s legions sailed away in AD 410, sea mist rolled over Britain’s shores. Soon wooden boats slid onto east-coast beaches carrying settlers, warriors, and dazzling goldsmiths.",
-      "ttsText": "When Rome’s legions sailed away in A D four hundred and ten, sea mist rolled over Britain’s shores. Soon wooden boats slid onto east-coast beaches carrying settlers, warriors, and dazzling goldsmiths."
+      "text": "When Roman legions sailed away in AD 410, wooden boats slid onto Britain’s shores carrying new settlers, warriors, and dazzling goldsmiths."
     },
     {
       "id": "b2",
       "label": "2. Settlers’ Gold & Garnets",
       "eraBadge": "SETTLEMENT • c. AD 500–575",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "bright, curious British female curator highlighting intricate silver-gilt metalwork, warm crisp volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_anglo_saxons_vikings/museum/museum_01_isle_of_wight_square_brooch.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "History books call these centuries the Dark Ages—yet buried on the Isle of Wight sits silver gilt inlaid with glowing red garnets. Where did gemstones like those travel from?"
+      "text": "People once called these the Dark Ages—yet this Isle of Wight brooch glows with gold and red garnets. Where did those gems travel from?"
     },
     {
       "id": "b3",
-      "label": "3. Halls & Whalebone",
-      "eraBadge": "FAITH & KINGSHIP • c. AD 700",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, steady British documentary narrator pairing wooden Saxon halls with Northumbrian ivory craft, clear volume, zero whispering",
-      "image": "/units/ks2_anglo_saxons_vikings/assets/west_stow_saxon_hall.jpg",
-      "compareImages": [
-        {
-          "image": "/units/ks2_anglo_saxons_vikings/assets/west_stow_saxon_hall.jpg",
-          "label": "West Stow Timber Hall",
-          "objectPosition": "50% 50%"
-        },
-        {
-          "image": "/images/ks2_anglo_saxons_vikings/museum/museum_02_franks_casket_front_panel.jpg",
-          "label": "The Franks Casket",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "Inside timber halls like West Stow, kings heard stories beside roaring hearths. On one Northumbrian whalebone box, a Norse myth and a Christian Bible story share the exact same panel—and why carve it in Old English runes?"
-    },
-    {
-      "id": "b4",
-      "label": "4. Storms at Lindisfarne",
+      "label": "3. Storms at Lindisfarne",
       "eraBadge": "VIKING RAIDS • AD 793–878",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "urgent, dramatic British female curator pairing stone abbey arches with a gilded dragon vane, brisk clear pace, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_anglo_saxons_vikings/museum/museum_03_soderala_ship_weathervane.jpg",
       "compareImages": [
         {
@@ -122,17 +119,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "In 793, dragon-prowed warships struck Lindisfarne Priory. Look at this golden openwork bronze banner punched with tiny holes along its edge—how did Vikings steer whole fleets with wind vanes like this?",
-      "ttsText": "In seven ninety-three, dragon-prowed warships struck Lindisfarne Priory. Look at this golden openwork bronze banner punched with tiny holes along its edge—how did Vikings steer whole fleets with wind vanes like this?"
+      "text": "In 793, Viking longships struck Lindisfarne. Look at this golden bronze ship vane—how did it help Norse crews steer whole fleets?"
     },
     {
-      "id": "b5",
-      "label": "5. Alfred & The Danelaw",
+      "id": "b4",
+      "label": "4. Alfred & The Danelaw",
       "eraBadge": "KING ALFRED • AD 871–899",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "bold, determined British documentary narrator rising with hope over Wessex ramparts, steady warm volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_anglo_saxons_vikings/assets/wareham_saxon_burh_walls.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.06,
@@ -140,17 +135,15 @@
       "originX": 50,
       "originY": 50,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "Wait—Anglo-Saxon England didn’t fall! King Alfred held back the Great Heathen Army, fortified walled burhs like Wareham, and translated wisdom books into English.",
-      "ttsText": "Wait—Anglo-Saxon England didn’t fall! King Alfred held back the Great Heathen Army, fortified walled boroughs like Wareham, and translated wisdom books into English."
+      "text": "Anglo-Saxon England didn’t fall! King Alfred built walled towns called burhs and translated wise books into everyday English."
     },
     {
-      "id": "b6",
-      "label": "6. The Five Senses Brooch",
+      "id": "b5",
+      "label": "5. The Five Senses Brooch",
       "eraBadge": "ANGLO-SAXON SILVER • 9TH CENTURY",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "intrigued, admiring British female curator examining intricate black-inlaid silver, crisp warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_anglo_saxons_vikings/museum/museum_04_fuller_brooch_five_senses.jpg",
       "compareImages": [
         {
@@ -165,92 +158,39 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "On this hammered silver disc, five tiny figures stare wide-eyed, hold a hand, sniff a flower, taste fruit, and listen hard. Why wear all five human senses pinned to an Anglo-Saxon cloak?"
+      "text": "On this hammered silver brooch, five tiny figures see, touch, smell, taste, and listen. Why pin all five senses onto a cloak?"
     },
     {
-      "id": "b7",
-      "label": "7. Streets of Jorvik",
-      "eraBadge": "DANELAW TOWNS • c. AD 876–1000",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "lively, appreciative British documentary narrator bringing Norse workshops and wooden lanes to life, clear steady volume, zero whispering",
-      "image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "Across northern and eastern England, Norse families weren’t just raiders—they settled farms, opened bustling wooden workshops in Jorvik, and left hundreds of words we still speak."
-    },
-    {
-      "id": "b8",
-      "label": "8. Frozen Rivers & Winter Craft",
+      "id": "b6",
+      "label": "6. Frozen Rivers & Winter Craft",
       "eraBadge": "EVERYDAY VIKINGS • WINTER SKATES",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "playful, lively British female curator holding up smooth curved animal bones, crisp clear volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_anglo_saxons_vikings/museum/museum_05_viking_bone_ice_skates.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "When rivers froze solid in January, leather straps tied these polished horse bones straight beneath woollen boots. Notice the tiny scratch marks—how did skaters push forward without sharp steel blades?"
+      "text": "Vikings weren’t just raiders—they settled busy towns like Jorvik and even strapped polished horse bones under boots to skate on frozen rivers!"
     },
     {
-      "id": "b9",
-      "label": "9. Turning Point 1066",
-      "eraBadge": "HASTINGS • 1066",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "dramatic, resonant British documentary narrator sweeping over Sussex battle slopes, clear steady volume, zero whispering",
-      "image": "/units/ks2_anglo_saxons_vikings/assets/battle_abbey_hastings_field.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "Through Aethelflaed, Athelstan, and Danish King Cnut, one united kingdom grew—only for three rival armies to clash in the dramatic year of 1066.",
-      "ttsText": "Through Aethelflaed, Athelstan, and Danish King Cnut, one united kingdom grew—only for three rival armies to clash in the dramatic year of ten sixty-six."
-    },
-    {
-      "id": "b10",
-      "label": "10. Star of Wonder, 1066",
-      "eraBadge": "BAYEUX TAPESTRY • 1066",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "hushed, intensely focused British female curator lowering the music over stitched Halley's Comet, clear warm volume, zero whispering",
-      "image": "/images/ks2_anglo_saxons_vikings/museum/museum_06_bayeux_halleys_comet_1066.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Crowds point skyward in wonder above King Harold’s palace while shadowy ships wait silently in the lower stitch border. Even a blazing comet seemed to warn that six centuries of Anglo-Saxon and Viking rule were ending."
-    },
-    {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "AD 410–1066 • WEIGH WHAT SURVIVES",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "resonant, purposeful British documentary narrator posing the central question with warm conviction, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_anglo_saxons_vikings/assets/banner_unit_hero.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.44,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 50,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So did rival warriors shape early England through battles alone—or did goldsmiths, traders, winter towns, and written laws stitch the kingdom together? Follow the trail across six kingdoms and weigh what survives."
+      "text": "So did battles alone shape early England—or did craftspeople, traders, and laws stitch one kingdom together? Follow the clues to 1066!"
     }
   ]
 }

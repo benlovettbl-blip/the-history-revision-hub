@@ -1,0 +1,1591 @@
+{
+  "unitId": "ks2_ancient_egypt",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "The Gift of the Nile",
+      "takeaway": "Ancient Egypt grew strong beside the River Nile because annual summer floods left rich Black Land mud for farming, while shaduf levers and river boats connected villages into one united kingdom around 3100 BC.",
+      "cover": {
+        "title": "Why Did Ancient Egypt Grow So Strong Beside the River Nile?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Ancient Egypt grow so strong beside the River Nile?",
+        "hookSub": "Press Play to see the green Nile Delta from space, clever shaduf irrigation in action, and King Narmer uniting Egypt into one kingdom.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "NASA satellite photograph of the Nile Delta and Sinai Peninsula from low Earth orbit (Public Domain).",
+        "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Egyptian Lands",
+          "date": "c. 3500 BC",
+          "top": {
+            "kicker": "THE BLACK LAND (KEMET)",
+            "title": "Rich Flood Mud for Farming",
+            "sub": "Every summer, Nile floods dropped **fertile dark silt** along both riverbanks",
+            "tone": "green"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "THE RED LAND (DESHRET)",
+            "title": "Dry Desert Wall of Safety",
+            "sub": "Harsh sand deserts **kept out invaders** and held gold and stone",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Summer Floods",
+          "date": "3 Seasons",
+          "kicker": "THE NILE FARMING YEAR",
+          "num": "3 Seasons",
+          "sub": "Egyptians measured the whole year by **how high the river rose**",
+          "tone": "blue",
+          "bullets": [
+            "**Akhet (Flooding):** river water soaked fields with dark silt",
+            "**Peret (Growing) & Shemu (Harvest):** farmers grew wheat and barley"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Clever River Tools",
+          "date": "c. 3500–3100 BC",
+          "kicker": "WATERING DRY FIELDS",
+          "num": "2 Tools",
+          "sub": "Simple wooden inventions turned floodwater into **year-round crops**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · SHADUF LEVER",
+              "title": "Balanced Water Bucket",
+              "sub": "Swung a heavy **clay counterweight** to lift water onto higher gardens",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · PAPYRUS REEDS",
+              "title": "Boats, Paper & Sandals",
+              "sub": "Tall Nile marsh reeds built **fast river boats** and writing scrolls",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "One United Kingdom",
+          "date": "c. 3100 BC",
+          "rows": [
+            {
+              "kicker": "UPPER & LOWER EGYPT",
+              "title": "Two Crowns Joined Together",
+              "sub": "King Narmer joined **southern Upper Egypt** and the **northern Delta**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "NARMER PALETTE",
+              "title": "World’s Oldest Royal Record",
+              "sub": "Carved green stone shows **Narmer wearing both crowns**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "MEMPHIS CAPITAL",
+              "title": "City at the Delta Crossroads",
+              "sub": "Built right where the **Nile fanned out** toward the sea",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 1 Verdict",
+          "cards": [
+            {
+              "kicker": "FERTILE SILT",
+              "title": "Black Land Fed Everyone",
+              "sub": "Annual floods grew **plenty of grain** even surrounded by desert",
+              "stat": "BLACK LAND",
+              "tone": "green"
+            },
+            {
+              "kicker": "CLEVER TOOLS",
+              "title": "Shaduf & Boats Connected Towns",
+              "sub": "Farmers irrigated gardens while **sailboats carried trade north and south**",
+              "stat": "NILE HIGHWAY",
+              "tone": "blue"
+            },
+            {
+              "kicker": "UNITED CROWN",
+              "title": "One Kingdom Under Narmer",
+              "sub": "Shared river rules launched **three thousand years** of Egyptian history",
+              "stat": "c. 3100 BC",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The Nile From Space",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
+          "caption": "Satellite view of the Nile Delta fanning into the Mediterranean Sea.",
+          "sourceTag": "Space Photo",
+          "sourceMeta": "NASA Earth Observatory",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Around 3500 BC, why did Ancient Egypt grow so strong beside the River Nile? From space, the green Nile Delta fans out into the sea."
+        },
+        {
+          "id": "b1",
+          "label": "2. Green Oasis & Desert",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
+          "caption": "Close-up of the fertile green Delta coast meeting golden Sinai desert.",
+          "sourceTag": "Space Photo",
+          "sourceMeta": "NASA Earth Observatory",
+          "graphicIdx": 0,
+          "scale": 1.55,
+          "originX": 58,
+          "originY": 58,
+          "text": "Look closely at that dark green triangle touching the bright blue water. <short pause> All around it stretches dry golden desert sand where almost nothing can grow."
+        },
+        {
+          "id": "b2",
+          "label": "3. Black Land & Red Land",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/nile_black_red_land_luxor.jpg",
+          "caption": "Sharp edge between dark watered Nile fields and dry desert cliffs near Luxor.",
+          "sourceTag": "Aerial View",
+          "sourceMeta": "NASA Orbital Photograph",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 42,
+          "text": "Every summer, the Nile flooded and left behind rich, dark mud. Egyptians called these fertile banks the Black Land, and the fiery desert beyond the Red Land."
+        },
+        {
+          "id": "b3",
+          "label": "4. Lifting Water by Shaduf",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/ipuy_shaduf_garden_painting.jpg",
+          "caption": "Wall painting from the Tomb of Ipuy showing an Egyptian gardener using a shaduf.",
+          "sourceTag": "Tomb Painting",
+          "sourceMeta": "Deir el-Medina Tomb of Ipuy (Public Domain)",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 55,
+          "originY": 54,
+          "text": "To lift water up onto dry fields, farmers invented a clever wooden lever called a shaduf. Spot this barefoot gardener dipping his bucket while his dog watches.",
+          "ttsText": "To lift water up onto dry fields, farmers invented a clever wooden lever called a shah-doof. Spot this barefoot gardener dipping his bucket while his dog watches."
+        },
+        {
+          "id": "b4",
+          "label": "5. Uniting Two Kingdoms",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
+          "caption": "Carved stone detail from the Narmer Palette showing Narmer’s royal sandal-bearer (c. 3100 BC).",
+          "sourceTag": "Stone Carving",
+          "sourceMeta": "Egyptian Museum, Cairo (Public Domain)",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 46,
+          "text": "Around 3100 BC, King Narmer united northern and southern Egypt into one kingdom. Even this stone carving shows his royal helper carrying the king’s spare sandals."
+        },
+        {
+          "id": "b5",
+          "label": "6. Three Thousand Years",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
+          "caption": "The River Nile nourished villages, trade boats, and royal cities for 3,000 years.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "NASA Earth Observatory",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Rich flood mud, clever shaduf farming, and river boats linking villages turned the Nile valley into one mighty kingdom that lasted three thousand years.",
+          "ttsText": "Rich flood mud, clever shah-doof farming, and river boats linking villages turned the Nile valley into one mighty kingdom that lasted three thousand years."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Egyptians call the riverbank soil the 'Black Land'?",
+          "opts": [
+            "Because summer floods left rich, dark mud ideal for growing crops",
+            "Because black volcanic ash rained down from pyramids",
+            "Because farmers painted the sand black to scare birds"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Annual Nile floods coated the banks in dark, fertile silt every summer."
+        },
+        {
+          "q": "What did a farmer use a shaduf for?",
+          "opts": [
+            "Carving huge stone blocks for temple roofs",
+            "Lifting water from the river up onto higher dry gardens",
+            "Steering fast royal sailboats across the sea"
+          ],
+          "ans": 1,
+          "fb": "Yes! A shaduf used a weighted lever to swing water buckets up from the Nile onto dry fields."
+        },
+        {
+          "q": "What great change did King Narmer bring around 3100 BC?",
+          "opts": [
+            "He moved Egypt’s farms into the middle of the dry Sahara",
+            "He banned boats from sailing along the River Nile",
+            "He united Upper and Lower Egypt into one single kingdom"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! King Narmer joined southern Upper Egypt and northern Lower Egypt under one ruler."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Pyramids of Giza & The Sphinx",
+      "takeaway": "Ancient Egyptians built the Pyramids of Giza as royal tombs to help pharaohs reach the afterlife, starting from Imhotep’s Step Pyramid at Saqqara and relying on skilled paid builders rather than slaves.",
+      "cover": {
+        "title": "How and Why Did Egyptians Build the Giant Pyramids of Giza?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How and why did Egyptians build the giant Pyramids of Giza?",
+        "hookSub": "Press Play to spot the shiny white casing stones still clinging to Khafre’s pyramid peak and visit the buried village of paid tomb builders.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "The three Great Pyramids of Giza standing above the western desert plateau (Public Domain).",
+        "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "From Steps to Smooth Sides",
+          "date": "c. 2670–2560 BC",
+          "top": {
+            "kicker": "SAQQARA STEP PYRAMID",
+            "title": "Imhotep Stacked Six Tiers",
+            "sub": "Built around **2670 BC** as the world’s earliest giant stone building",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "GIZA GREAT PYRAMID",
+            "title": "Khufu’s Smooth White Mountain",
+            "sub": "Reached **146 metres high**—tallest on Earth for 3,800 years",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Amazing Maths",
+          "date": "c. 2560 BC",
+          "kicker": "KHUFU’S GREAT PYRAMID",
+          "num": "2.3 Million",
+          "sub": "Hand-cut limestone blocks stacked **without iron tools or cranes**",
+          "tone": "gold",
+          "bullets": [
+            "Aligned almost **dead-on to north, south, east, and west**",
+            "Built to guard the **pharaoh’s body and treasures** for the afterlife"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Clever Engineering",
+          "date": "2560 BC",
+          "kicker": "MOVING GIANT STONES",
+          "num": "2 Tricks",
+          "sub": "Teams used **water, sand, and river barges** instead of wheels",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · COPPER CHISELS",
+              "title": "Split Soft Limestone",
+              "sub": "Quarry crews shaped **square blocks** and floated them during floods",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · WET SAND SLEDS",
+              "title": "Cut Friction in Half",
+              "sub": "Pouring **water ahead of wooden sledges** let crews haul stones smoothly",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Who Built Them?",
+          "date": "Excavated Evidence",
+          "rows": [
+            {
+              "kicker": "NOT SLAVES",
+              "title": "Paid Skilled Builders",
+              "sub": "Archaeologists found **bakeries, fish bones, and tidy stone houses**",
+              "tone": "green"
+            },
+            {
+              "kicker": "SEASONAL CREWS",
+              "title": "Farmers Helped During Floods",
+              "sub": "When fields lay underwater, villagers earned **grain and linen wages**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DOCTOR CARE",
+              "title": "Healed Bones Found in Graves",
+              "sub": "Builders received **medical care** when heavy stones injured them",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 2 Verdict",
+          "cards": [
+            {
+              "kicker": "ROYAL BELIEF",
+              "title": "Stairways to the Stars",
+              "sub": "Pyramids protected **living-god pharaohs** on their afterlife journey",
+              "stat": "WHY BUILT",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SMART SCIENCE",
+              "title": "Wet Sand, Boats & Copper",
+              "sub": "Clever ramps and Nile floods **moved two million heavy blocks**",
+              "stat": "HOW BUILT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "PAID TEAMWORK",
+              "title": "Skilled Workers, Not Slaves",
+              "sub": "Excavated villages prove **crews were well fed and cared for**",
+              "stat": "WHO BUILT",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Giant Stone Tombs",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
+          "caption": "The Pyramids of Giza rising above the desert plateau.",
+          "sourceTag": "Giza Plateau",
+          "sourceMeta": "Pyramids of Giza (Public Domain)",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Around 2560 BC, how and why did Ancient Egyptians build the giant Pyramids of Giza? These gleaming stone mountains were royal tombs for pharaohs."
+        },
+        {
+          "id": "b1",
+          "label": "2. Shiny White Peak",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
+          "caption": "Smooth pale limestone casing stones still survive near the peak of Khafre’s pyramid.",
+          "sourceTag": "Giza Detail",
+          "sourceMeta": "Pyramids of Giza (Public Domain)",
+          "graphicIdx": 0,
+          "scale": 1.55,
+          "originX": 58,
+          "originY": 44,
+          "text": "Zoom up toward the tip of the middle pyramid. <short pause> Notice that smooth, pale stone cap? Once, all three pyramids shone bright white from top to bottom!"
+        },
+        {
+          "id": "b2",
+          "label": "3. Imhotep’s Step Pyramid",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/step_pyramid_djoser_saqqara.jpg",
+          "caption": "The six-tiered Step Pyramid of King Djoser at Saqqara (c. 2670 BC).",
+          "sourceTag": "Saqqara",
+          "sourceMeta": "Step Pyramid of Djoser (Public Domain)",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "text": "First came Egypt’s earliest stone pyramid at Saqqara. Clever architect Imhotep stacked six giant stone steps upward so King Djoser could climb toward the stars.",
+          "ttsText": "First came Egypt’s earliest stone pyramid at Sah-kar-ah. Clever architect Im-hoh-tep stacked six giant stone steps upward so King Joh-zer could climb toward the stars."
+        },
+        {
+          "id": "b3",
+          "label": "4. Shaping Limestone Blocks",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/great_pyramid_limestone_blocks.jpg",
+          "caption": "Single fine white limestone casing block from the Great Pyramid of Khufu (c. 2560 BC).",
+          "sourceTag": "Museum Stone",
+          "sourceMeta": "Limestone Casing Block (Public Domain)",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 46,
+          "text": "Next, Pharaoh Khufu’s workers cut over two million blocks like this smooth limestone block using copper chisels, Nile barges, and wooden sledges pulled over wet sand.",
+          "ttsText": "Next, Pharaoh Koo-foo's workers cut over two million blocks like this smooth limestone block using copper chisels, Nile barges, and wooden sledges pulled over wet sand."
+        },
+        {
+          "id": "b4",
+          "label": "5. Paid Tomb Builders",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/deir_el_medina_workers_village.jpg",
+          "caption": "Stone house walls of the excavated tomb builders’ village at Deir el-Medina.",
+          "sourceTag": "Workers’ Village",
+          "sourceMeta": "Deir el-Medina Ruins (Public Domain)",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 72,
+          "text": "Who built these royal tombs? Not slaves, say archaeologists! Excavated villages like this prove skilled workers lived in tidy stone homes and earned bread and onions."
+        },
+        {
+          "id": "b5",
+          "label": "6. Teamwork Built Giza",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
+          "caption": "Built over 4,500 years ago by organised crews using Nile floods and clever engineering.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Pyramids of Giza (Public Domain)",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "From Imhotep’s stone steps to Khufu’s Great Pyramid, teamwork, river boats, and skilled paid builders created monuments that still amaze the world.",
+          "ttsText": "From Im-hoh-tep's stone steps to Koo-foo's Great Pyramid, teamwork, river boats, and skilled paid builders created monuments that still amaze the world."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Ancient Egyptians once cover the outside of the Giza pyramids in smooth white limestone?",
+          "opts": [
+            "To make the tombs shine brightly in the desert sun",
+            "To hide secret doors for tourists",
+            "To keep rainwater out of underground railways"
+          ],
+          "ans": 0,
+          "fb": "Yes! Smooth white Tura limestone made the pyramids gleam like rays of sunlight."
+        },
+        {
+          "q": "What does evidence from builders’ villages like Deir el-Medina tell historians?",
+          "opts": [
+            "That iron cranes lifted every single stone block",
+            "That skilled workers were paid, fed well, and lived in proper stone homes",
+            "That only kings built the pyramids completely by themselves"
+          ],
+          "ans": 1,
+          "fb": "Brilliant detective work! Villages, bakeries, and healed bones prove skilled paid teams built the tombs."
+        },
+        {
+          "q": "Who designed Egypt’s earliest stone Step Pyramid at Saqqara?",
+          "opts": [
+            "Queen Cleopatra VII",
+            "Howard Carter",
+            "Royal architect Imhotep"
+          ],
+          "ans": 2,
+          "fb": "Spot on! Architect Imhotep stacked six giant stone tiers for King Djoser around 2670 BC."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Scribes, Hieroglyphs & Daily Life",
+      "takeaway": "Daily life in Ancient Egypt combined hard farming and mud-brick homes with board games like Senet, while only trained scribes learned hieroglyphs—a lost script finally unlocked by the Rosetta Stone.",
+      "cover": {
+        "title": "What Was Daily Life Like in Egypt—and How Were Hieroglyphs Cracked?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What was daily life like in Egypt—and how were hieroglyphs cracked?",
+        "hookSub": "Press Play to spot magic cartouche rings on temple stone, peek at an ancient Senet board game, and unlock the Rosetta Stone.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Carved sandstone wall relief with cartouches and hieroglyphs at Karnak Temple (Public Domain).",
+        "image": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Sacred Picture-Writing",
+          "date": "c. 2500–1200 BC",
+          "top": {
+            "kicker": "CARTOUCHE RINGS",
+            "title": "Magic Loops Guarded Royal Names",
+            "sub": "Pharaohs’ names sat inside **oval rope rings** carved in stone",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "700+ PICTURE SIGNS",
+            "title": "Sounds, Words & Ideas",
+            "sub": "Owls, reeds, and birds stood for **letters, syllables, and meanings**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Homes & Fun",
+          "date": "Everyday Egypt",
+          "kicker": "AFTER THE SUN WENT DOWN",
+          "num": "30 Squares",
+          "sub": "Families raced pieces across **Senet game boards** on flat cool roofs",
+          "tone": "blue",
+          "bullets": [
+            "Cool **whitewashed mud-brick houses** kept desert heat outside",
+            "Children swam in canals and played with **wooden tops and cloth dolls**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Scribe School",
+          "date": "c. 1600 BC",
+          "kicker": "ONLY 1 IN 100 COULD READ",
+          "num": "2 Inks",
+          "sub": "Scribes kept taxes, farm lists, and **medical books** on papyrus",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · BLACK SOOT INK",
+              "title": "Everyday Lists & Notes",
+              "sub": "Mixed charcoal soot with **river water** for main writing lines",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · RED OCHRE INK",
+              "title": "Important Headings",
+              "sub": "Marked **chapter titles and warnings** on medical papyrus scrolls",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Cracking the Code",
+          "date": "196 BC → AD 1822",
+          "rows": [
+            {
+              "kicker": "TOP BAND",
+              "title": "Ancient Hieroglyphs",
+              "sub": "Sacred picture script **nobody alive could read** after AD 400",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MIDDLE BAND",
+              "title": "Demotic Everyday Script",
+              "sub": "Faster shorthand writing used by **Egyptian scribes**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "BOTTOM BAND",
+              "title": "Ancient Greek Translation",
+              "sub": "Matched royal names inside **cartouches** so Champollion cracked the code!",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 3 Verdict",
+          "cards": [
+            {
+              "kicker": "DAILY LIFE",
+              "title": "Mud-Brick Homes & Senet",
+              "sub": "Families worked hard in **cool linen clothes**, then played games",
+              "stat": "EVERYDAY LIFE",
+              "tone": "blue"
+            },
+            {
+              "kicker": "POWERFUL SCRIBES",
+              "title": "Red & Black Ink Scrolls",
+              "sub": "Scribes recorded **grain harvests, laws, and doctor cures**",
+              "stat": "PAPYRUS INK",
+              "tone": "gold"
+            },
+            {
+              "kicker": "THE ROSETTA KEY",
+              "title": "Three Scripts Unlocked Voices",
+              "sub": "Greek clues on the **1799 stone** let us read Egyptian history again",
+              "stat": "CODE CRACKED",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Carved Picture Walls",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg",
+          "caption": "Carved limestone relief of a pharaoh surrounded by hieroglyph columns at Karnak.",
+          "sourceTag": "Temple Carving",
+          "sourceMeta": "Karnak Temple Relief (Public Domain)",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "What was daily life like in Ancient Egypt, and how were hieroglyphs finally cracked? Start on this sandstone temple wall packed with sacred picture-writing."
+        },
+        {
+          "id": "b1",
+          "label": "2. Magic Cartouche Rings",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg",
+          "caption": "Oval cartouche loops enclosing the pharaoh’s royal names above his crown.",
+          "sourceTag": "Royal Name",
+          "sourceMeta": "Karnak Temple Relief (Public Domain)",
+          "graphicIdx": 0,
+          "scale": 1.58,
+          "originX": 50,
+          "originY": 22,
+          "text": "Look straight above the pharaoh’s head at those neat oval loops. <short pause> Called cartouches, those magic rings protected a royal ruler’s name forever.",
+          "ttsText": "Look straight above the pharaoh’s head at those neat oval loops. <short pause> Called kar-too-shez, those magic rings protected a royal ruler’s name forever."
+        },
+        {
+          "id": "b2",
+          "label": "3. Playing Senet at Dusk",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
+          "caption": "Bright blue glazed faience Senet game board and playing pieces (c. 1390 BC).",
+          "sourceTag": "Game Board",
+          "sourceMeta": "Brooklyn Museum · CC BY 2.5",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 46,
+          "text": "Life wasn’t all hard farming! After sunset, families played board games like Senet on bright blue thirty-square boards, racing tall cone pieces and spools."
+        },
+        {
+          "id": "b3",
+          "label": "4. Red & Black Ink Scrolls",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
+          "caption": "Ancient Egyptian medical papyrus scroll written in black soot and red ochre ink (c. 1600 BC).",
+          "sourceTag": "Papyrus Scroll",
+          "sourceMeta": "Edwin Smith Papyrus (Public Domain)",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 45,
+          "text": "Only a few children trained for years at scribe school. Using reed pens on papyrus scrolls, scribes wrote black notes and bright red headings for doctors and kings."
+        },
+        {
+          "id": "b4",
+          "label": "5. Cracking the Rosetta Stone",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+          "caption": "The Rosetta Stone carved in hieroglyphs, Demotic, and Ancient Greek (196 BC).",
+          "sourceTag": "Three Scripts",
+          "sourceMeta": "Rosetta Stone (Public Domain)",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 36,
+          "text": "For centuries nobody could read hieroglyphs—until soldiers found the Rosetta Stone in 1799. Because it repeated one message in Greek, scholars cracked the code!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Reading Egypt’s Voices",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg",
+          "caption": "Cracking hieroglyphs unlocked thousands of real Egyptian stories, letters, and songs.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Karnak Temple Relief (Public Domain)",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Games, scrolls, and the Rosetta Stone let historians hear real Egyptian voices again—from busy farmers and game-players to royal temple scribes."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did scholars finally crack Egyptian hieroglyphs on the Rosetta Stone?",
+          "opts": [
+            "Because it repeated the exact same message in Ancient Greek, which scholars could already read",
+            "Because it had a wooden key hidden inside the stone",
+            "Because an ancient Egyptian scribe left an English dictionary beside it"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Comparing Ancient Greek names to oval cartouches unlocked the hieroglyph code."
+        },
+        {
+          "q": "Why did scribes use red ink alongside black ink on papyrus scrolls?",
+          "opts": [
+            "Because black ink ran out every Tuesday",
+            "To highlight important chapter headings, titles, and warnings",
+            "Because only pharaohs were allowed to touch black ink"
+          ],
+          "ans": 1,
+          "fb": "Yes! Red ochre ink made new sections and medical headings stand out clearly."
+        },
+        {
+          "q": "What does an oval cartouche loop tell you on a stone temple wall?",
+          "opts": [
+            "The price of a loaf of barley bread",
+            "The quickest path to the nearest pyramid",
+            "A royal ruler’s sacred name inside a protective ring"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Cartouches ringed royal names like Ptolemy and Cleopatra."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Gods, Mummies & Weighing the Heart",
+      "takeaway": "Ancient Egyptians spent seventy days making mummies and packing canopic jars and shabti helpers because they believed the soul had to pass Anubis’s Weighing of the Heart test to enter the Field of Reeds.",
+      "cover": {
+        "title": "Why Did Ancient Egyptians Make Mummies for the Afterlife?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Ancient Egyptians make mummies for the afterlife?",
+        "hookSub": "Press Play to zoom into Anubis’s golden balance scales, shining gold gods, stone canopic jars, and bright blue shabti helpers.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Book of the Dead papyrus of Hunefer showing the Weighing of the Heart (c. 1275 BC, Public Domain).",
+        "image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "The Big Afterlife Test",
+          "date": "Hall of Truth",
+          "top": {
+            "kicker": "PASS THE TEST",
+            "title": "Heart Lighter Than Truth",
+            "sub": "Heart balanced **Ma’at’s ostrich feather** → enter Field of Reeds",
+            "tone": "green"
+          },
+          "pill": "OR",
+          "bottom": {
+            "kicker": "HEAVY WITH WRONGDOING",
+            "title": "Ammit Awaits Below",
+            "sub": "A crocodile-lion-hippo beast **devoured unkind hearts**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Gods & Goddesses",
+          "date": "Sacred Beliefs",
+          "kicker": "PROTECTORS OF LIFE",
+          "num": "3 Gods",
+          "sub": "Families prayed to **sky, underworld, and healing gods**",
+          "tone": "gold",
+          "bullets": [
+            "**Osiris & Isis:** underworld ruler and caring goddess of magic",
+            "**Anubis & Horus:** jackal protector of tombs and sky-falcon"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Making a Mummy",
+          "date": "70 Days",
+          "kicker": "KEEPING THE BODY SAFE",
+          "num": "70 Days",
+          "sub": "Embalmers dried the body so the **soul could recognise its home**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · NATRON SALT",
+              "title": "40 Days Drying",
+              "sub": "Packed body in **natural desert salt** and wrapped with linen and charms",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · CANOPIC JARS",
+              "title": "4 Guarded Organs",
+              "sub": "Stored stomach, lungs, liver, and intestines—while **leaving the heart inside**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Tomb Helpers",
+          "date": "c. 1400–1000 BC",
+          "rows": [
+            {
+              "kicker": "HEART SCARAB",
+              "title": "Stone Beetle Over the Chest",
+              "sub": "Whispered a spell asking the heart **not to tell tales on judgement day**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SHABTI SERVANTS",
+              "title": "Bright Blue Clay Helpers",
+              "sub": "Painted spells promised **they would dig and plant in the afterlife**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "BOOK OF THE DEAD",
+              "title": "Illustrated Papyrus Guidebook",
+              "sub": "Taught passwords and prayers **past underworld gates**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 4 Verdict",
+          "cards": [
+            {
+              "kicker": "WHY MUMMIFY?",
+              "title": "The Soul Needed Its Body",
+              "sub": "Natron drying kept the face **recognisable after death**",
+              "stat": "70 DAYS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MORAL BELIEF",
+              "title": "Kindness Weighed Against a Feather",
+              "sub": "Only an honest life passed **Anubis’s golden scales**",
+              "stat": "TRUTH TEST",
+              "tone": "green"
+            },
+            {
+              "kicker": "HOPE & CARE",
+              "title": "Canopic Jars & Shabti Magic",
+              "sub": "Families packed protective **amulets and helpers** out of love",
+              "stat": "FIELD OF REEDS",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Journey to the Afterlife",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg",
+          "caption": "Scene from Hunefer’s Book of the Dead showing the Weighing of the Heart.",
+          "sourceTag": "Papyrus Scroll",
+          "sourceMeta": "Book of the Dead of Hunefer (Public Domain)",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Ancient Egyptians spend seventy days making mummies? They believed the soul faced one giant test on its journey to the peaceful afterlife."
+        },
+        {
+          "id": "b1",
+          "label": "2. Anubis’s Golden Scales",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg",
+          "caption": "Jackal-headed Anubis adjusting the balance while Ammit waits below.",
+          "sourceTag": "Scales Detail",
+          "sourceMeta": "Book of the Dead of Hunefer (Public Domain)",
+          "graphicIdx": 0,
+          "scale": 1.62,
+          "originX": 28,
+          "originY": 66,
+          "text": "Zoom onto the golden balance scales in the middle. <short pause> Jackal-headed Anubis weighs a person’s heart against the feather of truth while a crocodile monster waits nearby!"
+        },
+        {
+          "id": "b2",
+          "label": "3. Gold Triad of Gods",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/osiris_isis_horus_gold_triad.jpg",
+          "caption": "Gold and lapis lazuli pendant showing Horus, Osiris, and Isis.",
+          "sourceTag": "Gold Pendant",
+          "sourceMeta": "Louvre Triad of Osiris, Horus & Isis (Public Domain)",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 38,
+          "text": "Egyptians worshipped hundreds of gods who protected nature and life. This shining gold group shows falcon-headed Horus, underworld king Osiris, and magic goddess Isis.",
+          "ttsText": "Egyptians worshipped hundreds of gods who protected nature and life. This shining gold group shows falcon-headed Horus, underworld king Oh-sigh-riss, and magic goddess Eye-siss."
+        },
+        {
+          "id": "b3",
+          "label": "4. Canopic Jars & Natron",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/four_limestone_canopic_jars.jpg",
+          "caption": "Carved limestone canopic jar with human-headed stopper of guardian Imsety.",
+          "sourceTag": "Canopic Jar",
+          "sourceMeta": "Metropolitan Museum · CC0",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 38,
+          "text": "To keep a body safe forever, embalmers dried it with salty natron powder and stored soft organs inside special stone canopic jars topped with guardian heads.",
+          "ttsText": "To keep a body safe forever, embalmers dried it with salty natron powder and stored soft organs inside special stone kah-nop-ik jars topped with guardian heads."
+        },
+        {
+          "id": "b4",
+          "label": "5. Blue Shabti Helpers",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
+          "caption": "Bright blue glazed faience shabti figurine inscribed with farming spells (c. 1100 BC).",
+          "sourceTag": "Shabti Figure",
+          "sourceMeta": "Faience Shabti Figurine (Public Domain)",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 54,
+          "text": "Families also packed bright blue clay figures called shabtis inside tombs. Magic spells painted down their front promised they would help with farm chores in the afterlife!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Passing Into Peace",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg",
+          "caption": "Hunefer is led safely before enthroned Osiris after passing the feather test.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Book of the Dead of Hunefer (Public Domain)",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Mummies, canopic jars, and shabti helpers were all about love and hope—helping a person pass the Weighing of the Heart into Osiris’s Field of Reeds.",
+          "ttsText": "Mummies, kah-nop-ik jars, and shabti helpers were all about love and hope—helping a person pass the Weighing of the Heart into Oh-sigh-riss-ez Field of Reeds."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which organ did embalmers leave INSIDE the mummy instead of placing in a canopic jar?",
+          "opts": [
+            "The heart, because Egyptians believed it held a person’s memories and kindness",
+            "The stomach, because it helped steer Nile boats",
+            "The lungs, because they weighed less than a feather"
+          ],
+          "ans": 0,
+          "fb": "Spot on! The heart stayed inside the chest ready for the Weighing of the Heart."
+        },
+        {
+          "q": "Why did families pack blue shabti figures inside tombs?",
+          "opts": [
+            "To play Senet games on rainy afternoons",
+            "To magically help the dead person with farming chores in the afterlife",
+            "To measure how fast the Nile flooded"
+          ],
+          "ans": 1,
+          "fb": "Yes! Shabti spells promised the little statues would step in for hard farm chores."
+        },
+        {
+          "q": "What was weighed against a person’s heart on Anubis’s balance scales?",
+          "opts": [
+            "A gold crown",
+            "A stone pyramid block",
+            "The feather of truth"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! A heart balanced with Ma’at’s feather entered the Field of Reeds."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Hatshepsut, Nefertiti & Ramesses II",
+      "takeaway": "New Kingdom rulers Hatshepsut, Nefertiti, and Ramesses II made Egypt unforgettable through peaceful sea trade, bold royal art at Amarna, giant stone temples like Abu Simbel, and the world’s oldest surviving peace treaty.",
+      "cover": {
+        "title": "What Made Hatshepsut, Nefertiti, and Ramesses II Famous Rulers?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What made Hatshepsut, Nefertiti, and Ramesses II famous rulers?",
+        "hookSub": "Press Play to climb Pharaoh Hatshepsut’s sunny temple ramps, see four colossal stone statues of Ramesses II, and inspect the baked-clay Kadesh Peace Treaty.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Terraced limestone mortuary temple of Pharaoh Hatshepsut at Deir el-Bahari (Public Domain).",
+        "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Trade Over War",
+          "date": "c. 1500–1458 BC",
+          "top": {
+            "kicker": "VOYAGE TO PUNT",
+            "title": "Hatshepsut Sent 5 Red Sea Ships",
+            "sub": "Brought back **incense trees, gold, ebony, and spices**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DEIR EL-BAHARI",
+            "title": "Terraced Cliffside Temple",
+            "sub": "Carved bright **painted trade reliefs** into desert cliffs",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Female Pharaoh",
+          "date": "c. 1470 BC",
+          "kicker": "HOW SHE RULED",
+          "num": "22 Years",
+          "sub": "Hatshepsut ruled **peacefully and richly** for over two decades",
+          "tone": "gold",
+          "bullets": [
+            "Wore the **royal Nemes headdress** in statues to show full pharaoh power",
+            "Later rulers chiselled out names—yet **her monuments still stood tall**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Bold New Kingdom Rulers",
+          "date": "c. 1353–1213 BC",
+          "kicker": "ART, TEMPLES & TREATY",
+          "num": "2 Paths",
+          "sub": "Egypt’s New Kingdom mixed **creative change with giant stone power**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · AMARNA & NEFERTITI",
+              "title": "Sun-Disc Aten & Art",
+              "sub": "Nefertiti and Akhenaten built **sunlit open-air temples**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · RAMESSES THE GREAT",
+              "title": "Abu Simbel & Peace",
+              "sub": "Ruled **66 years**, carved giant cliffs, and signed **Kadesh treaty**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Famous Leaders",
+          "date": "c. 1500–1213 BC",
+          "rows": [
+            {
+              "kicker": "PHARAOH HATSHEPSUT",
+              "title": "Builder & Sea Trader",
+              "sub": "Proved a woman could lead **trade, wealth, and stability**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "QUEEN NEFERTITI",
+              "title": "Royal Partner at Amarna",
+              "sub": "Shown on carvings **ruling and offering beneath sunbeams**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "RAMESSES II",
+              "title": "Warrior & Peacemaker",
+              "sub": "Sealed the **1259 BC clay peace treaty** after Kadesh chariots clashed",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 5 Verdict",
+          "cards": [
+            {
+              "kicker": "TRADE & WEALTH",
+              "title": "Hatshepsut’s Peaceful Ships",
+              "sub": "Showed power didn’t only come from **conquest and armies**",
+              "stat": "PUNT VOYAGE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MONUMENTS",
+              "title": "Giant Cliffs & Amarna Art",
+              "sub": "Abu Simbel and temple statues broadcast **pharaohs’ fame**",
+              "stat": "66-YR REIGN",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DIPLOMACY",
+              "title": "Clay Treaty Ended Long War",
+              "sub": "Kadesh tablet proved **written peace outlasted battle**",
+              "stat": "c. 1259 BC",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. New Kingdom Fame",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
+          "caption": "Aerial view of Hatshepsut’s terraced temple beneath limestone cliffs at Deir el-Bahari.",
+          "sourceTag": "Cliff Temple",
+          "sourceMeta": "Deir el-Bahari Temple (Public Domain)",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Between 1500 and 1213 BC, what made Hatshepsut, Nefertiti, and Ramesses II such famous New Kingdom rulers? Look down onto Hatshepsut’s vast cliffside temple.",
+          "ttsText": "Between 1500 and 1213 BC, what made Hat-shep-soot, Nef-er-tee-tee, and Ram-eh-seez the Second such famous New Kingdom rulers? Look down onto Hat-shep-soot's vast cliffside temple."
+        },
+        {
+          "id": "b1",
+          "label": "2. Ramps of Peaceful Trade",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
+          "caption": "Wide processional ramps linking the sunny courtyard terraces.",
+          "sourceTag": "Temple Ramps",
+          "sourceMeta": "Deir el-Bahari Temple (Public Domain)",
+          "graphicIdx": 0,
+          "scale": 1.55,
+          "originX": 38,
+          "originY": 52,
+          "text": "Follow that long straight ramp climbing past sunny courtyards into the rocky cliff. <short pause> Pharaoh Hatshepsut built this grand stage to show her peaceful trade voyages.",
+          "ttsText": "Follow that long straight ramp climbing past sunny courtyards into the rocky cliff. <short pause> Pharaoh Hat-shep-soot built this grand stage to show her peaceful trade voyages."
+        },
+        {
+          "id": "b2",
+          "label": "3. Female Pharaoh in Stone",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
+          "caption": "Seated limestone statue of Hatshepsut wearing the striped Nemes royal headdress (c. 1470 BC).",
+          "sourceTag": "Royal Statue",
+          "sourceMeta": "Metropolitan Museum · Public Domain",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 55,
+          "originY": 32,
+          "text": "Hatshepsut was one of Egypt’s boldest female pharaohs. Notice how sculptors carved her wearing the striped royal headdress of a king to prove her right to rule.",
+          "ttsText": "Hat-shep-soot was one of Egypt’s boldest female pharaohs. Notice how sculptors carved her wearing the striped royal headdress of a king to prove her right to rule."
+        },
+        {
+          "id": "b3",
+          "label": "4. Abu Simbel Giants",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
+          "caption": "Four colossal 20-metre seated statues of Ramesses II carved at Abu Simbel.",
+          "sourceTag": "Abu Simbel",
+          "sourceMeta": "Great Temple of Ramesses II (Public Domain)",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 58,
+          "originY": 44,
+          "text": "Later, Ramesses the Great ruled for sixty-six years! He carved four giant twenty-metre statues of himself straight into a mountainside at Abu Simbel.",
+          "ttsText": "Later, Ram-eh-seez the Great ruled for sixty-six years! He carved four giant twenty-metre statues of himself straight into a mountainside at Ah-boo Sim-bel."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Kadesh Peace Treaty",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg",
+          "caption": "Baked clay cuneiform tablet recording the Kadesh Peace Treaty (c. 1259 BC).",
+          "sourceTag": "Clay Treaty",
+          "sourceMeta": "Kadesh Peace Treaty Tablet (Public Domain)",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 24,
+          "text": "Yet Ramesses wasn’t only a warrior. After fighting the Hittites at Kadesh, both sides signed this baked clay tablet—the world’s oldest surviving peace treaty!",
+          "ttsText": "Yet Ram-eh-seez wasn’t only a warrior. After fighting the Hittites at Kah-desh, both sides signed this baked clay tablet—the world’s oldest surviving peace treaty!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Trade, Art & Peace",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
+          "caption": "Buildings, sea voyages, and diplomacy shaped Egypt’s golden New Kingdom.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Deir el-Bahari Temple (Public Domain)",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "From Hatshepsut’s trading ships to Nefertiti’s royal art and Ramesses’s peace treaty, New Kingdom rulers used buildings, trade, and diplomacy to make Egypt unforgettable.",
+          "ttsText": "From Hat-shep-soot's trading ships to Nef-er-tee-tee's royal art and Ram-eh-seez-ez peace treaty, New Kingdom rulers used buildings, trade, and diplomacy to make Egypt unforgettable."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What made Pharaoh Hatshepsut’s expedition to the land of Punt special?",
+          "opts": [
+            "It brought back incense trees, gold, and spices through peaceful sea trade",
+            "It built the Great Wall of China",
+            "It replaced all stone temples with paper tents"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Five Red Sea ships sailed to Punt to trade peacefully rather than fight a war."
+        },
+        {
+          "q": "Why did sculptors show Hatshepsut wearing the striped Nemes headdress of a king?",
+          "opts": [
+            "To keep desert sand out of her paintpots",
+            "To show clearly that a female ruler held full pharaoh authority",
+            "Because she forgot her crown at home"
+          ],
+          "ans": 1,
+          "fb": "Yes! Royal Nemes regalia proved Hatshepsut was a full reigning pharaoh."
+        },
+        {
+          "q": "Why is the baked clay Kadesh tablet from c. 1259 BC so famous?",
+          "opts": [
+            "It is a recipe for sweet honey cakes",
+            "It lists every star in the sky",
+            "It is the world’s oldest surviving written peace treaty"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Ramesses II and the Hittite king agreed to keep peace in writing."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Tutankhamun & Cleopatra VII",
+      "takeaway": "Tutankhamun’s tomb survived undisturbed because ancient workmen’s huts buried its doorway in the Valley of the Kings until 1922, while Cleopatra VII fought to keep Egypt independent until Rome conquered Alexandria in 30 BC.",
+      "cover": {
+        "title": "Why Did Tutankhamun’s Treasure Survive—and How Did Pharaonic Egypt End?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?",
+        "hookSub": "Press Play to search hidden tomb doors in the Valley of the Kings, step inside Tutankhamun’s golden chamber in 1923, and inspect Queen Cleopatra’s silver coin.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Panorama of limestone cliffs and hidden royal tomb entrances in the Valley of the Kings (Public Domain).",
+        "image": "/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Hiding Royal Tombs",
+          "date": "c. 1500–1323 BC",
+          "top": {
+            "kicker": "GIANT PYRAMIDS",
+            "title": "Easy Targets for Robbers",
+            "sub": "Every Old Kingdom pyramid was **spotted and raided** in ancient times",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "VALLEY OF THE KINGS",
+            "title": "Secret Rock-Cut Doorways",
+            "sub": "Pharaohs dug **hidden cliff tunnels** guarded round the clock",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "November 1922",
+          "date": "Tomb KV62",
+          "kicker": "HOW IT SURVIVED 3,200 YEARS",
+          "num": "5,000+",
+          "sub": "Treasures saved when **workmen’s stone huts buried Tutankhamun’s steps**",
+          "tone": "gold",
+          "bullets": [
+            "Egyptian **water-boy and diggers** uncovered the first cut rock step",
+            "Howard Carter and Egyptian foremen spent **ten years recording every clue**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Golden Clues",
+          "date": "c. 1332–1323 BC",
+          "kicker": "INSIDE TOMB KV62",
+          "num": "2 Reveals",
+          "sub": "Tutankhamun died around **age 18**, leaving vivid everyday objects",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · GOLDEN THRONE",
+              "title": "Warm Royal Family Scene",
+              "sub": "Queen **Ankhesenamun** gently places scent onto his shoulder",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · DRIED COLLAR",
+              "title": "Buried in Springtime",
+              "sub": "Cornflowers and olive leaves pinpoint **March or April burial**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "End of Pharaohs",
+          "date": "332–30 BC",
+          "rows": [
+            {
+              "kicker": "ALEXANDRIA",
+              "title": "Ptolemaic Lighthouse & Library",
+              "sub": "Greek-speaking **Ptolemy family** ruled Egypt after Alexander",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CLEOPATRA VII",
+              "title": "Nine Languages & Sharp Alliances",
+              "sub": "First Ptolemy ruler to **learn spoken Egyptian** alongside Greek",
+              "tone": "gold"
+            },
+            {
+              "kicker": "30 BC",
+              "title": "Rome Takes Egypt",
+              "sub": "After Octavian defeated Antony and Cleopatra, **pharaonic rule ended**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 6 Verdict",
+          "cards": [
+            {
+              "kicker": "WHY KV62 SURVIVED",
+              "title": "Buried Under Forgotten Rubble",
+              "sub": "Later builders’ huts hid **Tutankhamun’s steps from grave robbers**",
+              "stat": "1922 FIND",
+              "tone": "gold"
+            },
+            {
+              "kicker": "HOW EGYPT ENDED",
+              "title": "Cleopatra Faced Roman Armies",
+              "sub": "Despite clever diplomacy, **Rome conquered Egypt in 30 BC**",
+              "stat": "30 BC",
+              "tone": "red"
+            },
+            {
+              "kicker": "LASTING LEGACY",
+              "title": "3,000 Years Still Inspire Us",
+              "sub": "Medicine, maths, stone craft, and **solar calendars** still shape our world",
+              "stat": "STILL ALIVE",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Valley of Hidden Tombs",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg",
+          "caption": "Steep limestone valleys hiding New Kingdom royal tombs west of Luxor.",
+          "sourceTag": "Royal Valley",
+          "sourceMeta": "Valley of the Kings Panorama (Public Domain)",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did boy-king Tutankhamun’s treasure survive for three thousand years, and how did pharaonic Egypt finally end? Look across the steep, dry Valley of the Kings.",
+          "ttsText": "Why did boy-king Too-tahn-kah-munz treasure survive for three thousand years, and how did fair-ay-on-ik Egypt finally end? Look across the steep, dry Valley of the Kings."
+        },
+        {
+          "id": "b1",
+          "label": "2. Doorways in the Cliff",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg",
+          "caption": "Dark square tomb entrances cut directly into pale desert rock.",
+          "sourceTag": "Tomb Entrance",
+          "sourceMeta": "Valley of the Kings Panorama (Public Domain)",
+          "graphicIdx": 0,
+          "scale": 1.58,
+          "originX": 34,
+          "originY": 52,
+          "text": "Spot the dark little doorways cut straight into the pale limestone cliffs. <short pause> Pharaohs stopped building giant pyramids and hid their tombs here to fool robbers."
+        },
+        {
+          "id": "b2",
+          "label": "3. Opening KV62 in 1923",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+          "caption": "Egyptian excavation team and Howard Carter lifting the gilded burial shrine lid inside KV62 (1923).",
+          "sourceTag": "1923 Photo",
+          "sourceMeta": "Harry Burton / Griffith Institute (Public Domain)",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 42,
+          "text": "Most tombs were robbed—until November 1922! Egyptian diggers and Howard Carter uncovered Tutankhamun’s sealed steps buried safely under ancient builders’ rubble.",
+          "ttsText": "Most tombs were robbed—until November 1922! Egyptian diggers and Howard Carter uncovered Too-tahn-kah-munz sealed steps buried safely under ancient builders’ rubble."
+        },
+        {
+          "id": "b3",
+          "label": "4. Tutankhamun’s Gold Throne",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
+          "caption": "Gilded wooden throne showing Tutankhamun and Queen Ankhesenamun (c. 1330 BC).",
+          "sourceTag": "Golden Throne",
+          "sourceMeta": "Egyptian Museum, Cairo (Public Domain)",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 36,
+          "text": "Inside shone five thousand treasures—like this golden throne showing young Tutankhamun and Queen Ankhesenamun beneath warm sunbeams, giving us a vivid window on royal life.",
+          "ttsText": "Inside shone five thousand treasures—like this golden throne showing young Too-tahn-kah-mun and Queen Ank-eh-sen-ah-mun beneath warm sunbeams, giving us a vivid window on royal life."
+        },
+        {
+          "id": "b4",
+          "label": "5. Queen Cleopatra VII",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
+          "caption": "Silver tetradrachm coin stamped with Queen Cleopatra VII’s portrait and Greek title (c. 37–32 BC).",
+          "sourceTag": "Silver Coin",
+          "sourceMeta": "Altes Museum, Berlin (Public Domain)",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "text": "Centuries later, clever Queen Cleopatra the Seventh spoke nine languages and fought to keep Egypt free—until Roman armies conquered Alexandria in 30 BC."
+        },
+        {
+          "id": "b5",
+          "label": "6. Three Thousand Years On",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg",
+          "caption": "Hidden tombs preserved dazzling evidence of Egypt’s three-thousand-year civilisation.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Valley of the Kings Panorama (Public Domain)",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Hidden rubble saved Tutankhamun’s dazzling clues, while Cleopatra’s defeat ended three thousand years of pharaohs—yet Ancient Egypt’s inventions still live on today.",
+          "ttsText": "Hidden rubble saved Too-tahn-kah-munz dazzling clues, while Cleopatra’s defeat ended three thousand years of pharaohs—yet Ancient Egypt’s inventions still live on today."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Tutankhamun’s tomb escape ancient grave robbers for over 3,000 years?",
+          "opts": [
+            "Stone workmen’s huts and rubble covered its hidden steps so nobody spotted the door",
+            "It floated on wooden stilts in the middle of the Nile",
+            "It sat inside the tallest pyramid at Giza"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Later builders built stone huts right over Tutankhamun’s entrance, hiding it completely."
+        },
+        {
+          "q": "What happened to Egypt after Queen Cleopatra VII lost to Rome in 30 BC?",
+          "opts": [
+            "Egypt conquered Rome and moved its capital to Italy",
+            "Three thousand years of pharaonic rule ended and Egypt became a Roman province",
+            "The Nile dried up forever"
+          ],
+          "ans": 1,
+          "fb": "Yes! Octavian defeated Antony and Cleopatra in 30 BC, bringing pharaonic Egypt to an end."
+        },
+        {
+          "q": "Why did pharaohs move their tombs to the Valley of the Kings?",
+          "opts": [
+            "Because pyramids blocked boats on the River Nile",
+            "Because there was no limestone left at Giza",
+            "To hide rock-cut burial tunnels safely away from tomb robbers"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Giant pyramids advertised where treasure lay, so New Kingdom rulers hid cliff tombs."
+        }
+      ]
+    }
+  ]
+}

@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY • THE KINGDOM OF BENIN",
   "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
   "credit": "Archival plates & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), The British Museum (PD), Ethnological Museum Berlin (CC0), MARKK Hamburg / Restituted to Nigeria 2022 (CC BY-SA 4.0), Cleveland Museum of Art (CC0) & Modern Edo Heritage",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • c. AD 900–PRESENT",
     "title": "The Kingdom of Benin",
@@ -36,12 +36,36 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Rainforest Kingdom & Earthwork Walls" },
-      { "index": 1, "num": "2", "title": "Ewuare the Great & Golden Benin City" },
-      { "index": 2, "num": "3", "title": "Igun Street Lost-Wax Brass-Casters" },
-      { "index": 3, "num": "4", "title": "Sacred Court Rituals & Queen Idia" },
-      { "index": 4, "num": "5", "title": "Global Traders & European Visitors" },
-      { "index": 5, "num": "6", "title": "1897 & Living Edo Heritage Today" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Rainforest Kingdom & Earthwork Walls"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Ewuare the Great & Golden Benin City"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Igun Street Lost-Wax Brass-Casters"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Sacred Court Rituals & Queen Idia"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Global Traders & European Visitors"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "1897 & Living Edo Heritage Today"
+      }
     ]
   },
   "beats": [
@@ -49,64 +73,38 @@
       "id": "b1",
       "label": "1. Great Walls of Benin",
       "eraBadge": "WEST AFRICA • c. AD 900–1668",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "astonished, respectful British documentary storyteller surveying vast city turrets and straight broad avenues, clear warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
       "objectPosition": "34% 48%",
       "startScale": 1.82,
       "scale": 1.44,
       "originX": 34,
       "originY": 48,
-      "pauseAfterSec": 0.1,
-      "text": "When European sailors first reached West Africa, they gaped at straight palm-oil-lit boulevards and a web of red-earth walls four times longer than the Great Wall of China. Centuries before, Edo communities engineered one of Earth’s greatest earthworks."
+      "text": "When European sailors reached West Africa, they gasped at wide palm-oil-lit avenues. Outside stood red-earth walls four times longer than the Great Wall of China!"
     },
     {
       "id": "b2",
       "label": "2. Cast Brass Elephant Pendant",
       "eraBadge": "EARLY EDO POWER • BRASS PENDANT",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "warm, sharp British female curator spotlighting intricate royal brasswork, crisp broadcast volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_kingdom_of_benin/museum/museum_01_elephant_hip_pendant_markk.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Look closely at the bottom edge of this cast brass elephant-head hip pendant. Little cast-metal loops line the chin—why stitch ringing bells beneath the armour of a chief marching beside the forest king?"
+      "text": "Look along the chin of this cast brass elephant pendant. Why stitch ringing bells beneath a chief’s armour beside the forest king?"
     },
     {
       "id": "b3",
-      "label": "3. Palace of the Oba",
-      "eraBadge": "EWUARE THE GREAT • c. 1440",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, commanding British documentary narrator pairing rainforest canopies with brass palace architecture, steady warm volume, zero whispering",
-      "image": "/units/ks2_kingdom_of_benin/assets/banner_l1_rainforest_nigeria_canopy.jpg",
-      "compareImages": [
-        {
-          "image": "/units/ks2_kingdom_of_benin/assets/banner_l1_rainforest_nigeria_canopy.jpg",
-          "label": "Edo Rainforest Kingdom",
-          "objectPosition": "50% 48%"
-        },
-        {
-          "image": "/images/ks2_kingdom_of_benin/museum/museum_02_palace_entrance_plaque_bm.jpg",
-          "label": "Royal Palace Plaque",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "Under warrior-builder Oba Ewuare the Great, golden Benin City crowned towering shingled roofs with brass ibis birds and leopards—and nailed gleaming bronze plaques onto timber pillars as living historical records."
-    },
-    {
-      "id": "b4",
-      "label": "4. Lost-Wax Craftsmanship",
+      "label": "3. Lost-Wax Craftsmanship",
       "eraBadge": "IGUN STREET GUILDS • c. 1400–1700",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "amazed, appreciative British female curator highlighting hollow lost-wax casting beside Igun Street plaques, brisk clear volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_kingdom_of_benin/museum/museum_03_leopard_aquamanile_berlin.jpg",
       "compareImages": [
         {
@@ -121,31 +119,29 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Using clay moulds, beeswax, and glowing molten bronze, Igun Street guilds cast a hollow royal leopard that holds water—pouring clear streams neatly from its nostrils during sacred ceremonies."
+      "text": "Using clay moulds, beeswax, and molten bronze, Igun Street guilds cast a hollow royal leopard that poured clean water through its nostrils."
     },
     {
-      "id": "b5",
-      "label": "5. Queen Mother Idia",
+      "id": "b4",
+      "label": "4. Queen Mother Idia",
       "eraBadge": "SACRED COURT • c. 1500–1700",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "dignified, expressive British documentary narrator showcasing the Queen Mother's sacred brass altar, clear steady volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_kingdom_of_benin/museum/museum_04_iyoba_altar_tableau_met.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "No woman held higher honour than the Iyoba—Queen Mother—crowned in tall crimson coral-bead robes alongside her attendants. How did Queen Mother Idia help defend the kingdom and shape royal memory?"
+      "text": "No woman held higher honour than Queen Mother Idia, crowned in coral beads. How did she defend the kingdom and shape royal memory?"
     },
     {
-      "id": "b6",
-      "label": "6. Across Ocean Trade",
+      "id": "b5",
+      "label": "5. Across Ocean Trade",
       "eraBadge": "GLOBAL TRADERS • c. 1485–1850",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "sharp, curious British female curator comparing Portuguese ocean ships with Edo metalwork, brisk warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_kingdom_of_benin/museum/museum_05_portuguese_mudfish_bracelet_met.jpg",
       "compareImages": [
         {
@@ -160,17 +156,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "When Portuguese ships arrived in 1485, Edo kings controlled trade firmly—buying brass manillas for Igun Street furnaces while carving bearded sailors right alongside sacred mudfish on royal cuffs.",
-      "ttsText": "When Portuguese ships arrived in fourteen eighty-five, Edo kings controlled trade firmly—buying brass manillas for Igun Street furnaces while carving bearded sailors right alongside sacred mudfish on royal cuffs."
+      "text": "When Portuguese ships arrived in 1485, Edo kings controlled trade firmly—buying brass rings for furnaces and carving sailors right onto royal cuffs."
     },
     {
-      "id": "b7",
-      "label": "7. Brass Plaques in Time",
+      "id": "b6",
+      "label": "6. Brass Plaques in Time",
       "eraBadge": "1897 EXPEDITION • RESPECT & TRUTH",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "calm, respectful British documentary narrator treating 1897 with solemn historical clarity, steady warm volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_kingdom_of_benin/assets/oba_palace_compound_1897_photo.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.06,
@@ -178,78 +172,25 @@
       "originX": 50,
       "originY": 50,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "In 1897, British forces stormed Benin City, exiled Oba Ovonramwen, and carried thousands of palace bronzes abroad—sparking a worldwide debate over museum ownership that continues today.",
-      "ttsText": "In eighteen ninety-seven, British forces stormed Benin City, exiled Oba Ovonramwen, and carried thousands of palace bronzes abroad—sparking a worldwide debate over museum ownership that continues today."
+      "text": "In 1897, British forces stormed Benin City and took thousands of palace bronzes abroad—starting a worldwide debate that still continues today."
     },
     {
-      "id": "b8",
-      "label": "8. Reading the Walls",
-      "eraBadge": "BRONZE LIBRARY OF EDO",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "focused, wondering British female curator sweeping across walls of cast plaques, clear steady volume, zero whispering",
-      "image": "/units/ks2_kingdom_of_benin/assets/banner_l3_british_museum_benin_plaques_wall.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Arranged side by side, Benin’s brass plaques weren’t mere decorations—each face, dress, bead collar, and sword formed an unbroken visual history of the court."
-    },
-    {
-      "id": "b9",
-      "label": "9. Living Benin City Today",
-      "eraBadge": "LIVING EDO HERITAGE • TODAY",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "uplifting, warm British documentary narrator showing vibrant modern Benin City, steady hopeful volume, zero whispering",
-      "image": "/units/ks2_kingdom_of_benin/assets/banner_l6_benin_city_modern_edo_nigeria.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "And in modern Nigeria, Igun Street brass-casters still light furnaces beside the Oba’s palace, keeping centuries-old craft alive for a new generation."
-    },
-    {
-      "id": "b10",
-      "label": "10. Wooden Ukhurhe Staff",
-      "eraBadge": "ANCESTRAL MEMORY • UKHURHE",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "quiet, reverent British female curator slowing down over a hand-carved hollow rattle staff, warm crisp volume, zero whispering",
-      "image": "/images/ks2_kingdom_of_benin/museum/museum_06_wooden_rattle_staff_ukhure_cma.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Shaped with a hollow wooden chamber that clicks softly when tapped on royal floors, staffs like this ukhurhe kept ancestors’ voices present inside Edo family shrines long after 1897.",
-      "ttsText": "Shaped with a hollow wooden chamber that clicks softly when tapped on royal floors, staffs like this ook-oor-hay kept ancestors’ voices present inside Edo family shrines long after eighteen ninety-seven."
-    },
-    {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "c. AD 900–PRESENT • HONOUR THE CRAFT",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "resonant, dignified British documentary narrator ending on a proud question of Edo mastery, steady warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.44,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 48,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did the Kingdom of Benin earn admiration across West Africa and the world—and why do its stolen bronzes and living Edo craft still matter today? Look past foreign sketches and trace how Edo craft kept a living heritage alive."
+      "text": "So how did Benin earn admiration across the world—and why do its bronzes and living Edo craft still matter today? Look closer!"
     }
   ]
 }

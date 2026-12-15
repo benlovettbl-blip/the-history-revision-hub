@@ -54,6 +54,7 @@ data/source_tours_hashes/gallery_beat_wavs/
 data/source_tours_hashes/gallery_edge_wavs/
 data/source_tours_hashes/overture_beat_wavs/
 data/source_tours_hashes/overture_scores/
+data/source_tours_hashes/ks2_card_wavs/
 data/quick_story_cinema_hashes/beat_wavs/
 scripts/.cross_archive_embeddings_cache.json
 .venv/

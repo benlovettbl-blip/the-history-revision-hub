@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY DETECTIVES • ANCIENT GREECE",
   "image": "/units/ks2_ancient_greece/assets/banner_unit_hero.jpg",
   "credit": "Archival site photography & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), The British Museum (CC BY 2.5), Wellcome Collection (CC BY 4.0), National Archaeological Museum Athens (CC BY-SA) & Greek Heritage Sites",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • c. 800–146 BC",
     "title": "Ancient Greece",
@@ -73,64 +73,38 @@
       "id": "b1",
       "label": "1. The Acropolis",
       "eraBadge": "ANCIENT GREECE • c. 800–146 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, inviting British documentary narrator dropping detectives onto a sunlit Mediterranean hill, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_greece/assets/banner_unit_hero.jpg",
       "objectPosition": "56% 36%",
       "startScale": 1.82,
       "scale": 1.46,
       "originX": 56,
       "originY": 36,
-      "pauseAfterSec": 0.1,
-      "text": "Climb the rocky hill of Athens above the sparkling Aegean Sea. Scattered across rugged mountains and hundreds of islands, Ancient Greece was never one single kingdom—it was a lively family of rival city-states."
+      "text": "Climb the rocky hill of Athens above the blue sea. Ancient Greece was never one kingdom—it was a lively family of rival city-states!"
     },
     {
       "id": "b2",
-      "label": "2. Clue #1 • Sea-Trade Jar",
+      "label": "2. Sea-Trade Jar",
       "eraBadge": "AEGEAN SEA • c. 1200 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "curious, enthusiastic British female curator spotlighting a painted octopus jar, clear warm volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_ancient_greece/museum/greece_museum_01_octopus_stirrup_jar_met.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Look closely at this ancient clay jar wrapped in swirling octopus tentacles. Notice the tiny spout on one side—and a handle sealed shut on top. Why seal the middle mouth closed?"
+      "text": "Spot this painted clay jar wrapped in swirling octopus arms. Notice the middle mouth is sealed shut—why pour from the side?"
     },
     {
       "id": "b3",
-      "label": "3. Athens & Sparta",
-      "eraBadge": "CITY-STATES • c. 500 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "clear, engaging British documentary narrator contrasting sunlit civic temples with everyday childhood, steady volume, zero whispering",
-      "image": "/units/ks2_ancient_greece/assets/athenian_agora_hephaestus_temple.jpg",
-      "compareImages": [
-        {
-          "image": "/units/ks2_ancient_greece/assets/athenian_agora_hephaestus_temple.jpg",
-          "label": "City-State Civic Life",
-          "objectPosition": "50% 45%"
-        },
-        {
-          "image": "/images/ks2_ancient_greece/museum/greece_museum_02_corinthian_jointed_doll_met.jpg",
-          "label": "Jointed Clay Doll • 5th C. BC",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "We hear plenty about voters in Athens and fierce soldiers in Sparta—yet archaeologists also found this jointed clay doll with moving arms and legs. Who played with figures like this?"
-    },
-    {
-      "id": "b4",
-      "label": "4. Clue #3 • Olympic Track",
+      "label": "3. Olympic Track",
       "eraBadge": "OLYMPIA • 776 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "bright, energetic British female curator connecting the running track to strange lead weights, brisk clear volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_ancient_greece/museum/greece_museum_03_lead_jumping_weights_bm.jpg",
       "compareImages": [
         {
@@ -145,16 +119,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Every four years, city-states paused wars to race at Olympia. Athletes gripped curved lead weights in their hands—so why carry extra weight to jump further?"
+      "text": "Every four years, rival cities paused wars to race at Olympia. Why did long-jumpers grip heavy lead weights in their hands?"
     },
     {
-      "id": "b5",
-      "label": "5. Thermopylae & Salamis",
+      "id": "b4",
+      "label": "4. Thermopylae & Salamis",
       "eraBadge": "PERSIAN WARS • 490–479 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "urgent, vivid British documentary narrator evoking mountain passes and courage, clear steady volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/upgraded/ks2-world/greece_l4_banner_thermopylae_defile_1816.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -162,31 +135,15 @@
       "originX": 50,
       "originY": 48,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "When the huge Persian Empire marched west across the sea, tiny Greek cities faced the battle of their lives at Marathon, narrow Thermopylae, and the straits of Salamis."
+      "text": "When the mighty Persian Empire marched west, small Greek cities stood side by side at Marathon, narrow Thermopylae, and Salamis."
     },
     {
-      "id": "b6",
-      "label": "6. Clue #4 • Spear Butt",
-      "eraBadge": "HOPLITE ARMS • c. 500 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "sharp, focused British female curator pointing to silver letters on bronze, brisk crisp volume, zero whispering",
-      "image": "/images/ks2_ancient_greece/museum/greece_museum_04_bronze_spear_butt_met.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Not the sharp spearhead—this heavy spiked bronze cap capped the wooden back end. Why inlay tiny silver letters thanking heroes around its collar?"
-    },
-    {
-      "id": "b7",
-      "label": "7. Theatre & Thinkers",
+      "id": "b5",
+      "label": "5. Theatre & Thinkers",
       "eraBadge": "IDEAS & DRAMA • c. 460–322 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "engaged, appreciative British documentary narrator celebrating Greek theatre and curiosity, clear warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_greece/assets/epidaurus_stone_theatre_bowl.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -194,73 +151,30 @@
       "originX": 50,
       "originY": 48,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "Yet Greece’s loudest applause rang out inside stone hillside theatres where fourteen thousand citizens could hear a dropped pin—while philosophers asked bold new questions."
+      "text": "Meanwhile, fourteen thousand citizens packed hillside stone theatres where you could hear a dropped pin—and thinkers asked bold new questions."
     },
     {
-      "id": "b8",
-      "label": "8. Clue #5 • Greek Medicine",
-      "eraBadge": "GREEK MEDICINE • c. 400 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "intriguing, lively British female curator linking Delphi temples with hands-on medical science, brisk clear pace, zero whispering",
-      "image": "/images/ks2_ancient_greece/museum/greece_museum_05_bronze_cupping_vessel_wellcome.jpg",
-      "compareImages": [
-        {
-          "image": "/images/upgraded/ks2-world/greece_l5_banner_delphi_athena_pronaia.jpg",
-          "label": "Temple of Delphi",
-          "objectPosition": "50% 46%"
-        },
-        {
-          "image": "/images/ks2_ancient_greece/museum/greece_museum_05_bronze_cupping_vessel_wellcome.jpg",
-          "label": "Bronze Cupping Vessel",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "While crowds prayed for cures at sacred shrines, Greek doctors heated this smooth bronze bell-jar and pressed its flared rim gently on skin. What did they think it pulled out?"
-    },
-    {
-      "id": "b9",
-      "label": "9. Across the Sea",
-      "eraBadge": "ALEXANDER & BEYOND • 336–146 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "sweeping, reflective British documentary narrator gazing across Aegean cliffs, warm steady volume, zero whispering",
-      "image": "/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg",
-      "objectPosition": "52% 48%",
-      "startScale": 1.06,
-      "scale": 1.22,
-      "originX": 52,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "Soon Alexander the Great carried Greek books, art, and city plans thousands of miles across three continents—sparking breakthroughs nobody expected."
-    },
-    {
-      "id": "b10",
-      "label": "10. Clue #6 • Shipwreck Gears",
+      "id": "b6",
+      "label": "6. Shipwreck Gears",
       "eraBadge": "SHIPWRECK FIND • c. 150 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "quiet, astonished British female curator slowing down over ancient bronze gearwheels, warm crisp volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_ancient_greece/museum/greece_museum_06_antikythera_mechanism_nama.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "dip-black",
       "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Sponge divers pulled this green crusted clockwork of interlocking bronze gears from an ancient Greek shipwreck. Almost two thousand years ahead of clockmakers, how did turning one handle track eclipses and the Olympic games?"
+      "text": "Divers even pulled these green bronze gears from a Greek shipwreck. Turning one handle predicted eclipses and the Olympic games!"
     },
     {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "c. 800–146 BC • WEIGH THE EVIDENCE",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "resonant, encouraging British documentary narrator inviting detectives into the unit, clear warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_ancient_greece/assets/banner_unit_hero.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.44,
@@ -270,7 +184,7 @@
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did tiny, arguing city-states change democracy, sport, medicine, and science forever? Follow the evidence across six enquiries and decide."
+      "text": "So how did tiny, arguing city-states change democracy, sport, theatre, and science forever? Follow the clues across six enquiries!"
     }
   ]
 }

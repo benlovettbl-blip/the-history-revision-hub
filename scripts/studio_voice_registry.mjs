@@ -230,6 +230,31 @@ export const YOUTUBE_REVISION_VOICES = {
   },
 };
 
+export const KS2_STORYTELLER_VOICES = {
+  ks2_storyteller_female: {
+    key: 'ks2_storyteller_female',
+    display_name: 'HRH KS2 Primary Storyteller (Female)',
+    label: 'KS2 Primary Storyteller (Female)',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'A warm, lively British primary-school storyteller and children’s museum guide in her early 30s with a bright, clear modern Southern British accent, expressive natural enthusiasm, crisp diction for ages 7 to 11, and zero patronising baby-talk.',
+    style:
+      'warm, bright, expressive British primary-school history storyteller speaking clearly at a friendly pace for 7-to-11-year-olds',
+  },
+  ks2_storyteller_male: {
+    key: 'ks2_storyteller_male',
+    display_name: 'HRH KS2 Primary Storyteller (Male)',
+    label: 'KS2 Primary Storyteller (Male)',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A warm, friendly British primary-school storyteller and children’s museum guide in his early 30s with an engaging modern Southern British accent, lively curiosity, clear unhurried articulation for ages 7 to 11, and zero patronising baby-talk.',
+    style:
+      'warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds',
+  },
+};
+
 export const ALL_STUDIO_VOICES = {
   ...HOUSE_VOICES,
   ...WW1_CHARACTER_VOICES,
@@ -237,6 +262,7 @@ export const ALL_STUDIO_VOICES = {
   ...TUDOR_CHARACTER_VOICES,
   ...AMERICAN_WEST_CHARACTER_VOICES,
   ...YOUTUBE_REVISION_VOICES,
+  ...KS2_STORYTELLER_VOICES,
 };
 
 /**

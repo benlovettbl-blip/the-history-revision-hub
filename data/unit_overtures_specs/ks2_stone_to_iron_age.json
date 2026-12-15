@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY DETECTIVES • PREHISTORIC BRITAIN",
   "image": "/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg",
   "credit": "Archival site photography & museum artefacts: The British Museum (CC BY 2.0 / CC BY-SA 3.0 / CC0 / PD), Portable Antiquities Scheme & Historic British Heritage Sites (CC BY-SA)",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • c. 800,000 BC–AD 43",
     "title": "Stone Age to Iron Age Britain",
@@ -73,103 +73,52 @@
       "id": "b1",
       "label": "1. Solstice Stones",
       "eraBadge": "c. 800,000 BC–AD 43",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "awestruck, unhurried British documentary storyteller drawing young detectives into deep time, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg",
       "objectPosition": "52% 52%",
       "startScale": 1.85,
       "scale": 1.48,
       "originX": 52,
       "originY": 52,
-      "pauseAfterSec": 0.1,
-      "text": "Watch the midsummer sun rise straight between these giant stones. People built this circle without wheels, cranes, or written blueprints—long before the first cities or pyramids."
+      "text": "Watch the midsummer sun rise straight between these giant stones. People built Stonehenge without wheels, iron, or cranes—before the pyramids even stood!"
     },
     {
       "id": "b2",
-      "label": "2. Clue #1 • Ice Age",
+      "label": "2. Ice Age",
       "eraBadge": "ICE AGE • c. 10,500 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "intrigued, lively British female curator holding up a fragile Ice Age find, crisp broadcast volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_stone_to_iron_age/museum/museum_01_creswell_horse_rib.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Earlier still, when woolly mammoths roamed frozen valleys you could walk to from France, someone carved fine lines into this piece of rib bone. What creature leaps across it?"
+      "text": "Earlier still, when woolly mammoths roamed frozen valleys you could walk to from France, someone carved fine lines into this rib bone. What creature leaps across it?"
     },
     {
       "id": "b3",
-      "label": "3. Ice Caves & Farms",
-      "eraBadge": "STONE AGE SHIFTS",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, steady British documentary narrator charting huge change over thousands of years, clear volume, zero whispering",
-      "image": "/units/ks2_stone_to_iron_age/assets/creswell_crags_ice_age_cave.jpg",
-      "compareImages": [
-        {
-          "image": "/units/ks2_stone_to_iron_age/assets/creswell_crags_ice_age_cave.jpg",
-          "label": "Ice Age Shelters",
-          "objectPosition": "52% 38%"
-        },
-        {
-          "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_orkney_village.jpg",
-          "label": "First Stone Villages",
-          "objectPosition": "50% 50%"
-        }
-      ],
-      "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "For thousands of years families followed wild herds and sheltered in icy caves. Then slowly, people cleared forests, planted wheat, and built cosy stone homes."
-    },
-    {
-      "id": "b4",
-      "label": "4. Clue #2 • Carved Stone",
+      "label": "3. Carved Stone",
       "eraBadge": "NEOLITHIC • c. 3000 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "playful, curious British female curator posing a puzzling prehistoric mystery, brisk clear pace, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_stone_to_iron_age/museum/museum_02_neolithic_carved_stone_ball.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Inside those northern stone villages sits this palm-sized rock carved into six silky smooth knobs. Why spend weeks shaping a heavy ball you could never cook with?"
+      "text": "Later, Britain’s first farmers cleared forests and built cosy stone homes. Why spend weeks carving this palm-sized rock into six smooth knobs?"
     },
     {
-      "id": "b5",
-      "label": "5. Clue #3 • Stonehenge Era",
-      "eraBadge": "CHALK DRUMS • c. 2500 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "focused, wondering British narrator contrasting giant stone circles with miniature chalk finds, clear steady volume, zero whispering",
-      "image": "/images/ks2_stone_to_iron_age/museum/museum_03_folkton_chalk_drums.jpg",
-      "compareImages": [
-        {
-          "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_wide_circle_view.jpg",
-          "label": "Giant Megaliths",
-          "objectPosition": "50% 52%"
-        },
-        {
-          "image": "/images/ks2_stone_to_iron_age/museum/museum_03_folkton_chalk_drums.jpg",
-          "label": "Folkton Chalk Drums",
-          "fit": "contain"
-        }
-      ],
-      "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Stonehenge dragged twenty-five-ton blocks across hills—yet in one child’s grave, three white chalk cylinders wore carved eyebrows and stars. Could little rulers like these measure the whole stone circle?"
-    },
-    {
-      "id": "b6",
-      "label": "6. Clue #4 • Shining Bronze",
+      "id": "b4",
+      "label": "4. Shining Bronze",
       "eraBadge": "BRONZE AGE • c. 2500–800 BC",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "energetic, admiring British female curator introducing shining metalcraft, bright clear volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_stone_to_iron_age/museum/museum_04_ringlemere_gold_cup.jpg",
       "compareImages": [
         {
@@ -184,16 +133,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Soon deep copper mines and travelling Beaker potters brought gleaming bronze—and one crushed cup beaten from a single lump of gold. Why would a tiny gold handle carry a sacred badge?"
+      "text": "Soon copper mines and Beaker potters brought gleaming bronze—and one crushed cup beaten from a single lump of shining gold!"
     },
     {
-      "id": "b7",
-      "label": "7. Must Farm Stilt Village",
+      "id": "b5",
+      "label": "5. Must Farm Stilt Village",
       "eraBadge": "FENLANDS • c. 850 BC",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, sympathetic British documentary narrator bringing an ancient wooden village to life, steady warm volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_stone_to_iron_age/assets/must_farm_stilt_village_dig.jpg",
       "objectPosition": "48% 52%",
       "startScale": 1.06,
@@ -201,31 +149,15 @@
       "originX": 48,
       "originY": 52,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "In watery Cambridgeshire, families built wooden roundhouses on stilts above the reeds. Fire tore through one night, dropping woven clothes, pots, and porridge spoons safely into wet mud."
+      "text": "In watery Cambridgeshire, families built wooden roundhouses on stilts at Must Farm. Wet mud saved their woven clothes, pots, and porridge spoons!"
     },
     {
-      "id": "b8",
-      "label": "8. Clue #5 • Shropshire Sun",
-      "eraBadge": "BRONZE AGE • GOLD BULLA",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "excited, curious British female curator highlighting rare Bronze Age treasure, brisk crisp volume, zero whispering",
-      "image": "/images/ks2_stone_to_iron_age/museum/museum_05_shropshire_sun_pendant.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Tucked inside a wet Shropshire meadow lay this glowing hollow pendant stamped with sunbeams. What precious clay secret did its ancient maker seal inside the gold?"
-    },
-    {
-      "id": "b9",
-      "label": "9. Iron Age Hillforts",
+      "id": "b6",
+      "label": "6. Iron Age Hillforts",
       "eraBadge": "IRON AGE • c. 800 BC–AD 43",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "bold, commanding British documentary narrator climbing dramatic hilltops, steady energetic volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_stone_to_iron_age/assets/castell_henllys_hillfort_roundhouse.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -233,32 +165,15 @@
       "originX": 50,
       "originY": 48,
       "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "By the Iron Age, sharper iron ploughs fed booming tribes—and proud Celtic hillforts crowned hilltops with earth ramparts and painted roundhouses."
+      "text": "By the Iron Age, sharper iron ploughs fed booming tribes—and proud Celtic hillforts crowned hilltops with earth ramparts and roundhouses."
     },
     {
-      "id": "b10",
-      "label": "10. Clue #6 • Desborough Mirror",
-      "eraBadge": "IRON AGE • CELTIC BRITAIN",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "hushed, admiring British female curator slowing down over dazzling Celtic craft, warm steady volume, zero whispering",
-      "image": "/images/ks2_stone_to_iron_age/museum/museum_06_desborough_bronze_mirror.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Wait until you examine the engraved back of this Iron Age bronze mirror. Surviving finds like this reveal clever geometry, trade, and art that giant stone ruins never tell alone."
-    },
-    {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "PREHISTORIC BRITAIN • STEP INSIDE",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "warm, inspiring British documentary narrator delivering the final big question with quiet wonder, steady resonant volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.48,
@@ -268,7 +183,7 @@
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did early humans turn Ice Age camps into thriving prehistoric towns—was it farming, stone building, or clever metalcraft? Step inside the trail and test your clues."
+      "text": "So what changed prehistoric Britain most—farming, stone circles, or clever metalcraft? Step inside the trail and test every clue!"
     }
   ]
 }

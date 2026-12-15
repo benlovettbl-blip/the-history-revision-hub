@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY DETECTIVES • ROMAN BRITAIN",
   "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
   "credit": "Archival site photography & museum artefacts: The British Museum (CC BY-SA 3.0 / CC BY-SA 4.0 / PD), The Metropolitan Museum of Art (Open Access CC0), Museo de Prehistoria de Valencia (CC BY-SA 4.0), London Mithraeum Bloomberg SPACE (CC0) & Historic British Sites",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • 55 BC–AD 410",
     "title": "The Romans in Britain",
@@ -73,58 +73,38 @@
       "id": "b1",
       "label": "1. Road Across the Moor",
       "eraBadge": "ROMAN BRITAIN • 55 BC–AD 410",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "crisp, intriguing British documentary narrator drawing eyes along a dead-straight ancient road, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
       "objectPosition": "52% 62%",
       "startScale": 1.78,
       "scale": 1.44,
       "originX": 52,
       "originY": 62,
-      "pauseAfterSec": 0.1,
-      "text": "Follow this ruler-straight stone highway cutting cleanly across wild Yorkshire moorland. Nearly two thousand years old, it wasn’t built by gentle kings—it marched straight into an island full of fierce Celtic hillforts."
+      "text": "Follow this ruler-straight stone road cutting across wild Yorkshire moorland. Nearly two thousand years ago, it marched straight into Celtic Britain!"
     },
     {
       "id": "b2",
-      "label": "2. Clue #2 • Soldier’s Tool",
+      "label": "2. Soldier’s Tool",
       "eraBadge": "INVASION • AD 43",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "sharp, curious British female curator highlighting an unexpected everyday legionary tool, brisk warm volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_romans/museum/museum_02_roman_legionary_dolabra.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Roman legions landed at Richborough in AD 43 armed with swords and shields—yet soldiers also hauled this heavy iron pickaxe-and-axe tool. Why carry a builder’s pick every mile on the march?",
-      "ttsText": "Roman legions landed at Richborough in A D forty-three armed with swords and shields—yet soldiers also hauled this heavy iron pickaxe-and-axe tool. Why carry a builder’s pick every mile on the march?"
+      "text": "Roman soldiers landed in AD 43 with swords and shields—plus this heavy iron pickaxe tool. Why carry a builder’s pick on every march?"
     },
     {
       "id": "b3",
-      "label": "3. Across Channel Waters",
-      "eraBadge": "TWO BRITAIN WORLDS • AD 43",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, balanced British documentary narrator contrasting Kentish landing cliffs with Dover chalk, steady clear volume, zero whispering",
-      "image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "When four Roman legions crossed the sea past Dover’s white cliffs, they met British tribes with stunning skill of their own—craftsmen who forged dazzling bronze long before Rome arrived."
-    },
-    {
-      "id": "b4",
-      "label": "4. Clue #1 • Celtic Craft",
+      "label": "3. Celtic Craft",
       "eraBadge": "CELTIC CRAFT • 1ST C. AD",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "bright, admiring British female curator pairing giant Celtic earthworks with gleaming red bronze, brisk clear pace, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_romans/museum/museum_01_norfolk_celtic_terret_ring.jpg",
       "compareImages": [
         {
@@ -139,16 +119,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Wait until you inspect this glowing ring inlaid with red enamel—ploughed from Norfolk soil. If Britons weren’t wild cave-dwellers at all, what racing war vehicle wore bronze loops like this?"
+      "text": "British tribes weren’t simple cave-dwellers at all! Look at this red-enamel Norfolk bronze ring—what fast Celtic war vehicle wore loops like this?"
     },
     {
-      "id": "b5",
-      "label": "5. Hadrian’s Frontier",
+      "id": "b4",
+      "label": "4. Hadrian’s Frontier",
       "eraBadge": "NORTHERN BORDER • AD 122",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "sweeping, dramatic British documentary narrator sweeping along northern crags, steady vibrant volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
       "objectPosition": "42% 48%",
       "startScale": 1.06,
@@ -156,17 +135,15 @@
       "originX": 42,
       "originY": 48,
       "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "Wait—conquest wasn’t easy! Queen Boudicca burned three Roman cities to ash, and Emperor Hadrian built a seventy-three-mile stone wall stretching clear from sea to sea.",
-      "ttsText": "Wait—conquest wasn’t easy! Queen Boo-dik-ah burned three Roman cities to ash, and Emperor Hadrian built a seventy-three-mile stone wall stretching clear from sea to sea."
+      "text": "Conquest was fierce! Queen Boudicca burned three Roman cities, and Emperor Hadrian built a seventy-three-mile stone wall from sea to sea."
     },
     {
-      "id": "b6",
-      "label": "6. Clue #3 • Severed Bronze Head",
+      "id": "b5",
+      "label": "5. Severed Bronze Head",
       "eraBadge": "BOUDICCA’S REVOLT • AD 60–61",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "hushed, dramatic British female curator connecting Colchester’s charred ruins with a bronze river find, brisk clear volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_romans/museum/museum_03_claudius_bronze_head_suffolk.jpg",
       "compareImages": [
         {
@@ -181,31 +158,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "And pulled centuries later from a muddy Suffolk river sits the bronze head of Emperor Claudius—hacked clean off its shoulders. How did it end up in Iceni territory?"
+      "text": "Centuries later, someone pulled this bronze head of Emperor Claudius from a muddy Suffolk river—hacked clean off its shoulders. How did it get there?"
     },
     {
-      "id": "b7",
-      "label": "7. Clue #4 • Wall Souvenir",
-      "eraBadge": "HADRIAN’S WALL • 2ND C. AD",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "warm, surprised British documentary narrator spotlighting bright enamelled Roman metalwork, clear steady volume, zero whispering",
-      "image": "/images/ks2_romans/museum/museum_04_hadrians_wall_enamelled_cup.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "On Hadrian’s chilly northern wall, soldiers came from Syria, North Africa, Spain, and Gaul. Why paint glowing blue and red fort names right round the rim of a bronze cup?"
-    },
-    {
-      "id": "b8",
-      "label": "8. Clue #5 • Town Life",
+      "id": "b6",
+      "label": "6. Town Life",
       "eraBadge": "LONDINIUM & BATHS • AD 57+",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "lively, intrigued British female curator pairing steaming stone baths with the oldest dated handwriting in Britain, crisp clear volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_romans/museum/museum_05_londinium_wax_tablet_stylus.jpg",
       "compareImages": [
         {
@@ -220,51 +181,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Beneath steaming bathhouses and bustling Londinium shops, scratched wood hides Britain’s oldest dated signature—written in January AD 57. Who scratched an I-O-U onto dark beeswax?",
-      "ttsText": "Beneath steaming bathhouses and bustling Londinium shops, scratched wood hides Britain’s oldest dated signature—written in January A D fifty-seven. Who scratched an I O U onto dark beeswax?"
+      "text": "Meanwhile, under bustling Roman London, dark beeswax preserved Britain’s oldest dated handwriting from AD 57. Who scratched an I-O-U onto wood?"
     },
     {
-      "id": "b9",
-      "label": "9. End of Empire",
-      "eraBadge": "FAREWELL TO LEGIONS • AD 410",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "thoughtful, resonant British documentary narrator viewing late-Roman stone forts as legions depart, clear warm volume, zero whispering",
-      "image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "At last, in AD 410, Rome recalled its legions home to defend Italy. Grass slowly covered stone baths and forts—yet Roman towns, roads, and place names never vanished.",
-      "ttsText": "At last, in A D four hundred and ten, Rome recalled its legions home to defend Italy. Grass slowly covered stone baths and forts—yet Roman towns, roads, and place names never vanished."
-    },
-    {
-      "id": "b10",
-      "label": "10. Clue #6 • Road Pillar",
-      "eraBadge": "ROMAN MILESTONE • AD 120",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "quiet, deliberate British female curator slowing down over carved Latin stone numbers, steady warm volume, zero whispering",
-      "image": "/images/ks2_romans/museum/museum_06_rhiwiau_roman_milestone.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Found standing beside a Welsh farm track, this two-metre gritstone pillar announces miles in Latin to a lost fort called Kanovio. Every buried find reveals how deeply Rome reshaped Britain."
-    },
-    {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "55 BC–AD 410 • LOOK BENEATH THE ROADS",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "warm, purposeful British documentary narrator inviting detectives to judge Rome's real legacy, resonant steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
       "objectPosition": "50% 54%",
       "startScale": 1.44,
@@ -274,8 +199,7 @@
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So did Roman rule survive on British soil through forts and force—or through everyday roads, towns, laws, and connected people? Open Enquiry 1 and look beneath the roads.",
-      "ttsText": "So did Roman rule survive on British soil through forts and force—or through everyday roads, towns, laws, and connected people? Open Enquiry One and look beneath the roads."
+      "text": "So did Rome change Britain through forts and force—or through roads, towns, baths, and everyday life? Open Enquiry 1 and look beneath the roads!"
     }
   ]
 }

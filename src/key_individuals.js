@@ -1,5 +1,10 @@
 import { getAssetUrl } from './engine/assets.js';
-import { isKs2UnitId, isKs2ActiveContext, extractKs2ShortHook } from './utils/ks2_mode.js';
+import {
+  isKs2UnitId,
+  isKs2ActiveContext,
+  extractKs2ShortHook,
+  getCurrentActiveUnitId,
+} from './utils/ks2_mode.js';
 import {
   getCameoTourForPerson,
   isSolemnTour,
@@ -20,6 +25,126 @@ export function isOrganisationEntity(entity) {
 
 const INLINE_PORTRAIT_FALLBACK =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='276' viewBox='0 0 240 276'%3E%3Crect width='240' height='276' fill='%230f172a'/%3E%3Ccircle cx='120' cy='106' r='38' fill='%23334155'/%3E%3Cpath d='M56 236c8-38 34-58 64-58s56 20 64 58' fill='%23334155'/%3E%3C/svg%3E";
+
+let ks2CardAudioManifestPromise = null;
+let ks2CardAudioManifestMap = null;
+let activeKs2CardAudio = null;
+let activeKs2CardBtn = null;
+
+function normalizeKs2CardName(raw) {
+  return String(raw || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*\n]+)\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+function loadKs2CardAudioManifest() {
+  if (ks2CardAudioManifestMap) return Promise.resolve(ks2CardAudioManifestMap);
+  if (!ks2CardAudioManifestPromise && typeof fetch === 'function') {
+    ks2CardAudioManifestPromise = fetch(getAssetUrl('/data/ks2_card_audio_manifest.json'))
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        ks2CardAudioManifestMap = json?.cards || {};
+        return ks2CardAudioManifestMap;
+      })
+      .catch(() => {
+        ks2CardAudioManifestMap = {};
+        return ks2CardAudioManifestMap;
+      });
+  }
+  return ks2CardAudioManifestPromise || Promise.resolve({});
+}
+
+function resetKs2CardAudioBtn(btnEl) {
+  if (!btnEl) return;
+  btnEl.innerHTML = '<i class="fa-solid fa-volume-high"></i> Read Card Aloud';
+  btnEl.style.background = '#eff6ff';
+  btnEl.style.borderColor = '#93c5fd';
+  btnEl.style.color = '#1d4ed8';
+}
+
+function stopOtherAudioBeforeKs2Card() {
+  if (typeof window === 'undefined') return;
+  if (window.speechSynthesis && window.speechSynthesis.speaking) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch (_) {}
+  }
+  if (typeof document !== 'undefined') {
+    document.querySelectorAll('audio').forEach((el) => {
+      if (!el.paused) {
+        try {
+          el.pause();
+        } catch (_) {}
+      }
+    });
+  }
+  for (const k of ['currentNarrativeAudio', '_activeStudioAudio', '__hrhCurrentAudio', '__hrhActiveTourAudio']) {
+    const a = window[k];
+    if (a && typeof a.pause === 'function') {
+      try {
+        a.pause();
+      } catch (_) {}
+    }
+  }
+}
+
+if (typeof window !== 'undefined') {
+  window.playKs2TradingCardAudio = async function (unitId, personName, btnEl) {
+    const wasSameBtn = activeKs2CardBtn && btnEl && activeKs2CardBtn === btnEl && activeKs2CardAudio && !activeKs2CardAudio.paused;
+    if (activeKs2CardAudio) {
+      try {
+        activeKs2CardAudio.pause();
+      } catch (_) {}
+      activeKs2CardAudio = null;
+    }
+    if (activeKs2CardBtn) {
+      resetKs2CardAudioBtn(activeKs2CardBtn);
+      activeKs2CardBtn = null;
+    }
+    if (wasSameBtn) return;
+
+    const cards = await loadKs2CardAudioManifest();
+    const normName = normalizeKs2CardName(personName);
+    const cleanUnit = String(unitId || '').trim().toLowerCase();
+    let entry = cleanUnit ? cards[`${cleanUnit}::${normName}`] : null;
+    if (!entry) {
+      const suffix = `::${normName}`;
+      const matchKey = Object.keys(cards).find((k) => k.endsWith(suffix));
+      if (matchKey) entry = cards[matchKey];
+    }
+    if (!entry || !entry.audio) return;
+
+    stopOtherAudioBeforeKs2Card();
+    const audio = new Audio(getAssetUrl(entry.audio));
+    activeKs2CardAudio = audio;
+    activeKs2CardBtn = btnEl || null;
+    window.__hrhCurrentAudio = audio;
+
+    if (btnEl) {
+      btnEl.innerHTML = '<i class="fa-solid fa-stop"></i> Stop Card Audio';
+      btnEl.style.background = '#fef3c7';
+      btnEl.style.borderColor = '#f59e0b';
+      btnEl.style.color = '#92400e';
+    }
+
+    const cleanup = () => {
+      if (activeKs2CardAudio === audio) activeKs2CardAudio = null;
+      if (activeKs2CardBtn === btnEl) {
+        resetKs2CardAudioBtn(btnEl);
+        activeKs2CardBtn = null;
+      }
+      if (window.__hrhCurrentAudio === audio) window.__hrhCurrentAudio = null;
+    };
+    audio.addEventListener('ended', cleanup);
+    audio.addEventListener('pause', cleanup);
+    audio.addEventListener('error', cleanup);
+    audio.play().catch(cleanup);
+  };
+}
 
 function usesContainFit(entity, imgSrc = '') {
   if (!entity) return false;
@@ -522,16 +647,21 @@ export function generateKeyIndividualCardHTML(person) {
           <span style="font-size: 0.88rem; color: #78350f; display: block; line-height: 1.45;">${fmtInlineDossierText(clueBeat)}</span>
         </div>`;
     }
-    const readAloudText = [person.name, whoBeat, ...rawDid.map((d) => extractKs2ShortHook(d, 1, 22)), clueBeat]
-      .filter(Boolean)
-      .join('. ')
-      .replace(/<[^>]+>/g, '')
+    loadKs2CardAudioManifest();
+    const activeUnitId = String(getCurrentActiveUnitId() || '')
+      .trim()
+      .replace(/\\/g, '\\\\')
+      .replace(/'/g, "\\'");
+    const safeCardName = String(person?.name || '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
       .replace(/\\/g, '\\\\')
       .replace(/'/g, "\\'")
       .replace(/"/g, '&quot;');
-    if (readAloudText) {
+    if (safeCardName) {
       backHtml += `
-        <button type="button" class="no-print" onclick="event.stopPropagation(); window.speakVocabWord && window.speakVocabWord('${readAloudText}', this);" style="width:100%;padding:8px 12px;border-radius:8px;border:1.5px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:0.82rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:2px;">
+        <button type="button" class="no-print" onclick="event.stopPropagation(); window.playKs2TradingCardAudio && window.playKs2TradingCardAudio('${activeUnitId}', '${safeCardName}', this);" style="width:100%;padding:8px 12px;border-radius:8px;border:1.5px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:0.82rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:2px;">
           <i class="fa-solid fa-volume-high"></i> Read Card Aloud
         </button>`;
     }

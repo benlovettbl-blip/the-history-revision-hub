@@ -11,10 +11,10 @@
   "eyebrow": "KS2 HISTORY • CRIME & PUNISHMENT",
   "image": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
   "credit": "Archival site photography & museum artefacts: The British Museum (CC BY-SA 4.0), Portable Antiquities Scheme (CC BY-SA 2.0), Guildhall Museum London (CC BY-SA 4.0), Bedford Museum (PD), Paris Police Archives (PD) & UK Heritage Sites",
-  "coldOpenSec": 2.6,
-  "actSwellSec": 0.95,
-  "turnPauseSec": 0.22,
-  "finalLingerSec": 3.8,
+  "coldOpenSec": 1.8,
+  "actSwellSec": 0.55,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.2,
   "openingTitle": {
     "eyebrow": "KS2 HISTORY • AD 43–PRESENT",
     "title": "Crime & Punishment Through Time",
@@ -36,12 +36,36 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Roman Law & Bath Curse Tablets" },
-      { "index": 1, "num": "2", "title": "Anglo-Saxon Tithings & Wergild" },
-      { "index": 2, "num": "3", "title": "Norman Forests & Royal Courts" },
-      { "index": 3, "num": "4", "title": "Tudor Vagrants & Witchcraft" },
-      { "index": 4, "num": "5", "title": "Highwaymen & The Bloody Code" },
-      { "index": 5, "num": "6", "title": "Peel’s Bobbies & Modern Forensics" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Roman Law & Bath Curse Tablets"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Anglo-Saxon Tithings & Wergild"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Norman Forests & Royal Courts"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Tudor Vagrants & Witchcraft"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Highwaymen & The Bloody Code"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Peel’s Bobbies & Modern Forensics"
+      }
     ]
   },
   "beats": [
@@ -49,40 +73,24 @@
       "id": "b1",
       "label": "1. Stolen Bathhouse Cloak",
       "eraBadge": "ROMAN BRITAIN • AD 43–410",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "intrigued, conspiratorial British documentary storyteller zooming onto scratched dark metal letters, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.82,
       "scale": 1.44,
       "originX": 50,
       "originY": 48,
-      "pauseAfterSec": 0.1,
-      "text": "Imagine your warm woollen cloak vanishes while you swim at Roman Bath. No police force exists to call—so you scratch the thief’s suspects onto lead sheet and toss it into sacred spring water. Why ask gods for justice?"
+      "text": "Imagine your cloak vanishes at Roman Bath! With no police to call, you scratch suspects onto lead and toss it in the spring."
     },
     {
       "id": "b2",
-      "label": "2. Wearing Your Strongbox Key",
-      "eraBadge": "ROMAN TOWNS • BRONZE RING-KEY",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "bright, sharp British female curator examining a clever finger-ring lock, warm crisp volume, zero whispering",
-      "image": "/images/ks2_crime_and_punishment/museum/museum_01_roman_ring_key.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Busy Roman towns had locks, courts, and strict Twelve Tables—yet citizens still protected coins on their own fingers. Notice the notched metal bar jutting from this bronze ring: why wear a chest key like everyday jewellery?"
-    },
-    {
-      "id": "b3",
-      "label": "3. Saxon Oaths & King’s Ring",
+      "label": "2. Saxon Oaths & King’s Ring",
       "eraBadge": "ANGLO-SAXON ENGLAND • AD 410–1066",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "steady, engaging British documentary narrator pairing Winchester's Saxon streets with King Aethelwulf's gold oath ring, clear volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
       "compareImages": [
         {
@@ -97,16 +105,15 @@
         }
       ],
       "cutMode": "crossfade",
-      "pauseAfterSec": 0.72,
-      "text": "Later, Anglo-Saxon neighbours guarded villages in groups of ten called tithings, setting compensation fines called wergild by rank—while kings sealed loyal oaths with black-niello gold rings like King Æthelwulf’s."
+      "text": "Later, Anglo-Saxon neighbours guarded villages in groups of ten called tithings, while kings set silver fines called wergild."
     },
     {
-      "id": "b4",
-      "label": "4. Norman Forests & Seals",
+      "id": "b3",
+      "label": "3. Norman Forests & Seals",
       "eraBadge": "MEDIEVAL COURTS • 1066–1485",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "focused, lively British female curator pairing Westminster Hall with a medieval lead bailiff seal, brisk clear pace, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_crime_and_punishment/museum/museum_03_medieval_lead_seal_matrix.jpg",
       "compareImages": [
         {
@@ -121,16 +128,15 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Norman kings locked royal forests behind harsh rules, while Henry II built royal judges and juries. To prove written court orders weren’t forged, why carve a person’s name backwards on a flat disc of lead?"
+      "text": "Norman kings locked royal forests behind harsh laws, and Henry II built royal juries. Why carve names backwards on this lead court seal?"
     },
     {
-      "id": "b5",
-      "label": "5. Tudor Fears & Witch Bottles",
+      "id": "b4",
+      "label": "4. Tudor Fears & Witch Bottles",
       "eraBadge": "TUDOR & STUART ERA • 1485–1700",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "vivid, measured British documentary narrator keeping Tudor superstition grounded and safe for KS2 learners, clear steady volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg",
       "compareImages": [
         {
@@ -145,48 +151,29 @@
         }
       ],
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "As towns grew under the Tudors and Stuarts, lawmakers panicked over wandering vagrants, high treason, and suspected witchcraft—while nervous families buried bearded stoneware jugs like this beneath doorsteps for protection."
+      "text": "Under the Tudors and Stuarts, people feared vagrants, treason, and witchcraft—even burying bearded stoneware bottles beneath doorsteps for protection."
     },
     {
-      "id": "b6",
-      "label": "6. Georgian Streets & Bloody Code",
-      "eraBadge": "GEORGIAN BRITAIN • 1700–1820",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "engaged, brisk British female curator highlighting early pocket warrant batons, steady warm volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.06,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 48,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.1,
-      "text": "By the 1700s, highwaymen held up stagecoaches and smugglers dodged taxes, leading Parliament to pile over two hundred crimes onto the harsh Bloody Code—yet still Britain had no national police force."
-    },
-    {
-      "id": "b7",
-      "label": "7. Pocket Crowns & Tipstaves",
+      "id": "b5",
+      "label": "5. Pocket Crowns & Tipstaves",
       "eraBadge": "GEORGIAN TIPSTAVES • BEDFORD",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "curious, crisp British documentary narrator showing four miniature brass-crowned batons, clear steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/images/ks2_crime_and_punishment/museum/museum_05_georgian_tipstaves_bedford.jpg",
       "fit": "contain",
       "startScale": 0.94,
       "scale": 1.03,
       "cutMode": "hard",
-      "pauseAfterSec": 0.14,
-      "text": "Without uniforms or sirens, how did Georgian constables prove they held the King’s authority? They pulled pocket-sized brass-crowned batons like these numbered tipstaves straight from their coats."
+      "text": "In Georgian times, over two hundred crimes carried harsh penalties. Yet constables had no uniforms—only tiny brass-crowned batons tucked inside their coats."
     },
     {
-      "id": "b8",
-      "label": "8. Peel’s 1829 Blue Uniforms",
+      "id": "b6",
+      "label": "6. Peel’s 1829 Blue Uniforms",
       "eraBadge": "VICTORIAN REFORM • 1829",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "confident, uplifting British female curator introducing Robert Peel's Metropolitan Police and New Scotland Yard, clear steady volume, zero whispering",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
       "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
       "objectPosition": "50% 45%",
       "startScale": 1.06,
@@ -194,61 +181,25 @@
       "originX": 50,
       "originY": 45,
       "cutMode": "hard",
-      "pauseAfterSec": 0.12,
-      "text": "Everything shifted in 1829 when Robert Peel launched full-time London Bobbies wearing tall blue top hats—aiming to prevent crime rather than simply punish suspects after dark.",
-      "ttsText": "Everything shifted in eighteen twenty-nine when Robert Peel launched full-time London Bobbies wearing tall blue top hats—aiming to prevent crime rather than simply punish suspects after dark."
+      "text": "Everything shifted in 1829 when Robert Peel launched London’s first blue-coated Bobbies to stop crime before it happened."
     },
     {
-      "id": "b9",
-      "label": "9. Scales of Justice",
-      "eraBadge": "OLD BAILEY • MODERN TRIALS",
-      "speaker": "Story Lens",
-      "voiceKey": "male_historian",
-      "style": "solemn, clear British documentary narrator gazing up at golden Lady Justice above London clouds, clear warm volume, zero whispering",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-      "objectPosition": "28% 36%",
-      "startScale": 1.08,
-      "scale": 1.24,
-      "originX": 28,
-      "originY": 36,
-      "cutMode": "hard",
-      "pauseAfterSec": 0.8,
-      "text": "Across the nineteenth and twentieth centuries, public executions ended, prisons reformed—and science stepped inside courtrooms to test evidence fairly."
-    },
-    {
-      "id": "b10",
-      "label": "10. Measuring Ears & Prints, 1894",
-      "eraBadge": "EARLY FORENSICS • 1894",
-      "speaker": "History Detective",
-      "voiceKey": "female_historian",
-      "style": "quiet, intensely attentive British female curator slowing down over an 1894 identity measurement card, clear steady volume, zero whispering",
-      "image": "/images/ks2_crime_and_punishment/museum/museum_06_bertillon_measurement_card_1894.jpg",
-      "fit": "contain",
-      "startScale": 0.94,
-      "scale": 1.03,
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.85,
-      "text": "Stamped eleventh of July 1894, this early identity card measured foreheads, noses, and right ears before fingerprinting and Alec Jeffreys’s DNA profiling changed criminal investigation forever.",
-      "ttsText": "Stamped eleventh of July eighteen ninety-four, this early identity card measured foreheads, noses, and right ears before fingerprinting and Alec Jeffreys’s D N A profiling changed criminal investigation forever."
-    },
-    {
-      "id": "b11",
-      "label": "11. The Big Question",
+      "id": "b7",
+      "label": "7. The Big Question",
       "eraBadge": "AD 43–PRESENT • JUDGE THE EVIDENCE",
-      "speaker": "The Big Question",
-      "voiceKey": "male_historian",
-      "style": "resonant, thoughtful British documentary narrator framing the big historical debate cleanly, warm steady volume, zero whispering",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
       "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
       "objectPosition": "35% 42%",
       "startScale": 1.44,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 35,
       "originY": 42,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So did justice change through harsher fear—or through tithings, fairer courts, Peel’s Bobbies, and modern forensics? Examine every twist from curse tablets to crime labs—and judge what changed justice most."
+      "text": "From Roman curse tablets to Peel’s police and DNA labs, what really made British justice fairer over two thousand years? Step in and judge!"
     }
   ]
 }

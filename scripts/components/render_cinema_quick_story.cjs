@@ -261,6 +261,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
     };
   });
 
+  const matCardCount = matCards.length || 6;
   const cleanTopicTitle = String(cinemaLesson.shortTitle || sheet.title || '').trim();
 
   return `<!DOCTYPE html>
@@ -763,7 +764,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
           <span>▶</span> <span>Play Story</span>
         </button>
         <button type="button" class="btn-see-all" onclick="switchView('sheet', false)">
-          See all 6 cards
+          See all ${matCardCount} cards
         </button>
       </div>
     </div>
@@ -786,7 +787,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
         <span class="tb-title">${escHtml(cleanTopicTitle)} (${escHtml(sheet.datesBadge)})</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">${matCardCount}-Card Sheet</button>
         <a class="tb-btn" href="/?unit=${escHtml(unitId)}" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -842,7 +843,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="${matCardCount}-Card Revision Sheet">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
         <div>
