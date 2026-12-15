@@ -47,7 +47,7 @@ window.UNIT_DATA = {
       "subtitle": "Victoria Crowned Aged Eighteen, Brunel’s Bridges, Railway Time, and the 1840 Penny Black",
       "enquiryQuestion": "How did steam railways and penny post shrink Queen Victoria’s Britain?",
       "enquiry_question": "How did steam railways and penny post shrink Queen Victoria’s Britain?",
-      "prologue": "When eighteen-year-old Princess Victoria became Queen in June 1837, most people never travelled further than a horse could walk! Within twenty years, roaring steam trains, Isambard Kingdom Brunel’s iron bridges, and one-penny stamps shrank Britain into hours!",
+      "prologue": "In 1837, most British people still went places on foot or by horse. Soon, loud steam trains began to cross the land, sparking big hopes and fresh fears.",
       "hero_image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
       "card_image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
       "banner_position": "center 35%",
@@ -1036,7 +1036,7 @@ window.UNIT_DATA = {
       "subtitle": "Smoky Mill Towns, Cotton Piecers and Scavengers, and Coal-Mine Trappers and Hurriers",
       "enquiryQuestion": "Why was factory and coal-mine work so dangerous for Victorian children?",
       "enquiry_question": "Why was factory and coal-mine work so dangerous for Victorian children?",
-      "prologue": "Every roaring Victorian steam engine hungered for black coal, and giant Northern mills wove cotton cloth for the whole world! Step inside a deafening Lancashire mill and a pitch-black coal seam to see why children worked twelve-hour shifts!",
+      "prologue": "Once trains crossed the land, more people left green fields for grey, smoky streets. Hard jobs waited there, and even young children soon faced long, dark hours of work.",
       "hero_image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
       "card_image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
       "banner_position": "center 35%",
@@ -2049,7 +2049,7 @@ window.UNIT_DATA = {
       "subtitle": "Grim Poor Law Workhouses, Lord Shaftesbury’s Mines and Factory Acts, and Dr Barnardo’s Homes",
       "enquiryQuestion": "How did Victorian reformers rescue children from workhouses, pits, and streets?",
       "enquiry_question": "How did Victorian reformers rescue children from workhouses, pits, and streets?",
-      "prologue": "Jobless Victorian families feared one grim brick building above all others: the Union Workhouse, where mothers and children were locked in separate wards! Meet the fearless writers, MPs, and doctors who fought to protect Britain’s poorest children!",
+      "prologue": "In crowded cities, one lost job could quickly leave parents short of food and pay. While hard rules blamed the poor, brave people stepped up to fight for safer lives.",
       "hero_image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
       "card_image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
       "banner_position": "center 35%",
@@ -2302,7 +2302,7 @@ window.UNIT_DATA = {
               "provenance": "Wellcome Collection archival photograph L0000901 (CC BY 4.0).",
               "text": "Artefact note: Dressed in neat dark wool pinafores, collars, and boots, a group of rescued Victorian children pose safely together outside a brick Barnardo’s cottage home.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sB.mp3",
-              "studio_voice_label": "Archival Photograph of Rescued C…"
+              "studio_voice_label": "Archival Photograph of Newly Adm…"
             }
           ],
           "concept_widget": {
@@ -2409,7 +2409,7 @@ window.UNIT_DATA = {
           "provenance": "Wellcome Collection archival photograph L0000901 (CC BY 4.0).",
           "text": "Artefact note: Dressed in neat dark wool pinafores, collars, and boots, a group of rescued Victorian children pose safely together outside a brick Barnardo’s cottage home.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sB.mp3",
-          "studio_voice_label": "Archival Photograph of Rescued C…"
+          "studio_voice_label": "Archival Photograph of Newly Adm…"
         },
         {
           "id": "ks2_victorian_britain_l3_src_c",
@@ -3068,7 +3068,7 @@ window.UNIT_DATA = {
       "subtitle": "Forster’s 1870 Education Act, Chanting the Three Rs, Chalk Slates, Canes, and Playground Hoops",
       "enquiryQuestion": "What was daily life really like inside a strict Victorian classroom?",
       "enquiry_question": "What was daily life really like inside a strict Victorian classroom?",
-      "prologue": "Once Parliament banned young children from pits and mills, millions needed classrooms! Step through the \"Boys\" or \"Girls\" brick arch of an 1880s Board School—keep your back straight, polish your slate, and watch out for the master’s cane!",
+      "prologue": "As new laws kept young workers out of mills, many still had no place to learn. Soon, brick classrooms opened across Britain, bringing strict rules for how each child spent the day.",
       "hero_image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
       "card_image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
       "banner_position": "center 35%",
@@ -3356,7 +3356,7 @@ window.UNIT_DATA = {
               "provenance": "Modern eight-rod 2/5-bead counting frame model (Wikimedia Commons, CC BY-SA 4.0), illustrating classroom bead-frame arithmetic.",
               "text": "Artefact note: Ten horizontal metal wires stretch across a sturdy dark hardwood frame, threaded with smooth turned light-and-dark wooden counting beads.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sC.mp3",
-              "studio_voice_label": "Wooden-Framed Ten-Wire Classroom…"
+              "studio_voice_label": "Eight-Rod Bead Counting Frame (M…"
             }
           ]
         }
@@ -3423,7 +3423,7 @@ window.UNIT_DATA = {
           "provenance": "Modern eight-rod 2/5-bead counting frame model (Wikimedia Commons, CC BY-SA 4.0), illustrating classroom bead-frame arithmetic.",
           "text": "Artefact note: Ten horizontal metal wires stretch across a sturdy dark hardwood frame, threaded with smooth turned light-and-dark wooden counting beads.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sC.mp3",
-          "studio_voice_label": "Wooden-Framed Ten-Wire Classroom…"
+          "studio_voice_label": "Eight-Rod Bead Counting Frame (M…"
         }
       ],
       "causal_domino_spine": {
@@ -4072,7 +4072,7 @@ window.UNIT_DATA = {
       "subtitle": "Hyde Park’s 1851 Great Exhibition, Telegraphs, Telephones, Lightbulbs, Ada Lovelace, and Mary Seacole",
       "enquiryQuestion": "Why did the 1851 Crystal Palace and new inventions amaze the world?",
       "enquiry_question": "Why did the 1851 Crystal Palace and new inventions amaze the world?",
-      "prologue": "In May 1851, six million visitors gasped beneath a sparkling glass palace built right over full-grown London elm trees! Explore the age that gave us electric lightbulbs, telephones, flushing toilets, photography, and the world’s first computer code!",
+      "prologue": "By 1851, skilled makers and steam engines had filled British towns with bold new tools. Soon, bright minds set out to amaze huge crowds and change daily life for good.",
       "hero_image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
       "card_image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
       "banner_position": "center 35%",
@@ -5079,7 +5079,7 @@ window.UNIT_DATA = {
       "subtitle": "Servants vs Back-to-Back Terraces, 1871 Bank Holidays, Seaside Piers, Bicycles, and 1897 Jubilee",
       "enquiryQuestion": "How much had daily life changed across Britain by January 1901?",
       "enquiry_question": "How much had daily life changed across Britain by January 1901?",
-      "prologue": "Cheering crowds waved flags for Queen Victoria’s sixty-year Diamond Jubilee in June 1897! Compare servant-run villas with crowded back-to-back courts, ride an 1871 Bank Holiday seaside train, and judge Victoria’s 63-year reign when she died in January 1901!",
+      "prologue": "By 1890, Britain stood tall as a loud, bright, and busy land. Yet deep gaps in daily life left a hard puzzle about that long reign.",
       "hero_image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
       "card_image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
       "banner_position": "center 35%",

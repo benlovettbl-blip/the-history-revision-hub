@@ -615,7 +615,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "On Sunday morning, 3 September 1939, families across Britain gathered quietly beside their wireless radios as war was announced. Within days, everyone carried a boxed gas mask on a string, and ordinary neighbourhoods prepared for dramatic changes at home.",
+      "prologue": "In late summer 1939, calm towns across Britain waited for news of war. Once fighting began, daily life at home changed fast to keep people safe.",
       "sources": [
         {
           "id": "ks2_ww2_l1_src_a",
@@ -1491,7 +1491,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "Starting on 1 September 1939, 1.5 million children marched to city railway stations with cardboard name labels pinned to their coats and gas mask boxes over their shoulders. Sent away to stay with strangers in the countryside, some found kindness and green fields, while others felt deeply homesick.",
+      "prologue": "As city streets braced for danger, parents faced a tough choice about their children. Soon, young travellers left home behind to live in places they had never seen.",
       "sources": [
         {
           "id": "ks2_ww2_l2_src_a",
@@ -2404,7 +2404,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "Before the Second World War, Jewish children across Europe played in football teams, rode bicycles, and carried bright sweet cones on their first day of school. After 1933, unfair Nazi laws in Germany began taking those everyday freedoms away step by step.",
+      "prologue": "Until 1933, Jewish children went to local schools, played football, and walked to town shops. Yet harsh new rulers soon put their daily lives and safety at risk.",
       "sources": [
         {
           "id": "ks2_ww2_l3_src_a",
@@ -3302,7 +3302,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "After the violent attacks of November 1938, Britain agreed to welcome nearly 10,000 unaccompanied refugee children on rescue trains and ferries called the Kindertransport. Nine-year-old Vera Löwyová left Prague with one small suitcase, her diary, and her porcelain doll to begin a new life in England.",
+      "prologue": "By late 1938, towns under Nazi rule were no longer safe for young children. Brave helpers soon made a bold plan to bring them safely to a new home.",
       "sources": [
         {
           "id": "ks2_ww2_l4_src_a",
@@ -4177,7 +4177,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "In December 1938, young Londoner Nicholas Winton cancelled his winter skiing holiday after an urgent phone call from Prague. Working quickly beside brave volunteers, he helped organise eight rescue trains that carried 669 children safely away from danger.",
+      "prologue": "That cold winter, Czech parents searched hard for a way to keep their children safe. One young man soon gave up a snowy trip to answer an urgent call.",
       "sources": [
         {
           "id": "ks2_ww2_l5_src_a",
@@ -5090,7 +5090,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "From September 1940, German bombers attacked London for 57 nights in a row and bombed ports and factory cities across Britain. Families sheltered in garden Anderson shelters, indoor steel Morrison cages, and deep Underground stations while firefighters and volunteers risked their lives above ground.",
+      "prologue": "By autumn 1940, calm skies above British streets grew tense at dusk. When sirens rang out, whole households had to find safe spots until dawn.",
       "sources": [
         {
           "id": "ks2_ww2_l6_src_a",
@@ -6025,7 +6025,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "Before 1939, island Britain brought in over 70% of its food by ship. When German submarines attacked food convoys in the Atlantic Ocean, Britain introduced ration books so rich and poor received fair shares — and turned flower gardens, school fields, and parks into vegetable allotments!",
+      "prologue": "As fighting wore on, corner grocers saw shelves grow bare when sea routes faced attack. Soon, every home would learn clever new habits to stretch small meals a long way.",
       "sources": [
         {
           "id": "ks2_ww2_l7_src_a",
@@ -6924,7 +6924,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "In December 1941, Britain became the first nation to call up women by law for vital wartime work while millions of men served overseas. Across muddy fields, timber woods, and bustling workshops, women stepped into new roles that kept the country running.",
+      "prologue": "By 1941, British streets felt quiet while young men served far away. Soon, women took on bold new roles that changed life for good.",
       "sources": [
         {
           "id": "ks2_ww2_l8_src_a",
@@ -7842,7 +7842,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "Deep in the Buckinghamshire countryside at a Victorian house codenamed \"Station X\", 10,000 mathematicians, puzzle-solvers, and Wrens worked in total secrecy. By building clever machines to crack Nazi Germany's Enigma codes, they saved countless ships and shortened World War II by at least two years.",
+      "prologue": "Far from noisy ports, sharp minds huddled over strange jumbled letters late at night. Cracking those tough clues in total silence could save ships and change the war.",
       "sources": [
         {
           "id": "ks2_ww2_l9_src_a",
@@ -8740,7 +8740,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "On 8 May 1945, church bells rang out, blackout curtains came down, and neighbours shared cakes at street-party tables draped in bright bunting. Yet as towns began rebuilding and rationing stayed on, peace also brought quiet sadness and a duty to remember.",
+      "prologue": "At last, warm spring sunshine fell on calm skies and cheering crowds along British streets. Yet once those bright flags came down, huge changes lay ahead for every home.",
       "sources": [
         {
           "id": "ks2_ww2_l10_src_a",
@@ -9645,7 +9645,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "In August 1945, ten converted Royal Air Force bombers flew 300 orphaned Jewish child survivors out of war-torn Europe to wooden chalets beside Lake Windermere in Cumbria. Surrounded by mountain air, patient teachers, and shiny red bicycles, they slowly healed and built remarkable lives in Britain.",
+      "prologue": "When peace reached Europe, hundreds of lonely young people still needed warmth, care, and shelter. Soon, a kind welcome far away would help them heal and build bright new lives.",
       "sources": [
         {
           "id": "ks2_ww2_l11_src_a",

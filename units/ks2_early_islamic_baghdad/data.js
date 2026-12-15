@@ -47,7 +47,7 @@ window.UNIT_DATA = {
       "subtitle": "Early Islam, the River Tigris, the Round City of Peace & Contrast With Anglo-Saxon Britain c. AD 900",
       "enquiryQuestion": "Why was the Round City of Baghdad built, and how big did it grow?",
       "enquiry_question": "Why was the Round City of Baghdad built, and how big did it grow?",
-      "prologue": "In AD 762, one hundred thousand builders raised a dazzling circular capital beside the River Tigris! Step through Baghdad’s four great gates, explore the Green Dome Palace at the City of Peace, and discover why this Silk Road crossroads dwarfed Anglo-Saxon towns in Britain.",
+      "prologue": "Twelve hundred years ago, a new ruler stood on green river banks and planned a city. He hoped to turn bare mud into a safe, proud home famed for miles around.",
       "hero_image": "/images/upgraded/ks2-world/baghdad_l1_banner_samarra_malwiya_minaret.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -1066,7 +1066,7 @@ window.UNIT_DATA = {
       "subtitle": "Harun al-Rashid, Al-Ma’mun, Samarkand Paper-Making, Hunayn ibn Ishaq, Fatima al-Fihri & Queen Zubayda",
       "enquiryQuestion": "How did cheap paper and Baghdad’s House of Wisdom save world knowledge?",
       "enquiry_question": "How did cheap paper and Baghdad’s House of Wisdom save world knowledge?",
-      "prologue": "Step inside Baghdad’s legendary House of Wisdom, where Muslim, Christian, and Jewish translators worked side by side! Discover how cheap rag paper from Samarkand filled over a hundred bookshops, while Fatima al-Fihri and Queen Zubayda funded learning and desert wells.",
+      "prologue": "Soon, busy streets filled this young city with voices from near and far. Yet its rulers loved words more than gold, and one new trade changed books for good.",
       "hero_image": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -1319,7 +1319,7 @@ window.UNIT_DATA = {
               "provenance": "Medieval Latin manuscript page translating Hunayn ibn Ishaq’s Arabic introduction to Greek medicine (known in Europe as Johannitius).",
               "text": "Artefact note: Inside the painted letter M at top left, two robed doctors compare open medical books beneath red chapter headings. Dense study notes fill the wide right margin of this medieval copy preserving Hunayn's guide.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sB.mp3",
-              "studio_voice_label": "Arabic Medical Page From Transla…",
+              "studio_voice_label": "Medieval Latin Copy of Hunayn ib…",
               "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes."
             }
           ]
@@ -1402,7 +1402,7 @@ window.UNIT_DATA = {
           "provenance": "Medieval Latin manuscript page translating Hunayn ibn Ishaq’s Arabic introduction to Greek medicine (known in Europe as Johannitius).",
           "text": "Artefact note: Inside the painted letter M at top left, two robed doctors compare open medical books beneath red chapter headings. Dense study notes fill the wide right margin of this medieval copy preserving Hunayn's guide.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sB.mp3",
-          "studio_voice_label": "Arabic Medical Page From Transla…",
+          "studio_voice_label": "Medieval Latin Copy of Hunayn ib…",
           "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes."
         },
         {
@@ -2070,7 +2070,7 @@ window.UNIT_DATA = {
       "subtitle": "Al-Khwarizmi, Mariam al-Asturlabi, Ibn al-Haytham, Al-Jazari’s Elephant Clock, Al-Razi & Al-Zahrawi",
       "enquiryQuestion": "What amazing discoveries did Baghdad’s doctors and scientists make?",
       "enquiry_question": "What amazing discoveries did Baghdad’s doctors and scientists make?",
-      "prologue": "Every time you write zero, solve algebra, snap a photo, or visit a hospital, you use breakthroughs from the Islamic Golden Age! Meet al-Khwarizmi, astrolabe maker Mariam al-Asturlabi, light detective Ibn al-Haytham, and master surgeon al-Zahrawi.",
+      "prologue": "By now, wise thinkers sat in quiet halls with books from many lands. Next they tested fresh new ways, solving hard puzzles with clever tools we still use.",
       "hero_image": "/images/upgraded/ks2-world/baghdad_l3_banner_ulugh_beg_observatory.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -2384,7 +2384,7 @@ window.UNIT_DATA = {
               "provenance": "Pharmacy scene from an Arabic herbal medicine book copied and painted in Baghdad, Iraq (AD 1224).",
               "text": "Artefact note: Framed between two leafy trees and neat Arabic recipe lines, a bearded healer in a red tunic sits on a folding stool. Watch him crush herbs in a mortar beside a tripod pot and tall blue jar.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sC.mp3",
-              "studio_voice_label": "1224 Baghdad Painting of Doctors…",
+              "studio_voice_label": "1224 Baghdad Painting of a Pharm…",
               "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar."
             }
           ]
@@ -2454,7 +2454,7 @@ window.UNIT_DATA = {
           "provenance": "Pharmacy scene from an Arabic herbal medicine book copied and painted in Baghdad, Iraq (AD 1224).",
           "text": "Artefact note: Framed between two leafy trees and neat Arabic recipe lines, a bearded healer in a red tunic sits on a folding stool. Watch him crush herbs in a mortar beside a tripod pot and tall blue jar.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sC.mp3",
-          "studio_voice_label": "1224 Baghdad Painting of Doctors…",
+          "studio_voice_label": "1224 Baghdad Painting of a Pharm…",
           "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar."
         }
       ],
@@ -3101,7 +3101,7 @@ window.UNIT_DATA = {
       "subtitle": "Covered Souks, Roadside Caravanserais, Indian Ocean Dhows, Paper Sakk Cheques, Viking York Hoards & King Offa’s Coin",
       "enquiryQuestion": "How did Baghdad’s traders connect the world all the way to Britain?",
       "enquiry_question": "How did Baghdad’s traders connect the world all the way to Britain?",
-      "prologue": "Follow camel caravans resting inside walled Silk Road caravanserais, hoist triangular sails aboard an Indian Ocean dhow from Basra, cash an early paper cheque, and uncover Baghdad silver dirhams buried in Viking York!",
+      "prologue": "Each morning, loud crowds filled stone streets lined with bright silk, glass, and fine wares. Yet moving goods safely across hot sands and wild seas took great skill and trust.",
       "hero_image": "/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -3390,7 +3390,7 @@ window.UNIT_DATA = {
               "provenance": "Carved clear glass perfume flask made in Iraq or Persia (9th–10th century AD).",
               "text": "Artefact note: Centuries buried in damp earth left a pearly crust across parts of this small square-sided bottle. Near the base, translucent pale glass and neat cut corners still show below the narrow round neck opening.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sC.mp3",
-              "studio_voice_label": "Carved Early Islamic Clear Glass…",
+              "studio_voice_label": "Early Islamic Cut-Glass Perfume…",
               "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base."
             }
           ]
@@ -3460,7 +3460,7 @@ window.UNIT_DATA = {
           "provenance": "Carved clear glass perfume flask made in Iraq or Persia (9th–10th century AD).",
           "text": "Artefact note: Centuries buried in damp earth left a pearly crust across parts of this small square-sided bottle. Near the base, translucent pale glass and neat cut corners still show below the narrow round neck opening.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sC.mp3",
-          "studio_voice_label": "Carved Early Islamic Clear Glass…",
+          "studio_voice_label": "Early Islamic Cut-Glass Perfume…",
           "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base."
         }
       ],
@@ -4111,7 +4111,7 @@ window.UNIT_DATA = {
       "subtitle": "Windcatcher Courtyards, Hammams, Citrus & Sugar Kitchens, Geometric Star Mosaics, Arabesque, Lustreware & Shatranj",
       "enquiryQuestion": "What was everyday family life like in Baghdad around AD 900?",
       "enquiry_question": "What was everyday family life like in Baghdad around AD 900?",
-      "prologue": "Step inside a fountain courtyard cooled by a tall windcatcher tower, taste Baghdad’s lemons, pomegranates, and cane sugar, trace eight-pointed geometric star tiles and Kufic calligraphy, and play medieval shatranj chess!",
+      "prologue": "By dusk, tired traders locked their stalls and walked home beneath tall palms and stars. Families found clever ways to beat harsh heat and fill their evenings with craft and play.",
       "hero_image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -5118,7 +5118,7 @@ window.UNIT_DATA = {
       "subtitle": "Hulagu Khan’s 1258 Mongol Siege, Counterweight Trebuchets, Cairo, Córdoba, the Alhambra, Toledo Translators & Arabic Words Today",
       "enquiryQuestion": "Why did Baghdad fall in 1258, and how did its ideas survive?",
       "enquiry_question": "Why did Baghdad fall in 1258, and how did its ideas survive?",
-      "prologue": "Witness Hulagu Khan’s Mongol siege trebuchets breach Baghdad’s walls in February 1258 — then follow rescued Arabic books to Cairo, Córdoba, the Alhambra, and Toledo to discover why you still use Golden Age words and inventions every day!",
+      "prologue": "For five hundred years, this grand city shone as a home of craft and books. Then fierce foes neared the gates, testing if wise words could outlive fallen stone.",
       "hero_image": "/images/upgraded/ks2-world/baghdad_l6_banner_cordoba_bridge_mezquita.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -5337,7 +5337,7 @@ window.UNIT_DATA = {
               "provenance": "Siege trebuchet painting from Persian historian Rashid al-Din’s World History (AD 1307).",
               "text": "Artefact note: Between lines of Persian chronicle writing, armoured soldiers on the left pull ropes beneath a tall wooden A-frame beam beside stacked round stones. Opposite them, helmeted archers defend high brick walls above tall barred gates.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sA.mp3",
-              "studio_voice_label": "Mongol Siege Trebuchet Hurling S…",
+              "studio_voice_label": "Mongol-Era Siege Trebuchet Hurli…",
               "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls."
             }
           ]
@@ -5433,7 +5433,7 @@ window.UNIT_DATA = {
           "provenance": "Siege trebuchet painting from Persian historian Rashid al-Din’s World History (AD 1307).",
           "text": "Artefact note: Between lines of Persian chronicle writing, armoured soldiers on the left pull ropes beneath a tall wooden A-frame beam beside stacked round stones. Opposite them, helmeted archers defend high brick walls above tall barred gates.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sA.mp3",
-          "studio_voice_label": "Mongol Siege Trebuchet Hurling S…",
+          "studio_voice_label": "Mongol-Era Siege Trebuchet Hurli…",
           "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls."
         },
         {

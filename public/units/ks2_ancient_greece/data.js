@@ -47,7 +47,7 @@ window.UNIT_DATA = {
       "subtitle": "Minoans & Mycenaeans, Rugged Mountains & Aegean Islands, Acropolis & Agora, the Greek Alphabet, and Sea Trade",
       "enquiryQuestion": "Why was Ancient Greece split into rival city-states, yet united by culture?",
       "enquiry_question": "Why was Ancient Greece split into rival city-states, yet united by culture?",
-      "prologue": "Sail across sparkling Aegean waves past over a thousand sunlit islands and steep mountain ridges! Discover Bronze Age Mycenae's Lion Gate, climb a fortified Acropolis, haggle in a bustling Agora, and find out what united rival Greek city-states.",
+      "prologue": "Thousands of years ago, steep hills and sunny islands kept Greek towns apart. Though rival towns clashed, a shared way of life slowly drew their people closer.",
       "hero_image": "/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg",
       "card_image": "/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg",
       "banner_position": "center 35%",
@@ -1041,7 +1041,7 @@ window.UNIT_DATA = {
       "subtitle": "People-Power on the Pnyx, Ostrakon Shards & Kleroterion Juries, Sparta's Agoge Barracks, and Girls' & Women's Lives",
       "enquiryQuestion": "How different was daily life in democratic Athens and warrior Sparta?",
       "enquiry_question": "How different was daily life in democratic Athens and warrior Sparta?",
-      "prologue": "Climb the windy Pnyx hill in Athens to vote by raising your hand, or march barefoot at age seven into Sparta's tough agoge barracks! Compare pottery ostraka and marble jury machines with bronze helmets — and discover a big surprise about Spartan girls and women.",
+      "prologue": "Soon, two proud Greek cities chose very different ways to live and rule. Life behind their walls meant bold new rights for some, and hard tests for others.",
       "hero_image": "/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg",
       "card_image": "/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg",
       "banner_position": "center 35%",
@@ -2074,7 +2074,7 @@ window.UNIT_DATA = {
       "subtitle": "The Twelve Olympians, Athens's Parthenon & Delphi's Oracle, Myths on Painted Vases, and Olympia's Sacred Truce from 776 BC",
       "enquiryQuestion": "How did Greek gods inspire temples, myths, and the Olympic Games?",
       "enquiry_question": "How did Greek gods inspire temples, myths, and the Olympic Games?",
-      "prologue": "Gaze up at snowy Mount Olympus where Zeus hurls thunderbolts, climb misty Delphi to hear the Oracle's riddles, and spot Heracles battling the Hydra on clay vases! Then race down Olympia's dusty track in 776 BC under the Sacred Truce.",
+      "prologue": "From quiet farms to busy ports, Greek people gave songs and gifts to the gods. Seeking wise signs and lasting fame, fierce rivals would even pause wars to meet.",
       "hero_image": "/units/ks2_ancient_greece/assets/olympia_ancient_running_track.jpg",
       "card_image": "/units/ks2_ancient_greece/assets/olympia_ancient_running_track.jpg",
       "banner_position": "center 35%",
@@ -3081,7 +3081,7 @@ window.UNIT_DATA = {
       "subtitle": "King Darius & King Xerxes, the Hoplite Phalanx at Marathon, 300 Spartans at Thermopylae, and Triremes at Salamis",
       "enquiryQuestion": "How did tiny Greek city-states defeat the giant Persian Empire?",
       "enquiry_question": "How did tiny Greek city-states defeat the giant Persian Empire?",
-      "prologue": "In 490 BC, the gigantic Persian Empire sailed across the Aegean to crush tiny Greece! Lock bronze shields in the Marathon phalanx, guard the narrow cliffs of Thermopylae alongside King Leonidas, and ram enemy warships with wooden triremes in the Strait of Salamis.",
+      "prologue": "While Greek cities argued at home, a huge eastern force turned its eyes west. Tiny rival towns now had to join hands or lose their way of life.",
       "hero_image": "/images/upgraded/ks2-world/greece_l4_banner_thermopylae_defile_1816.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -4076,7 +4076,7 @@ window.UNIT_DATA = {
       "subtitle": "Epidaurus Amphitheatre, Tragedies & Comedies, Socrates, Plato & Aristotle, Hippocrates of Kos, and Euclid & Archimedes",
       "enquiryQuestion": "How did Greek thinkers, doctors, and writers change human knowledge?",
       "enquiry_question": "How did Greek thinkers, doctors, and writers change human knowledge?",
-      "prologue": "Test the crystal-clear acoustics of Epidaurus’s 14,000-seat stone theatre, debate big questions barefoot alongside Socrates in Athens, observe patients on Kos with Hippocrates, and shout \"Eureka!\" with Archimedes as Greek thinkers change human knowledge forever!",
+      "prologue": "Once peace returned, busy Greek squares buzzed with lively crowds and fresh plans. With war behind them, curious minds set out to test how the world worked.",
       "hero_image": "/images/upgraded/ks2-world/greece_l5_banner_delphi_athena_pronaia.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -4293,7 +4293,7 @@ window.UNIT_DATA = {
               "provenance": "Moulded Ancient Greek clay theatre mask carving with a wide open mouth (c. 300 BC).",
               "text": "Artefact note: Set at the centre of a round pale clay disc, this moulded stage face features parted wavy hair, hollow round eye-holes, and a dramatic, wide-open mouth.",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sA.mp3",
-              "studio_voice_label": "Ancient Greek Clay Theatre Masks…"
+              "studio_voice_label": "Ancient Greek Clay Theatre Mask…"
             }
           ]
         },
@@ -4386,7 +4386,7 @@ window.UNIT_DATA = {
               "provenance": "Modern dark bronze bust of Greek physician Hippocrates set in a stone niche, inscribed 'HIPPOCRATES / Presented by H.L. and M.S. JACKSON'.",
               "text": "Artefact note: Set inside an arched stone niche above the carved name \"HIPPOCRATES\", this dark bronze bust shows a bearded, cloaked Greek healer. His famous oath begins: \"Into whatever homes I go, I will help the sick.\"",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sC.mp3",
-              "studio_voice_label": "Marble Portrait Bust of Physicia…"
+              "studio_voice_label": "Modern Bronze Memorial Bust of P…"
             }
           ]
         }
@@ -4411,7 +4411,7 @@ window.UNIT_DATA = {
           "provenance": "Moulded Ancient Greek clay theatre mask carving with a wide open mouth (c. 300 BC).",
           "text": "Artefact note: Set at the centre of a round pale clay disc, this moulded stage face features parted wavy hair, hollow round eye-holes, and a dramatic, wide-open mouth.",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sA.mp3",
-          "studio_voice_label": "Ancient Greek Clay Theatre Masks…"
+          "studio_voice_label": "Ancient Greek Clay Theatre Mask…"
         },
         {
           "id": "ks2_ancient_greece_l5_src_b",
@@ -4453,7 +4453,7 @@ window.UNIT_DATA = {
           "provenance": "Modern dark bronze bust of Greek physician Hippocrates set in a stone niche, inscribed 'HIPPOCRATES / Presented by H.L. and M.S. JACKSON'.",
           "text": "Artefact note: Set inside an arched stone niche above the carved name \"HIPPOCRATES\", this dark bronze bust shows a bearded, cloaked Greek healer. His famous oath begins: \"Into whatever homes I go, I will help the sick.\"",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_5_sC.mp3",
-          "studio_voice_label": "Marble Portrait Bust of Physicia…"
+          "studio_voice_label": "Modern Bronze Memorial Bust of P…"
         }
       ],
       "causal_domino_spine": {
@@ -5102,7 +5102,7 @@ window.UNIT_DATA = {
       "subtitle": "Alexander & Bucephalus, Alexandria’s Great Library & Pharos Lighthouse, Rome (146 BC), Democracy, Words, Columns & 1896 Olympics",
       "enquiryQuestion": "How did Alexander spread Greek ideas that still shape our world today?",
       "enquiry_question": "How did Alexander spread Greek ideas that still shape our world today?",
-      "prologue": "Gallop east beside young King Alexander the Great on his warhorse Bucephalus, climb past Alexandria’s towering Pharos Lighthouse into the Great Library, and spot Greek democracy, English words, stone columns, and the Modern Olympics alive all around us today!",
+      "prologue": "By 336 BC, Greek art and craft were prized far past home shores. One bold leader soon carried Greek ways east, leaving gifts we still see today.",
       "hero_image": "/images/upgraded/ks2-world/greece_l6_banner_library_of_celsus_ephesus.jpg",
       "banner_position": "center 35%",
       "card_position": "center 35%",
@@ -5355,7 +5355,7 @@ window.UNIT_DATA = {
               "provenance": "18th-century French architectural engraving comparing six classical column capitals, including Greek Dorique, Ionique, and Corinthien designs.",
               "text": "Artefact note: Compare the three rows on this finely shaded architectural chart from top to bottom — starting with the simple top row (Dorique), moving to the middle row (Ionique), and finishing at the tall bottom row (Corinthien).",
               "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sB.mp3",
-              "studio_voice_label": "Diagram Comparing Greek Doric, I…"
+              "studio_voice_label": "Architectural Engraving Comparin…"
             }
           ]
         },
@@ -5435,7 +5435,7 @@ window.UNIT_DATA = {
           "provenance": "18th-century French architectural engraving comparing six classical column capitals, including Greek Dorique, Ionique, and Corinthien designs.",
           "text": "Artefact note: Compare the three rows on this finely shaded architectural chart from top to bottom — starting with the simple top row (Dorique), moving to the middle row (Ionique), and finishing at the tall bottom row (Corinthien).",
           "studio_audio": "/audio/sources/ks2_ancient_greece/lesson_6_sB.mp3",
-          "studio_voice_label": "Diagram Comparing Greek Doric, I…"
+          "studio_voice_label": "Architectural Engraving Comparin…"
         },
         {
           "id": "ks2_ancient_greece_l6_src_c",

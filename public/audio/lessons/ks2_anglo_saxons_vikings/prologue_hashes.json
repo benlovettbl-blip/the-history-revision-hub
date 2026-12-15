@@ -1,47 +1,47 @@
 {
   "version": 1,
   "clips": {
-    "lesson_2_prologue": {
-      "hash": "9df1030f9fa44eec",
-      "bytes": 114572,
+    "lesson_1_prologue": {
+      "hash": "bc31b615143e7ff6",
+      "bytes": 61388,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-23T23:08:45.643Z"
+      "updatedAt": "2026-12-15T11:03:56.765Z"
+    },
+    "lesson_2_prologue": {
+      "hash": "757df4f39d220adf",
+      "bytes": 56684,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-15T11:03:57.048Z"
     },
     "lesson_3_prologue": {
-      "hash": "e43e7580ead39c1b",
-      "bytes": 123500,
+      "hash": "833c6922e83af235",
+      "bytes": 68876,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-23T23:08:46.546Z"
-    },
-    "lesson_1_prologue": {
-      "hash": "524d15d646bcbc96",
-      "bytes": 87212,
-      "voiceKey": "male_historian",
-      "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:19.030Z"
+      "updatedAt": "2026-12-15T11:04:01.387Z"
     },
     "lesson_4_prologue": {
-      "hash": "f739321af1483efa",
-      "bytes": 85196,
+      "hash": "6c2edc2410b35008",
+      "bytes": 63692,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:19.427Z"
+      "updatedAt": "2026-12-15T11:04:01.699Z"
     },
     "lesson_5_prologue": {
-      "hash": "dfe691d62f288a1c",
-      "bytes": 98252,
+      "hash": "b94695612883819b",
+      "bytes": 59756,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:10:39.776Z"
+      "updatedAt": "2026-12-15T11:04:02.017Z"
     },
     "lesson_6_prologue": {
-      "hash": "280f8db8bb6bddd4",
-      "bytes": 78764,
+      "hash": "376657b17ff0b5fd",
+      "bytes": 58220,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:10:40.171Z"
+      "updatedAt": "2026-12-15T11:04:02.310Z"
     }
   }
 }

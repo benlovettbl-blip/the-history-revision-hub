@@ -2,46 +2,46 @@
   "version": 1,
   "clips": {
     "lesson_1_prologue": {
-      "hash": "c21b4258faf1713c",
-      "bytes": 90956,
+      "hash": "44c4da27479a441d",
+      "bytes": 64268,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-27T14:24:31.889Z"
+      "updatedAt": "2026-12-15T11:04:15.803Z"
     },
     "lesson_2_prologue": {
-      "hash": "ee61cc5b5b6e0469",
-      "bytes": 89228,
+      "hash": "2880746825391dad",
+      "bytes": 61676,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-27T14:24:33.452Z"
+      "updatedAt": "2026-12-15T11:04:16.125Z"
     },
     "lesson_3_prologue": {
-      "hash": "0805e4e3aa1fc28d",
-      "bytes": 84716,
+      "hash": "58ececcb98a6d12f",
+      "bytes": 58700,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-27T14:24:34.255Z"
+      "updatedAt": "2026-12-15T11:04:16.448Z"
     },
     "lesson_4_prologue": {
-      "hash": "fabb4f4045893b2d",
-      "bytes": 73676,
+      "hash": "a06e0bb4d35cd660",
+      "bytes": 61676,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-27T14:24:35.722Z"
+      "updatedAt": "2026-12-15T11:04:16.733Z"
     },
     "lesson_5_prologue": {
-      "hash": "75c35dd84a67c7de",
-      "bytes": 101996,
+      "hash": "987e96df607e1a9a",
+      "bytes": 63788,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-30T07:47:52.490Z"
+      "updatedAt": "2026-12-15T11:04:17.017Z"
     },
     "lesson_6_prologue": {
-      "hash": "b859ef7df1f9cc62",
-      "bytes": 103724,
+      "hash": "373898c75ea189fb",
+      "bytes": 51884,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-11-27T14:24:37.922Z"
+      "updatedAt": "2026-12-15T11:04:17.268Z"
     }
   }
 }
