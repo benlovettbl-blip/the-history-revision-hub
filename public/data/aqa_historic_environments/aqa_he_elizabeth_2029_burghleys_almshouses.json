@@ -379,5 +379,67 @@
     "level4Title": "Level 4 Analytical Upgrade (15–16/16)",
     "level4Paragraph": "Six tall chimneys providing private heated rooms and permanent endowments paying 2s 4d weekly during the 1594–97 famine prove genuine Protestant compassion for Stamford’s elderly deserving poor—especially as Burghley rebuilt a monastic hospital lost in the 1530s Dissolution. Yet pious charity operated alongside two equally powerful motives. Positioning fine estate limestone beside the Great North Road and dressing bedsmen in Cecil blue livery projected dynastic prestige, while the resident Warden and strict exclusion of idle vagabonds reflected acute Privy Council fear of unrest that soon shaped the 1601 Poor Law.",
     "level4WhyTopBand": "Concrete physical details (chimneys, estate stone, Warden’s wing) directly prove competing motives: Protestant charity, noble display, and social control."
-  }
+  },
+  "keyEventsStrip": [
+    {
+      "date": "1536–40",
+      "event": "Dissolution of the Monasteries removes old Catholic hospitals, including Stamford’s medieval foundation."
+    },
+    {
+      "date": "1594–97",
+      "event": "Four catastrophic harvests treble bread prices and spark widespread vagrancy anxiety."
+    },
+    {
+      "date": "Aug 1597",
+      "event": "Lord Burghley issues Stamford Hospital statutes for 12 vetted poor men plus resident Warden."
+    },
+    {
+      "date": "1597–1601",
+      "event": "Burghley’s Parliament turns similar deserving-vs-idle distinctions into the national Elizabethan Poor Law."
+    }
+  ],
+  "quickRecallChecks": [
+    {
+      "q": "Who founded the Stamford Almshouses in 1597 and what top royal office did he hold?",
+      "a": "William Cecil, Lord Burghley — Queen Elizabeth’s Lord High Treasurer."
+    },
+    {
+      "q": "How many bedsmen and officials lived at the Hospital, and what Christian number did they echo?",
+      "a": "12 elderly bedsmen plus 1 Warden (13, echoing Christ and his apostles)."
+    },
+    {
+      "q": "What weekly cash pension and uniform did each Stamford bedsman receive?",
+      "a": "2 shillings and 4 pence (2s 4d) weekly plus blue woollen Cecil livery coats."
+    },
+    {
+      "q": "Which fine building stone linked the Almshouses visually to Burghley’s own palace nearby?",
+      "a": "Banded Northamptonshire Barnack limestone with Collyweston slate roofs."
+    },
+    {
+      "q": "What older medieval site stood at Stamford Bridge before the Reformation?",
+      "a": "A medieval religious hospital lost during the 1530s Dissolution of the Monasteries."
+    },
+    {
+      "q": "Which strict rules proved Burghley’s distinction between \"deserving\" poor and vagrants?",
+      "a": "Must be settled local men over 60; strictly banned begging, drunkenness, and missing church."
+    }
+  ],
+  "tourGuideFixes": [
+    {
+      "weak": "The Almshouses had six tall stone chimneys and individual bedrooms for twelve men.",
+      "upgrade": "Providing six separate chimneys during the 1594–97 famine brought Great Rebuilding dignity to respectable elderly workers, proving genuine Protestant paternalism toward the \"impotent\" deserving poor."
+    },
+    {
+      "weak": "The gable facing Stamford Bridge was built in smart banded limestone.",
+      "upgrade": "Siting fine Barnack estate stone beside the Great North Road over an old monastic foundation advertised Cecil dynastic prestige and showed a Protestant minister filling the post-Dissolution welfare gap."
+    },
+    {
+      "weak": "A salaried Warden lived in the gable wing and checked rules every day.",
+      "upgrade": "Housing a resident Warden beside the entrance gate reflected Privy Council anxiety over lower-class disorder, coupling charitable relief with strict moral surveillance and curfew discipline."
+    },
+    {
+      "weak": "Only local Stamford men over sixty who avoided begging could move in.",
+      "upgrade": "Burghley’s 1597 Stamford statutes directly trialled the deserving-versus-idle poor divide written into Parliament’s landmark 1597 and 1601 Elizabethan Poor Laws."
+    }
+  ]
 }

@@ -379,5 +379,67 @@
     "level4Title": "Level 4 Analytical Upgrade (15–16/16)",
     "level4Paragraph": "Leicester’s Building and the Privy Garden clearly showcase conspicuous noble status during the Great Rebuilding, as Dudley spent roughly sixty thousand pounds to outshine rival courtiers. However, architectural display was equally a political weapon and a barometer of national security. Replacing medieval arrow slits with fragile clear glass was only safe because Tudor rule had brought domestic stability after the 1569 Northern Rebellion, while Dudley’s 1575 Great Mere pageants served hard court politics—pressing his royal marriage suit against Burghley’s Privy Council faction while Elizabeth governed the Midlands on progress.",
     "level4WhyTopBand": "It fuses concrete physical evidence (glass windows, Gatehouse, Great Mere) directly with domestic Tudor stability, court factionalism, and Royal Progress governance."
-  }
+  },
+  "keyEventsStrip": [
+    {
+      "date": "1563",
+      "event": "Elizabeth grants medieval Kenilworth Castle to royal favourite Robert Dudley, Earl of Leicester."
+    },
+    {
+      "date": "1569",
+      "event": "Northern Rebellion crushed, deepening domestic peace and allowing glass to replace thick castle walls."
+    },
+    {
+      "date": "1571",
+      "event": "Dudley raises 4-storey Leicester’s Building and northern Gatehouse to stage royal courtship."
+    },
+    {
+      "date": "Jul 1575",
+      "event": "19-day Royal Progress costing ~£1,000/day turns Great Mere and Great Hall into Tudor court HQ."
+    }
+  ],
+  "quickRecallChecks": [
+    {
+      "q": "Who transformed Kenilworth after receiving it from Elizabeth I in 1563?",
+      "a": "Robert Dudley, Earl of Leicester (spending ~£60,000)."
+    },
+    {
+      "q": "Name the four-storey 1571 sandstone state tower built exclusively for the Queen’s suites.",
+      "a": "Leicester’s Building."
+    },
+    {
+      "q": "How long did Elizabeth’s July 1575 Royal Progress stay at Kenilworth and what did it cost?",
+      "a": "19 days, reportedly costing up to £1,000 a day."
+    },
+    {
+      "q": "How did Dudley alter Kenilworth’s entrance direction and medieval Norman Keep?",
+      "a": "Reversed approach to a twin-turreted north Gatehouse; glazed the Norman Keep."
+    },
+    {
+      "q": "What Arthurian theme featured in Dudley’s Great Mere water pageants?",
+      "a": "The Lady of the Lake and royal marriage flattery."
+    },
+    {
+      "q": "Which architectural trend is shown by replacing arrow slits with vast glass bay windows?",
+      "a": "The Elizabethan Great Rebuilding, proving growing Tudor domestic peace."
+    }
+  ],
+  "tourGuideFixes": [
+    {
+      "weak": "Leicester’s Building had four storeys of red sandstone and enormous glass windows.",
+      "upgrade": "Replacing thick medieval arrow slits with fragile luxury glass in Leicester’s Building proved growing Elizabethan domestic stability while flaunting Robert Dudley’s £60,000 Great Rebuilding wealth."
+    },
+    {
+      "weak": "Dudley built a twin-turreted Gatehouse on the north wall facing Coventry.",
+      "upgrade": "Reversing Kenilworth’s approach with a showpiece northern Gatehouse signalled that courtly hospitality and royal patronage had replaced medieval siege warfare among rival Tudor courtiers."
+    },
+    {
+      "weak": "In 1575 Elizabeth watched fireworks and Lady of the Lake water pageants on the Great Mere.",
+      "upgrade": "Staged across the flooded half-mile Great Mere, these 1575 Arthurian masques functioned as political courtship propaganda to flatter Elizabeth and bolster Dudley’s faction against William Cecil."
+    },
+    {
+      "weak": "Dudley kept the old Norman Keep standing right next to his new Tudor rooms.",
+      "upgrade": "Preserving and glazing the 12th-century Norman Keep beside Tudor chambers projected chivalric legitimacy to erase the treason stain of Dudley’s executed father and grandfather."
+    }
+  ]
 }

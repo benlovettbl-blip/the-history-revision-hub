@@ -323,5 +323,67 @@
     "level4Title": "Level 4 Analytical Upgrade (15–16/16)",
     "level4Paragraph": "Intimidating England’s largest city clearly drove the Tower’s core design: positioned inside the Roman wall overlooking the Thames with 4.6-metre ragstone ramparts, a first-floor entrance, and an internal siege well, it ensured a small Norman garrison could overawe restless Londoners after the 1067–75 revolts. However, reducing the keep to pure military terror ignores its vital political and religious roles. Upper Council apartments with dressed fireplaces hosted feudal court ceremony, while importing Caen stone for St John’s Chapel visibly fused Norman kingship with continental Romanesque Church prestige.",
     "level4WhyTopBand": "It anchors every defensive and palatial feature directly to the 1067–75 security crisis, royal court display, and Norman Church reform."
-  }
+  },
+  "keyEventsStrip": [
+    {
+      "date": "1067–75",
+      "event": "Revolts in Exeter, York, and East Anglia show timber forts cannot permanently overawe English towns."
+    },
+    {
+      "date": "c. 1078",
+      "event": "William I orders Bishop Gundulf to start a 27m stone keep inside London’s south-east Roman wall."
+    },
+    {
+      "date": "1080s",
+      "event": "Imported Caen ashlar shapes St John’s Chapel, reinforcing feudal kingship and Lanfranc’s Church reform."
+    },
+    {
+      "date": "1097–1100",
+      "event": "William II Rufus adds a forced-labour curtain wall; Ranulf Flambard becomes first high-profile prisoner."
+    }
+  ],
+  "quickRecallChecks": [
+    {
+      "q": "Which monk-architect supervised the White Tower’s construction around 1078?",
+      "a": "Bishop Gundulf of Rochester."
+    },
+    {
+      "q": "How tall was the keep and how thick were its Kentish ragstone base walls?",
+      "a": "Roughly 27 metres tall with 4.6-metre-thick lower walls."
+    },
+    {
+      "q": "Where did builders import pale ashlar stone from for quoins and St John’s Chapel?",
+      "a": "Caen in Normandy (Duke William’s home duchy)."
+    },
+    {
+      "q": "Why was the original entrance perched on the first floor with clockwise spiral stairs?",
+      "a": "Removable stairs barred battering rams; clockwise turns hindered right-handed swordsmen."
+    },
+    {
+      "q": "What defensive role did the subterranean stone basement and internal well serve?",
+      "a": "Protected grain, armoury stores, and fresh water inside a siege-proof inner stronghold."
+    },
+    {
+      "q": "Why did Anglo-Saxon chroniclers resent William II Rufus’s 1097 outer stone wall?",
+      "a": "Built with heavy forced taxation and coerced English peasant labour across nearby shires."
+    }
+  ],
+  "tourGuideFixes": [
+    {
+      "weak": "The White Tower had 4.6-metre thick ragstone walls and was painted gleaming white.",
+      "upgrade": "Towering 27 metres above London’s timber huts inside the Roman wall, the gleaming Caen-trimmed keep broadcast permanent Norman military mastery after the 1067–75 revolts."
+    },
+    {
+      "weak": "The main door was up on the first floor and spiral staircases twisted clockwise.",
+      "upgrade": "Forcing attackers up removable wooden stairs into cramped clockwise turret stairs proved Norman elites built for urban siege survival amid lasting Anglo-Saxon resentment."
+    },
+    {
+      "weak": "Inside the keep was a stone chapel called St John’s Chapel with round arches.",
+      "upgrade": "Carving Romanesque arches in imported Caen stone inside St John’s Chapel visibly fused Norman kingship with Archbishop Lanfranc’s continental Church reforms."
+    },
+    {
+      "weak": "The upper storeys had spacious Great Halls, stone fireplaces, and built-in latrines.",
+      "upgrade": "Comfortable heated state rooms alongside the internal dividing wall show the White Tower doubled as a lavish royal council palace displaying feudal kingship over London."
+    }
+  ]
 }

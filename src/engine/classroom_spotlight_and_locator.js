@@ -11,7 +11,8 @@
 import { UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
-import { resolveAudioUrl } from './assets.js';
+import { resolveAqaHistoricEnvironmentPackInfo } from './lesson_pdf_slicer.js';
+import { resolveAudioUrl, resolvePdfUrl } from './assets.js';
 import {
   getLessonTextbookLocator,
   openDigitalTextbookReader,
@@ -640,7 +641,14 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
       : wbUrl;
 
   if (!isKs2) {
-    if (wbAnchor && wbTaskAnchor?.lessonPdf) {
+    const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lesson, safeIdx);
+    if (hePack) {
+      hasLessonWorkbookPdf = true;
+      const packHref = resolvePdfUrl(hePack.packUrl);
+      items.push(
+        `<a href="${escHtml(packHref)}" target="_blank" rel="noopener" class="hh-menu-item" data-aqa-he-wb-link="menu" title="Open printable 8-page AQA ${escHtml(hePack.year)} Historic Environment Pack (pp. 1–8)"><i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i> <span>AQA ${escHtml(hePack.year)} Site Pack (8p PDF)</span></a>`,
+      );
+    } else if (wbAnchor && wbTaskAnchor?.lessonPdf) {
       hasLessonWorkbookPdf = true;
       const inferredPgCount =
         wbTaskAnchor.lessonPageCount ||
@@ -714,11 +722,18 @@ export function renderClassroomDeskLocatorHTML({
         `<button type="button" class="cdl-hero-quiet-link" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive Textbook Flipbook at ${escHtml(tbLoc.pageLabel)} (PDFs in Resources menu)">${escHtml(compactTbLabel)}</button>`,
       );
     }
-    const quietWbHref = wbAnchor && (wbTaskAnchor?.lessonPdf || wbHref);
-    if (!isKs2 && wbAnchor && quietWbHref) {
-      const compactWbLabel = String(wbDisplayLabel || `Workbook ${wbAnchor.shortLabel}`).replace(/:\s*/, ' ');
+    const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lesson, safeIdx);
+    const quietWbHref = hePack ? resolvePdfUrl(hePack.packUrl) : wbAnchor && (wbTaskAnchor?.lessonPdf || wbHref);
+    if (!isKs2 && (hePack || wbAnchor) && quietWbHref) {
+      const compactWbLabel = hePack
+        ? `AQA ${hePack.year} Pack (8p)`
+        : String(wbDisplayLabel || `Workbook ${wbAnchor.shortLabel}`).replace(/:\s*/, ' ');
+      const heAttr = hePack ? ' data-aqa-he-wb-link="hero"' : '';
+      const heTitle = hePack
+        ? `Open printable 8-page AQA ${hePack.year} Historic Environment Pack (pp. 1–8)`
+        : `Open Pupil Workbook (${wbAnchor.label}) — all PDFs in Resources menu`;
       quietLinks.push(
-        `<a href="${escHtml(quietWbHref)}" target="_blank" rel="noopener" class="cdl-hero-quiet-link" title="Open Pupil Workbook (${escHtml(wbAnchor.label)}) — all PDFs in Resources menu">${escHtml(compactWbLabel)}</a>`,
+        `<a href="${escHtml(quietWbHref)}" target="_blank" rel="noopener" class="cdl-hero-quiet-link"${heAttr} title="${escHtml(heTitle)}">${escHtml(compactWbLabel)}</a>`,
       );
     }
     if (isKs2 && lesson && lesson.id) {

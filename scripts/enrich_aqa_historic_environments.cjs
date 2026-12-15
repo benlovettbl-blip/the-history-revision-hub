@@ -510,6 +510,213 @@ const CLOSEUP_OVERRIDES = {
   },
 };
 
+const PRINT_PEDAGOGY = {
+  aqa_he_elizabeth_2027_spanish_armada: {
+    keyEventsStrip: [
+      { date: 'Aug 1585', event: 'Treaty of Nonsuch allies England with Dutch Protestants, locking Parma inside Flanders.' },
+      { date: 'Feb–Apr 1587', event: 'Mary Queen of Scots executed; Drake destroys Spanish stores at Cadiz ("singeing the King\'s beard").' },
+      { date: 'Jul–Aug 1588', event: 'Channel running fight, midnight Calais fireships, and decisive Gravelines broadsides.' },
+      { date: 'Sept 1588', event: 'Atlantic gales wreck fleeing Spanish hulls off Scotland and Ireland; Tilbury & medals unite realm.' },
+    ],
+    quickRecallChecks: [
+      { q: 'Which 1585 treaty brought Justin of Nassau’s Dutch flyboats to blockade Dunkirk?', a: 'Treaty of Nonsuch (August 1585).' },
+      { q: 'How many ships sailed in Medina Sidonia’s crescent and how wide did it stretch?', a: 'Around 130 ships in a 7-mile defensive crescent.' },
+      { q: 'How many English fireships broke the Spanish anchorage at Calais on 7–8 August?', a: '8 blazing English hulks sent downwind at midnight.' },
+      { q: 'What gun-carriage redesign by Hawkins tripled English reloading speed at Gravelines?', a: 'Compact 4-wheeled naval truck carriages.' },
+      { q: 'How many militia gathered at Tilbury where Elizabeth gave her speech on 9 August?', a: 'Roughly 16,000 militiamen behind earthworks and river boom.' },
+      { q: 'Approximately how many Spanish men and vessels perished in the 1588 campaign?', a: 'About a third of the fleet and half of its ~30,000 men.' },
+    ],
+    tourGuideFixes: [
+      {
+        weak: 'English warships were sleeker and lower in the water than tall Spanish galleons.',
+        upgrade: 'Hawkins’s low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s escort strategy relied upon.',
+      },
+      {
+        weak: 'On 7 August the English floated eight burning fireships into Calais harbour.',
+        upgrade: 'The midnight Calais fireships forced panicked Spanish captains to cut anchor cables, shattering Medina Sidonia’s protective crescent and leaving ships defenceless against later Atlantic gales.',
+      },
+      {
+        weak: 'Shallow sandbanks off Dunkirk stopped the Duke of Parma from sailing out.',
+        upgrade: 'Shallow Flemish shoals combined with Justin of Nassau’s Dutch flyboats under the 1585 Treaty of Nonsuch severed Spain’s naval escort from its 17,000-man Flanders invasion army.',
+      },
+      {
+        weak: 'Queen Elizabeth visited Tilbury Fort in August 1588 to give a speech to soldiers.',
+        upgrade: 'Elizabeth’s 9 August Tilbury appearance alongside militia defences projected fearless Protestant majesty and cemented domestic loyalty just as Gravelines ended invasion peril.',
+      },
+    ],
+  },
+  aqa_he_elizabeth_2028_kenilworth_castle: {
+    keyEventsStrip: [
+      { date: '1563', event: 'Elizabeth grants medieval Kenilworth Castle to royal favourite Robert Dudley, Earl of Leicester.' },
+      { date: '1569', event: 'Northern Rebellion crushed, deepening domestic peace and allowing glass to replace thick castle walls.' },
+      { date: '1571', event: 'Dudley raises 4-storey Leicester’s Building and northern Gatehouse to stage royal courtship.' },
+      { date: 'Jul 1575', event: '19-day Royal Progress costing ~£1,000/day turns Great Mere and Great Hall into Tudor court HQ.' },
+    ],
+    quickRecallChecks: [
+      { q: 'Who transformed Kenilworth after receiving it from Elizabeth I in 1563?', a: 'Robert Dudley, Earl of Leicester (spending ~£60,000).' },
+      { q: 'Name the four-storey 1571 sandstone state tower built exclusively for the Queen’s suites.', a: 'Leicester’s Building.' },
+      { q: 'How long did Elizabeth’s July 1575 Royal Progress stay at Kenilworth and what did it cost?', a: '19 days, reportedly costing up to £1,000 a day.' },
+      { q: 'How did Dudley alter Kenilworth’s entrance direction and medieval Norman Keep?', a: 'Reversed approach to a twin-turreted north Gatehouse; glazed the Norman Keep.' },
+      { q: 'What Arthurian theme featured in Dudley’s Great Mere water pageants?', a: 'The Lady of the Lake and royal marriage flattery.' },
+      { q: 'Which architectural trend is shown by replacing arrow slits with vast glass bay windows?', a: 'The Elizabethan Great Rebuilding, proving growing Tudor domestic peace.' },
+    ],
+    tourGuideFixes: [
+      {
+        weak: 'Leicester’s Building had four storeys of red sandstone and enormous glass windows.',
+        upgrade: 'Replacing thick medieval arrow slits with fragile luxury glass in Leicester’s Building proved growing Elizabethan domestic stability while flaunting Robert Dudley’s £60,000 Great Rebuilding wealth.',
+      },
+      {
+        weak: 'Dudley built a twin-turreted Gatehouse on the north wall facing Coventry.',
+        upgrade: 'Reversing Kenilworth’s approach with a showpiece northern Gatehouse signalled that courtly hospitality and royal patronage had replaced medieval siege warfare among rival Tudor courtiers.',
+      },
+      {
+        weak: 'In 1575 Elizabeth watched fireworks and Lady of the Lake water pageants on the Great Mere.',
+        upgrade: 'Staged across the flooded half-mile Great Mere, these 1575 Arthurian masques functioned as political courtship propaganda to flatter Elizabeth and bolster Dudley’s faction against William Cecil.',
+      },
+      {
+        weak: 'Dudley kept the old Norman Keep standing right next to his new Tudor rooms.',
+        upgrade: 'Preserving and glazing the 12th-century Norman Keep beside Tudor chambers projected chivalric legitimacy to erase the treason stain of Dudley’s executed father and grandfather.',
+      },
+    ],
+  },
+  aqa_he_elizabeth_2029_burghleys_almshouses: {
+    keyEventsStrip: [
+      { date: '1536–40', event: 'Dissolution of the Monasteries removes old Catholic hospitals, including Stamford’s medieval foundation.' },
+      { date: '1594–97', event: 'Four catastrophic harvests treble bread prices and spark widespread vagrancy anxiety.' },
+      { date: 'Aug 1597', event: 'Lord Burghley issues Stamford Hospital statutes for 12 vetted poor men plus resident Warden.' },
+      { date: '1597–1601', event: 'Burghley’s Parliament turns similar deserving-vs-idle distinctions into the national Elizabethan Poor Law.' },
+    ],
+    quickRecallChecks: [
+      { q: 'Who founded the Stamford Almshouses in 1597 and what top royal office did he hold?', a: 'William Cecil, Lord Burghley — Queen Elizabeth’s Lord High Treasurer.' },
+      { q: 'How many bedsmen and officials lived at the Hospital, and what Christian number did they echo?', a: '12 elderly bedsmen plus 1 Warden (13, echoing Christ and his apostles).' },
+      { q: 'What weekly cash pension and uniform did each Stamford bedsman receive?', a: '2 shillings and 4 pence (2s 4d) weekly plus blue woollen Cecil livery coats.' },
+      { q: 'Which fine building stone linked the Almshouses visually to Burghley’s own palace nearby?', a: 'Banded Northamptonshire Barnack limestone with Collyweston slate roofs.' },
+      { q: 'What older medieval site stood at Stamford Bridge before the Reformation?', a: 'A medieval religious hospital lost during the 1530s Dissolution of the Monasteries.' },
+      { q: 'Which strict rules proved Burghley’s distinction between "deserving" poor and vagrants?', a: 'Must be settled local men over 60; strictly banned begging, drunkenness, and missing church.' },
+    ],
+    tourGuideFixes: [
+      {
+        weak: 'The Almshouses had six tall stone chimneys and individual bedrooms for twelve men.',
+        upgrade: 'Providing six separate chimneys during the 1594–97 famine brought Great Rebuilding dignity to respectable elderly workers, proving genuine Protestant paternalism toward the "impotent" deserving poor.',
+      },
+      {
+        weak: 'The gable facing Stamford Bridge was built in smart banded limestone.',
+        upgrade: 'Siting fine Barnack estate stone beside the Great North Road over an old monastic foundation advertised Cecil dynastic prestige and showed a Protestant minister filling the post-Dissolution welfare gap.',
+      },
+      {
+        weak: 'A salaried Warden lived in the gable wing and checked rules every day.',
+        upgrade: 'Housing a resident Warden beside the entrance gate reflected Privy Council anxiety over lower-class disorder, coupling charitable relief with strict moral surveillance and curfew discipline.',
+      },
+      {
+        weak: 'Only local Stamford men over sixty who avoided begging could move in.',
+        upgrade: 'Burghley’s 1597 Stamford statutes directly trialled the deserving-versus-idle poor divide written into Parliament’s landmark 1597 and 1601 Elizabethan Poor Laws.',
+      },
+    ],
+  },
+  aqa_he_norman_2027_battle_of_hastings: {
+    keyEventsStrip: [
+      { date: 'Jan 1066', event: 'Edward the Confessor dies childless; Harold Godwinson crowned, sparking rival claims from Normandy and Norway.' },
+      { date: '25 Sept 1066', event: 'Harold marches 190 miles north to crush Hardrada at Stamford Bridge, depleting elite housecarls.' },
+      { date: '14 Oct 1066', event: 'Nine-hour battle on Senlac Ridge; feigned retreats break the shieldwall and Harold is killed at dusk.' },
+      { date: '25 Dec 1066', event: 'After ravaging Dover and forcing Berkhamsted surrender, William is crowned at Westminster; Battle Abbey vowed.' },
+    ],
+    quickRecallChecks: [
+      { q: 'Inside which earlier fortification did Duke William land unopposed on 28 September 1066?', a: 'Ruined Roman stone walls at Pevensey Castle (before fortifying Hastings).' },
+      { q: 'Roughly how long was the sandstone ridge at Senlac blocking the dry road to London?', a: 'About 750 metres long rising ~200 feet above marshy stream flanks.' },
+      { q: 'Why were Earl Edwin and Earl Morcar’s northern forces absent on 14 October 1066?', a: 'Casualties from Gate Fulford/Stamford Bridge and Harold’s rapid forced march south.' },
+      { q: 'How did Duke William end panic when Breton cavalry feared he was dead?', a: 'Lifted his nasal helmet and rode forward to rally retreating horsemen.' },
+      { q: 'What tactical combination finally thinned Harold’s shieldwall late in the afternoon?', a: 'Deliberate cavalry feigned retreats paired with high-angle archery firing over shields.' },
+      { q: 'Where exactly did William anchor the high altar of Benedictine Battle Abbey?', a: 'Directly over the ridge crest spot where King Harold fell.' },
+    ],
+    tourGuideFixes: [
+      {
+        weak: 'King Harold put his housecarls in a shieldwall at the top of steep Senlac Hill.',
+        upgrade: 'Blocking the narrow 750-metre London track on Senlac Ridge beside boggy streams turned topography into a tactical fortress, nullifying Norman cavalry speed for nearly six hours.',
+      },
+      {
+        weak: 'Before Hastings, King Harold fought Vikings up north at Stamford Bridge.',
+        upgrade: 'Racing roughly 250 miles south straight after Stamford Bridge left Harold’s housecarls exhausted and starved of northern levies, helping explain why raw fyrdmen broke rank late in the day.',
+      },
+      {
+        weak: 'Duke William ordered fake retreats so the English ran down the hill.',
+        upgrade: 'Converting earlier Breton panic into disciplined feigned retreats paired with high-angle archery proved William’s superior combined-arms command finally overcame Senlac’s steep defensive gradient.',
+      },
+      {
+        weak: 'Years later William built a big abbey right on the battlefield.',
+        upgrade: 'Placing Battle Abbey’s high altar squarely where Harold died fused battlefield slaughter with papal penance and enduring Norman religious propaganda stamped onto Sussex soil.',
+      },
+    ],
+  },
+  aqa_he_norman_2028_white_tower: {
+    keyEventsStrip: [
+      { date: '1067–75', event: 'Revolts in Exeter, York, and East Anglia show timber forts cannot permanently overawe English towns.' },
+      { date: 'c. 1078', event: 'William I orders Bishop Gundulf to start a 27m stone keep inside London’s south-east Roman wall.' },
+      { date: '1080s', event: 'Imported Caen ashlar shapes St John’s Chapel, reinforcing feudal kingship and Lanfranc’s Church reform.' },
+      { date: '1097–1100', event: 'William II Rufus adds a forced-labour curtain wall; Ranulf Flambard becomes first high-profile prisoner.' },
+    ],
+    quickRecallChecks: [
+      { q: 'Which monk-architect supervised the White Tower’s construction around 1078?', a: 'Bishop Gundulf of Rochester.' },
+      { q: 'How tall was the keep and how thick were its Kentish ragstone base walls?', a: 'Roughly 27 metres tall with 4.6-metre-thick lower walls.' },
+      { q: 'Where did builders import pale ashlar stone from for quoins and St John’s Chapel?', a: 'Caen in Normandy (Duke William’s home duchy).' },
+      { q: 'Why was the original entrance perched on the first floor with clockwise spiral stairs?', a: 'Removable stairs barred battering rams; clockwise turns hindered right-handed swordsmen.' },
+      { q: 'What defensive role did the subterranean stone basement and internal well serve?', a: 'Protected grain, armoury stores, and fresh water inside a siege-proof inner stronghold.' },
+      { q: 'Why did Anglo-Saxon chroniclers resent William II Rufus’s 1097 outer stone wall?', a: 'Built with heavy forced taxation and coerced English peasant labour across nearby shires.' },
+    ],
+    tourGuideFixes: [
+      {
+        weak: 'The White Tower had 4.6-metre thick ragstone walls and was painted gleaming white.',
+        upgrade: 'Towering 27 metres above London’s timber huts inside the Roman wall, the gleaming Caen-trimmed keep broadcast permanent Norman military mastery after the 1067–75 revolts.',
+      },
+      {
+        weak: 'The main door was up on the first floor and spiral staircases twisted clockwise.',
+        upgrade: 'Forcing attackers up removable wooden stairs into cramped clockwise turret stairs proved Norman elites built for urban siege survival amid lasting Anglo-Saxon resentment.',
+      },
+      {
+        weak: 'Inside the keep was a stone chapel called St John’s Chapel with round arches.',
+        upgrade: 'Carving Romanesque arches in imported Caen stone inside St John’s Chapel visibly fused Norman kingship with Archbishop Lanfranc’s continental Church reforms.',
+      },
+      {
+        weak: 'The upper storeys had spacious Great Halls, stone fireplaces, and built-in latrines.',
+        upgrade: 'Comfortable heated state rooms alongside the internal dividing wall show the White Tower doubled as a lavish royal council palace displaying feudal kingship over London.',
+      },
+    ],
+  },
+  aqa_he_norman_2029_castle_acre_priory: {
+    keyEventsStrip: [
+      { date: '1070', event: 'Archbishop Lanfranc launches sweeping Norman monastic reforms enforcing strict Benedictine obedience.' },
+      { date: '1077', event: 'William & Gundrada de Warenne visit Burgundy and found England’s first Cluniac house at Lewes.' },
+      { date: 'c. 1089', event: 'William de Warenne II relocates Norfolk monks out of crowded castle bailey into the River Nar valley.' },
+      { date: '1140s', event: 'Carved Barnack-stone Romanesque West Front and Prior’s Lodging confirm Warenne wealth and piety.' },
+    ],
+    quickRecallChecks: [
+      { q: 'Which Anglo-Norman family founded Castle Acre Priory around 1089?', a: 'The de Warenne family (William de Warenne II fulfilling William I & Gundrada’s vow).' },
+      { q: 'Which continental French monastic order governed Castle Acre directly from Burgundy?', a: 'The Cluniac order (via Lewes Priory, loyal straight to the Abbot of Cluny).' },
+      { q: 'Why did the Warennes move monks out of their castle down beside the River Nar?', a: 'Sheltered valley supplied flushing water for reredorters/fishponds and quiet monastic enclosure.' },
+      { q: 'From which quarries did Fenland barges deliver pale carved limestone for the West Front?', a: 'Barnack limestone quarries in Northamptonshire.' },
+      { q: 'How many daily Latin services shaped the monks’ routine around the Cloister Garth?', a: 'Eight continuous daily prayers/services chanting for founder souls in purgatory.' },
+      { q: 'What dual role did the outer Gatehouse and Prior’s Lodging perform for local society?', a: 'Gatehouse distributed alms to poor villagers while Prior’s Lodging hosted noble lords and officials.' },
+    ],
+    tourGuideFixes: [
+      {
+        weak: 'Castle Acre’s West Front had lots of carved rounded arches and zigzag patterns.',
+        upgrade: 'Carving expensive Barnack stone arches along the Romanesque West Front broadcast Warenne baronial wealth while embedding Lanfranc’s fashionable French Cluniac liturgical splendour into rural Norfolk.',
+      },
+      {
+        weak: 'Water from the River Nar ran underneath the monks’ stone toilet block.',
+        upgrade: 'Diverting the River Nar beneath a two-storey reredorter reflected sophisticated monastic hydraulic engineering and strict Cluniac communal hygiene.',
+      },
+      {
+        weak: 'The Prior’s Lodging had big fireplaces and nice rooms separate from the monks.',
+        upgrade: 'Providing private heated apartments in the Prior’s Lodging proves wealthy Cluniac priors acted as powerful feudal landlords hosting barons alongside monastic prayer.',
+      },
+      {
+        weak: 'Warenne’s castle was built on a hill just half a mile west of the priory.',
+        upgrade: 'Pairing fortress and priory side by side captured twin pillars of Norman rule: military domination over conquered Norfolk villagers backed by perpetual Cluniac prayers for Warenne souls.',
+      },
+    ],
+  },
+};
+
 let totalHotspotsUpdated = 0;
 for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
   const filePath = path.join(SITES_DIR, `${siteId}.json`);
@@ -517,6 +724,11 @@ for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
 
   data.masterAudioGuide = extra.masterAudioGuide;
   data.trap_vs_upgrade = extra.trap_vs_upgrade;
+  if (PRINT_PEDAGOGY[siteId]) {
+    data.keyEventsStrip = PRINT_PEDAGOGY[siteId].keyEventsStrip;
+    data.quickRecallChecks = PRINT_PEDAGOGY[siteId].quickRecallChecks;
+    data.tourGuideFixes = PRINT_PEDAGOGY[siteId].tourGuideFixes;
+  }
   if (VISUAL_OVERRIDES[siteId] && data.visual) {
     Object.assign(data.visual, VISUAL_OVERRIDES[siteId]);
   }

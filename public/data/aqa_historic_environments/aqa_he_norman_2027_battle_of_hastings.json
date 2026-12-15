@@ -389,5 +389,67 @@
     "level4Title": "Level 4 Analytical Upgrade (15–16/16)",
     "level4Paragraph": "William’s personal leadership and combined-arms tactics were decisive because Senlac Ridge’s steep two-hundred-foot slope and boggy flanking valleys initially negated Norman cavalry speed for six hours. Only by lifting his helmet to rally shaken Breton troops and turning that rally into disciplined feigned retreats paired with high-angle archery did William lure inexperienced fyrdmen off the crest. Yet leadership operated alongside critical English handicaps: Harold’s forced march from Stamford Bridge left his housecarls depleted and missing northern levies, while William’s fortified base at Pevensey forced Harold into battle prematurely.",
     "level4WhyTopBand": "Physical battlefield features (Senlac slope, boggy flanks, Pevensey fort) are weighed directly against Norman tactical adaptation and Saxon strategic exhaustion."
-  }
+  },
+  "keyEventsStrip": [
+    {
+      "date": "Jan 1066",
+      "event": "Edward the Confessor dies childless; Harold Godwinson crowned, sparking rival claims from Normandy and Norway."
+    },
+    {
+      "date": "25 Sept 1066",
+      "event": "Harold marches 190 miles north to crush Hardrada at Stamford Bridge, depleting elite housecarls."
+    },
+    {
+      "date": "14 Oct 1066",
+      "event": "Nine-hour battle on Senlac Ridge; feigned retreats break the shieldwall and Harold is killed at dusk."
+    },
+    {
+      "date": "25 Dec 1066",
+      "event": "After ravaging Dover and forcing Berkhamsted surrender, William is crowned at Westminster; Battle Abbey vowed."
+    }
+  ],
+  "quickRecallChecks": [
+    {
+      "q": "Inside which earlier fortification did Duke William land unopposed on 28 September 1066?",
+      "a": "Ruined Roman stone walls at Pevensey Castle (before fortifying Hastings)."
+    },
+    {
+      "q": "Roughly how long was the sandstone ridge at Senlac blocking the dry road to London?",
+      "a": "About 750 metres long rising ~200 feet above marshy stream flanks."
+    },
+    {
+      "q": "Why were Earl Edwin and Earl Morcar’s northern forces absent on 14 October 1066?",
+      "a": "Casualties from Gate Fulford/Stamford Bridge and Harold’s rapid forced march south."
+    },
+    {
+      "q": "How did Duke William end panic when Breton cavalry feared he was dead?",
+      "a": "Lifted his nasal helmet and rode forward to rally retreating horsemen."
+    },
+    {
+      "q": "What tactical combination finally thinned Harold’s shieldwall late in the afternoon?",
+      "a": "Deliberate cavalry feigned retreats paired with high-angle archery firing over shields."
+    },
+    {
+      "q": "Where exactly did William anchor the high altar of Benedictine Battle Abbey?",
+      "a": "Directly over the ridge crest spot where King Harold fell."
+    }
+  ],
+  "tourGuideFixes": [
+    {
+      "weak": "King Harold put his housecarls in a shieldwall at the top of steep Senlac Hill.",
+      "upgrade": "Blocking the narrow 750-metre London track on Senlac Ridge beside boggy streams turned topography into a tactical fortress, nullifying Norman cavalry speed for nearly six hours."
+    },
+    {
+      "weak": "Before Hastings, King Harold fought Vikings up north at Stamford Bridge.",
+      "upgrade": "Racing roughly 250 miles south straight after Stamford Bridge left Harold’s housecarls exhausted and starved of northern levies, helping explain why raw fyrdmen broke rank late in the day."
+    },
+    {
+      "weak": "Duke William ordered fake retreats so the English ran down the hill.",
+      "upgrade": "Converting earlier Breton panic into disciplined feigned retreats paired with high-angle archery proved William’s superior combined-arms command finally overcame Senlac’s steep defensive gradient."
+    },
+    {
+      "weak": "Years later William built a big abbey right on the battlefield.",
+      "upgrade": "Placing Battle Abbey’s high altar squarely where Harold died fused battlefield slaughter with papal penance and enduring Norman religious propaganda stamped onto Sussex soil."
+    }
+  ]
 }

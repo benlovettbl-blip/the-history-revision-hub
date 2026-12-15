@@ -90,8 +90,62 @@ function matchWorkbookEditionPdf(wb, bookletLabel) {
   return nonMaster?.pdfUrl || eds[0]?.pdfUrl || null;
 }
 
+const AQA_HE_SITE_PACK_MAP = {
+  aqa_elizabethan_england: {
+    '2027': '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2027_spanish_armada_pack.pdf',
+    '2028': '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2028_kenilworth_castle_pack.pdf',
+    '2029': '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2029_burghleys_almshouses_pack.pdf',
+  },
+  aqa_norman_england: {
+    '2027': '/pdfs/aqa_norman_england/aqa_he_norman_2027_battle_of_hastings_pack.pdf',
+    '2028': '/pdfs/aqa_norman_england/aqa_he_norman_2028_white_tower_pack.pdf',
+    '2029': '/pdfs/aqa_norman_england/aqa_he_norman_2029_castle_acre_priory_pack.pdf',
+  },
+};
+
+export function resolveAqaHistoricEnvironmentPackInfo(unitId, lessonOrId = null, lessonIndex = 0) {
+  if (!unitId) return null;
+  const isL13 =
+    Number(lessonIndex) === 12 ||
+    String(lessonOrId?.id || lessonOrId || '').toLowerCase() === 'lesson_13';
+  const hePacks = AQA_HE_SITE_PACK_MAP[unitId];
+  if (!isL13 || !hePacks) return null;
+
+  let yr = '';
+  if (typeof window !== 'undefined') {
+    try {
+      const urlYear = new URLSearchParams(window.location.search).get('site');
+      if (urlYear && hePacks[urlYear]) yr = urlYear;
+      if (!yr) {
+        const storedYear = localStorage.getItem(`hh_aqa_he_year_${unitId}`);
+        if (storedYear && hePacks[storedYear]) yr = storedYear;
+      }
+    } catch (_) {}
+  }
+  if (!yr) yr = '2027';
+  const packUrl = hePacks[yr];
+  if (!packUrl || !isVerifiedPdf(packUrl)) return null;
+  return { year: yr, packUrl };
+}
+
 export function resolveLessonPdfSliceInfo(unitId, lessonOrId, lessonIndex = 0) {
   if (!unitId) return null;
+
+  const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lessonOrId, lessonIndex);
+  if (hePack) {
+    return {
+      unitId,
+      sourcePdfUrl: hePack.packUrl,
+      startPage: 1,
+      endPage: 8,
+      pageCount: 8,
+      spread: 'pp. 1–8',
+      booklet: `AQA ${hePack.year} Historic Environment Pack`,
+      downloadFilename: `aqa_he_${unitId}_${hePack.year}_pack.pdf`,
+      isPreSliced: true,
+    };
+  }
+
   const anchor = getWorkbookTaskAnchor(unitId, lessonOrId, lessonIndex);
   const wb = getUnitCatalogEntry(unitId)?.workbook;
 
@@ -257,7 +311,7 @@ export async function openSlicedLessonPdf(unitId, lessonOrId, lessonIndex = 0, t
     const blobUrl = URL.createObjectURL(blob);
 
     const fileNum = String(Math.max(1, Number(lessonIndex) + 1)).padStart(2, '0');
-    const filename = `${unitId}_lesson_${fileNum}_worksheet.pdf`;
+    const filename = info.downloadFilename || `${unitId}_lesson_${fileNum}_worksheet.pdf`;
 
     const opened = window.open(blobUrl, '_blank', 'noopener');
     if (!opened) {

@@ -220,10 +220,28 @@ async function generateBookletHtml(site) {
   );
   const fontFacesCss = buildPublisherFontFacesCss();
   const titleFontPt = coverCfg.displayTitle.length > 22 ? 27 : 31;
-  const hotspots = collectHotspots(site).slice(0, 8);
+  const hotspots = collectHotspots(site);
+  const galleryItems = (() => {
+    if (hotspots.length === 9) {
+      // For 9-stop Battle of Hastings, feature the 6 crisp photographic/Bayeux tiles with original numbers
+      return [0, 1, 3, 5, 6, 7]
+        .filter((idx) => hotspots[idx])
+        .map((idx) => ({ num: idx + 1, hotspot: hotspots[idx] }));
+    }
+    return hotspots.map((h, idx) => ({ num: idx + 1, hotspot: h }));
+  })().map(({ num, hotspot }) => ({
+    num,
+    label: String(hotspot.label || '').replace(/\s*\([^)]*\)\s*$/, ''),
+    isContain: /\.(svg|webp|png)$/i.test(String(hotspot.closeupImage || '')),
+    dataUri: resolveLocalImageDataUri(hotspot.closeupImage || site.visual?.imageUrl || ''),
+  }));
+  const isDenseTable = hotspots.length >= 8;
+  const galleryCols = galleryItems.length === 8 ? 4 : 3;
+  const keyEventsStrip = (Array.isArray(site.keyEventsStrip) ? site.keyEventsStrip : []).slice(0, 4);
+  const quickRecallChecks = (Array.isArray(site.quickRecallChecks) ? site.quickRecallChecks : []).slice(0, 6);
+  const tourGuideFixes = (Array.isArray(site.tourGuideFixes) ? site.tourGuideFixes : []).slice(0, 4);
   const lenses = (Array.isArray(site.five_lenses) ? site.five_lenses : []).slice(0, 5);
   const linker = (Array.isArray(site.feature_linker) ? site.feature_linker : []).slice(0, 6);
-  const missions = (Array.isArray(site.inspector_missions) ? site.inspector_missions : []).slice(0, 5);
   const statements = Array.isArray(site.essay_sandbox?.statements) ? site.essay_sandbox.statements : [];
   const primaryStmt = statements[0] || {
     statement: `‘The main change shown by ${siteTitle} was the growing power and status of the ruling elite.’ How far does a study of ${siteTitle} support this statement?`,
@@ -609,31 +627,68 @@ async function generateBookletHtml(site) {
     font-weight: 600;
   }
 
-  .mono-map-box {
-    border: 1pt solid #000000;
-    padding: 2mm;
-    margin-bottom: 3mm;
-    position: relative;
-    text-align: center;
+  /* Page 2: Monochrome Labelled Photo Strip */
+  .mono-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(${galleryCols}, minmax(0, 1fr));
+    gap: 1.8mm;
+    margin-bottom: ${hotspots.length >= 9 ? '2mm' : '2.6mm'};
   }
-  .mono-map-img {
+  .mono-photo-tile {
+    border: 0.9pt solid #000000;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+  }
+  .mono-photo-frame {
+    position: relative;
+    height: ${hotspots.length >= 9 ? '18.5mm' : hotspots.length === 8 ? '20.5mm' : '24mm'};
+    background: #ffffff;
+    overflow: hidden;
+    border-bottom: 0.7pt solid #000000;
+  }
+  .mono-photo-frame img {
     width: 100%;
-    height: 76mm;
-    object-fit: contain;
+    height: 100%;
+    object-fit: cover;
     filter: grayscale(100%) contrast(1.12);
     display: block;
-    margin: 0 auto;
+  }
+  .mono-photo-frame img.is-contain {
+    object-fit: contain;
+    background: #ffffff;
+    padding: 0.5mm;
+  }
+  .mono-photo-badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #000000;
+    color: #ffffff;
+    font-size: 7pt;
+    font-weight: 800;
+    padding: 0.5mm 1.7mm;
+    line-height: 1.15;
+  }
+  .mono-photo-cap {
+    padding: 0.9mm 1.4mm;
+    font-size: 6.7pt;
+    font-weight: 800;
+    line-height: 1.18;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .data-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 7.9pt;
-    line-height: 1.32;
+    font-size: ${hotspots.length >= 9 ? '7.05pt' : isDenseTable ? '7.25pt' : '7.75pt'};
+    line-height: ${isDenseTable ? '1.24' : '1.3'};
   }
   .data-table th,
   .data-table td {
     border: 0.8pt solid #000000;
-    padding: 1.6mm 2mm;
+    padding: ${hotspots.length >= 9 ? '1.05mm 1.5mm' : isDenseTable ? '1.2mm 1.6mm' : '1.45mm 1.8mm'};
     vertical-align: top;
     text-align: left;
   }
@@ -641,42 +696,122 @@ async function generateBookletHtml(site) {
     background: #f1f5f9;
     font-weight: 800;
     text-transform: uppercase;
-    font-size: 7.4pt;
+    font-size: ${isDenseTable ? '6.9pt' : '7.2pt'};
   }
 
+  /* Page 3: Criterion 7 Timeline, 5 Lenses & Quick Recall */
+  .events-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.8mm;
+    margin-bottom: 2.2mm;
+  }
+  .event-card {
+    border: 0.9pt solid #000000;
+    padding: 1.5mm 2mm;
+    background: #f8fafc;
+  }
+  .event-date {
+    font-size: 7pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    border-bottom: 0.6pt solid #000000;
+    padding-bottom: 0.6mm;
+    margin-bottom: 0.9mm;
+  }
+  .event-text {
+    font-size: 7pt;
+    line-height: 1.24;
+  }
   .lens-box {
     border: 0.9pt solid #000000;
-    padding: 2.4mm 3mm;
-    margin-bottom: 2.6mm;
+    padding: 1.8mm 2.6mm;
+    margin-bottom: 1.7mm;
     page-break-inside: avoid;
     break-inside: avoid;
   }
   .lens-box h4 {
-    margin: 0 0 1mm 0;
-    font-size: 9pt;
+    margin: 0 0 0.7mm 0;
+    font-size: 8.2pt;
     font-weight: 800;
     text-transform: uppercase;
   }
   .lens-box p {
     margin: 0;
-    font-size: 8.3pt;
-    line-height: 1.38;
+    font-size: 7.75pt;
+    line-height: 1.3;
+  }
+  .recall-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8mm 3.5mm;
+    margin-top: 1.2mm;
+  }
+  .recall-item {
+    font-size: 7.4pt;
+    line-height: 1.24;
+  }
+  .recall-item .ruled-line {
+    height: 6.4mm;
+  }
+
+  /* Page 4: Task B Fix the Tour-Guide Trap */
+  .fix-card {
+    border: 0.9pt solid #000000;
+    padding: 1.7mm 2.4mm 1.5mm;
+    margin-bottom: 2.1mm;
+  }
+  .fix-weak {
+    font-size: 7.7pt;
+    line-height: 1.28;
+    margin-bottom: 0.6mm;
+  }
+  .fix-lbl {
+    font-size: 7pt;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  /* Page 5: Factor Ranking & Verdict Box */
+  .verdict-box {
+    border: 1pt solid #000000;
+    padding: 2mm 2.8mm;
+    margin-bottom: 2.2mm;
+    background: #f8fafc;
+  }
+  .rank-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3mm;
+    font-size: 7.6pt;
+    font-weight: 700;
+    margin-bottom: 1.4mm;
+  }
+  .rank-slot {
+    display: flex;
+    align-items: flex-end;
+    gap: 1.5mm;
+  }
+  .rank-line {
+    flex: 1;
+    border-bottom: 0.7pt solid #000000;
+    height: 4.5mm;
   }
 
   .prompt-strip {
     border: 1.2pt solid #000000;
-    padding: 2.6mm 3.2mm;
-    margin-bottom: 3mm;
+    padding: 2.2mm 3mm;
+    margin-bottom: 2.4mm;
     background: #f8fafc;
-    font-size: 9pt;
-    line-height: 1.38;
+    font-size: 8.6pt;
+    line-height: 1.34;
   }
   .connectives-strip {
     border: 0.8pt dashed #000000;
-    padding: 1.8mm 2.5mm;
-    margin: 2.5mm 0 3mm 0;
-    font-size: 7.8pt;
-    line-height: 1.35;
+    padding: 1.6mm 2.4mm;
+    margin: 2mm 0 2.4mm 0;
+    font-size: 7.5pt;
+    line-height: 1.32;
   }
 
   /* Uniform 8.5mm Ruled Writing Lines */
@@ -690,24 +825,52 @@ async function generateBookletHtml(site) {
     width: 100%;
   }
 
+  /* Page 8 Compact Answer Bank & Level 4 Model */
+  .key-split-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 2.2mm;
+    margin-bottom: 2mm;
+  }
+  .key-card {
+    border: 0.9pt solid #000000;
+    padding: 1.6mm 2.2mm;
+    background: #f8fafc;
+    font-size: 6.95pt;
+    line-height: 1.26;
+  }
+  .key-card-title {
+    font-size: 7.2pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 1mm;
+    border-bottom: 0.6pt solid #000000;
+    padding-bottom: 0.6mm;
+  }
+  .fixes-key-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.4mm 2.4mm;
+    margin-top: 1mm;
+  }
   .wagoll-print-box {
     border: 1pt solid #000000;
-    padding: 2.4mm 3mm;
-    margin-top: 2.2mm;
-    font-size: 7.9pt;
-    line-height: 1.38;
+    padding: 1.8mm 2.4mm;
+    margin-top: 1.8mm;
+    font-size: 7.15pt;
+    line-height: 1.28;
   }
   .trap-print-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2.5mm;
-    margin-top: 2.2mm;
+    gap: 2.2mm;
+    margin-top: 1.8mm;
   }
   .trap-print-col {
     border: 0.9pt solid #000000;
-    padding: 2.2mm 2.6mm;
-    font-size: 7.7pt;
-    line-height: 1.34;
+    padding: 1.8mm 2.2mm;
+    font-size: 7.05pt;
+    line-height: 1.26;
   }
   .trap-print-col.is-upgrade {
     border-width: 1.3pt;
@@ -760,14 +923,14 @@ async function generateBookletHtml(site) {
       <div class="cv-toc-wrap">
         <div class="cv-toc-k">Inside This 8-Page Study &amp; Exam Booklet</div>
         <div class="cv-toc-grid">
-          <div class="cv-toc-row"><b>01</b><span>Visual Site Evidence &amp; Key</span><i>p. 2</i></div>
+          <div class="cv-toc-row"><b>01</b><span>Labelled Photo Key &amp; Site Evidence</span><i>p. 2</i></div>
           <div class="cv-toc-row"><b>05</b><span>Timed 16-Mark Q4 Writing Sheet</span><i>p. 6</i></div>
-          <div class="cv-toc-row"><b>02</b><span>The 5-Lens AQA Spec Matrix</span><i>p. 3</i></div>
+          <div class="cv-toc-row"><b>02</b><span>All 7 AQA Criteria &amp; Rapid Recall</span><i>p. 3</i></div>
           <div class="cv-toc-row"><b>06</b><span>Alternative Exam Angles &amp; Check</span><i>p. 7</i></div>
-          <div class="cv-toc-row"><b>03</b><span>Feature &rarr; Big Picture Drill</span><i>p. 4</i></div>
-          <div class="cv-toc-row"><b>07</b><span>Mark Scheme &amp; L2&rarr;L4 Upgrade</span><i>p. 8</i></div>
-          <div class="cv-toc-row"><b>04</b><span>Q4 Planning Grid &amp; Opening</span><i>p. 5</i></div>
-          <div class="cv-toc-row"><b>08</b><span>British Historian Audio Guide</span><i>QR</i></div>
+          <div class="cv-toc-row"><b>03</b><span>Linker &amp; Tour-Guide Trap Fix</span><i>p. 4</i></div>
+          <div class="cv-toc-row"><b>07</b><span>Full Answer Key &amp; L4 Model</span><i>p. 8</i></div>
+          <div class="cv-toc-row"><b>04</b><span>Q4 Plan, Ranking &amp; Opening</span><i>p. 5</i></div>
+          <div class="cv-toc-row"><b>08</b><span>Guided Photo Tour (Online)</span><i>QR</i></div>
         </div>
       </div>
 
@@ -791,34 +954,46 @@ async function generateBookletHtml(site) {
       </div>
       <div class="cv-foot-txt">
         <div class="cv-issued">Issued by <span class="school-brand-target">The History Department</span> &bull; Independent Practice Pack</div>
-        <div class="cv-url">Scan with any phone or tablet for the <strong>Full British Historian Audio Guide</strong>, clickable site pins &amp; 16-mark Essay Sandbox.</div>
+        <div class="cv-url">Scan with any phone or tablet for the <strong>Guided Photo Tour</strong>, British Historian Audio Guide &amp; 16-Mark Exam Lab.</div>
       </div>
       <div class="cv-ed">${esc(examYear)} EDITION</div>
     </div>
   </section>
 
-  <!-- PAGE 2: VISUAL SITE EXPLORER & FEATURE KEY (MONOCHROME) -->
+  <!-- PAGE 2: LABELLED PHOTO KEY & WIDER CONTEXT TABLE (MONOCHROME) -->
   <section class="a4-page mono-page">
     <div class="page-header">
-      <h2 class="page-header-title">1. Visual Site Evidence &amp; Wider Context Key</h2>
+      <h2 class="page-header-title">1. Labelled Site Photo Key &amp; Evidence</h2>
       <span class="page-header-meta">${esc(siteTitle)} (${esc(examYear)})</span>
     </div>
 
-    <div class="mono-map-box">
-      ${
-        heroImg
-          ? `<img class="mono-map-img" src="${heroImg}" alt="${esc(siteTitle)} monochrome study plan" />`
-          : `<div style="height:70mm;display:flex;align-items:center;justify-content:center;font-weight:700;">Site Diagram: ${esc(siteTitle)}</div>`
-      }
+    <div class="mono-photo-grid">
+      ${galleryItems
+        .map(
+          (g) => `
+        <div class="mono-photo-tile">
+          <div class="mono-photo-frame">
+            ${
+              g.dataUri
+                ? `<img src="${g.dataUri}" alt="${esc(g.label)}" class="${g.isContain ? 'is-contain' : ''}" />`
+                : `<div style="height:100%;display:flex;align-items:center;justify-content:center;font-size:7pt;font-weight:700;">Feature ${g.num}</div>`
+            }
+            <span class="mono-photo-badge">${g.num}</span>
+          </div>
+          <div class="mono-photo-cap">${g.num}. ${esc(g.label)}</div>
+        </div>
+      `
+        )
+        .join('')}
     </div>
 
     <table class="data-table">
       <thead>
         <tr>
-          <th style="width:7%;">#</th>
+          <th style="width:5%;">#</th>
           <th style="width:23%;">Site Feature / Location</th>
-          <th style="width:34%;">Physical Evidence on Site</th>
-          <th style="width:36%;">Wider AQA Context Link (AO1 + AO2)</th>
+          <th style="width:35%;">Physical Evidence on Site</th>
+          <th style="width:37%;">Wider AQA Context Link (AO1 + AO2)</th>
         </tr>
       </thead>
       <tbody>
@@ -843,16 +1018,34 @@ async function generateBookletHtml(site) {
     </div>
   </section>
 
-  <!-- PAGE 3: THE 5-LENS AQA SPECIFICATION MATRIX -->
+  <!-- PAGE 3: ALL 7 AQA SPEC CRITERIA, EVENTS TIMELINE & RAPID RECALL -->
   <section class="a4-page mono-page">
     <div class="page-header">
-      <h2 class="page-header-title">2. The 5-Lens AQA Specification Breakdown</h2>
-      <span class="page-header-meta">AO1 + AO2 Knowledge Bank</span>
+      <h2 class="page-header-title">2. All 7 AQA Criteria &amp; Site Timeline</h2>
+      <span class="page-header-meta">AO1 + AO2 Knowledge &amp; Recall</span>
     </div>
 
-    <p style="margin:0 0 3mm 0;font-size:8.4pt;line-height:1.38;">
-      AQA examiners test five core angles on every Historic Environment. Highlight one concrete physical detail and one wider historical consequence inside each lens box below.
-    </p>
+    ${
+      keyEventsStrip.length > 0
+        ? `
+      <div style="font-size:7.3pt;font-weight:800;text-transform:uppercase;margin-bottom:1.2mm;">
+        Criterion 7: Depth-Study Events Connected to ${esc(siteTitle)}
+      </div>
+      <div class="events-grid">
+        ${keyEventsStrip
+          .map(
+            (ev) => `
+          <div class="event-card">
+            <div class="event-date">${esc(ev.date)}</div>
+            <div class="event-text">${esc(ev.event)}</div>
+          </div>
+        `
+          )
+          .join('')}
+      </div>
+    `
+        : ''
+    }
 
     ${lenses
       .map(
@@ -865,9 +1058,20 @@ async function generateBookletHtml(site) {
       )
       .join('')}
 
-    <div class="lens-box" style="margin-top:auto;">
-      <h4>My Key Revision Takeaway (Summarise in 2 Sentences)</h4>
-      <div class="ruled-block">${buildRuledLines(3)}</div>
+    <div class="lens-box" style="margin-top:auto;margin-bottom:0;">
+      <h4>Quick-Fire Site Recall Check (Check Answers on Page 8)</h4>
+      <div class="recall-grid">
+        ${quickRecallChecks
+          .map(
+            (rc, idx) => `
+          <div class="recall-item">
+            <div><strong>Q${idx + 1}.</strong> ${esc(rc.q)}</div>
+            <div class="ruled-line"></div>
+          </div>
+        `
+          )
+          .join('')}
+      </div>
     </div>
 
     <div class="page-footer">
@@ -876,18 +1080,18 @@ async function generateBookletHtml(site) {
     </div>
   </section>
 
-  <!-- PAGE 4: FEATURE -> BIG PICTURE LINKER DRILL & INSPECTOR CHECKLIST -->
+  <!-- PAGE 4: LINKER DRILL & FIX THE TOUR-GUIDE TRAP -->
   <section class="a4-page mono-page">
     <div class="page-header">
-      <h2 class="page-header-title">3. Feature &rarr; Big Picture Linker Drill</h2>
-      <span class="page-header-meta">Retrieval &amp; Audit</span>
+      <h2 class="page-header-title">3. Linker &amp; Tour-Guide Trap Fix</h2>
+      <span class="page-header-meta">Beat Level 2 Description</span>
     </div>
 
-    <p style="margin:0 0 2.5mm 0;font-size:8.4pt;line-height:1.38;">
-      <strong>Task A:</strong> Match each concrete physical feature (1–${linker.length}) to the wider historical argument (A–${letterMap[Math.max(0, linker.length - 1)]}) it proves. Write the matching letter in the middle column. Check your answers on Page 8.
+    <p style="margin:0 0 2mm 0;font-size:8pt;line-height:1.32;">
+      <strong>Task A — Feature &rarr; Big Picture Linker:</strong> Match each physical feature (1–${linker.length}) to the wider argument (A–${letterMap[Math.max(0, linker.length - 1)]}) it proves. Write the letter in the centre box (answers on Page 8).
     </p>
 
-    <table class="data-table" style="margin-bottom:4mm;">
+    <table class="data-table" style="margin-bottom:3mm;">
       <thead>
         <tr>
           <th style="width:44%;">Concrete Site Feature (1–${linker.length})</th>
@@ -910,34 +1114,23 @@ async function generateBookletHtml(site) {
       </tbody>
     </table>
 
-    <p style="margin:0 0 2.5mm 0;font-size:8.4pt;line-height:1.38;">
-      <strong>Task B — Curator Seal Self-Audit:</strong> Can you explain each Inspector Clue below without looking back at Page 2? Tick when mastered in the digital studio or class review.
+    <p style="margin:0 0 2mm 0;font-size:8pt;line-height:1.32;">
+      <strong>Task B — Fix the Tour-Guide Trap (Upgrade Level 2 &rarr; Level 4):</strong> Each weak sentence below only describes the site. Rewrite it in 1–2 sentences linking the feature directly to wider historical context and a key exam factor (compare models on Page 8).
     </p>
 
-    <table class="data-table">
-      <thead>
-        <tr>
-          <th style="width:10%;">Seal</th>
-          <th style="width:62%;">Site Inspector Clue</th>
-          <th style="width:20%;">Target Site Feature</th>
-          <th style="width:8%;text-align:center;">Done</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${missions
-          .map(
-            (m, i) => `
-          <tr>
-            <td><strong>Seal ${i + 1}</strong></td>
-            <td>${esc(m.clue)}</td>
-            <td>&nbsp;</td>
-            <td style="text-align:center;">&#9744;</td>
-          </tr>
-        `
-          )
-          .join('')}
-      </tbody>
-    </table>
+    <div>
+      ${tourGuideFixes
+        .map(
+          (fx, idx) => `
+        <div class="fix-card">
+          <div class="fix-weak"><strong>${idx + 1}. Weak L2:</strong> &ldquo;${esc(fx.weak)}&rdquo;</div>
+          <div class="fix-lbl">Your L4 Upgrade (Feature &rarr; Context &rarr; Factor):</div>
+          <div class="ruled-block">${buildRuledLines(2)}</div>
+        </div>
+      `
+        )
+        .join('')}
+    </div>
 
     <div class="page-footer">
       <span>HistoryStep &bull; AQA GCSE History (8145)</span>
@@ -945,18 +1138,18 @@ async function generateBookletHtml(site) {
     </div>
   </section>
 
-  <!-- PAGE 5: 16-MARK Q4 STATEMENT PLANNING & OPENING -->
+  <!-- PAGE 5: 16-MARK Q4 PLANNING, FACTOR RANKING & TIMED OPENING -->
   <section class="a4-page mono-page">
     <div class="page-header">
-      <h2 class="page-header-title">4. 16-Mark Q4 Planning Grid (25 Minutes)</h2>
-      <span class="page-header-meta">Paper 2B Question 4</span>
+      <h2 class="page-header-title">4. 16-Mark Q4 Planning, Ranking &amp; Opening</h2>
+      <span class="page-header-meta">Paper 2B Question 4 (25 Mins)</span>
     </div>
 
     <div class="prompt-strip">
       <strong>Exam Question:</strong> ${esc(primaryStmt.statement)} <strong>[16 marks]</strong>
     </div>
 
-    <table class="data-table" style="margin-bottom:3mm;">
+    <table class="data-table" style="margin-bottom:2.4mm;">
       <thead>
         <tr>
           <th style="width:50%;">Column A: Site Features Supporting the Statement</th>
@@ -965,29 +1158,41 @@ async function generateBookletHtml(site) {
       </thead>
       <tbody>
         <tr>
-          <td style="height:78mm;">
-            <div style="font-size:7.6pt;margin-bottom:2mm;"><em>Note 2–3 physical features + link each to the wider period:</em></div>
-            ${buildRuledLines(8)}
+          <td style="height:54mm;">
+            <div style="font-size:7.3pt;margin-bottom:1.2mm;"><em>Note 2–3 physical features + link each to the wider period:</em></div>
+            ${buildRuledLines(5)}
           </td>
-          <td style="height:78mm;">
-            <div style="font-size:7.6pt;margin-bottom:2mm;"><em>Note 2 other factors (e.g. politics, wealth, religion, defence):</em></div>
-            ${buildRuledLines(8)}
+          <td style="height:54mm;">
+            <div style="font-size:7.3pt;margin-bottom:1.2mm;"><em>Note 2 other factors (e.g. politics, wealth, religion, defence):</em></div>
+            ${buildRuledLines(5)}
           </td>
         </tr>
       </tbody>
     </table>
 
-    <div class="connectives-strip">
-      <strong>Analytical Signposts (Avoid Story-Telling):</strong>
-      <em>This physical feature reveals that&hellip;</em> &bull;
-      <em>In the wider context of the period, this demonstrates&hellip;</em> &bull;
-      <em>However, the site also reflects a second factor, namely&hellip;</em> &bull;
-      <em>Taken as a whole, the evidence suggests&hellip;</em>
+    <div class="verdict-box">
+      <div style="font-size:7.5pt;font-weight:800;text-transform:uppercase;margin-bottom:1.4mm;">
+        Step 2 — Lock In Your Sustained Judgement (Do Not Sit on the Fence!)
+      </div>
+      <div class="rank-row">
+        <div class="rank-slot"><span>1st (Decisive):</span><span class="rank-line"></span></div>
+        <div class="rank-slot"><span>2nd Factor:</span><span class="rank-line"></span></div>
+        <div class="rank-slot"><span>3rd Factor:</span><span class="rank-line"></span></div>
+      </div>
+      <div style="font-size:7.3pt;font-weight:700;margin-top:1mm;">My 1-Sentence Core Thesis (weighing named factor vs top alternative):</div>
+      <div class="ruled-block">${buildRuledLines(2)}</div>
     </div>
 
-    <div style="font-size:8.4pt;font-weight:800;margin-bottom:1.5mm;">Start Your Timed 16-Mark Answer Here (Continue onto Page 6):</div>
+    <div class="connectives-strip">
+      <strong>Analytical Signposts:</strong>
+      <em>This physical feature reveals that&hellip;</em> &bull;
+      <em>In the wider context of the period, this proves&hellip;</em> &bull;
+      <em>Whilst [Factor A] was significant, ultimately [Factor B] was decisive because&hellip;</em>
+    </div>
+
+    <div style="font-size:8.2pt;font-weight:800;margin-bottom:1mm;">Start Your Timed 16-Mark Answer Here (Continue onto Page 6):</div>
     <div class="ruled-block">
-      ${buildRuledLines(12)}
+      ${buildRuledLines(9)}
     </div>
 
     <div class="page-footer">
@@ -1060,48 +1265,73 @@ async function generateBookletHtml(site) {
   <!-- PAGE 8: TEACHER MARK SCHEME, ANSWER KEY & LEVEL 4 WAGOLL -->
   <section class="a4-page mono-page">
     <div class="page-header">
-      <h2 class="page-header-title">7. Mark Scheme, Answer Key &amp; Level 4 Model</h2>
+      <h2 class="page-header-title">7. Full Answer Key, Mark Scheme &amp; Level 4 Model</h2>
       <span class="page-header-meta">Zero-Marking Classroom Review</span>
     </div>
 
-    <div class="prompt-strip" style="margin-bottom:2.8mm;">
-      <strong>Page 4 Linker Drill Answer Key:</strong> ${esc(answerKeyParts.join('  |  '))}
+    <div class="key-split-grid">
+      <div class="key-card">
+        <div class="key-card-title">Page 3 Recall Answers (Q1–Q6)</div>
+        ${quickRecallChecks
+          .map((rc, i) => `<div><strong>Q${i + 1}:</strong> ${esc(rc.a)}</div>`)
+          .join('')}
+      </div>
+      <div class="key-card">
+        <div class="key-card-title">Page 4 Task A Linker Key</div>
+        <div style="font-weight:700;margin-bottom:1.5mm;">${esc(answerKeyParts.join('  |  '))}</div>
+        <div style="font-size:6.6pt;border-top:0.5pt dashed #000000;padding-top:1mm;">Check your Page 4 matches above before grading your Question 4 essay.</div>
+      </div>
     </div>
 
-    <table class="data-table" style="margin-bottom:3mm;">
+    ${
+      tourGuideFixes.length > 0
+        ? `
+      <div class="key-card" style="margin-bottom:2mm;background:#ffffff;">
+        <div class="key-card-title">Page 4 Task B — Model Level 4 Upgrades (Feature &rarr; Context &rarr; Factor)</div>
+        <div class="fixes-key-grid">
+          ${tourGuideFixes
+            .map((fx, i) => `<div><strong>${i + 1}:</strong> ${esc(fx.upgrade)}</div>`)
+            .join('')}
+        </div>
+      </div>
+    `
+        : ''
+    }
+
+    <table class="data-table" style="margin-bottom:1.8mm;font-size:6.95pt;line-height:1.24;">
       <thead>
         <tr>
-          <th style="width:16%;">AQA Level</th>
-          <th style="width:14%;">Marks</th>
-          <th style="width:70%;">AQA 8145/2B Question 4 Descriptor (AO1 + AO2 · 0 SPaG)</th>
+          <th style="width:14%;padding:1mm 1.5mm;">AQA Level</th>
+          <th style="width:12%;padding:1mm 1.5mm;">Marks</th>
+          <th style="width:74%;padding:1mm 1.5mm;">AQA 8145/2B Question 4 Descriptor (AO1 + AO2 · 0 SPaG)</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>Level 4</strong></td>
-          <td><strong>13–16</strong></td>
-          <td><strong>Complex explanation of consequences/change/causation</strong> linking specific physical details of the site directly to wider period context across multiple factors, reaching a sustained judgement.</td>
+          <td style="padding:1mm 1.5mm;"><strong>Level 4</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>13–16</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>Complex explanation of consequences/change/causation</strong> linking specific physical details directly to wider context across multiple factors, reaching a sustained judgement.</td>
         </tr>
         <tr>
-          <td><strong>Level 3</strong></td>
-          <td><strong>9–12</strong></td>
-          <td><strong>Developed explanation</strong> of the named factor and at least one other factor using accurate knowledge of the site and its wider historical context.</td>
+          <td style="padding:1mm 1.5mm;"><strong>Level 3</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>9–12</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>Developed explanation</strong> of the named factor and at least one other factor using accurate knowledge of the site and its wider historical context.</td>
         </tr>
         <tr>
-          <td><strong>Level 2</strong></td>
-          <td><strong>5–8</strong></td>
-          <td><strong>Simple explanation</strong> of one or more factors using relevant details, OR detailed site description with only limited links to wider historical context.</td>
+          <td style="padding:1mm 1.5mm;"><strong>Level 2</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>5–8</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>Simple explanation</strong> of one or more factors using relevant details, OR detailed site description with only limited links to wider historical context.</td>
         </tr>
         <tr>
-          <td><strong>Level 1</strong></td>
-          <td><strong>1–4</strong></td>
-          <td><strong>Basic narrative or tour-guide description</strong> of physical features with minimal contextual explanation.</td>
+          <td style="padding:1mm 1.5mm;"><strong>Level 1</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>1–4</strong></td>
+          <td style="padding:1mm 1.5mm;"><strong>Basic narrative or tour-guide description</strong> of physical features with minimal contextual explanation.</td>
         </tr>
       </tbody>
     </table>
 
     <div class="wagoll-print-box">
-      <div style="font-size:8pt;font-weight:800;text-transform:uppercase;margin-bottom:1.2mm;">
+      <div style="font-size:7.3pt;font-weight:800;text-transform:uppercase;margin-bottom:0.9mm;">
         Level 4 Sustained Judgement Model (Statement 1)
       </div>
       <p style="margin:0;">${esc(primaryStmt.modelJudgement || 'A top-level conclusion explicitly weighs the named factor against alternative factors revealed by the site, demonstrating how specific physical evidence illuminates wider historical priorities of the period.')}</p>
@@ -1112,27 +1342,18 @@ async function generateBookletHtml(site) {
         ? `
       <div class="trap-print-grid">
         <div class="trap-print-col">
-          <div style="font-size:7.6pt;font-weight:800;text-transform:uppercase;margin-bottom:1mm;">&#9888; ${esc(site.trap_vs_upgrade.level2Title || 'The Tour-Guide Trap (Level 2)')}</div>
-          <p style="margin:0 0 1.2mm 0;">${esc(site.trap_vs_upgrade.level2Paragraph)}</p>
-          <div style="font-size:7.4pt;border-top:0.6pt dashed #000000;padding-top:1mm;"><strong>Why capped:</strong> ${esc(site.trap_vs_upgrade.level2WhyCapped)}</div>
+          <div style="font-size:7.1pt;font-weight:800;text-transform:uppercase;margin-bottom:0.8mm;">&#9888; ${esc(site.trap_vs_upgrade.level2Title || 'The Tour-Guide Trap (Level 2)')}</div>
+          <p style="margin:0 0 1mm 0;">${esc(site.trap_vs_upgrade.level2Paragraph)}</p>
+          <div style="font-size:6.8pt;border-top:0.6pt dashed #000000;padding-top:0.8mm;"><strong>Why capped:</strong> ${esc(site.trap_vs_upgrade.level2WhyCapped)}</div>
         </div>
         <div class="trap-print-col is-upgrade">
-          <div style="font-size:7.6pt;font-weight:800;text-transform:uppercase;margin-bottom:1mm;">&#10003; ${esc(site.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade')}</div>
-          <p style="margin:0 0 1.2mm 0;">${esc(site.trap_vs_upgrade.level4Paragraph)}</p>
-          <div style="font-size:7.4pt;border-top:0.6pt dashed #000000;padding-top:1mm;"><strong>Why Level 4:</strong> ${esc(site.trap_vs_upgrade.level4WhyTopBand)}</div>
+          <div style="font-size:7.1pt;font-weight:800;text-transform:uppercase;margin-bottom:0.8mm;">&#10003; ${esc(site.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade')}</div>
+          <p style="margin:0 0 1mm 0;">${esc(site.trap_vs_upgrade.level4Paragraph)}</p>
+          <div style="font-size:6.8pt;border-top:0.6pt dashed #000000;padding-top:0.8mm;"><strong>Why Level 4:</strong> ${esc(site.trap_vs_upgrade.level4WhyTopBand)}</div>
         </div>
       </div>
     `
-        : altStatements[0]?.modelJudgement
-          ? `
-      <div class="wagoll-print-box">
-        <div style="font-size:8pt;font-weight:800;text-transform:uppercase;margin-bottom:1.2mm;">
-          Level 4 Sustained Judgement Model (Statement 2)
-        </div>
-        <p style="margin:0;">${esc(altStatements[0].modelJudgement)}</p>
-      </div>
-    `
-          : ''
+        : ''
     }
 
     <div class="page-footer">

@@ -433,5 +433,67 @@
     "level4Title": "Level 4 Analytical Upgrade (15–16/16)",
     "level4Paragraph": "Hawkins’s ship design was decisive because low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s strategy depended upon. Paired with four-wheeled carriages at Gravelines, faster reloading inflicted fatal hull damage before Medina Sidonia could regroup. Yet naval engineering cannot explain the defeat alone: Elizabeth’s 1585 Treaty of Nonsuch brought Dutch flyboats to blockade Parma behind shallow Flemish shoals, while Calais panic cost Spain the anchors needed to survive September’s Atlantic storms.",
     "level4WhyTopBand": "Every physical detail (race-built hulls, four-wheeled carriages, Flemish shoals) is explicitly bridged to wider Elizabethan politics and weighed against rival factors."
-  }
+  },
+  "keyEventsStrip": [
+    {
+      "date": "Aug 1585",
+      "event": "Treaty of Nonsuch allies England with Dutch Protestants, locking Parma inside Flanders."
+    },
+    {
+      "date": "Feb–Apr 1587",
+      "event": "Mary Queen of Scots executed; Drake destroys Spanish stores at Cadiz (\"singeing the King's beard\")."
+    },
+    {
+      "date": "Jul–Aug 1588",
+      "event": "Channel running fight, midnight Calais fireships, and decisive Gravelines broadsides."
+    },
+    {
+      "date": "Sept 1588",
+      "event": "Atlantic gales wreck fleeing Spanish hulls off Scotland and Ireland; Tilbury & medals unite realm."
+    }
+  ],
+  "quickRecallChecks": [
+    {
+      "q": "Which 1585 treaty brought Justin of Nassau’s Dutch flyboats to blockade Dunkirk?",
+      "a": "Treaty of Nonsuch (August 1585)."
+    },
+    {
+      "q": "How many ships sailed in Medina Sidonia’s crescent and how wide did it stretch?",
+      "a": "Around 130 ships in a 7-mile defensive crescent."
+    },
+    {
+      "q": "How many English fireships broke the Spanish anchorage at Calais on 7–8 August?",
+      "a": "8 blazing English hulks sent downwind at midnight."
+    },
+    {
+      "q": "What gun-carriage redesign by Hawkins tripled English reloading speed at Gravelines?",
+      "a": "Compact 4-wheeled naval truck carriages."
+    },
+    {
+      "q": "How many militia gathered at Tilbury where Elizabeth gave her speech on 9 August?",
+      "a": "Roughly 16,000 militiamen behind earthworks and river boom."
+    },
+    {
+      "q": "Approximately how many Spanish men and vessels perished in the 1588 campaign?",
+      "a": "About a third of the fleet and half of its ~30,000 men."
+    }
+  ],
+  "tourGuideFixes": [
+    {
+      "weak": "English warships were sleeker and lower in the water than tall Spanish galleons.",
+      "upgrade": "Hawkins’s low-slung race-built galleons let Howard seize the upwind weather gauge off Plymouth, denying Spain the close boarding combat Philip II’s escort strategy relied upon."
+    },
+    {
+      "weak": "On 7 August the English floated eight burning fireships into Calais harbour.",
+      "upgrade": "The midnight Calais fireships forced panicked Spanish captains to cut anchor cables, shattering Medina Sidonia’s protective crescent and leaving ships defenceless against later Atlantic gales."
+    },
+    {
+      "weak": "Shallow sandbanks off Dunkirk stopped the Duke of Parma from sailing out.",
+      "upgrade": "Shallow Flemish shoals combined with Justin of Nassau’s Dutch flyboats under the 1585 Treaty of Nonsuch severed Spain’s naval escort from its 17,000-man Flanders invasion army."
+    },
+    {
+      "weak": "Queen Elizabeth visited Tilbury Fort in August 1588 to give a speech to soldiers.",
+      "upgrade": "Elizabeth’s 9 August Tilbury appearance alongside militia defences projected fearless Protestant majesty and cemented domestic loyalty just as Gravelines ended invasion peril."
+    }
+  ]
 }

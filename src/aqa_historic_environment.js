@@ -388,6 +388,23 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         drawer.style.display = '';
       }
     });
+
+    const meta = getActiveSiteMeta();
+    const rawPackPdfUrl = data?.packPdfUrl || (meta?.siteId ? `/pdfs/${unitId}/${meta.siteId}_pack.pdf` : '');
+    const livePdfHref = rawPackPdfUrl ? resolvePdfUrl(rawPackPdfUrl) : '';
+    if (livePdfHref) {
+      document.querySelectorAll('[data-aqa-he-wb-link]').forEach((a) => {
+        a.setAttribute('href', livePdfHref);
+        a.setAttribute('title', `Open printable 8-page AQA ${yr} Historic Environment Pack (pp. 1–8)`);
+        const kind = a.getAttribute('data-aqa-he-wb-link');
+        if (kind === 'menu') {
+          const sp = a.querySelector('span');
+          if (sp) sp.textContent = `AQA ${yr} Site Pack (8p PDF)`;
+        } else {
+          a.textContent = `AQA ${yr} Pack (8p)`;
+        }
+      });
+    }
   }
 
   function renderCinemaTourSection(phase, imageUrl, imageAlt, hotspots) {
