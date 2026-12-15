@@ -1,0 +1,304 @@
+{
+  "unitId": "ocr_foundations_of_rome",
+  "id": "ocr_foundations_of_rome_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ocr_foundations_of_rome_unit_cover"
+  ],
+  "title": "The Foundations of Rome: From Kingship to Republic (753–440 BC)",
+  "eyebrow": "OCR GCSE (9–1) J198/02 • 753–440 BC",
+  "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+  "credit": "Archival monuments & inscriptions: Musei Capitolini (Capitoline Wolf CC BY-SA 4.0, Capitoline Brutus PD), Staatliche Antikensammlungen Munich (Aeneas Amphora PD), Parco Archeologico del Colosseo & Forum Romanum (Palatine Huts PD, Cloaca Maxima PD, Servian Wall PD, Lapis Niger CC0, Temple of Saturn CC BY-SA 4.0, Castor & Pollux CC0, Archaic Rostra CC BY-SA 3.0), Villa Giulia (Sarcophagus of the Spouses CC BY-SA 4.0, Pyrgi Tablets PD), Museo Gregoriano Etrusco (François Tomb PD), Museo Nazionale Romano (Lapis Satricanus CC0) & Public Domain Engravings",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "OCR GCSE (9–1) J198/02 • 753–440 BC",
+    "title": "Foundations of Rome, 753–440 BC",
+    "subtitle": "From Palatine huts and the Capitoline She-Wolf to Etruscan kings, Lucretia, and the Twelve Tables"
+  },
+  "closingTitle": {
+    "eyebrow": "FOUNDATIONS OF ROME • 753–440 BC",
+    "title": "How did Rome forge a Republic from royal myth and civil strife—and how far can we trust Livy against the stones?",
+    "tagline": "Four Key Topics • Twelve Enquiries • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental intimate Mediterranean and archaic Roman chamber documentary trailer score tracing Rome from 753 BC to 440 BC. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D Dorian: Act 1 (0:00–0:24) opens poised and ancient at 70 BPM with spare plucked kithara-style gut strings, brooding low solo cello, and subtle stone-hall resonance; Act 2 (0:24–1:15) builds civic and martial tension across Etruscan Rome, the 509 BC revolution, and plebeian secessions with taut bowed string ostinatos, dry frame-drum pulses, and measured bronze horn intervals accelerating steadily to 92 BPM; Act 3 (1:15–1:45) drops percussion cleanly to near-silence before a thoughtful solo cello and warm sustained low strings settle onto a firm, resonant final open-fifth chord for the Twelve Tables and early Republic. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What really drove Rome’s transformation between 753 and 440 BC—legendary kings and heroic individuals, Etruscan urban power, or organised plebeian resistance—and how far can we trust Livy and Dionysius against archaic stone and bronze?",
+    "tip": "Pick one contrast you just saw—the Capitoline She-Wolf beside Palatine post-holes, the Lapis Niger inscription, or the Twelve Tables—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Kingship & Early Rome (c1000–616 BC)"
+      },
+      {
+        "index": 3,
+        "num": "KT2",
+        "title": "The Etruscan Kings & Tyranny (616–509 BC)"
+      },
+      {
+        "index": 6,
+        "num": "KT3",
+        "title": "Birth of the Republic & Warfare (509–493 BC)"
+      },
+      {
+        "index": 9,
+        "num": "KT4",
+        "title": "Patricians, Plebeians & Twelve Tables (494–440 BC)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Bronze Wolf",
+      "eraBadge": "753 BC • LEGEND",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+      "objectPosition": "34% 40%",
+      "startScale": 2.04,
+      "scale": 1.72,
+      "originX": 34,
+      "originY": 40,
+      "pauseAfterSec": 0.08,
+      "text": "The bronze Capitoline She-Wolf preserves Rome’s most famous legend: twin sons of Mars nursed beside the Tiber before Romulus traced the sacred wall of 753 BC.",
+      "ttsText": "The bronze Capitoline She-Wolf preserves Rome’s most famous legend: twin sons of Mars nursed beside the Tiber before Romulus traced the sacred wall of seven fifty-three B C."
+    },
+    {
+      "id": "b2",
+      "label": "2. Myth Meets Metal",
+      "eraBadge": "EVIDENCE DEBATE",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Yet Livy and Dionysius of Halicarnassus wrote seven centuries later under Emperor Augustus—and modern metal tests suggest the wolf itself may be medieval, with Renaissance twins added below."
+    },
+    {
+      "id": "b3",
+      "label": "3. Troy & Palatine",
+      "eraBadge": "ORIGINS • c1000–616 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across early Latium, steady warm broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_palatine_huts.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/rome_aeneas_anchises_amphora.jpg",
+          "label": "Aeneas Amphora • c. 500 BC",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/rome_palatine_huts.jpg",
+          "label": "Palatine Hut Holes • 8th C. BC",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Between Aeneas’ Trojan myth and eighth-century Palatine hut post-holes, Rome’s first four kings blended war with Sabine treaties, Numa’s priesthoods, and expansion to the sea.",
+      "ttsText": "Between Aeneas’ Trojan myth and eighth-century Palatine hut post-holes, Rome’s first four kings blended war with Sabine treaties, Numa’s priesthoods, and expansion to the sea."
+    },
+    {
+      "id": "b4",
+      "label": "4. Etruscan City",
+      "eraBadge": "PRISCUS • 616–579 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female archivist tracing Rome’s urban leap, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
+          "label": "Etruscan Elite • c. 520 BC",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
+          "label": "Cloaca Maxima • 6th C. BC",
+          "objectPosition": "50% 52%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Then Etruscan ambition remade the city. Guided by Queen Tanaquil’s omens, Tarquinius Priscus drained the marshy Forum with the Cloaca Maxima and laid out the Circus Maximus."
+    },
+    {
+      "id": "b5",
+      "label": "5. Servius & Mastarna",
+      "eraBadge": "REFORM • 578–535 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator comparing legend with Etruscan frescoes, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_servian_wall.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
+          "label": "Vulci Fresco • Mastarna",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/rome_servian_wall.jpg",
+          "label": "Servian Wall • Rome",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Servius Tullius divided citizens by wealth into census classes and hoplite ranks along Rome’s eastern wall—though Vulci’s tomb paintings recall him as Mastarna, an Etruscan warlord."
+    },
+    {
+      "id": "b6",
+      "label": "6. Tyrant & Stone",
+      "eraBadge": "SUPERBUS • 534–509 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, probing British female archivist testing royal tyranny against archaic inscriptions, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_foundations_of_rome/cinema/c06_lapis_niger_cippus.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_foundations_of_rome/cinema/c06_lapis_niger_cippus.jpg",
+          "label": "Lapis Niger • ‘RECEI’",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+          "label": "Pyrgi Gold Tablets • c. 500 BC",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Livy paints Tarquinius Superbus as a tyrant ruling by terror and forced labour. Yet beneath the Forum, the sixth-century Lapis Niger stone and Pyrgi Gold Tablets confirm real archaic kingship.",
+      "ttsText": "Livy paints Tarquinius Superbus as a tyrant ruling by terror and forced labour. Yet beneath the Forum, the sixth-century Lapis Niger stone and Pyrgi Gold Tablets confirm real archaic kingship."
+    },
+    {
+      "id": "b7",
+      "label": "7. Oath of 509 BC",
+      "eraBadge": "REPUBLIC • 509 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, commanding British documentary narrator marking the fall of monarchy, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_temple_saturn.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+          "label": "‘Capitoline Brutus’ Bronze",
+          "objectPosition": "50% 44%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/rome_temple_saturn.jpg",
+          "label": "Temple of Saturn • 497 BC",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "After Lucretia’s tragedy in 509 BC, Brutus swore never again to suffer a king. Two annual consuls replaced the monarch, guarding liberty beside the Temple of Saturn’s treasury.",
+      "ttsText": "After Lucretia’s tragedy in five oh nine B C, Brutus swore never again to suffer a king. Two annual consuls replaced the monarch, guarding liberty beside the Temple of Saturn’s treasury."
+    },
+    {
+      "id": "b8",
+      "label": "8. War & Epigraphy",
+      "eraBadge": "DEFENCE • 509–493 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, dramatic British female archivist pairing epic legend with stone proof, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/rome_castor_pollux.jpg",
+          "label": "Castor & Pollux • Lake Regillus",
+          "objectPosition": "50% 46%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+          "label": "Lapis Satricanus • c. 500 BC",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "The young Republic fought Lars Porsena and beat the Latins at Lake Regillus—while the Satricum stone names Publius Valerius’ armed companions in archaic Latin.",
+      "ttsText": "The young Republic fought Lars Porsena and beat the Latins at Lake Regillus—while the Satricum stone names Publius Valerius’ armed companions in archaic Latin."
+    },
+    {
+      "id": "b9",
+      "label": "9. Sacred Mount",
+      "eraBadge": "SECESSION • 494–471 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator capturing the plebeian strike, steady energetic broadcast volume, zero whispering",
+      "image": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
+      "objectPosition": "46% 48%",
+      "startScale": 1.04,
+      "scale": 1.2,
+      "originX": 46,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.78,
+      "text": "Yet victory brought crushing debt and patrician monopoly. In 494 BC plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people.",
+      "ttsText": "Yet victory brought crushing debt and patrician monopoly. In four ninety-four B C plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people."
+    },
+    {
+      "id": "b10",
+      "label": "10. Twelve Tables",
+      "eraBadge": "LAW & CONFLICT • 462–440 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/ocr_foundations_of_rome/cinema/c12_bronze_law_tablet.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.96,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "In 451 BC Rome published written laws on the Twelve Tables—yet Appius Claudius’ rule triggered a Second Secession, forcing patricians to concede marriage rights and shared power by 440 BC.",
+      "ttsText": "In four fifty-one B C Rome published written laws on the Twelve Tables—yet Appius Claudius’ rule triggered a Second Secession, forcing patricians to concede marriage rights and shared power by four forty B C."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "753–440 BC • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/rome_rostra_forum.jpg",
+      "objectPosition": "50% 54%",
+      "startScale": 1.56,
+      "scale": 1,
+      "originX": 50,
+      "originY": 54,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From thatched Palatine huts to written Republican law—what truly built early Rome, and where does Augustan storytelling end and historical proof begin? Across four Key Topics, you decide."
+    }
+  ]
+}

@@ -2,6 +2,375 @@
   "unitId": "ocr_cleopatra",
   "version": 1,
   "tours": {
+    "ocr_cleopatra_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (3:01)",
+      "matchSourceIds": [
+        "ocr_cleopatra_unit_cover"
+      ],
+      "title": "Cleopatra — Rome and Egypt (69–30 BC)",
+      "eyebrow": "OCR GCSE (9–1) J198/02 • 69–30 BC",
+      "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
+      "audio": "/audio/source_tours/ocr_cleopatra_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/ocr_cleopatra_unit_cover_score.mp3",
+      "credit": "Archival monuments, coins & papyri: Temple of Horus at Edfu (CC BY-SA 4.0), Temple of Hathor at Dendera (PD), Altes Museum Berlin (Cleopatra Bust CC0, Ascalon Coin PD), Bibliothèque nationale de France (Ptolemy XII Coin PD), Turin Museo di Antichità (Caesar Tusculum PD), Palestrina (Nile Mosaic PD), Musei Capitolini (Cicero CC BY-SA 4.0), British Museum (EID·MAR Aureus CC BY-SA 4.0), Vatican Museums (Mark Antony PD, Augustus Prima Porta PD, Praeneste Galley CC BY-SA 4.0), Louvre (Agrippa PD), Met Museum (Greek Papyrus CC0), Classical Numismatic Group (Antony & Cleopatra Denarius CC BY-SA 2.5), Tarsus Gate (CC BY-SA 3.0) & Royal Museums Greenwich (Battle of Actium PD)",
+      "durationSec": 181.2,
+      "openingTitle": {
+        "eyebrow": "OCR GCSE (9–1) J198/02 • 69–30 BC",
+        "title": "Cleopatra: Rome and Egypt, 69–30 BC",
+        "subtitle": "From Alexandria’s court and Caesar’s Rome to Tarsus, Actium, and the Augustan myth"
+      },
+      "closingTitle": {
+        "eyebrow": "CLEOPATRA VII • 69–30 BC",
+        "title": "Astute multilingual pharaoh or Roman propaganda monster—how do coins and Augustan writers divide on Cleopatra?",
+        "tagline": "Four Key Topics • Twelve Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What really drove Cleopatra VII’s forty-year struggle against Rome—astute Graeco-Egyptian statecraft, shifting alliances with Caesar and Antony, or Octavian’s ruthless propaganda war?",
+        "tip": "Pick one piece of evidence you just saw—the Dendera temple relief, Ascalon’s silver coin, Cicero’s Rome, or the 32 BC denarius—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Rise to Power & Caesar (69–47 BC)"
+          },
+          {
+            "index": 3,
+            "num": "KT2",
+            "title": "Rule of Egypt & Rome (47–44 BC)"
+          },
+          {
+            "index": 6,
+            "num": "KT3",
+            "title": "Antony & the Eastern Empire (44–32 BC)"
+          },
+          {
+            "index": 9,
+            "num": "KT4",
+            "title": "Actium, Alexandria & Aftermath (32–30 BC)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sandstone Pylon",
+          "eraBadge": "EGYPT • 69–51 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "30% 42%",
+          "startScale": 2.02,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 18.99,
+          "durSec": 18.99,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 30,
+          "originY": 42,
+          "subtitle": "Behind the soaring sandstone pylons of Edfu stood Ptolemaic Egypt: fabulously rich in Nile grain, yet trapped beneath Rome’s shadow when Cleopatra was born in 69 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Victors’ Ink",
+          "eraBadge": "SOURCE DEBATE",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 36%",
+          "startSec": 19.07,
+          "speechStartSec": 19.07,
+          "speechEndSec": 33.24,
+          "durSec": 14.17,
+          "isPullBack": true,
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Cleopatra VII ruled that world speaking nine languages—yet Virgil, Horace, Velleius, and Plutarch wrote through Roman eyes. Only Egyptian temple stone, coins, and papyrus preserve her own voice."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sibling Civil War",
+          "eraBadge": "SUCCESSION • 51–48 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+              "label": "Ptolemy XII Auletes Coin",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+              "label": "Cleopatra VII • Berlin Bust",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 33.24,
+          "speechStartSec": 33.38,
+          "speechEndSec": 48.64,
+          "durSec": 15.4,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After her father Ptolemy XII drowned in Roman bribes, eighteen-year-old Cleopatra took the diadem in 51 BC—only to be driven into exile by court eunuchs backing her boy brother Ptolemy XIII."
+        },
+        {
+          "id": "b4",
+          "label": "4. Caesar in Alexandria",
+          "eraBadge": "NILE WAR • 48–47 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
+              "label": "Julius Caesar • Tusculum",
+              "objectPosition": "50% 44%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
+              "label": "Ptolemaic Nile World",
+              "objectPosition": "50% 52%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 49.3,
+          "speechStartSec": 49.36,
+          "speechEndSec": 61.22,
+          "durSec": 11.92,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Pompey’s murder drew Julius Caesar to Alexandria in 48 BC, Cleopatra smuggled herself into the palace, survived harbour fire and siege, and bore a son—Caesarion."
+        },
+        {
+          "id": "b5",
+          "label": "5. Isis & Queen",
+          "eraBadge": "PERSONA • 47–44 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+              "label": "Dendera Temple Relief",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+              "label": "Ascalon Silver Coin",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 61.26,
+          "speechStartSec": 61.32,
+          "speechEndSec": 74.1,
+          "durSec": 12.84,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "As the first Ptolemy to speak native Egyptian, she carved herself beside Pharaoh Caesarion as goddess Isis at Dendera—while silver coins broadcast stern Hellenistic authority across the East."
+        },
+        {
+          "id": "b6",
+          "label": "6. Rome & Ides",
+          "eraBadge": "ROME • 46–44 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/cleo_cicero_bust.jpg",
+              "label": "Cicero • Eyewitness 44 BC",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
+              "label": "‘EID·MAR’ Coin • 44 BC",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 74.14,
+          "speechStartSec": 74.2,
+          "speechEndSec": 91.35,
+          "durSec": 17.21,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Summoned to Rome, her golden statue stood beside Venus Genetrix while Cicero privately seethed, ‘I detest the Queen.’ Then Brutus’ daggers on 15 March 44 BC shattered her Roman shield."
+        },
+        {
+          "id": "b7",
+          "label": "7. Tarsus Bargain",
+          "eraBadge": "ANTONY • 44–35 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
+              "label": "Mark Antony • Roman East",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
+              "label": "Tarsus Gateway • 41 BC",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 91.41,
+          "speechStartSec": 91.47,
+          "speechEndSec": 105.99,
+          "durSec": 14.58,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Mark Antony summoned her to Tarsus in 41 BC, she sailed up the Cydnus in gilded state—trading Egyptian grain and silver for royal lands, even as Antony spurned his Roman wife Octavia."
+        },
+        {
+          "id": "b8",
+          "label": "8. Donations & Spin",
+          "eraBadge": "PROPAGANDA • 34–32 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_cleopatra/cinema/c09_antony_cleo_denarius.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_cleopatra/cinema/c09_antony_cleo_denarius.jpg",
+              "label": "Antony & Cleopatra • 32 BC",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
+              "label": "Octavian • Prima Porta",
+              "objectPosition": "50% 40%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 106.05,
+          "speechStartSec": 106.11,
+          "speechEndSec": 120.9,
+          "durSec": 14.85,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "At 34 BC’s Donations of Alexandria, she and Antony crowned their children over eastern kingdoms. Octavian seized Antony’s will and turned civil war into a holy crusade against a foreign queen."
+        },
+        {
+          "id": "b9",
+          "label": "9. Actium Blockade",
+          "eraBadge": "ACTIUM • 32–31 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/cleo_agrippa_bust.jpg",
+              "label": "Admiral Agrippa • Blockade",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+              "label": "War Galley Relief",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.78,
+          "startSec": 120.96,
+          "speechStartSec": 121.02,
+          "speechEndSec": 135.11,
+          "durSec": 14.15,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 31 BC Admiral Agrippa starved their fleet inside the Gulf of Actium. On 2 September, Cleopatra’s sixty ships punched through the blockade with Egypt’s treasury—painted by Rome as cowardly flight."
+        },
+        {
+          "id": "b10",
+          "label": "10. Papyrus & Myth",
+          "eraBadge": "ALEXANDRIA • 30 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_cleopatra/cinema/c04_greek_papyrus_met.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.96,
+          "startSec": 135.57,
+          "speechStartSec": 135.89,
+          "speechEndSec": 158.56,
+          "durSec": 22.99,
+          "isPullBack": false,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In August 30 BC Alexandria fell. Antony died by his own sword, and Cleopatra chose suicide over Octavian’s triumph—leaving Virgil and Horace to brand her a ‘fatal monster’ while Egyptian papyri remember a working queen."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "69–30 BC • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_cleopatra/cinema/c11_castro_battle_of_actium.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "46% 56%",
+          "startScale": 1.56,
+          "startSec": 158.86,
+          "speechStartSec": 159.41,
+          "speechEndSec": 177.41,
+          "durSec": 18.55,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "From Alexandria’s throne room to the flames of Actium—how far was Cleopatra’s downfall caused by her own ambition, Rome’s civil wars, or Octavian’s relentless pen? Across four Key Topics, you decide."
+        }
+      ]
+    },
     "ocr_cleo_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

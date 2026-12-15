@@ -2,6 +2,348 @@
   "unitId": "aqa_migration_empires",
   "version": 1,
   "tours": {
+    "aqa_migration_empires_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:42)",
+      "matchSourceIds": [
+        "aqa_migration_empires_unit_cover"
+      ],
+      "title": "Britain: Migration, Empires & the People — The Big Story (c790–present)",
+      "eyebrow": "AQA GCSE 8145/2A/C • c790–PRESENT",
+      "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
+      "audio": "/audio/source_tours/aqa_migration_empires_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aqa_migration_empires_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: British Library (Diwani Grant 1765, PD), Musée de la Tapisserie de Bayeux (1070s, PD), Lindisfarne Priory / English Heritage (Viking Raider Stone, CC BY-SA), National Portrait Gallery / British Museum (Equiano 1789 & Pocahontas 1616, PD), Royal Ontario Museum (Spitalfields Silk 1745, CC0), The National Archives (Empire Windrush Passenger List 1948, CC BY-SA 4.0), Imperial War Museums (Indian Army WWI, PD), Punch (Rhodes Colossus 1892, PD) & Wikimedia Commons (Gokstad Ship, Queen Nanny Maroon Monument, Rani Lakshmibai 1857, Petticoat Lane, Gandhi Salt March 1930, Leicester Belgrave Road CC BY-SA)",
+      "durationSec": 161.6,
+      "openingTitle": {
+        "eyebrow": "AQA GCSE 8145/2A/C • c790–PRESENT",
+        "title": "Britain: Migration, Empires and the People",
+        "subtitle": "From Viking raids and sugar plantations to Gandhi, Windrush, and modern Britain: Who made whom?"
+      },
+      "closingTitle": {
+        "eyebrow": "MIGRATION, EMPIRES & THE PEOPLE • c790–PRESENT",
+        "title": "Did Britain shape its empire and migrants more—or did migrants and colonised peoples remake Britain?",
+        "tagline": "Four Parts • c790–Present • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Part 1: Across twelve hundred years, did Britain mainly project imperial power outwards—or was Britain itself continually remade by migrants and by the resistance of colonised peoples?",
+        "tip": "Pick one turning point you just glimpsed—the Lindisfarne stone, Queen Nanny of the Maroons, the 1765 Diwani scroll, Rani Lakshmibai, Gandhi’s Salt March, or the 1948 Windrush manifest—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "Pt 1",
+            "title": "Conquered & Conquerors (c790–1453)"
+          },
+          {
+            "index": 4,
+            "num": "Pt 2",
+            "title": "Looking West: Sugar & Colonies (c1550–c1815)"
+          },
+          {
+            "index": 8,
+            "num": "Pt 3",
+            "title": "Expansion & Empire (1600–1905)"
+          },
+          {
+            "index": 12,
+            "num": "Pt 4",
+            "title": "Britain in the 20th Century (1914–Present)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Charter",
+          "eraBadge": "c790–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "48% 54%",
+          "startScale": 2.15,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 10.41,
+          "durSec": 10.41,
+          "isPullBack": false,
+          "scale": 1.82,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "A single scroll handed from an emperor to a merchant—just an ordinary trade agreement between equals?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Allahabad, 1765",
+          "eraBadge": "BENGAL • 1765",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 10.49,
+          "speechStartSec": 10.49,
+          "speechEndSec": 24.44,
+          "durSec": 13.95,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Look again at Allahabad in 1765. That Diwani grant handed the East India Company Bengal’s taxes—transforming a London trading firm into an empire over tens of millions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crossings Both Ways",
+          "eraBadge": "TWELVE CENTURIES • c790–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "36% 48%",
+          "startScale": 1.06,
+          "startSec": 24.44,
+          "speechStartSec": 24.58,
+          "speechEndSec": 39.37,
+          "durSec": 14.93,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 36,
+          "originY": 48,
+          "subtitle": "Across twelve centuries—from Norse longships raiding Northumbria around 790 to post-war ships and flights arriving in London—migration and empire continually reshaped Britain and the wider world."
+        },
+        {
+          "id": "b4",
+          "label": "4. Conquered & Conquerors",
+          "eraBadge": "PART 1 • c790–1453",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
+              "label": "Lindisfarne Stone • c800",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+              "label": "Bayeux Tapestry • 1066",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 40.03,
+          "speechStartSec": 40.09,
+          "speechEndSec": 54,
+          "durSec": 13.97,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Viking settlers built the Danelaw, Cnut forged a North Sea empire, and Norman cavalry conquered England in 1066—before Plantagenet wars in France forged a sharper English identity."
+        },
+        {
+          "id": "b5",
+          "label": "5. Sugar & Resistance",
+          "eraBadge": "PART 2 • c1550–1750",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l05_s4_olaudah_equiano_1789.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_migration_empires/l05_s4_olaudah_equiano_1789.jpg",
+              "label": "Olaudah Equiano • 1789",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_migration_empires/l05_s5_queen_nanny_maroons.jpg",
+              "label": "Queen Nanny of the Maroons",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "startSec": 54.04,
+          "speechStartSec": 54.1,
+          "speechEndSec": 66.16,
+          "durSec": 12.12,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Looking west, English planters built Caribbean sugar wealth on kidnapped African labour—yet enslaved survivors like Olaudah Equiano and Maroon leaders like Queen Nanny fought back."
+        },
+        {
+          "id": "b6",
+          "label": "6. Colonies & New Homes",
+          "eraBadge": "PART 2 • 1584–1815",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_migration_empires/l08_b3_spitalfields_silk_1745.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_migration_empires/l06_s1_pocahontas_engraving_1616.jpg",
+              "label": "Matoaka / Pocahontas • 1616",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_migration_empires/l08_b3_spitalfields_silk_1745.jpg",
+              "label": "Huguenot Silk • 1745",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 66.18,
+          "speechStartSec": 66.24,
+          "speechEndSec": 79.84,
+          "durSec": 13.66,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Settlers crossed the Atlantic into Powhatan lands before losing thirteen American colonies in 1783—while Huguenot weavers enriched London even as Highland Clearances drove Scots overseas."
+        },
+        {
+          "id": "b7",
+          "label": "7. Resistance & Scramble",
+          "eraBadge": "PART 3 • 1857–1902",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l10_b3_rani_lakshmibai_siege.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_migration_empires/l10_b3_rani_lakshmibai_siege.jpg",
+              "label": "Rani Lakshmibai • 1857",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_migration_empires/l11_b3_rhodes_colossus_punch_1892.jpg",
+              "label": "Rhodes Colossus • 1892",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 79.9,
+          "speechStartSec": 79.96,
+          "speechEndSec": 93.77,
+          "durSec": 13.87,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Across India and Africa, British expansion faced fierce challenge—from Rani Lakshmibai leading armies in the 1857 Indian Rebellion to colonial rivalry exposed during the Scramble for Africa."
+        },
+        {
+          "id": "b8",
+          "label": "8. Victorian Crossings",
+          "eraBadge": "PART 3 • c1800–1905",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_migration_empires/l12_b3_petticoat_lane_whitechapel.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 56%",
+          "startScale": 1.04,
+          "startSec": 93.81,
+          "speechStartSec": 93.87,
+          "speechEndSec": 107.19,
+          "durSec": 13.38,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Victorian empire also uprooted millions—driving famine-stricken Irish families and Jewish refugees into British cities, convicts to Australia, and indentured Indian labourers across Africa."
+        },
+        {
+          "id": "b9",
+          "label": "9. Empire’s End",
+          "eraBadge": "PART 4 • 1914–1965",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l13_b1_indian_army_ww1_western_front.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_migration_empires/l13_b1_indian_army_ww1_western_front.jpg",
+              "label": "Indian Troops • 1914–18",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+              "label": "Gandhi Salt March • 1930",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 107.27,
+          "speechStartSec": 107.33,
+          "speechEndSec": 123.08,
+          "durSec": 15.81,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Colonial soldiers fought and died in two World Wars—yet leaders like Gandhi, Kwame Nkrumah, and Jomo Kenyatta, alongside the 1956 Suez humiliation, brought British imperial rule to an end."
+        },
+        {
+          "id": "b10",
+          "label": "10. Windrush & Agency",
+          "eraBadge": "PART 4 • 1948–PRESENT",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_migration_empires/l14_b1_windrush_passenger_manifest.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 48%",
+          "startScale": 1.02,
+          "startSec": 123.56,
+          "speechStartSec": 123.88,
+          "speechEndSec": 142.96,
+          "durSec": 19.4,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "After 1948, Windrush pioneers, Claudia Jones, South Asian families, Polish airmen, and European migrants remade British towns—winning equality through community action and workplace strikes."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c790–PRESENT • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l14_b5_belgrave_road_leicester.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 52%",
+          "startScale": 1.54,
+          "startSec": 143.26,
+          "speechStartSec": 143.81,
+          "speechEndSec": 157.83,
+          "durSec": 14.57,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "From Viking Jorvik to Leicester’s Golden Mile—did Britain shape its empire and migrants more, or did migrants and colonised peoples remake Britain? You decide."
+        }
+      ]
+    },
     "aqame_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

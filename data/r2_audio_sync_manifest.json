@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-15T00:19:22.810Z",
+  "updatedAt": "2026-12-15T10:02:38.725Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -3378,11 +3378,11 @@
       "uploadedAt": "2026-11-30T09:23:32.344Z"
     },
     "audio/lessons/anglo_saxon_norman/timings.json": {
-      "sha256": "2e1a6f1267156102996923ce17d3888af3f5d651a5ab9172be4f0b32e4eb62bc",
-      "md5": "449a03b9c98189585b1dccfa24a3f2af",
-      "bytes": 22947,
-      "mtimeMs": 1797293800647,
-      "uploadedAt": "2026-12-15T00:16:42.088Z"
+      "sha256": "184fb18baffeba1582ee71d016f2db1e557196590e965ef512e24ce95448213b",
+      "md5": "180e96e4775f24300c93cb5c5998c135",
+      "bytes": 22942,
+      "mtimeMs": 1797326903769,
+      "uploadedAt": "2026-12-15T09:31:46.599Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_7_b3.mp3": {
       "sha256": "a32c3090ab085ccc7bc89cb55dc437756d7ecd6346ee16b98b8ca319f9b850ab",
@@ -6038,18 +6038,18 @@
       "uploadedAt": "2026-12-12T21:28:03.131Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_1_prologue.mp3": {
-      "sha256": "ca62aa62529ed14ac20420df433cd7952a28668bce8e50a056e874847a998821",
-      "md5": "6e6f609b43bccaf21547eb29c0eb44f5",
-      "bytes": 84428,
-      "mtimeMs": 1797113700424,
-      "uploadedAt": "2026-12-12T22:30:39.196Z"
+      "sha256": "fdcf94d1817de399e01848f2da58dbd136ec9b170b7d48b1c18ca437aa646469",
+      "md5": "620bafdc36fb12ec878d67407c216e93",
+      "bytes": 74828,
+      "mtimeMs": 1797328335089,
+      "uploadedAt": "2026-12-15T09:52:58.667Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_2_prologue.mp3": {
-      "sha256": "ff676133c7b58994bf02896bef7b0ee38848b7679c99ca014ccfaf9debb73b38",
-      "md5": "f886b75beac68ed24e463ab44c336499",
-      "bytes": 80780,
-      "mtimeMs": 1797113700814,
-      "uploadedAt": "2026-12-12T22:30:39.225Z"
+      "sha256": "02501b42d2607f075ea078565553a585d630869774724b27fbd9f8f31015c487",
+      "md5": "8da86db1b7e611f9acd64ae13df4349b",
+      "bytes": 66380,
+      "mtimeMs": 1797328335446,
+      "uploadedAt": "2026-12-15T09:52:58.622Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_2_b2.mp3": {
       "sha256": "ce56c1bc54d7d1dead96352e3bac35dbbb971690034707c5b2eaad0f9baf9cab",
@@ -6101,11 +6101,11 @@
       "uploadedAt": "2026-12-12T21:28:03.192Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_3_prologue.mp3": {
-      "sha256": "e18bd650f0fb327dc21a80eb396b6f27f430924aa441a1c87e018d516a9ec1d5",
-      "md5": "33da778e9ee6f806ff7b20fdb655546b",
-      "bytes": 87692,
-      "mtimeMs": 1797113691798,
-      "uploadedAt": "2026-12-12T22:30:39.228Z"
+      "sha256": "c7d739c3e8af4a15d69ccdcb3e7adc00b50e62a2bc3bad3a3b84ad06e545d1f1",
+      "md5": "9bc2554358e7acb6d83b8c8d8e920f04",
+      "bytes": 63020,
+      "mtimeMs": 1797328335765,
+      "uploadedAt": "2026-12-15T09:52:58.624Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_3_b3.mp3": {
       "sha256": "acab3c44b018946eb4b8b1862228c21d3aead31f09aea724682622b46d6a7285",
@@ -6157,11 +6157,11 @@
       "uploadedAt": "2026-12-12T21:28:03.243Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_4_prologue.mp3": {
-      "sha256": "89916ce1cb612376ca2e34bfd08a2550714a5972721d8db1c89daa07afea932e",
-      "md5": "b3a93a413d91ecacf4113adfdac3a7b1",
-      "bytes": 82508,
-      "mtimeMs": 1797113692616,
-      "uploadedAt": "2026-12-12T22:30:39.235Z"
+      "sha256": "9018a6b2710ff197800afa9103a1c6f7e9e32a785488fffa8bba564ef367a216",
+      "md5": "f0cf85d627ad457caaa69930b8cd0817",
+      "bytes": 56588,
+      "mtimeMs": 1797328336046,
+      "uploadedAt": "2026-12-15T09:52:58.660Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_5_b1.mp3": {
       "sha256": "762a61f4ee92e70adf004a8d79ca54719ec4056c842651f73b9ce159bcdfb186",
@@ -6192,11 +6192,11 @@
       "uploadedAt": "2026-12-12T21:28:03.310Z"
     },
     "audio/lessons/edexcel_medicine/lesson_1_5_prologue.mp3": {
-      "sha256": "e192279d09be8d845a4a126efbface98965482cd4fa4808ab4390f1bd9a1d12e",
-      "md5": "ec7e990bbf4d6d06172a5f5825f43b93",
-      "bytes": 136076,
-      "mtimeMs": 1797113693334,
-      "uploadedAt": "2026-12-12T22:30:39.238Z"
+      "sha256": "054e86ded8f5b1e0327f19ef24911bf86b4edaa12ecd3adf8746478832dbc776",
+      "md5": "5b5f193363872fcfbf8a2a525d93dbe4",
+      "bytes": 73772,
+      "mtimeMs": 1797328336369,
+      "uploadedAt": "2026-12-15T09:52:58.657Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_1_b1.mp3": {
       "sha256": "594ad43e0841bd5022f3cda581df4409cfee5a0f006d4b055028daf74a41baba",
@@ -6241,11 +6241,11 @@
       "uploadedAt": "2026-12-12T21:28:03.358Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_1_prologue.mp3": {
-      "sha256": "16a4b7cddb89833915cd22996e3f2547a50dea3256d9b459239ef83ab09564d1",
-      "md5": "8d34e76b0b01d16f5a5ca40092562277",
-      "bytes": 83948,
-      "mtimeMs": 1797113693942,
-      "uploadedAt": "2026-12-12T22:30:39.259Z"
+      "sha256": "e828814114070d37c3001eb0a94d2c5e33c95c28b2e138857c7a679a82749085",
+      "md5": "6f983f841622853b92bc80572329bff4",
+      "bytes": 69164,
+      "mtimeMs": 1797328336688,
+      "uploadedAt": "2026-12-15T09:52:58.630Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_1_b4.mp3": {
       "sha256": "33ce27ac315d14bdad372378caab3b2726463173e6d35f147a2291cabc951fb4",
@@ -6283,11 +6283,11 @@
       "uploadedAt": "2026-12-12T21:28:03.435Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_2_prologue.mp3": {
-      "sha256": "0de346b8b774b92a7b0d7e4fec5dae2bfc3cfc74dad36ecdbb68a035ada32748",
-      "md5": "e62dcbdea31f4a2b92b9995ac369e313",
-      "bytes": 83372,
-      "mtimeMs": 1797113694540,
-      "uploadedAt": "2026-12-12T22:30:39.241Z"
+      "sha256": "60bcf961d2a370d5c223b5851ed67b42805213468865e00f0c50bc6606ea5e78",
+      "md5": "06ed2e40f702374ca499c8bde65547ae",
+      "bytes": 68588,
+      "mtimeMs": 1797328337028,
+      "uploadedAt": "2026-12-15T09:52:58.615Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_2_b3.mp3": {
       "sha256": "d23e3854d15e3ed0e74daaf4a7ac2c628bd77983285e2b26cfc203b31ea6f436",
@@ -6339,11 +6339,11 @@
       "uploadedAt": "2026-12-12T21:28:03.476Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_4_prologue.mp3": {
-      "sha256": "f053a9d55ebfe5bd1377f82495fcb59fd4b97eea53e423c7e612c7b0cc25b1a3",
-      "md5": "c0967b982907b197b2c77a1800bad3c9",
-      "bytes": 87020,
-      "mtimeMs": 1797113695676,
-      "uploadedAt": "2026-12-12T22:30:39.263Z"
+      "sha256": "1e369cc834a000d1cc4812393b1de9aee90e2d7ea52d62ac514d9d7c207f5649",
+      "md5": "cf7635b86b1b2a2e3fc09e6ddde3cac2",
+      "bytes": 68396,
+      "mtimeMs": 1797328343450,
+      "uploadedAt": "2026-12-15T09:52:58.636Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_4_b2.mp3": {
       "sha256": "1b19561c43e38d98d7f5d7d1b83f1e21c05a6e79368e57b580fa965ba130bee6",
@@ -6367,11 +6367,11 @@
       "uploadedAt": "2026-12-12T21:28:03.599Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_3_prologue.mp3": {
-      "sha256": "19bc6ee62b8fc016f4014fc9a1c8299299b4f547ddfc1e1632592f7880cd1c7e",
-      "md5": "1544799976d340796f2ad15c75ff1012",
-      "bytes": 96524,
-      "mtimeMs": 1797113695130,
-      "uploadedAt": "2026-12-12T22:30:39.244Z"
+      "sha256": "38b0d5c174371a6a80d0d4fb26ded7aadda11120629ebdfa40fb28c207e5aba8",
+      "md5": "4599f6570e774169b29015abe8ee9010",
+      "bytes": 64652,
+      "mtimeMs": 1797328337378,
+      "uploadedAt": "2026-12-15T09:52:58.642Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_5_b4.mp3": {
       "sha256": "2f66c915c89278e2c1e8415cd54c90918772cf0fe163f64a638b6ac32729027e",
@@ -6395,11 +6395,11 @@
       "uploadedAt": "2026-12-12T21:28:03.617Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_5_prologue.mp3": {
-      "sha256": "43ed3c26473f7f5ec6bde04aa1ef097b834141eb13568337fc4f2b092a1f4b68",
-      "md5": "5e5af03e9c30f3c5d42fdb891d727620",
-      "bytes": 78668,
-      "mtimeMs": 1797113696183,
-      "uploadedAt": "2026-12-12T22:30:39.256Z"
+      "sha256": "d049d1fde9a931b4087d47435c438add224030132935952e39c6067941274ed3",
+      "md5": "f284b489fd771866005083067903bdcb",
+      "bytes": 71756,
+      "mtimeMs": 1797328343743,
+      "uploadedAt": "2026-12-15T09:52:58.660Z"
     },
     "audio/lessons/edexcel_medicine/lesson_2_4_b5.mp3": {
       "sha256": "557de33881e825c28f9964ae789be24928ebc1f778e55b4d7fb0d09b01d99738",
@@ -6486,11 +6486,11 @@
       "uploadedAt": "2026-12-12T21:28:03.746Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_1_prologue.mp3": {
-      "sha256": "cea444e311b45be816e6b79c6c3e207d20d60e5754dc1ed9fdecccc983ae17db",
-      "md5": "d553ebfa36a7077557f8f443c8e9a68c",
-      "bytes": 87596,
-      "mtimeMs": 1797113682013,
-      "uploadedAt": "2026-12-12T22:30:39.270Z"
+      "sha256": "87a1a23d41fca9a9d6e12a11bd8ca8c1cba53c9748f4a28332e5569f28b64a33",
+      "md5": "f19d1c1ca6edc158ba45892e079e6245",
+      "bytes": 72620,
+      "mtimeMs": 1797328344050,
+      "uploadedAt": "2026-12-15T09:52:58.657Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_3_b4.mp3": {
       "sha256": "2c970eaed5366023a7ba91a30ae8671bd6779642fad8f57c8890836f2097f30b",
@@ -6521,18 +6521,18 @@
       "uploadedAt": "2026-12-12T21:28:03.785Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_2_prologue.mp3": {
-      "sha256": "1f30e83a5bb8687af409c9f6e04a210a36b0f7306402bd4aba2f0387c7b48a8c",
-      "md5": "9fc3e18bedd413a337a5a6df927a2cb3",
-      "bytes": 99500,
-      "mtimeMs": 1797113682493,
-      "uploadedAt": "2026-12-12T22:30:39.266Z"
+      "sha256": "c9c59fbfead7e521266da28cd54fe618cc9b2dcbaee702fc4001ae76c754eea8",
+      "md5": "d7b889c5424ddc2dbe32945ce9b85518",
+      "bytes": 64268,
+      "mtimeMs": 1797328344353,
+      "uploadedAt": "2026-12-15T09:52:58.639Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_3_prologue.mp3": {
-      "sha256": "37ce580d2bbecf9ba0fe26c488c94c51227a58d5fd6b3dac9055fbac845a7c4f",
-      "md5": "3fb30d58675b09d853a061ad276947c7",
-      "bytes": 84716,
-      "mtimeMs": 1797113682987,
-      "uploadedAt": "2026-12-12T22:30:39.353Z"
+      "sha256": "c3a836c0f256ba65b3fb99e1f685d3f26af1a3cd6239501bcaea61e4d5b33be7",
+      "md5": "4093d2bdf03be5486f318c4265ae0688",
+      "bytes": 60716,
+      "mtimeMs": 1797328344662,
+      "uploadedAt": "2026-12-15T09:52:58.627Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_4_b1.mp3": {
       "sha256": "16a064ffd62f7c99081fbb03511f8027d8aa0e6528c09a37d2b94c1d1a0f8645",
@@ -6577,11 +6577,11 @@
       "uploadedAt": "2026-12-12T21:28:03.779Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_5_prologue.mp3": {
-      "sha256": "ad75ed8ff991ba291222d5bfe58008c65695828ca60967f1ce7b65301dd70491",
-      "md5": "e23be6550896f73210e560784135236c",
-      "bytes": 94316,
-      "mtimeMs": 1797113683841,
-      "uploadedAt": "2026-12-12T22:30:39.401Z"
+      "sha256": "4931080cd48273f05110d4da5123b854f87d74abed9e81ae3e6a7506566eb487",
+      "md5": "8b0d1a8ccb9aebdaedc43cc43dbdff66",
+      "bytes": 71756,
+      "mtimeMs": 1797328345353,
+      "uploadedAt": "2026-12-15T09:52:58.618Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_5_b1.mp3": {
       "sha256": "381980c1c4803a5b9bd696b795a067e059361ec3a247d923941785c241e2a6da",
@@ -6626,11 +6626,11 @@
       "uploadedAt": "2026-12-12T21:28:04.001Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_1_prologue.mp3": {
-      "sha256": "37c27f2e18b697e9f849feb089a3cbc76dda95d7751f3260ae4de55c0e47f8c6",
-      "md5": "f65dadfc3419444747dd677c474a396e",
-      "bytes": 88556,
-      "mtimeMs": 1797113684192,
-      "uploadedAt": "2026-12-12T22:30:39.384Z"
+      "sha256": "774ec2c75e484cb77a82699486c91f841dbff2a7f4b9a54611694b2deb4748e4",
+      "md5": "e05e254416a5876891ad1c0a3c66754d",
+      "bytes": 72620,
+      "mtimeMs": 1797328345666,
+      "uploadedAt": "2026-12-15T09:52:58.645Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_1_b3.mp3": {
       "sha256": "6cb16a7ddb9cd8777faccd00fb0f4b95b387cb2ab2733259f42d4a1a96ca6d2c",
@@ -6668,11 +6668,11 @@
       "uploadedAt": "2026-12-12T21:28:03.946Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_4_prologue.mp3": {
-      "sha256": "05da2f00248d1170890019e0961660e2cf3fbe7bbee3068e3bbc39d103658b65",
-      "md5": "471c0c5fcb3de5ceee78d777a129904c",
-      "bytes": 86636,
-      "mtimeMs": 1797113683430,
-      "uploadedAt": "2026-12-12T22:30:39.337Z"
+      "sha256": "30b47d70bc16d8a0d1f96a7c14f051e4525e575f76b72f585ef69c13688047a3",
+      "md5": "f84e4e71edfa6d3b3b857b7d124b1c7c",
+      "bytes": 63692,
+      "mtimeMs": 1797328345003,
+      "uploadedAt": "2026-12-15T09:52:58.650Z"
     },
     "audio/lessons/edexcel_medicine/lesson_3_5_b5.mp3": {
       "sha256": "b74c44a041c241d7d600c3499dac789975a58d993820bcc724bd61d89864cf68",
@@ -6689,11 +6689,11 @@
       "uploadedAt": "2026-12-12T21:28:03.949Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_2_prologue.mp3": {
-      "sha256": "f0659a97c317fc11e7b266977a5c5b94d1a2aad24d7794231de1b52b85eba547",
-      "md5": "0dddbc1a026bba0bd02549081e35a815",
-      "bytes": 86252,
-      "mtimeMs": 1797113684531,
-      "uploadedAt": "2026-12-12T22:30:39.377Z"
+      "sha256": "e33bc360573c25cd04b82ce2065f9af06e82058ef67459d25e2c728136ab0567",
+      "md5": "cca4f27ea369f273a3ef3766e765bd41",
+      "bytes": 63884,
+      "mtimeMs": 1797328339382,
+      "uploadedAt": "2026-12-15T09:52:58.847Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_3_b1.mp3": {
       "sha256": "8529800b651e376f24d1a64dd343f99a4d61e14572426f4179e0e44bf7023096",
@@ -6724,11 +6724,11 @@
       "uploadedAt": "2026-12-12T21:28:04.012Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_4_prologue.mp3": {
-      "sha256": "f1c890c8db0973360c913756e36ee0c37d8ce1bc3546950bea3cb9a8d3e74c2f",
-      "md5": "0bab6b0e5810f44a422b100201dd86d9",
-      "bytes": 91436,
-      "mtimeMs": 1797113774153,
-      "uploadedAt": "2026-12-12T22:30:39.412Z"
+      "sha256": "77e90407ca414ede4f368e50e509f16443dda592da62ebfd85c979af47ef9d0a",
+      "md5": "51c6662ee07928d870f9107ec7441ee4",
+      "bytes": 66188,
+      "mtimeMs": 1797328340017,
+      "uploadedAt": "2026-12-15T09:52:58.836Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_2_b2.mp3": {
       "sha256": "76ed88650acc72d1dddadfbed293519c06e551b6cb0a25d46d1e113e541e3a34",
@@ -6815,11 +6815,11 @@
       "uploadedAt": "2026-12-12T21:28:04.170Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_5_prologue.mp3": {
-      "sha256": "977ee6d1a741e387a7fcd14c1b1a1eca79677e201d1e4d67b3c83453504c1160",
-      "md5": "4d26b37115fee98ed1c7855e8c7e056b",
-      "bytes": 90284,
-      "mtimeMs": 1797113774699,
-      "uploadedAt": "2026-12-12T22:30:39.416Z"
+      "sha256": "2d6d2f7e98cd10f35d394d6ec39ff274c738f12efd4f14df9a95b1729e4954e5",
+      "md5": "4b0b75db23383acc5681f88f0c5f79d1",
+      "bytes": 65132,
+      "mtimeMs": 1797328340332,
+      "uploadedAt": "2026-12-15T09:52:58.851Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_5_b3.mp3": {
       "sha256": "b9e1631335263142760313a4067110f1b11b047d00d41514ffcb2f91c0811265",
@@ -6857,11 +6857,11 @@
       "uploadedAt": "2026-12-12T21:28:04.146Z"
     },
     "audio/lessons/edexcel_medicine/lesson_4_3_prologue.mp3": {
-      "sha256": "c1967d12aad3dd8d17b7e82ecda7a55cff2756887acaa925cb1f0962142340b5",
-      "md5": "31cc09ec3e41b1690ee558d63ef61f3e",
-      "bytes": 80588,
-      "mtimeMs": 1797113684859,
-      "uploadedAt": "2026-12-12T22:30:39.366Z"
+      "sha256": "055752416c684dfe508be38233f26f67dfb46fcc3e2ca0dbbe688264ecace1eb",
+      "md5": "9301294839210e100c191cf3f563e8ba",
+      "bytes": 67436,
+      "mtimeMs": 1797328339691,
+      "uploadedAt": "2026-12-15T09:52:58.799Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_2_b1.mp3": {
       "sha256": "5691f253c3674c307a2125b77f5aea80048db2a25e4a42e7b98662abb3d23012",
@@ -6906,11 +6906,11 @@
       "uploadedAt": "2026-12-12T21:28:04.267Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_2_prologue.mp3": {
-      "sha256": "f4bacab629e56470bc18af4ebdc42f8763ea1149352b065d9492456682c68c5d",
-      "md5": "607924d4c42020dd3c9d28c543b26812",
-      "bytes": 85100,
-      "mtimeMs": 1797113776286,
-      "uploadedAt": "2026-12-12T22:30:39.391Z"
+      "sha256": "68de0ad79fdbc0cc1880efacdbb16b314a0efdf129b032186a55d21dce59f910",
+      "md5": "fe9a2cc4258b9005ed14a610fe2807c3",
+      "bytes": 65708,
+      "mtimeMs": 1797328341173,
+      "uploadedAt": "2026-12-15T09:52:58.795Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_2_b5.mp3": {
       "sha256": "d117641ac7c7abf0ee45a7cd52b03dfe956cf12dead758eb18e102e470d3f247",
@@ -6920,18 +6920,18 @@
       "uploadedAt": "2026-12-12T21:28:04.278Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_1_prologue.mp3": {
-      "sha256": "3d3b9d7083eae9dee85a32e7b5bc995ee0077ab32235ee6049d72af8e7d5eaff",
-      "md5": "26a3421aace363b104b86b11911db231",
-      "bytes": 88556,
-      "mtimeMs": 1797113775662,
-      "uploadedAt": "2026-12-12T22:30:39.381Z"
+      "sha256": "ea983246d75601b2b3cf81a4fb40f45c517d784c148d9263a8e1878f4fd7194f",
+      "md5": "abb77df7fc784842f52aa498e918a29b",
+      "bytes": 73004,
+      "mtimeMs": 1797328340695,
+      "uploadedAt": "2026-12-15T09:52:58.805Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_3_prologue.mp3": {
-      "sha256": "c2bcc7ecd1c7127f1c92d7c7c3b2416a7c109e7935a3179dc4c1312c01435c49",
-      "md5": "69bd9ce6f755ef73435bc9c71a9308ae",
-      "bytes": 81644,
-      "mtimeMs": 1797113776686,
-      "uploadedAt": "2026-12-12T22:30:39.501Z"
+      "sha256": "dff4677689cce002cb6ff39252a5d7478bb315e85e6a1965b8c4ab9027f76730",
+      "md5": "d1e8aacbed44437341b2446baa5d35ce",
+      "bytes": 58796,
+      "mtimeMs": 1797328341589,
+      "uploadedAt": "2026-12-15T09:52:58.892Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_3_b3.mp3": {
       "sha256": "d1e725ef29338656d90787019db484e67b1092ff10b7c72fb632a5282853db55",
@@ -6976,11 +6976,11 @@
       "uploadedAt": "2026-12-12T21:28:04.357Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_4_prologue.mp3": {
-      "sha256": "2b3498d4a7182213e62249d66c8d8fa40a9563f9fa4374fa57494568d7e75b2c",
-      "md5": "79eec7baa4481ebed00adcb6a7d71c4c",
-      "bytes": 82988,
-      "mtimeMs": 1797113777122,
-      "uploadedAt": "2026-12-12T22:30:39.386Z"
+      "sha256": "88a1248a5005244f9138fac3248a3f412423a9537c5b923f4b20da1d43b49b6b",
+      "md5": "0073128c2c7e7a0c509623f16b0e6ae6",
+      "bytes": 58988,
+      "mtimeMs": 1797328342083,
+      "uploadedAt": "2026-12-15T09:52:58.865Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_5_b2.mp3": {
       "sha256": "6f50bb24e28789dec185f50fb5fb798e5e4dcccea6322fd39c145924292451ed",
@@ -7011,11 +7011,11 @@
       "uploadedAt": "2026-12-12T21:28:04.427Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_5_prologue.mp3": {
-      "sha256": "5527f488fc0790fd02fba8c36fdbb910b3ed9edaf77d22d785591380a7cab181",
-      "md5": "f107a1ec1a2ab85290be01acdf2fd7c9",
-      "bytes": 89804,
-      "mtimeMs": 1797113778715,
-      "uploadedAt": "2026-12-12T22:30:39.409Z"
+      "sha256": "bae25adb6e7f973d35f604e5c36a6e27fa38de131e0544a54e64fb9083cf03c4",
+      "md5": "1b1774dc39af3d6694fd906e3ffcfb2a",
+      "bytes": 69068,
+      "mtimeMs": 1797328338116,
+      "uploadedAt": "2026-12-15T09:52:58.832Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_5_b1.mp3": {
       "sha256": "3c16dd3d8211baeb892dea1c5d04dc18b0223d65a223b4a8fbf8eb497624a670",
@@ -7067,18 +7067,18 @@
       "uploadedAt": "2026-12-12T21:28:04.498Z"
     },
     "audio/lessons/edexcel_medicine/timings.json": {
-      "sha256": "dd0b0406f5ed62aa1f0028ec2128bc2a361c30aa33da1057fe122b09cafa2977",
-      "md5": "2d93393d293003ee9801e67d3d578667",
-      "bytes": 45178,
-      "mtimeMs": 1797114126088,
-      "uploadedAt": "2026-12-12T22:30:39.404Z"
+      "sha256": "81aeafcd81e404212d05687b74414bc38583c190c1c58084be1d66747be9135e",
+      "md5": "8ef6f6fbc7ce8fa819b340ebb4f1121d",
+      "bytes": 45140,
+      "mtimeMs": 1797328348746,
+      "uploadedAt": "2026-12-15T09:52:58.877Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_6_prologue.mp3": {
-      "sha256": "ac21a107f2a5022e54af13c26f3c778be8c6a0f363ccb2c234f885e1f73ca409",
-      "md5": "4808f28c6fddbf3862a19308a07d3bb8",
-      "bytes": 89996,
-      "mtimeMs": 1797113733743,
-      "uploadedAt": "2026-12-12T22:30:39.497Z"
+      "sha256": "c5cf1057570505f7a274347898310072430c4109024a94252d862fb0d9942a7b",
+      "md5": "d0ac112ae5de9aba668d0ad9a49c64da",
+      "bytes": 60716,
+      "mtimeMs": 1797328338449,
+      "uploadedAt": "2026-12-15T09:52:58.846Z"
     },
     "audio/lessons/eee/lesson_1_1_b1.mp3": {
       "sha256": "cbb30189022c1c874fc83e0a0493f5b9d07ccc1632556a3b257f711eda0620b3",
@@ -16202,11 +16202,11 @@
       "uploadedAt": "2026-12-13T20:03:19.806Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b1.mp3": {
-      "sha256": "067c93b66bc93a2025473a82690bd8b57e06ac3c0273891daf8d451449b9ea2e",
-      "md5": "912df0e5dde88b249375fe6295c8e2f7",
-      "bytes": 240236,
-      "mtimeMs": 1795993836532,
-      "uploadedAt": "2026-11-30T09:23:46.681Z"
+      "sha256": "cf0ac732bf520a060aafb4d2dfec19329a08db42ec42bb8af7e8ef46680f9439",
+      "md5": "468edc5b01c04e8fb5bc7fcd18085c8b",
+      "bytes": 206732,
+      "mtimeMs": 1797322887421,
+      "uploadedAt": "2026-12-15T08:23:46.662Z"
     },
     "audio/lessons/water_and_sanitation/lesson_6_b1.mp3": {
       "sha256": "e146d777a72be7dde1e1eb42b98f0cea0477226f54bb7745efa270b56b07c458",
@@ -16216,11 +16216,11 @@
       "uploadedAt": "2026-12-13T20:03:19.667Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b2.mp3": {
-      "sha256": "bbc76fd0b865d9accea8535c82df21811b872ed03a0866d41f9978d85a965ee5",
-      "md5": "48a919f81373a7ef3e37fc38bada7f3c",
-      "bytes": 217868,
-      "mtimeMs": 1795993837024,
-      "uploadedAt": "2026-11-30T09:23:46.697Z"
+      "sha256": "2996b3fb38991f8dd6eb8d55e8e60a7d394536e0f5f3d3c2643c3f6d9d7cf8bd",
+      "md5": "24de570f91cad83dec5a153d360dc75a",
+      "bytes": 194924,
+      "mtimeMs": 1797322888056,
+      "uploadedAt": "2026-12-15T08:23:46.677Z"
     },
     "audio/lessons/water_and_sanitation/lesson_6_prologue.mp3": {
       "sha256": "4becc19eef432cbb501540fadf4412f0ecda1512ab1cb9b6342ef2a73b1c4e5c",
@@ -16230,662 +16230,662 @@
       "uploadedAt": "2026-12-13T20:03:19.685Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_prologue.mp3": {
-      "sha256": "613a343e91ea4a5e2d71dda88efc25415f4944b18e9add6f4de3f1760dcb20d3",
-      "md5": "4b86ff70e7d73898f6e51c12b886dab9",
-      "bytes": 79628,
-      "mtimeMs": 1797113606092,
-      "uploadedAt": "2026-12-12T22:30:45.084Z"
+      "sha256": "fff2d36d019a4945e40c0ca3fe2143091e3132f1831481ecbee66aea80a9d9fb",
+      "md5": "481cd953c6f27f76b8a3432a8df4cb62",
+      "bytes": 75788,
+      "mtimeMs": 1797327079236,
+      "uploadedAt": "2026-12-15T09:31:46.601Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b3.mp3": {
-      "sha256": "43aa530fa0341e942b58ed91609cf43c8afe971c67f8976cf43dcb74d1518bf9",
-      "md5": "4b5a45b84bcf0f3d9de58cbe61cc3302",
-      "bytes": 221804,
-      "mtimeMs": 1795993837585,
-      "uploadedAt": "2026-11-30T09:23:46.712Z"
+      "sha256": "b15a958b491192eac662b233a6db16ca1f197d6161a1282e8bc56d50b4399a55",
+      "md5": "3959082f5e40aefd84419831ca11dc33",
+      "bytes": 201932,
+      "mtimeMs": 1797322888820,
+      "uploadedAt": "2026-12-15T08:23:46.597Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b4.mp3": {
-      "sha256": "c517cd853904b5c397f4ed2d938372b544dd9d6382620a38eb6eb8645755b253",
-      "md5": "5aea13ff4888932331c563a59dd243c2",
-      "bytes": 231116,
-      "mtimeMs": 1795993838182,
-      "uploadedAt": "2026-11-30T09:23:46.733Z"
+      "sha256": "4c18841df7d4c19a054c08fe291257e2d938df95fe4959cf72dace655fc261f6",
+      "md5": "b5d366a69d18c9f32067787390febc9b",
+      "bytes": 195116,
+      "mtimeMs": 1797322889404,
+      "uploadedAt": "2026-12-15T08:23:46.660Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b5.mp3": {
-      "sha256": "43c12cdc5e1315f2155f201320fa0d7ae27b1121e0739c0dfa3efd37c435ef59",
-      "md5": "7ecb8393339103eef98dd447aa877c5c",
-      "bytes": 233708,
-      "mtimeMs": 1795993838665,
-      "uploadedAt": "2026-11-30T09:23:46.745Z"
+      "sha256": "b6c5bd2d43a4c15aea024007fdce0e9a6a90e78537826af44893ddbeb0e1dd8c",
+      "md5": "11c005462f80e82a9d68ad2bf1cc0257",
+      "bytes": 186956,
+      "mtimeMs": 1797322890045,
+      "uploadedAt": "2026-12-15T08:23:46.652Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_2_b5.mp3": {
-      "sha256": "4935ad76a1b369ed62a83964df8b4cca0cd573ba8fcc5809dea27ff54a95c36d",
-      "md5": "84e8653cc76c56e4ba72b827a6c7e679",
-      "bytes": 248108,
-      "mtimeMs": 1795993841146,
-      "uploadedAt": "2026-11-30T09:23:46.751Z"
+      "sha256": "8849e910a34ee4a6968d74e0ede417bf4fe3bf54cc5d816c4dd25581618de920",
+      "md5": "fad989b2e738c19682ecffea08dcedc3",
+      "bytes": 214508,
+      "mtimeMs": 1797322893479,
+      "uploadedAt": "2026-12-15T08:23:46.624Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_2_b1.mp3": {
-      "sha256": "5453049e2deca340d23ae2e05b8b72881a5f22f7afdb3ea1ed1a3dc0383ff62f",
-      "md5": "ac9831963ac3e7abfd6995d4b09e6da6",
-      "bytes": 216716,
-      "mtimeMs": 1795993839092,
-      "uploadedAt": "2026-11-30T09:23:46.758Z"
+      "sha256": "54641f02437163bf887aa6407863ad046a8ca12bb53976130d076f08c49631e0",
+      "md5": "1e038f1a95a9a11a9c8539e6a8abc833",
+      "bytes": 176492,
+      "mtimeMs": 1797322890534,
+      "uploadedAt": "2026-12-15T08:23:46.619Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_2_b3.mp3": {
-      "sha256": "68e68e7fdffddf0c96b2e02d46fa7bb38558e3de3cefe38a56ce5101c11a4c73",
-      "md5": "c696b7c0121dbd7be564f5be96067a2f",
-      "bytes": 217388,
-      "mtimeMs": 1795993840012,
-      "uploadedAt": "2026-11-30T09:23:46.762Z"
+      "sha256": "f1400cd6091635789a44f6bc098412057def9770bf99bd3aa0b0b1d3de96d317",
+      "md5": "572a193e9db567858901484d35fd2008",
+      "bytes": 204908,
+      "mtimeMs": 1797322891886,
+      "uploadedAt": "2026-12-15T08:23:46.602Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_3_b1.mp3": {
-      "sha256": "cbf6d9c9d7d56945483db1e3cef388d6b86ece82214f8e85cb68ae2c8de51a86",
-      "md5": "f329c12111118d137e49db128c280958",
-      "bytes": 225836,
-      "mtimeMs": 1795993841692,
-      "uploadedAt": "2026-11-30T09:23:46.767Z"
+      "sha256": "bf1a47c2d52d710227c5b731052bc0e37bbcb4d26fee9c2ed104521a2761ae1e",
+      "md5": "6326c7050b1de9c3e4a8e30b7cfb0121",
+      "bytes": 196268,
+      "mtimeMs": 1797322893985,
+      "uploadedAt": "2026-12-15T08:23:46.657Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_2_b2.mp3": {
-      "sha256": "1e257f65a086e9c14c80419fe8f560007a6105ecebaf06884add5a7e495b30ae",
-      "md5": "3c1ca0b839550f819fb2bbab62df529c",
-      "bytes": 229484,
-      "mtimeMs": 1795993839550,
-      "uploadedAt": "2026-11-30T09:23:46.775Z"
+      "sha256": "c5c52b047054bfde5b9282dd3efe4a759e43e5da43ac54ec1f02782f6b8ef9a4",
+      "md5": "6d0ac23f5a82c953dcdc4de6a09ebf51",
+      "bytes": 207212,
+      "mtimeMs": 1797322891091,
+      "uploadedAt": "2026-12-15T08:23:46.628Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_2_prologue.mp3": {
-      "sha256": "7271dec83633b9516f8a5dfac1a0530f3465d16b4bcf5634a3439f7705f8e9e0",
-      "md5": "5716de85c0631fd04ede9559f516726b",
-      "bytes": 82220,
-      "mtimeMs": 1797113606468,
-      "uploadedAt": "2026-12-12T22:30:44.997Z"
+      "sha256": "ddaacdc791ee34f41017fcfaab8daba96da95ce418f6e6ca493943b277b9f280",
+      "md5": "9acd40b5a2e1b0971db7e04a243f32de",
+      "bytes": 68588,
+      "mtimeMs": 1797327079544,
+      "uploadedAt": "2026-12-15T09:31:46.590Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_3_b3.mp3": {
-      "sha256": "4e90d2da77f14e363dac4dcfd4b6a72803ea64c6c9b6eddefd710be58f00703e",
-      "md5": "aade2dcd743951c41c90797dafd9bad5",
-      "bytes": 219212,
-      "mtimeMs": 1795993842604,
-      "uploadedAt": "2026-11-30T09:23:46.787Z"
+      "sha256": "8954b2c57ff1e2885112b05685764ff30dd7a69ac142be61ea3e52f26e6f69fe",
+      "md5": "d7f2733430065eb22be262778add5485",
+      "bytes": 189548,
+      "mtimeMs": 1797322894992,
+      "uploadedAt": "2026-12-15T08:23:46.579Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_3_b2.mp3": {
-      "sha256": "76fe7e95fdd4766ae0339446ed268ffe4eaf63acacd6a743be4f7ee550da651a",
-      "md5": "e86c26ccc2d233ca3ba4bfc75f3ed9b6",
-      "bytes": 224108,
-      "mtimeMs": 1795993842146,
-      "uploadedAt": "2026-11-30T09:23:46.800Z"
+      "sha256": "44a22c4a96de575244a28dde2c2ce798985fe43ea9074cd859c7157e5feedf32",
+      "md5": "4006d13f6f950fdede04add265e8deb1",
+      "bytes": 202988,
+      "mtimeMs": 1797322894484,
+      "uploadedAt": "2026-12-15T08:23:46.606Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_3_b5.mp3": {
-      "sha256": "febd148f36a5554dc47633d3ddbed4e729166f83610ea9a86d978b494820fded",
-      "md5": "0af18ffde872df8cae1262d72bba5055",
-      "bytes": 244748,
-      "mtimeMs": 1795993843630,
-      "uploadedAt": "2026-11-30T09:23:46.813Z"
+      "sha256": "d63c7704e0d040dd7445d6776fc00ae5d158a80f9dfa316e6605e9d51cff7763",
+      "md5": "7241efc381719f86d4d7a8ed858c118f",
+      "bytes": 196076,
+      "mtimeMs": 1797322895966,
+      "uploadedAt": "2026-12-15T08:23:46.805Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_3_prologue.mp3": {
-      "sha256": "9d7251598e50e7d9cd2b9f00013d41a309bce0c7f0c0e0c8085ce4d51bd187fe",
-      "md5": "a08e1b2e0cc4d5ffd7042d0b8af022c3",
-      "bytes": 87116,
-      "mtimeMs": 1797113606890,
-      "uploadedAt": "2026-12-12T22:30:44.977Z"
+      "sha256": "efdc8362c5afc8e04efc73a336a2fdb5fec1fa840c678b45f1ae8517b13dc403",
+      "md5": "7dfbcb5d96d22949119b8dde5a33eb06",
+      "bytes": 67052,
+      "mtimeMs": 1797327079857,
+      "uploadedAt": "2026-12-15T09:31:46.748Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_3_b4.mp3": {
-      "sha256": "a23f8e7a78598d26f12e0810c10d9af77c80a49683bf214146bed21284b3a43a",
-      "md5": "bb2667138f18448773aef76e7b318289",
-      "bytes": 204908,
-      "mtimeMs": 1795993843043,
-      "uploadedAt": "2026-11-30T09:23:46.820Z"
+      "sha256": "2e9f110d6d68116be24e0c2681078fc7c3b3564ed6946500a83cda745133756d",
+      "md5": "1863bc0a55c587c6d5b42ee49d144154",
+      "bytes": 191660,
+      "mtimeMs": 1797322895468,
+      "uploadedAt": "2026-12-15T08:23:46.611Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_b3.mp3": {
-      "sha256": "dd528c9d8e9820b0adb5f8d1f234996e265b12e090c7c0a26de1e45c740598b1",
-      "md5": "9bb19b51ce49e016ec982ef9ed9ae7d2",
-      "bytes": 238988,
-      "mtimeMs": 1795993845652,
-      "uploadedAt": "2026-11-30T09:23:46.830Z"
+      "sha256": "51c11c30533ce11aae7a502389ccc30c3faaea8b6bb950d86a6929e388d5f155",
+      "md5": "c36ab1d37e41d336bc69c43d0f742f68",
+      "bytes": 205964,
+      "mtimeMs": 1797322857737,
+      "uploadedAt": "2026-12-15T08:23:46.773Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_b2.mp3": {
-      "sha256": "52a512ae1295791e1fafa1a47f13d6dd4c2ba9a2257722e48f1284b102c10870",
-      "md5": "5355e8ad850aa40d85bcb0350bad7933",
-      "bytes": 218156,
-      "mtimeMs": 1795993845134,
-      "uploadedAt": "2026-11-30T09:23:46.835Z"
+      "sha256": "e58c2c441484118801fdf7523572592875b7ebf1baa218fa9f4801f20b67b94e",
+      "md5": "772587c1d95913c80de837071bc4ae99",
+      "bytes": 192428,
+      "mtimeMs": 1797322857174,
+      "uploadedAt": "2026-12-15T08:23:46.808Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_b5.mp3": {
-      "sha256": "f3182d4aa86ff2ad25ef6a60b474eb4073c70a0afac6a7a9266e01db74f2c839",
-      "md5": "8df4a3547eeab5b81109144f3ca29f58",
-      "bytes": 246476,
-      "mtimeMs": 1796541818309,
-      "uploadedAt": "2026-12-06T07:27:55.725Z"
+      "sha256": "004e1ed14a64818875d9b9286426ccd4a5b79aed8ba4a9e4e55f5294c5e87311",
+      "md5": "80b66272e3387d4c3d0a6b25029bec9a",
+      "bytes": 203756,
+      "mtimeMs": 1797322858880,
+      "uploadedAt": "2026-12-15T08:23:46.822Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b1.mp3": {
-      "sha256": "8ca5c1011d3829392d9ce5eea8280aab94b55f80109c340f3e336ce6e5ff2ac3",
-      "md5": "6afaa7e5b5690b6ecfbe66cb08bde826",
-      "bytes": 229196,
-      "mtimeMs": 1795993847361,
-      "uploadedAt": "2026-11-30T09:23:46.848Z"
+      "sha256": "8833e465b577fa41e772ef7ca36299774eed24db9ff22dcc9ffdc652bc9cbfd2",
+      "md5": "d5d1c9677beedb8beeb28e835a23abd8",
+      "bytes": 199148,
+      "mtimeMs": 1797322859483,
+      "uploadedAt": "2026-12-15T08:23:46.783Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b4.mp3": {
-      "sha256": "2e8544dda7066813142ae8357ba33c713ce5d9cb754fc7fb030b0de8c0d1d615",
-      "md5": "f4a62506342fbae05c0a2661560d9cbf",
-      "bytes": 235052,
-      "mtimeMs": 1795993848767,
-      "uploadedAt": "2026-11-30T09:23:46.853Z"
+      "sha256": "b4cf506958ed9e42ca48eff4baa84435f1e830616d13e06e23438ea66e7002a6",
+      "md5": "a2b7c41c7e43b0cf26b3f7ed62924e9d",
+      "bytes": 192908,
+      "mtimeMs": 1797322861086,
+      "uploadedAt": "2026-12-15T08:23:46.840Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_2_b4.mp3": {
-      "sha256": "49114f967598e7df2135aa1e2b75572bbbf818997199473ca62a60b6709a85cd",
-      "md5": "c1c010fe3e1911f4ea832ae9315acfa2",
-      "bytes": 228620,
-      "mtimeMs": 1795993840572,
-      "uploadedAt": "2026-11-30T09:23:46.861Z"
+      "sha256": "34a1595f0f54b9de603d6b0af694cf2b685753087cfbf15835e04a351b2c2ee1",
+      "md5": "e1a6237faaf968afff993c7aa822e39a",
+      "bytes": 194924,
+      "mtimeMs": 1797322892874,
+      "uploadedAt": "2026-12-15T08:23:46.615Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_b3.mp3": {
-      "sha256": "f8dd0bddaf228c4444c4b24e89c1132d5d18f196d288e2e689b8c9a9b25fd66c",
-      "md5": "1f3cd2d09159e79de06a5ab474cfaed5",
-      "bytes": 218924,
-      "mtimeMs": 1795993850970,
-      "uploadedAt": "2026-11-30T09:23:46.877Z"
+      "sha256": "d0232574276dea6bf151548dad9d6970ff6fda9c40b0a40750b336c8ebe206cf",
+      "md5": "3c5e7d7d81be02c88a990bfcbd0bf804",
+      "bytes": 201836,
+      "mtimeMs": 1797322863100,
+      "uploadedAt": "2026-12-15T08:23:46.932Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_prologue.mp3": {
-      "sha256": "272fc418f88d20890cbb5a24bf1dbea09f1718c81fa4ef8c242fe3a14ff4f8a2",
-      "md5": "18a427ccd8a5147103a985dddf56b2f6",
-      "bytes": 83660,
-      "mtimeMs": 1797113607301,
-      "uploadedAt": "2026-12-12T22:30:45.007Z"
+      "sha256": "8792c332c797bac265e851e26c8fba305dd89e83ce62a6c269d27c526d76acf8",
+      "md5": "959eb80dae2eadaf2af7d03d828d73c5",
+      "bytes": 64268,
+      "mtimeMs": 1797327080157,
+      "uploadedAt": "2026-12-15T09:31:46.816Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b2.mp3": {
-      "sha256": "56acdf1c72e5356e41a544bf1b29cfdbfa513e0593faf97af31541b059b09410",
-      "md5": "b4f9f47c9edfd36c8d3c47ada54e42ee",
-      "bytes": 220556,
-      "mtimeMs": 1795993847799,
-      "uploadedAt": "2026-11-30T09:23:46.887Z"
+      "sha256": "c692ef4e2bab4e496124c469a451f8b96d24096cdeffafa19b20bf3baf56ff5f",
+      "md5": "54a64b4229ce942945f9bc8573de9f47",
+      "bytes": 197036,
+      "mtimeMs": 1797322859996,
+      "uploadedAt": "2026-12-15T08:23:46.801Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_b1.mp3": {
-      "sha256": "b417df544d042952c82ac4a7b29f6e9a23a4701efbee8272028d5e4bba643400",
-      "md5": "4c5cf737c3b1734c0c47ba3c23d5360d",
-      "bytes": 217292,
-      "mtimeMs": 1795993849739,
-      "uploadedAt": "2026-11-30T09:23:46.900Z"
+      "sha256": "a0a09ecfef8a8cc86d2816aa996de98c6e0999692da22b3a6ab20a0ba8179a34",
+      "md5": "e819b71791a009f15d924cb664e800e8",
+      "bytes": 224396,
+      "mtimeMs": 1797322862133,
+      "uploadedAt": "2026-12-15T08:23:46.882Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_prologue.mp3": {
-      "sha256": "6c453a89da8f384c72d1578661cee03e82569b8166ffc9750b949340a7ba6587",
-      "md5": "7bc395b9fbee1e7d53b81b55fe1ccf5a",
-      "bytes": 95180,
-      "mtimeMs": 1797113607774,
-      "uploadedAt": "2026-12-12T22:30:45.016Z"
+      "sha256": "419a10956306696632ade83cd0f4619bf097e248d5521e44b48b6968a265720f",
+      "md5": "91041b9e1849b046a4560acb549b7b04",
+      "bytes": 73100,
+      "mtimeMs": 1797327080458,
+      "uploadedAt": "2026-12-15T09:31:46.990Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b5.mp3": {
-      "sha256": "bc905683333ca800a0269ff35182a514f7eae8be6b0668fe314c401f54078871",
-      "md5": "222803a2469cc0461f2fb37f751a9a10",
-      "bytes": 232844,
-      "mtimeMs": 1795993849263,
-      "uploadedAt": "2026-11-30T09:23:46.913Z"
+      "sha256": "e8698146c8638517c68149cf39d1392775eeba6f51388b569077996fb3515804",
+      "md5": "5b720e56623d8d37d389250dc4f97424",
+      "bytes": 189068,
+      "mtimeMs": 1797322861591,
+      "uploadedAt": "2026-12-15T08:23:46.966Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_b2.mp3": {
-      "sha256": "b04c9b101fa0aef7ee5c53c8f0d790bc9bc277678f87336dcf9f816114356ba0",
-      "md5": "69e342c7b29732385ed54ae76f2855aa",
-      "bytes": 220844,
-      "mtimeMs": 1795993850379,
-      "uploadedAt": "2026-11-30T09:23:46.930Z"
+      "sha256": "cbbab4e351436b3dcace63d69b1991bcabe900ac3d0a0189a3e354afa18b6d46",
+      "md5": "27574a05174d0791974a346b1786aa64",
+      "bytes": 184556,
+      "mtimeMs": 1797322862604,
+      "uploadedAt": "2026-12-15T08:23:46.886Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_prologue.mp3": {
-      "sha256": "ef275eb12e69e855463fa3400efb9fbb3f9c18d3cca161c0138cbab35ed61087",
-      "md5": "73d939c1a6882b45174bd233c3f1d322",
-      "bytes": 87980,
-      "mtimeMs": 1797113608253,
-      "uploadedAt": "2026-12-12T22:30:45.173Z"
+      "sha256": "fa4cd4c0a874f74e2543ddab9d0d9177a22be1aa77a77e11b7653a75119a8f92",
+      "md5": "79d88af703b7f593cc458741b6aae665",
+      "bytes": 70988,
+      "mtimeMs": 1797327080767,
+      "uploadedAt": "2026-12-15T09:31:46.992Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_b5.mp3": {
-      "sha256": "b330e5fa4c6483e30ab9002c62f9adc81148be366fc35b191faec20c4ecef635",
-      "md5": "7ea17b324809baa565c08786544bee1a",
-      "bytes": 225836,
-      "mtimeMs": 1795993851952,
-      "uploadedAt": "2026-11-30T09:23:46.947Z"
+      "sha256": "1b6674630a5276ae282758a672c6a1fe100e5d0df28c79738496b1f1eb536bf2",
+      "md5": "d67234933e2316e2660720c13595f9a2",
+      "bytes": 193772,
+      "mtimeMs": 1797322864160,
+      "uploadedAt": "2026-12-15T08:23:46.972Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_b4.mp3": {
-      "sha256": "a7a80441c7929f240811707a478fc6e0795dfef1951f7626e2384e273fe9054b",
-      "md5": "a1d6896300d0680e9ec3d6b91223c203",
-      "bytes": 217676,
-      "mtimeMs": 1795993846135,
-      "uploadedAt": "2026-11-30T09:23:46.951Z"
+      "sha256": "7837e7c0897132d844c2327d314d024b6dbd812e2d9a4c57ae3d0c666f7810a1",
+      "md5": "b73a08e6b84449da58e91e260a9991d9",
+      "bytes": 193772,
+      "mtimeMs": 1797322858302,
+      "uploadedAt": "2026-12-15T08:23:46.786Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_3_b2.mp3": {
-      "sha256": "fc8a3b0aa8b4ac655bc55544fd8dfdb6c33d94caefa2f19280712279221f0862",
-      "md5": "b540e95888b7c46683e5b2dbb7f010d2",
-      "bytes": 218156,
-      "mtimeMs": 1795993824000,
-      "uploadedAt": "2026-11-30T09:23:46.961Z"
+      "sha256": "8ba83382ed0b8e7f42c3436504006bcd12232310b9a4393a19a1a186fad9c621",
+      "md5": "4df2026b849ddfe6e8bb84a7eb27ed21",
+      "bytes": 192236,
+      "mtimeMs": 1797322869440,
+      "uploadedAt": "2026-12-15T08:23:46.943Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b3.mp3": {
-      "sha256": "25bb1d37788edfad877b70a94f14ae1eb314b339c5125e7bbf2b3b474da22120",
-      "md5": "c2fba323ce35d5bf7ec749e43978ae47",
-      "bytes": 240716,
-      "mtimeMs": 1795993848258,
-      "uploadedAt": "2026-11-30T09:23:46.967Z"
+      "sha256": "cce216678311ad65f4ececb23e5af3cbd62c7e8aca1242f2bcefb060e9d639d6",
+      "md5": "ee72d2ffd7132e6171aac7c7e82ca4e7",
+      "bytes": 221228,
+      "mtimeMs": 1797322860585,
+      "uploadedAt": "2026-12-15T08:23:46.878Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_3_b3.mp3": {
-      "sha256": "77f2f34596b8fe6d0209fba8753f54043d0ec9bb46f44cdecf560ab92425e3ae",
-      "md5": "a4cb532b3d5f4815f8b2d4d6da381c51",
-      "bytes": 232940,
-      "mtimeMs": 1795993824494,
-      "uploadedAt": "2026-11-30T09:23:46.972Z"
+      "sha256": "758cb3633016103f5f394ec3145242adb0f3c21c3688b8dc925f522f2f065f24",
+      "md5": "69f310ebef3d15db5ca54469515649e1",
+      "bytes": 194828,
+      "mtimeMs": 1797322870015,
+      "uploadedAt": "2026-12-15T08:23:46.986Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_3_b4.mp3": {
-      "sha256": "f18491698811fa6b48f234bf8c1370516a4017a2c9ccedd6060c44025b508c88",
-      "md5": "366aaa052ab7d54800ae97bfc0b728e7",
-      "bytes": 219404,
-      "mtimeMs": 1795993824915,
-      "uploadedAt": "2026-11-30T09:23:46.980Z"
+      "sha256": "04d25e0f922fe6ce4407219e125c66d9e0a9e5ee8a683d94d77d199017bb040f",
+      "md5": "3d890acd91a591473baacfb230d8b3f1",
+      "bytes": 197804,
+      "mtimeMs": 1797322870552,
+      "uploadedAt": "2026-12-15T08:23:46.989Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_2_b4.mp3": {
-      "sha256": "2d6a3f13c5b4ccb92d6c739f0649510abd1cfb39eb01eb7f84d09905885ccf07",
-      "md5": "1cceb555f7e46dc9ff040cccdd40d19a",
-      "bytes": 226316,
-      "mtimeMs": 1795993851450,
-      "uploadedAt": "2026-11-30T09:23:46.984Z"
+      "sha256": "50783e025c1c9e0dcac4ec295728c69a430d76e1b63b8650e701a3716a627606",
+      "md5": "dfcf392a132e1b46b93665c271984b32",
+      "bytes": 221420,
+      "mtimeMs": 1797322863649,
+      "uploadedAt": "2026-12-15T08:23:46.936Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_b3.mp3": {
-      "sha256": "cfde466e607974de9c7a42ba03c26a0e6d3f0ae1517622411925ed08441b1674",
-      "md5": "92bc95c3d59b847547b7d38aa6b8af85",
-      "bytes": 207020,
-      "mtimeMs": 1795993826661,
-      "uploadedAt": "2026-11-30T09:23:46.991Z"
+      "sha256": "f40580b70f41ea507c966d624deab3614904722e5d5fd89f13b7983569a6cacd",
+      "md5": "3475dbde6b95b735ed06834d1da8e5dd",
+      "bytes": 202316,
+      "mtimeMs": 1797322872607,
+      "uploadedAt": "2026-12-15T08:23:47.069Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_3_b1.mp3": {
-      "sha256": "6a2cb6c3c6429416b72e78d67beafd6c4d6289aeb06dc5c8964082cb4f6d23bd",
-      "md5": "5c2ae5ad4188782aa56c7678c708791f",
-      "bytes": 209996,
-      "mtimeMs": 1795993823510,
-      "uploadedAt": "2026-11-30T09:23:46.996Z"
+      "sha256": "fd82765ed7b82b9200aa4f7d6e87b710455b370402a3fc24ef144e1273fa184f",
+      "md5": "f212b7561a26d35c48298b04f06d5156",
+      "bytes": 193964,
+      "mtimeMs": 1797322868930,
+      "uploadedAt": "2026-12-15T08:23:46.940Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_b1.mp3": {
-      "sha256": "eb0e570c9fe5d0d58b61933dd278ce12b418d025fd5c6a18d937c0cd05c5209f",
-      "md5": "e055750a309bfa5956fbd0bcfe418e67",
-      "bytes": 236588,
-      "mtimeMs": 1795993825792,
-      "uploadedAt": "2026-11-30T09:23:47.005Z"
+      "sha256": "4ff7015390459381fff40de28708cc0e9e91f9fced867ac24b0ea707f31339cf",
+      "md5": "a82f10eb82a11369df2de7b5ded5f522",
+      "bytes": 217004,
+      "mtimeMs": 1797322871594,
+      "uploadedAt": "2026-12-15T08:23:47.031Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_3_prologue.mp3": {
-      "sha256": "a4455ef26909956e0b6cef44ab81f05fcffbecd41b75eb47abbb7b3581bf5be6",
-      "md5": "9138cd311932c921dbd51fcab9526d3d",
-      "bytes": 75596,
-      "mtimeMs": 1797113565699,
-      "uploadedAt": "2026-12-12T22:30:45.034Z"
+      "sha256": "079cbbfc7f03f6f1854e785035868c80abda6c0125169a13a49649ade2edac80",
+      "md5": "54004d3e9630e6fb7e8b96b1289c72ff",
+      "bytes": 69644,
+      "mtimeMs": 1797327081105,
+      "uploadedAt": "2026-12-15T09:31:46.841Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_3_b5.mp3": {
-      "sha256": "197218f3597c575a1993a7ae6ea56d1cc2bfbf3bf68409fd74dfcee03461595c",
-      "md5": "c521a02d64173d7e8a7c8add52256b75",
-      "bytes": 203180,
-      "mtimeMs": 1795993825340,
-      "uploadedAt": "2026-11-30T09:23:47.018Z"
+      "sha256": "b76f01fe6bd5311252078548f2d2cb2c912e71618efd3c64951cdd07b109b4da",
+      "md5": "0a196be5f1980c6c929631b514101ecb",
+      "bytes": 186188,
+      "mtimeMs": 1797322871057,
+      "uploadedAt": "2026-12-15T08:23:46.970Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_4_b1.mp3": {
-      "sha256": "b9481667a038b09c7ce22520c50dc6ef224373d52370717bb20e3b25fdda99f2",
-      "md5": "a20fe41fbe3a5c6414aa75c2e4665d35",
-      "bytes": 236012,
-      "mtimeMs": 1795993844667,
-      "uploadedAt": "2026-11-30T09:23:47.023Z"
+      "sha256": "b3747bea281b2753bfc968d99673af6252a588657a99435522aa07302f0a6aff",
+      "md5": "3ea57d004811975ccabda49ca568ea33",
+      "bytes": 209132,
+      "mtimeMs": 1797322856611,
+      "uploadedAt": "2026-12-15T08:23:46.765Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_b2.mp3": {
-      "sha256": "0367f43d5bce7949eb4b67bcfee3cfcaddfbd3030214e0f4cef7135f251a6a1b",
-      "md5": "901180685271b924959c4d6975e4aabf",
-      "bytes": 205484,
-      "mtimeMs": 1795993826246,
-      "uploadedAt": "2026-11-30T09:23:47.028Z"
+      "sha256": "91ed9cb29d407aaf21983532eac73114a62bf2b58dfa8e81b7492e6c64174a47",
+      "md5": "dc6a64f594d7b73cf5bb384ff04f45e6",
+      "bytes": 194924,
+      "mtimeMs": 1797322872089,
+      "uploadedAt": "2026-12-15T08:23:47.073Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_prologue.mp3": {
-      "sha256": "ecc0179915d666dc50bafb2723adbd47bed4a14d3dd3a4448427657d3659f21c",
-      "md5": "144aad1ee57b056bd7bb0fd36cfdf8b9",
-      "bytes": 72908,
-      "mtimeMs": 1797113566122,
-      "uploadedAt": "2026-12-12T22:30:45.106Z"
+      "sha256": "262acccc6657741f54261fb98b54821063a13e975c1bedc0d95314f800a32482",
+      "md5": "2caddc2459933d33fa8762a96136484d",
+      "bytes": 67820,
+      "mtimeMs": 1797327081424,
+      "uploadedAt": "2026-12-15T09:31:46.979Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_1_b1.mp3": {
-      "sha256": "3b20a7a72cacc529bf5c8f9b1e6e9ceafeff20f48948575f2e0a957e7277c67a",
-      "md5": "425b66e2b7c9ea121cc03e132bf503cb",
-      "bytes": 193868,
-      "mtimeMs": 1795993828016,
-      "uploadedAt": "2026-11-30T09:23:47.055Z"
+      "sha256": "30822865d906b5938c9d0d8dc1087471e7db4a2e2cb76349ea78767b5cdaf692",
+      "md5": "4698c57913ba440389857dabcdf41294",
+      "bytes": 185228,
+      "mtimeMs": 1797322874315,
+      "uploadedAt": "2026-12-15T08:23:47.130Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_b5.mp3": {
-      "sha256": "2da282ef6b5202f96152fa0481d9d43240724a68ca602a0b79deb6ab51330941",
-      "md5": "e1a945138961ae5681d02c2098bdd01c",
-      "bytes": 245228,
-      "mtimeMs": 1795993827612,
-      "uploadedAt": "2026-11-30T09:23:47.060Z"
+      "sha256": "40f8c7c77b35b7ef3a36a72f964f01ae3432f93d2602b2e7266936651390fcc0",
+      "md5": "6788b81d046c044a28762e35d17e6050",
+      "bytes": 212396,
+      "mtimeMs": 1797322873681,
+      "uploadedAt": "2026-12-15T08:23:47.135Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_1_b2.mp3": {
-      "sha256": "439844f49478803df089f8ebcd1b65122903f9c411e78d92311577c1869dc17b",
-      "md5": "11ced21fd62dc0b81d4d9e68d96ef9a4",
-      "bytes": 212588,
-      "mtimeMs": 1795993828483,
-      "uploadedAt": "2026-11-30T09:23:47.070Z"
+      "sha256": "a6d4e484899acb69b824b35250e882c97322fb6ef520da25a4d941a20499531a",
+      "md5": "5a9ee53095b2c810f7f8ed40e88abc64",
+      "bytes": 194156,
+      "mtimeMs": 1797322874883,
+      "uploadedAt": "2026-12-15T08:23:47.143Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_4_b4.mp3": {
-      "sha256": "968c2c9571b3aa52b1126fb280d05d5ae88f7dff3c367e7cde7f461da73f3a01",
-      "md5": "406b8fa2d88f01149767f6062cab6e4c",
-      "bytes": 235820,
-      "mtimeMs": 1795993827141,
-      "uploadedAt": "2026-11-30T09:23:47.075Z"
+      "sha256": "098a479fccbffc0bb8d39133c580294ba9853926aa6a6fb9ef0b738d11dfaf88",
+      "md5": "52216c75c88f3d70d6a1a96354330598",
+      "bytes": 205676,
+      "mtimeMs": 1797322873173,
+      "uploadedAt": "2026-12-15T08:23:47.040Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_1_b5.mp3": {
-      "sha256": "238127b7efae7eeb9065a011e707a8461c26b40425adfaf43dafc1ba383465cf",
-      "md5": "31a26b1b5a339bca69f58827fb452888",
-      "bytes": 214220,
-      "mtimeMs": 1795993830017,
-      "uploadedAt": "2026-11-30T09:23:47.082Z"
+      "sha256": "ca84697345ae7b21fb072a43651e09e3538c6868164053ce9148bf1dfbef3d11",
+      "md5": "40da03e4ab641d4d5f99bfda7eba8e6c",
+      "bytes": 191948,
+      "mtimeMs": 1797322876414,
+      "uploadedAt": "2026-12-15T08:23:47.147Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_1_b4.mp3": {
-      "sha256": "05e6b4e4c610b563116273e9ba408bcc584dba19efa769a01c09089ca01c16c3",
-      "md5": "2103d2e2d9cc253dc31ad9cc9b1dfd60",
-      "bytes": 234476,
-      "mtimeMs": 1795993829557,
-      "uploadedAt": "2026-11-30T09:23:47.086Z"
+      "sha256": "9427e7de0671884809a42df743e2d41e0cd3977ef7387be2489bc606cd902678",
+      "md5": "93d0963af2ea889b2c5f9c4fccf0e449",
+      "bytes": 200108,
+      "mtimeMs": 1797322875896,
+      "uploadedAt": "2026-12-15T08:23:47.114Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_1_b3.mp3": {
-      "sha256": "4e42d99edfed40d87cbb7e17d6485c43dd0bb23846f876ea13996de13f718425",
-      "md5": "be7769216479fcde28785ab4dcf63b34",
-      "bytes": 231116,
-      "mtimeMs": 1795993828953,
-      "uploadedAt": "2026-11-30T09:23:47.091Z"
+      "sha256": "45e8b950ed2376a55b0a895a27bed4c86c3edd2f1d17adf85b6f162dd459fa3a",
+      "md5": "b9d42e56a283b29d30d7884cfd4c7c02",
+      "bytes": 209324,
+      "mtimeMs": 1797322875369,
+      "uploadedAt": "2026-12-15T08:23:47.119Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_1_prologue.mp3": {
-      "sha256": "02a84548be7211847f729d2bc3a0a4c4827e0c3bc7c0d8bafa9bbbd4802ce0ab",
-      "md5": "659a53ce0fcfb36c8e761e80ce631321",
-      "bytes": 79820,
-      "mtimeMs": 1797113566544,
-      "uploadedAt": "2026-12-12T22:30:45.062Z"
+      "sha256": "50b7f34bb1d5983e93454b700fb080bb31b0c17241f04dddba8491f8d1ddaeeb",
+      "md5": "58927bad5a6fae71ecc774f2cec82cca",
+      "bytes": 71852,
+      "mtimeMs": 1797326992612,
+      "uploadedAt": "2026-12-15T09:31:46.759Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_b1.mp3": {
-      "sha256": "748bfcaade815576bf17dd6c4b760232fd0e7383a47e32211f264b4e56d1cd18",
-      "md5": "831bd33ba5fab0319de55cb49d0446ac",
-      "bytes": 238316,
-      "mtimeMs": 1795993816016,
-      "uploadedAt": "2026-11-30T09:23:47.100Z"
+      "sha256": "43322b47c867ba0b8b47511d1ee1bd2921dd7d562f2812d8b1aa8cb04f29f883",
+      "md5": "70e7ee629efb6ecdb722e175f4841e07",
+      "bytes": 205676,
+      "mtimeMs": 1797322877287,
+      "uploadedAt": "2026-12-15T08:23:47.203Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_b2.mp3": {
-      "sha256": "c7558fcc31db845c62ceb3c85d5ea16af60664993f734e2d5121ae3b905f52f0",
-      "md5": "9904b12b442c9f761e42a685f059ee6d",
-      "bytes": 212588,
-      "mtimeMs": 1795993816485,
-      "uploadedAt": "2026-11-30T09:23:47.114Z"
+      "sha256": "e86e3c08558ddb7eb8ef2f6344858d56031aa7396945bd00b0bb30401a5a1c82",
+      "md5": "3c56d208230ee13b1790356b60d76655",
+      "bytes": 184844,
+      "mtimeMs": 1797322877785,
+      "uploadedAt": "2026-12-15T08:23:47.151Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_b4.mp3": {
-      "sha256": "52e2cdc65f65e6e205f23df7890588ac623d9963f0c766c578c4a13361acebed",
-      "md5": "3db8036dc7728569d0fb5a2e559baa27",
-      "bytes": 218156,
-      "mtimeMs": 1795993817344,
-      "uploadedAt": "2026-11-30T09:23:47.130Z"
+      "sha256": "70afbd35ffd968790350478c9d96572d5bdbd1f580dd5a4e3a2c53f8829cb57a",
+      "md5": "73faaae4c38103ade22c781359f54bcb",
+      "bytes": 188876,
+      "mtimeMs": 1797322878895,
+      "uploadedAt": "2026-12-15T08:23:47.160Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_b3.mp3": {
-      "sha256": "b6464b2bc177788ab11363676b58386f690fb210368324d7b4ca38a73a08029b",
-      "md5": "d65b764ed5ed02796d9e941df763214a",
-      "bytes": 194156,
-      "mtimeMs": 1796541819005,
-      "uploadedAt": "2026-12-06T07:27:55.781Z"
+      "sha256": "2f5f205f4c369bfec44554b790a089d0291489795dd6722e8f92c352859e3fa2",
+      "md5": "9d9f13e59bf96c3562cb76d71e79b9cd",
+      "bytes": 176780,
+      "mtimeMs": 1797322878411,
+      "uploadedAt": "2026-12-15T08:23:47.139Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_b2.mp3": {
-      "sha256": "2351df4392e0f8b57047c90c6a44687c6de4aa9b2330f4d72c03ba858d31e122",
-      "md5": "406d7985ae1bedfdc647aae7949694bd",
-      "bytes": 213548,
-      "mtimeMs": 1795993818786,
-      "uploadedAt": "2026-11-30T09:23:47.146Z"
+      "sha256": "6659a5955c70d02d9e2b07fe874d6e28087d40cff9615d9c274b1a228e11d12e",
+      "md5": "793856b23b8825f03101dc82e8e18303",
+      "bytes": 196748,
+      "mtimeMs": 1797322880355,
+      "uploadedAt": "2026-12-15T08:23:47.270Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_b5.mp3": {
-      "sha256": "ec1c8e534d7304a05edb49287770b3729a3616e7007955b3534231c0e87e75a6",
-      "md5": "df9ab8d14a2aab53219e9fd38b5baa5b",
-      "bytes": 236108,
-      "mtimeMs": 1795993820186,
-      "uploadedAt": "2026-11-30T09:23:47.166Z"
+      "sha256": "7c60899d6a6eb737a0442480dcf36b8fa229469be90c4ebc912627ef193e28cf",
+      "md5": "672b30e4d721df22299bcbf372a0fccd",
+      "bytes": 211052,
+      "mtimeMs": 1797322881956,
+      "uploadedAt": "2026-12-15T08:23:47.293Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_b1.mp3": {
-      "sha256": "13d76b839d0dfd548ab2db60f5c033cca4d8011be5ed47edbe6821d16d666478",
-      "md5": "8b34602538c1d79cd6a6204ebbb2422b",
-      "bytes": 216908,
-      "mtimeMs": 1795993820636,
-      "uploadedAt": "2026-11-30T09:23:47.176Z"
+      "sha256": "0de406809e593d9176dab91f70007c3caa167a4f3e5e5df75b6f182a4664ba9a",
+      "md5": "d15d4f4aa836aaf7d1331236105a8296",
+      "bytes": 204044,
+      "mtimeMs": 1797322882474,
+      "uploadedAt": "2026-12-15T08:23:47.297Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_b5.mp3": {
-      "sha256": "fb14bf1ba2cbe89e1ca3fa7155e74c833b16f28fc7f611b7b9c8fbf99dbc468e",
-      "md5": "0a4327707858ef59c94a81dc6f45032d",
-      "bytes": 220556,
-      "mtimeMs": 1795993817800,
-      "uploadedAt": "2026-11-30T09:23:47.186Z"
+      "sha256": "4cb06bd697bc34008b2012a28135ee959efc4fca1794a958289d4422515cf5f4",
+      "md5": "2d93ccf50f97ec6785bd925f3051a557",
+      "bytes": 194540,
+      "mtimeMs": 1797322879400,
+      "uploadedAt": "2026-12-15T08:23:47.208Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_b3.mp3": {
-      "sha256": "89d10085b1e6dc3e5e049206d93e373fdf94edd9eab0ebac7af4d30c95d1d9c1",
-      "md5": "0928768a982aaafa0976ae2aaa89889d",
-      "bytes": 210476,
-      "mtimeMs": 1795993819356,
-      "uploadedAt": "2026-11-30T09:23:47.191Z"
+      "sha256": "6eccb2e569f667ae79df4d0e904c804eaa913d6b67a04cea5c3aa8468c16c0c1",
+      "md5": "38a15fc5c10de57cbf07b86c60e46dc7",
+      "bytes": 190316,
+      "mtimeMs": 1797322880988,
+      "uploadedAt": "2026-12-15T08:23:47.288Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_b1.mp3": {
-      "sha256": "a05540abb8c78bcf053efed9dceed64879df9b50726b52032f057ca10cd0079d",
-      "md5": "0f48bdfe812b98cbe99aded463ac0237",
-      "bytes": 203276,
-      "mtimeMs": 1795993818261,
-      "uploadedAt": "2026-11-30T09:23:47.200Z"
+      "sha256": "b0471e53f9c8a8f12a9bb05be6ebf9743760d54b438a8a293dfa29cfc0d17b27",
+      "md5": "afcd139517a07b8edc77150febb6c5c8",
+      "bytes": 190988,
+      "mtimeMs": 1797322879871,
+      "uploadedAt": "2026-12-15T08:23:47.231Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_b3.mp3": {
-      "sha256": "19e9db135866ad203f86dcb1da58a012474709c6d0c2f22abeccb2c1e86c9a53",
-      "md5": "9bb46791ede6b67515a48b9faee366cd",
-      "bytes": 199724,
-      "mtimeMs": 1795993821509,
-      "uploadedAt": "2026-11-30T09:23:47.205Z"
+      "sha256": "2047e01a16c23809863db0e3a059fc72a4d8ae45fd15ec9b58a7ea2b89f5035d",
+      "md5": "96304325221f0ddcb6080bd9f4e97e18",
+      "bytes": 187724,
+      "mtimeMs": 1797322884623,
+      "uploadedAt": "2026-12-15T08:23:47.354Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_prologue.mp3": {
-      "sha256": "a0cd94fb88ea05ac0fce287cb00c5c4c36214d9b0fc476273428474f8abe32ae",
-      "md5": "47ed88b7a28fd51e2e960b763a156d0e",
-      "bytes": 83756,
-      "mtimeMs": 1797113567344,
-      "uploadedAt": "2026-12-12T22:30:45.110Z"
+      "sha256": "aae8736f38095f78da42b91bff96261f75da3c110c0e36cde9e271d879e41fab",
+      "md5": "fcba3a6298529d63cacdc83caedba80a",
+      "bytes": 74540,
+      "mtimeMs": 1797326993194,
+      "uploadedAt": "2026-12-15T09:31:46.792Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_b2.mp3": {
-      "sha256": "768421abc8378a63544f0d213cce125d3d18b82e9591c3fb3043bed4336b5b21",
-      "md5": "ec6410b3dbee1acd6a486e33ac64dd0f",
-      "bytes": 230252,
-      "mtimeMs": 1795993821098,
-      "uploadedAt": "2026-11-30T09:23:47.217Z"
+      "sha256": "d4fcad9b4d553a3b0bf7dac3c41ceba96c46db4cd93b0d441da4950910962671",
+      "md5": "e908e670444bba1aedad08ceed9eb062",
+      "bytes": 179948,
+      "mtimeMs": 1797322883108,
+      "uploadedAt": "2026-12-15T08:23:47.319Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_2_prologue.mp3": {
-      "sha256": "9204af3bf9ef8b6a9b5be4cfc769d1ee13c2b9394d13e22392b0e8a142f64574",
-      "md5": "2b5f2bcc4f01262eee2854fb3db6a1fc",
-      "bytes": 85004,
-      "mtimeMs": 1797113566959,
-      "uploadedAt": "2026-12-12T22:30:45.074Z"
+      "sha256": "41c2364d22446d5e437182ec0a659b5e1b4a4bc291e671a8bd31b765797f06b1",
+      "md5": "edfd0c9e998743378c60217edc1d859b",
+      "bytes": 73580,
+      "mtimeMs": 1797326992905,
+      "uploadedAt": "2026-12-15T09:31:46.922Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_b4.mp3": {
-      "sha256": "003118ed3c2914a797cc5801b4a454d1f429438406a5e94f770aafe6c745beed",
-      "md5": "020a9d3c0a27cba7a6c33b6a002833d6",
-      "bytes": 199436,
-      "mtimeMs": 1795993821989,
-      "uploadedAt": "2026-11-30T09:23:47.227Z"
+      "sha256": "9578bc2b4ac5ae0f645ccee8fd80a53bd97b4520eb4bfdc75b938390760e1a82",
+      "md5": "b61b99812688cf4bc0e50831e74cc1c1",
+      "bytes": 177548,
+      "mtimeMs": 1797322885389,
+      "uploadedAt": "2026-12-15T08:23:47.303Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_3_b4.mp3": {
-      "sha256": "5943fd993ec1ddd55b96b6354c521db01a9b25b2c53acbde0426967c45630756",
-      "md5": "c6f9bd9a27127dbd384dc3f4ea3c3ab2",
-      "bytes": 192716,
-      "mtimeMs": 1795993819725,
-      "uploadedAt": "2026-11-30T09:23:47.236Z"
+      "sha256": "29a09f318819f1010e84527c4bb08db4783d66fc92c7cbc1f5973ecf52be6ecc",
+      "md5": "c6668f9da7821bd37d7b4ec82798b638",
+      "bytes": 185132,
+      "mtimeMs": 1797322881451,
+      "uploadedAt": "2026-12-15T08:23:47.265Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_b5.mp3": {
-      "sha256": "9069b7317be21f381575f19c8bfe33940e423840e186575151665dd2e2b377d2",
-      "md5": "c4be4fa0e80a14edd12003e2b080fdbb",
-      "bytes": 239468,
-      "mtimeMs": 1795993822479,
-      "uploadedAt": "2026-11-30T09:23:47.240Z"
+      "sha256": "aacdae8c41e0e6f03f2932915cbe293926ba7fbda79801565d2237421695e136",
+      "md5": "672aa0ea620f02ab28da089ef90e74ac",
+      "bytes": 223820,
+      "mtimeMs": 1797322885987,
+      "uploadedAt": "2026-12-15T08:23:47.309Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b3.mp3": {
-      "sha256": "6b1a026dc70dff3771cd77f19abcf04fa8ef2c9e31f6553e8e8f1814a4e8d958",
-      "md5": "4908faf90b4f0f9a6891fd5668f67fd2",
-      "bytes": 216716,
-      "mtimeMs": 1795993805070,
-      "uploadedAt": "2026-11-30T09:23:47.244Z"
+      "sha256": "8a14c01b3e7828ee163725725228fcd0ffb6aec63cac9c4099f439f9ea25907e",
+      "md5": "67679554f719cdbd906cbf403d26fe11",
+      "bytes": 194732,
+      "mtimeMs": 1797323005158,
+      "uploadedAt": "2026-12-15T08:23:47.365Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b2.mp3": {
-      "sha256": "e866b1c8c74bf57cecae648201cc365dd5461d2aa9464739c239b1360a7d03a5",
-      "md5": "dd4c83a7d6e79ae2f86e5cd5aabe0f2e",
-      "bytes": 216524,
-      "mtimeMs": 1795993804538,
-      "uploadedAt": "2026-11-30T09:23:47.269Z"
+      "sha256": "9bd8a521a8532002a28bb0339667125c7f6b434d6cb165a517ee2f5d8ef2d429",
+      "md5": "0b08c15690b156e650b632795c1b8a65",
+      "bytes": 193004,
+      "mtimeMs": 1797323004689,
+      "uploadedAt": "2026-12-15T08:23:47.361Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_2_b1.mp3": {
-      "sha256": "5dabbd526310f9d5cd309b608170be4056b13b753060ca6b1793976c1764170e",
-      "md5": "c0e2aa39b6df8fb8c1dc5370480f2c16",
-      "bytes": 201836,
-      "mtimeMs": 1795993806539,
-      "uploadedAt": "2026-11-30T09:23:47.272Z"
+      "sha256": "dd743b17556db76de414bce1c7435f34e7b93f4a3cd1bc6c2bcf846d849276bb",
+      "md5": "aa0ac83a9eb7e7ce9aa744314a96add5",
+      "bytes": 156812,
+      "mtimeMs": 1797323006651,
+      "uploadedAt": "2026-12-15T08:23:47.421Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_3_4_prologue.mp3": {
-      "sha256": "e584655c5fcbb450012a6753ec4af322b5a8388bd30f621febe74d8ffdc9cc83",
-      "md5": "7e703be9dee6817bc217c12719bba78d",
-      "bytes": 92108,
-      "mtimeMs": 1797113567755,
-      "uploadedAt": "2026-12-12T22:30:45.136Z"
+      "sha256": "5e77809cd9b26f0142e08f7290f5cf9f59e2e9842ca435a7238be56349f25c43",
+      "md5": "3e582ad153c489008a91f966dd1cb168",
+      "bytes": 79148,
+      "mtimeMs": 1797326993505,
+      "uploadedAt": "2026-12-15T09:31:46.867Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b4.mp3": {
-      "sha256": "288f5c6489c4af38de248eed88790901368ee81acd9960f624be99ef2b013619",
-      "md5": "51ea3cf155f65eb426746101ca50d64a",
-      "bytes": 221612,
-      "mtimeMs": 1795993805543,
-      "uploadedAt": "2026-11-30T09:23:47.291Z"
+      "sha256": "42cfe40379ae55e0f2922a461fef7330a95b49457b488f41d12ce1d57cc3578d",
+      "md5": "e45966b3590f87b589b629b1684279af",
+      "bytes": 207212,
+      "mtimeMs": 1797323005616,
+      "uploadedAt": "2026-12-15T08:23:47.374Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b5.mp3": {
-      "sha256": "9bcd0189b1eb047b8a13e0fe03f869c6ea925431bcde4945524b0d73a16c69b3",
-      "md5": "c9362c1f5f1eb6e5cf6ad1b19b8a3358",
-      "bytes": 219308,
-      "mtimeMs": 1795993805990,
-      "uploadedAt": "2026-11-30T09:23:47.298Z"
+      "sha256": "307b5e875b112f55c7fa1de5f66902b0df944484b12a6560f80a1b3cb0a80a8b",
+      "md5": "bddfdcfd23780ad8c37f1ad545e4c80a",
+      "bytes": 195884,
+      "mtimeMs": 1797323006219,
+      "uploadedAt": "2026-12-15T08:23:47.406Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_prologue.mp3": {
-      "sha256": "1d9131d85ef752fe5ff0750d6e3ef9542fdf28fa8f98bfe1f7be1815996259c8",
-      "md5": "276753b7b4600f10b5716373f622a4ba",
-      "bytes": 84428,
-      "mtimeMs": 1797113568200,
-      "uploadedAt": "2026-12-12T22:30:45.166Z"
+      "sha256": "2b6d3d313d2d90e3cc65fbaf8e3a29a207fb25a26048ff6d84c089ddd1b5f036",
+      "md5": "7c42c9ce1662d9b8536bf17eb8e89e3d",
+      "bytes": 71372,
+      "mtimeMs": 1797326993810,
+      "uploadedAt": "2026-12-15T09:31:46.960Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_2_b2.mp3": {
-      "sha256": "9deae616ff6c281c0b0265f4c9907aadb69f63481cf2165b9d885033241421d3",
-      "md5": "d07b0d97d3193fe33569c8ece2eae41b",
-      "bytes": 218156,
-      "mtimeMs": 1795993807100,
-      "uploadedAt": "2026-11-30T09:23:47.312Z"
+      "sha256": "ca5d40f337684cf62e3b70f15cb9a6af8b94d8390b9934bfcb2cb5133397ede2",
+      "md5": "dcf9c304928129c11aa7c23f48d5c03c",
+      "bytes": 195116,
+      "mtimeMs": 1797323007152,
+      "uploadedAt": "2026-12-15T08:23:47.539Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_2_b4.mp3": {
-      "sha256": "212133a896afe24b52d4fd4230753a7b64bc79676d62c40fe5f4536d6560fc27",
-      "md5": "34fceb8aa3738c5a17e8c16dad1a87e8",
-      "bytes": 204620,
-      "mtimeMs": 1795993808020,
-      "uploadedAt": "2026-11-30T09:23:47.318Z"
+      "sha256": "9bc9cc8f22ab488060e9f8e1c57851518d6ddba6a94c86a4f7d7fc05a8b1fba3",
+      "md5": "e0a7562a247877f68a60bdd6f2467bd1",
+      "bytes": 191372,
+      "mtimeMs": 1797323008072,
+      "uploadedAt": "2026-12-15T08:23:47.483Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_1_b1.mp3": {
-      "sha256": "401530ed972ac64bc58a053e75dc2c8779753c5c0186bfa0272026875f06fa68",
-      "md5": "82d5c906e9312089d344b448ef089045",
-      "bytes": 197132,
-      "mtimeMs": 1795993804047,
-      "uploadedAt": "2026-11-30T09:23:47.327Z"
+      "sha256": "8027125796687b72714cb9bed98a87975521f5bc3adabfe16e3ff12f5e60ab23",
+      "md5": "6b1364b75b4f6575deef6f5e06600c9d",
+      "bytes": 209804,
+      "mtimeMs": 1797323004175,
+      "uploadedAt": "2026-12-15T08:23:47.307Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_2_b3.mp3": {
-      "sha256": "322847762cfad34ef9beb0c7a2e6737c3fa3838f15a423f3a5307819e51faab5",
-      "md5": "d79cc4dc6cccf32b4f4b0f8f25201d4f",
-      "bytes": 187148,
-      "mtimeMs": 1795993807561,
-      "uploadedAt": "2026-11-30T09:23:47.336Z"
+      "sha256": "11a567b617223fb142985463a82493df83b1ec0363ae961ae394bd424e51f637",
+      "md5": "f7df4afd3d57d61ce86619b16c1fb441",
+      "bytes": 175148,
+      "mtimeMs": 1797323007592,
+      "uploadedAt": "2026-12-15T08:23:47.480Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_2_prologue.mp3": {
-      "sha256": "aa9eea9aabb6e075e0673d078bed3dada1ffab89b3a53fdb256d830af8676b96",
-      "md5": "ac599d95c1ff7fc5bb16eaa0e87f03c7",
-      "bytes": 78668,
-      "mtimeMs": 1797113568641,
-      "uploadedAt": "2026-12-12T22:30:45.160Z"
+      "sha256": "bd892d8d8aae6b1fe2b333bdcdba4964bf8a907e37ba5bd0c5dbf6b36db8593a",
+      "md5": "16ff32badfc3890675bf1a7853aa0c17",
+      "bytes": 67436,
+      "mtimeMs": 1797326994090,
+      "uploadedAt": "2026-12-15T09:31:46.992Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_b1.mp3": {
-      "sha256": "ccc7af35bc5537fb5dfcc0fa7d88060eb2de2776e04d71d3aa1b0162b1177d70",
-      "md5": "05c3508ce86d62c05b81247c549ad419",
-      "bytes": 211628,
-      "mtimeMs": 1795993808921,
-      "uploadedAt": "2026-11-30T09:23:47.357Z"
+      "sha256": "55c4689f89fd7af803412ec5ff3502a941f2756fd11ce0967048bb1d6fc82e1f",
+      "md5": "52c0f8d484ff87e2a6f8583126d7b220",
+      "bytes": 192620,
+      "mtimeMs": 1797323009024,
+      "uploadedAt": "2026-12-15T08:23:47.476Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_2_b5.mp3": {
-      "sha256": "1981bdfbe4a20fe30db9d4a559b043850718014c84784e51159d32a8b8eb007d",
-      "md5": "bcfdb105d57aacfae6ca8cfa4aa5aa3e",
-      "bytes": 206828,
-      "mtimeMs": 1795993808470,
-      "uploadedAt": "2026-11-30T09:23:47.364Z"
+      "sha256": "83b25437be6f68d09b8efe2097744a3a9afd34f8129678a1bba689376f28ec7a",
+      "md5": "a3b24ca5302082253f11b3208461be67",
+      "bytes": 168140,
+      "mtimeMs": 1797323008515,
+      "uploadedAt": "2026-12-15T08:23:47.454Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_b3.mp3": {
-      "sha256": "f17bcb4e7eddc90bc0aaf4df0ae5352368bc0401819ef482959b41cdd7772cca",
-      "md5": "8a59e8bd0abdea6c2f78ec41ac0287b5",
-      "bytes": 224396,
-      "mtimeMs": 1795993810160,
-      "uploadedAt": "2026-11-30T09:23:47.374Z"
+      "sha256": "9a91110bc39758edcb76ab797d1cbd97942d47718a81a8e6a6a60f6d2f49f527",
+      "md5": "40a6b3bb9b152da81296b98bdb6806f4",
+      "bytes": 209708,
+      "mtimeMs": 1797323010078,
+      "uploadedAt": "2026-12-15T08:23:47.494Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_b5.mp3": {
-      "sha256": "cde6e491af74bb56cba40a3f48ed85ad5e3b4dc7df94eccc6b17811b27b54d0e",
-      "md5": "513097b8b4314fe136cdb722db33cca5",
-      "bytes": 201068,
-      "mtimeMs": 1795993811069,
-      "uploadedAt": "2026-11-30T09:23:47.386Z"
+      "sha256": "b6c86c8c1f97a8fa3301040020bb3377a2895d8ed86880c6589b69a76a336ca0",
+      "md5": "24df3810e8f0de6670234af7260cc50b",
+      "bytes": 194636,
+      "mtimeMs": 1797323011107,
+      "uploadedAt": "2026-12-15T08:23:47.531Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_b2.mp3": {
-      "sha256": "4d6c54939181f35c3a6074435858cb763dccae576d1f4a6f8cd64e4088c5470d",
-      "md5": "560356dad448b66f0bc253a7de1b797c",
-      "bytes": 228908,
-      "mtimeMs": 1795993809502,
-      "uploadedAt": "2026-11-30T09:23:47.389Z"
+      "sha256": "8d17927cebad04da8e1585603c64fc84f36c1de8ba626f6ec8f5e9754812bf41",
+      "md5": "b033e15b090aaf2567b82de2795eb06a",
+      "bytes": 214604,
+      "mtimeMs": 1797323009537,
+      "uploadedAt": "2026-12-15T08:23:47.475Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_b4.mp3": {
-      "sha256": "72eedd6fe36a81227c603c33d37996038351882512900709893f640eba263a08",
-      "md5": "4e2d68d33fa32c18be77dee54a97989f",
-      "bytes": 208652,
-      "mtimeMs": 1795993810660,
-      "uploadedAt": "2026-11-30T09:23:47.403Z"
+      "sha256": "a4c37ea45a618528236e4e3dbc84b1e049eec2ed8bfbf14f7c2a783080cd7abe",
+      "md5": "d864a785fc92be7d8b41277494733291",
+      "bytes": 212684,
+      "mtimeMs": 1797323010585,
+      "uploadedAt": "2026-12-15T08:23:47.529Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_b2.mp3": {
-      "sha256": "e84bbf7779ce1e6acb41f76d9325f0d1bbbd034cbce430e361986cd25166bb4a",
-      "md5": "9f3bd5886bc9a3c2b1e8b8bf95941748",
-      "bytes": 226028,
-      "mtimeMs": 1795994037885,
-      "uploadedAt": "2026-11-30T09:23:47.409Z"
+      "sha256": "534538cc6aa6efedf15ec0c0922df34f380e3f4e0152c804216f692b30a6a72e",
+      "md5": "18c1b805aeddb4f1d04631a228f09414",
+      "bytes": 212300,
+      "mtimeMs": 1797323012317,
+      "uploadedAt": "2026-12-15T08:23:47.552Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_b4.mp3": {
-      "sha256": "5f4d5868410589e861bb64218f12f9da653c955dc7352de5c2eb34076662f6b7",
-      "md5": "fbb13b0a6709c814fd3e8c493d06e212",
-      "bytes": 211628,
-      "mtimeMs": 1795994041024,
-      "uploadedAt": "2026-11-30T09:23:47.416Z"
+      "sha256": "ba1c0439008f466fde561f4d2bb72baeebf97f7a21b0073a534d25263ecf5c52",
+      "md5": "68698f589f792f74b0c5bdb00726bc13",
+      "bytes": 194060,
+      "mtimeMs": 1797323013298,
+      "uploadedAt": "2026-12-15T08:23:47.603Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_b1.mp3": {
-      "sha256": "2179273e5a6c98cf9d124b83aee1e6077feaf1465bdd67cdea0e51af97a544b0",
-      "md5": "e9cd6ed29d73f9ee7ae0121d928e2054",
-      "bytes": 233708,
-      "mtimeMs": 1795994035746,
-      "uploadedAt": "2026-11-30T09:23:47.424Z"
+      "sha256": "c6697b01f38c3d60972efd867cbe2f010be0b64de6d2dfb237942ea1142e886e",
+      "md5": "375a9caaa7474b4fbd3c459523187920",
+      "bytes": 211052,
+      "mtimeMs": 1797323011730,
+      "uploadedAt": "2026-12-15T08:23:47.527Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_3_prologue.mp3": {
-      "sha256": "fe4d68879c650fde486c5e19f1d6f349af1541a537238420694779dde6361e00",
-      "md5": "524c29d02b3d4ae02bb094007bfd98fc",
-      "bytes": 81740,
-      "mtimeMs": 1797113587569,
-      "uploadedAt": "2026-12-12T22:30:45.183Z"
+      "sha256": "de5f746c2a39a74dddd364729cb16fb82fde36e5287c62a739ee01d1e87f0f86",
+      "md5": "f13931cd46100ee1cb76a0ef383fcb08",
+      "bytes": 68108,
+      "mtimeMs": 1797326994392,
+      "uploadedAt": "2026-12-15T09:31:46.992Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_b3.mp3": {
-      "sha256": "e732e233b2d03c5444eb9c107779e10bf6f94dce9acf5ecbd27a36bbbba87c38",
-      "md5": "7d61d50eafbc63f0d683a2d90e2a8071",
-      "bytes": 204236,
-      "mtimeMs": 1795994038804,
-      "uploadedAt": "2026-11-30T09:23:47.446Z"
+      "sha256": "689ef01e0f57e08dfd39b604d1c13f747d45a0162572ecf0978ead06ff09ea42",
+      "md5": "88e196afca7a117e9f02e195543ee746",
+      "bytes": 185420,
+      "mtimeMs": 1797323012789,
+      "uploadedAt": "2026-12-15T08:23:47.619Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_b5.mp3": {
-      "sha256": "b0bfeee7d5e335365c27094544f4dc966bfe77ceadcd22630d0ac1be2764036e",
-      "md5": "ce2e418ca1ee87025124afbde0eec59f",
-      "bytes": 200780,
-      "mtimeMs": 1795994042123,
-      "uploadedAt": "2026-11-30T09:23:47.454Z"
+      "sha256": "efe4d4eadaf3c43c3ce2a8ed4106eb637b35b11461de0820b30d97865c9014f1",
+      "md5": "7ae08b75953b6e538a49f8c1933810fc",
+      "bytes": 187532,
+      "mtimeMs": 1797323013778,
+      "uploadedAt": "2026-12-15T08:23:47.664Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_4_4_prologue.mp3": {
-      "sha256": "908960fb875e662b94befc565b2438b62a1d5351b13554da27207b46b706c2a7",
-      "md5": "2b9b5821a876cc0216419dba3b67fa21",
-      "bytes": 97868,
-      "mtimeMs": 1797113588045,
-      "uploadedAt": "2026-12-12T22:30:45.202Z"
+      "sha256": "070d9d7f33f4b6ad310af2b7eaee6a0e73ac421ad58d2e8023dc6af3da3b93df",
+      "md5": "d345a41e4373eb501dd66bedd8b6fcb6",
+      "bytes": 73484,
+      "mtimeMs": 1797326994690,
+      "uploadedAt": "2026-12-15T09:31:46.992Z"
     },
     "audio/reading/australia/r2.mp3": {
       "sha256": "13cad2ec15aa31da71fffa8d1f05480a5cb1b4ea721e9b1a595544aa791095a0",
@@ -16951,11 +16951,11 @@
       "uploadedAt": "2026-11-30T09:23:47.558Z"
     },
     "audio/lessons/weimar_nazi_germany/timings.json": {
-      "sha256": "3b5151e5ee5b4ba0159589f86bd692da62c97bdbefd4cbe6ae4de89619a23110",
-      "md5": "090a8dee88b883ab9c8e7119b5c1699a",
-      "bytes": 28546,
-      "mtimeMs": 1797114347815,
-      "uploadedAt": "2026-12-12T22:30:45.194Z"
+      "sha256": "2e7fd1336ba96eb543311b7f4fdcf9de83005dac2d6a538c0d5bda9f7c7c2731",
+      "md5": "8802d89a512526e72abce044e4d0208a",
+      "bytes": 29053,
+      "mtimeMs": 1797327083488,
+      "uploadedAt": "2026-12-15T09:31:46.993Z"
     },
     "audio/reading/first_british_empire/r2.mp3": {
       "sha256": "7cd6d5c36c52825e24f8c4923db2eb2facad279cde4248dcea3a6b86a58b846c",
@@ -25361,7 +25361,7 @@
       "sha256": "c5865142b25c4508d1536bc80a4ff71b8f54fcfa7a30478754af763048260192",
       "md5": "55d3581fb6caf85e521cfb34ec29352d",
       "bytes": 6969,
-      "mtimeMs": 1797293493908,
+      "mtimeMs": 1797326908278,
       "uploadedAt": "2026-11-30T09:24:06.447Z"
     },
     "audio/sources/anglo_saxon_norman/lesson_8_sE.mp3": {
@@ -27356,7 +27356,7 @@
       "sha256": "71692a77859dba20a830332ae7799465bc7847e76685cdd4647e817b86b499ae",
       "md5": "145fda28cffe873aaa16868c3c577403",
       "bytes": 24306,
-      "mtimeMs": 1797114146144,
+      "mtimeMs": 1797328360707,
       "uploadedAt": "2026-12-12T22:30:47.837Z"
     },
     "audio/sources/edexcel_medicine/root_xams_3_section_a_questions_3_s1.mp3": {
@@ -33999,7 +33999,7 @@
       "sha256": "596b92453b536b721cdb4e26b7d21e6359cbfc9b8c0c17fdf15ebf539056e706",
       "md5": "731ae8e132e6cbf0638a9a0f819dafc5",
       "bytes": 25470,
-      "mtimeMs": 1797114358716,
+      "mtimeMs": 1797327091454,
       "uploadedAt": "2026-12-06T07:27:56.028Z"
     },
     "audio/visual_sheets/american_west/l02_takeaway.mp3": {
@@ -64649,11 +64649,11 @@
       "uploadedAt": "2026-12-05T12:16:16.252Z"
     },
     "audio/source_tours/aqa_america_opportunity_unit_cover_score.mp3": {
-      "sha256": "a46217ec6bae3056cc55d1ea867cbcc632a8ef5038f099443d41d623f00e1714",
-      "md5": "fdc2855a385f96a5ad559ebb78d5f7fc",
-      "bytes": 1545761,
-      "mtimeMs": 1796472782549,
-      "uploadedAt": "2026-12-05T12:16:16.257Z"
+      "sha256": "61d4d1a0b1112f0b626c49ac3f0ca4e5bc2b1cc4d098cc959e391a76deb79ad7",
+      "md5": "019d7521152cb672e629a715c43ef863",
+      "bytes": 2067061,
+      "mtimeMs": 1797326834656,
+      "uploadedAt": "2026-12-15T09:31:47.028Z"
     },
     "audio/source_tours/aqacw_l01_banner.mp3": {
       "sha256": "51954e7b83b13e0ff1b13041584243ff777e65bedef6124a05a560868cb6c939",
@@ -64719,11 +64719,11 @@
       "uploadedAt": "2026-12-05T12:16:16.355Z"
     },
     "audio/source_tours/aqa_america_opportunity_unit_cover_voice.mp3": {
-      "sha256": "e9f53376791b626431c37d50f122bb01803258a6a4cea50f415d1cd05e4fb160",
-      "md5": "d1a72a282b475a3469d1b790a28a1b46",
-      "bytes": 1030508,
-      "mtimeMs": 1796472737909,
-      "uploadedAt": "2026-12-05T12:16:16.357Z"
+      "sha256": "1e14ef64d090730cc5dfef0a573368dc2f4d17c775a6a48c1e1baf8f436b9980",
+      "md5": "9f4fe0e9bb787c7f2694d9f46f8a1040",
+      "bytes": 1378220,
+      "mtimeMs": 1797326803995,
+      "uploadedAt": "2026-12-15T09:31:46.993Z"
     },
     "audio/source_tours/aqacw_l03_src_a.mp3": {
       "sha256": "00826265dc9d9e00dbc5e8c71fa6477e0860b624ea5ab4f515e1a0d2cdf3b0cc",
@@ -64908,11 +64908,11 @@
       "uploadedAt": "2026-12-05T12:19:07.426Z"
     },
     "audio/source_tours/aqacw_unit_cover_voice.mp3": {
-      "sha256": "d1405cb1fc7d654a2a83f1e7603301f332655ed60939adaf335e8ffefaff436f",
-      "md5": "74ca5481d8b19748e368e3008ae2e9cc",
-      "bytes": 1194668,
-      "mtimeMs": 1796473424664,
-      "uploadedAt": "2026-12-05T12:19:07.427Z"
+      "sha256": "07a0b3b941dd8880d5799b2260acd10d5d8bf0d843513390548c1f634909536b",
+      "md5": "4b8b28522a22b6426f012a90d5137744",
+      "bytes": 1459052,
+      "mtimeMs": 1797326900714,
+      "uploadedAt": "2026-12-15T09:31:47.247Z"
     },
     "audio/visual_sheets/aqa_america_opportunity/l01_cinema.mp3": {
       "sha256": "f3aa996c745bfc1752ca1e428a3c1adc6767c56d8c73fad2b7a57bfd10a55b9e",
@@ -65468,11 +65468,11 @@
       "uploadedAt": "2026-12-12T22:30:46.867Z"
     },
     "audio/source_tours/aqacw_unit_cover_score.mp3": {
-      "sha256": "d05b40b10768a26b898f9fb00ebe0e551afd9c2f52d408cad0c8f5f157d28e48",
-      "md5": "cef5b5ad0c2cb8bef49cf68acf11413d",
-      "bytes": 1791835,
-      "mtimeMs": 1796473438485,
-      "uploadedAt": "2026-12-05T12:27:40.981Z"
+      "sha256": "c3aae1b48bc71502cdc1c4cfcb75a7be729ea0ba2f0938f1fa718edea15586c1",
+      "md5": "e423bfa5779b9bc1c3530f8e4a982cfa",
+      "bytes": 2188373,
+      "mtimeMs": 1797326937393,
+      "uploadedAt": "2026-12-15T09:31:47.379Z"
     },
     "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_sB.mp3": {
       "sha256": "82c20520b2cb901634a60a0f4ab2b915ae218853868ce0620ed9043672794f39",
@@ -68100,11 +68100,11 @@
       "uploadedAt": "2026-12-05T18:20:35.220Z"
     },
     "audio/source_tours/aqanorm_unit_cover_voice.mp3": {
-      "sha256": "055b663e42ba0d2c02efbf00c13acc58a936eef37a4b05d1832ef1828bdfc947",
-      "md5": "6c7a8ac309abc5f43c8dfd9ab5f80c3a",
-      "bytes": 1162412,
-      "mtimeMs": 1796494219110,
-      "uploadedAt": "2026-12-05T18:20:35.237Z"
+      "sha256": "24e7a1356f39f7cef49c884a74e8efb3819be420360892713db469ca27a30495",
+      "md5": "de9fac92513ca980503a215294ae109a",
+      "bytes": 1332524,
+      "mtimeMs": 1797324159200,
+      "uploadedAt": "2026-12-15T08:43:55.428Z"
     },
     "audio/visual_sheets/aqa_norman_england/l02_cinema.mp3": {
       "sha256": "e942962f020c48a3f940363eaf5200ed856ee05e490a93c6f53d41666ca31c63",
@@ -68121,11 +68121,11 @@
       "uploadedAt": "2026-12-05T18:20:35.248Z"
     },
     "audio/source_tours/aqanorm_unit_cover_score.mp3": {
-      "sha256": "8d364fedb1bfb8ad9e982b734d98fbc8e2b702a7386dc5f0ed495897ea18bf5f",
-      "md5": "6ba5f083d3e120db1c229d1786508fe6",
-      "bytes": 1743247,
-      "mtimeMs": 1796494265899,
-      "uploadedAt": "2026-12-05T18:20:35.248Z"
+      "sha256": "5a3495b5fb2e830754b50d228754a51c37fea59b900da77b4009e86f22c877ec",
+      "md5": "e9c8076d1e83dc5fe7a196ba76a1609e",
+      "bytes": 1998411,
+      "mtimeMs": 1797324191009,
+      "uploadedAt": "2026-12-15T08:43:55.416Z"
     },
     "audio/source_tours/aqanorm_l13_banner.mp3": {
       "sha256": "9fa9b7e313e9bef20c464dfa886f9d23025d4d3a47a765b47ac858fa95752637",
@@ -68863,11 +68863,11 @@
       "uploadedAt": "2026-12-05T18:44:21.175Z"
     },
     "audio/source_tours/russia_soviet_union_unit_cover_score.mp3": {
-      "sha256": "f6d81de33ad29d55c452bdec94ba89e5545f2140222fa03762348aada43982e2",
-      "md5": "176538ae1be3e737a5a5bb4f8b135b0b",
-      "bytes": 1251413,
-      "mtimeMs": 1796496091370,
-      "uploadedAt": "2026-12-05T18:44:21.178Z"
+      "sha256": "ce9c8fb784e37c557e8ee01d02b27f0940ca4d818face21e474f53cd628f7170",
+      "md5": "4fe84478e60b383fddceb6672f7541ca",
+      "bytes": 1921924,
+      "mtimeMs": 1797323835076,
+      "uploadedAt": "2026-12-15T08:43:55.585Z"
     },
     "audio/source_tours/rsu_l16_cameo.mp3": {
       "sha256": "056eb5b2e19aff19736e1638674e83e00abeeb1cf2d16af70282a270ea4e58ca",
@@ -68919,11 +68919,11 @@
       "uploadedAt": "2026-12-05T18:44:21.259Z"
     },
     "audio/source_tours/russia_soviet_union_unit_cover_voice.mp3": {
-      "sha256": "43aad3e9d47e266fa897325968406c85eb76cb2b1c44594d70c37702d46103c6",
-      "md5": "e8958ad48b2290655a1f9dcd337a0548",
-      "bytes": 834284,
-      "mtimeMs": 1796496035372,
-      "uploadedAt": "2026-12-05T18:44:21.309Z"
+      "sha256": "03351e60ebc1f631741278d1758dfa10644b49af4d4ccce071ae31d82ada91e3",
+      "md5": "215e11e555a15ed1e6409de41bbabf0e",
+      "bytes": 1281452,
+      "mtimeMs": 1797323800279,
+      "uploadedAt": "2026-12-15T08:43:55.544Z"
     },
     "audio/visual_sheets/richard_and_john/l01_s6.mp3": {
       "sha256": "3d7986ecb96b7f58848542963058935bd25909d718658bd34e98d13b74fd3ec7",
@@ -176565,11 +176565,11 @@
       "uploadedAt": "2026-12-12T22:30:37.332Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_11_prologue.mp3": {
-      "sha256": "45ea993924b79c7907d1e6ab70de74978d1cf1650a335de661fbebdb7702d720",
-      "md5": "12d360b7fd9de6035916f377a7c5473b",
-      "bytes": 70412,
-      "mtimeMs": 1797292312780,
-      "uploadedAt": "2026-12-14T23:52:45.118Z"
+      "sha256": "3bb8da8925115d784050a1aa35749fa51c75f31be0e9fbfa20a7a7d71c12927e",
+      "md5": "24ff97fcc6302992b16c7d99d9222f5a",
+      "bytes": 75308,
+      "mtimeMs": 1797326902334,
+      "uploadedAt": "2026-12-15T09:31:46.584Z"
     },
     "audio/lessons/american_west/lesson_5_prologue.mp3": {
       "sha256": "0a0d09bbec4f24fa59d8747412171aac0a8436e80ae10f6e8e981e0fe37bae48",
@@ -176607,18 +176607,18 @@
       "uploadedAt": "2026-12-12T22:30:37.363Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_1_prologue.mp3": {
-      "sha256": "f86f0f1278f1ac775ec19423ae432b623d415da85b4efdb80d6efdf2464bd7bc",
-      "md5": "4dd497805ab3acfdc9887bcfd729803c",
-      "bytes": 83468,
-      "mtimeMs": 1797292320364,
-      "uploadedAt": "2026-12-14T23:52:45.136Z"
+      "sha256": "08736c1c8989a106a2375cc71fc0ed8ae16cbff34915f91b7dace50183b7e18e",
+      "md5": "5ef08047a4e92e94a19ed935c2922f59",
+      "bytes": 75308,
+      "mtimeMs": 1797326876351,
+      "uploadedAt": "2026-12-15T09:31:46.592Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_10_prologue.mp3": {
-      "sha256": "8ad451896f6bf600d8462dffc4e40555d0716945296f6c86b92d8d7f6142b2db",
-      "md5": "40497f9ab257ca592f7df5151983b301",
-      "bytes": 82604,
-      "mtimeMs": 1797292323214,
-      "uploadedAt": "2026-12-14T23:52:45.017Z"
+      "sha256": "6f140ce2173b9b31a58b676861965813887d2184f2e0095d59837c3e20280e6c",
+      "md5": "bee2963703023797c8a01054a0b7a63d",
+      "bytes": 70412,
+      "mtimeMs": 1797326901940,
+      "uploadedAt": "2026-12-15T09:31:46.582Z"
     },
     "audio/lessons/american_west/lesson_7_prologue.mp3": {
       "sha256": "84301f6dfb240adbefcc557ad2784e9bd78d3672daac978cab8275cf3e6b998b",
@@ -176635,32 +176635,32 @@
       "uploadedAt": "2026-12-12T22:30:37.357Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_3_prologue.mp3": {
-      "sha256": "7fef46028229171c63ae82d3883647cd378058854c2c9af788b0e76628e4f210",
-      "md5": "956dc724fcdaf72dc5e1143ea2fff500",
-      "bytes": 87308,
-      "mtimeMs": 1797292320695,
-      "uploadedAt": "2026-12-14T23:52:45.119Z"
+      "sha256": "9830f32509a6af42ae1661cdc591e7f4e80264c49ea6188214ff956c9e530a1a",
+      "md5": "6e8d8c60951e5400811c0db89bf1e290",
+      "bytes": 62156,
+      "mtimeMs": 1797326876904,
+      "uploadedAt": "2026-12-15T09:31:46.713Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_9_prologue.mp3": {
-      "sha256": "74d808c909b8266ecd8b7499684ae2fef8ddc76e17cd7fe11d4a8870d6b72ddb",
-      "md5": "71e9ad7b49a960f7ec58a95b9c996a02",
-      "bytes": 74828,
-      "mtimeMs": 1797113592023,
-      "uploadedAt": "2026-12-12T22:30:37.536Z"
+      "sha256": "a863b5e9b7c3d42055646cf86e4220a7fa56af9c33b3ec28752eecf8cb2663aa",
+      "md5": "6eb10515b25e95132b7e71b00cac2126",
+      "bytes": 62156,
+      "mtimeMs": 1797326901644,
+      "uploadedAt": "2026-12-15T09:31:46.574Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_2_prologue.mp3": {
-      "sha256": "5e02c9e651a89e0bb2aa4c1ee92c7b28e1ae03ad97b221768247a8d8e9fa7525",
-      "md5": "5eee2d73e6ed56bd64df4cb0c39bcb6c",
-      "bytes": 85388,
-      "mtimeMs": 1797113570198,
-      "uploadedAt": "2026-12-12T22:30:37.461Z"
+      "sha256": "7e1622cb7325468aadd71d2ca3c4f18419a144cc96e14bd83ae1c094083c3100",
+      "md5": "f092db7d7dc8742bcfe637eb0141cae4",
+      "bytes": 65996,
+      "mtimeMs": 1797326876629,
+      "uploadedAt": "2026-12-15T09:31:46.618Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_4_prologue.mp3": {
-      "sha256": "a994f1eda1b9b947f457ce5d1d883df2aeb284ccf0238963de3be5f746178959",
-      "md5": "4eeb43f9cb64370237b4743ce15b9185",
-      "bytes": 78572,
-      "mtimeMs": 1797292321131,
-      "uploadedAt": "2026-12-14T23:52:45.098Z"
+      "sha256": "0e53aa726c29ba1817a5c21ea8e4e05f78f515f1165cbbaeb287bcf0c7a40e85",
+      "md5": "05f02bd32264b4a75de478302f2d37ca",
+      "bytes": 61676,
+      "mtimeMs": 1797326877207,
+      "uploadedAt": "2026-12-15T09:31:46.826Z"
     },
     "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_prologue.mp3": {
       "sha256": "063d9cf14d2627b64311e5d0f2ab0a7eab9e9371c9bf51753818569aa6a19c40",
@@ -176705,32 +176705,32 @@
       "uploadedAt": "2026-12-12T22:30:37.658Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_6_prologue.mp3": {
-      "sha256": "8ec91d5fd9a7fdf666c7818f096b0a58fa5fda122bc1d3b358627a9cf709cfc8",
-      "md5": "b8ce949231786335de9e1ad1c12f6319",
-      "bytes": 84236,
-      "mtimeMs": 1797292321998,
-      "uploadedAt": "2026-12-14T23:52:45.026Z"
+      "sha256": "ae1d63b4072a480c6f527d6053a4ff8155118a6ae2163ea417364446021c8c3f",
+      "md5": "ce1c382d61d0ba6d4c957815ca18ce4f",
+      "bytes": 67820,
+      "mtimeMs": 1797326877780,
+      "uploadedAt": "2026-12-15T09:31:46.641Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_12_prologue.mp3": {
-      "sha256": "c046e39c9312c5c173d8834301fc1cbe954561beeabfb0a833163ddd0affbc4f",
-      "md5": "88a77496abca2ac239491ce1adc926ee",
-      "bytes": 74636,
-      "mtimeMs": 1797293488318,
-      "uploadedAt": "2026-12-15T00:16:42.018Z"
+      "sha256": "a27e2905fcc1d46a0c8c4660e2d438add38e2c913ca9be9dae1448eae9bab045",
+      "md5": "052c9b1f66e185f5805873c66ef5d6b7",
+      "bytes": 68588,
+      "mtimeMs": 1797326902655,
+      "uploadedAt": "2026-12-15T09:31:46.990Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_7_prologue.mp3": {
-      "sha256": "9308f2523d4cc36d83cb4adb0632cca6fb612663bf5e7c00819906f8be778098",
-      "md5": "d4b20e266e29328f5ba763ed671bb2de",
-      "bytes": 76364,
-      "mtimeMs": 1797292322472,
-      "uploadedAt": "2026-12-14T23:52:45.128Z"
+      "sha256": "abc0ebda9ac60564ce8abdc8b3219c526bbcb635b6f39a517cbda10c9ec8f264",
+      "md5": "ca0e5f5b765c715bf25082ddbb4f79b0",
+      "bytes": 67148,
+      "mtimeMs": 1797326878069,
+      "uploadedAt": "2026-12-15T09:31:46.625Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_5_prologue.mp3": {
-      "sha256": "eef3b6825c431997ed81ac921ed5e27c74bba6c2eadd4f2de62083a8eec3069a",
-      "md5": "f31d08ea5e99dc689ef8cfdc715f5fc0",
-      "bytes": 82796,
-      "mtimeMs": 1797292321520,
-      "uploadedAt": "2026-12-14T23:52:45.110Z"
+      "sha256": "3ac55d29c5a05f0a02ad24e196e3c95db3518867707e83acc472878d0b305b5c",
+      "md5": "f4cc77f151d1832c2fec1f86a7133669",
+      "bytes": 66668,
+      "mtimeMs": 1797326877492,
+      "uploadedAt": "2026-12-15T09:31:46.597Z"
     },
     "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_prologue.mp3": {
       "sha256": "b096d5b26d67d4d8928bd9044e958f155a70ecdd3bbd617d5f78c08c8345de7e",
@@ -176754,11 +176754,11 @@
       "uploadedAt": "2026-12-12T22:30:37.701Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_8_prologue.mp3": {
-      "sha256": "607a0dbe78e739e47da06acae7a2fe2f92e5ddd0ea9f59ccdf0bd2f642d82ff9",
-      "md5": "f1d5fe61fb8b1c409bdfad879a2c5835",
-      "bytes": 79916,
-      "mtimeMs": 1797292322846,
-      "uploadedAt": "2026-12-14T23:52:45.135Z"
+      "sha256": "1566a4cc2d81ee16726d0836aa871a5e3812f15d221e731bb13705d94fb78b34",
+      "md5": "d385330549c4cf9f7b065f6d1ff05b12",
+      "bytes": 71372,
+      "mtimeMs": 1797326878368,
+      "uploadedAt": "2026-12-15T09:31:46.633Z"
     },
     "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_prologue.mp3": {
       "sha256": "9c6073629ef105e785d7a78f2a57ac145e6072443ff4b7ec0f57e64d5d246630",
@@ -190369,11 +190369,11 @@
       "uploadedAt": "2026-12-12T22:30:45.310Z"
     },
     "audio/source_tours/aqaca_unit_cover_voice.mp3": {
-      "sha256": "e0ea1fb43dc364e7cb6dc1c0628ec8734337f054c0cdb98a909134c15f0a8deb",
-      "md5": "97b0d013b58a2fa7372e77aae5fdfb0c",
-      "bytes": 781676,
-      "mtimeMs": 1797113082193,
-      "uploadedAt": "2026-12-12T22:30:45.315Z"
+      "sha256": "358d2749eede78ad638b04318efbfbf9ae5c3dcef8cc80a12496937172cf2855",
+      "md5": "06f82690e34fee3d9978a0f554bfea28",
+      "bytes": 1604972,
+      "mtimeMs": 1797326791227,
+      "uploadedAt": "2026-12-15T09:31:47.150Z"
     },
     "audio/source_tours/aqaeliz_l01_src_b.mp3": {
       "sha256": "e133d58393f7a1c71f2f346ab586e6545b5a58cca41770dc7f98960c64b17cfd",
@@ -190390,11 +190390,11 @@
       "uploadedAt": "2026-12-12T23:37:00.466Z"
     },
     "audio/source_tours/aqaca_unit_cover_score.mp3": {
-      "sha256": "73badc5a868ddf128fdb4876d9781e260f26ac78a9fdd9910138086f86fd487f",
-      "md5": "ba9bd47df1b6028ee2ee38ffc52f1e12",
-      "bytes": 1172419,
-      "mtimeMs": 1797113114743,
-      "uploadedAt": "2026-12-12T22:30:45.358Z"
+      "sha256": "95bbe437128a51a3c091941dc20cc0a524083df3ceab4d07601058e19da45c9e",
+      "md5": "f62fe6376e25bf9e1cfe51fd30e6d9d8",
+      "bytes": 2407175,
+      "mtimeMs": 1797326826477,
+      "uploadedAt": "2026-12-15T09:31:47.130Z"
     },
     "audio/source_tours/aqaeliz_l04_src_b.mp3": {
       "sha256": "9871d777dfcb9a0f2ac24aa2ab9288eb01389445c2c6dcfc204b887dde5e2b91",
@@ -193540,11 +193540,11 @@
       "uploadedAt": "2026-12-12T23:17:04.473Z"
     },
     "audio/source_tours/maos_china_unit_cover_voice.mp3": {
-      "sha256": "7b8861981b6d64dc38f0cbe2fb642e8813be66c7753dd242ca0854cabcfbcf4e",
-      "md5": "919a344a8823b3b4b458f29b3aff6131",
-      "bytes": 867116,
-      "mtimeMs": 1797117375788,
-      "uploadedAt": "2026-12-12T23:17:04.486Z"
+      "sha256": "31701cceacf07b7c09b22e34d166903f84fda3e1993f1af736b329766acecda3",
+      "md5": "2b72ea4ffa29ca39d737286d0e5d2e8e",
+      "bytes": 1371692,
+      "mtimeMs": 1797323951357,
+      "uploadedAt": "2026-12-15T08:43:55.494Z"
     },
     "audio/source_tours/mc_l03_banner.mp3": {
       "sha256": "bedd8bad46976299bfebc9693bc0c409937d40efdf05d4eca8f45c06c9be7941",
@@ -193568,11 +193568,11 @@
       "uploadedAt": "2026-12-12T23:17:04.565Z"
     },
     "audio/source_tours/maos_china_unit_cover_score.mp3": {
-      "sha256": "08c91720cfc8d4d8385bfcc1ad707b89d525354e1f82f664fd1ede985745d907",
-      "md5": "9d9fc9c01a498c587b23b111ff371e4a",
-      "bytes": 1300315,
-      "mtimeMs": 1797117411624,
-      "uploadedAt": "2026-12-12T23:17:04.574Z"
+      "sha256": "6c74da36788563becdf4aff7d2cecd496a96fe35398b3d3eb55d8f2ecc8e5a2c",
+      "md5": "08aecd4fda303a1c7606c1bf3ffbdc7b",
+      "bytes": 2057343,
+      "mtimeMs": 1797323991604,
+      "uploadedAt": "2026-12-15T08:43:55.493Z"
     },
     "audio/source_tours/mc_l07_banner.mp3": {
       "sha256": "36efb7bcd89cac1260327ee5a3884b28481670c0a6aeae063f6b3f9d0b04617f",
@@ -195190,6 +195190,202 @@
       "bytes": 1386092,
       "mtimeMs": 1797293919502,
       "uploadedAt": "2026-12-15T00:19:22.686Z"
+    },
+    "audio/source_tours/american_west_unit_cover_voice.mp3": {
+      "sha256": "3d78e09c26155e22141e4739f54c722d1c0c512bc5cbd341346f248be0a08797",
+      "md5": "74bd647c33fe5ae1fd2727c80426d5b3",
+      "bytes": 1363436,
+      "mtimeMs": 1797323953013,
+      "uploadedAt": "2026-12-15T08:43:55.331Z"
+    },
+    "audio/source_tours/american_west_unit_cover_score.mp3": {
+      "sha256": "877254af07978446a3a2249416f52c76758a0fcb214cb0491c747a24547863b3",
+      "md5": "32f8ff142b844d8751fefd59fe1fcea4",
+      "bytes": 2044804,
+      "mtimeMs": 1797323994519,
+      "uploadedAt": "2026-12-15T08:43:55.332Z"
+    },
+    "audio/source_tours/gcse_cold_war_unit_cover_voice.mp3": {
+      "sha256": "19c84965b439f98bf3ff806f482d76ad5ba69b6ebc01e719694df9c561b3edbe",
+      "md5": "b0aecb2ac9c91bcdb9f90ad40993353a",
+      "bytes": 1323116,
+      "mtimeMs": 1797323796756,
+      "uploadedAt": "2026-12-15T08:43:55.352Z"
+    },
+    "audio/source_tours/usa_unit_cover_voice.mp3": {
+      "sha256": "b161e20cb2b7509e36834d9e43ddc5c3e2ea17384e4cf718ddf503852d70ba52",
+      "md5": "e4ff917df0df63ad9c072e6066ec8b65",
+      "bytes": 1134956,
+      "mtimeMs": 1797324163411,
+      "uploadedAt": "2026-12-15T08:43:55.494Z"
+    },
+    "audio/source_tours/gcse_cold_war_unit_cover_score.mp3": {
+      "sha256": "ec8af4cf1bad0bbd78fffab6544dcde18d8d0be830e472a2e84b43281065fb6d",
+      "md5": "ed6e3afb0cf618f50c967b2bb85c2638",
+      "bytes": 1984305,
+      "mtimeMs": 1797323834915,
+      "uploadedAt": "2026-12-15T08:43:55.498Z"
+    },
+    "audio/source_tours/usa_unit_cover_score.mp3": {
+      "sha256": "281584814eaa489435294fec2ffa5ae1c627905cb25950799e03c18911d12570",
+      "md5": "ab1c2d69aa5145a08f5513d6e4af9d91",
+      "bytes": 1702182,
+      "mtimeMs": 1797324200657,
+      "uploadedAt": "2026-12-15T08:43:55.499Z"
+    },
+    "audio/source_tours/aqa_elizabethan_england_unit_cover_voice.mp3": {
+      "sha256": "2bc9690735956d6efb153bde09a71cab68fcf1cc10666ffbd30e19ee73de71a0",
+      "md5": "423d03389537a7e4e515e587916ae822",
+      "bytes": 1393772,
+      "mtimeMs": 1797325581065,
+      "uploadedAt": "2026-12-15T09:12:35.162Z"
+    },
+    "audio/source_tours/aqa_power_people_unit_cover_voice.mp3": {
+      "sha256": "fd83985240ced30589b467abe3a01a1cc018848d4511a97f3fe8f8ed5b29ed24",
+      "md5": "29aedee4b31eb0e9990eb775eacd0595",
+      "bytes": 1245740,
+      "mtimeMs": 1797325898881,
+      "uploadedAt": "2026-12-15T09:12:35.210Z"
+    },
+    "audio/source_tours/aqa_migration_empires_unit_cover_score.mp3": {
+      "sha256": "f5c3184035cd00472062867814a1788dab0f0086c573b2202c4fa6aa13a5c994",
+      "md5": "03a8737d3385a0f557662e75cfaabaaa",
+      "bytes": 1940419,
+      "mtimeMs": 1797325603973,
+      "uploadedAt": "2026-12-15T09:12:35.254Z"
+    },
+    "audio/source_tours/aqa_health_people_unit_cover_score.mp3": {
+      "sha256": "46851c2c64e6f42e7e9d3c9b2cf8e9d8bd01079ee4a34cc28801d3210499b24f",
+      "md5": "79f65c2f27518f6b4651bbc7be9c86e0",
+      "bytes": 2164863,
+      "mtimeMs": 1797325760051,
+      "uploadedAt": "2026-12-15T09:12:35.274Z"
+    },
+    "audio/source_tours/aqa_health_people_unit_cover_voice.mp3": {
+      "sha256": "62c27c6bb32f33e1e1ce58610662b4c27090687be30b64986ed199f70b329de0",
+      "md5": "6664e5cf497028925159b77e71db7f12",
+      "bytes": 1443308,
+      "mtimeMs": 1797325717023,
+      "uploadedAt": "2026-12-15T09:12:35.299Z"
+    },
+    "audio/source_tours/aqa_germany_unit_cover_score.mp3": {
+      "sha256": "81a1a6784bc960503e3e8aab302efeda6b26ed7105d74daee4197ff224527faa",
+      "md5": "67715b9d79e20d081c12b4986bc9cf24",
+      "bytes": 2127247,
+      "mtimeMs": 1797325880186,
+      "uploadedAt": "2026-12-15T09:12:35.308Z"
+    },
+    "audio/source_tours/aqa_migration_empires_unit_cover_voice.mp3": {
+      "sha256": "a6abded7f2183789eeb75f3a90d469fe0b2d9cf5b256c80c01ecf41777123a0e",
+      "md5": "2a3b6635c9d282d35cb397ed4f78b908",
+      "bytes": 1293740,
+      "mtimeMs": 1797325561156,
+      "uploadedAt": "2026-12-15T09:12:35.332Z"
+    },
+    "audio/source_tours/aqa_elizabethan_england_unit_cover_score.mp3": {
+      "sha256": "51f17eb5dc5e95775daf763ef787df7c3495c5bc13b334d205bd054a618a9fdc",
+      "md5": "2cefda8e8dc7fb9543befdf79e9c9e65",
+      "bytes": 2090257,
+      "mtimeMs": 1797325623290,
+      "uploadedAt": "2026-12-15T09:12:35.368Z"
+    },
+    "audio/source_tours/aqa_power_people_unit_cover_score.mp3": {
+      "sha256": "ad4727f06a227784cdbb7b62be95bce29dbbc3597b9fa69b343492834af15175",
+      "md5": "7b284d0c4d754585f78192502516ef54",
+      "bytes": 1868635,
+      "mtimeMs": 1797325941306,
+      "uploadedAt": "2026-12-15T09:12:35.419Z"
+    },
+    "audio/source_tours/aqa_germany_unit_cover_voice.mp3": {
+      "sha256": "e0ff14fec0e8dfb7b7aacb897417b75d40f605b7a2b61536e05a0ee40a590d8b",
+      "md5": "cfeb873a6807f689a8477c0d4066b2cf",
+      "bytes": 1418348,
+      "mtimeMs": 1797325840363,
+      "uploadedAt": "2026-12-15T09:12:35.512Z"
+    },
+    "audio/source_tours/aqa_conflict_ww1_unit_cover_voice.mp3": {
+      "sha256": "bcb2b1156dded376a9a211ce1fb4dbf14f71295790cfe9f92388fdd7e1ccd8d3",
+      "md5": "a6a9782a9a56c4ad7cee53b7ea808177",
+      "bytes": 1322348,
+      "mtimeMs": 1797326927158,
+      "uploadedAt": "2026-12-15T09:31:47.097Z"
+    },
+    "audio/source_tours/aqa_conflict_interwar_unit_cover_voice.mp3": {
+      "sha256": "5a3414794dcfd87deb25faeb676e3bbd63725777ef282aef77073b2fc89507f3",
+      "md5": "097b3fb685f7f7496e099c2eaa0b1e90",
+      "bytes": 1584620,
+      "mtimeMs": 1797327076968,
+      "uploadedAt": "2026-12-15T09:31:47.288Z"
+    },
+    "audio/source_tours/aqa_conflict_ww1_unit_cover_score.mp3": {
+      "sha256": "d3e489b2764e01043aa077fdc59d6c70cd0876f501d265d9063359af88ac90e1",
+      "md5": "3c5017da9b065167c78ece7d6fbe4525",
+      "bytes": 1983364,
+      "mtimeMs": 1797326970337,
+      "uploadedAt": "2026-12-15T09:31:47.325Z"
+    },
+    "audio/source_tours/aqa_conflict_interwar_unit_cover_score.mp3": {
+      "sha256": "d9076321c68481275f5b506cb4b91ac64e848a3ce2216088b314c0b7a5015d7a",
+      "md5": "50025720bff93f7a404a011d61524c0f",
+      "bytes": 2376768,
+      "mtimeMs": 1797327120706,
+      "uploadedAt": "2026-12-15T09:32:16.551Z"
+    },
+    "audio/source_tours/ocr_cleopatra_unit_cover_voice.mp3": {
+      "sha256": "2430091b60c390921cecc58e14628288080bd4f0ddc6c4e88880d32598824f65",
+      "md5": "b92606b263672146a77247fac18b4dcb",
+      "bytes": 1450412,
+      "mtimeMs": 1797328900341,
+      "uploadedAt": "2026-12-15T10:02:38.296Z"
+    },
+    "audio/source_tours/ocr_alexander_unit_cover_voice.mp3": {
+      "sha256": "b800ca29ca67292e9cd1a7086453d4234014b8657821cdb3a1217853811c2c74",
+      "md5": "b9ca676355f38b5fb764b40fd72d281e",
+      "bytes": 1637420,
+      "mtimeMs": 1797328899594,
+      "uploadedAt": "2026-12-15T10:02:38.304Z"
+    },
+    "audio/source_tours/ocr_alexander_unit_cover_score.mp3": {
+      "sha256": "b41e6fdff4d6f32c9465afd1479c0797bdd6fd51789b563874f0b440253542ba",
+      "md5": "926f2e8bc0812b9ee04124fafdfcb4f6",
+      "bytes": 2455763,
+      "mtimeMs": 1797328940661,
+      "uploadedAt": "2026-12-15T10:02:38.322Z"
+    },
+    "audio/source_tours/ocr_cleopatra_unit_cover_score.mp3": {
+      "sha256": "0f129c715d9c64985cb5f62d28746a59fae9cf129b16d1664bfd958ffec03366",
+      "md5": "de68933ec0974a0ea93a241ef2169fe9",
+      "bytes": 2175208,
+      "mtimeMs": 1797328940801,
+      "uploadedAt": "2026-12-15T10:02:38.362Z"
+    },
+    "audio/source_tours/ocr_persian_empire_unit_cover_voice.mp3": {
+      "sha256": "bb4a23336a1b1c615034e159f8dd8e6066f01d4b9b395aaef87c29cdb9a195c7",
+      "md5": "c8897ba0e10ee17482650f777e4340af",
+      "bytes": 1568492,
+      "mtimeMs": 1797328756514,
+      "uploadedAt": "2026-12-15T10:02:38.403Z"
+    },
+    "audio/source_tours/ocr_foundations_of_rome_unit_cover_score.mp3": {
+      "sha256": "fa58e69552c5d537096eb0fad705e2f03f88ac188409a45d00ccd42702f12b01",
+      "md5": "c8605d7f969ea938a8b9cbff0c712f68",
+      "bytes": 2052014,
+      "mtimeMs": 1797328812814,
+      "uploadedAt": "2026-12-15T10:02:38.407Z"
+    },
+    "audio/source_tours/ocr_persian_empire_unit_cover_score.mp3": {
+      "sha256": "f35d234b6ceffece31854476caf0039700efe6d27b14632c58917872bcd78812",
+      "md5": "762ffd532f06da01a4cf6c6604190122",
+      "bytes": 2352318,
+      "mtimeMs": 1797328798936,
+      "uploadedAt": "2026-12-15T10:02:38.516Z"
+    },
+    "audio/source_tours/ocr_foundations_of_rome_unit_cover_voice.mp3": {
+      "sha256": "0a2ef32e83f3fd7f3c05679fa5287ee3ce86557d7f28a604087530cb4ad8d7a8",
+      "md5": "8dbc9d39d52fee2f7c61726c004db1f9",
+      "bytes": 1368236,
+      "mtimeMs": 1797328770771,
+      "uploadedAt": "2026-12-15T10:02:38.724Z"
     }
   }
 }

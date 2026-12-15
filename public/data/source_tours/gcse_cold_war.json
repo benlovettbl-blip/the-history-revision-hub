@@ -2,6 +2,350 @@
   "unitId": "gcse_cold_war",
   "version": 1,
   "tours": {
+    "gcse_cold_war_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:45)",
+      "matchSourceIds": [
+        "gcse_cold_war_unit_cover"
+      ],
+      "title": "Superpower Relations and the Cold War — The Big Story (1941–91)",
+      "eyebrow": "EDEXCEL GCSE PAPER 2 • 1941–91",
+      "image": "/images/cold_war/potsdam_conference_1945.jpg",
+      "audio": "/audio/source_tours/gcse_cold_war_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/gcse_cold_war_unit_cover_score.mp3",
+      "credit": "Archival plates & diplomatic records: US National Archives / Signal Corps (Potsdam 1945, Berlin Airlift 1948, Checkpoint Charlie 1961, SALT 1 1972, Public Domain), Los Alamos National Laboratory / Berlyn Brixner (Trinity Test 1945, PD), Westminster College / US Senate Collection (Churchill 1946, Berryman Cartoon 1947, PD), CIA / NPIC / JFK Library (Cuba U-2 1962, US Navy Quarantine 1962, Prague 1968, PD), Fortepan (Budapest 1956, CC BY-SA 3.0), Finnish Foreign Ministry / CSCE (Helsinki 1975, PD), US DoD (SDI 1984, PD), Ronald Reagan Presidential Library (INF Treaty 1987, PD) & German Federal Archives / Wikimedia Commons (Brandenburg Gate Wall 1989, CC BY-SA 3.0)",
+      "durationSec": 165.3,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 2 • 1941–91",
+        "title": "Superpower Relations & the Cold War",
+        "subtitle": "From wartime conferences to the Berlin Wall and Moscow’s collapse: Why did peace fail, then hold?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE COLD WAR • 1941–91",
+        "title": "What drove fifty years of nuclear rivalry—and why did the Soviet bloc finally fall without a superpower war?",
+        "tagline": "Three Key Topics • 1941–1991 • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What really drove the Cold War from 1941 to 1991—irreconcilable capitalist and communist ideologies, mutual security fears and nuclear deterrence, or the decisive choices of leaders from Truman and Khrushchev to Reagan and Gorbachev?",
+        "tip": "Pick one turning point you just glimpsed—the Potsdam courtyard, the Berlin Airlift, the Cuban missile photos, or the 1989 Wall—and share your 60-second instinct across all three Key Topics.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Origins of the Cold War (1941–58)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Cold War Crises (1958–70)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "End of the Cold War (1970–91)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Potsdam Table",
+          "eraBadge": "POTSDAM • JUL 1945",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/cold_war/potsdam_conference_1945.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "64% 40%",
+          "startScale": 2.04,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 15.74,
+          "durSec": 15.74,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 64,
+          "originY": 40,
+          "subtitle": "Potsdam, July 1945. Three victorious allies seated in a sunlit palace courtyard after Hitler’s defeat—bound to forge a lasting peace?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Faultlines",
+          "eraBadge": "GRAND ALLIANCE • 1941–45",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cold_war/potsdam_conference_1945.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 42%",
+          "startSec": 15.82,
+          "speechStartSec": 15.82,
+          "speechEndSec": 29.9,
+          "durSec": 14.08,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Look closer at those guarded expressions. Beneath the smiles, America’s secret atomic test, Soviet control of Eastern Europe, and rival ideologies were already splitting the Grand Alliance apart."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Nuclear Shadow",
+          "eraBadge": "1945–1991",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/gcse_cold_war/kt1/cw_l1_b4_trinity_fireball_july_1945.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 50%",
+          "startScale": 1.05,
+          "startSec": 29.9,
+          "speechStartSec": 30.04,
+          "speechEndSec": 44.39,
+          "durSec": 14.49,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Across fifty tense years—from the 1945 Trinity atomic flash to the collapse of the Soviet Union in 1991—Washington and Moscow fought every contest short of direct nuclear war."
+        },
+        {
+          "id": "b4",
+          "label": "4. Curtain & Containment",
+          "eraBadge": "CONTAINMENT • 1946–48",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg",
+          "compareImages": [
+            {
+              "image": "/images/cold_war/iron_curtain_churchill_speech_page.png",
+              "label": "Iron Curtain Speech • 1946",
+              "objectPosition": "50% 34%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg",
+              "label": "Truman Doctrine • 1947",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 45.05,
+          "speechStartSec": 45.11,
+          "speechEndSec": 57.96,
+          "durSec": 12.91,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "By 1946, Churchill warned of an Iron Curtain across Europe. Truman answered with dollar aid and containment—while Stalin tightened Moscow’s grip on satellite states."
+        },
+        {
+          "id": "b5",
+          "label": "5. Airlift & Budapest",
+          "eraBadge": "BLOC TESTS • 1948–56",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg",
+              "label": "Berlin Airlift • 1948–49",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/gcse_cold_war/kt1/cw_l4_b0_toppled_stalin_statue_budapest_1956.jpg",
+              "label": "Budapest Rising • 1956",
+              "objectPosition": "50% 46%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 58,
+          "speechStartSec": 58.06,
+          "speechEndSec": 72.83,
+          "durSec": 14.83,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Western cargo planes broke Stalin’s 1948 Berlin Blockade and forged NATO—yet when Hungarians toppled Stalin’s statue in 1956, the West stood back as Soviet tanks crushed Budapest."
+        },
+        {
+          "id": "b6",
+          "label": "6. Wall & Missiles",
+          "eraBadge": "CRISES • 1961–62",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
+          "compareImages": [
+            {
+              "image": "/images/checkpoint_charlie_tanks_1961.jpg",
+              "label": "Checkpoint Charlie • Oct 1961",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
+              "label": "U-2 Cuba Intel • Oct 1962",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 72.87,
+          "speechStartSec": 72.93,
+          "speechEndSec": 88.83,
+          "durSec": 15.96,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1961, Khrushchev sealed East Berlin behind concrete and stared down US tanks at Checkpoint Charlie. Twelve months later, Soviet missiles in Cuba pushed the world to the nuclear brink."
+        },
+        {
+          "id": "b7",
+          "label": "7. Quarantine & Prague",
+          "eraBadge": "BRINK TO DOCTRINE • 1962–68",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg",
+          "compareImages": [
+            {
+              "image": "/images/gcse_cold_war/kt2/cw_l6_banner_us_navy_quarantine_1962.jpg",
+              "label": "Cuba Quarantine • 1962",
+              "objectPosition": "50% 58%"
+            },
+            {
+              "image": "/images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg",
+              "label": "Prague Invasion • 1968",
+              "objectPosition": "48% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 88.89,
+          "speechStartSec": 88.95,
+          "speechEndSec": 99.39,
+          "durSec": 10.5,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Kennedy’s naval quarantine and back-channel deal pulled both sides back—yet in 1968, Brezhnev sent Warsaw Pact tanks into Prague to stamp out reform."
+        },
+        {
+          "id": "b8",
+          "label": "8. Détente & Helsinki",
+          "eraBadge": "DÉTENTE • 1970–79",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
+          "compareImages": [
+            {
+              "image": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
+              "label": "SALT 1 • Moscow 1972",
+              "objectPosition": "50% 52%"
+            },
+            {
+              "image": "/images/upgraded/gcse-cw-cme/cw_l9_helsinki_csce_finlandia_hall_1975.jpg",
+              "label": "Helsinki Accords • 1975",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 99.43,
+          "speechStartSec": 99.49,
+          "speechEndSec": 112.44,
+          "durSec": 13.01,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Shocked by near-disaster, the 1970s turned to Détente—capping nuclear arsenals under SALT 1 and signing the 1975 Helsinki Accords on borders and human rights."
+        },
+        {
+          "id": "b9",
+          "label": "9. Second Cold War",
+          "eraBadge": "AFGHANISTAN & SDI • 1979–85",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/gcse_cold_war/kt3/cw_l10_b4_sdi_laser_satellite_1984.jpg",
+          "compareImages": [
+            {
+              "image": "/images/gcse_cold_war/soviet_troops_helicopter_afghanistan.jpg",
+              "label": "Afghanistan • 1979–89",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/gcse_cold_war/kt3/cw_l10_b4_sdi_laser_satellite_1984.jpg",
+              "label": "Reagan’s SDI • 1984",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.78,
+          "startSec": 112.52,
+          "speechStartSec": 112.58,
+          "speechEndSec": 126.8,
+          "durSec": 14.28,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Then Détente shattered in 1979. Soviet troops marched into Afghanistan, Olympic boycotts bit deep, and Ronald Reagan’s Star Wars missile shield threatened to bankrupt Moscow."
+        },
+        {
+          "id": "b10",
+          "label": "10. New Thinking",
+          "eraBadge": "DISARMAMENT • 1985–89",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/gcse_cold_war/reagan_gorbachev_inf_treaty_1987.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 42%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 127.26,
+          "speechStartSec": 127.58,
+          "speechEndSec": 142.86,
+          "durSec": 15.6,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Faced with economic ruin, Mikhail Gorbachev abandoned force in Eastern Europe and signed the 1987 INF Treaty—scrapping an entire class of nuclear missiles."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1941–1991 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "48% 50%",
+          "startScale": 1.54,
+          "startSec": 143.16,
+          "speechStartSec": 143.71,
+          "speechEndSec": 161.49,
+          "durSec": 18.33,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "In November 1989, the Berlin Wall fell—and by 1991, the Soviet Union itself had dissolved. What kept the Cold War from turning hot, and who ended it? You decide."
+        }
+      ]
+    },
     "gcw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

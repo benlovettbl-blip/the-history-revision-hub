@@ -2,6 +2,375 @@
   "unitId": "aqa_health_people",
   "version": 1,
   "tours": {
+    "aqa_health_people_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (3:00)",
+      "matchSourceIds": [
+        "aqa_health_people_unit_cover"
+      ],
+      "title": "Britain: Health & the People — The Big Story (c1000–Present)",
+      "eyebrow": "AQA GCSE 8145/2A/A • c1000–PRESENT",
+      "image": "/images/aqa_health_people/cover_unit_health_people.jpg",
+      "audio": "/audio/source_tours/aqa_health_people_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aqa_health_people_unit_cover_score.mp3",
+      "credit": "Archival plates & collections: Mauritshuis / Public Domain (Rembrandt, Anatomy Lesson of Dr. Nicolaes Tulp 1632), Wellcome Collection / CC BY 4.0 & Public Domain (Bloodletting MS, Vesalius Fabrica, Harvey Ligature, Jenner Cowpox, Gillray Cow-Pock, Lister Carbolic Spray, Bazalgette Sewers, McIndoe Painting), Institut Pasteur / PD (Swan-Neck Flask), British Library / PD (Flagellants of Tournai), John Snow Archive / PD (Broad Street Map 1854), Science Museum / PD (Fleming Petri Dish), Imperial War Museum / PD (Penicillin Poster), Wikimedia Commons / PD & CC BY-SA (DNA Helix, Bevan & NHS 1948, 3T MRI Scanner)",
+      "durationSec": 180.3,
+      "openingTitle": {
+        "eyebrow": "AQA GCSE 8145/2A/A • c1000–PRESENT",
+        "title": "Health and the People, c1000–Present",
+        "subtitle": "From the Four Humours and the Black Death to Germ Theory, penicillin, and the NHS"
+      },
+      "closingTitle": {
+        "eyebrow": "HEALTH & THE PEOPLE • c1000–PRESENT",
+        "title": "Across a thousand years of British medicine, which force transformed human health most?",
+        "tagline": "Four Parts • c1000–Present • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Part 1: Across a thousand years of disease and discovery, what mattered most in transforming British health—brilliant individuals, science and technology, war, or government action?",
+        "tip": "Pick one turning point you just glimpsed—Vesalius’s dissection, Jenner’s cowpox, Snow’s 1854 map, Fleming’s mould, or the 1948 NHS ward—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "Pt 1",
+            "title": "Medicine Stands Still (c1000–c1500)"
+          },
+          {
+            "index": 4,
+            "num": "Pt 2",
+            "title": "The Beginnings of Change (c1500–c1800)"
+          },
+          {
+            "index": 8,
+            "num": "Pt 3",
+            "title": "A Revolution in Medicine (c1800–c1900)"
+          },
+          {
+            "index": 12,
+            "num": "Pt 4",
+            "title": "Modern Medicine (c1900–present)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Open Book",
+          "eraBadge": "c1000–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/cover_unit_health_people.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "56% 58%",
+          "startScale": 2.02,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 18.88,
+          "durSec": 18.88,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 56,
+          "originY": 58,
+          "subtitle": "Candlelight, a surgeon’s forceps, and an open textbook at the patient’s feet—in 1632 Rembrandt captured the turning point when hands-on dissection began overturning centuries of ancient dogma."
+        },
+        {
+          "id": "b2",
+          "label": "2. No Straight Line",
+          "eraBadge": "A MILLENNIUM OF HEALTH",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_health_people/cover_unit_health_people.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 18.96,
+          "speechStartSec": 18.96,
+          "speechEndSec": 31.3,
+          "durSec": 12.34,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Pull back across a thousand years of British medicine. Progress never climbed in a neat straight line—war, religion, chance, science, and government collided over every breakthrough."
+        },
+        {
+          "id": "b3",
+          "label": "3. Humours & Plague",
+          "eraBadge": "MEDIEVAL • c1000–1500",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/l01_b5_bloodletting_manuscript.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l01_b5_bloodletting_manuscript.jpg",
+              "label": "Four Humours • Bloodletting",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l04_b3_flagellants_1349.jpg",
+              "label": "Black Death Flagellants • 1349",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 31.3,
+          "speechStartSec": 31.44,
+          "speechEndSec": 47.29,
+          "durSec": 15.99,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "For five centuries, Christian universities guarded Galen’s Four Humours while Islamic scholars preserved surgical texts—until the 1348 Black Death proved bloodletting and penance powerless against plague."
+        },
+        {
+          "id": "b4",
+          "label": "4. Challenging Galen",
+          "eraBadge": "RENAISSANCE • 1543–1628",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_health_people/l05_b2_vesalius_muscle_man.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l05_b2_vesalius_muscle_man.jpg",
+              "label": "Vesalius • Fabrica 1543",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l05_s3_harvey_valves_diagram.jpg",
+              "label": "Harvey • Blood Valves 1628",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 47.95,
+          "speechStartSec": 48.01,
+          "speechEndSec": 64.03,
+          "durSec": 16.08,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Renaissance pioneers broke Galen’s spell. Vesalius dissected human bodies in 1543, Paré replaced boiling oil on battlefields, and William Harvey proved the heart pumps blood in one circulation."
+        },
+        {
+          "id": "b5",
+          "label": "5. Jenner & Cowpox",
+          "eraBadge": "PREVENTION • 1796–1802",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
+              "label": "Jenner’s Inquiry • 1798",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l08_b3_gillray_cow_pock_1802.jpg",
+              "label": "Gillray Satire • 1802",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 64.07,
+          "speechStartSec": 64.13,
+          "speechEndSec": 78.41,
+          "durSec": 14.34,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "As John Hunter taught scientific surgery, country doctor Edward Jenner tested cowpox against deadly smallpox in 1796—sparking fierce public satire before Parliament backed free vaccination."
+        },
+        {
+          "id": "b6",
+          "label": "6. Germs & Carbolic",
+          "eraBadge": "GERM THEORY • 1847–1909",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
+              "label": "Lister’s Carbolic Spray",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
+              "label": "Pasteur’s Swan-Neck Flask • 1861",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 78.45,
+          "speechStartSec": 78.51,
+          "speechEndSec": 94.03,
+          "durSec": 15.58,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1861, Louis Pasteur shattered miasma with Germ Theory. Armed with Simpson’s chloroform, Lister’s carbolic spray, and Koch’s microbe stains, surgeons finally conquered pain and sepsis."
+        },
+        {
+          "id": "b7",
+          "label": "7. Snow & Sewers",
+          "eraBadge": "PUBLIC HEALTH • 1854–75",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+              "label": "Broad Street Map • 1854",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l12_b2_bazalgette_sewers_1859.jpg",
+              "label": "Bazalgette’s Sewers • 1859",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 94.09,
+          "speechStartSec": 94.15,
+          "speechEndSec": 108.08,
+          "durSec": 13.99,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Overcrowded industrial slums bred cholera until John Snow mapped Soho’s Broad Street pump in 1854—and the 1858 Great Stink drove Joseph Bazalgette’s brick sewers and the 1875 Public Health Act."
+        },
+        {
+          "id": "b8",
+          "label": "8. Mould to Miracle",
+          "eraBadge": "PENICILLIN • 1928–PRESENT",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg",
+              "label": "Fleming’s Petri Dish • 1928",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg",
+              "label": "Allied Penicillin Poster • 1944",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 108.12,
+          "speechStartSec": 108.18,
+          "speechEndSec": 122.76,
+          "durSec": 14.64,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1928 Alexander Fleming spotted mould killing bacteria by chance; a decade later, Florey and Chain turned penicillin into wartime medicine—launching antibiotics that now face superbug resistance."
+        },
+        {
+          "id": "b9",
+          "label": "9. War & DNA",
+          "eraBadge": "SURGERY & SCIENCE • 1914–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
+              "label": "McIndoe Operating • 1944",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l14_b3_dna_double_helix_1953.jpg",
+              "label": "DNA Double Helix • 1953",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 122.84,
+          "speechStartSec": 122.9,
+          "speechEndSec": 138.47,
+          "durSec": 15.63,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Two World Wars forged blood banks alongside Gillies and McIndoe’s reconstructive surgery—before X-rays, the 1953 DNA double helix, and robotic keyhole theatres transformed modern hospitals."
+        },
+        {
+          "id": "b10",
+          "label": "10. First Day of the NHS",
+          "eraBadge": "5 JULY 1948",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_health_people/l16_b1_bevan_first_day_nhs_1948.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "44% 40%",
+          "startScale": 1.03,
+          "startSec": 138.95,
+          "speechStartSec": 139.27,
+          "speechEndSec": 158.48,
+          "durSec": 19.53,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 44,
+          "originY": 40,
+          "subtitle": "Manchester, 5 July 1948. After Booth, Rowntree, Liberal pensions, and the Beveridge Report, Aneurin Bevan greeted the first NHS patient—making healthcare a free national right."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1000–PRESENT • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/l16_b3_modern_mri_scanner.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.54,
+          "startSec": 158.78,
+          "speechStartSec": 159.33,
+          "speechEndSec": 176.53,
+          "durSec": 17.75,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Across a thousand years—from Four Humours and bloodletting to antibiotics and the NHS—which factor drove medical breakthroughs most: war, government, science, or chance? You decide."
+        }
+      ]
+    },
     "aqahp_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

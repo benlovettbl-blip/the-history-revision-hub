@@ -2,6 +2,364 @@
   "unitId": "aqa_conflict_ww1",
   "version": 1,
   "tours": {
+    "aqa_conflict_ww1_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:45)",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_unit_cover"
+      ],
+      "title": "Conflict and Tension: The First World War, 1894–1918 — The Big Story",
+      "eyebrow": "AQA GCSE PAPER 1 • 1894–1918",
+      "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+      "audio": "/audio/source_tours/aqa_conflict_ww1_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aqa_conflict_ww1_unit_cover_score.mp3",
+      "credit": "Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Battle of the Somme, Passchendaele & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / Public Domain), Gallipoli Landings (AWM, PD), Jutland (IWM, PD), Petrograd Red Guards (1917), Zimmermann Telegram (NARA, PD), Reichsanzeiger Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (Public Domain)",
+      "durationSec": 165.2,
+      "openingTitle": {
+        "eyebrow": "AQA GCSE PAPER 1 • 1894–1918",
+        "title": "The First World War",
+        "subtitle": "From rival European alliances and Sarajevo to trench stalemate and the Armistice of 1918"
+      },
+      "closingTitle": {
+        "eyebrow": "CONFLICT & TENSION: THE FIRST WORLD WAR • 1894–1918",
+        "title": "Why did Europe stumble into total war in 1914—and what finally broke the deadlock in 1918?",
+        "tagline": "Three Course Parts • 1894–1918 • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Part 1: Why did war engulf Europe in 1914—and what mattered most in ending it in 1918: Allied military breakthroughs, US entry, or collapse inside Germany?",
+        "tip": "Pick one scene from the trailer—the Windsor portrait, Sarajevo, Passchendaele’s flooded trench, or the 9 November decree—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "Pt 1",
+            "title": "Causes of the First World War (1894–1914)"
+          },
+          {
+            "index": 4,
+            "num": "Pt 2",
+            "title": "The First World War: Stalemate (1914–1917)"
+          },
+          {
+            "index": 8,
+            "num": "Pt 3",
+            "title": "Ending the War (1917–1918)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cousins in Uniform",
+          "eraBadge": "1894–1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "52% 40%",
+          "startScale": 2.08,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 15.37,
+          "durSec": 15.37,
+          "isPullBack": false,
+          "scale": 1.74,
+          "originX": 52,
+          "originY": 40,
+          "subtitle": "Gold braid, dress swords, and royal cousins posed side by side inside Windsor Castle—just four years before their empires tore Europe apart."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rival Armed Camps",
+          "eraBadge": "ALLIANCES & RIVALRY • 1894–1912",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 45%",
+          "startSec": 15.45,
+          "speechStartSec": 15.45,
+          "speechEndSec": 27.24,
+          "durSec": 11.79,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Step back to May 1910. Behind polite royal ties, Europe had split into the Triple Alliance and Triple Entente—while Britain and Germany raced to build giant Dreadnoughts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crises & Boiling Point",
+          "eraBadge": "CRISES • 1905–1913",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
+              "label": "Puck: Naval Race • 1909",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
+              "label": "Punch: The Boiling Point • 1912",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 27.24,
+          "speechStartSec": 27.38,
+          "speechEndSec": 39.64,
+          "durSec": 12.4,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Showdowns in Morocco and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia."
+        },
+        {
+          "id": "b4",
+          "label": "4. Sarajevo to Global War",
+          "eraBadge": "JULY CRISIS • SUMMER 1914",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
+              "label": "Sarajevo Arrest • 28 June 1914",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
+              "label": "Punch: Belgium • Aug 1914",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 40.3,
+          "speechStartSec": 40.36,
+          "speechEndSec": 53.12,
+          "durSec": 12.82,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Gavrilo Princip shot Archduke Franz Ferdinand in Sarajevo, railway timetables took over. Germany’s Blank Cheque, Russian mobilisation, and invading neutral Belgium pulled Britain into war."
+        },
+        {
+          "id": "b5",
+          "label": "5. Schlieffen’s Failure",
+          "eraBadge": "STALEMATE • AUTUMN 1914",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+              "label": "Schlieffen Plan Map • 1905–14",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+              "label": "Western Front Trenches • 1915",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 53.16,
+          "speechStartSec": 53.22,
+          "speechEndSec": 66.34,
+          "durSec": 13.18,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Germany’s Schlieffen Plan stalled at Liège, Mons, and the Marne. Both armies dug deep zig-zag trenches from Switzerland to the North Sea—locking the Western Front in deadlock."
+        },
+        {
+          "id": "b6",
+          "label": "6. Attrition & New Weapons",
+          "eraBadge": "WESTERN FRONT • 1915–1917",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l06_b5_tank_western_front_1916.jpg",
+              "label": "Mark I Tank • Sept 1916",
+              "objectPosition": "48% 50%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+              "label": "Flooded Ypres Trench • 1917",
+              "objectPosition": "44% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 66.38,
+          "speechStartSec": 66.44,
+          "speechEndSec": 83.56,
+          "durSec": 17.18,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Machine guns, poison gas, and early tanks transformed warfare—yet at Verdun, the Somme, and Passchendaele’s flooded mud, months of attrition bought only metres of cratered earth."
+        },
+        {
+          "id": "b7",
+          "label": "7. A Wider Global War",
+          "eraBadge": "GALLIPOLI & AT SEA • 1914–1917",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+              "label": "ANZAC Cove, Gallipoli • 1915",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+              "label": "Battle of Jutland • 1916",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 83.62,
+          "speechStartSec": 83.68,
+          "speechEndSec": 96.73,
+          "durSec": 13.11,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From ANZAC beaches at Gallipoli and Indian and West Indian regiments in Flanders to Jutland’s naval clash and U-boat blockades, empire troops and sailors fought across a global war."
+        },
+        {
+          "id": "b8",
+          "label": "8. Russia Out, USA In",
+          "eraBadge": "TURNING POINT • 1917",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+              "label": "Petrograd Revolution • 1917",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+              "label": "Zimmermann Telegram • Jan 1917",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 96.77,
+          "speechStartSec": 96.83,
+          "speechEndSec": 111.63,
+          "durSec": 14.86,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1917, the war’s balance shifted dramatically. Revolution knocked exhausted Russia out—while unrestricted U-boat attacks and this coded Zimmermann Telegram brought fresh American power in."
+        },
+        {
+          "id": "b9",
+          "label": "9. Gamble & Breakthrough",
+          "eraBadge": "SPRING TO HUNDRED DAYS • 1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
+              "label": "Operation Michael • Mar 1918",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+              "label": "Battle of Amiens • Aug 1918",
+              "objectPosition": "48% 46%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 111.71,
+          "speechStartSec": 111.77,
+          "speechEndSec": 124.03,
+          "durSec": 12.32,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Ludendorff’s 1918 Spring Offensive gambled everything before US troops arrived, surging forty miles—before Foch’s combined-arms Hundred Days offensive broke the Hindenburg Line."
+        },
+        {
+          "id": "b10",
+          "label": "10. Cost & Collapse",
+          "eraBadge": "GERMAN REVOLUTION • NOV 1918",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 48%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 124.51,
+          "speechStartSec": 124.83,
+          "speechEndSec": 143.52,
+          "durSec": 19.01,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Starved by Britain’s naval blockade and shaken by mutiny at Kiel, revolution swept Germany—forcing the Kaiser’s abdication in this 9 November decree after nearly ten million military deaths."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1894–1918 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "52% 46%",
+          "startScale": 1.56,
+          "startSec": 143.82,
+          "speechStartSec": 144.37,
+          "speechEndSec": 161.41,
+          "durSec": 17.59,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "From Windsor’s royal halls to this railway carriage at Compiègne at eleven on 11 November 1918—why did Europe go to war, and what truly decided victory? You decide."
+        }
+      ]
+    },
     "aqaww1_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

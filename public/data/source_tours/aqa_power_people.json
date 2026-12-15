@@ -2,6 +2,336 @@
   "unitId": "aqa_power_people",
   "version": 1,
   "tours": {
+    "aqa_power_people_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:36)",
+      "matchSourceIds": [
+        "aqa_power_people_unit_cover"
+      ],
+      "title": "Britain: Power & the People — The Big Story (c1170–present)",
+      "eyebrow": "AQA GCSE 8145/2A/B • c1170–PRESENT",
+      "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+      "audio": "/audio/source_tours/aqa_power_people_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aqa_power_people_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: British Library (Magna Carta 1215 & Froissart Miniature, PD), Parliamentary Archives (Charles I Death Warrant 1649, PD), Library of Congress / John Carter Brown Library (Stamp Act Woodcut 1765, PD), LSE Library (WSPU Workshop c1910 & Cat and Mouse Poster 1913, PD), Royal Collection / National Portrait Gallery (Charles I Five Members, PD), The National Archives (Mangrove Nine 1970, PD) & Wikimedia Commons (Peterloo 1819, Kennington Common 1848, Mary Prince 1831, Matchgirls Committee 1888, Jayaben Desai Mural CC BY-SA 2.0, Westminster PD)",
+      "durationSec": 155.6,
+      "openingTitle": {
+        "eyebrow": "AQA GCSE 8145/2A/B • c1170–PRESENT",
+        "title": "Britain: Power and the People",
+        "subtitle": "From Magna Carta and Peterloo to Grunwick and Brixton: How did ordinary people win rights and reshape power?"
+      },
+      "closingTitle": {
+        "eyebrow": "BRITAIN: POWER & THE PEOPLE • c1170–PRESENT",
+        "title": "Who drove British democracy forward most—defiant protest from below, or concessions from rulers above?",
+        "tagline": "Four Parts • c1170–Present • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Part 1: Across eight hundred years, what reshaped power in Britain most—mass protest and direct defiance from below, or concessions negotiated by rulers and Parliament?",
+        "tip": "Pick one turning point you just glimpsed—Magna Carta’s parchment, Charles I’s 1649 warrant, Peterloo, the 1888 Matchgirls, the WSPU banner workshop, or Grunwick—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "Pt 1",
+            "title": "Challenging Authority & Feudalism (c1170–1272)"
+          },
+          {
+            "index": 4,
+            "num": "Pt 2",
+            "title": "Challenging Royal Authority (1536–1783)"
+          },
+          {
+            "index": 8,
+            "num": "Pt 3",
+            "title": "Reform & Reformers (1789–1900)"
+          },
+          {
+            "index": 12,
+            "num": "Pt 4",
+            "title": "Equality & Rights (1897–Present)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Order, Order",
+          "eraBadge": "c1170–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "22% 28%",
+          "startScale": 2.05,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 12.57,
+          "durSec": 12.57,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 22,
+          "originY": 28,
+          "subtitle": "A peaceful crowd gathers beneath a sign reading ‘Order, Order’—surely British rights were won politely inside Parliament?"
+        },
+        {
+          "id": "b2",
+          "label": "2. St Peter’s Field, 1819",
+          "eraBadge": "MANCHESTER • 1819",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 12.65,
+          "speechStartSec": 12.65,
+          "speechEndSec": 23.41,
+          "durSec": 10.76,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Look again at Manchester in 1819. Sixty thousand men, women, and children came calling for the vote—only for cavalry sabres to charge the hustings at Peterloo."
+        },
+        {
+          "id": "b3",
+          "label": "3. Eight Centuries",
+          "eraBadge": "EIGHT CENTURIES • c1170–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_power_people/l09_banner_house_of_commons_1833.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "54% 48%",
+          "startScale": 1.06,
+          "startSec": 23.41,
+          "speechStartSec": 23.55,
+          "speechEndSec": 35.09,
+          "durSec": 11.68,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Across eight centuries—from medieval meadows beside the Thames to modern Westminster—ordinary subjects, rebels, and campaigners fought to limit unchecked power."
+        },
+        {
+          "id": "b4",
+          "label": "4. Parchment & Rising",
+          "eraBadge": "PART 1 • c1170–1381",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
+              "label": "Magna Carta • 1215",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_power_people/l04_b2_john_ball_preaching.jpg",
+              "label": "Peasants’ Revolt • 1381",
+              "objectPosition": "50% 45%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 35.75,
+          "speechStartSec": 35.81,
+          "speechEndSec": 49.04,
+          "durSec": 13.29,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Barons forced King John to seal Magna Carta in 1215, and Simon de Montfort summoned Commons to Parliament—before 1381 saw peasants march on London demanding freedom."
+        },
+        {
+          "id": "b5",
+          "label": "5. Crown Under Fire",
+          "eraBadge": "PART 2 • 1536–1642",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_power_people/l06_b2_charles_five_members.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "45% 48%",
+          "startScale": 1.06,
+          "startSec": 49.08,
+          "speechStartSec": 49.14,
+          "speechEndSec": 60.96,
+          "durSec": 11.88,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 45,
+          "originY": 48,
+          "subtitle": "Tudor northern commons rose in the 1536 Pilgrimage of Grace. A century later, when Charles I marched armed guards into the Commons, dispute exploded into civil war."
+        },
+        {
+          "id": "b6",
+          "label": "6. King’s Trial & Colonies",
+          "eraBadge": "PART 2 • 1649–1783",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
+              "label": "Charles I Warrant • 1649",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_power_people/l08_s1_stamp_act_skull_1765.jpg",
+              "label": "No Stamp Act • 1765",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 60.98,
+          "speechStartSec": 61.04,
+          "speechEndSec": 75.64,
+          "durSec": 14.66,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1649, Parliament’s court sentenced an anointed king to death while Levellers demanded wider votes—and by 1776, American colonists rebelled against taxation without representation."
+        },
+        {
+          "id": "b7",
+          "label": "7. Conscience & Charter",
+          "eraBadge": "PART 3 • 1787–1848",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
+              "label": "Mary Prince • 1831",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
+              "label": "Chartist Rally • 1848",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 75.7,
+          "speechStartSec": 75.76,
+          "speechEndSec": 89.24,
+          "durSec": 13.54,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Abolitionists—empowered by formerly enslaved voices like Mary Prince—ended British slavery, while Chartists rallied by the hundred thousand after 1832 left working people voteless."
+        },
+        {
+          "id": "b8",
+          "label": "8. Organised Labour",
+          "eraBadge": "PART 3 • 1834–1889",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 42%",
+          "startScale": 1.04,
+          "startSec": 89.28,
+          "speechStartSec": 89.34,
+          "speechEndSec": 101.85,
+          "durSec": 12.57,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "From the six Tolpuddle farmworkers transported in 1834 to Bow matchgirls and London dockers in the 1880s, collective strikes turned vulnerable workers into a political force."
+        },
+        {
+          "id": "b9",
+          "label": "9. Deeds, Not Words",
+          "eraBadge": "PART 4 • 1897–1928",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+              "label": "WSPU Workshop • 1910",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/aqa_power_people/l13_b3_cat_and_mouse_1913.jpg",
+              "label": "Cat & Mouse Poster • 1913",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 101.93,
+          "speechStartSec": 101.99,
+          "speechEndSec": 114.33,
+          "durSec": 12.4,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Constitutional Suffragists and militant Suffragettes fought side by side against prison force-feeding and parliamentary delay—winning equal votes for women in 1928."
+        },
+        {
+          "id": "b10",
+          "label": "10. Strikes & Civil Rights",
+          "eraBadge": "PART 4 • 1926–1981",
+          "speaker": "Evidence Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 42%",
+          "startScale": 1.02,
+          "startSec": 114.81,
+          "speechStartSec": 115.13,
+          "speechEndSec": 134.89,
+          "durSec": 20.08,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In the twentieth century, equality stayed contested—from the 1926 General Strike and Dagenham’s equal-pay seamstresses to Jayaben Desai at Grunwick, the 1970 Mangrove march, and Brixton in 1981."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1170–PRESENT • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "30% 44%",
+          "startScale": 1.56,
+          "startSec": 135.19,
+          "speechStartSec": 135.74,
+          "speechEndSec": 151.84,
+          "durSec": 16.65,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 30,
+          "originY": 44,
+          "subtitle": "From Magna Carta’s Latin parchment to Grunwick’s picket line—who drove British democracy forward most: defiant protest from below, or concessions from rulers above? You decide."
+        }
+      ]
+    },
     "aqapp_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

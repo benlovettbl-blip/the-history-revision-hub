@@ -2,6 +2,363 @@
   "unitId": "ocr_persian_empire",
   "version": 1,
   "tours": {
+    "ocr_persian_empire_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (3:16)",
+      "matchSourceIds": [
+        "ocr_persian_empire_unit_cover"
+      ],
+      "title": "The Persian Empire (559–465 BC)",
+      "eyebrow": "OCR GCSE Ancient History J198/01 • 559–465 BC",
+      "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+      "audio": "/audio/source_tours/ocr_persian_empire_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/ocr_persian_empire_unit_cover_score.mp3",
+      "credit": "Archival plates & museum collections: Pasargadae, Persepolis, Marathon & Athens archaeological sites; British Museum (Nabonidus Chronicle BM 35382, Cyrus Cylinder BM 90920, Croeseid gold stater); Musée du Louvre (Croesus amphora, Saqqara Apis bull); Vatican Museums (Udjahorresnet statue Inv. 22690); Bisitun Rock Relief; Archaeological Museum of Sparta (Inv. 3365); Acropolis Museum (Lenormant trireme relief); National Museum of Scotland (hoplite kylix) & National Archaeological Museum of Athens (Thermopylae finds)",
+      "durationSec": 196,
+      "openingTitle": {
+        "eyebrow": "OCR GCSE ANCIENT HISTORY J198/01 • 559–465 BC",
+        "title": "The Persian Empire, 559–465 BC",
+        "subtitle": "From Pasargadae and Babylon to Memphis, Bisitun, Marathon, and Persepolis"
+      },
+      "closingTitle": {
+        "eyebrow": "THE PERSIAN EMPIRE • 559–465 BC",
+        "title": "How did four Achaemenid kings build and hold an empire from the Nile to the Indus—and whose evidence can we trust?",
+        "tagline": "Four Key Topics • Twelve Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What mattered most in sustaining Persia’s empire from 559 to 465 BC—military conquest, clever local toleration and administration, or royal propaganda—and how far do Greek writers like Herodotus distort our view?",
+        "tip": "Pick one contrast you just saw—the Cyrus Cylinder beside Herodotus, Cambyses’ Egyptian statues, Darius’s Bisitun cliff, or Thermopylae’s arrowheads—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Cyrus the Great (559–530 BC)"
+          },
+          {
+            "index": 3,
+            "num": "KT2",
+            "title": "Cambyses II & Accession of Darius (530–522 BC)"
+          },
+          {
+            "index": 6,
+            "num": "KT3",
+            "title": "Darius the Great: Consolidation & Marathon (522–486 BC)"
+          },
+          {
+            "index": 9,
+            "num": "KT4",
+            "title": "Xerxes I: Invasion of Greece & Persepolis (486–465 BC)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tomb at Pasargadae",
+          "eraBadge": "PASARGADAE • c.530 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "50% 62%",
+          "startScale": 2.05,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 19.51,
+          "durSec": 19.51,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Pasargadae, high on the Iranian plateau. Behind this stark limestone doorway lay the founder of the ancient world’s largest empire—yet Greek writers could never even agree how Cyrus died."
+        },
+        {
+          "id": "b2",
+          "label": "2. Testing the Tales",
+          "eraBadge": "EVIDENCE • 559–465 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 19.59,
+          "speechStartSec": 19.59,
+          "speechEndSec": 35.95,
+          "durSec": 16.36,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "That is our core puzzle from 559 to 465 BC. Almost every Greek tale of Persia comes from Herodotus—so we must test his stories against Persian stone, Babylonian clay, and Egyptian statues."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lydia & Babylon",
+          "eraBadge": "CYRUS • 559–530 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/persia_croeseid_gold_stater.jpg",
+              "label": "Gold Croeseid • Lydia",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
+              "label": "Cyrus Cylinder • 539 BC",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 35.95,
+          "speechStartSec": 36.09,
+          "speechEndSec": 53.36,
+          "durSec": 17.41,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Cyrus toppled Media, seized wealthy Lydia from King Croesus, and took Babylon in 539 BC. Where Herodotus told of funeral pyres and diverted rivers, the clay Cyrus Cylinder hailed him as liberator chosen by Marduk."
+        },
+        {
+          "id": "b4",
+          "label": "4. Cambyses in Egypt",
+          "eraBadge": "EGYPT • 525–522 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/persia_udjahorresnet_vatican.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/persia_apis_stele_cambyses_louvre.jpg",
+              "label": "Apis Bull • Saqqara",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/persia_udjahorresnet_vatican.jpg",
+              "label": "Udjahorresnet • 519 BC",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 54.02,
+          "speechStartSec": 54.08,
+          "speechEndSec": 71.69,
+          "durSec": 17.67,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Next, Cambyses II conquered Egypt in 525 BC. Herodotus painted him as a madman who stabbed Memphis’s sacred Apis bull—yet Saqqara burials and Udjahorresnet’s statue record a king honouring Egyptian shrines."
+        },
+        {
+          "id": "b5",
+          "label": "5. Darius at Bisitun",
+          "eraBadge": "COUP & LEGITIMACY • 522–520 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.96,
+          "startSec": 71.73,
+          "speechStartSec": 71.79,
+          "speechEndSec": 87.2,
+          "durSec": 15.47,
+          "isPullBack": false,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Cambyses died in 522 BC, Darius seized the throne—and carved his alibi high onto the cliff at Bisitun. Standing over nine bound rebel kings, he swore he had slain an impostor, not a true royal brother."
+        },
+        {
+          "id": "b6",
+          "label": "6. Gold & Persepolis",
+          "eraBadge": "CONSOLIDATION • 522–486 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
+              "label": "Apadana Relief • Persepolis",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+              "label": "Gold Daric of Darius I",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 87.24,
+          "speechStartSec": 87.3,
+          "speechEndSec": 103.47,
+          "durSec": 16.23,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Across satrapies from Egypt to India, Darius I bound his realm with gold Darics, the Royal Road, and vast palaces at Susa and Persepolis—where carved delegations still march bearing tribute."
+        },
+        {
+          "id": "b7",
+          "label": "7. Ionia & Marathon",
+          "eraBadge": "AEGEAN CLASH • 499–490 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
+              "label": "Hoplite vs Persian • c.480 BC",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
+              "label": "Soros Mound • Marathon 490 BC",
+              "objectPosition": "50% 52%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 103.51,
+          "speechStartSec": 103.57,
+          "speechEndSec": 120.06,
+          "durSec": 16.55,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet Persia’s western frontier burned. When Ionian Greeks revolted in 499 BC and Athens helped torch Sardis, Darius sent a fleet across the Aegean—only for Athenian hoplites to shock Persia at Marathon."
+        },
+        {
+          "id": "b8",
+          "label": "8. Xerxes & Thermopylae",
+          "eraBadge": "INVASION • 480 BC",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/persia_leonidas_spartan_statue.jpg",
+              "label": "Spartan Hoplite • Sparta",
+              "objectPosition": "50% 35%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+              "label": "Thermopylae Arrowheads • 480 BC",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 120.12,
+          "speechStartSec": 120.18,
+          "speechEndSec": 137.72,
+          "durSec": 17.6,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 480 BC, Xerxes I bridged the Hellespont with vast forces—though Herodotus’s millions stretch belief. Excavated arrowheads at Thermopylae recall Spartan defiance before Persian troops burned the Athenian Acropolis."
+        },
+        {
+          "id": "b9",
+          "label": "9. Salamis & Persepolis",
+          "eraBadge": "TURNING TIDE • 480–465 BC",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+          "compareImages": [
+            {
+              "image": "/images/ocr_ancient/persia_lenormant_trireme_relief.jpg",
+              "label": "Athenian Trireme • c.410 BC",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+              "label": "Hall of 100 Columns • Persepolis",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.78,
+          "startSec": 137.78,
+          "speechStartSec": 137.84,
+          "speechEndSec": 152.3,
+          "durSec": 14.52,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weeks later, Greek triremes shattered Xerxes’ navy at Salamis, and Athens later struck back at Eurymedon—yet back in Iran, Xerxes still completed Persepolis’s towering Gate of All Nations."
+        },
+        {
+          "id": "b10",
+          "label": "10. Two Voices",
+          "eraBadge": "HISTORIOGRAPHY • GREECE VS PERSIA",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/ocr_ancient/persia_nabonidus_chronicle_bm.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 48%",
+          "fit": "contain",
+          "startScale": 0.96,
+          "startSec": 152.76,
+          "speechStartSec": 153.08,
+          "speechEndSec": 170.38,
+          "durSec": 17.62,
+          "isPullBack": false,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Greek playwrights and historians remembered Persia as despotic pride humbled by liberty—while cuneiform chronicles and royal reliefs cast Achaemenid kings as pious guardians of peace and order."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "559–465 BC • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/ocr_ancient/persia_pasargadae_palace_p.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.56,
+          "startSec": 170.68,
+          "speechStartSec": 171.23,
+          "speechEndSec": 192.17,
+          "durSec": 21.49,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "From Cyrus’s rise in 559 BC to the end of Xerxes’ reign in 465 BC: how did four Persian kings build and govern such a vast empire—and whose evidence should we trust most? You decide."
+        }
+      ]
+    },
     "ocr_persia_l1_2_cyrus_cylinder": {
       "mode": "source_tour",
       "voice": "British Female Historian",

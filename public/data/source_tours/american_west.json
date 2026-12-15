@@ -2,6 +2,354 @@
   "unitId": "american_west",
   "version": 1,
   "tours": {
+    "american_west_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:50)",
+      "matchSourceIds": [
+        "american_west_unit_cover"
+      ],
+      "title": "The American West — The Big Story (c1835–c1895)",
+      "eyebrow": "EDEXCEL GCSE PAPER 2 • c1835–c1895",
+      "image": "/images/american_west/l02_banner_american_progress.jpg",
+      "audio": "/audio/source_tours/american_west_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/american_west_unit_cover_score.mp3",
+      "credit": "Archival plates & Indigenous artworks: Library of Congress (John Gast 1872, Mormon Wagon Train 1847, Solomon Butcher 1884, Erwin Smith, Wounded Knee / John Vachon, PD), US National Archives / NARA (Homestead Certificate 1868, Glidden Patent 1874, Custer Expedition 1874, Promontory Summit 1869, PD), Smithsonian / Public Domain (George Catlin Plains Council c.1850, Amos Bad Heart Bull Ledger Art), California Digital Library (Clipper Broadside c.1850, PD), Bancroft Library (Chinese Railroad Workers 1870, PD), University of Oklahoma Western History Collections (Bass Reeves, PD), Yale Beinecke Library (Tom Torlino 1882–85, PD) & Burton Historical Collection (Buffalo Skulls c.1892, PD)",
+      "durationSec": 170.3,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 2 • c1835–c1895",
+        "title": "The American West",
+        "subtitle": "From Lakota buffalo grounds to barbed wire and Wounded Knee: Whose West was won—and at what cost?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE AMERICAN WEST • c1835–c1895",
+        "title": "What transformed the Great Plains most—railways and technology, federal treaties, or the destruction of the buffalo?",
+        "tagline": "Three Key Topics • c1835–c1895 • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What decided the fate of the Great Plains between 1835 and 1895—railroads, homestead laws, and US Army force, or the commercial slaughter of the buffalo that sustained Indigenous nations?",
+        "tip": "Pick one turning point you just glimpsed—John Gast’s painting, the 1868 Homestead Certificate, Glidden’s barbed wire, or the mountain of buffalo skulls—and share your 60-second instinct across all three Key Topics.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Early Settlement & the Plains (c1835–c1862)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Development of the Plains (c1862–c1876)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "Conflicts & Conquest (c1876–c1895)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Manifest Destiny",
+          "eraBadge": "THE FRONTIER MYTH • 1872",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/american_west/l02_banner_american_progress.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "64% 52%",
+          "startScale": 2.06,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 15.9,
+          "durSec": 15.9,
+          "isPullBack": false,
+          "scale": 1.74,
+          "originX": 64,
+          "originY": 52,
+          "subtitle": "The American West, 1872. Locomotives, telegraph wire, and covered wagons sweeping westward—bringing progress to an empty continent?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Beyond the Myth",
+          "eraBadge": "PLAINS HOMELANDS • c1835–c1895",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/american_west/l02_banner_american_progress.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 50%",
+          "startSec": 15.98,
+          "speechStartSec": 15.98,
+          "speechEndSec": 29.82,
+          "durSec": 13.84,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look at the shadowed left edge of John Gast’s painting. The Great Plains were never empty—they were sovereign homelands of Indigenous nations, driven back across sixty years of broken treaties and war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Plains Sovereignty",
+          "eraBadge": "INDIGENOUS PLAINS • c1835",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/american_west/l04_p1_catlin_plains_council.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 52%",
+          "startScale": 1.05,
+          "startSec": 29.82,
+          "speechStartSec": 29.96,
+          "speechEndSec": 45.6,
+          "durSec": 15.78,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Around 1835, Lakota, Cheyenne, and other Plains nations governed the grasslands through buffalo hunts, tipi camps, and council consensus—before migrants, miners, and rails changed everything."
+        },
+        {
+          "id": "b4",
+          "label": "4. Trails & Gold Rush",
+          "eraBadge": "MIGRATION • 1836–51",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/american_west/l02_p3_mormon_wagon_train.png",
+          "compareImages": [
+            {
+              "image": "/images/american_west/l02_p3_mormon_wagon_train.png",
+              "label": "Mormon Pioneers • 1847",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
+              "label": "California Gold Rush • c.1850",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 46.26,
+          "speechStartSec": 46.32,
+          "speechEndSec": 59.52,
+          "durSec": 13.26,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From the 1840s, Oregon settlers, Brigham Young’s Mormon pioneers, and 1849 gold prospectors flooded across the Permanent Indian Frontier—forcing the 1851 Fort Laramie Treaty."
+        },
+        {
+          "id": "b5",
+          "label": "5. Rails & Homesteads",
+          "eraBadge": "DEVELOPMENT • 1862–69",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/american_west/l05_p1_chinese_railroad_workers.jpg",
+          "compareImages": [
+            {
+              "image": "/images/american_west/l05_p1_chinese_railroad_workers.jpg",
+              "label": "Central Pacific Crews • 1870",
+              "objectPosition": "50% 54%"
+            },
+            {
+              "image": "/images/american_west/l05_p2_homestead_certificate.jpg",
+              "label": "Homestead Certificate • 1868",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 59.56,
+          "speechStartSec": 59.62,
+          "speechEndSec": 73.65,
+          "durSec": 14.09,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1862, Congress offered 160-acre homesteads and backed the Transcontinental Railroad—built by thousands of Chinese and Irish workers, yet slicing straight through Plains hunting grounds."
+        },
+        {
+          "id": "b6",
+          "label": "6. Sod, Wind & Wire",
+          "eraBadge": "FARMING • 1865–84",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/american_west/l05_p3_windmill_sod_farm.jpg",
+          "compareImages": [
+            {
+              "image": "/images/american_west/l05_p3_windmill_sod_farm.jpg",
+              "label": "Nebraska Sod Farm • 1884",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/american_west/l05_sD_glidden_barbed_wire.jpg",
+              "label": "Glidden Barbed Wire • 1874",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 73.69,
+          "speechStartSec": 73.75,
+          "speechEndSec": 86.87,
+          "durSec": 13.18,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "On the treeless grasslands, settlers built sod houses, pumped deep water with wind power, and fenced open range with Joseph Glidden’s barbed wire—choking off cattle trails and migration routes."
+        },
+        {
+          "id": "b7",
+          "label": "7. Cattle & Lawmen",
+          "eraBadge": "RANCHING & ORDER • 1866–81",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/american_west/l06_banner_cowboys_roundup.jpg",
+          "compareImages": [
+            {
+              "image": "/images/american_west/l06_banner_cowboys_roundup.jpg",
+              "label": "Texas Cattle Drive",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/american_west/l07_sD_bass_reeves_deputy_marshal.jpg",
+              "label": "Deputy Marshal Bass Reeves",
+              "objectPosition": "50% 24%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 86.93,
+          "speechStartSec": 86.99,
+          "speechEndSec": 99.16,
+          "durSec": 12.23,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "As cattle drives packed railheads like Abilene, booming cow towns and range wars tested frontier law—from federal officers like Deputy Marshal Bass Reeves to vigilantes and hired gunmen."
+        },
+        {
+          "id": "b8",
+          "label": "8. Pahá Sápa & Bighorn",
+          "eraBadge": "PLAINS RESISTANCE • 1874–76",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg",
+          "compareImages": [
+            {
+              "image": "/images/american_west/l08_sE_black_hills_custer_1874.jpg",
+              "label": "Pahá Sápa / Black Hills • 1874",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg",
+              "label": "Lakota Ledger Art • Warriors",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 99.2,
+          "speechStartSec": 99.26,
+          "speechEndSec": 113.67,
+          "durSec": 14.47,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When gold prospectors and Custer’s 1874 column invaded sacred Pahá Sápa—the Black Hills—Lakota and Cheyenne warriors united at Little Bighorn in 1876, defeating the 7th Cavalry."
+        },
+        {
+          "id": "b9",
+          "label": "9. Herds & Assimilation",
+          "eraBadge": "CONQUEST • 1878–87",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/american_west/l12_banner_buffalo_skulls_pile.jpg",
+          "compareImages": [
+            {
+              "image": "/images/american_west/l12_banner_buffalo_skulls_pile.jpg",
+              "label": "Buffalo Skulls • c.1892",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/american_west/l12_sD_tom_torlino_carlisle_1882.jpg",
+              "label": "Carlisle School • 1882 & 1885",
+              "objectPosition": "50% 44%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.78,
+          "startSec": 113.75,
+          "speechStartSec": 113.81,
+          "speechEndSec": 127.13,
+          "durSec": 13.38,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet industrial hide hunters wiped out the northern buffalo herds, starving nations onto reservations—while the 1887 Dawes Act and boarding schools forced cultural assimilation."
+        },
+        {
+          "id": "b10",
+          "label": "10. Wounded Knee",
+          "eraBadge": "ČHAŊKPÉ ÓPI • DEC 1890",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/american_west/l11_p3_wounded_knee_site_church.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 127.59,
+          "speechStartSec": 127.91,
+          "speechEndSec": 145.28,
+          "durSec": 17.69,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In December 1890, US cavalry massacred nearly three hundred Lakota men, women, and children at Wounded Knee—marking the tragic end of armed Plains resistance."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1835–c1895 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/american_west/unit_cover_promontory_1869.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.56,
+          "startSec": 145.58,
+          "speechStartSec": 146.13,
+          "speechEndSec": 166.54,
+          "durSec": 20.96,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "From the Lakota Plains of 1835 to Promontory’s iron rails and the closed frontier of 1895—what sealed the transformation of the American West: technology, federal power, or the loss of the buffalo? You decide."
+        }
+      ]
+    },
     "aw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

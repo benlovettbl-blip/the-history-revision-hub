@@ -9,27 +9,27 @@
   ],
   "title": "Mao’s China — The Big Story (1945–76)",
   "eyebrow": "EDEXCEL GCSE PAPER 3 • 1945–1976",
-  "image": "/images/maos_china/cover_unit_maos_china.jpg",
-  "credit": "Archival plates: Tiananmen Proclamation (1 Oct 1949), Huaihai Campaign (1948), Moscow Alliance (Dec 1949), People’s Commune Canteen (1958), Shanghai Struggle Session (1967), Mao Thought Poster (c.1967) & Nixon–Mao Summit (Feb 1972) • Public Domain & Wikimedia Commons",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "image": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+  "credit": "Archival plates & museum artefacts: Tiananmen Proclamation (1 Oct 1949), Huaihai Campaign (1948), Three Antis Trial (1952), Mao & Stalin (Dec 1949), Commune Canteen & Backyard Furnaces (1958), Anhui Farmland (1965), Wing On Store & Mass Rally (1966–67), Mao Thought Poster (CC BY 2.0), Women Voters’ Cards (1953), Barefoot Doctor, Anti-Rightist Rehabilitation Notice (CC0) & Nixon–Mao Summit (1972) • Public Domain & Wikimedia Commons",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "EDEXCEL GCSE PAPER 3 • 1945–1976",
     "title": "Mao’s China, 1945–76",
-    "subtitle": "From Civil War and peasant communes to the Cultural Revolution"
+    "subtitle": "From Civil War and peasant communes to the Cultural Revolution: what drove China’s transformation?"
   },
   "closingTitle": {
     "eyebrow": "MAO’S CHINA • 1945–1976",
-    "title": "How did Mao’s revolution transform—and scar—a billion lives?",
-    "tagline": "Four Key Topics • You Decide"
+    "title": "What drove Mao’s China more—hopes for land, literacy, and equality, or fear, purges, and the cult of Mao?",
+    "tagline": "Four Key Topics • 1945–1976 • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for mid-twentieth-century Chinese history (1945–1976). Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring brass fanfares. Anchored by expressive solo bowed cello with subtle bamboo flute textures over warm low strings, solemn piano chords, and restrained muted frame drum at 68 BPM in D minor. Opens with quiet historical resolve, builds taut rhythmic momentum through revolution and mass campaigns, and resolves into grave, reflective warmth. Mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Mao’s China (1945–1976). Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring brass fanfares, and NO modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:25) opens reflective and intriguing at 68 BPM with expressive bowed cello, sparse felt piano chords, and delicate bamboo flute harmonics; Act 2 (0:25–1:14) builds taut historical momentum with darkening string ostinatos, restrained muted frame drum pulses, and low bass strings accelerating steadily to 88 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before an unaccompanied solo cello and warm sustained low strings settle onto a solemn, unresolved final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Key Topic 1: What drove Communist China between 1945 and 1976 more powerfully—genuine hopes for land, literacy, and equality, or relentless fear of purges, dossiers, and Mao’s personality cult?",
-    "tip": "Pick either the 1949 liberation and rising literacy and health or the 1958–62 famine and 1967 struggle rallies you saw in the trailer, and tell your partner in 60 seconds which shaped everyday life more.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What drove Communist China between 1945 and 1976 more powerfully—genuine hopes for land, literacy, and social equality, or relentless state terror, purges, and Mao’s personality cult?",
+    "tip": "Pick one scene or artefact you just glimpsed—the Huaihai tanks, the commune canteen, the 1953 women voters’ cards, or the 1979 rehabilitation notice—and share your 60-second verdict across all four Key Topics.",
     "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "keyTopics": [
       {
@@ -57,102 +57,232 @@
   "beats": [
     {
       "id": "b1",
-      "label": "1. Proclamation at Tiananmen, 1949",
-      "eraBadge": "FOUNDING • 1 OCT 1949",
+      "label": "1. The Painted Dawn",
+      "eraBadge": "1945–1976",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/cover_unit_maos_china.jpg",
-      "objectPosition": "50% 22%",
-      "startScale": 1.02,
-      "scale": 1.15,
-      "originX": 46,
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      "objectPosition": "67% 30%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 67,
       "originY": 30,
-      "text": "Beijing, 1 October 1949. Gripping his speech pages at Tiananmen Gate, Mao Zedong proclaimed a new People’s Republic after decades of war and foreign humiliation."
+      "pauseAfterSec": 0.08,
+      "text": "At first glance, propaganda painted Mao’s China as a bright new dawn—radiant slogans, smiling workers, and a nation finally united."
     },
     {
       "id": "b2",
-      "label": "2. Civil War & Consolidation",
-      "eraBadge": "KT1 • 1945–1957",
+      "label": "2. Posters & Reality",
+      "eraBadge": "PROPAGANDA • 1967",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/l01_b3_pla_huaihai_1948.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 48,
-      "originY": 45,
-      "text": "Peasant armies had won that victory across frozen Huaihai battlefields, before Three Antis trials, land seizures, and the 1957 Anti-Rightist purge silenced every rival voice."
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      "objectPosition": "50% 50%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look again at that 1967 poster. Every marching figure clutches Mao’s Little Red Book—because between 1945 and 1976, bold ideals and fear marched hand in hand.",
+      "ttsText": "Look again at that nineteen sixty-seven poster. Every marching figure clutches Mao’s Little Red Book—because between nineteen forty-five and nineteen seventy-six, bold ideals and fear marched hand in hand."
     },
     {
       "id": "b3",
-      "label": "3. Five-Year Plan & Soviet Aid",
-      "eraBadge": "KT2 • 1949–1957",
+      "label": "3. Civil War Victory",
+      "eraBadge": "CIVIL WAR • 1945–1949",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 42,
-      "originY": 42,
-      "text": "Backing Beijing with engineers and heavy-industry blueprints, Joseph Stalin helped China’s First Five-Year Plan build steel mills, oil refineries, and giant Yangtze bridges."
+      "style": "engaged, vivid British documentary narrator widening the canvas across wartime China, steady warm broadcast volume, zero whispering",
+      "image": "/images/maos_china/l01_b3_pla_huaihai_1948.jpg",
+      "objectPosition": "48% 50%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 48,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Victory began in frozen civil-war trenches. By 1949, People’s Liberation Army columns had shattered Nationalist rule and driven Chiang Kai-shek’s government to Taiwan.",
+      "ttsText": "Victory began in frozen civil-war trenches. By nineteen forty-nine, People’s Liberation Army columns had shattered Nationalist rule and driven Chiang Kai-shek’s government to Taiwan."
     },
     {
       "id": "b4",
-      "label": "4. Great Leap & Famine",
-      "eraBadge": "CRISIS • 1958–1962",
+      "label": "4. Proclamation & Purges",
+      "eraBadge": "NEW STATE • 1949–1952",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
-      "objectPosition": "50% 38%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 55,
-      "originY": 36,
-      "text": "Promising free meals in village canteens while demanding impossible backyard steel quotas, Mao’s Great Leap Forward triggered catastrophic harvest collapse and tens of millions of famine deaths."
+      "style": "crisp, inquisitive British female archivist contrasting celebration with mass trials, steady normal broadcast volume, zero whispering",
+      "image": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
+      "compareImages": [
+        {
+          "image": "/images/maos_china/cover_unit_maos_china.jpg",
+          "label": "Tiananmen • 1 Oct 1949",
+          "objectPosition": "50% 28%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
+          "label": "Three Antis Trial • 1952",
+          "objectPosition": "62% 45%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "From Tiananmen’s balcony in October 1949, Mao proclaimed a new People’s Republic—then mass Three Antis and Five Antis rallies swiftly tightened Communist Party control.",
+      "ttsText": "From Tiananmen’s balcony on the first of October nineteen forty-nine, Mao proclaimed a new People’s Republic—then mass Three Antis and Five Antis rallies swiftly tightened Communist Party control."
     },
     {
       "id": "b5",
-      "label": "5. Cultural Revolution Turmoil",
-      "eraBadge": "KT3 • 1966–1971",
+      "label": "5. Soviet Blueprints",
+      "eraBadge": "INDUSTRY • 1949–1957",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
-      "objectPosition": "50% 42%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 35,
-      "originY": 45,
-      "text": "Furious that Liu Shaoqi and Deng Xiaoping’s pragmatic reforms undermined his vision, Mao unleashed Red Guards in 1966—toppling party leaders, shattering schools, and dividing entire cities."
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
+      "objectPosition": "46% 42%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 46,
+      "originY": 42,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Backed by Stalin’s engineers and heavy-industry blueprints, China’s First Five-Year Plan built vast steelworks and bridges—yet soon paid for it through forced rural grain quotas."
     },
     {
       "id": "b6",
-      "label": "6. Daily Life, Control & Reform",
-      "eraBadge": "KT4 • 1949–1976",
+      "label": "6. Great Leap & Famine",
+      "eraBadge": "CRISIS • 1958–1962",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
-      "objectPosition": "50% 36%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 52,
-      "originY": 50,
-      "text": "Across twenty-seven years, Little Red Books, Laogai camps, and banned faiths sat beside genuine leaps in literacy, Pinyin, barefoot doctors, and women’s legal rights."
+      "style": "grave, steady British female archivist speaking with quiet dignity over catastrophe, steady normal broadcast volume, zero whispering",
+      "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+      "compareImages": [
+        {
+          "image": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
+          "label": "Commune Canteen • 1958",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+          "label": "Backyard Furnaces • 1958",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "In 1958, communes promised free canteen meals while villagers smelted scrap in clay furnaces. Harvests collapsed, leaving tens of millions dead in catastrophic famine.",
+      "ttsText": "In nineteen fifty-eight, communes promised free canteen meals while villagers smelted scrap in clay furnaces. Harvests collapsed, leaving tens of millions dead in catastrophic famine."
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1945–1976",
+      "label": "7. Recovery & Rift",
+      "eraBadge": "PRAGMATIC REFORM • 1962–1965",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
-      "objectPosition": "50% 30%",
-      "startScale": 1.16,
-      "scale": 1,
+      "style": "measured, urgent British documentary narrator tracing political tension, steady normal broadcast volume, zero whispering",
+      "image": "/images/maos_china/l08_b3_anhui_commune_1965.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.22,
       "originX": 50,
-      "originY": 42,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Liu Shaoqi and Deng Xiaoping restored food supplies by permitting private plots and incentives—recovery that convinced Mao his own revolution was drifting back toward capitalism."
+    },
+    {
+      "id": "b8",
+      "label": "8. Cultural Revolution",
+      "eraBadge": "TURMOIL • 1966–1971",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "grave, focused British female archivist describing upheaval with sober clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg",
+      "compareImages": [
+        {
+          "image": "/images/maos_china/l10_b4_yongan_sign_smashed_1966.jpg",
+          "label": "Shanghai Red Guards • 1966",
+          "objectPosition": "55% 60%"
+        },
+        {
+          "image": "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg",
+          "label": "Mass Denunciation • 1967",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "So in 1966 Mao unleashed the Red Guards. Streets, schools, and ancient temples were shattered, while mass rallies denounced Liu Shaoqi as ‘China’s Khrushchev’.",
+      "ttsText": "So in nineteen sixty-six Mao unleashed the Red Guards. Streets, schools, and ancient temples were shattered, while mass rallies denounced Liu Shaoqi as China’s Khrushchev."
+    },
+    {
+      "id": "b9",
+      "label": "9. Everyday Contradictions",
+      "eraBadge": "DAILY LIFE • 1949–1976",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "reflective, vivid British documentary narrator weighing daily change and coercion, steady warm broadcast volume, zero whispering",
+      "image": "/images/maos_china/l14_banner_women_voters_1953.jpg",
+      "compareImages": [
+        {
+          "image": "/images/maos_china/l14_banner_women_voters_1953.jpg",
+          "label": "Women Voters’ Cards • 1953",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/maos_china/l15_banner_barefoot_doctor.jpg",
+          "label": "Rural Barefoot Doctor",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Everyday life held sharp contradictions. Alongside Laogai camps and banned faiths came outlawed foot-binding, women’s voting rights, Pinyin literacy, and rural barefoot doctors."
+    },
+    {
+      "id": "b10",
+      "label": "10. The 1979 Notice",
+      "eraBadge": "ARCHIVE RECORD • 1958–1979",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/maos_china/l04_b4_anti_rightist_rehab_file.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Now study this red-stamped rehabilitation notice from 1979, quietly clearing a worker wrongly branded a ‘Rightist’ in 1958. Behind grand slogans lay decades of human reckoning.",
+      "ttsText": "Now study this red-stamped rehabilitation notice from nineteen seventy-nine, quietly clearing a worker wrongly branded a Rightist in nineteen fifty-eight. Behind grand slogans lay decades of human reckoning."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1945–1976 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
+      "objectPosition": "48% 36%",
+      "startScale": 1.65,
+      "scale": 1,
+      "originX": 46,
+      "originY": 44,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "From Moscow’s handshake to Nixon’s 1972 visit and Mao’s death in 1976, how did one leader’s blueprint reshape China? Across four Key Topics, weigh the evidence yourself."
+      "text": "From Tiananmen in 1949 to Nixon’s 1972 handshake and Mao’s death in 1976—what drove his revolution most: hopes for land and equality, or fear, purges, and personal power? You decide.",
+      "ttsText": "From Tiananmen in nineteen forty-nine to Nixon’s nineteen seventy-two handshake and Mao’s death in nineteen seventy-six—what drove his revolution most: hopes for land and equality, or fear, purges, and personal power? You decide."
     }
   ]
 }

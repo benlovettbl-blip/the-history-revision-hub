@@ -1,0 +1,305 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "id": "aqa_conflict_interwar_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "aqa_conflict_interwar_unit_cover"
+  ],
+  "title": "Conflict and Tension: The Inter-War Years, 1918–1939 — The Big Story",
+  "eyebrow": "AQA GCSE 8145/1B/B • 1918–1939",
+  "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
+  "credit": "Archival plates & cartoons: Hall of Mirrors 1919, Compiègne Armistice 1918, Ypres Ruins 1919, Sir William Orpen Versailles 1919, Ruhr Occupation 1923, Kellogg-Briand Pact 1928, Wall Street Crash 1929, Matsuoka League Walkout 1933, Haile Selassie in Geneva 1936, Prague March 1939 & Will Dyson 'Peace and Future Cannon Fodder' 1919 (Public Domain); Palais Wilson Geneva (CC BY-SA 4.0); Punch 'The Gap in the Bridge' 1919 (Public Domain); Guernica Ruins 1937, Hitler-Mussolini Axis 1937 & Westerplatte Poland 1939 (Bundesarchiv, CC BY-SA 3.0 DE); Chamberlain at Heston 1938 (CC BY-SA 4.0)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "AQA GCSE 8145/1B/B • 1918–1939",
+    "title": "Conflict & Tension: The Inter-War Years",
+    "subtitle": "From Versailles and the League of Nations to appeasement and the outbreak of war"
+  },
+  "closingTitle": {
+    "eyebrow": "THE INTER-WAR YEARS • 1918–1939",
+    "title": "Why did peacemaking at Versailles collapse into a second global war within twenty years?",
+    "tagline": "Three Course Parts • 1918–1939 • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for the Inter-War Years (1918–1939). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass fanfares, NO modern synth braaams. Three-act dynamic arc in E minor: Act 1 (0:00–0:24) opens poised and reflective at 68 BPM with bowed solo cello, muted chamber strings, and sparse low piano chords evoking fragile post-war diplomacy; Act 2 (0:24–1:14) builds relentless geopolitical tension across economic crash, League crises, and European rearmament with driving low string ostinatos, tight muted timpani pulse, and anxious cello-viola counterpoint accelerating to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a grave, mournful solo cello and quiet sustained low strings resolve onto a dark, unresolved open-fifth final chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: What mattered most in turning the 1919 peace into the Second World War—the harshness of Versailles, the failure of the League of Nations, Appeasement at Munich, or Hitler’s own ambitions?",
+    "tip": "Pick one plate from the trailer—the Hall of Mirrors, the Gap in the Bridge cartoon, Haile Selassie at Geneva, or Chamberlain at Heston—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Pt 1",
+        "title": "Peacemaking (1918–1919)"
+      },
+      {
+        "index": 4,
+        "num": "Pt 2",
+        "title": "League of Nations & International Peace (1920s–30s)"
+      },
+      {
+        "index": 8,
+        "num": "Pt 3",
+        "title": "Origins & Outbreak of WWII (1933–1939)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Hall of Mirrors",
+      "eraBadge": "1918–1939",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
+      "objectPosition": "52% 56%",
+      "startScale": 2.02,
+      "scale": 1.72,
+      "originX": 52,
+      "originY": 56,
+      "pauseAfterSec": 0.08,
+      "text": "Mirrors towering above packed diplomacy benches, pens poised over four hundred and forty clauses—on 28 June 1919, victors gathered at Versailles to seal what they hoped would end all European wars.",
+      "ttsText": "Mirrors towering above packed diplomacy benches, pens poised over four hundred and forty clauses—on the twenty-eighth of June nineteen nineteen, victors gathered at Versailles to seal what they hoped would end all European wars."
+    },
+    {
+      "id": "b2",
+      "label": "2. Twenty Fragile Years",
+      "eraBadge": "INTER-WAR EUROPE • 1918–1939",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Pull back across twenty-one fragile years from 1918 to 1939. Beneath those chandeliers lay bitter divisions—between security, revenge, idealism, and resentment—that shaped the road to a second world war.",
+      "ttsText": "Pull back across twenty-one fragile years from nineteen eighteen to nineteen thirty-nine. Beneath those chandeliers lay bitter divisions—between security, revenge, idealism, and resentment—that shaped the road to a second world war."
+    },
+    {
+      "id": "b3",
+      "label": "3. Armistice & Aims",
+      "eraBadge": "PEACEMAKING • 1918–1919",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across shattered Europe, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
+          "label": "Compiègne Armistice • Nov 1918",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l01_b2_devastated_france_1918.jpg",
+          "label": "Ruined Ypres Cloth Hall • 1919",
+          "objectPosition": "50% 52%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "When guns fell silent in November 1918, France and Belgium lay scarred across miles of shell-shattered towns—while Britain, France, and the United States arrived in Paris with sharply clashing aims.",
+      "ttsText": "When guns fell silent in November nineteen eighteen, France and Belgium lay scarred across miles of shell-shattered towns—while Britain, France, and the United States arrived in Paris with sharply clashing aims."
+    },
+    {
+      "id": "b4",
+      "label": "4. Treaty of Versailles",
+      "eraBadge": "DIKTAT & RUHR • 1919–1923",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, inquisitive British female archivist linking Versailles clauses to European outrage, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+          "label": "Hall of Mirrors Signing • 1919",
+          "objectPosition": "50% 54%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
+          "label": "Ruhr Occupation • 1923",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in 1923—leaving Germans furious at a dictated peace.",
+      "ttsText": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in nineteen twenty-three—leaving Germans furious at a dictated peace."
+    },
+    {
+      "id": "b5",
+      "label": "5. The League’s Keystone",
+      "eraBadge": "COLLECTIVE SECURITY • 1920",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, measured British documentary narrator contrasting lofty Geneva hopes with structural flaws, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+          "label": "League HQ, Geneva • 1920",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
+          "label": "Punch: Gap in the Bridge • 1919",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Woodrow Wilson championed a League of Nations to settle disputes through collective security—yet without the United States, Germany, or the USSR, cartoonists warned the bridge of peace lacked its keystone.",
+      "ttsText": "Woodrow Wilson championed a League of Nations to settle disputes through collective security—yet without the United States, Germany, or the U S S R, cartoonists warned the bridge of peace lacked its keystone."
+    },
+    {
+      "id": "b6",
+      "label": "6. Locarno to Crash",
+      "eraBadge": "HOPE & SLUMP • 1925–1932",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "urgent, incisive British female archivist contrasting 1920s pacts with the 1929 economic shock, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
+          "label": "Kellogg-Briand Pact • 1928",
+          "objectPosition": "50% 44%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
+          "label": "Wall Street Crash • Oct 1929",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "For a brief spell, League commissions aided refugees while Locarno and the 1928 Kellogg-Briand Pact promised peace—until the 1929 Wall Street Crash plunged nations into depression and nationalist aggression.",
+      "ttsText": "For a brief spell, League commissions aided refugees while Locarno and the nineteen twenty-eight Kellogg-Briand Pact promised peace—until the nineteen twenty-nine Wall Street Crash plunged nations into depression and nationalist aggression."
+    },
+    {
+      "id": "b7",
+      "label": "7. Manchuria & Abyssinia",
+      "eraBadge": "CRISIS • 1931–1936",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "sharp, probing British documentary narrator tracing the collapse of collective security, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l08_b3_matsuoka_league_walkout_1933.jpg",
+          "label": "Japan Leaves the League • 1933",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+          "label": "Haile Selassie at Geneva • 1936",
+          "objectPosition": "46% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "When Japan seized Manchuria and Mussolini invaded Abyssinia, Geneva’s hesitant protests failed. Emperor Haile Selassie stood before the Assembly in 1936 and warned that collective security had been abandoned.",
+      "ttsText": "When Japan seized Manchuria and Mussolini invaded Abyssinia, Geneva’s hesitant protests failed. Emperor Haile Selassie stood before the Assembly in nineteen thirty-six and warned that collective security had been abandoned."
+    },
+    {
+      "id": "b8",
+      "label": "8. Rearmament & Axis",
+      "eraBadge": "EXPANSION • 1933–1937",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, analytical British female archivist tracing Nazi rearmament and fascist alliances, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
+          "label": "Ruins of Guernica • Apr 1937",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l10_b2_hitler_mussolini_axis_1937.jpg",
+          "label": "Hitler & Mussolini Axis • 1937",
+          "objectPosition": "55% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Seeing the democracies hesitate, Adolf Hitler tore up Versailles—rearming Germany, marching into the Rhineland, testing bombers over Spain’s Guernica, and forging an Axis pact with Mussolini’s Italy."
+    },
+    {
+      "id": "b9",
+      "label": "9. Munich to Prague",
+      "eraBadge": "APPEASEMENT • 1938–1939",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "grave, steady British documentary narrator contrasting Heston cheering with tanks in Prague, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+          "label": "Chamberlain at Heston • Sept 1938",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
+          "label": "German Tanks in Prague • Mar 1939",
+          "objectPosition": "50% 52%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the 1938 Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later.",
+      "ttsText": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the nineteen thirty-eight Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later."
+    },
+    {
+      "id": "b10",
+      "label": "10. Poland & World War",
+      "eraBadge": "OUTBREAK • AUGUST–SEPTEMBER 1939",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.12,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "In August 1939, Hitler and Stalin stunned Europe with the Nazi-Soviet Pact. Days later, on 1 September, German forces crossed into Poland—drawing Britain and France into a global war that claimed tens of millions of lives.",
+      "ttsText": "In August nineteen thirty-nine, Hitler and Stalin stunned Europe with the Nazi-Soviet Pact. Days later, on the first of September, German forces crossed into Poland—drawing Britain and France into a global war that claimed tens of millions of lives."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1918–1939 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 48%",
+      "startScale": 1.18,
+      "scale": 0.98,
+      "originX": 35,
+      "originY": 56,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "In 1919, a cartoonist sketched a child labelled the ‘1940 Class’ weeping beside the Versailles Treaty. Was war inevitable from Paris, caused by the League’s collapse and Appeasement, or driven above all by Hitler’s ambition? You decide.",
+      "ttsText": "In nineteen nineteen, a cartoonist sketched a child labelled the nineteen forty Class weeping beside the Versailles Treaty. Was war inevitable from Paris, caused by the League’s collapse and Appeasement, or driven above all by Hitler’s ambition? You decide."
+    }
+  ]
+}

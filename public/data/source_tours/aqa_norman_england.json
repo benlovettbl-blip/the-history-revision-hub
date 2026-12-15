@@ -6,244 +6,341 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:25)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:46)",
       "matchSourceIds": [
         "aqa_norman_england_unit_cover"
       ],
-      "title": "Norman England, c1066–c1100",
-      "eyebrow": "AQA GCSE HISTORY 8145/2B/A • UNIT TRAILER",
+      "title": "Norman England — The Big Story (c1066–c1100)",
+      "eyebrow": "AQA GCSE 8145/2B/A • c1066–c1100",
       "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
       "audio": "/audio/source_tours/aqanorm_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/aqanorm_unit_cover_score.mp3",
-      "credit": "The Bayeux Tapestry, c.1070s • Musée de Bayeux (Public Domain)",
-      "durationSec": 145.2,
+      "credit": "Archival plates & monuments: Musée de la Tapisserie de Bayeux (Tapestry c1070s, PD), The National Archives (Domesday Book 1086, PD), British Museum (Fuller Brooch CC BY-SA 3.0), Historic England / Wikimedia Commons (Clifford’s Tower, White Tower, Earls Barton, Durham Cathedral, Castle Acre Priory, Battle Abbey & Rufus Stone, CC BY-SA / PD)",
+      "durationSec": 166.5,
       "openingTitle": {
-        "eyebrow": "AQA GCSE 8145/2B/A · c1066–c1100",
-        "title": "Conquest, Lordship & Church",
+        "eyebrow": "AQA GCSE 8145/2B/A • c1066–c1100",
+        "title": "Norman England, c1066–c1100",
         "subtitle": "From Senlac Ridge and the Harrying of the North to Domesday, the White Tower, and St Anselm"
       },
       "closingTitle": {
-        "eyebrow": "Unit Trailer Complete",
-        "title": "How Deeply Did Norman Rule Transform England?",
-        "tagline": "Thirteen Enquiries • Three Historic Sites"
+        "eyebrow": "NORMAN ENGLAND • c1066–c1100",
+        "title": "How completely did Norman rule remake England—by sweeping away the old world, or by ruling through it?",
+        "tagline": "Four Parts • c1066–c1100 • You Decide"
       },
       "endDilemma": {
-        "eyebrow": "Four Parts • Thirteen Enquiries",
-        "question": "How did a Norman elite conquer England at Hastings, remake lordship and law, and reshape the Church by 1100?",
-        "tip": "Trace armed force, castles, Domesday taxation, peasant continuity, Romanesque architecture, and Crown–Papacy conflict across all thirteen enquiries.",
-        "bookendNote": "Look again at those embroidered Norman horsemen charging across linen threads in Bayeux—stitched inside a conquered kingdom forever changed.",
-        "enquiries": [
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Part 1: How deeply did the Normans transform England by 1100—did they sweep away Anglo-Saxon life by force, or preserve English law, farms, and administration beneath French lords?",
+        "tip": "Pick one contrast you just glimpsed—the Bayeux shieldwall, Clifford’s Tower, Domesday parchment alongside the Anglo-Saxon plough, or Durham’s stone nave—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
           {
             "index": 0,
-            "num": "1",
-            "title": "1066 Succession Crisis & Four Claimants"
-          },
-          {
-            "index": 1,
-            "num": "2",
-            "title": "Stamford Bridge, Hastings & Tactics"
-          },
-          {
-            "index": 2,
-            "num": "3",
-            "title": "Harrying of the North, Castles & Revolts"
-          },
-          {
-            "index": 3,
-            "num": "4",
-            "title": "William I’s Governance & William II Rufus"
+            "num": "Pt 1",
+            "title": "Conquest & Control (1066–c1100)"
           },
           {
             "index": 4,
-            "num": "5",
-            "title": "Feudalism, Homage & Lordship"
-          },
-          {
-            "index": 5,
-            "num": "6",
-            "title": "Law, Forest Laws & Domesday Book"
-          },
-          {
-            "index": 6,
-            "num": "7",
-            "title": "Rural Villages & Ordinary Peasantry"
-          },
-          {
-            "index": 7,
-            "num": "8",
-            "title": "Norman Towns, Trade & French Culture"
+            "num": "Pt 2",
+            "title": "Life Under the Normans"
           },
           {
             "index": 8,
-            "num": "9",
-            "title": "Lanfranc’s Norman Church Reforms"
-          },
-          {
-            "index": 9,
-            "num": "10",
-            "title": "Romanesque Cathedrals, Wealth & Learning"
-          },
-          {
-            "index": 10,
-            "num": "11",
-            "title": "Crown, Papacy, Rufus & St Anselm"
-          },
-          {
-            "index": 11,
-            "num": "12",
-            "title": "Cluniac Monasticism & Cloister Life"
+            "num": "Pt 3",
+            "title": "The Norman Church & Monasticism"
           },
           {
             "index": 12,
-            "num": "13",
-            "title": "Historic Environment Studio (2027–2029)"
+            "num": "HE",
+            "title": "Historic Environment: Hastings, White Tower & Castle Acre"
           }
         ]
       },
       "beats": [
         {
           "id": "b1",
-          "label": "A Throne Without an Heir",
-          "eraBadge": "JANUARY 1066",
+          "label": "1. The Tapestry Myth",
+          "eraBadge": "c1066–c1100",
+          "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_norman_england/l01_edward_funeral_westminster.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.03,
+          "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "28% 36%",
+          "startScale": 2.05,
           "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 20.14,
-          "durSec": 20.14,
+          "speechStartSec": 2.6,
+          "speechEndSec": 15.51,
+          "durSec": 15.51,
           "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "Westminster Abbey, January 1066. King Edward the Confessor died leaving no son, sparking a four-way struggle among young Edgar Ætheling, Harald Hardrada of Norway, Duke William of Normandy, and England’s newly crowned King Harold II."
+          "scale": 1.72,
+          "originX": 28,
+          "originY": 36,
+          "subtitle": "Nine hundred years on, the Bayeux Tapestry makes 1066 look simple: armoured knights charged uphill, a king fell, and England changed overnight."
         },
         {
           "id": "b2",
-          "label": "Stamford Bridge to Senlac",
-          "eraBadge": "SEPTEMBER–OCTOBER 1066",
+          "label": "2. Linen & Conquest",
+          "eraBadge": "OCTOBER 1066",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.03,
-          "startSec": 20.69,
-          "speechStartSec": 21.24,
-          "speechEndSec": 38.34,
-          "durSec": 17.65,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 52,
+          "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 15.59,
+          "speechStartSec": 15.59,
+          "speechEndSec": 28.26,
+          "durSec": 12.67,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
           "originY": 48,
-          "subtitle": "After marching north to shatter Hardrada at Stamford Bridge, exhausted English housecarls hurried south to Senlac Ridge. On the fourteenth of October, Norman archers, cavalry, and feigned retreats broke the shieldwall and killed Harold."
+          "subtitle": "Look again across those stitched linen threads. Winning one brutal day at Hastings took nine exhausting hours—and conquering the kingdom beyond took decades of stone, parchment, and blood."
         },
         {
           "id": "b3",
-          "label": "Castles & Scorched Earth",
-          "eraBadge": "1067–1075",
+          "label": "3. Claimants & Hastings",
+          "eraBadge": "SUCCESSION & HASTINGS • 1066",
+          "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.04,
-          "startSec": 38.89,
-          "speechStartSec": 39.44,
-          "speechEndSec": 56.27,
-          "durSec": 17.38,
+          "image": "/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_norman_england/l01_bayeux_halley_comet.jpg",
+              "label": "Harold & Comet • 1066",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg",
+              "label": "Senlac Shieldwall • 14 Oct 1066",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 28.26,
+          "speechStartSec": 28.4,
+          "speechEndSec": 44.54,
+          "durSec": 16.28,
           "isPullBack": false,
-          "scale": 1.22,
+          "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Winning Hastings was only the start. Confronted by Exeter, Edwin and Morcar, Danish fleets, and Hereward at Ely, King William pinned down towns with motte-and-bailey castles and burned Yorkshire villages during the Harrying of the North."
+          "subtitle": "When Edward the Confessor died childless in 1066, four claimants reached for the crown. Harold crushed Hardrada at Stamford Bridge before Norman cavalry and feigned retreats broke his shieldwall at Hastings."
         },
         {
           "id": "b4",
-          "label": "Feudalism & The White Tower",
-          "eraBadge": "c1070–1086",
+          "label": "4. Castles & The North",
+          "eraBadge": "REVOLTS & HARRYING • 1067–1075",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.03,
-          "startSec": 56.82,
-          "speechStartSec": 57.37,
-          "speechEndSec": 72.24,
-          "durSec": 15.42,
+          "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 45.2,
+          "speechStartSec": 45.26,
+          "speechEndSec": 60.35,
+          "durSec": 15.15,
           "isPullBack": false,
           "scale": 1.22,
-          "originX": 52,
-          "originY": 46,
-          "subtitle": "William stripped roughly four thousand English thegns in favour of two hundred Norman barons bound by feudal homage and knight service, raising mighty stone fortresses like London’s White Tower along the Thames."
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Rebellions erupted from Exeter to Ely. King William pinned down towns with hundreds of timber-and-earth castles—and devastated northern shires during the brutal Harrying of the North."
         },
         {
           "id": "b5",
-          "label": "Forests & Domesday Parchment",
-          "eraBadge": "1085–1086",
+          "label": "5. Lordship & Stone",
+          "eraBadge": "LORDSHIP & WHITE TOWER • c1070–1086",
+          "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_norman_england/l06_domesday_yorkshire.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.04,
-          "startSec": 72.79,
-          "speechStartSec": 73.34,
-          "speechEndSec": 89.88,
-          "durSec": 17.09,
+          "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_norman_england/l04_william_great_seal.jpg",
+              "label": "Great Seal of William I",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
+              "label": "London’s White Tower • 1070s",
+              "objectPosition": "50% 44%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "startSec": 60.39,
+          "speechStartSec": 60.45,
+          "speechEndSec": 71.97,
+          "durSec": 11.58,
           "isPullBack": false,
-          "scale": 1.24,
+          "scale": 1,
           "originX": 50,
-          "originY": 48,
-          "subtitle": "Meanwhile royal Forest laws threatened deer poachers with blinding, and in 1086 Domesday inquisitors rode through every shire recording hides, oxen, and watermills to lock in Norman landholding and royal taxation."
+          "originY": 50,
+          "subtitle": "Four thousand English thegns lost their estates to two hundred Norman barons bound by feudal homage—while stone keeps like London’s White Tower dominated the Thames."
         },
         {
           "id": "b6",
-          "label": "Ploughshares, Boroughs & Wool",
-          "eraBadge": "c1066–c1100",
+          "label": "6. Law & Domesday",
+          "eraBadge": "LAW & DOMESDAY • 1086",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.03,
-          "startSec": 90.43,
-          "speechStartSec": 90.98,
-          "speechEndSec": 107.48,
-          "durSec": 17.05,
+          "image": "/images/aqa_norman_england/l06_domesday_warwickshire.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_norman_england/l06_domesday_warwickshire.jpg",
+              "label": "Domesday Folio • 1086",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_norman_england/l06_domesday_chest.jpg",
+              "label": "Triple-Locked Treasury Chest",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 71.99,
+          "speechStartSec": 72.05,
+          "speechEndSec": 87.2,
+          "durSec": 15.21,
           "isPullBack": false,
-          "scale": 1.22,
+          "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "In rural open fields, peasants drove the same ox-ploughs yet faced steeper rents, lordly mills, and creeping unfreedom—even as charters, guilds, and wool exports revived Norman boroughs speaking French law."
+          "subtitle": "Harsh Forest laws guarded royal hunting grounds, and in 1086 Domesday inquisitors rode every shire—recording ploughs, manors, and tax values inside two volumes locked in the king’s chest."
         },
         {
           "id": "b7",
-          "label": "Lanfranc & Towering Stone",
-          "eraBadge": "1070–1095",
+          "label": "7. Ploughs & Boroughs",
+          "eraBadge": "VILLAGES & TOWNS • c1066–c1100",
+          "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_norman_england/l10_winchester_transept.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.04,
-          "startSec": 108.03,
-          "speechStartSec": 108.58,
-          "speechEndSec": 123.21,
-          "durSec": 15.18,
+          "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
+              "label": "English Open-Field Plough",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_norman_england/l08_fuller_brooch.jpg",
+              "label": "Anglo-Saxon Craftsmanship",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 87.26,
+          "speechStartSec": 87.32,
+          "speechEndSec": 101.84,
+          "durSec": 14.58,
           "isPullBack": false,
-          "scale": 1.22,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Archbishop Lanfranc banned simony, enforced clerical celibacy, built separate Church courts, and raised vast Romanesque cathedrals—while patron families planted strict Cluniac priories like Castle Acre across Norfolk."
+          "originY": 50,
+          "subtitle": "Yet in muddy villages, English peasants still drove the same ox-ploughs—paying steeper rents and lordly mill fees even as growing boroughs and wool trade spoke French law."
         },
         {
           "id": "b8",
-          "label": "Rufus, Anselm & The Forest",
-          "eraBadge": "1087–1100",
+          "label": "8. Reform & Stone",
+          "eraBadge": "CHURCH & CATHEDRALS • 1070–1095",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_norman_england/l04_rufus_stone.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.03,
-          "startSec": 123.76,
-          "speechStartSec": 124.31,
-          "speechEndSec": 141.61,
-          "durSec": 17.85,
+          "image": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_norman_england/l09_earls_barton_saxon.jpg",
+              "label": "Saxon Tower • Earls Barton",
+              "objectPosition": "50% 42%"
+            },
+            {
+              "image": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
+              "label": "Norman Romanesque • Durham",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 101.88,
+          "speechStartSec": 101.94,
+          "speechEndSec": 115.59,
+          "durSec": 13.71,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 52,
-          "subtitle": "Under King William II Rufus, royal treasurers drained vacant sees and drove Archbishop Anselm into exile after Rockingham—until a New Forest arrow ended Rufus’s reign in 1100, sealing thirty-four decisive years of conquest."
+          "originY": 50,
+          "subtitle": "Archbishop Lanfranc banned simony, enforced priestly celibacy, and tore down modest Saxon churches to raise soaring Romanesque cathedrals and strict Cluniac priories like Castle Acre."
+        },
+        {
+          "id": "b9",
+          "label": "9. Rufus & Anselm",
+          "eraBadge": "CROWN & PAPACY • 1087–1100",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_norman_england/l04_rufus_stone.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "objectPosition": "50% 54%",
+          "startScale": 1.06,
+          "startSec": 115.67,
+          "speechStartSec": 115.73,
+          "speechEndSec": 130.49,
+          "durSec": 14.82,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Under King William II Rufus, royal treasurers seized Church revenues and drove Archbishop Anselm into exile—until a fatal New Forest arrow ended Rufus’s reign in 1100."
+        },
+        {
+          "id": "b10",
+          "label": "10. Stones of Power",
+          "eraBadge": "HISTORIC ENVIRONMENT • 1066–1100",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 48%",
+          "startScale": 1.02,
+          "startSec": 130.97,
+          "speechStartSec": 131.29,
+          "speechEndSec": 145.97,
+          "durSec": 15,
+          "isPullBack": false,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Stand among the weathered arches of Castle Acre Priory, Battle Abbey, or the White Tower. Every stone preserves both Norman power and the English hands that raised it."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1066–c1100 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 46%",
+          "startScale": 1.65,
+          "startSec": 146.27,
+          "speechStartSec": 146.82,
+          "speechEndSec": 162.67,
+          "durSec": 16.4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "From Senlac Ridge and the Harrying of the North to Domesday parchment and Durham’s stone nave—how deeply did Norman rule transform England? Across four parts, you decide."
         }
       ]
     },

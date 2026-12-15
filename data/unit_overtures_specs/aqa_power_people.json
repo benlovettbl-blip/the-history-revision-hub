@@ -1,0 +1,287 @@
+{
+  "unitId": "aqa_power_people",
+  "id": "aqa_power_people_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "aqa_power_people_unit_cover"
+  ],
+  "title": "Britain: Power & the People — The Big Story (c1170–present)",
+  "eyebrow": "AQA GCSE 8145/2A/B • c1170–PRESENT",
+  "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+  "credit": "Archival plates & museum artefacts: British Library (Magna Carta 1215 & Froissart Miniature, PD), Parliamentary Archives (Charles I Death Warrant 1649, PD), Library of Congress / John Carter Brown Library (Stamp Act Woodcut 1765, PD), LSE Library (WSPU Workshop c1910 & Cat and Mouse Poster 1913, PD), Royal Collection / National Portrait Gallery (Charles I Five Members, PD), The National Archives (Mangrove Nine 1970, PD) & Wikimedia Commons (Peterloo 1819, Kennington Common 1848, Mary Prince 1831, Matchgirls Committee 1888, Jayaben Desai Mural CC BY-SA 2.0, Westminster PD)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "AQA GCSE 8145/2A/B • c1170–PRESENT",
+    "title": "Britain: Power and the People",
+    "subtitle": "From Magna Carta and Peterloo to Grunwick and Brixton: How did ordinary people win rights and reshape power?"
+  },
+  "closingTitle": {
+    "eyebrow": "BRITAIN: POWER & THE PEOPLE • c1170–PRESENT",
+    "title": "Who drove British democracy forward most—defiant protest from below, or concessions from rulers above?",
+    "tagline": "Four Parts • c1170–Present • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental stirring British chamber documentary trailer score tracing eight centuries of protest, parliament, and human rights in Britain from c1170 to the present. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor resolving to warm D major: Act 1 (0:00–0:25) opens taut and questioning at 70 BPM with a solitary acoustic cello motif and understated harpsichord-like plucked strings; Act 2 (0:25–1:14) builds steady civic momentum with driving chamber string ostinatos, warm French horn harmonies, and crisp side-drum accents rising to 90 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a lyrical solo viola and rich sustained strings resolve onto a steady, hopeful major chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: Across eight hundred years, what reshaped power in Britain most—mass protest and direct defiance from below, or concessions negotiated by rulers and Parliament?",
+    "tip": "Pick one turning point you just glimpsed—Magna Carta’s parchment, Charles I’s 1649 warrant, Peterloo, the 1888 Matchgirls, the WSPU banner workshop, or Grunwick—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Pt 1",
+        "title": "Challenging Authority & Feudalism (c1170–1272)"
+      },
+      {
+        "index": 4,
+        "num": "Pt 2",
+        "title": "Challenging Royal Authority (1536–1783)"
+      },
+      {
+        "index": 8,
+        "num": "Pt 3",
+        "title": "Reform & Reformers (1789–1900)"
+      },
+      {
+        "index": 12,
+        "num": "Pt 4",
+        "title": "Equality & Rights (1897–Present)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Order, Order",
+      "eraBadge": "c1170–PRESENT",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+      "objectPosition": "22% 28%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 22,
+      "originY": 28,
+      "pauseAfterSec": 0.08,
+      "text": "A peaceful crowd gathers beneath a sign reading ‘Order, Order’—surely British rights were won politely inside Parliament?"
+    },
+    {
+      "id": "b2",
+      "label": "2. St Peter’s Field, 1819",
+      "eraBadge": "MANCHESTER • 1819",
+      "speaker": "Evidence Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female historian jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look again at Manchester in 1819. Sixty thousand men, women, and children came calling for the vote—only for cavalry sabres to charge the hustings at Peterloo.",
+      "ttsText": "Look again at Manchester in eighteen nineteen. Sixty thousand men, women, and children came calling for the vote—only for cavalry sabres to charge the hustings at Peterloo."
+    },
+    {
+      "id": "b3",
+      "label": "3. Eight Centuries",
+      "eraBadge": "EIGHT CENTURIES • c1170–PRESENT",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l09_banner_house_of_commons_1833.jpg",
+      "objectPosition": "54% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 54,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Across eight centuries—from medieval meadows beside the Thames to modern Westminster—ordinary subjects, rebels, and campaigners fought to limit unchecked power."
+    },
+    {
+      "id": "b4",
+      "label": "4. Parchment & Rising",
+      "eraBadge": "PART 1 • c1170–1381",
+      "speaker": "Evidence Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, inquisitive British female historian contrasting baronial charters with popular rebellion, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
+          "label": "Magna Carta • 1215",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_power_people/l04_b2_john_ball_preaching.jpg",
+          "label": "Peasants’ Revolt • 1381",
+          "objectPosition": "50% 45%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Barons forced King John to seal Magna Carta in 1215, and Simon de Montfort summoned Commons to Parliament—before 1381 saw peasants march on London demanding freedom.",
+      "ttsText": "Barons forced King John to seal Magna Carta in twelve fifteen, and Simon de Montfort summoned Commons to Parliament—before thirteen eighty-one saw peasants march on London demanding freedom."
+    },
+    {
+      "id": "b5",
+      "label": "5. Crown Under Fire",
+      "eraBadge": "PART 2 • 1536–1642",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l06_b2_charles_five_members.jpg",
+      "objectPosition": "45% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 45,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Tudor northern commons rose in the 1536 Pilgrimage of Grace. A century later, when Charles I marched armed guards into the Commons, dispute exploded into civil war.",
+      "ttsText": "Tudor northern commons rose in the fifteen thirty-six Pilgrimage of Grace. A century later, when Charles the First marched armed guards into the Commons, dispute exploded into civil war."
+    },
+    {
+      "id": "b6",
+      "label": "6. King’s Trial & Colonies",
+      "eraBadge": "PART 2 • 1649–1783",
+      "speaker": "Evidence Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female historian linking English regicide to colonial revolt, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
+          "label": "Charles I Warrant • 1649",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_power_people/l08_s1_stamp_act_skull_1765.jpg",
+          "label": "No Stamp Act • 1765",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "In 1649, Parliament’s court sentenced an anointed king to death while Levellers demanded wider votes—and by 1776, American colonists rebelled against taxation without representation.",
+      "ttsText": "In sixteen forty-nine, Parliament’s court sentenced an anointed king to death while Levellers demanded wider votes—and by seventeen seventy-six, American colonists rebelled against taxation without representation."
+    },
+    {
+      "id": "b7",
+      "label": "7. Conscience & Charter",
+      "eraBadge": "PART 3 • 1787–1848",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator spotlighting moral testimony and mass democracy, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
+          "label": "Mary Prince • 1831",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
+          "label": "Chartist Rally • 1848",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Abolitionists—empowered by formerly enslaved voices like Mary Prince—ended British slavery, while Chartists rallied by the hundred thousand after 1832 left working people voteless.",
+      "ttsText": "Abolitionists—empowered by formerly enslaved voices like Mary Prince—ended British slavery, while Chartists rallied by the hundred thousand after eighteen thirty-two left working people voteless."
+    },
+    {
+      "id": "b8",
+      "label": "8. Organised Labour",
+      "eraBadge": "PART 3 • 1834–1889",
+      "speaker": "Evidence Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female historian highlighting working-class solidarity, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.04,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 42,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "From the six Tolpuddle farmworkers transported in 1834 to Bow matchgirls and London dockers in the 1880s, collective strikes turned vulnerable workers into a political force.",
+      "ttsText": "From the six Tolpuddle farmworkers transported in eighteen thirty-four to Bow matchgirls and London dockers in the eighteen eighties, collective strikes turned vulnerable workers into a political force."
+    },
+    {
+      "id": "b9",
+      "label": "9. Deeds, Not Words",
+      "eraBadge": "PART 4 • 1897–1928",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator tracing suffrage campaigning and state repression, steady energetic broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+          "label": "WSPU Workshop • 1910",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/aqa_power_people/l13_b3_cat_and_mouse_1913.jpg",
+          "label": "Cat & Mouse Poster • 1913",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Constitutional Suffragists and militant Suffragettes fought side by side against prison force-feeding and parliamentary delay—winning equal votes for women in 1928.",
+      "ttsText": "Constitutional Suffragists and militant Suffragettes fought side by side against prison force-feeding and parliamentary delay—winning equal votes for women in nineteen twenty-eight."
+    },
+    {
+      "id": "b10",
+      "label": "10. Strikes & Civil Rights",
+      "eraBadge": "PART 4 • 1926–1981",
+      "speaker": "Evidence Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female historian slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.02,
+      "scale": 1.14,
+      "originX": 50,
+      "originY": 42,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "In the twentieth century, equality stayed contested—from the 1926 General Strike and Dagenham’s equal-pay seamstresses to Jayaben Desai at Grunwick, the 1970 Mangrove march, and Brixton in 1981.",
+      "ttsText": "In the twentieth century, equality stayed contested—from the nineteen twenty-six General Strike and Dagenham’s equal-pay seamstresses to Jayaben Desai at Grunwick, the nineteen seventy Mangrove march, and Brixton in nineteen eighty-one."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c1170–PRESENT • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+      "objectPosition": "30% 44%",
+      "startScale": 1.56,
+      "scale": 1,
+      "originX": 30,
+      "originY": 44,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From Magna Carta’s Latin parchment to Grunwick’s picket line—who drove British democracy forward most: defiant protest from below, or concessions from rulers above? You decide."
+    }
+  ]
+}

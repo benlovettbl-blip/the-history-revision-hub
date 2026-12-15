@@ -1,0 +1,313 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "id": "aqa_elizabethan_england_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "aqa_elizabethan_england_unit_cover"
+  ],
+  "title": "Elizabethan England — The Big Story (c1568–1603)",
+  "eyebrow": "AQA GCSE 8145/2B/C • c1568–1603",
+  "image": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
+  "credit": "Archival plates & portraits: Woburn Abbey / Public Domain (Armada Portrait c.1588), British Library / Public Domain (Nonsuch Palace, Bishops’ Bible, Swan Playhouse, Ortelius Atlas), National Portrait Gallery / PD (Robert Cecil, Earl of Essex, Mary Queen of Scots), The National Archives / PD (Great Seal, Babington Cipher), National Maritime Museum / PD (Gravelines), Wikimedia Commons / CC BY-SA (Hardwick Hall, Kenilworth Castle, Burghley’s Almshouses)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "AQA GCSE 8145/2B/C • c1568–1603",
+    "title": "Elizabethan England, c1568–1603",
+    "subtitle": "From court propaganda and Hardwick’s glass halls to Catholic plots, Drake’s sails, and the 1588 Armada"
+  },
+  "closingTitle": {
+    "eyebrow": "ELIZABETHAN ENGLAND • c1568–1603",
+    "title": "Was Elizabethan England truly a confident Golden Age—or thirty-five years of razor-edge survival?",
+    "tagline": "Four Parts • c1568–1603 • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Elizabethan England (1568–1603). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in E Dorian: Act 1 (0:00–0:25) opens regal yet taut at 72 BPM with solo Elizabethan lute, delicate harpsichord arpeggios, and dark low cello pedal tones; Act 2 (0:25–1:14) builds urgent political and maritime tension with driving rhythmic bowed strings, muted Renaissance tabor drum pulses, and stately low brass intervals accelerating steadily to 94 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a contemplative solo viola da gamba and warm string ensemble resolve onto a proud yet unsettled final open-fifth chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: How convincing is the myth of an Elizabethan Golden Age—did Elizabeth I govern a thriving, united kingdom, or survive by ruthless propaganda, spy networks, and lucky Channel gales?",
+    "tip": "Pick one contrast you just glimpsed—Hardwick Hall alongside a wandering beggar, the Babington cipher, Gravelines broadsides, or Kenilworth’s royal tower—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Pt 1",
+        "title": "Elizabeth’s Court & Parliament (c1568–1603)"
+      },
+      {
+        "index": 4,
+        "num": "Pt 2",
+        "title": "Life in Elizabethan Times"
+      },
+      {
+        "index": 8,
+        "num": "Pt 3",
+        "title": "Troubles at Home & Abroad"
+      },
+      {
+        "index": 12,
+        "num": "HE",
+        "title": "Historic Environment: Armada, Kenilworth & Burghley"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Armada Myth",
+      "eraBadge": "c1568–1603",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
+      "objectPosition": "16% 78%",
+      "startScale": 2.04,
+      "scale": 1.72,
+      "originX": 16,
+      "originY": 78,
+      "pauseAfterSec": 0.08,
+      "text": "A queen’s hand resting on the globe, an imperial crown at her shoulder, and Spanish ships wrecked in painted storm-clouds—Elizabeth I’s Armada Portrait radiates effortless golden triumph.",
+      "ttsText": "A queen’s hand resting on the globe, an imperial crown at her shoulder, and Spanish ships wrecked in painted storm-clouds—Elizabeth the First’s Armada Portrait radiates effortless golden triumph."
+    },
+    {
+      "id": "b2",
+      "label": "2. Behind the Pearls",
+      "eraBadge": "TUDOR SURVIVAL • 1568–1603",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
+      "objectPosition": "50% 42%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 42,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Step back from the royal canvas. Behind the pearls and propaganda stood an unmarried female monarch facing empty coffers, religious division, and thirty years of constant peril."
+    },
+    {
+      "id": "b3",
+      "label": "3. Court & Parliament",
+      "eraBadge": "COURT & COUNCIL • c1568–85",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across court and Parliament, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/l01_nonsuch_palace_1568.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/l01_nonsuch_palace_1568.jpg",
+          "label": "Royal Court • Nonsuch Palace",
+          "objectPosition": "50% 35%"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+          "label": "Queen in Parliament",
+          "objectPosition": "50% 35%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Through royal progresses, patronage, and Cecil’s Privy Council, Elizabeth managed factions at court—while fencing with outspoken MPs over marriage, religion, and taxes.",
+      "ttsText": "Through royal progresses, patronage, and Cecil’s Privy Council, Elizabeth managed factions at court—while fencing with outspoken M Ps over marriage, religion, and taxes."
+    },
+    {
+      "id": "b4",
+      "label": "4. Faction & Essex",
+      "eraBadge": "SUCCESSION & REBELLION • 1590–1601",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female archivist tracing late court rivalries with brisk drama, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/ki_robert_cecil_salisbury.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/ki_robert_cecil_salisbury.jpg",
+          "label": "Robert Cecil • 1602",
+          "objectPosition": "50% 24%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg",
+          "label": "Earl of Essex • Rebel 1601",
+          "objectPosition": "50% 24%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Foreign suitors came and went, leaving no heir. By the 1590s, Robert Cecil and the Earl of Essex tore the ageing court apart—culminating in Essex’s reckless 1601 London rebellion.",
+      "ttsText": "Foreign suitors came and went, leaving no heir. By the fifteen nineties, Robert Cecil and the Earl of Essex tore the ageing court apart—culminating in Essex’s reckless sixteen oh one London rebellion."
+    },
+    {
+      "id": "b5",
+      "label": "5. Glass & Beggars",
+      "eraBadge": "WEALTH & POVERTY • 1570–1601",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, vivid British documentary narrator contrasting gentry splendour with rural hardship, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
+          "label": "Hardwick Hall • Gentry Wealth",
+          "objectPosition": "50% 44%"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/l07_sturdy_beggar_woodcut.jpg",
+          "label": "Tudor Vagrancy • Rising Poverty",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Gentry families like Bess of Hardwick raised glass-fronted mansions in a Golden Age of building—yet bad harvests and inflation drove hungry families onto parish roads until the 1601 Poor Law.",
+      "ttsText": "Gentry families like Bess of Hardwick raised glass-fronted mansions in a Golden Age of building—yet bad harvests and inflation drove hungry families onto parish roads until the sixteen oh one Poor Law."
+    },
+    {
+      "id": "b6",
+      "label": "6. Stages & Oceans",
+      "eraBadge": "THEATRE & VOYAGES • 1577–1600",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "energetic, probing British female archivist connecting Bankside playhouses with global voyages, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/l06_swan_theatre_drawing.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/l06_swan_theatre_drawing.jpg",
+          "label": "The Swan Playhouse • 1596",
+          "objectPosition": "50% 46%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/l08_ortelius_world_map_1570.jpg",
+          "label": "Ortelius World Atlas • 1570",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Across the Thames, packed galleries cheered Shakespeare’s plays at the Globe and Swan—while Hawkins, Drake, and Raleigh sailed oceanic routes raiding Spanish treasure and charting America."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Middle Way",
+      "eraBadge": "RELIGIOUS THREAT • 1568–83",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, commanding British documentary narrator tracing religious conflict, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg",
+          "label": "Bishops’ Bible • 1568",
+          "objectPosition": "50% 44%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/l09_regnans_in_excelsis_1570.jpg",
+          "label": "Pope Pius V • 1570 Bull",
+          "objectPosition": "50% 24%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Elizabeth’s Religious Settlement walked a fragile Middle Way. Pope Pius V’s 1570 excommunication and secret Jesuit missions alarmed the Council—just as Puritan reformers pressed to strip churches bare.",
+      "ttsText": "Elizabeth’s Religious Settlement walked a fragile Middle Way. Pope Pius the Fifth’s fifteen seventy excommunication and secret Jesuit missions alarmed the Council—just as Puritan reformers pressed to strip churches bare."
+    },
+    {
+      "id": "b8",
+      "label": "8. Ciphers & Scaffold",
+      "eraBadge": "MARY STUART • 1568–87",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, dramatic British female archivist examining Walsingham’s decoded evidence, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
+          "label": "Mary, Queen of Scots",
+          "objectPosition": "50% 28%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/l11_babington_cipher.jpg",
+          "label": "Decoded Babington Cipher • 1586",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Nineteen years of captivity turned Mary, Queen of Scots into a magnet for Catholic plots. In 1586, Francis Walsingham’s codebreakers cracked the Babington cipher—sealing Mary’s execution at Fotheringhay.",
+      "ttsText": "Nineteen years of captivity turned Mary, Queen of Scots into a magnet for Catholic plots. In fifteen eighty-six, Francis Walsingham’s codebreakers cracked the Babington cipher—sealing Mary’s execution at Fotheringhay."
+    },
+    {
+      "id": "b9",
+      "label": "9. The Great Armada",
+      "eraBadge": "WAR WITH SPAIN • 1588",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator surging through the Channel battle, steady energetic broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Philip II launched his Great Armada in 1588 to topple Protestant England. Off Calais and Gravelines, English fireships, rapid broadsides, and Atlantic gales shattered Spain’s invasion fleet.",
+      "ttsText": "Philip the Second launched his Great Armada in fifteen eighty-eight to topple Protestant England. Off Calais and Gravelines, English fireships, rapid broadsides, and Atlantic gales shattered Spain’s invasion fleet."
+    },
+    {
+      "id": "b10",
+      "label": "10. Sites of Power",
+      "eraBadge": "HISTORIC ENVIRONMENT • 1571–97",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
+          "label": "Kenilworth • Leicester’s Tower",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg",
+          "label": "Stamford • Burghley’s Almshouses",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Walk the Historic Environment sites—Channel waters off Gravelines, Dudley’s sunlit tower at Kenilworth, or Lord Burghley’s limestone almshouses in Stamford. Each location reveals the hidden price of Tudor power."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c1568–1603 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg",
+      "objectPosition": "54% 38%",
+      "startScale": 1.56,
+      "scale": 1,
+      "originX": 54,
+      "originY": 38,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "Between 1568 and 1603, did Elizabeth’s reign truly forge a confident Golden Age—or a narrow survival built on propaganda, spies, and storm-tossed luck? Across four parts, you decide.",
+      "ttsText": "Between fifteen sixty-eight and sixteen oh three, did Elizabeth’s reign truly forge a confident Golden Age—or a narrow survival built on propaganda, spies, and storm-tossed luck? Across four parts, you decide."
+    }
+  ]
+}

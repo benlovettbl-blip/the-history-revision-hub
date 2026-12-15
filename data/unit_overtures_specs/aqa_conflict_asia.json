@@ -3,182 +3,301 @@
   "id": "aqaca_unit_cover",
   "mode": "unit_cover_intro",
   "isOverture": true,
-  "audioPending": true,
   "ctaLabel": "Unit Trailer · The Big Story",
   "matchSourceIds": [
     "aqa_conflict_asia_unit_cover"
   ],
-  "title": "Conflict and Tension in Asia, 1950–1975",
-  "eyebrow": "AQA GCSE HISTORY 8145/1B/D • UNIT TRAILER",
+  "title": "Conflict and Tension in Asia, 1950–1975 — The Big Story",
+  "eyebrow": "AQA GCSE 8145/1B/D • 1950–1975",
   "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
-  "credit": "US Marine Corps / NARA (Public Domain)",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "credit": "Archival plates & official records: Inchon Landing 1950, Mao & Stalin 1950, Chosin Reservoir 1950, Korean Armistice Signatures 1953, Dien Bien Phu 1954, Eisenhower & Ngo Dinh Diem 1957, LBJ Gulf of Tonkin Resolution 1964, US Marines at Da Nang 1965, Cu Chi Tunnel 1967, Air Cavalry Huey 1966, Tet Saigon Embassy 1968, Nixon & Kissinger, Nixon & Mao 1972, Kent State Scranton Commission Map 1970 & Operation Frequent Wind 1975 (US National Archives / US Marine Corps / US Army / Public Domain); UN Security Council Korea 1950 (UN Photo, Public Domain); Walter Cronkite in Hue 1968 (CBS / Public Domain)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
-    "eyebrow": "AQA GCSE 8145/1B/D · 1950–1975",
-    "title": "Cold War in East Asia",
-    "subtitle": "From the 38th Parallel and Inchon to Guerrilla Warfare, Tet, and Saigon"
+    "eyebrow": "AQA GCSE 8145/1B/D • 1950–1975",
+    "title": "Conflict & Tension in Asia",
+    "subtitle": "From the 38th Parallel and Inchon to Dien Bien Phu, Tet, and the Fall of Saigon"
   },
   "closingTitle": {
-    "eyebrow": "Unit Trailer Complete",
-    "title": "Why Did Containment Hold in Korea Yet Fail in Vietnam?",
-    "tagline": "Twelve Enquiries • You Decide"
+    "eyebrow": "CONFLICT IN ASIA • 1950–1975",
+    "title": "Why did US containment hold South Korea in 1953 yet unravel across Vietnam by 1975?",
+    "tagline": "Three Course Parts • 1950–1975 • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for a GCSE Asian Cold War unit spanning 1950 to 1975: austere low strings and muted brass opening into urgent rhythmic tension for Korea and Vietnam escalation, settling into sombre reflective cello for April 1975. Strictly instrumental, zero vocals.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Cold War Asia (1950–1975). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass fanfares, NO modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:24) opens austere and tense at 70 BPM with low solo cello, sparse muted piano octaves, and subtle bowed tremolos evoking divided borders and amphibious landings; Act 2 (0:24–1:14) builds urgent military and political momentum across Korea, guerrilla warfare, and Tet 1968 with driving low string ostinatos, tight dry snare-rim pulse, and taut pizzicato cellos rising to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a tender, mournful solo cello and quiet sustained low strings settle onto a solemn, reflective open-fifth final chord. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
-    "eyebrow": "Three Parts • Twelve Enquiries",
-    "question": "Why did American containment hold South Korea in 1953 yet unravel in Vietnam by April 1975?",
-    "tip": "Compare Asian nationalism, terrain and supply lines, superpower intervention, and US home-front support across all 12 enquiries.",
-    "bookendNote": "Return to that 15 September 1950 wooden ladder on Inchon’s seawall—where bold US firepower first collided with Asian Cold War politics.",
-    "enquiries": [
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: Why did US and UN containment hold South Korea by 1953 yet end in American withdrawal and defeat in Vietnam by April 1975?",
+    "tip": "Pick one plate from the trailer—Inchon’s seawall, the Panmunjom Armistice, Cu Chi’s tunnels, or the 1968 Tet Embassy—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
       {
         "index": 0,
-        "num": "1",
-        "title": "Origins of the Korean War: Division, Containment & the 1950 Invasion"
-      },
-      {
-        "index": 1,
-        "num": "2",
-        "title": "UN Intervention, the Inchon Landings & the Push to the Yalu River (1950)"
-      },
-      {
-        "index": 2,
-        "num": "3",
-        "title": "China Enters the War & the Dismissal of General MacArthur (1950–1951)"
-      },
-      {
-        "index": 3,
-        "num": "4",
-        "title": "Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953)"
+        "num": "Pt 1",
+        "title": "Conflict in Korea (1950–1953)"
       },
       {
         "index": 4,
-        "num": "5",
-        "title": "Dien Bien Phu, the Geneva Accords & Diem’s South Vietnam (1954–1960)"
-      },
-      {
-        "index": 5,
-        "num": "6",
-        "title": "Kennedy, Strategic Hamlets & the Gulf of Tonkin Escalation (1961–1965)"
-      },
-      {
-        "index": 6,
-        "num": "7",
-        "title": "Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968)"
-      },
-      {
-        "index": 7,
-        "num": "8",
-        "title": "The Tet Offensive & the My Lai Massacre: Turning Points of 1968"
+        "num": "Pt 2",
+        "title": "Escalation in Vietnam (1954–1968)"
       },
       {
         "index": 8,
-        "num": "9",
-        "title": "Nixon, Vietnamisation & Expansion Into Cambodia and Laos (1969–1972)"
-      },
-      {
-        "index": 9,
-        "num": "10",
-        "title": "US Media Coverage, the Anti-War Movement & Kent State (1965–1971)"
-      },
-      {
-        "index": 10,
-        "num": "11",
-        "title": "The Paris Peace Accords & the Fall of Saigon (1973–1975)"
-      },
-      {
-        "index": 11,
-        "num": "12",
-        "title": "Why the USA Failed in Vietnam: Factors & Legacy (1954–1975)"
+        "num": "Pt 3",
+        "title": "Ending Conflict in Vietnam (1969–1975)"
       }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "A Divided Peninsula Ignites",
-      "eraBadge": "JUNE–SEPTEMBER 1950",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "label": "1. Scaling Inchon’s Seawall",
+      "eraBadge": "1950–1975",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 40,
-      "text": "When Soviet T-34 tanks swept across Korea’s 38th parallel in June 1950, Washington rushed a 16-nation UN coalition onto Inchon’s sea walls—gambling that containment could turn back communism in Asia."
+      "objectPosition": "44% 62%",
+      "startScale": 2.02,
+      "scale": 1.72,
+      "originX": 44,
+      "originY": 62,
+      "pauseAfterSec": 0.08,
+      "text": "Wooden scaling ladders braced inside landing craft, steel helmets bowed beneath smoke—on 15 September 1950, US Marines surged toward Inchon’s seawalls to reverse an invasion that nearly swept Korea.",
+      "ttsText": "Wooden scaling ladders braced inside landing craft, steel helmets bowed beneath smoke—on the fifteenth of September nineteen fifty, U S Marines surged toward Inchon’s seawalls to reverse an invasion that nearly swept Korea."
     },
     {
       "id": "b2",
-      "label": "China Enters and Stalemate Freezes",
-      "eraBadge": "1950–1953",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.04,
-      "scale": 1.18,
-      "originX": 48,
-      "originY": 45,
-      "text": "Pushing to China’s Yalu River brought 300,000 Chinese troops into frozen mountain ridges around Chosin, forcing Truman to sack MacArthur before the 1953 Panmunjom Armistice drew the DMZ."
+      "label": "2. Asia’s Cold War Fronts",
+      "eraBadge": "EAST ASIA • 1950–1975",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Pull back across twenty-five years of Cold War conflict in East Asia, from 1950 to 1975. In two divided nations—Korea and Vietnam—superpower rivalry collided with local nationalism, harsh terrain, and immense human cost.",
+      "ttsText": "Pull back across twenty-five years of Cold War conflict in East Asia, from nineteen fifty to nineteen seventy-five. In two divided nations—Korea and Vietnam—superpower rivalry collided with local nationalism, harsh terrain, and immense human cost."
     },
     {
       "id": "b3",
-      "label": "Vietnam Replaces Colonial France",
-      "eraBadge": "1954–1965",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 50,
-      "originY": 45,
-      "text": "Once Dien Bien Phu ended French rule in 1954 and Diem cancelled promised elections, the Tonkin Resolution handed Lyndon Johnson blank-cheque power to send bombers and Marines into Vietnam."
+      "label": "3. The 38th Parallel",
+      "eraBadge": "KOREA • 1949–1950",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across Asian Cold War alignments, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l01_b4_mao_stalin_moscow_1950.jpg",
+          "label": "Mao & Stalin, Moscow • 1950",
+          "objectPosition": "50% 42%"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
+          "label": "UN Security Council • 1950",
+          "objectPosition": "50% 46%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "After Mao’s 1949 Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s 38th parallel in June 1950. With the Soviet Union boycotting the UN, Washington rallied a sixteen-nation coalition under General MacArthur.",
+      "ttsText": "After Mao’s nineteen forty-nine Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s thirty-eighth parallel in June nineteen fifty. With the Soviet Union boycotting the U N, Washington rallied a sixteen-nation coalition under General MacArthur."
     },
     {
       "id": "b4",
-      "label": "Guerrilla Endurance Versus High-Tech War",
-      "eraBadge": "1965–1968",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.16,
-      "originX": 52,
-      "originY": 48,
-      "text": "Inside deep Cu Chi tunnels and down bicycle tracks along the Ho Chi Minh Trail, Vietcong resilience outlasted Search and Destroy sweeps, napalm and Agent Orange."
+      "label": "4. China & Stalemate",
+      "eraBadge": "YALU TO DMZ • 1950–1953",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, inquisitive British female archivist tracing Chinese intervention and armistice stalemate, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+          "label": "Chosin Reservoir • Winter 1950",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
+          "label": "Korean Armistice • Jul 1953",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "When UN troops pushed north toward China’s Yalu River, three hundred thousand Chinese volunteers entered the war. MacArthur was dismissed, bitter trench stalemate froze the hills, and the 1953 Armistice drew the DMZ.",
+      "ttsText": "When U N troops pushed north toward China’s Yalu River, three hundred thousand Chinese volunteers entered the war. MacArthur was dismissed, bitter trench stalemate froze the hills, and the nineteen fifty-three Armistice drew the D M Z."
     },
     {
       "id": "b5",
-      "label": "Living-Room Television and Fractured Trust",
-      "eraBadge": "1968–1971",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_conflict_asia/l10_b1_vvaw_veterans_protest_1971.jpg",
-      "objectPosition": "50% 40%",
-      "startScale": 1.03,
-      "scale": 1.16,
-      "originX": 50,
-      "originY": 42,
-      "text": "Television scenes of the 1968 Tet Offensive, My Lai, the 1970 Kent State shootings and leaked Pentagon Papers shattered American trust even as Nixon won his Silent Majority."
+      "label": "5. Dien Bien Phu & Diem",
+      "eraBadge": "INDOCHINA • 1954–1960",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, measured British documentary narrator linking French defeat to American entanglement, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
+          "label": "Dien Bien Phu • May 1954",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l05_b3_diem_honor_guard_1957.jpg",
+          "label": "Diem & Eisenhower • 1957",
+          "objectPosition": "50% 44%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in 1954. Geneva divided Vietnam at the 17th parallel—and fearing falling dominoes, the USA backed Ngo Dinh Diem’s unpopular regime in the South.",
+      "ttsText": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in nineteen fifty-four. Geneva divided Vietnam at the seventeenth parallel—and fearing falling dominoes, the U S A backed Ngo Dinh Diem’s unpopular regime in the South."
     },
     {
       "id": "b6",
-      "label": "Paris Peace and the Fall of Saigon",
-      "eraBadge": "1973–1975",
+      "label": "6. Tonkin & Escalation",
+      "eraBadge": "ESCALATION • 1963–1965",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "urgent, incisive British female archivist pairing Washington legislation with Da Nang beach landings, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l06_b5_marines_danang_1965.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l06_b4_lbj_tonkin_resolution_1964.jpg",
+          "label": "Tonkin Resolution • Aug 1964",
+          "objectPosition": "50% 44%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l06_b5_marines_danang_1965.jpg",
+          "label": "Marines at Da Nang • Mar 1965",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "As Diem’s rule collapsed in 1963 and Vietcong resistance grew, President Lyndon Johnson used the 1964 Gulf of Tonkin Resolution to launch Operation Rolling Thunder and land US combat Marines at Da Nang.",
+      "ttsText": "As Diem’s rule collapsed in nineteen sixty-three and Vietcong resistance grew, President Lyndon Johnson used the nineteen sixty-four Gulf of Tonkin Resolution to launch Operation Rolling Thunder and land U S combat Marines at Da Nang."
+    },
+    {
+      "id": "b7",
+      "label": "7. Tunnels vs Firepower",
+      "eraBadge": "ATTRITION • 1965–1968",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.02,
-      "scale": 1.15,
+      "style": "sharp, probing British documentary narrator contrasting subterranean guerrilla tactics with air mobility, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l07_b3_huey_air_cavalry_1966.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
+          "label": "Cu Chi Tunnels • 1967",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l07_b3_huey_air_cavalry_1966.jpg",
+          "label": "Search & Destroy • 1966",
+          "objectPosition": "50% 45%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Underground in Cu Chi tunnels and along the Ho Chi Minh Trail, Vietcong fighters endured years of relentless bombing, defoliants, and Search and Destroy sweeps—turning American firepower into a gruelling war of attrition."
+    },
+    {
+      "id": "b8",
+      "label": "8. Tet & Living-Room TV",
+      "eraBadge": "TURNING POINT • 1968",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, analytical British female archivist tracing the shock of Tet 1968 on American public confidence, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
+          "label": "Tet at US Embassy • Jan 1968",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l08_b3_walter_cronkite_hue_1968.jpg",
+          "label": "Walter Cronkite in Hue • Feb 1968",
+          "objectPosition": "50% 44%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "In January 1968, the Tet Offensive struck across South Vietnam, even breaching the US Embassy compound in Saigon. Televised nightly in American homes, the shock convinced veteran anchor Walter Cronkite the war was stalemated.",
+      "ttsText": "In January nineteen sixty-eight, the Tet Offensive struck across South Vietnam, even breaching the U S Embassy compound in Saigon. Televised nightly in American homes, the shock convinced veteran anchor Walter Cronkite the war was stalemated."
+    },
+    {
+      "id": "b9",
+      "label": "9. Vietnamisation & Beijing",
+      "eraBadge": "ENDGAME • 1969–1972",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "grave, steady British documentary narrator weighing Nixon’s withdrawal strategy against widened bombing and diplomacy, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l09_b1_nixon_kissinger_strategy.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_asia/l09_b1_nixon_kissinger_strategy.jpg",
+          "label": "Nixon & Kissinger • 1969–72",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_conflict_asia/l09_s2_nixon_beijing_1972.jpg",
+          "label": "Nixon Meets Mao • Feb 1972",
+          "objectPosition": "50% 44%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Richard Nixon promised peace with honour through Vietnamisation—training South Vietnamese troops while widening bombing into Cambodia and Laos, and opening historic talks with Beijing and Moscow to pressure Hanoi."
+    },
+    {
+      "id": "b10",
+      "label": "10. Tragedy & Fractured Trust",
+      "eraBadge": "HOME FRONT & COST • 1968–1971",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l10_b4_kent_state_scranton_map_1970.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.96,
+      "scale": 1.04,
       "originX": 50,
-      "originY": 45,
-      "text": "After the 1973 Paris Peace Accords sent US troops home and Watergate tied Congress’s purse strings, Operation Frequent Wind choppers lifted evacuees off Saigon rooftops in April 1975."
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Yet trust at home fractured under immense human tragedy—from revelations of the 1968 My Lai massacre of Vietnamese villagers to the May 1970 Kent State shootings and the leaked Pentagon Papers—while millions across Asia endured devastating loss.",
+      "ttsText": "Yet trust at home fractured under immense human tragedy—from revelations of the nineteen sixty-eight My Lai massacre of Vietnamese villagers to the May nineteen seventy Kent State shootings and the leaked Pentagon Papers—while millions across Asia endured devastating loss."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1950–1975 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_asia/l12_b4_saigon_evacuation_1975.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.48,
+      "scale": 1,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "After the 1973 Paris Peace Accords brought US troops home, Saigon fell in April 1975 as helicopters lifted evacuees to waiting ships. Why did containment hold in Korea yet fail in Vietnam? You decide.",
+      "ttsText": "After the nineteen seventy-three Paris Peace Accords brought U S troops home, Saigon fell in April nineteen seventy-five as helicopters lifted evacuees to waiting ships. Why did containment hold in Korea yet fail in Vietnam? You decide."
     }
   ]
 }

@@ -1,0 +1,298 @@
+{
+  "unitId": "aqa_germany",
+  "id": "aqa_germany_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "aqa_germany_unit_cover"
+  ],
+  "title": "Germany, 1890–1945: Democracy & Dictatorship — The Big Story",
+  "eyebrow": "AQA GCSE PAPER 1 • 1890–1945",
+  "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
+  "credit": "Archival plates & state records: High Seas Fleet (U.S. Naval Historical Center / NARA, PD), Western Front Trench (Wikimedia Commons, PD), Treaty of Versailles (Imperial War Museum, Crown Copyright Expired), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF Gallica, PD), Bauhaus Dessau (Wikimedia Commons, PD), 1932 Nazi Election Poster (Deutsches Historisches Museum, PD), Punch 'The Temporary Triangle' (Sir Bernard Partridge / British Cartoon Archive, PD), Reichsautobahn 1939 (Landesarchiv Baden-Württemberg, CC BY 4.0), Hitler Youth 1937 (Stadtarchiv Tübingen, PD), Nuremberg 1937 & Göring Directive 1941 (NARA, PD), White Rose Leaflet 1943 (Bavarian State Archives / White Rose Foundation, PD) & Berlin Revolution 1918 (NARA, PD)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "AQA GCSE PAPER 1 • 1890–1945",
+    "title": "Germany: Democracy & Dictatorship",
+    "subtitle": "From Kaiser Wilhelm II’s empire to Weimar’s crisis and the Nazi totalitarian state"
+  },
+  "closingTitle": {
+    "eyebrow": "GERMANY: DEMOCRACY & DICTATORSHIP • 1890–1945",
+    "title": "How did Germany travel from the Kaiser’s empire and Weimar democracy to Nazi dictatorship—and what kept the regime in power until 1945?",
+    "tagline": "Three Course Parts • 1890–1945 • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for modern German history (1890–1945). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass fanfares, NO modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:24) opens poised and foreboding at 68 BPM with bowed solo cello, deep low piano octaves, and sparse muted strings; Act 2 (0:24–1:14) builds urgent historical momentum across war, hyperinflation, depression, and dictatorship with driving low pizzicato cellos, dry snare-rim pulse, and taut string ostinatos rising to 90 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a grave, solemn solo cello and quiet sustained low strings settle onto a dark, reflective open-fifth final chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: What mattered most in Germany’s journey from 1890 to 1945—economic crises like hyperinflation and the 1929 Depression, political elites and backstairs deals, or Nazi propaganda and terror?",
+    "tip": "Pick one plate from the trailer—the billion-Mark note, the 1932 labour queue, the 1933 Enabling Act, or the White Rose leaflet—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Pt 1",
+        "title": "Germany & the Growth of Democracy (1890–1929)"
+      },
+      {
+        "index": 4,
+        "num": "Pt 2",
+        "title": "Germany & the Depression (1929–1934)"
+      },
+      {
+        "index": 8,
+        "num": "Pt 3",
+        "title": "Experiences Under the Nazis (1933–1945)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Ironclad Ambition",
+      "eraBadge": "1890–1945",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
+      "objectPosition": "30% 52%",
+      "startScale": 2.04,
+      "scale": 1.72,
+      "originX": 30,
+      "originY": 52,
+      "pauseAfterSec": 0.08,
+      "text": "Coal smoke pouring over North Sea waves, ironclad hulls forged in Ruhr steel—an empire racing Britain for the oceans before 1914.",
+      "ttsText": "Coal smoke pouring over North Sea waves, ironclad hulls forged in Ruhr steel—an empire racing Britain for the oceans before nineteen fourteen."
+    },
+    {
+      "id": "b2",
+      "label": "2. Kaiser Wilhelm II",
+      "eraBadge": "KAISERREICH • 1890–1914",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
+      "objectPosition": "50% 50%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Pull back to Kaiser Wilhelm II’s Germany after 1890. Rapid industrialisation turned cities into Socialist strongholds—while the Kaiser chased Weltpolitik and huge Navy Laws.",
+      "ttsText": "Pull back to Kaiser Wilhelm the Second’s Germany after eighteen ninety. Rapid industrialisation turned cities into Socialist strongholds—while the Kaiser chased Weltpolitik and huge Navy Laws."
+    },
+    {
+      "id": "b3",
+      "label": "3. War & Revolution",
+      "eraBadge": "DEFEAT • 1914–1919",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l02_b1_german_trench_western_front.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.05,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Then First World War stalemate and British naval blockade broke the home front. Mutiny in 1918 forced the Kaiser into exile—giving birth to the fragile Weimar Republic.",
+      "ttsText": "Then First World War stalemate and British naval blockade broke the home front. Mutiny in nineteen eighteen forced the Kaiser into exile—giving birth to the fragile Weimar Republic."
+    },
+    {
+      "id": "b4",
+      "label": "4. Versailles & Collapse",
+      "eraBadge": "CRISIS • 1919–1923",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, inquisitive British female archivist linking diplomatic humiliation to economic ruin, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
+          "label": "Treaty of Versailles • 1919",
+          "objectPosition": "50% 58%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
+          "label": "Billion-Mark Note • 1923",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "From 1919 to 1923, Weimar democracy survived the hated Treaty of Versailles, left- and right-wing uprisings, and hyperinflation that stamped a billion Marks onto one note.",
+      "ttsText": "From nineteen nineteen to nineteen twenty-three, Weimar democracy survived the hated Treaty of Versailles, left- and right-wing uprisings, and hyperinflation that stamped a billion Marks onto one note."
+    },
+    {
+      "id": "b5",
+      "label": "5. Stresemann’s Recovery",
+      "eraBadge": "RECOVERY • 1924–1929",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, measured British documentary narrator tracing recovery alongside lingering vulnerability, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
+          "label": "Stresemann in Geneva • 1926",
+          "objectPosition": "50% 42%"
+        },
+        {
+          "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+          "label": "Bauhaus Dessau • 1925–26",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Gustav Stresemann steadied the currency, secured American loans, and returned Germany to Geneva—sparking Weimar’s bold Bauhaus culture, though prosperity still rested on foreign credit."
+    },
+    {
+      "id": "b6",
+      "label": "6. Crash & Extremism",
+      "eraBadge": "DEPRESSION • 1929–1932",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "urgent, incisive British female archivist pairing mass unemployment queues with Nazi election propaganda, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+          "label": "Berlin Labour Queue • 1932",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
+          "label": "Nazi Election Poster • 1932",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "In 1929, the Wall Street Crash recalled those loans. Six million lost work, democratic coalitions paralysed, and Goebbels’ posters paired with SA street power pitched Hitler as Germany’s last hope.",
+      "ttsText": "In nineteen twenty-nine, the Wall Street Crash recalled those loans. Six million lost work, democratic coalitions paralysed, and Goebbels’ posters paired with S A street power pitched Hitler as Germany’s last hope."
+    },
+    {
+      "id": "b7",
+      "label": "7. Intrigue to Dictatorship",
+      "eraBadge": "TAKEOVER • 1933–1934",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "sharp, probing British documentary narrator contrasting elite miscalculation with rapid dictatorship, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
+          "label": "Punch: Papen & Hindenburg • 1933",
+          "objectPosition": "50% 44%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
+          "label": "Enabling Act • Mar 1933",
+          "objectPosition": "50% 46%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In January 1933, Papen and Hindenburg backed Hitler believing they could control him. Weeks later, after the Reichstag Fire, the Enabling Act and the 1934 purge made him Führer.",
+      "ttsText": "In January nineteen thirty-three, Papen and Hindenburg backed Hitler believing they could control him. Weeks later, after the Reichstag Fire, the Enabling Act and the nineteen thirty-four purge made him Führer."
+    },
+    {
+      "id": "b8",
+      "label": "8. Work, Youth & Control",
+      "eraBadge": "DAILY LIFE • 1933–1939",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, analytical British female archivist tracing economic mobilisation and youth indoctrination, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+          "label": "Autobahn & Rearmament • 1930s",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
+          "label": "Hitler Youth March • 1937",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Inside Nazi Germany, work schemes and rearmament cut unemployment while unions vanished—and schools, women’s roles, and the Hitler Youth reshaped daily life around the regime."
+    },
+    {
+      "id": "b9",
+      "label": "9. Terror & Resistance",
+      "eraBadge": "POLICE STATE • 1933–1944",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "grave, steady British documentary narrator contrasting towering rally spectacle with clandestine resistance leaflets, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
+          "label": "Nuremberg Rally • 1937",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
+          "label": "White Rose Leaflet • 1943",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Nuremberg rallies, censored radio, and Himmler’s SS and Gestapo enforced conformity—yet voices from the Confessing Church, the White Rose, and July 1944 army plotters still risked death to resist.",
+      "ttsText": "Nuremberg rallies, censored radio, and Himmler’s S S and Gestapo enforced conformity—yet voices from the Confessing Church, the White Rose, and July nineteen forty-four army plotters still risked death to resist."
+    },
+    {
+      "id": "b10",
+      "label": "10. The Final Solution",
+      "eraBadge": "PERSECUTION & SHOAH • 1933–1945",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l11_src_e_goering_heydrich_directive_1941.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 48%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "And from the 1935 Nuremberg Laws and Kristallnacht to this July 1941 directive to Heydrich, Nazi racial policy escalated into the Final Solution—murdering six million Jews and millions of others.",
+      "ttsText": "And from the nineteen thirty-five Nuremberg Laws and Kristallnacht to this July nineteen forty-one directive to Heydrich, Nazi racial policy escalated into the Final Solution—murdering six million Jews and millions of others."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1890–1945 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.54,
+      "scale": 1,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in 1945—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide.",
+      "ttsText": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in nineteen forty-five—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide."
+    }
+  ]
+}

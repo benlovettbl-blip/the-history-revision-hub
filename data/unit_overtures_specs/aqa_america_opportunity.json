@@ -7,158 +7,297 @@
   "matchSourceIds": [
     "aqa_america_opportunity_unit_cover"
   ],
-  "title": "America, 1920–1973 — Opportunity and Inequality",
-  "eyebrow": "UNIT OVERTURE • 1920–1973",
-  "image": "/images/aqa_america_opportunity/unit_cover_america_opportunity.jpg",
-  "credit": "Archival plates: Highland Park Ford Plant (1920s), Wall Street (1929), Dorothea Lange (1936), Chrysler Arsenal (1942), Levittown (1950s), March on Washington (1963), Women's Strike (1970) • Public Domain",
-  "coldOpenSec": 3.0,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "title": "America, 1920–1973: Opportunity and Inequality — The Big Story",
+  "eyebrow": "AQA GCSE PAPER 1 • 1920–1973",
+  "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+  "credit": "Archival plates & documents: Ford Highland Park Plant, Wall Street (1929), Seattle Hooverville (1933), Tuskegee Airmen (NARA), Levittown & March on Washington (NARA), LBJ Signing Civil Rights Act (1964), Detroit (1967) & Women’s Strike (1970) • Library of Congress / FSA / OWI (Prohibition 1921, Immigration Cartoon 1921, Dust Bowl 1935, WPA Poster 1936, Dorothea Lange 1936, Bombers 1942, McCarthy 1954, Little Rock 1957) • Public Domain / Educational Archive",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
-    "eyebrow": "AQA GCSE HISTORY 8145/1A/D • 1920–1973",
-    "title": "Opportunity and Inequality",
-    "subtitle": "Who shared the American Dream—and who had to fight to claim it?"
+    "eyebrow": "AQA GCSE PAPER 1 • 1920–1973",
+    "title": "Opportunity & Inequality",
+    "subtitle": "From Ford’s assembly lines and the Dust Bowl to Levittown, Selma, and the struggle for equal rights"
   },
   "closingTitle": {
-    "eyebrow": "AMERICA, 1920–1973",
+    "eyebrow": "AMERICA, 1920–1973 • OPPORTUNITY & INEQUALITY",
     "title": "Who shared the American Dream—and who had to fight to claim it?",
-    "tagline": "Twelve Enquiries • You Decide"
+    "tagline": "Three Course Parts • 1920–1973 • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for 20th-century America from the 1920s to 1973. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass fanfare or modern trap percussion. Begin with warm upright acoustic double bass, subtle muted brushed snare pulse and pensive jazz-inflected piano chords at 76 BPM, shifting into mournful solo cello and spare acoustic guitar during the middle section, then swelling with noble, understated orchestral strings and hopeful piano resolution. Mixed softly and clearly for BBC historical documentary voiceover.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for 1920–1973 United States history. Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in E minor: Act 1 (0:00–0:24) opens poised and propulsive at 72 BPM with warm upright double bass, muted felt piano chords, and subtle brushed snare pulse; Act 2 (0:24–1:14) deepens through Depression hardship, wartime industry, and post-war civil rights struggle with mournful solo cello, driving low strings, and understated brass swells rising steadily to 90 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a solemn solo cello and quiet sustained piano settle onto an open-fifth unresolved final chord. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Between 1920 and 1973, was America truly a land of expanding opportunity—or a society divided by deepening inequality?",
-    "tip": "Based just on the archive photographs in this trailer, tell your partner your 60-second instinct: did prosperity reach most Americans, or did change only come through struggle and crisis?",
-    "bookendNote": "Day 1: lock in your gut instinct. Lesson 12: replay this trailer and test how your judgement shifted.",
-    "enquiries": [
-      { "index": 0, "num": "1", "title": "1920s Economic ‘Boom’ & Left-Behind Groups" },
-      { "index": 1, "num": "2", "title": "Roaring Twenties Culture & Women’s Lives" },
-      { "index": 2, "num": "3", "title": "Prohibition & Organised Crime (1920–33)" },
-      { "index": 3, "num": "4", "title": "A Divided Society: Quotas, KKK & Red Scare" },
-      { "index": 4, "num": "5", "title": "Wall Street Crash & Great Depression (1929–32)" },
-      { "index": 5, "num": "6", "title": "FDR, Hundred Days & Alphabet Agencies" },
-      { "index": 6, "num": "7", "title": "New Deal Effectiveness & Opposition" },
-      { "index": 7, "num": "8", "title": "1930s Popular Culture & WWII Home Front" },
-      { "index": 8, "num": "9", "title": "Post-War Affluence, Suburbs & McCarthyism" },
-      { "index": 9, "num": "10", "title": "Civil Rights: Boycotts to 1965 Acts" },
-      { "index": 10, "num": "11", "title": "Malcolm X, Black Power & Urban Unrest" },
-      { "index": 11, "num": "12", "title": "New Frontier, Great Society & Feminism (–1973)" }
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: Between 1920 and 1973, was America mainly a land of expanding opportunity—or a society transformed only when crisis and protest forced change?",
+    "tip": "Pick one scene from the trailer—Ford’s assembly line, Migrant Mother, Little Rock, or the Women’s Strike—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Pt 1",
+        "title": "American People & the ‘Boom’ (1920–1929)"
+      },
+      {
+        "index": 4,
+        "num": "Pt 2",
+        "title": "Bust: Depression & New Deal (1929–1945)"
+      },
+      {
+        "index": 8,
+        "num": "Pt 3",
+        "title": "Post-War America (1945–1973)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. 1920s Mass Production",
-      "eraBadge": "THE ‘BOOM’ • 1920–1929",
+      "label": "1. Steel Hands & Credit",
+      "eraBadge": "1920–1973",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 46,
-      "originY": 52,
-      "text": "America, nineteen twenty. Along Henry Ford’s moving assembly lines, motor cars rolled out every ninety-three minutes. Millions bought radios and electric kitchens on easy credit—while farmers, miners, and Black families faced poverty and hatred."
+      "objectPosition": "36% 42%",
+      "startScale": 2.04,
+      "scale": 1.72,
+      "originX": 36,
+      "originY": 42,
+      "pauseAfterSec": 0.08,
+      "text": "A moving belt of steel flywheels, shop-floor aprons, and hands racing the factory clock—turning luxury cars into everyday goods."
     },
     {
       "id": "b2",
-      "label": "2. Wall Street Crashes",
-      "eraBadge": "THE CRASH • OCTOBER 1929",
+      "label": "2. The 1920s ‘Boom’",
+      "eraBadge": "THE ‘BOOM’ • 1920–1929",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
-      "objectPosition": "50% 44%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 36,
-      "originY": 54,
-      "text": "Then, in October nineteen twenty-nine, panic engulfed Wall Street. Five thousand banks shut their doors, one in four workers stood jobless, and desperate families lived in shanty towns named after President Hoover."
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Step back to 1920s America. Mass production and easy credit powered radios, cinema, and jazz—yet left struggling farmers, miners, and older trades far behind.",
+      "ttsText": "Step back to nineteen twenties America. Mass production and easy credit powered radios, cinema, and jazz—yet left struggling farmers, miners, and older trades far behind."
     },
     {
       "id": "b3",
-      "label": "3. Migrant Mother & New Deal",
-      "eraBadge": "DEPRESSION & NEW DEAL • 1933–39",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking with quiet human warmth at normal broadcast volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
-      "objectPosition": "50% 34%",
-      "startScale": 1.04,
-      "scale": 1.18,
-      "originX": 48,
-      "originY": 38,
-      "text": "Franklin Roosevelt’s New Deal rebuilt dams, forests, and pensions—yet Dorothea Lange’s Migrant Mother revealed millions of sharecroppers, migrants, and minorities still waiting for justice."
+      "label": "3. Prohibition & Division",
+      "eraBadge": "DIVIDED SOCIETY • 1920–1929",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, solemn British documentary narrator contrasting Roaring Twenties nightlife with intolerance, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+          "label": "Prohibition Enforcement • 1921",
+          "objectPosition": "52% 45%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
+          "label": "3% Quota Cartoon • 1921",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Beneath the Roaring Twenties glitter, Prohibition fuelled bootleg gangs, immigration quotas shut the gate, and the KKK marched in Washington—while Jim Crow terror gripped the South.",
+      "ttsText": "Beneath the Roaring Twenties glitter, Prohibition fuelled bootleg gangs, immigration quotas shut the gate, and the K K K marched in Washington—while Jim Crow terror gripped the South."
     },
     {
       "id": "b4",
-      "label": "4. Arsenal of Democracy",
-      "eraBadge": "WORLD WAR TWO • 1941–1945",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 60,
-      "originY": 48,
-      "text": "Only war orders in nineteen forty-one ended the slump for good. Detroit built tanks instead of cars, six million women entered war work, and Black campaigners demanded victory over racism at home."
+      "label": "4. Crash & Hoovervilles",
+      "eraBadge": "GREAT DEPRESSION • 1929–1932",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "grave, incisive British female archivist tracing financial collapse to human hardship, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+          "label": "Wall Street Crash • Oct 1929",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+          "label": "Seattle Hooverville • 1933",
+          "objectPosition": "50% 54%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Then in October 1929, Wall Street collapsed. Thousands of banks shut, one in four workers stood jobless, and evicted families sheltered in tin shanty towns named after President Hoover.",
+      "ttsText": "Then in October nineteen twenty-nine, Wall Street collapsed. Thousands of banks shut, one in four workers stood jobless, and evicted families sheltered in tin shanty towns named after President Hoover."
     },
     {
       "id": "b5",
-      "label": "5. Post-War Suburbs & Fear",
-      "eraBadge": "AFFLUENCE & FEAR • 1945–1960",
+      "label": "5. Dust Bowl & New Deal",
+      "eraBadge": "NEW DEAL • 1933–1939",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l09_banner_levittown_1950s.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 48,
-      "originY": 52,
-      "text": "By the nineteen fifties, television suburbs like Levittown promised a booming consumer dream—yet Senator McCarthy’s anti-Communist hunt shattered careers, and suburbs quietly closed doors to Black buyers."
+      "style": "crisp, energetic British documentary narrator pairing environmental crisis with federal action, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+          "label": "Black Blizzard, Texas • 1935",
+          "objectPosition": "50% 52%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+          "label": "WPA Poster • 1936",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "As Dust Bowl storms buried Great Plains farms, FDR’s New Deal launched Alphabet Agencies—putting millions to work on dams and roads, though fierce opponents fought every reform.",
+      "ttsText": "As Dust Bowl storms buried Great Plains farms, F D R’s New Deal launched Alphabet Agencies—putting millions to work on dams and roads, though fierce opponents fought every reform."
     },
     {
       "id": "b6",
-      "label": "6. Civil Rights & Black Power",
-      "eraBadge": "CIVIL RIGHTS • 1954–1970",
+      "label": "6. Who Was Left Out?",
+      "eraBadge": "VOICES ON THE MARGINS • 1936",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l10_banner_march_washington_1963.jpg",
-      "objectPosition": "50% 42%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 42,
-      "originY": 52,
-      "text": "From bus boycotts and Little Rock to two hundred and fifty thousand marchers in Washington, non-violent courage broke legal Jim Crow—before urban riots and Malcolm X questioned how far laws alone could go."
+      "style": "compassionate, steady British female archivist highlighting human resilience without melodrama, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 35%",
+      "startScale": 1.0,
+      "scale": 1.08,
+      "originX": 50,
+      "originY": 35,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Even so, Dorothea Lange’s 1936 photograph Migrant Mother exposed a stark divide: millions of sharecroppers, migrant families, and Black Americans still waited outside full recovery.",
+      "ttsText": "Even so, Dorothea Lange’s nineteen thirty-six photograph Migrant Mother exposed a stark divide: millions of sharecroppers, migrant families, and Black Americans still waited outside full recovery."
     },
     {
       "id": "b7",
-      "label": "7. Women Demand Equality",
-      "eraBadge": "EQUALITY & DEBATE • 1960–1973",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l12_banner_womens_strike_1970.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 54,
-      "originY": 54,
-      "text": "By nineteen seventy-three, Great Society healthcare, feminist strikes, and Roe v. Wade had rewritten American law—sparking fierce debates that split the nation anew."
+      "label": "7. Arsenal of Democracy",
+      "eraBadge": "WORLD WAR TWO • 1941–1945",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, clear British documentary narrator charting wartime transformation and Double Victory, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
+          "label": "Aircraft Defence Worker • 1942",
+          "objectPosition": "54% 40%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l08_b4_tuskegee_airmen.jpg",
+          "label": "Tuskegee Airmen • WWII",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Only war orders after 1941 ended the slump for good. Six million women entered war work, while Black campaigners and Tuskegee pilots demanded Double Victory over racism at home.",
+      "ttsText": "Only war orders after nineteen forty-one ended the slump for good. Six million women entered war work, while Black campaigners and Tuskegee pilots demanded Double Victory over racism at home."
     },
     {
       "id": "b8",
-      "label": "8. The Big Question",
-      "eraBadge": "1920–1973",
+      "label": "8. Suburbs & Suspicion",
+      "eraBadge": "POST-WAR AMERICA • 1945–1960",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, probing British female archivist contrasting suburban consumer wealth with Cold War fear, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l09_banner_levittown_1950s.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l09_banner_levittown_1950s.jpg",
+          "label": "Levittown Suburbs • 1950s",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l09_b4_mccarthy_hearings_1954.jpg",
+          "label": "McCarthy Hearings • 1954",
+          "objectPosition": "50% 42%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Post-war wages built booming suburbs like Levittown and teenage rock ’n’ roll culture—yet McCarthy’s anti-Communist hunt shattered careers, and suburbs quietly barred Black buyers."
+    },
+    {
+      "id": "b9",
+      "label": "9. Boycotts & Federal Law",
+      "eraBadge": "CIVIL RIGHTS • 1954–1965",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "style": "focused, authoritative British documentary narrator linking grassroots courage to federal legislation, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l10_src_e_civil_rights_act_1964.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l10_src_a_little_rock_1957.jpg",
+          "label": "Little Rock Nine • 1957",
+          "objectPosition": "50% 46%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l10_src_e_civil_rights_act_1964.jpg",
+          "label": "Civil Rights Act • July 1964",
+          "objectPosition": "48% 44%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "From Montgomery’s bus boycott and Little Rock paratroopers to the 1963 March on Washington, non-violent courage broke legal Jim Crow with the Civil Rights and Voting Rights Acts.",
+      "ttsText": "From Montgomery’s bus boycott and Little Rock paratroopers to the nineteen sixty-three March on Washington, non-violent courage broke legal Jim Crow with the Civil Rights and Voting Rights Acts."
+    },
+    {
+      "id": "b10",
+      "label": "10. Unrest & New Struggles",
+      "eraBadge": "DIVIDE & REFORM • 1965–1973",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l12_banner_womens_strike_1970.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg",
+          "label": "Detroit Unrest • July 1967",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l12_banner_womens_strike_1970.jpg",
+          "label": "Women’s Strike • Aug 1970",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Yet laws alone could not end northern poverty. Urban unrest shook major cities and Malcolm X and Black Power demanded self-determination—while Great Society reforms and women’s liberation split the nation anew."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1920–1973 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
       "image": "/images/aqa_america_opportunity/unit_cover_america_opportunity.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.14,
-      "scale": 1.0,
-      "originX": 50,
-      "originY": 50,
+      "objectPosition": "62% 28%",
+      "startScale": 1.54,
+      "scale": 1,
+      "originX": 62,
+      "originY": 28,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "Expanding promise for all, or liberty still denied to millions? Across twelve enquiries, weigh the evidence—and decide who truly shared the American Dream."
+      "text": "From Ford’s assembly lines and Dust Bowl roads to Washington’s Mall—who truly shared the American Dream between 1920 and 1973, and who had to fight to claim it? You decide.",
+      "ttsText": "From Ford’s assembly lines and Dust Bowl roads to Washington’s Mall—who truly shared the American Dream between nineteen twenty and nineteen seventy-three, and who had to fight to claim it? You decide."
     }
   ]
 }

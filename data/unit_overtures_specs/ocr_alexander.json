@@ -1,0 +1,316 @@
+{
+  "unitId": "ocr_alexander",
+  "id": "ocr_alexander_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ocr_alexander_unit_cover"
+  ],
+  "title": "Alexander the Great (356–323 BC)",
+  "eyebrow": "OCR GCSE Ancient History J198/01 • 356–323 BC",
+  "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+  "credit": "Archival plates & museum collections: Museo Archeologico Nazionale di Napoli (Pompeii Alexander Mosaic); Ny Carlsberg Glyptotek (Philip II portrait); Museum of the Royal Tombs at Aigai / Vergina (Golden Larnax); Istanbul Archaeology Museums (Alexander Sarcophagus); British Museum (Babylonian Astronomical Diary BM 36761, Porus decadrachm, Ptolemy tetradrachm, Darius cylinder seal); Metropolitan Museum of Art (Lysimachus tetradrachm); Musée du Louvre (Susa guard); Archaeological Museum of Pella (Lion Hunt Mosaic); Pergamon Museum (Ishtar Gate) & Persepolis / Makran sites",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "OCR GCSE ANCIENT HISTORY J198/01 • 356–323 BC",
+    "title": "Alexander the Great, 356–323 BC",
+    "subtitle": "From Pella and Vergina to Granicus, Issus, Gaugamela, India, and Babylon"
+  },
+  "closingTitle": {
+    "eyebrow": "ALEXANDER THE GREAT • 356–323 BC",
+    "title": "Military genius, divine visionary, or ruthless conqueror—how far do later writers shape the Alexander we see?",
+    "tagline": "Four Key Topics • Twelve Enquiries • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental Macedonian and ancient Near Eastern prestige documentary trailer score tracing Alexander the Great from 356 to 323 BC. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in E minor: Act 1 (0:00–0:25) opens tense and poised at 72 BPM with solo ancient kithara-like lyre, low brooding cello, and crisp woodwind motifs; Act 2 (0:25–1:14) surges forward with relentless rhythmic string ostinatos, martial frame-drum and bronze percussion pulses, and bold horn intervals across Granicus, Issus, Gaugamela, Central Asia, and the Indus accelerating steadily to 96 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence after Babylon’s crisis before a mournful solo viola and warm sustained low strings settle onto an unresolved, haunting final open-fifth chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What explains Alexander’s extraordinary success—and eventual crisis—from 356 to 323 BC: Macedonian military power, Persian weakness, or Alexander’s own ambition and character? And how much did Arrian and Plutarch polish his legend?",
+    "tip": "Pick one moment you just saw—Philip’s golden tomb at Vergina, the Babylonian tablet of Gaugamela, the Porus elephant coin, or Susa’s weddings—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Upbringing, Philip II & Accession (356–334 BC)"
+      },
+      {
+        "index": 3,
+        "num": "KT2",
+        "title": "Conquest of Persia: Granicus to Persepolis (334–330 BC)"
+      },
+      {
+        "index": 6,
+        "num": "KT3",
+        "title": "Eastern Campaigns & Court Tensions (330–325 BC)"
+      },
+      {
+        "index": 9,
+        "num": "KT4",
+        "title": "Return, Susa, Grief & Babylon (325–323 BC)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Pompeii Gaze",
+      "eraBadge": "ISSUS MOSAIC • c.100 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet intensity, steady warm broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+      "objectPosition": "22% 42%",
+      "startScale": 2.08,
+      "scale": 1.72,
+      "originX": 22,
+      "originY": 42,
+      "pauseAfterSec": 0.08,
+      "text": "Pompeii’s House of the Faun, two centuries after his death. Amid a forest of Macedonian pikes, a young king charges straight at Persia’s ruler—visionary conqueror, or myth forged in hindsight?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Centuries Later",
+      "eraBadge": "THE SOURCES • 356–323 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Every surviving history of Alexander—Arrian, Plutarch, and Diodorus—was written centuries after 323 BC. So we must weigh their dramatic portraits against contemporary coins, Babylonian clay, and royal tombs.",
+      "ttsText": "Every surviving history of Alexander—Arrian, Plutarch, and Diodorus—was written centuries after 323 B C. So we must weigh their dramatic portraits against contemporary coins, Babylonian clay, and royal tombs."
+    },
+    {
+      "id": "b3",
+      "label": "3. Philip & Vergina",
+      "eraBadge": "MACEDON • 356–334 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator setting the Macedonian court and succession crisis, steady warm broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alex_vergina_larnax.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alexander_philip_ii_vergina.jpg",
+          "label": "King Philip II • Macedon",
+          "objectPosition": "50% 40%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/alex_vergina_larnax.jpg",
+          "label": "Golden Larnax • Vergina",
+          "objectPosition": "50% 55%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Raised between King Philip II and fierce Queen Olympias, tutored by Aristotle, Alexander inherited an unmatched pike phalanx—and a blood-stained throne when Philip fell to an assassin at Aegae in 336 BC.",
+      "ttsText": "Raised between King Philip the Second and fierce Queen Olympias, tutored by Aristotle, Alexander inherited an unmatched pike phalanx—and a blood-stained throne when Philip fell to an assassin at Aegae in 336 B C."
+    },
+    {
+      "id": "b4",
+      "label": "4. Granicus to Tyre",
+      "eraBadge": "ASIA MINOR & TYRE • 334–332 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female archivist racing through the opening Persian victories, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alex_sarcophagus_sidon.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
+          "label": "Companion Cavalry Helmet",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/alex_sarcophagus_sidon.jpg",
+          "label": "Sidon Sarcophagus • Issus",
+          "objectPosition": "50% 52%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Crossing the Hellespont in 334 BC, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius III at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon.",
+      "ttsText": "Crossing the Hellespont in 334 B C, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius the Third at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon."
+    },
+    {
+      "id": "b5",
+      "label": "5. Gaugamela & Ashes",
+      "eraBadge": "BABYLON & PERSEPOLIS • 331–330 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, commanding British documentary narrator pairing cuneiform eyewitness clay with Persepolis’s reliefs, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
+          "label": "Babylonian Diary • 331 BC",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
+          "label": "Persepolis • Burned 330 BC",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In October 331 BC, a contemporary Babylonian diary recorded panic and rout as Darius’s host collapsed at Gaugamela. Days later, Babylon opened its gates—and Xerxes’ cedar halls at Persepolis went up in flames.",
+      "ttsText": "In October 331 B C, a contemporary Babylonian diary recorded panic and rout as Darius’s host collapsed at Gaugamela. Days later, Babylon opened its gates—and Xerxes’ cedar halls at Persepolis went up in flames."
+    },
+    {
+      "id": "b6",
+      "label": "6. Robes & Rupture",
+      "eraBadge": "CENTRAL ASIA • 330–327 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, dramatic British female archivist exposing bitter divisions inside Alexander’s court, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+          "label": "Maracanda • Central Asia",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
+          "label": "Persian Court Protocol",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Yet victory fractured his own camp. As Alexander adopted Persian dress and demanded proskynesis, Macedonian veterans bristled—erupting in Cleitus’s drunken spear-murder at Maracanda and Callisthenes’ arrest."
+    },
+    {
+      "id": "b7",
+      "label": "7. Elephants & Mutiny",
+      "eraBadge": "INDIA • 327–325 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator tracing the brutal Indus campaign and Hyphasis halt, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alex_porus_medallion.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alex_porus_medallion.jpg",
+          "label": "Porus Decadrachm • c.326 BC",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/alex_ptolemy_elephant_obv.jpg",
+          "label": "Ptolemy’s Elephant Coin",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Storming Aornus Rock into the Indus Valley, Alexander charged King Porus’s war elephants at the Hydaspes—until monsoon-drenched troops finally stood fast and refused to cross the River Hyphasis in 326 BC.",
+      "ttsText": "Storming Aornus Rock into the Indus Valley, Alexander charged King Porus’s war elephants at the Hydaspes—until monsoon-drenched troops finally stood fast and refused to cross the River Hyphasis in 326 B C."
+    },
+    {
+      "id": "b8",
+      "label": "8. Desert & Susa",
+      "eraBadge": "RETURN & OPIS • 325–324 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "grave, incisive British female archivist contrasting desert losses with forced imperial integration, steady normal broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alex_makran_gedrosia.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alex_makran_gedrosia.jpg",
+          "label": "Gedrosia Desert • 325 BC",
+          "objectPosition": "50% 54%"
+        },
+        {
+          "image": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
+          "label": "Susa Guard • Mass Weddings",
+          "objectPosition": "50% 42%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Thirst in the Gedrosian Desert decimated his column. Back at Susa in 324 BC, Alexander staged ninety mass weddings with Persian noblewomen and paraded thirty thousand Iranian recruits—triggering mutiny at Opis.",
+      "ttsText": "Thirst in the Gedrosian Desert decimated his column. Back at Susa in 324 B C, Alexander staged ninety mass weddings with Persian noblewomen and paraded thirty thousand Iranian recruits—triggering mutiny at Opis."
+    },
+    {
+      "id": "b9",
+      "label": "9. Grief & Omens",
+      "eraBadge": "HEPHAESTION & BABYLON • 324–323 BC",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator charting grief, hero-cults, and dark prophecies, steady energetic broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ocr_ancient/alex_pella_lion_hunt.jpg",
+          "label": "Pella Lion Hunt Mosaic",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
+          "label": "Babylon • Ishtar Gate",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.78,
+      "text": "When his lifelong companion Hephaestion died in 324 BC, Alexander’s grief boiled over—extinguishing sacred fires and demanding hero-cult honours before marching back to Babylon despite priests warning of death.",
+      "ttsText": "When his lifelong companion Hephaestion died in 324 B C, Alexander’s grief boiled over—extinguishing sacred fires and demanding hero-cult honours before marching back to Babylon despite priests warning of death."
+    },
+    {
+      "id": "b10",
+      "label": "10. The Reckoning",
+      "eraBadge": "DEATH & LEGACY • 323 BC",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence to weigh ancient bias, clear steady broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 48%",
+      "startScale": 0.96,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Twelve days of fever in June 323 BC ended it all—whether illness, alcohol, or whispered poison. Arrian excused his rages; Plutarch probed his soul; and his generals struck silver coins wearing his horned crown.",
+      "ttsText": "Twelve days of fever in June 323 B C ended it all—whether illness, alcohol, or whispered poison. Arrian excused his rages; Plutarch probed his soul; and his generals struck silver coins wearing his horned crown."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "356–323 BC • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/ocr_ancient/alexander_bucephalus_mosaic_or_statue.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.56,
+      "scale": 1,
+      "originX": 50,
+      "originY": 44,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide."
+    }
+  ]
+}

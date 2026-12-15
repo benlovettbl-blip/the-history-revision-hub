@@ -11,14 +11,14 @@
 
 ## Live Rollout Summary (`58` Units Total)
 
-- **Pure-History Gen-2 Trailers Complete:** `37 / 57` eligible (`100%` of KS3 [15/15], `100%` of KS2 [12/12], `10/30` GCSE) — all 37 de-branded so zero trailers plug the Museum in audio or badges!
+- **Pure-History Gen-2 Trailers Complete:** **`57 / 57` eligible (`100%` COMPLETE!)** — `100%` of KS3 (`15/15`), `100%` of KS2 (`12/12`), and `100%` of GCSE (`30/30`: Edexcel `15/15`, AQA `11/11`, OCR Ancient History `4/4`) — all 57 de-branded with zero Museum plugs in audio or badges!
 - **Wave 4A — KS2 Remaining (`0` Units):** ✅ Complete (`100%` of KS2 done — KS2 Museum v2 + Pure-History Gen-2 Trailer)
-- **Wave 4B — GCSE Remaining (`20` Units):** **Pure-History Gen-2 Trailer ONLY** (zero Museum v2 build required!)
+- **Wave 4B — GCSE Remaining (`0` Units):** ✅ Complete (`100%` of eligible GCSE units done — Pure-History Gen-2 Trailers ONLY)
 - **Permanently Excluded (`1` unit):** `the_shoah` (Zero Atrocity Gamification policy in `EXCLUDED_MUSEUM_UNITS`; keeps solemn Archival Context overture only)
 
 ---
 
-## Complete — Pure-History Gen-2 Trailers (`37` Done)
+## Complete — Pure-History Gen-2 Trailers (`57` / `57` Done — 100%)
 | Unit ID | Key Stage | Gen-2 Trailer (Pure History) | Optional Museum v2 | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `medieval_world_connected` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Flagship pilot; pure-history narration + quiet end-screen CTA |
@@ -58,6 +58,26 @@
 | `anglo_saxon_norman` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:27`), 3 KTs, zero `museumCta` |
 | `richard_and_john` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:37`), 3 KTs, zero `museumCta` |
 | `henry_viii_ministers` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:53`), 3 KTs, zero `museumCta` |
+| `gcse_cold_war` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:45`), 3 KTs, zero `museumCta` |
+| `american_west` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:50`), 3 KTs, zero `museumCta` |
+| `usa` | GCSE (Edexcel P3) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:22`), 4 KTs, zero `museumCta` |
+| `russia_soviet_union` | GCSE (Edexcel P3) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:40`), 4 KTs, zero `museumCta` |
+| `maos_china` | GCSE (Edexcel P3) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:51`), 4 KTs, zero `museumCta` |
+| `aqa_norman_england` | GCSE (AQA 2B/A) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:46`), 4 Parts/HE, `aqanorm_unit_cover`, zero `museumCta` |
+| `aqa_elizabethan_england` | GCSE (AQA 2B/C) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:54`), 4 Parts/HE, zero `museumCta` |
+| `aqa_health_people` | GCSE (AQA 2A/A) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:00`), 4 Parts, zero `museumCta` |
+| `aqa_power_people` | GCSE (AQA 2A/B) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:36`), 4 Parts, zero `museumCta` |
+| `aqa_migration_empires` | GCSE (AQA 2A/C) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:42`), 4 Parts, zero `museumCta` |
+| `aqa_germany` | GCSE (AQA 1A/B) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:57`), 3 Parts (1890–1945), zero `museumCta` |
+| `aqa_america_opportunity` | GCSE (AQA 1A/D) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:52`), 3 Parts (1920–73), zero `museumCta` |
+| `aqa_conflict_ww1` | GCSE (AQA 1B/A) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:45`), 3 Parts (1894–1918), zero `museumCta` |
+| `aqa_conflict_interwar` | GCSE (AQA 1B/B) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:18`), 3 Parts (1918–39), zero `museumCta` |
+| `aqa_conflict_asia` | GCSE (AQA 1B/E) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:21`), 3 Parts (1950–75), `aqaca_unit_cover`, zero `museumCta` |
+| `aqa_cold_war` | GCSE (AQA 1B/C) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:02`), 3 Parts (1945–72 spec-locked), `aqacw_unit_cover`, zero `museumCta` |
+| `ocr_persian_empire` | GCSE (OCR J198/01) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:16`), 4 KTs (559–465 BC), zero `museumCta` |
+| `ocr_alexander` | GCSE (OCR J198/01) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:25`), 4 KTs (356–323 BC), zero `museumCta` |
+| `ocr_foundations_of_rome` | GCSE (OCR J198/02) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:51`), 4 KTs (753–440 BC), zero `museumCta` |
+| `ocr_cleopatra` | GCSE (OCR J198/02) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:01`), 4 KTs (69–30 BC), zero `museumCta` |
 
 ---
 
@@ -66,26 +86,5 @@ All 12 KS2 units (`100%`) now have KS2 Museum v2 collections and Pure-History Ge
 
 ---
 
-## Wave 4B — GCSE Remaining (`20` Units: Pure-History Gen-2 Trailer ONLY — Zero Museum Build)
-| Unit ID | Current Trailer | Museum Policy |
-| :--- | :--- | :--- |
-| `gcse_cold_war` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `american_west` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `usa` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `russia_soviet_union` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `maos_china` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_norman_england` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_elizabethan_england` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_health_people` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_power_people` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_migration_empires` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_germany` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_america_opportunity` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_conflict_ww1` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_conflict_interwar` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_conflict_asia` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `aqa_cold_war` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
-| `ocr_persian_empire` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `ocr_alexander` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `ocr_foundations_of_rome` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
-| `ocr_cleopatra` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+## Wave 4B — ✅ Complete (`0` Remaining)
+All 30 eligible GCSE units (`100%`: 15 Edexcel, 11 AQA, 4 OCR Ancient History) now have Pure-History Gen-2 Trailers (listed in the Complete table above). Only `the_shoah` remains permanently excluded from gamification under the Zero Atrocity Gamification policy (keeping its solemn Archival Context overture).

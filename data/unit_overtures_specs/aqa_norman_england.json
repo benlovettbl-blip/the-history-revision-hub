@@ -7,158 +7,287 @@
   "matchSourceIds": [
     "aqa_norman_england_unit_cover"
   ],
-  "title": "Norman England, c1066–c1100",
-  "eyebrow": "AQA GCSE HISTORY 8145/2B/A • UNIT TRAILER",
+  "title": "Norman England — The Big Story (c1066–c1100)",
+  "eyebrow": "AQA GCSE 8145/2B/A • c1066–c1100",
   "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
-  "credit": "The Bayeux Tapestry, c.1070s • Musée de Bayeux (Public Domain)",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "credit": "Archival plates & monuments: Musée de la Tapisserie de Bayeux (Tapestry c1070s, PD), The National Archives (Domesday Book 1086, PD), British Museum (Fuller Brooch CC BY-SA 3.0), Historic England / Wikimedia Commons (Clifford’s Tower, White Tower, Earls Barton, Durham Cathedral, Castle Acre Priory, Battle Abbey & Rufus Stone, CC BY-SA / PD)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
-    "eyebrow": "AQA GCSE 8145/2B/A · c1066–c1100",
-    "title": "Conquest, Lordship & Church",
+    "eyebrow": "AQA GCSE 8145/2B/A • c1066–c1100",
+    "title": "Norman England, c1066–c1100",
     "subtitle": "From Senlac Ridge and the Harrying of the North to Domesday, the White Tower, and St Anselm"
   },
   "closingTitle": {
-    "eyebrow": "Unit Trailer Complete",
-    "title": "How Deeply Did Norman Rule Transform England?",
-    "tagline": "Thirteen Enquiries • Three Historic Sites"
+    "eyebrow": "NORMAN ENGLAND • c1066–c1100",
+    "title": "How completely did Norman rule remake England—by sweeping away the old world, or by ruling through it?",
+    "tagline": "Four Parts • c1066–c1100 • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for a GCSE Norman England history unit spanning 1066 to 1100: austere low strings, medieval harp harmonics, and solemn brass rising through invasion and stone castle-building, then resolving into resonant cathedral organ and strings for monastic reform and Rufus's reign. Strictly instrumental, zero vocals, zero dialogue.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Norman England (1066–1100). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D Dorian: Act 1 (0:00–0:25) opens austere and intriguing at 70 BPM with a low solo cello and spare medieval harp harmonics; Act 2 (0:25–1:14) builds urgent forward tension with rhythmic bowed string ostinatos, muted bodhran-style drum pulses, and solemn low brass intervals accelerating steadily to 90 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a contemplative solo viola and warm resonant stone-abbey organ and low strings settle onto a firm, solemn final chord. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
-    "eyebrow": "Four Parts • Thirteen Enquiries",
-    "question": "How did a Norman elite conquer England at Hastings, remake lordship and law, and reshape the Church by 1100?",
-    "tip": "Trace armed force, castles, Domesday taxation, peasant continuity, Romanesque architecture, and Crown–Papacy conflict across all thirteen enquiries.",
-    "bookendNote": "Look again at those embroidered Norman horsemen charging across linen threads in Bayeux—stitched inside a conquered kingdom forever changed.",
-    "enquiries": [
-      { "index": 0, "num": "1", "title": "1066 Succession Crisis & Four Claimants" },
-      { "index": 1, "num": "2", "title": "Stamford Bridge, Hastings & Tactics" },
-      { "index": 2, "num": "3", "title": "Harrying of the North, Castles & Revolts" },
-      { "index": 3, "num": "4", "title": "William I’s Governance & William II Rufus" },
-      { "index": 4, "num": "5", "title": "Feudalism, Homage & Lordship" },
-      { "index": 5, "num": "6", "title": "Law, Forest Laws & Domesday Book" },
-      { "index": 6, "num": "7", "title": "Rural Villages & Ordinary Peasantry" },
-      { "index": 7, "num": "8", "title": "Norman Towns, Trade & French Culture" },
-      { "index": 8, "num": "9", "title": "Lanfranc’s Norman Church Reforms" },
-      { "index": 9, "num": "10", "title": "Romanesque Cathedrals, Wealth & Learning" },
-      { "index": 10, "num": "11", "title": "Crown, Papacy, Rufus & St Anselm" },
-      { "index": 11, "num": "12", "title": "Cluniac Monasticism & Cloister Life" },
-      { "index": 12, "num": "13", "title": "Historic Environment Studio (2027–2029)" }
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Part 1: How deeply did the Normans transform England by 1100—did they sweep away Anglo-Saxon life by force, or preserve English law, farms, and administration beneath French lords?",
+    "tip": "Pick one contrast you just glimpsed—the Bayeux shieldwall, Clifford’s Tower, Domesday parchment alongside the Anglo-Saxon plough, or Durham’s stone nave—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Pt 1",
+        "title": "Conquest & Control (1066–c1100)"
+      },
+      {
+        "index": 4,
+        "num": "Pt 2",
+        "title": "Life Under the Normans"
+      },
+      {
+        "index": 8,
+        "num": "Pt 3",
+        "title": "The Norman Church & Monasticism"
+      },
+      {
+        "index": 12,
+        "num": "HE",
+        "title": "Historic Environment: Hastings, White Tower & Castle Acre"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "A Throne Without an Heir",
-      "eraBadge": "JANUARY 1066",
+      "label": "1. The Tapestry Myth",
+      "eraBadge": "c1066–c1100",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/l01_edward_funeral_westminster.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 48,
-      "text": "Westminster Abbey, January 1066. King Edward the Confessor died leaving no son, sparking a four-way struggle among young Edgar Ætheling, Harald Hardrada of Norway, Duke William of Normandy, and England’s newly crowned King Harold II."
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
+      "objectPosition": "28% 36%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 28,
+      "originY": 36,
+      "pauseAfterSec": 0.08,
+      "text": "Nine hundred years on, the Bayeux Tapestry makes 1066 look simple: armoured knights charged uphill, a king fell, and England changed overnight.",
+      "ttsText": "Nine hundred years on, the Bayeux Tapestry makes ten sixty-six look simple: armoured knights charged uphill, a king fell, and England changed overnight."
     },
     {
       "id": "b2",
-      "label": "Stamford Bridge to Senlac",
-      "eraBadge": "SEPTEMBER–OCTOBER 1066",
+      "label": "2. Linen & Conquest",
+      "eraBadge": "OCTOBER 1066",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 52,
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
       "originY": 48,
-      "text": "After marching north to shatter Hardrada at Stamford Bridge, exhausted English housecarls hurried south to Senlac Ridge. On the fourteenth of October, Norman archers, cavalry, and feigned retreats broke the shieldwall and killed Harold."
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look again across those stitched linen threads. Winning one brutal day at Hastings took nine exhausting hours—and conquering the kingdom beyond took decades of stone, parchment, and blood."
     },
     {
       "id": "b3",
-      "label": "Castles & Scorched Earth",
-      "eraBadge": "1067–1075",
+      "label": "3. Claimants & Hastings",
+      "eraBadge": "SUCCESSION & HASTINGS • 1066",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.04,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 50,
-      "text": "Winning Hastings was only the start. Confronted by Exeter, Edwin and Morcar, Danish fleets, and Hereward at Ely, King William pinned down towns with motte-and-bailey castles and burned Yorkshire villages during the Harrying of the North."
+      "style": "engaged, vivid British documentary narrator widening the canvas across 1066, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_norman_england/l01_bayeux_halley_comet.jpg",
+          "label": "Harold & Comet • 1066",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg",
+          "label": "Senlac Shieldwall • 14 Oct 1066",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "When Edward the Confessor died childless in 1066, four claimants reached for the crown. Harold crushed Hardrada at Stamford Bridge before Norman cavalry and feigned retreats broke his shieldwall at Hastings.",
+      "ttsText": "When Edward the Confessor died childless in ten sixty-six, four claimants reached for the crown. Harold crushed Hardrada at Stamford Bridge before Norman cavalry and feigned retreats broke his shieldwall at Hastings."
     },
     {
       "id": "b4",
-      "label": "Feudalism & The White Tower",
-      "eraBadge": "c1070–1086",
+      "label": "4. Castles & The North",
+      "eraBadge": "REVOLTS & HARRYING • 1067–1075",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.03,
+      "style": "grave, steady British female archivist speaking with quiet dignity over conquest and devastation, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
       "scale": 1.22,
-      "originX": 52,
-      "originY": 46,
-      "text": "William stripped roughly four thousand English thegns in favour of two hundred Norman barons bound by feudal homage and knight service, raising mighty stone fortresses like London’s White Tower along the Thames."
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Rebellions erupted from Exeter to Ely. King William pinned down towns with hundreds of timber-and-earth castles—and devastated northern shires during the brutal Harrying of the North."
     },
     {
       "id": "b5",
-      "label": "Forests & Domesday Parchment",
-      "eraBadge": "1085–1086",
+      "label": "5. Lordship & Stone",
+      "eraBadge": "LORDSHIP & WHITE TOWER • c1070–1086",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/l06_domesday_yorkshire.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.04,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 48,
-      "text": "Meanwhile royal Forest laws threatened deer poachers with blinding, and in 1086 Domesday inquisitors rode through every shire recording hides, oxen, and watermills to lock in Norman landholding and royal taxation."
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_norman_england/l04_william_great_seal.jpg",
+          "label": "Great Seal of William I",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
+          "label": "London’s White Tower • 1070s",
+          "objectPosition": "50% 44%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Four thousand English thegns lost their estates to two hundred Norman barons bound by feudal homage—while stone keeps like London’s White Tower dominated the Thames.",
+      "ttsText": "Four thousand English thegns lost their estates to two hundred Norman barons bound by feudal homage—while stone keeps like London’s White Tower dominated the Thames."
     },
     {
       "id": "b6",
-      "label": "Ploughshares, Boroughs & Wool",
-      "eraBadge": "c1066–c1100",
+      "label": "6. Law & Domesday",
+      "eraBadge": "LAW & DOMESDAY • 1086",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 50,
-      "text": "In rural open fields, peasants drove the same ox-ploughs yet faced steeper rents, lordly mills, and creeping unfreedom—even as charters, guilds, and wool exports revived Norman boroughs speaking French law."
+      "style": "sharp, probing British female archivist examining primary records, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/l06_domesday_warwickshire.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_norman_england/l06_domesday_warwickshire.jpg",
+          "label": "Domesday Folio • 1086",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_norman_england/l06_domesday_chest.jpg",
+          "label": "Triple-Locked Treasury Chest",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Harsh Forest laws guarded royal hunting grounds, and in 1086 Domesday inquisitors rode every shire—recording ploughs, manors, and tax values inside two volumes locked in the king’s chest.",
+      "ttsText": "Harsh Forest laws guarded royal hunting grounds, and in ten eighty-six Domesday inquisitors rode every shire—recording ploughs, manors, and tax values inside two volumes locked in the king’s chest."
     },
     {
       "id": "b7",
-      "label": "Lanfranc & Towering Stone",
-      "eraBadge": "1070–1095",
+      "label": "7. Ploughs & Boroughs",
+      "eraBadge": "VILLAGES & TOWNS • c1066–c1100",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-      "image": "/images/aqa_norman_england/l10_winchester_transept.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.04,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 45,
-      "text": "Archbishop Lanfranc banned simony, enforced clerical celibacy, built separate Church courts, and raised vast Romanesque cathedrals—while patron families planted strict Cluniac priories like Castle Acre across Norfolk."
+      "style": "measured, vivid British documentary narrator contrasting rural continuity with Norman change, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
+          "label": "English Open-Field Plough",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_norman_england/l08_fuller_brooch.jpg",
+          "label": "Anglo-Saxon Craftsmanship",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Yet in muddy villages, English peasants still drove the same ox-ploughs—paying steeper rents and lordly mill fees even as growing boroughs and wool trade spoke French law."
     },
     {
       "id": "b8",
-      "label": "Rufus, Anselm & The Forest",
-      "eraBadge": "1087–1100",
+      "label": "8. Reform & Stone",
+      "eraBadge": "CHURCH & CATHEDRALS • 1070–1095",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "style": "focused, incisive British female archivist contrasting Saxon towers with Romanesque cathedrals, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_norman_england/l09_earls_barton_saxon.jpg",
+          "label": "Saxon Tower • Earls Barton",
+          "objectPosition": "50% 42%"
+        },
+        {
+          "image": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
+          "label": "Norman Romanesque • Durham",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Archbishop Lanfranc banned simony, enforced priestly celibacy, and tore down modest Saxon churches to raise soaring Romanesque cathedrals and strict Cluniac priories like Castle Acre."
+    },
+    {
+      "id": "b9",
+      "label": "9. Rufus & Anselm",
+      "eraBadge": "CROWN & PAPACY • 1087–1100",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator tracing Crown–Church conflict, steady energetic broadcast volume, zero whispering",
       "image": "/images/aqa_norman_england/l04_rufus_stone.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.2,
+      "objectPosition": "50% 54%",
+      "startScale": 1.06,
+      "scale": 1.24,
       "originX": 50,
-      "originY": 52,
-      "text": "Under King William II Rufus, royal treasurers drained vacant sees and drove Archbishop Anselm into exile after Rockingham—until a New Forest arrow ended Rufus’s reign in 1100, sealing thirty-four decisive years of conquest."
+      "originY": 54,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Under King William II Rufus, royal treasurers seized Church revenues and drove Archbishop Anselm into exile—until a fatal New Forest arrow ended Rufus’s reign in 1100.",
+      "ttsText": "Under King William the Second, Rufus, royal treasurers seized Church revenues and drove Archbishop Anselm into exile—until a fatal New Forest arrow ended Rufus’s reign in eleven hundred."
+    },
+    {
+      "id": "b10",
+      "label": "10. Stones of Power",
+      "eraBadge": "HISTORIC ENVIRONMENT • 1066–1100",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.02,
+      "scale": 1.12,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Stand among the weathered arches of Castle Acre Priory, Battle Abbey, or the White Tower. Every stone preserves both Norman power and the English hands that raised it."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c1066–c1100 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.65,
+      "scale": 1,
+      "originX": 50,
+      "originY": 46,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From Senlac Ridge and the Harrying of the North to Domesday parchment and Durham’s stone nave—how deeply did Norman rule transform England? Across four parts, you decide."
     }
   ]
 }
