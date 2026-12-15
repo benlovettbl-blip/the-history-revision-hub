@@ -494,7 +494,7 @@
               "id": "l1_collapse_of_democracy_src_c",
               "letter": "C",
               "title": "Source C (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
-              "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated atop the shoulders of Conservative Vice-Chancellor Franz von Papen and President Paul von Hindenburg, holding the German Chancellor’s reins.",
+              "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
               "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
               "question_badge": "Author’s Purpose",
               "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source C?",
@@ -516,7 +516,7 @@
             "id": "l1_collapse_of_democracy_src_c",
             "letter": "C",
             "title": "Source C (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
-            "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated atop the shoulders of Conservative Vice-Chancellor Franz von Papen and President Paul von Hindenburg, holding the German Chancellor’s reins.",
+            "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
             "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
             "question_badge": "Author’s Purpose",
             "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source C?",
@@ -690,7 +690,7 @@
           "id": "l1_collapse_of_democracy_src_c",
           "letter": "C",
           "title": "Source C (Political Cartoon): “The Temporary Triangle” — Punch Magazine (February 1933)",
-          "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated atop the shoulders of Conservative Vice-Chancellor Franz von Papen and President Paul von Hindenburg, holding the German Chancellor’s reins.",
+          "text": "British cartoonist Bernard Partridge depicts Adolf Hitler seated astride the shoulders of President Paul von Hindenburg and Conservative Vice-Chancellor Franz von Papen, pressing down on Hindenburg’s peaked cap and Papen’s head as they carry him forward.",
           "citation": "Bernard Partridge, Punch magazine cartoon, February 1933 (days after Hitler’s appointment as Chancellor).",
           "question_badge": "Author’s Purpose",
           "question": "What warning is the British cartoonist giving about Hindenburg and Papen in Source C?",
@@ -1926,43 +1926,43 @@
             {
               "id": "l2_appeasement_road_to_war_src_b",
               "letter": "B",
-              "title": "Source B (Cartoon): David Low on Britain & France Facing Dictators (1936)",
-              "text": "New Zealand-born British cartoonist David Low mocks Western leaders stepping timidly over democratic principles while Mussolini and Hitler climb higher up a staircase marked “Rearmament” and “Treaty-Breaking”.",
-              "citation": "David Low, Evening Standard cartoon, 1936.",
-              "question_badge": "Author’s Purpose",
-              "question": "How does cartoonist David Low explain the growing confidence of dictators in Source B?",
-              "model_answer": "Low depicts Britain and France bowing passively to every demand, showing that Western weakness acted as stepping stones encouraging dictators to demand more.",
-              "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
-              "context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
+              "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
+              "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
+              "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+              "question_badge": "Source Inference",
+              "question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
+              "model_answer": "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
+              "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+              "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
               "type": "visual",
               "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
               "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3",
               "teacher_notes": {
-                "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s. **Class Discussion:** Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?",
-                "discussion_question": "Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?"
+                "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?",
+                "discussion_question": "Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?"
               },
-              "studio_voice_label": "David Low on Britain & France Fa…"
+              "studio_voice_label": "Ethiopian Defenders at War Again…"
             }
           ],
           "source": {
             "id": "l2_appeasement_road_to_war_src_b",
             "letter": "B",
-            "title": "Source B (Cartoon): David Low on Britain & France Facing Dictators (1936)",
-            "text": "New Zealand-born British cartoonist David Low mocks Western leaders stepping timidly over democratic principles while Mussolini and Hitler climb higher up a staircase marked “Rearmament” and “Treaty-Breaking”.",
-            "citation": "David Low, Evening Standard cartoon, 1936.",
-            "question_badge": "Author’s Purpose",
-            "question": "How does cartoonist David Low explain the growing confidence of dictators in Source B?",
-            "model_answer": "Low depicts Britain and France bowing passively to every demand, showing that Western weakness acted as stepping stones encouraging dictators to demand more.",
-            "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
-            "context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
+            "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
+            "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
+            "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+            "question_badge": "Source Inference",
+            "question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
+            "model_answer": "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
+            "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+            "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
             "type": "visual",
             "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
             "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3",
             "teacher_notes": {
-              "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s. **Class Discussion:** Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?",
-              "discussion_question": "Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?"
+              "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?",
+              "discussion_question": "Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?"
             }
           },
           "image": "/images/interwar_ww2/l02_b2_guernica_ruins_1937.jpg",
@@ -2031,43 +2031,43 @@
             {
               "id": "l2_appeasement_road_to_war_src_d",
               "letter": "D",
-              "title": "Source D (Political Cartoon): Clifford Berryman Reacts to Munich (Autumn 1938)",
-              "text": "American cartoonist Clifford Berryman depicts the European powers slicing and conceding territory at Munich while questioning whether feeding the Nazi regime will actually satisfy its hunger.",
-              "citation": "Clifford K. Berryman, Washington Evening Star cartoon, autumn 1938.",
+              "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
+              "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
+              "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
               "question_badge": "Cross-Referencing",
-              "question": "How does Source D challenge Chamberlain’s optimistic claim in Source C?",
-              "model_answer": "Where Chamberlain promised lasting peace, Berryman suggests handing over the Sudetenland only fed Hitler’s appetite for further conquest rather than satisfying him.",
-              "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
-              "context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
+              "question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
+              "model_answer": "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
+              "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+              "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
               "type": "visual",
               "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
               "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
               "teacher_notes": {
-                "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic. **Class Discussion:** How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?",
-                "discussion_question": "How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?"
+                "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
+                "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
               },
-              "studio_voice_label": "Clifford Berryman Reacts to Muni…"
+              "studio_voice_label": "Chamberlain Negotiates Directly…"
             }
           ],
           "source": {
             "id": "l2_appeasement_road_to_war_src_d",
             "letter": "D",
-            "title": "Source D (Political Cartoon): Clifford Berryman Reacts to Munich (Autumn 1938)",
-            "text": "American cartoonist Clifford Berryman depicts the European powers slicing and conceding territory at Munich while questioning whether feeding the Nazi regime will actually satisfy its hunger.",
-            "citation": "Clifford K. Berryman, Washington Evening Star cartoon, autumn 1938.",
+            "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
+            "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
+            "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
             "question_badge": "Cross-Referencing",
-            "question": "How does Source D challenge Chamberlain’s optimistic claim in Source C?",
-            "model_answer": "Where Chamberlain promised lasting peace, Berryman suggests handing over the Sudetenland only fed Hitler’s appetite for further conquest rather than satisfying him.",
-            "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
-            "context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
+            "question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
+            "model_answer": "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
+            "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+            "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
             "type": "visual",
             "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
             "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
             "teacher_notes": {
-              "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic. **Class Discussion:** How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?",
-              "discussion_question": "How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?"
+              "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
+              "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
             }
           },
           "image": "/images/interwar_ww2/l02_b4_nazi_soviet_pact_1939.jpg",
@@ -2152,23 +2152,23 @@
         {
           "id": "l2_appeasement_road_to_war_src_b",
           "letter": "B",
-          "title": "Source B (Cartoon): David Low on Britain & France Facing Dictators (1936)",
-          "text": "New Zealand-born British cartoonist David Low mocks Western leaders stepping timidly over democratic principles while Mussolini and Hitler climb higher up a staircase marked “Rearmament” and “Treaty-Breaking”.",
-          "citation": "David Low, Evening Standard cartoon, 1936.",
-          "question_badge": "Author’s Purpose",
-          "question": "How does cartoonist David Low explain the growing confidence of dictators in Source B?",
-          "model_answer": "Low depicts Britain and France bowing passively to every demand, showing that Western weakness acted as stepping stones encouraging dictators to demand more.",
-          "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
-          "context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
+          "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
+          "text": "Equipped only with older rifles and bandoliers, Ethiopian fighters gather to defend their homeland against Mussolini’s modern army, tanks, and poison gas while the League of Nations refused to impose an oil embargo or close the Suez Canal.",
+          "citation": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+          "question_badge": "Source Inference",
+          "question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
+          "model_answer": "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia.",
+          "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+          "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
           "type": "visual",
           "src": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
           "image": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3",
           "teacher_notes": {
-            "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s. **Class Discussion:** Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?",
-            "discussion_question": "Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?"
+            "source_context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated. **Class Discussion:** Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?",
+            "discussion_question": "Compare Source A and Source B: how did Western caution over European alliances shape events in East Africa in 1936?"
           },
-          "studio_voice_label": "David Low on Britain & France Fa…"
+          "studio_voice_label": "Ethiopian Defenders at War Again…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_c",
@@ -2194,23 +2194,23 @@
         {
           "id": "l2_appeasement_road_to_war_src_d",
           "letter": "D",
-          "title": "Source D (Political Cartoon): Clifford Berryman Reacts to Munich (Autumn 1938)",
-          "text": "American cartoonist Clifford Berryman depicts the European powers slicing and conceding territory at Munich while questioning whether feeding the Nazi regime will actually satisfy its hunger.",
-          "citation": "Clifford K. Berryman, Washington Evening Star cartoon, autumn 1938.",
+          "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
+          "text": "British Prime Minister Neville Chamberlain sits across a tea table with Adolf Hitler and German Foreign Minister Joachim von Ribbentrop during the September 1938 talks over Czechoslovakia—without any Czechoslovak delegate invited to the room.",
+          "citation": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
           "question_badge": "Cross-Referencing",
-          "question": "How does Source D challenge Chamberlain’s optimistic claim in Source C?",
-          "model_answer": "Where Chamberlain promised lasting peace, Berryman suggests handing over the Sudetenland only fed Hitler’s appetite for further conquest rather than satisfying him.",
-          "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
-          "context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
+          "question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
+          "model_answer": "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war.",
+          "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+          "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
           "type": "visual",
           "src": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
           "image": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3",
           "teacher_notes": {
-            "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic. **Class Discussion:** How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?",
-            "discussion_question": "How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?"
+            "source_context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler. **Class Discussion:** Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?",
+            "discussion_question": "Was excluding Czechoslovakia from the September 1938 talks unavoidable diplomacy to prevent war—or a betrayal of a small European democracy?"
           },
-          "studio_voice_label": "Clifford Berryman Reacts to Muni…"
+          "studio_voice_label": "Chamberlain Negotiates Directly…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_e",
@@ -2266,12 +2266,12 @@
         "objectives": [
           {
             "objective": "Trace how western inaction in Abyssinia (1935) and the Rhineland (1936) undermined collective security.",
-            "primer": "Connect Haile Selassie’s speech (Source A) with David Low’s cartoon (Source B).",
+            "primer": "Connect Haile Selassie’s speech (Source A) with the 1936 Abyssinian defenders photograph (Source B).",
             "question": "Why did Britain and France hesitate to cut off Italian oil in 1935?"
           },
           {
             "objective": "Evaluate Chamberlain’s aims at Munich (1938) alongside the strategic cost to Czechoslovakia and Soviet trust.",
-            "primer": "Contrast Source C (Chamberlain) with Source D (Berryman) and the two historian extracts on Page 5.",
+            "primer": "Contrast Source C (Chamberlain) with Source D (September 1938 talks) and the two historian extracts on Page 5.",
             "question": "What did Britain gain and what did it lose in the eleven months after Munich?"
           },
           {
@@ -3473,43 +3473,43 @@
             {
               "id": "l3_1940_survival_and_blitz_src_c",
               "letter": "C",
-              "title": "Source C (Staged Photograph): “London Milkman Steps Over Blitz Rubble” (October 1940)",
-              "text": "Ministry of Information photographer Fred Morley posed his own assistant carrying milk bottles in a borrowed white coat over smoking rubble in London to project calm British courage to American newspapers.",
-              "citation": "Official Ministry of Information photograph (9 October 1940), later revealed to be staged for overseas morale.",
+              "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
+              "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
+              "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
               "question_badge": "Reliability & Provenance",
-              "question": "Why did a government photographer stage Source C, and how does knowing that change how historians use it?",
-              "model_answer": "Fred Morley staged the milkman to convince American readers that Britain remained cheerful and undefeated; historians must treat it as evidence of wartime propaganda rather than spontaneous reality.",
-              "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
-              "context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
+              "question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
+              "model_answer": "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
+              "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+              "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
               "type": "visual",
               "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
               "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
               "teacher_notes": {
-                "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo. **Class Discussion:** Is a staged photograph still useful primary evidence for a historian studying the Blitz?",
-                "discussion_question": "Is a staged photograph still useful primary evidence for a historian studying the Blitz?"
+                "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
+                "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
               },
-              "studio_voice_label": "“London Milkman Steps Over Blitz…"
+              "studio_voice_label": "“The Current Is Carried On” (1940)"
             }
           ],
           "source": {
             "id": "l3_1940_survival_and_blitz_src_c",
             "letter": "C",
-            "title": "Source C (Staged Photograph): “London Milkman Steps Over Blitz Rubble” (October 1940)",
-            "text": "Ministry of Information photographer Fred Morley posed his own assistant carrying milk bottles in a borrowed white coat over smoking rubble in London to project calm British courage to American newspapers.",
-            "citation": "Official Ministry of Information photograph (9 October 1940), later revealed to be staged for overseas morale.",
+            "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
+            "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
+            "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
             "question_badge": "Reliability & Provenance",
-            "question": "Why did a government photographer stage Source C, and how does knowing that change how historians use it?",
-            "model_answer": "Fred Morley staged the milkman to convince American readers that Britain remained cheerful and undefeated; historians must treat it as evidence of wartime propaganda rather than spontaneous reality.",
-            "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
-            "context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
+            "question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
+            "model_answer": "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
+            "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+            "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
             "type": "visual",
             "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
             "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
             "teacher_notes": {
-              "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo. **Class Discussion:** Is a staged photograph still useful primary evidence for a historian studying the Blitz?",
-              "discussion_question": "Is a staged photograph still useful primary evidence for a historian studying the Blitz?"
+              "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
+              "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
             }
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> From September 1940 to May 1941, German <strong>Blitz</strong> bombers hit London, Coventry, Belfast, and Clydebank, killing over <strong>forty thousand civilians</strong>. Neighbours pulled strangers from rubble. Wardens and women volunteers kept tea vans and fire pumps running.</p><p class=\"prose-p\">Yet <strong>Ministry of Information</strong> posters showing smiling Londoners hid sharp class divides. Rich guests slept in dry West End hotel cellars, while East End dockers packed damp railway arches lacking toilets. Private <strong>Mass Observation</strong> diaries recorded exhaustion, anger at high black-market prices, and quiet fear.</p>"
@@ -3575,43 +3575,43 @@
             {
               "id": "l3_1940_survival_and_blitz_src_e",
               "letter": "E",
-              "title": "Source E (Propaganda Poster): Ministry of Information “Britain Shall Not Burn” Poster (1940–1941)",
-              "text": "Official government poster depicting firefighters battling Blitz flames against St Paul’s Cathedral, urging citizens to volunteer as fire-watchers and hold firm together.",
-              "citation": "Ministry of Information / Home Office Civil Defence poster, 1940–1941.",
+              "title": "Source E (Government Poster): Ministry of Information “Keep Calm and Carry On” Poster (1939)",
+              "text": "Designed in 1939 beneath King George VI’s Tudor Crown, this Ministry of Information poster urged British civilians to stay disciplined and carry on daily work if heavy air raids struck—though 2.45 million copies were held in reserve and never widely displayed.",
+              "citation": "Ministry of Information Home Publicity poster, designed 1939 (Public Domain).",
               "question_badge": "Author’s Purpose",
-              "question": "What duty was Source E trying to persuade ordinary civilians to accept during the Blitz?",
-              "model_answer": "By linking St Paul’s survival to civic heroism, the poster aimed to recruit fire-watchers and stop panic or demands for surrender during night raids.",
-              "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
-              "context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
+              "question": "What attitude was Source E designed to encourage among civilians if German bombing began in 1939–1940?",
+              "model_answer": "Using the royal crown and brief instructions, the poster aimed to prevent panic on the Home Front by urging ordinary citizens to remain calm, loyal, and disciplined during air raids.",
+              "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
+              "context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
               "type": "visual",
               "src": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
               "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
               "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
               "teacher_notes": {
-                "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz. **Class Discussion:** How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?",
-                "discussion_question": "How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?"
+                "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?",
+                "discussion_question": "How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?"
               },
-              "studio_voice_label": "Ministry of Information “Britain…"
+              "studio_voice_label": "Ministry of Information “Keep Ca…"
             }
           ],
           "source": {
             "id": "l3_1940_survival_and_blitz_src_e",
             "letter": "E",
-            "title": "Source E (Propaganda Poster): Ministry of Information “Britain Shall Not Burn” Poster (1940–1941)",
-            "text": "Official government poster depicting firefighters battling Blitz flames against St Paul’s Cathedral, urging citizens to volunteer as fire-watchers and hold firm together.",
-            "citation": "Ministry of Information / Home Office Civil Defence poster, 1940–1941.",
+            "title": "Source E (Government Poster): Ministry of Information “Keep Calm and Carry On” Poster (1939)",
+            "text": "Designed in 1939 beneath King George VI’s Tudor Crown, this Ministry of Information poster urged British civilians to stay disciplined and carry on daily work if heavy air raids struck—though 2.45 million copies were held in reserve and never widely displayed.",
+            "citation": "Ministry of Information Home Publicity poster, designed 1939 (Public Domain).",
             "question_badge": "Author’s Purpose",
-            "question": "What duty was Source E trying to persuade ordinary civilians to accept during the Blitz?",
-            "model_answer": "By linking St Paul’s survival to civic heroism, the poster aimed to recruit fire-watchers and stop panic or demands for surrender during night raids.",
-            "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
-            "context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
+            "question": "What attitude was Source E designed to encourage among civilians if German bombing began in 1939–1940?",
+            "model_answer": "Using the royal crown and brief instructions, the poster aimed to prevent panic on the Home Front by urging ordinary citizens to remain calm, loyal, and disciplined during air raids.",
+            "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
+            "context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
             "type": "visual",
             "src": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
             "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
             "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
             "teacher_notes": {
-              "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz. **Class Discussion:** How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?",
-              "discussion_question": "How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?"
+              "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?",
+              "discussion_question": "How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?"
             }
           },
           "image": "/images/interwar_ww2/l03_b5_bletchley_park_bombe.jpg",
@@ -3666,23 +3666,23 @@
         {
           "id": "l3_1940_survival_and_blitz_src_c",
           "letter": "C",
-          "title": "Source C (Staged Photograph): “London Milkman Steps Over Blitz Rubble” (October 1940)",
-          "text": "Ministry of Information photographer Fred Morley posed his own assistant carrying milk bottles in a borrowed white coat over smoking rubble in London to project calm British courage to American newspapers.",
-          "citation": "Official Ministry of Information photograph (9 October 1940), later revealed to be staged for overseas morale.",
+          "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
+          "text": "Ministry of Information photograph showing Auxiliary Fire Service crews hosing burning rubble alongside a London double-decker bus while emergency engineers repair damaged power lines and cables under the caption “The Current Is Carried On”.",
+          "citation": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
           "question_badge": "Reliability & Provenance",
-          "question": "Why did a government photographer stage Source C, and how does knowing that change how historians use it?",
-          "model_answer": "Fred Morley staged the milkman to convince American readers that Britain remained cheerful and undefeated; historians must treat it as evidence of wartime propaganda rather than spontaneous reality.",
-          "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
-          "context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
+          "question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
+          "model_answer": "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda.",
+          "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+          "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
           "type": "visual",
           "src": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
           "image": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3",
           "teacher_notes": {
-            "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo. **Class Discussion:** Is a staged photograph still useful primary evidence for a historian studying the Blitz?",
-            "discussion_question": "Is a staged photograph still useful primary evidence for a historian studying the Blitz?"
+            "source_context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties. **Class Discussion:** How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?",
+            "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
           },
-          "studio_voice_label": "“London Milkman Steps Over Blitz…"
+          "studio_voice_label": "“The Current Is Carried On” (1940)"
         },
         {
           "id": "l3_1940_survival_and_blitz_src_d",
@@ -3708,23 +3708,23 @@
         {
           "id": "l3_1940_survival_and_blitz_src_e",
           "letter": "E",
-          "title": "Source E (Propaganda Poster): Ministry of Information “Britain Shall Not Burn” Poster (1940–1941)",
-          "text": "Official government poster depicting firefighters battling Blitz flames against St Paul’s Cathedral, urging citizens to volunteer as fire-watchers and hold firm together.",
-          "citation": "Ministry of Information / Home Office Civil Defence poster, 1940–1941.",
+          "title": "Source E (Government Poster): Ministry of Information “Keep Calm and Carry On” Poster (1939)",
+          "text": "Designed in 1939 beneath King George VI’s Tudor Crown, this Ministry of Information poster urged British civilians to stay disciplined and carry on daily work if heavy air raids struck—though 2.45 million copies were held in reserve and never widely displayed.",
+          "citation": "Ministry of Information Home Publicity poster, designed 1939 (Public Domain).",
           "question_badge": "Author’s Purpose",
-          "question": "What duty was Source E trying to persuade ordinary civilians to accept during the Blitz?",
-          "model_answer": "By linking St Paul’s survival to civic heroism, the poster aimed to recruit fire-watchers and stop panic or demands for surrender during night raids.",
-          "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
-          "context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
+          "question": "What attitude was Source E designed to encourage among civilians if German bombing began in 1939–1940?",
+          "model_answer": "Using the royal crown and brief instructions, the poster aimed to prevent panic on the Home Front by urging ordinary citizens to remain calm, loyal, and disciplined during air raids.",
+          "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
+          "context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
           "type": "visual",
           "src": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
           "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
           "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
           "teacher_notes": {
-            "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz. **Class Discussion:** How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?",
-            "discussion_question": "How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?"
+            "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?",
+            "discussion_question": "How could both official calls for calm unity (Source C and Source E) and sharp class anger over shelters (Source D) exist in the very same streets?"
           },
-          "studio_voice_label": "Ministry of Information “Britain…"
+          "studio_voice_label": "Ministry of Information “Keep Ca…"
         }
       ],
       "comprehension": [
@@ -3765,7 +3765,7 @@
           {
             "objective": "Cross-reference wartime propaganda against private Mass Observation evidence to test the “Blitz Spirit” myth.",
             "primer": "Guide pupils through Churchill’s 1940 broadcast vs the Aldwych Tube photograph on Page 7 alongside Source D.",
-            "question": "How did the staged milkman photograph (Source C) serve British foreign policy toward the USA?"
+            "question": "How did official Blitz repair photographs like “The Current Is Carried On” (Source C) serve British morale policy?"
           },
           {
             "objective": "Explain the hidden contribution of Bletchley Park mathematicians and Wrens to survival.",
@@ -3777,7 +3777,7 @@
       },
       "pair_share": [
         "Why was WAAF plotting as vital to Fighter Command as Spitfire speed?",
-        "How did the staged milkman photograph (Source C) serve British foreign policy toward the USA?",
+        "How did official Blitz repair photographs like “The Current Is Carried On” (Source C) serve British morale policy?",
         "Why was Bletchley Park’s Enigma breakthrough kept secret until the 1970s?"
       ],
       "video": null,

@@ -1780,7 +1780,7 @@ export default {
         "src": "/images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg",
         "caption": "Official British General Staff cross-section schematic (\"Fig. 29.—Fire-Trench: Normal ‘Full Section’\") from Field Entrenchments: Spadework for Riflemen (1914/1916, p. 57), detailing exact specifications for parapet height, 4½-foot fire-step cover, 6½-foot trench depth, and rear water-drainage slope.",
         "question": "What does this diagram reveal about why defence completely dominated attack on the Western Front?",
-        "model_answer": "The diagram shows that trenches were built with deep barbed wire entanglements and interlocking machine-gun bunkers that funnelled attacking troops into lethal kill zones, making exposed frontal assaults impossible.",
+        "model_answer": "The diagram shows that even a standard infantry trench placed riflemen behind a low bullet-proof sandbagged parapet on a 4½-foot fire-step inside a narrow 6½-foot deep earth cutting, letting defenders fire from cover while attackers had to cross exposed open ground.",
         "teacher_notes": {
           "hinge_question": "Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?"
         }
@@ -2750,7 +2750,7 @@ export default {
           "context": "Trench networks were sophisticated military fortifications engineered to neutralise artillery and frontal assault. Fire steps allowed defenders to fire over parapets, zig-zag traverses contained shell explosions, and barbed wire belts funnelled attackers into interlocking machine-gun fire lanes.",
           "question_badge": "Source Inference",
           "question": "What does this diagram reveal about why defence completely dominated attack on the Western Front?",
-          "model_answer": "The diagram shows that trenches were built with deep barbed wire entanglements and interlocking machine-gun bunkers that funnelled attacking troops into lethal kill zones, making exposed frontal assaults impossible.",
+          "model_answer": "The diagram shows that even a standard infantry trench placed riflemen behind a low bullet-proof sandbagged parapet on a 4½-foot fire-step inside a narrow 6½-foot deep earth cutting, letting defenders fire from cover while attackers had to cross exposed open ground.",
           "source_context": "Trench networks were sophisticated military fortifications engineered to neutralise artillery and frontal assault. Fire steps allowed defenders to fire over parapets, zig-zag traverses contained shell explosions, and barbed wire belts funnelled attackers into interlocking machine-gun fire lanes.",
           "teacher_notes": {
             "source_context": "Trench networks were sophisticated military fortifications engineered to neutralise artillery and frontal assault. Fire steps allowed defenders to fire over parapets, zig-zag traverses contained shell explosions, and barbed wire belts funnelled attackers into interlocking machine-gun fire lanes. **Class Discussion:** Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?",

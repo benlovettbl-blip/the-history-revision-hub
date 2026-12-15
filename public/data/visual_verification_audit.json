@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:08:45.757Z",
+  "generatedAt": "2026-12-15T15:39:10.887Z",
   "totalSources": 1417,
   "verifiedCount": 1388,
   "sharedCount": 0,
@@ -16116,7 +16116,7 @@
       "provenance": "British War Office / General Staff, Field Entrenchments (London: John Murray, 1914), Plate 12.",
       "hinge_question": "Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?",
       "discussion_ideas": [
-        "The diagram shows that trenches were built with deep barbed wire entanglements and interlocking machine-gun bunkers that funnelled attacking troops into lethal kill zones, making exposed frontal assaults impossible."
+        "The diagram shows that even a standard infantry trench placed riflemen behind a low bullet-proof sandbagged parapet on a 4½-foot fire-step inside a narrow 6½-foot deep earth cutting, letting defenders fire from cover while attackers had to cross exposed open ground."
       ],
       "expectedMedium": "Historical Document / Manuscript",
       "imagePath": "/images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg",
@@ -16139,7 +16139,7 @@
       "provenance": "",
       "hinge_question": "Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?",
       "discussion_ideas": [
-        "The diagram shows that trenches were built with deep barbed wire entanglements and interlocking machine-gun bunkers that funnelled attacking troops into lethal kill zones, making exposed frontal assaults impossible."
+        "The diagram shows that even a standard infantry trench placed riflemen behind a low bullet-proof sandbagged parapet on a 4½-foot fire-step inside a narrow 6½-foot deep earth cutting, letting defenders fire from cover while attackers had to cross exposed open ground."
       ],
       "expectedMedium": "Historical Document / Manuscript",
       "imagePath": "/images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg",
@@ -17141,7 +17141,7 @@
       "expectedMedium": "Archival Photograph",
       "imagePath": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
       "exists": true,
-      "fileSize": 145093,
+      "fileSize": 610332,
       "status": "VERIFIED",
       "flags": []
     },
@@ -17245,15 +17245,15 @@
       "lessonTitle": "Enquiry 2: Appeasement & The Road to War (1933–1939)",
       "locationType": "Lesson Sources Drawer",
       "letter": "B",
-      "title": "Source B (Cartoon): David Low on Britain & France Facing Dictators (1936)",
+      "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
       "caption": "",
-      "context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s.",
-      "provenance": "David Low, Evening Standard cartoon, 1936.",
-      "hinge_question": "How does cartoonist David Low explain the growing confidence of dictators in Source B?",
+      "context": "British and French ministers feared strong League sanctions might push Mussolini closer to Nazi Germany, leaving Abyssinia largely isolated.",
+      "provenance": "Contemporary press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+      "hinge_question": "What does Source B reveal about the gap between Abyssinian defenders and Italy’s modern army, and why League inaction mattered?",
       "discussion_ideas": [
-        "Low depicts Britain and France bowing passively to every demand, showing that Western weakness acted as stepping stones encouraging dictators to demand more."
+        "Source B shows Ethiopian defenders fighting with dated rifles and little modern equipment against Italian aircraft, tanks, and poison gas, showing why Britain and France’s refusal to block oil supplies doomed Abyssinia."
       ],
-      "expectedMedium": "Political Cartoon",
+      "expectedMedium": "Archival Photograph",
       "imagePath": "/images/interwar_ww2/l02_src_b_abyssinia_manchuria_cartoon.jpg",
       "exists": true,
       "fileSize": 94858,
@@ -17291,15 +17291,15 @@
       "lessonTitle": "Enquiry 2: Appeasement & The Road to War (1933–1939)",
       "locationType": "Lesson Sources Drawer",
       "letter": "D",
-      "title": "Source D (Political Cartoon): Clifford Berryman Reacts to Munich (Autumn 1938)",
+      "title": "Source D (Photograph): Chamberlain Negotiates Directly with Hitler (September 1938)",
       "caption": "",
-      "context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic.",
-      "provenance": "Clifford K. Berryman, Washington Evening Star cartoon, autumn 1938.",
-      "hinge_question": "How does Source D challenge Chamberlain’s optimistic claim in Source C?",
+      "context": "Chamberlain flew to Germany three times in September 1938—Berchtesgaden, Bad Godesberg, and Munich—to secure agreement with Hitler.",
+      "provenance": "Bundesarchiv Bild 146-1972-001-03, Neville Chamberlain and Adolf Hitler meeting in Germany, September 1938.",
+      "hinge_question": "What does Source D reveal about how appeasement operated in practice, and how does it complicate Chamberlain’s claim in Source C?",
       "discussion_ideas": [
-        "Where Chamberlain promised lasting peace, Berryman suggests handing over the Sudetenland only fed Hitler’s appetite for further conquest rather than satisfying him."
+        "Source D shows Britain negotiating directly with Nazi leaders over Czechoslovakia’s borders without Czechoslovak representatives present, revealing that Chamberlain’s “peace” relied on Britain conceding another democracy’s territory to avoid war."
       ],
-      "expectedMedium": "Political Cartoon",
+      "expectedMedium": "Archival Photograph",
       "imagePath": "/images/interwar_ww2/l02_src_d_appeasement_cartoon_berryman_1938.jpg",
       "exists": true,
       "fileSize": 44349,
@@ -17383,18 +17383,18 @@
       "lessonTitle": "Enquiry 3: 1940 Survival, Battle of Britain & The Blitz (1940–1941)",
       "locationType": "Lesson Sources Drawer",
       "letter": "C",
-      "title": "Source C (Staged Photograph): “London Milkman Steps Over Blitz Rubble” (October 1940)",
+      "title": "Source C (Official Photograph): “The Current Is Carried On” — London Blitz Repair Crews (1940)",
       "caption": "",
-      "context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo.",
-      "provenance": "Official Ministry of Information photograph (9 October 1940), later revealed to be staged for overseas morale.",
-      "hinge_question": "Why did a government photographer stage Source C, and how does knowing that change how historians use it?",
+      "context": "Official wartime press photographs highlighted calm teamwork by emergency crews and civilians while censors held back images of panic or severe casualties.",
+      "provenance": "Official Ministry of Information photograph (1940), published under the wartime slogan “The Current Is Carried On”.",
+      "hinge_question": "Why did the Ministry of Information release Source C under the caption “The Current Is Carried On”, and how should historians use it?",
       "discussion_ideas": [
-        "Fred Morley staged the milkman to convince American readers that Britain remained cheerful and undefeated; historians must treat it as evidence of wartime propaganda rather than spontaneous reality."
+        "The government released Source C to show British and American readers that vital utilities and emergency workers kept London running under heavy bombing; historians treat it as real emergency work framed as official morale propaganda."
       ],
       "expectedMedium": "Archival Photograph",
       "imagePath": "/images/interwar_ww2/l03_src_a_staged_milkman_1940.jpg",
       "exists": true,
-      "fileSize": 113783,
+      "fileSize": 123696,
       "status": "VERIFIED",
       "flags": []
     },
@@ -17429,13 +17429,13 @@
       "lessonTitle": "Enquiry 3: 1940 Survival, Battle of Britain & The Blitz (1940–1941)",
       "locationType": "Lesson Sources Drawer",
       "letter": "E",
-      "title": "Source E (Propaganda Poster): Ministry of Information “Britain Shall Not Burn” Poster (1940–1941)",
+      "title": "Source E (Government Poster): Ministry of Information “Keep Calm and Carry On” Poster (1939)",
       "caption": "",
-      "context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz.",
-      "provenance": "Ministry of Information / Home Office Civil Defence poster, 1940–1941.",
-      "hinge_question": "What duty was Source E trying to persuade ordinary civilians to accept during the Blitz?",
+      "context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
+      "provenance": "Ministry of Information Home Publicity poster, designed 1939 (Public Domain).",
+      "hinge_question": "What attitude was Source E designed to encourage among civilians if German bombing began in 1939–1940?",
       "discussion_ideas": [
-        "By linking St Paul’s survival to civic heroism, the poster aimed to recruit fire-watchers and stop panic or demands for surrender during night raids."
+        "Using the royal crown and brief instructions, the poster aimed to prevent panic on the Home Front by urging ordinary citizens to remain calm, loyal, and disciplined during air raids."
       ],
       "expectedMedium": "Propaganda Poster",
       "imagePath": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
