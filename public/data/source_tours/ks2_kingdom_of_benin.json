@@ -2,6 +2,337 @@
   "unitId": "ks2_kingdom_of_benin",
   "version": 1,
   "tours": {
+    "ks2_kingdom_of_benin_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (3:05)",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_unit_cover"
+      ],
+      "title": "The Kingdom of Benin — The Big Story (c. AD 900–Present)",
+      "eyebrow": "KS2 HISTORY • THE KINGDOM OF BENIN",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
+      "audio": "/audio/source_tours/ks2_kingdom_of_benin_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/ks2_kingdom_of_benin_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), The British Museum (PD), Ethnological Museum Berlin (CC0), MARKK Hamburg / Restituted to Nigeria 2022 (CC BY-SA 4.0), Cleveland Museum of Art (CC0) & Modern Edo Heritage",
+      "durationSec": 184.6,
+      "openingTitle": {
+        "eyebrow": "KS2 HISTORY • c. AD 900–PRESENT",
+        "title": "The Kingdom of Benin",
+        "subtitle": "How did Edo earthworks, lost-wax craft, and royal courts create one of West Africa’s greatest cities?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE KINGDOM OF BENIN • c. AD 900–PRESENT",
+        "title": "What made Benin City unforgettable—its giant walls, its brass guilds, or living Edo heritage today?",
+        "tagline": "Six Enquiries • c. AD 900–Present • Honour the Craft"
+      },
+      "endDilemma": {
+        "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+        "question": "Before we open Enquiry 1: What made the Kingdom of Benin remarkable from AD 900 to today—miles of red-earth city walls, dazzling Igun Street brass-casters, or global trade and living Edo culture?",
+        "tip": "Pick one palace scene or bronze work from the trailer and tell your partner your first detective guess—then investigate all six enquiries.",
+        "bookendNote": "Start of unit: lock in your detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
+        "museumCta": {
+          "unitId": "ks2_kingdom_of_benin",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Rainforest Kingdom & Earthwork Walls"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Ewuare the Great & Golden Benin City"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Igun Street Lost-Wax Brass-Casters"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Sacred Court Rituals & Queen Idia"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Global Traders & European Visitors"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "1897 & Living Edo Heritage Today"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Great Walls of Benin",
+          "eraBadge": "WEST AFRICA • c. AD 900–1668",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "34% 48%",
+          "startScale": 1.82,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 21.33,
+          "durSec": 21.33,
+          "isPullBack": false,
+          "scale": 1.44,
+          "originX": 34,
+          "originY": 48,
+          "subtitle": "When European sailors first reached West Africa, they gaped at straight palm-oil-lit boulevards and a web of red-earth walls four times longer than the Great Wall of China. Centuries before, Edo communities engineered one of Earth’s greatest earthworks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cast Brass Elephant Pendant",
+          "eraBadge": "EARLY EDO POWER • BRASS PENDANT",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_kingdom_of_benin/museum/museum_01_elephant_hip_pendant_markk.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 21.37,
+          "speechStartSec": 21.43,
+          "speechEndSec": 36.49,
+          "durSec": 15.12,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look closely at the bottom edge of this cast brass elephant-head hip pendant. Little cast-metal loops line the chin—why stitch ringing bells beneath the armour of a chief marching beside the forest king?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Palace of the Oba",
+          "eraBadge": "EWUARE THE GREAT • c. 1440",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_kingdom_of_benin/assets/banner_l1_rainforest_nigeria_canopy.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_kingdom_of_benin/assets/banner_l1_rainforest_nigeria_canopy.jpg",
+              "label": "Edo Rainforest Kingdom",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_02_palace_entrance_plaque_bm.jpg",
+              "label": "Royal Palace Plaque",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 36.49,
+          "speechStartSec": 36.63,
+          "speechEndSec": 53.23,
+          "durSec": 16.74,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Under warrior-builder Oba Ewuare the Great, golden Benin City crowned towering shingled roofs with brass ibis birds and leopards—and nailed gleaming bronze plaques onto timber pillars as living historical records."
+        },
+        {
+          "id": "b4",
+          "label": "4. Lost-Wax Craftsmanship",
+          "eraBadge": "IGUN STREET GUILDS • c. 1400–1700",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_kingdom_of_benin/museum/museum_03_leopard_aquamanile_berlin.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_kingdom_of_benin/assets/banner_unit_hero.jpg",
+              "label": "Benin Royal Court",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_03_leopard_aquamanile_berlin.jpg",
+              "label": "Hollow Brass Leopard Vessel",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 53.89,
+          "speechStartSec": 53.95,
+          "speechEndSec": 68.58,
+          "durSec": 14.69,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Using clay moulds, beeswax, and glowing molten bronze, Igun Street guilds cast a hollow royal leopard that holds water—pouring clear streams neatly from its nostrils during sacred ceremonies."
+        },
+        {
+          "id": "b5",
+          "label": "5. Queen Mother Idia",
+          "eraBadge": "SACRED COURT • c. 1500–1700",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks2_kingdom_of_benin/museum/museum_04_iyoba_altar_tableau_met.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 68.64,
+          "speechStartSec": 68.7,
+          "speechEndSec": 84.9,
+          "durSec": 16.26,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "No woman held higher honour than the Iyoba—Queen Mother—crowned in tall crimson coral-bead robes alongside her attendants. How did Queen Mother Idia help defend the kingdom and shape royal memory?"
+        },
+        {
+          "id": "b6",
+          "label": "6. Across Ocean Trade",
+          "eraBadge": "GLOBAL TRADERS • c. 1485–1850",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_kingdom_of_benin/museum/museum_05_portuguese_mudfish_bracelet_met.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_kingdom_of_benin/assets/banner_l5_portuguese_caravel_ships_maritime.jpg",
+              "label": "Atlantic Trade Ships",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_05_portuguese_mudfish_bracelet_met.jpg",
+              "label": "Brass Bracelet & Mudfish",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 84.98,
+          "speechStartSec": 85.04,
+          "speechEndSec": 100.46,
+          "durSec": 15.48,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Portuguese ships arrived in 1485, Edo kings controlled trade firmly—buying brass manillas for Igun Street furnaces while carving bearded sailors right alongside sacred mudfish on royal cuffs."
+        },
+        {
+          "id": "b7",
+          "label": "7. Brass Plaques in Time",
+          "eraBadge": "1897 EXPEDITION • RESPECT & TRUTH",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_kingdom_of_benin/assets/oba_palace_compound_1897_photo.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 50%",
+          "startScale": 1.06,
+          "startSec": 100.52,
+          "speechStartSec": 100.58,
+          "speechEndSec": 117.24,
+          "durSec": 16.72,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1897, British forces stormed Benin City, exiled Oba Ovonramwen, and carried thousands of palace bronzes abroad—sparking a worldwide debate over museum ownership that continues today."
+        },
+        {
+          "id": "b8",
+          "label": "8. Reading the Walls",
+          "eraBadge": "BRONZE LIBRARY OF EDO",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_kingdom_of_benin/assets/banner_l3_british_museum_benin_plaques_wall.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 117.28,
+          "speechStartSec": 117.34,
+          "speechEndSec": 130.83,
+          "durSec": 13.55,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Arranged side by side, Benin’s brass plaques weren’t mere decorations—each face, dress, bead collar, and sword formed an unbroken visual history of the court."
+        },
+        {
+          "id": "b9",
+          "label": "9. Living Benin City Today",
+          "eraBadge": "LIVING EDO HERITAGE • TODAY",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_kingdom_of_benin/assets/banner_l6_benin_city_modern_edo_nigeria.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 130.89,
+          "speechStartSec": 130.95,
+          "speechEndSec": 142.17,
+          "durSec": 11.28,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "And in modern Nigeria, Igun Street brass-casters still light furnaces beside the Oba’s palace, keeping centuries-old craft alive for a new generation."
+        },
+        {
+          "id": "b10",
+          "label": "10. Wooden Ukhurhe Staff",
+          "eraBadge": "ANCESTRAL MEMORY • UKHURHE",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_kingdom_of_benin/museum/museum_06_wooden_rattle_staff_ukhure_cma.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 142.65,
+          "speechStartSec": 142.97,
+          "speechEndSec": 160.76,
+          "durSec": 18.11,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Shaped with a hollow wooden chamber that clicks softly when tapped on royal floors, staffs like this ukhurhe kept ancestors’ voices present inside Edo family shrines long after 1897."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c. AD 900–PRESENT • HONOUR THE CRAFT",
+          "speaker": "The Big Question",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.44,
+          "startSec": 161.06,
+          "speechStartSec": 161.61,
+          "speechEndSec": 180.83,
+          "durSec": 19.77,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "So how did the Kingdom of Benin earn admiration across West Africa and the world—and why do its stolen bronzes and living Edo craft still matter today? Look past foreign sketches and trace how Edo craft kept a living heritage alive."
+        }
+      ]
+    },
     "benin_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",

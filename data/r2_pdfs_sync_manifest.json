@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T19:03:48.116Z",
+  "updatedAt": "2026-12-14T23:45:08.648Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -277,11 +277,11 @@
       "uploadedAt": "2026-12-09T23:54:21.356Z"
     },
     "pdfs/american_west/american_west_source_bibliography.pdf": {
-      "sha256": "ee6a9c2c328ea2ed818e50134e4e1f9e614f8a65773e1e8f8852efb0fcf17362",
-      "md5": "113ff04e6296adffa7765043ebdfdfe9",
+      "sha256": "13a404dbec245f131ef487dc202c78a05b51f7b56d3b1bbcb7f6baa6e3de94b8",
+      "md5": "75297aa7b3a0f0bdc314b5af51620a40",
       "bytes": 1052717,
-      "mtimeMs": 1797274991700,
-      "uploadedAt": "2026-12-14T19:03:45.721Z"
+      "mtimeMs": 1797291879237,
+      "uploadedAt": "2026-12-14T23:45:06.415Z"
     },
     "pdfs/anglo_saxon_norman_pupil_workbook_master_markscheme.pdf": {
       "sha256": "7fd315cd66bbcc02c56d89cef5a8740da2de788c8d01e4adf1c53a998ace1038",
@@ -655,11 +655,11 @@
       "uploadedAt": "2026-12-11T12:09:18.187Z"
     },
     "pdfs/aqa_america_opportunity/aqa_america_opportunity_source_bibliography.pdf": {
-      "sha256": "f4cf956376fbfebe9d1beb2e78ad54d777bedd056d7702ada8ede7e1e9ec0fff",
-      "md5": "9eb353e187020f4104b38f9c0f8f796e",
+      "sha256": "fa7bc23ac0b324d5c8a58ca9d1a63015348078873a4da39db19e81e638ca449b",
+      "md5": "2c6f5114ac01fb6e7ac554194953b40d",
       "bytes": 1081497,
-      "mtimeMs": 1797275005402,
-      "uploadedAt": "2026-12-14T19:03:45.779Z"
+      "mtimeMs": 1797291890163,
+      "uploadedAt": "2026-12-14T23:45:06.441Z"
     },
     "pdfs/aqa_cold_war_pupil_workbook_markscheme.pdf": {
       "sha256": "e9a8326fd873c6400887630687cabd04228ad29fec5815039762515ea5328c86",
@@ -851,11 +851,11 @@
       "uploadedAt": "2026-12-11T12:09:20.212Z"
     },
     "pdfs/aqa_cold_war/aqa_cold_war_source_bibliography.pdf": {
-      "sha256": "e567c5aaf96ffcb0cfbcdc75360c547fee5c7e165bc23010970194ca1c62f27b",
-      "md5": "b860e0e5178f281e7b8e3a710845764f",
+      "sha256": "a2599e4b324d6586ad05dee953a5b942e6a216a693d5395ef84334f5cc0a630a",
+      "md5": "f51fdfd845d14635000b629a0adf5cf8",
       "bytes": 1299185,
-      "mtimeMs": 1797275003609,
-      "uploadedAt": "2026-12-14T19:03:45.541Z"
+      "mtimeMs": 1797291888695,
+      "uploadedAt": "2026-12-14T23:45:06.507Z"
     },
     "pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf": {
       "sha256": "0c2e0905d13e469f0a5691efd641ea79f2e1d9d81d6ef298e32efeebedef4144",
@@ -2146,11 +2146,11 @@
       "uploadedAt": "2026-12-11T12:09:30.132Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_source_bibliography.pdf": {
-      "sha256": "8df02812eb5ae97109b907718762217ced310f93251ba58a3e2ceaaaebbd836c",
-      "md5": "ac86af94d0e3d7d8896b429f6dc38343",
+      "sha256": "40ab2174b8e7708bbca01decee851b8cb540959d4048f57f488810f0d93bab5d",
+      "md5": "e3756868af91ec879c79e8c845e31b21",
       "bytes": 932953,
-      "mtimeMs": 1797275007048,
-      "uploadedAt": "2026-12-14T19:03:45.562Z"
+      "mtimeMs": 1797291891454,
+      "uploadedAt": "2026-12-14T23:45:06.223Z"
     },
     "pdfs/aqa_power_people_pupil_workbook_part1_markscheme.pdf": {
       "sha256": "4b623724c394044b3a65e69afd79ff6c57ea1aaec9c43f8b992a4e56fc868b42",
@@ -2496,11 +2496,11 @@
       "uploadedAt": "2026-12-14T00:01:48.316Z"
     },
     "pdfs/australia/australia_source_bibliography.pdf": {
-      "sha256": "7a8d48f15bfb4c454a729723fe01649eb2e993cfcec98df271a5760680160515",
-      "md5": "5123745f2cf0d80d2ebaa6510dd7edd1",
+      "sha256": "912c2fab068727ab0d6c3534f5d48f5fdfa575e992e4af3aaa20eb3d4ad0c0f2",
+      "md5": "f97c0610cf058d00909ccb511024445c",
       "bytes": 874969,
-      "mtimeMs": 1797274980298,
-      "uploadedAt": "2026-12-14T19:03:45.665Z"
+      "mtimeMs": 1797291868071,
+      "uploadedAt": "2026-12-14T23:45:06.273Z"
     },
     "pdfs/chess_board_qr_stands.pdf": {
       "sha256": "8ffb42123f89d8a564d76fe72eeb3d96dc59712dbb1dcf66aac2f1dcdd9ee15e",
@@ -2769,11 +2769,11 @@
       "uploadedAt": "2026-12-11T12:09:34.331Z"
     },
     "pdfs/cme_new/cme_new_source_bibliography.pdf": {
-      "sha256": "8e1500aec96900f4ac0ef2ebb26f075f50caa21a468ea6d13af065d37596e5ee",
-      "md5": "8f24d643b3db12635a966400f2338446",
+      "sha256": "029e47c4e269cc6add90443e94d0e84c143f891ad2ade57258414e3055ba9a30",
+      "md5": "4c94bf0c6a4ac968cdcc40cb0078ac26",
       "bytes": 2073768,
-      "mtimeMs": 1797274960408,
-      "uploadedAt": "2026-12-14T19:03:45.751Z"
+      "mtimeMs": 1797291847023,
+      "uploadedAt": "2026-12-14T23:45:06.465Z"
     },
     "pdfs/cold_war_pupil_workbook.pdf": {
       "sha256": "523dfd62405a0ee968c3bed4af403a73273b25a038f0efee058df3404a305d8e",
@@ -2874,11 +2874,11 @@
       "uploadedAt": "2026-12-14T11:27:26.981Z"
     },
     "pdfs/cold_war/cold_war_source_bibliography.pdf": {
-      "sha256": "e1877d4a389f9dadf8e04a2ef8d2c73c5dc247e63a9844b4f1bddf1e01a70fd4",
-      "md5": "ae6fc0e870259e5efd1d9aceecd82069",
+      "sha256": "abd5fffe715ec73778bc9655e891975a25e77ce4d4463d595a07ddc6f888335a",
+      "md5": "b4e8f0121f2bd319731feca93bc10a87",
       "bytes": 1195969,
-      "mtimeMs": 1797274965513,
-      "uploadedAt": "2026-12-14T19:03:46.085Z"
+      "mtimeMs": 1797291852629,
+      "uploadedAt": "2026-12-14T23:45:06.705Z"
     },
     "pdfs/crime_punishment_mock_a_mark_scheme.pdf": {
       "sha256": "4eea7afc6f1f0bb80190bbabf81194032556983025c1812a55ffa4535e348ca9",
@@ -3301,11 +3301,11 @@
       "uploadedAt": "2026-12-12T13:56:22.275Z"
     },
     "pdfs/crime_punishment/crime_punishment_source_bibliography.pdf": {
-      "sha256": "baf0ce34c1b4038d484925cd5eff3c8eabe46d1eba517056d0ce109b5e3b275e",
-      "md5": "4ed262b4ad38e4329dffff57b84fdd7d",
+      "sha256": "3f0475ee6f55d8ca119f4b3dd6400487dd158979d0a239d7f12375d558fdd5c8",
+      "md5": "1dde7592f6171a6094219636e1ae4172",
       "bytes": 1793687,
-      "mtimeMs": 1797274995758,
-      "uploadedAt": "2026-12-14T19:03:45.930Z"
+      "mtimeMs": 1797291882289,
+      "uploadedAt": "2026-12-14T23:45:06.526Z"
     },
     "pdfs/edexcel_medicine_mastery_pack_renaissance.pdf": {
       "sha256": "d4708f562124dcc01848e4ad3f7f0b403cb09ad638237ce5bafe3821fb148d47",
@@ -3721,11 +3721,11 @@
       "uploadedAt": "2026-12-09T23:54:53.093Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_source_bibliography.pdf": {
-      "sha256": "1f2cba628c1280f6951b96601afdedf68d32ed2261e03720a05a6e1c8dbe3f64",
-      "md5": "a8d5d67f6cd304ac5d8bd947d2e4bd25",
+      "sha256": "e680446ef0a7e7cd2856892d347ad88ff0239ada5cd0c16a22439e804f0fceaa",
+      "md5": "d20ac53664f68ed2650a0c41cd2fe0ce",
       "bytes": 3326436,
-      "mtimeMs": 1797274963607,
-      "uploadedAt": "2026-12-14T19:03:47.074Z"
+      "mtimeMs": 1797291850318,
+      "uploadedAt": "2026-12-14T23:45:06.626Z"
     },
     "pdfs/eee_mastery_pack_KT2.pdf": {
       "sha256": "853a1bbd6b4615f482fb9614fd30630fb6c7f406a06f057e3ba4e0941a9cfd26",
@@ -3966,11 +3966,11 @@
       "uploadedAt": "2026-12-14T09:20:16.445Z"
     },
     "pdfs/eee/eee_source_bibliography.pdf": {
-      "sha256": "b5900c456352c41ab7e1b245abd304a9a8df4baf9b4d18fa8971feadf5a6ffcd",
-      "md5": "9f795cab8fef10c162ff8fef5c1caee2",
+      "sha256": "c45290c3b16ebc21b7acd2a41b180ce48a60723742b56ebbd2d86b33761bc598",
+      "md5": "298be26b5a81ea0a5f6f9ffe22833a5d",
       "bytes": 1841595,
-      "mtimeMs": 1797274957835,
-      "uploadedAt": "2026-12-14T19:03:45.997Z"
+      "mtimeMs": 1797291844686,
+      "uploadedAt": "2026-12-14T23:45:07.554Z"
     },
     "pdfs/first_british_empire_literary_companion.pdf": {
       "sha256": "64bd57903e0bfeb1cefa43728d297a00fa9cb2cef8a318a9276d83ab3fbc8ba2",
@@ -4071,11 +4071,11 @@
       "uploadedAt": "2026-12-13T19:15:31.082Z"
     },
     "pdfs/first_british_empire/first_british_empire_source_bibliography.pdf": {
-      "sha256": "987c731ec2f99d73b1c135b894bbcf46a24a2f71add96f3471b4d7a4cde26e1a",
-      "md5": "1549574993d80b920dc9a430cb819ecb",
+      "sha256": "0bb7f2bdf4bec47cc74cc1fca52e1b82b6556a728d1eb055a78f602fdd3c1475",
+      "md5": "e68e854e75c4b410b865dd0bb5d1b5b4",
       "bytes": 1035200,
-      "mtimeMs": 1797274967214,
-      "uploadedAt": "2026-12-14T19:03:46.050Z"
+      "mtimeMs": 1797291854638,
+      "uploadedAt": "2026-12-14T23:45:06.845Z"
     },
     "pdfs/gcse_chess_club_nicknames.pdf": {
       "sha256": "9b32968eb3f3056ae877e5a76b407e49e5c3ff2b21e7dbfa976c20d23c8af236",
@@ -4274,11 +4274,11 @@
       "uploadedAt": "2026-12-10T20:35:21.592Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_source_bibliography.pdf": {
-      "sha256": "a8f7bbd3619713716e7dc90f2719b7d6e619bc6fce4bbcd08e0b89c82e8b91b6",
-      "md5": "38ddc592313b8fd5e1ab03903570eec4",
+      "sha256": "a7bf4eabc85e21b4a879bbe150bcd3978575bb923bcbd76293aad78606bd0d29",
+      "md5": "37d0a7d30f050718708b679fe626c77c",
       "bytes": 2080560,
-      "mtimeMs": 1797274984251,
-      "uploadedAt": "2026-12-14T19:03:46.292Z"
+      "mtimeMs": 1797291872598,
+      "uploadedAt": "2026-12-14T23:45:06.863Z"
     },
     "pdfs/great_war_literary_companion.pdf": {
       "sha256": "3d3a5de7f3e2f8e74570aae202b8505c3f2be73378c053d405dce03f086a6a11",
@@ -4365,11 +4365,11 @@
       "uploadedAt": "2026-12-12T11:59:39.476Z"
     },
     "pdfs/great_war_part2/great_war_part2_source_bibliography.pdf": {
-      "sha256": "c29fae4cf21c4d349065a2c2c7719dd70c415d82e4280c7e709ee71cb48c490c",
-      "md5": "d00b6a0056c3d07a85a8afe9399ac6bb",
+      "sha256": "c2a1a03fb2a910eae56291efb2038a6c6b7d228b6486d204c8493f9d7248d70d",
+      "md5": "08b7bb598de1fff887230419326019af",
       "bytes": 818528,
-      "mtimeMs": 1797274978735,
-      "uploadedAt": "2026-12-14T19:03:46.128Z"
+      "mtimeMs": 1797291866523,
+      "uploadedAt": "2026-12-14T23:45:06.664Z"
     },
     "pdfs/great_war_part2/great_war_part2_Guided_Quick_Story_Pack.pdf": {
       "sha256": "89ad454c96485c571f689ae72e27a9d54b764ea62ca7c76c51f74325a0897bc1",
@@ -4470,11 +4470,11 @@
       "uploadedAt": "2026-12-09T23:54:59.120Z"
     },
     "pdfs/great_war/great_war_source_bibliography.pdf": {
-      "sha256": "fe9c35ea1a6a5297c918858db53fa931b8ed5b2b9ec49b082e3388c0eba4dc92",
-      "md5": "f582d0b04aeef3cd97e6bf61755f76c4",
+      "sha256": "98cebca35e65b7816a0bcfc07fcee91907477af35cdfe081d9bdd48a9987fe67",
+      "md5": "616a89a4ebcd7ec70cfda9e60a450296",
       "bytes": 912153,
-      "mtimeMs": 1797274977156,
-      "uploadedAt": "2026-12-14T19:03:46.159Z"
+      "mtimeMs": 1797291864919,
+      "uploadedAt": "2026-12-14T23:45:06.797Z"
     },
     "pdfs/hampshire_archives_competition_poster.pdf": {
       "sha256": "ca183121aa67cc9cb45b50f33ea1e25299f635ecb28d5dfcdeb78e9d0664582c",
@@ -4806,11 +4806,11 @@
       "uploadedAt": "2026-12-13T19:15:31.461Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_source_bibliography.pdf": {
-      "sha256": "d7c47b9b62176f767123a0aaa401336c7b6ca67f14310ed206a5288edff914a6",
-      "md5": "07034b53f88ed25b7edc45c01e2768a8",
+      "sha256": "9e969df16cfb7b999e66058e7a8d60b69ed0fffa50e07f94c7dcaac473e75c6c",
+      "md5": "9899970f4c91dd1b1707687c09006a25",
       "bytes": 908033,
-      "mtimeMs": 1797274973896,
-      "uploadedAt": "2026-12-14T19:03:46.213Z"
+      "mtimeMs": 1797291861484,
+      "uploadedAt": "2026-12-14T23:45:06.746Z"
     },
     "pdfs/ks2_ancient_egypt_literary_companion.pdf": {
       "sha256": "b5579cb6630a9d5c203c1f6d8ff417d65b5e9cfed9789899daeda0e1c508c297",
@@ -5310,11 +5310,11 @@
       "uploadedAt": "2026-12-14T11:05:46.101Z"
     },
     "pdfs/ks2_crime_and_punishment/ks2_crime_and_punishment_source_bibliography.pdf": {
-      "sha256": "36d8d5ffbe312c19ad7d6219dfd3d37db58dbcc6ac32bc865635697a713b6ad8",
-      "md5": "36d8102873aa91ae1c08e2dbd7ff30b8",
-      "bytes": 602418,
-      "mtimeMs": 1797274985689,
-      "uploadedAt": "2026-12-14T19:03:47.102Z"
+      "sha256": "39115bc3b245e7b0c9fec7b650ca8b13555b75fc01aefd7c3f347258a24a9382",
+      "md5": "b315a92de9a5a0f7fcb522c7c2e8f36a",
+      "bytes": 646601,
+      "mtimeMs": 1797291873894,
+      "uploadedAt": "2026-12-14T23:45:07.462Z"
     },
     "pdfs/ks2_crime_and_punishment/ks2_crime_and_punishment_Guided_Quick_Story_Pack.pdf": {
       "sha256": "3890163ec8cd6d7f31838d6d41581457ee6e42b614e52f83632d605f8dfb0d73",
@@ -5590,11 +5590,11 @@
       "uploadedAt": "2026-12-14T11:05:46.110Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_source_bibliography.pdf": {
-      "sha256": "0452559c668027c08f6ffb32a6a07c0b3390988f0e7c8fcc7c494360471e86b2",
-      "md5": "700a46c6aaf8f61ef1047e4fd30656da",
-      "bytes": 590258,
-      "mtimeMs": 1797274987107,
-      "uploadedAt": "2026-12-14T19:03:47.124Z"
+      "sha256": "8a7e82020e624fe0f5c777571994f47bf8c8a9a712a2723b9fbca51d62f63c97",
+      "md5": "16fde3110640cbebc32e6b20655e4b9f",
+      "bytes": 633753,
+      "mtimeMs": 1797291875116,
+      "uploadedAt": "2026-12-14T23:45:07.492Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_pupil_workbook.pdf": {
       "sha256": "40bab103e3b9aefb686df659c47923cbb4e94de5a99bb49d4dc475bd0e974661",
@@ -5737,11 +5737,11 @@
       "uploadedAt": "2026-12-12T13:56:25.102Z"
     },
     "pdfs/ks2_local_history_detective/ks2_local_history_detective_source_bibliography.pdf": {
-      "sha256": "355659e229c8f97ebf91159ea2ea7ccdb3a8dce84e3fe9273862e427711adfaf",
-      "md5": "76f09814aa49a566f3e6b66da5cb5234",
-      "bytes": 603324,
-      "mtimeMs": 1797274989979,
-      "uploadedAt": "2026-12-14T19:03:47.164Z"
+      "sha256": "381960393fea8f18cefdaa5af9fb3ba8e96dd97ac798bb117a6b4650502856fb",
+      "md5": "7fb2c1e46718e7fe4f04c00fba356344",
+      "bytes": 644505,
+      "mtimeMs": 1797291877636,
+      "uploadedAt": "2026-12-14T23:45:07.508Z"
     },
     "pdfs/ks2_local_history_detective/ks2_local_history_detective_textbook.pdf": {
       "sha256": "128616ea38bb43f483e71ad83c760ef9171cc72f91c024b2772a9dd2630109b3",
@@ -6297,11 +6297,11 @@
       "uploadedAt": "2026-12-09T23:55:17.135Z"
     },
     "pdfs/ks2_victorian_britain/ks2_victorian_britain_source_bibliography.pdf": {
-      "sha256": "c15fba77465a389a6585c643f40681b8ebdd1b0a3f40d9735516613a131f06bb",
-      "md5": "e532b27e75969e2b5e83f7be49cc8ab8",
-      "bytes": 604707,
-      "mtimeMs": 1797274988549,
-      "uploadedAt": "2026-12-14T19:03:47.177Z"
+      "sha256": "01c9499e76d48e9dbeddb4f9d90f0db352f3a1e088062e3e08efcc5a4464b2f3",
+      "md5": "142b3e545176050a7710e469e87df572",
+      "bytes": 647194,
+      "mtimeMs": 1797291876317,
+      "uploadedAt": "2026-12-14T23:45:07.536Z"
     },
     "pdfs/ks2_victorian_britain/lesson_01_victoria_railways_penny_post_worksheet.pdf": {
       "sha256": "16e33207b651628b6f57b953d7ea45f3707ddea4835ad659366ffb6a5cdeb0e1",
@@ -6423,11 +6423,11 @@
       "uploadedAt": "2026-12-12T13:56:25.990Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_source_bibliography.pdf": {
-      "sha256": "18a1d913177fe7e209047a5c65ddbbf5dec57f3b20981636c923f51785b38899",
-      "md5": "c2b494b2838240993e0a16a7a74bcb4d",
+      "sha256": "806d6dde37d0925f77e1af087259ac481f7def06541fe9d331324c80dfbf9049",
+      "md5": "0857157b27421736d10b1955fccf3829",
       "bytes": 999179,
-      "mtimeMs": 1797274948999,
-      "uploadedAt": "2026-12-14T19:03:47.199Z"
+      "mtimeMs": 1797291835856,
+      "uploadedAt": "2026-12-14T23:45:07.562Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_textbook.pdf": {
       "sha256": "1603092e2b9ee6393aff8ffa176555ea716ade4572af16e8a16772dd5a32d1fd",
@@ -6878,11 +6878,11 @@
       "uploadedAt": "2026-12-09T23:55:25.896Z"
     },
     "pdfs/maos_china/maos_china_source_bibliography.pdf": {
-      "sha256": "c9f9be4800461e2934b956d186f057a4ed4062f4958e1034d2f0d6297df5be58",
-      "md5": "9a4a942cfa30e33d54a80110a6be5f2c",
+      "sha256": "2f34f94cfc610f7bc10f492e1eb42f376b7e04ec6d68a6670bdf929011dfa710",
+      "md5": "3739c5d8c8dcff9d41e6b75f758834b0",
       "bytes": 1123673,
-      "mtimeMs": 1797275012948,
-      "uploadedAt": "2026-12-14T19:03:47.186Z"
+      "mtimeMs": 1797291896093,
+      "uploadedAt": "2026-12-14T23:45:07.568Z"
     },
     "pdfs/maos_china/maos_china_textbook_kt1.pdf": {
       "sha256": "49d9680a6195af7e4fdb8513b0374c20fdf2b8704be8b18c699d1e8d3af551d7",
@@ -6976,11 +6976,11 @@
       "uploadedAt": "2026-12-09T23:55:26.703Z"
     },
     "pdfs/master_provenance_copyright_register.pdf": {
-      "sha256": "4c1445ac281f53e7e9fb1ef4ae195311001c878b78e52e49fcd18d958179aa81",
-      "md5": "140efb6dbef10b785f4b9be8f7cf020a",
-      "bytes": 25754652,
-      "mtimeMs": 1797274947218,
-      "uploadedAt": "2026-12-14T19:03:48.017Z"
+      "sha256": "f026fb2daa6ee82422a12313b9fa00dc0f3b7fc5470b0216f7a267a39ee96e16",
+      "md5": "d102d2412ffbfd2a0da413e5886c77ad",
+      "bytes": 25896100,
+      "mtimeMs": 1797291833972,
+      "uploadedAt": "2026-12-14T23:45:08.648Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_03_workbook.pdf": {
       "sha256": "6bfc609da78241989619eccfafb8fc0628c315a9b16edf09c867f8db55a5acb7",
@@ -7004,11 +7004,11 @@
       "uploadedAt": "2026-12-09T23:55:26.913Z"
     },
     "pdfs/medieval_england/medieval_england_source_bibliography.pdf": {
-      "sha256": "b1e46630bc23b25009f5e3b91702ba7d0dc9f5ab0e57141331f7d38912c079a5",
-      "md5": "d4bc6e8a293a7fd3116ad2c0242a15d9",
+      "sha256": "b10a372c0622c57498d4e4637667e41f1f60150a1c6271bd6869b7a3a519c345",
+      "md5": "a66eaeb80925e2855d748fcf984901ce",
       "bytes": 996959,
-      "mtimeMs": 1797274968934,
-      "uploadedAt": "2026-12-14T19:03:47.389Z"
+      "mtimeMs": 1797291856343,
+      "uploadedAt": "2026-12-14T23:45:07.656Z"
     },
     "pdfs/migrants_britain_notting_hill_retrieval_answer_key.pdf": {
       "sha256": "09041f5faca52ffe894560888b0cb47e35c7a514cc695cfa8b086da649c05487",
@@ -8957,11 +8957,11 @@
       "uploadedAt": "2026-12-11T12:10:04.231Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_source_bibliography.pdf": {
-      "sha256": "1ad86fadf20f077908301d5ce4e654624ad8ecd0abe658a8b9003c531e6158d4",
-      "md5": "0571870a67a418b89bb9b6bdd74f7b63",
+      "sha256": "a23486a0ba5d0929a118ddacfbf3353a000398f2f05a9f33880db5da6fc79f49",
+      "md5": "d758af4779e3b5e54c57ffb0c5d90b7c",
       "bytes": 1016521,
-      "mtimeMs": 1797274972284,
-      "uploadedAt": "2026-12-14T19:03:47.357Z"
+      "mtimeMs": 1797291859825,
+      "uploadedAt": "2026-12-14T23:45:07.699Z"
     },
     "pdfs/ocr_alexander_pupil_workbook_KT2.pdf": {
       "sha256": "cb12150878a74830dfafdfceaaf796ffab4feb46c91c42bbe1f5963c5757f807",
@@ -9153,11 +9153,11 @@
       "uploadedAt": "2026-12-11T12:10:05.443Z"
     },
     "pdfs/ocr_alexander/ocr_alexander_source_bibliography.pdf": {
-      "sha256": "983c394f6c0de9c84c51d67e92bc7367d30285397751dc237c856bc37b6509b5",
-      "md5": "fbcc4ecb46a9ee24392f939f803d38a0",
+      "sha256": "a8cbf7bd31cb199d155ec3d1a68f5875344863604a2e6de76fefc084dd950102",
+      "md5": "c9f27694cdaf214fb1698307a2427be4",
       "bytes": 837955,
-      "mtimeMs": 1797274998779,
-      "uploadedAt": "2026-12-14T19:03:47.562Z"
+      "mtimeMs": 1797291884687,
+      "uploadedAt": "2026-12-14T23:45:07.720Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "a79ec84eb6ccb021ab16b2035202b2337958c40c987308feeeffd0c10a8d88f2",
@@ -9363,11 +9363,11 @@
       "uploadedAt": "2026-12-11T12:10:06.909Z"
     },
     "pdfs/ocr_cleopatra/ocr_cleopatra_source_bibliography.pdf": {
-      "sha256": "48521248012570f9b0ed3de659d841daa8613ba766962a195b46e354341caf94",
-      "md5": "8fd508baaedb586e2fe220e237038978",
+      "sha256": "99adb23a8df7babffa4d647eef6b3d47b829853bc26b7dc86514526d4ad909f7",
+      "md5": "78fa6f746fc8b010678e36f9d5fd8a1e",
       "bytes": 693528,
-      "mtimeMs": 1797275001666,
-      "uploadedAt": "2026-12-14T19:03:47.522Z"
+      "mtimeMs": 1797291887167,
+      "uploadedAt": "2026-12-14T23:45:07.848Z"
     },
     "pdfs/ocr_cleopatra/ocr_cleopatra_Guided_Quick_Story_Pack.pdf": {
       "sha256": "0fda66c5f9f1cff410415733fec1f6603dd29cc0df8e65d2b72192ac16dc283a",
@@ -9580,11 +9580,11 @@
       "uploadedAt": "2026-12-11T12:10:08.689Z"
     },
     "pdfs/ocr_foundations_of_rome/ocr_foundations_of_rome_source_bibliography.pdf": {
-      "sha256": "7e19f28d2289f58b86f4b746c6d60a291746d2faa1d0b065c830cc36d26709fe",
-      "md5": "e02f3bea47925c68d77d33d938ba2cdc",
+      "sha256": "d868d3838c9318649c456a19d4c7d5b03b6746c81adb6ef95aed6df5137b12c9",
+      "md5": "54b31d4ac6785e3fadd7e3a4286cab43",
       "bytes": 673998,
-      "mtimeMs": 1797275000196,
-      "uploadedAt": "2026-12-14T19:03:47.614Z"
+      "mtimeMs": 1797291885952,
+      "uploadedAt": "2026-12-14T23:45:08.084Z"
     },
     "pdfs/ocr_foundations_of_rome/ocr_foundations_of_rome_lesson_12_workbook.pdf": {
       "sha256": "bcd732c2fcd4ff631fa529479d4dc0fc51b6fa4e762431a7b753d23baa5b775e",
@@ -9797,11 +9797,11 @@
       "uploadedAt": "2026-12-14T09:20:17.326Z"
     },
     "pdfs/ocr_persian_empire/ocr_persian_empire_source_bibliography.pdf": {
-      "sha256": "d15623398d9d2332219ab7672726530a7c39388293de6f7438330918fa765f20",
-      "md5": "57ee1655b7c8b017f962b573d4df0dc5",
+      "sha256": "0e47c413e6fc3fca73b8a54d34986f1dfed219923ecc0339e0585a3fa4dac217",
+      "md5": "5989e170acf172030a50e449664d3003",
       "bytes": 474677,
-      "mtimeMs": 1797274997162,
-      "uploadedAt": "2026-12-14T19:03:47.589Z"
+      "mtimeMs": 1797291883417,
+      "uploadedAt": "2026-12-14T23:45:07.864Z"
     },
     "pdfs/ocr_persian_empire/ocr_persian_empire_Guided_Quick_Story_Pack.pdf": {
       "sha256": "92b2133ed3ba03713ccfbe4dec364b1940ec72b0959e38f31b120353da7cbb43",
@@ -9902,11 +9902,11 @@
       "uploadedAt": "2026-12-09T23:55:45.938Z"
     },
     "pdfs/post_war_britain/post_war_britain_source_bibliography.pdf": {
-      "sha256": "68aaa17afb9c80b645f86b2d608bf74c3111cc456fca9820e946274aa897bc4c",
-      "md5": "c90d5f8530a8c27bf0d51cdb078325d4",
+      "sha256": "7179aabcc970019c4b63dfedc539ae837ce51f33d55642be32521365b4da1c7d",
+      "md5": "ad2ed4ecfd704b506edef2ec6f7e9be1",
       "bytes": 734043,
-      "mtimeMs": 1797274981829,
-      "uploadedAt": "2026-12-14T19:03:47.761Z"
+      "mtimeMs": 1797291870120,
+      "uploadedAt": "2026-12-14T23:45:07.884Z"
     },
     "pdfs/richard_and_john_mastery_pack_FULL.pdf": {
       "sha256": "7ed6227955b4dbffa9c887e3d32aafbbd9a7d4b190e692b5df864f10feb5fd51",
@@ -10154,11 +10154,11 @@
       "uploadedAt": "2026-12-09T23:55:49.113Z"
     },
     "pdfs/richard_and_john/richard_and_john_source_bibliography.pdf": {
-      "sha256": "671d876f2f03987e99659e1ab7ac916a0e78c1847ffe7afcaadb0f35a16260c9",
-      "md5": "d213e5d33df3f1bdeb9e29bebefdaf93",
+      "sha256": "75066d61a58df3b0e446b53490992572ff5460f9eba61f44d38934b65611c872",
+      "md5": "571f1f0100952da6cf3b9cda6cb79062",
       "bytes": 1237821,
-      "mtimeMs": 1797274993526,
-      "uploadedAt": "2026-12-14T19:03:47.728Z"
+      "mtimeMs": 1797291880739,
+      "uploadedAt": "2026-12-14T23:45:07.973Z"
     },
     "pdfs/russia_soviet_union_mastery_pack_KT1.pdf": {
       "sha256": "27d5da7b10da100dbaf8807f1e39fb272a9c26dbda85813806f97f3c38fec44d",
@@ -10504,11 +10504,11 @@
       "uploadedAt": "2026-12-09T23:55:52.689Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_source_bibliography.pdf": {
-      "sha256": "889e31e006d008a96d02fa8125971e5887d586588af2c4f6c528e9754c0fca1c",
-      "md5": "8f1d4259cef5e0cc26c4743ad441ec25",
+      "sha256": "bc715783652fb419a7760ba175734d4a796c56e66bf35ea25adcae1746d08749",
+      "md5": "c38b26d0e6e562faa6b6b1905011b40c",
       "bytes": 927890,
-      "mtimeMs": 1797275011093,
-      "uploadedAt": "2026-12-14T19:03:47.673Z"
+      "mtimeMs": 1797291894540,
+      "uploadedAt": "2026-12-14T23:45:07.916Z"
     },
     "pdfs/second_british_empire_literary_companion.pdf": {
       "sha256": "e1b7c2fa5d6414fc94185b28f389087708cd8dd9a719cfee3868e304aa78bf01",
@@ -10588,11 +10588,11 @@
       "uploadedAt": "2026-12-13T19:15:32.499Z"
     },
     "pdfs/second_british_empire/second_british_empire_source_bibliography.pdf": {
-      "sha256": "d8e6dbd7281ff9023d5de2d58a9c0cc6e26eaa405bd069780820e16fc99448f9",
-      "md5": "4a0690db4536ab0826a2a2a35d970f6c",
+      "sha256": "cc167c94d78f319e0a9465e567b895920105707ec445e889deb349f12dc6eaad",
+      "md5": "973bd4ad752d0b0952aaf07e7a690292",
       "bytes": 864170,
-      "mtimeMs": 1797274970563,
-      "uploadedAt": "2026-12-14T19:03:47.817Z"
+      "mtimeMs": 1797291857961,
+      "uploadedAt": "2026-12-14T23:45:08.145Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_04_workbook.pdf": {
       "sha256": "6218e0bd72706c21c11cc96c8d689029832b3eabe1a76d72c845de38ea366d0c",
@@ -10700,11 +10700,11 @@
       "uploadedAt": "2026-12-12T13:56:29.113Z"
     },
     "pdfs/the_shoah/the_shoah_source_bibliography.pdf": {
-      "sha256": "6041bb68fa143924baa50e91bde83be4802b56f7ce7eb6c826c1401771ffd182",
-      "md5": "d55c93d62c8a714a71b3c3b4e80ffccf",
+      "sha256": "0e9beafe3626f4f37a6bbbf01aedf27f1aaac802e2955d09b00c748f0efabc19",
+      "md5": "79ba83bc4c6e8db61bffb58a70fd8aca",
       "bytes": 985091,
-      "mtimeMs": 1797274950716,
-      "uploadedAt": "2026-12-14T19:03:47.846Z"
+      "mtimeMs": 1797291837501,
+      "uploadedAt": "2026-12-14T23:45:08.047Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_07_workbook.pdf": {
       "sha256": "317cf703db897529609c8eaa12e39cf46d0f7eb89ef9f3e50004e95c8c69066d",
@@ -11064,11 +11064,11 @@
       "uploadedAt": "2026-12-11T12:10:18.658Z"
     },
     "pdfs/usa/usa_source_bibliography.pdf": {
-      "sha256": "6fc6e4949df4d8c420dd2cf4d8c05228386eae87d8271722b757cd811ee2579f",
-      "md5": "aa40c420ff019e1ecd37a1cc5bb78264",
+      "sha256": "9b4cddec38c19465da34fa960254004a76069d573961a4f3ccf72cb286ca7aa2",
+      "md5": "194088652562f81faa21a540580f2364",
       "bytes": 2023613,
-      "mtimeMs": 1797274953095,
-      "uploadedAt": "2026-12-14T19:03:47.924Z"
+      "mtimeMs": 1797291839772,
+      "uploadedAt": "2026-12-14T23:45:08.098Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT4.pdf": {
       "sha256": "6b0132fcd655c5a6b3130099b20f96888bd6d3d080457a88e93772d152486350",
@@ -11463,11 +11463,11 @@
       "uploadedAt": "2026-12-11T12:10:21.651Z"
     },
     "pdfs/warfare_british_society/warfare_british_society_source_bibliography.pdf": {
-      "sha256": "4f68e3c30df0ff39fa4a79b5ca585721b0f4bde0c747c864d7c6d1c6ea0e7bb3",
-      "md5": "eabfcfb57f31f560e6b0ffc7c04f87ea",
+      "sha256": "89bbc4f2c4f720c42ab3577eb57915f8cc0afaf1fdf2a7bef8dc369997c2325f",
+      "md5": "47af281872f452a00011d760faeae0a4",
       "bytes": 1914605,
-      "mtimeMs": 1797275009371,
-      "uploadedAt": "2026-12-14T19:03:47.973Z"
+      "mtimeMs": 1797291893076,
+      "uploadedAt": "2026-12-14T23:45:08.138Z"
     },
     "pdfs/water_and_sanitation_literary_companion.pdf": {
       "sha256": "338285a34e13f803e4de2ff44865340c250dc76aef6d2b83e1fa29c8c32394ac",
@@ -11561,11 +11561,11 @@
       "uploadedAt": "2026-12-13T20:45:00.701Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_source_bibliography.pdf": {
-      "sha256": "3d9acc0997b8204c908d64e117b563b506a8ab4a2ae451d5ed95bfab955c64c7",
-      "md5": "403028a16c9e08b64ec8cbd41243cce1",
+      "sha256": "922f08f718b098066e2aa146a8d0fc6d4fc78b52971a32ee3b3fd146831049c5",
+      "md5": "1fb568b62a88c0e6b9a35936fb3bbbe2",
       "bytes": 1091891,
-      "mtimeMs": 1797274975587,
-      "uploadedAt": "2026-12-14T19:03:47.975Z"
+      "mtimeMs": 1797291863337,
+      "uploadedAt": "2026-12-14T23:45:08.218Z"
     },
     "pdfs/weimar_nazi_germany_mastery_pack_KT1.pdf": {
       "sha256": "00bc9ebaa91f5272514dceee0bf725c61dfc0778565ec8013553fdc72d864411",
@@ -11890,11 +11890,11 @@
       "uploadedAt": "2026-12-11T12:10:24.941Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_source_bibliography.pdf": {
-      "sha256": "683731d9133a7360a2461d2aa0f5b83abb9ab734bc6cd39ba7fca5e48c0648ea",
-      "md5": "2468719d0f2b7acadd561e5d06fde247",
+      "sha256": "5e6eafb2836110831f052913470249284131916a7b4de3e23856f9b1967da418",
+      "md5": "6937948503ce26bbe89d7317d56da871",
       "bytes": 2066370,
-      "mtimeMs": 1797274955607,
-      "uploadedAt": "2026-12-14T19:03:48.115Z"
+      "mtimeMs": 1797291842383,
+      "uploadedAt": "2026-12-14T23:45:08.294Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
       "sha256": "cd19fe9b4763628674fbea22cf4f6d48651e7122fb09844f3abba52919f6be24",
@@ -13108,11 +13108,11 @@
       "uploadedAt": "2026-12-12T11:59:26.275Z"
     },
     "pdfs/aqa_migration_empires/aqa_migration_empires_source_bibliography.pdf": {
-      "sha256": "54b2b5876b0d751d580b19532deae00ab0170c3a75965f6d22a58101c4d557b3",
-      "md5": "3a972eab2f4875b5eace7f08428aadac",
+      "sha256": "dfe591a4d2fee4acaf307a984223180668508e9af3f3ace5e1668ba454bc4487",
+      "md5": "599db5f0d7004396e6d735ed54a2eff4",
       "bytes": 1255865,
-      "mtimeMs": 1797275014807,
-      "uploadedAt": "2026-12-14T19:03:45.622Z"
+      "mtimeMs": 1797291897575,
+      "uploadedAt": "2026-12-14T23:45:06.429Z"
     },
     "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_15_workbook.pdf": {
       "sha256": "cc7a5a49ef83a466d11ebb94b588089229b3987adbf62177352d92846f2051d2",
@@ -13423,11 +13423,11 @@
       "uploadedAt": "2026-12-14T16:19:15.835Z"
     },
     "pdfs/interwar_ww2/interwar_ww2_source_bibliography.pdf": {
-      "sha256": "a07154cbb4253b328fc0ed4fffb0f405fa50f36e9a5ebaa87a567f61d7c6c9f0",
-      "md5": "e9b5c5c2b501e3fc3870781a584bbbf8",
+      "sha256": "acccbc87ecd5b34a40a4cb7f19976cde6fa6dc40eb6a4eaaf54023ead208f658",
+      "md5": "cf4db70f70f9209033e36b2e6755fd22",
       "bytes": 768356,
-      "mtimeMs": 1797275016589,
-      "uploadedAt": "2026-12-14T19:03:46.252Z"
+      "mtimeMs": 1797291898988,
+      "uploadedAt": "2026-12-14T23:45:06.826Z"
     },
     "pdfs/second_british_empire/second_british_empire_pupil_workbook.pdf": {
       "sha256": "95d2d702326b5cd54ab1cc9b85bcb9ef9b74f18040e69a67e828e7ced9211648",
@@ -13521,11 +13521,11 @@
       "uploadedAt": "2026-12-14T14:27:34.901Z"
     },
     "pdfs/medieval_world_connected/medieval_world_connected_source_bibliography.pdf": {
-      "sha256": "4cd0e5219aa71773032f1e9bf12ed591b4d8651dbfa1469e14d51d3b92aa00d5",
-      "md5": "68c315a2d54c7dbc39aa7c9232179419",
+      "sha256": "f37f4aa5b5cbca2ef78407a5108af300bf4411caf0f320147c5c11dceb922053",
+      "md5": "35f9b4f173fd32eeb77016cefe8418df",
       "bytes": 706855,
-      "mtimeMs": 1797275018234,
-      "uploadedAt": "2026-12-14T19:03:47.316Z"
+      "mtimeMs": 1797291900322,
+      "uploadedAt": "2026-12-14T23:45:07.673Z"
     },
     "pdfs/medieval_world_connected/medieval_world_connected_pupil_workbook.pdf": {
       "sha256": "814f491f4d720dced18fbe94c0f023fc30a83c6c5710257b83fde3de4abba548",
@@ -13535,11 +13535,11 @@
       "uploadedAt": "2026-12-14T14:27:35.412Z"
     },
     "pdfs/age_of_revolutions/age_of_revolutions_source_bibliography.pdf": {
-      "sha256": "8b34a32ec380f76f678091a10f27e73150fa6a593f7ad2ed17b7e14bd5f24e1c",
-      "md5": "1bfc8a7204ead0a9c18a821a2d5b4a55",
+      "sha256": "690926336b0af5339f8cc3592b2c5b3f395b07f7ddbe8cc279609b8d72929b06",
+      "md5": "a39058c449bb6f69b60233d32ac329cd",
       "bytes": 799796,
-      "mtimeMs": 1797275019972,
-      "uploadedAt": "2026-12-14T19:03:45.899Z"
+      "mtimeMs": 1797291901767,
+      "uploadedAt": "2026-12-14T23:45:06.301Z"
     },
     "pdfs/age_of_revolutions_retrieval_answer_key.pdf": {
       "sha256": "8253026a6565b7750a8d394b9e20e8812e4d45804f06eb1dfb475d1e3bcc81aa",
@@ -13724,11 +13724,11 @@
       "uploadedAt": "2026-12-14T16:19:16.339Z"
     },
     "pdfs/us_civil_rights/us_civil_rights_source_bibliography.pdf": {
-      "sha256": "aaa4cb8c1dcdfe8e71810b902a8764b86e3319a7f6a273dd21820d9257f5e935",
-      "md5": "d2a707ae362a65857ef0586565a9a00a",
+      "sha256": "bca0ff2d43917d71047681cdff23acbe9036c4d93f5f6e3c5737c74dea2aa028",
+      "md5": "e4a66c06de67999d62cd307332b79d62",
       "bytes": 712522,
-      "mtimeMs": 1797275021461,
-      "uploadedAt": "2026-12-14T19:03:47.828Z"
+      "mtimeMs": 1797291903155,
+      "uploadedAt": "2026-12-14T23:45:08.107Z"
     },
     "pdfs/age_of_revolutions_literary_companion.pdf": {
       "sha256": "fb43d5707442053631b724d094b2d9986b71382fd724452f8c3b56b92aed44fb",

@@ -11,14 +11,14 @@
 
 ## Live Rollout Summary (`58` Units Total)
 
-- **Pure-History Gen-2 Trailers Complete:** `24 / 57` eligible (`100%` of KS3 [15/15], `5/12` KS2, `4/30` GCSE) — all 24 de-branded so zero trailers plug the Museum in audio or badges!
-- **Wave 4A — KS2 Remaining (`7` Units):** Pure-History Gen-2 Trailer (+ optional KS2 Museum v2)
+- **Pure-History Gen-2 Trailers Complete:** `31 / 57` eligible (`100%` of KS3 [15/15], `100%` of KS2 [12/12], `4/30` GCSE) — all 31 de-branded so zero trailers plug the Museum in audio or badges!
+- **Wave 4A — KS2 Remaining (`0` Units):** ✅ Complete (`100%` of KS2 done — KS2 Museum v2 + Pure-History Gen-2 Trailer)
 - **Wave 4B — GCSE Remaining (`26` Units):** **Pure-History Gen-2 Trailer ONLY** (zero Museum v2 build required!)
 - **Permanently Excluded (`1` unit):** `the_shoah` (Zero Atrocity Gamification policy in `EXCLUDED_MUSEUM_UNITS`; keeps solemn Archival Context overture only)
 
 ---
 
-## Complete — Pure-History Gen-2 Trailers (`24` Done)
+## Complete — Pure-History Gen-2 Trailers (`31` Done)
 | Unit ID | Key Stage | Gen-2 Trailer (Pure History) | Optional Museum v2 | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `medieval_world_connected` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Flagship pilot; pure-history narration + quiet end-screen CTA |
@@ -45,19 +45,18 @@
 | `ks2_ancient_egypt` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
 | `ks2_ancient_greece` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
 | `ks2_romans` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `ks2_anglo_saxons_vikings` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`2:55`) + quiet end-screen CTA |
+| `ks2_early_islamic_baghdad` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:05`) + quiet end-screen CTA |
+| `ks2_maya_civilisation` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:13`) + quiet end-screen CTA |
+| `ks2_kingdom_of_benin` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:05`) + quiet end-screen CTA |
+| `ks2_crime_and_punishment` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:04`) + quiet end-screen CTA |
+| `ks2_victorian_britain` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`3:05`) + quiet end-screen CTA |
+| `ks2_local_history_detective` | KS2 | ✅ Gen-2 (Pure History) | ✅ Bonus v2 (6 unseen) | Pure-history narration (`2:55`) + quiet end-screen CTA |
 
 ---
 
-## Wave 4A — KS2 Primary Remaining (`7` Units: Pure-History Trailer + Optional KS2 Museum v2)
-| Unit ID | Gen-2 Trailer | KS2 Museum v2 (Optional) |
-| :--- | :--- | :--- |
-| `ks2_anglo_saxons_vikings` | ⬜ NONE | ⬜ Optional |
-| `ks2_early_islamic_baghdad` | ⬜ NONE | ⬜ Optional |
-| `ks2_maya_civilisation` | ⬜ NONE | ⬜ Optional |
-| `ks2_kingdom_of_benin` | ⬜ NONE | ⬜ Optional |
-| `ks2_crime_and_punishment` | ⬜ NONE | ⬜ Optional |
-| `ks2_victorian_britain` | ⬜ NONE | ⬜ Optional |
-| `ks2_local_history_detective` | ⬜ NONE | ⬜ Optional |
+## Wave 4A — ✅ Complete (`0` Remaining)
+All 12 KS2 units (`100%`) now have KS2 Museum v2 collections and Pure-History Gen-2 Trailers (listed in the Complete table above).
 
 ---
 

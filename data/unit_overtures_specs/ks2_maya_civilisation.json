@@ -1,0 +1,253 @@
+{
+  "unitId": "ks2_maya_civilisation",
+  "id": "ks2_maya_civilisation_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ks2_maya_civilisation_unit_cover"
+  ],
+  "title": "The Ancient Maya — The Big Story (c. 2000 BC–Present)",
+  "eyebrow": "KS2 HISTORY • THE ANCIENT MAYA",
+  "image": "/units/ks2_maya_civilisation/assets/tikal_pyramids_above_rainforest.jpg",
+  "credit": "Archival site photography & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), Dallas Museum of Art (PD), Los Angeles County Museum of Art (LACMA PD) & Mesoamerican Heritage Sites",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS2 HISTORY • c. 2000 BC–PRESENT",
+    "title": "The Ancient Maya",
+    "subtitle": "How did Maya builders raise stone cities and map the stars inside dense rainforest?"
+  },
+  "closingTitle": {
+    "eyebrow": "THE ANCIENT MAYA • c. 2000 BC–PRESENT",
+    "title": "Did the Maya simply vanish—or transform and endure across centuries?",
+    "tagline": "Six Enquiries • c. 2000 BC–Present • Look Past the Canopy"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental vibrant, misty BBC nature-and-civilisation documentary trailer score for the Ancient Maya aimed at young learners. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synthetic hits. Three-act dynamic arc in D minor to G major: Act 1 (0:00–0:28) opens lush and mysterious at 72 BPM with breathy wooden clay-flute tone, light rainforest shaker pulse, and warm cello; Act 2 (0:28–0:72) brings rhythmic wooden marimba-like mallet ostinato, light log drum beat, and soaring strings at 92 BPM; Act 3 (0:72–1:45) drops heavy percussion cleanly to lyrical solo cello and clear flute harmonics settling on an uplifting, enduring open-fifth final chord. Mixed gently for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+    "question": "Before we open Enquiry 1: What explains Maya greatness most—powerful rulers raising pyramid cities, or clever farmers, scribes inventing zero, and communities who kept traditions alive?",
+    "tip": "Pick one Maya temple or artefact from the trailer and share your first detective guess with a partner before exploring all six enquiries.",
+    "bookendNote": "Start of unit: lock in your detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
+    "museumCta": {
+      "unitId": "ks2_maya_civilisation",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "Stone Cities in the Rainforest" },
+      { "index": 1, "num": "2", "title": "Step Pyramids, Pakal & Rulers" },
+      { "index": 2, "num": "3", "title": "Glyphs, Bark Books & Zero" },
+      { "index": 3, "num": "4", "title": "Maize, Cacao & Pok-ta-Pok" },
+      { "index": 4, "num": "5", "title": "Maize Gods & Chichén Itzá" },
+      { "index": 5, "num": "6", "title": "AD 900 Mystery & Living Maya" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Rising Through Rainforest",
+      "eraBadge": "MESOAMERICA • c. 2000 BC–AD 1500",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "awestruck, vivid British documentary storyteller climbing above emerald treetops to spot steep limestone towers, steady warm volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/tikal_pyramids_above_rainforest.jpg",
+      "objectPosition": "60% 42%",
+      "startScale": 1.85,
+      "scale": 1.44,
+      "originX": 60,
+      "originY": 42,
+      "pauseAfterSec": 0.1,
+      "text": "Above miles of emerald Central American treetops, steep white limestone towers pierce the mist. How did ancient Maya engineers feed and house tens of thousands where soil washes thin and rivers disappear underground?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Early Maya Stone Craft",
+      "eraBadge": "EARLY CITIES • c. 50 BC–AD 100",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "bright, amazed British female curator holding up a hollowed stone jar, clear crisp volume, zero whispering",
+      "image": "/images/ks2_maya_civilisation/museum/museum_01_limestone_spouted_jar_met_cc0.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Look closely at this spouted jar from early Maya lowlands. Without iron chisels or pottery wheels, craftspeople hollowed solid limestone with flint and sand—and connected the pouring spout with a carved stone bridge."
+    },
+    {
+      "id": "b3",
+      "label": "3. Palenque & Royal Courts",
+      "eraBadge": "MAYA RULERS • c. AD 250–900",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, lively British documentary narrator pairing royal step temples with a small wooden court statue, clear steady volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
+          "label": "Temple of Inscriptions, Palenque",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/ks2_maya_civilisation/museum/museum_02_wooden_mirror_bearer_met_cc0.jpg",
+          "label": "Wooden Royal Mirror-Bearer",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Carved wooden figures almost never survive humid rainforest heat. Yet this kneeling servant still lifts empty hands in front of his face—what shimmering mineral slab did Maya queens peer into here?"
+    },
+    {
+      "id": "b4",
+      "label": "4. Glyphs, Queens & Number Zero",
+      "eraBadge": "WRITING & CALENDARS • AD 731",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "sharp, focused British female curator comparing ancient pyramids with precision Maya stone glyphs, crisp volume, zero whispering",
+      "image": "/images/ks2_maya_civilisation/museum/museum_03_la_corona_glyph_panel_pd.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "While kings built palaces, Maya scholars invented a complete glyph writing system—and mastered a shell symbol for zero independently. Carved on this stone panel in AD 731, royal women didn’t hide in the background—they brokered alliances across rival cities."
+    },
+    {
+      "id": "b5",
+      "label": "5. Ballcourts & Pok-ta-Pok",
+      "eraBadge": "POK-TA-POK • AD 600–1100",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "energetic, vibrant British documentary narrator sweeping into a bustling stone ballcourt, steady bright volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/chichen_itza_stone_ballcourt_ring.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_maya_civilisation/assets/chichen_itza_stone_ballcourt_ring.jpg",
+          "label": "Chichén Itzá Ballcourt",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/ks2_maya_civilisation/museum/museum_04_feline_ballgame_hacha_met_cc0.jpg",
+          "label": "Carved Stone Ballgame Hacha",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Crowds packed stone plazas for foamy cacao drinks and thrilling games of pok-ta-pok, bouncing heavy rubber balls without hands or feet—and carving sleek stone trophies like this snarling feline head."
+    },
+    {
+      "id": "b6",
+      "label": "6. Stargazers of Chichén Itzá",
+      "eraBadge": "CHICHÉN ITZÁ • c. AD 800–1200",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "wondrous, engaging British female curator eyeing the spiral stone dome of El Caracol, warm steady volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/banner_unit_hero.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 46,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Even pyramid staircases became giant clocks! At Chichén Itzá, equinox sunlight cast a rippling shadow serpent down ninety-one steps—matching the 365 days of the solar year."
+    },
+    {
+      "id": "b7",
+      "label": "7. Calling the Rains",
+      "eraBadge": "RAIN & MAIZE • c. AD 600–800",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "vivid, expressive British documentary narrator inspecting bright painted Maya ceramic figures, clear warm volume, zero whispering",
+      "image": "/images/ks2_maya_civilisation/museum/museum_05_chahk_rain_plate_met_cc0.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_maya_civilisation/assets/sacred_cenote_limestone_sinkhole.jpg",
+          "label": "Sacred Limestone Cenote",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/ks2_maya_civilisation/museum/museum_05_chahk_rain_plate_met_cc0.jpg",
+          "label": "Painted Rain Plate (Chahk)",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Everything depended on rain reaching young maize fields on time. On this bright ceramic dish, why does the rain spirit brandish a gleaming lightning axe beside swirling blue water?"
+    },
+    {
+      "id": "b8",
+      "label": "8. Observatories & Shifts",
+      "eraBadge": "AD 900 MYSTERY",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "thoughtful, quizzical British female curator confronting the classic puzzle of AD 900, steady crisp volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Then around AD 900, many great southern rainforest plazas grew quiet, and trees crept back over royal steps. Did the whole Maya civilisation suddenly vanish—or did cities shift north and to the coast?",
+      "ttsText": "Then around A D nine hundred, many great southern rainforest plazas grew quiet, and trees crept back over royal steps. Did the whole Maya civilisation suddenly vanish—or did cities shift north and to the coast?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Woven Living Heritage",
+      "eraBadge": "SEVEN MILLION LIVING MAYA",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, joyful British documentary narrator showing vibrant living Guatemalan weaving today, clear steady volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/guatemala_maya_backstrap_loom_weaver.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Today, over seven million Maya people speak nearly thirty Maya languages, grow maize and cacao, and weave ancient geometric stories into every rainbow thread."
+    },
+    {
+      "id": "b10",
+      "label": "10. Ceramic Coastal Trade",
+      "eraBadge": "POSTCLASSIC SURVIVAL • AD 900–1200",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "quiet, delighted British female curator slowing down over a glazed ceramic frog trade jar, warm crisp volume, zero whispering",
+      "image": "/images/ks2_maya_civilisation/museum/museum_06_plumbate_frog_vessel_lacma_pd.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Shaped like a watchful lowland frog and fired to an almost metallic grey glaze after AD 900, vessels like this traded by canoe across Mesoamerica—proving vibrant Maya craft thrived long after southern palaces emptied."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c. 2000 BC–PRESENT • LOOK PAST THE CANOPY",
+      "speaker": "The Big Question",
+      "voiceKey": "male_historian",
+      "style": "resonant, encouraging British documentary narrator landing the big question with wonder, steady warm volume, zero whispering",
+      "image": "/units/ks2_maya_civilisation/assets/tikal_pyramids_above_rainforest.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.44,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "So did ancient Maya genius rest only in steep pyramid steps—or in farming, calendar maths, trade canoes, and living communities? Climb past the rainforest canopy and uncover what the Maya still carry today."
+    }
+  ]
+}

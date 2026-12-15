@@ -1,0 +1,253 @@
+{
+  "unitId": "ks2_local_history_detective",
+  "id": "ks2_local_history_detective_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ks2_local_history_detective_unit_cover"
+  ],
+  "title": "Local History Detective — The Big Story (Roman Towns to Living Memory)",
+  "eyebrow": "KS2 HISTORY • HISTORY ON OUR DOORSTEP",
+  "image": "/units/ks2_local_history_detective/assets/banner_unit_hero.jpg",
+  "credit": "Archival UK photography & museum artefacts: Science Museum Group (CC BY-SA 4.0), Wellcome Collection (CC BY 4.0), Geograph UK / Gilesgate Hexham (CC BY-SA 2.0), Durham Cathedral / Wikimedia Commons (CC0) & Historic Towns Trust",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS2 HISTORY • ROMAN TOWNS TO LIVING MEMORY",
+    "title": "Local History Detective",
+    "subtitle": "How many centuries hide right outside your own school gate?"
+  },
+  "closingTitle": {
+    "eyebrow": "LOCAL HISTORY DETECTIVE • HISTORY ON YOUR DOORSTEP",
+    "title": "What turns ordinary streets into living archives—old maps, bricks, or people’s memories?",
+    "tagline": "Six Enquiries • Your Town’s Story • Look Closer Outdoors"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental warm, sunlit BBC local-heritage documentary trailer score for British towns and villages aimed at young detectives. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh electronic sounds. Three-act dynamic arc in G major and E minor: Act 1 (0:00–0:28) opens bright and curious at 76 BPM with gentle acoustic guitar fingerpicking, warm cello, and crisp woodwind; Act 2 (0:28–0:72) brings cheerful pastoral strings, light brisk snare/shaker momentum, and lyrical flute evoking bustling market streets, canals, and station platforms at 92 BPM; Act 3 (0:72–1:45) drops percussion cleanly to warm solo cello and acoustic guitar harmonics resolving on a nostalgic, sunlit open-fifth final chord. Mixed gently for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+    "question": "Before we open Enquiry 1: If you wanted to uncover the true history of your own town, which clue would you trust first—place-names and brickwork on the High Street, or census books and family voices in living memory?",
+    "tip": "Pick one local-history clue from the trailer and tell your partner what it might reveal right outside your school gate.",
+    "bookendNote": "Start of unit: lock in your detective guess. End of unit: replay this trailer and see how many clues you can spot outdoors!",
+    "museumCta": {
+      "unitId": "ks2_local_history_detective",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "Place-Names & Old OS Maps" },
+      { "index": 1, "num": "2", "title": "Reading High Street Buildings" },
+      { "index": 2, "num": "3", "title": "Voices From Number 12" },
+      { "index": 3, "num": "4", "title": "Farms, Canals, Mills & Stations" },
+      { "index": 4, "num": "5", "title": "War Memorials & Records" },
+      { "index": 5, "num": "6", "title": "Living Memory & Local Heritage" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Centuries on Your Street",
+      "eraBadge": "ON YOUR DOORSTEP • BRITAIN",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, inviting British documentary storyteller pointing out hidden clues along a stone village bridge, clear steady volume, zero whispering",
+      "image": "/units/ks2_local_history_detective/assets/banner_unit_hero.jpg",
+      "objectPosition": "58% 52%",
+      "startScale": 1.82,
+      "scale": 1.44,
+      "originX": 58,
+      "originY": 52,
+      "pauseAfterSec": 0.1,
+      "text": "History doesn’t just sit behind velvet ropes in London—it hides right outside your school gate. One crooked cottage chimney, weathered stone bridge, or faded shop name can uncover five hundred years of local stories."
+    },
+    {
+      "id": "b2",
+      "label": "2. Ramsden’s Great Theodolite",
+      "eraBadge": "OS MAPS • 1791",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "bright, impressed British female curator spotlighting gleaming brass surveying instruments, crisp broadcast volume, zero whispering",
+      "image": "/images/ks2_local_history_detective/museum/museum_01_ramsden_great_theodolite.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Before Google Maps or satellites, teams hauled this ninety-kilogram brass telescope up church towers and rainy hills in 1791. Why measure triangles across whole counties just to draw Britain’s first Ordnance Survey maps?"
+    },
+    {
+      "id": "b3",
+      "label": "3. Clues on Brick Walls",
+      "eraBadge": "HIGH STREETS • 18TH CENTURY",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "lively, observant British documentary narrator pairing high-street facades with a cast-lead sun plaque, steady warm volume, zero whispering",
+      "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
+          "label": "Historic High Street",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/ks2_local_history_detective/museum/museum_02_sun_fire_office_mark.jpg",
+          "label": "Sun Fire Office Wall Mark",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Look up above shop signs on an old high street. Alongside timber beams, sash windows, and royal postboxes, why screw a gleaming golden sun badge straight onto brick walls?"
+    },
+    {
+      "id": "b4",
+      "label": "4. Voices From Number 12",
+      "eraBadge": "PARISH & CENSUS BOOKS",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "intrigued, careful British female curator pairing church registers with a ribbed emerald chemist bottle, brisk clear pace, zero whispering",
+      "image": "/images/ks2_local_history_detective/museum/museum_03_victorian_green_poison_bottle.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
+          "label": "Parish Registers & Schools",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/ks2_local_history_detective/museum/museum_03_victorian_green_poison_bottle.jpg",
+          "label": "Ribbed Green Chemist Bottle",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Ten-year census lists and school logbooks tell us who lived at Number 12—and inside Victorian chemists’ cupboards, why groove sharp vertical ridges down green glass medicine bottles?"
+    },
+    {
+      "id": "b5",
+      "label": "5. How Our Town Earned Its Living",
+      "eraBadge": "CANALS, MILLS & TRADE",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "energetic, vivid British documentary narrator crossing stone canal viaducts to examine an ironmaster's halfpenny token, clear steady volume, zero whispering",
+      "image": "/images/ks2_local_history_detective/museum/museum_04_john_wilkinson_conder_token.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg",
+          "label": "Canals & Mill Valleys",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/ks2_local_history_detective/museum/museum_04_john_wilkinson_conder_token.jpg",
+          "label": "1790 Copper Trade Token",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Every town had work that paid its bills—farms, barge canals, watermills, or ironworks. In 1790, when royal small change ran short on payday, local ironmasters struck their own copper coins like this!",
+      "ttsText": "Every town had work that paid its bills—farms, barge canals, watermills, or ironworks. In seventeen ninety, when royal small change ran short on payday, local ironmasters struck their own copper coins like this!"
+    },
+    {
+      "id": "b6",
+      "label": "6. Names Carved in Stone",
+      "eraBadge": "REMEMBRANCE • LOCAL MEMORIALS",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "calm, deeply respectful British female curator walking gently beside a village war memorial, clear steady volume, zero whispering",
+      "image": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Walk across any British village green and read the stone names on its local war memorial. Behind each surname stood a real postman, baker, or school leaver whose story links your street to world history."
+    },
+    {
+      "id": "b7",
+      "label": "7. Returned Wooden Cross",
+      "eraBadge": "REMEMBRANCE • DURHAM CATHEDRAL",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "solemn, tender British documentary narrator spotlighting a weathered battlefield marker, warm steady volume, zero whispering",
+      "image": "/images/ks2_local_history_detective/museum/museum_05_durham_battlefield_wooden_cross.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Before white Portland stone headstones replaced them, weathered wooden crosses marked Flanders graves. Families carried returned crosses home to parish churches so a missing neighbour would never be forgotten."
+    },
+    {
+      "id": "b8",
+      "label": "8. Reading Old Place-Names",
+      "eraBadge": "ROMAN TO VIKING CLUES",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "lively, intrigued British female curator decoding Chester, Hampton, and Thorpe across hillsides, crisp volume, zero whispering",
+      "image": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Even signposts speak history! Spot -chester for Roman forts, -ton or -ham for Saxon farms, and -by or -thorpe where Viking families once ploughed nearby fields."
+    },
+    {
+      "id": "b9",
+      "label": "9. Saving Local Heritage",
+      "eraBadge": "LIVING MEMORY • ORAL HISTORY",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, hopeful British documentary narrator showcasing community heritage trails and living memory, clear steady volume, zero whispering",
+      "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Yet the richest clues never reach town halls—they live inside grandparents’ photo albums, corner shop memories, and voices recorded before old streets disappear."
+    },
+    {
+      "id": "b10",
+      "label": "10. Capturing High-Street Life",
+      "eraBadge": "ORDINARY MEMORIES • BOX BROWNIE",
+      "speaker": "History Detective",
+      "voiceKey": "female_historian",
+      "style": "quiet, nostalgic British female curator slowing down over a classic cardboard-and-leather snapshot camera, warm crisp volume, zero whispering",
+      "image": "/images/ks2_local_history_detective/museum/museum_06_kodak_box_brownie_camera.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Before smartphones existed, affordable Box Brownie cameras let ordinary families photograph coronation street parties, steam outings, and pets at their own front gates—turning daily life into local evidence."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "ROMAN TOWNS TO LIVING MEMORY • LOOK CLOSER",
+      "speaker": "The Big Question",
+      "voiceKey": "male_historian",
+      "style": "encouraging, upbeat British documentary narrator inviting pupils outside to spot real clues, warm steady volume, zero whispering",
+      "image": "/units/ks2_local_history_detective/assets/banner_unit_hero.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.44,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "So which clues uncover your town’s past fastest—place-names and brick walls, census registers, or family photographs? Start reading your own street like a detective—the evidence is waiting outdoors."
+    }
+  ]
+}

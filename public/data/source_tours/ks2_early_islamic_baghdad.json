@@ -2,6 +2,337 @@
   "unitId": "ks2_early_islamic_baghdad",
   "version": 1,
   "tours": {
+    "ks2_early_islamic_baghdad_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (3:05)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_unit_cover"
+      ],
+      "title": "Early Islamic Baghdad — The Big Story (c. AD 750–1258)",
+      "eyebrow": "KS2 HISTORY • EARLY ISLAMIC CIVILISATION",
+      "image": "/units/ks2_early_islamic_baghdad/assets/banner_unit_hero.jpg",
+      "audio": "/audio/source_tours/ks2_early_islamic_baghdad_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/ks2_early_islamic_baghdad_unit_cover_score.mp3",
+      "credit": "Archival site photography & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), The Cleveland Museum of Art (CC0), The Walters Art Museum (PD), The Iraq Museum (CC BY-SA 4.0) & The Khalili Collection (CC BY-SA 3.0 IGO)",
+      "durationSec": 185.2,
+      "openingTitle": {
+        "eyebrow": "KS2 HISTORY • c. AD 750–1258",
+        "title": "Early Islamic Baghdad",
+        "subtitle": "How did one golden city become a crossroads of science, art, and trade?"
+      },
+      "closingTitle": {
+        "eyebrow": "EARLY ISLAMIC BAGHDAD • c. AD 750–1258",
+        "title": "What made Baghdad’s golden age shine—royal palaces, or curious minds and Silk Road exchange?",
+        "tagline": "Six Enquiries • AD 750–1258 • Step Through the Gates"
+      },
+      "endDilemma": {
+        "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+        "question": "Before we open Enquiry 1: What made Baghdad’s golden age extraordinary—mighty caliphs who planned one circular capital, or scholars, doctors, glassmakers, and merchants linking three continents?",
+        "tip": "Pick one historic building or scientific artefact from the trailer and share your first detective guess with a partner before exploring all six enquiries.",
+        "bookendNote": "Start of unit: lock in your detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
+        "museumCta": {
+          "unitId": "ks2_early_islamic_baghdad",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Building the Round City of Baghdad"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Paper & The House of Wisdom"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Zero, Astrolabes & Free Hospitals"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Silk Road Caravans & Dhows"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Courtyards, Tilework & Chess"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "The 1258 Siege & Surviving Ideas"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. City Planned With Compasses",
+          "eraBadge": "AD 762 • BAGHDAD",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_early_islamic_baghdad/assets/banner_unit_hero.jpg",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 48%",
+          "startScale": 1.82,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 19.44,
+          "durSec": 19.44,
+          "isPullBack": false,
+          "scale": 1.44,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Why build a brand-new capital in a perfect circle? In AD 762, Caliph al-Mansur laid out Baghdad beside the Tigris River so every road aimed straight at its palace and grand library dome."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved Stucco From Samarra",
+          "eraBadge": "ABBASID CRAFT • 9TH CENTURY",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_early_islamic_baghdad/museum/museum_01_samarra_stucco_panel.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 19.48,
+          "speechStartSec": 19.54,
+          "speechEndSec": 36.66,
+          "durSec": 17.18,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When builders shaped miles of Iraqi walls without heavy stone quarries, they pressed swirling leaves into soft wet gypsum plaster. No human or animal faces appear—why carve mathematics and patterns instead?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Inkwells & House of Wisdom",
+          "eraBadge": "SCHOLARSHIP • c. AD 800–1200",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_early_islamic_baghdad/assets/yahya_al_wasiti_baghdad_library.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_early_islamic_baghdad/assets/yahya_al_wasiti_baghdad_library.jpg",
+              "label": "Baghdad Book Markets",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_02_inlaid_bronze_inkwell_walters.jpg",
+              "label": "Inlaid Bronze Inkwell (Dawāt)",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "startSec": 36.66,
+          "speechStartSec": 36.8,
+          "speechEndSec": 51.9,
+          "durSec": 15.24,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Soon cheap rag paper filled over a hundred Baghdad bookshops. Translators at the House of Wisdom copied Greek, Indian, and Persian science into Arabic—and carried silver-inlaid brass inkpots hung neatly from their belts."
+        },
+        {
+          "id": "b4",
+          "label": "4. Free Hospitals & Glass Science",
+          "eraBadge": "MEDICINE & CHEMISTRY • c. AD 900",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_early_islamic_baghdad/museum/museum_03_islamic_glass_alembic_met_cc0.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_early_islamic_baghdad/assets/nuri_bimaristan_hospital_portal.jpg",
+              "label": "Bimaristan Free Hospital",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_03_islamic_glass_alembic_met_cc0.jpg",
+              "label": "Blown-Glass Alembic",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 52.56,
+          "speechStartSec": 52.62,
+          "speechEndSec": 69.05,
+          "durSec": 16.49,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Baghdad built free hospitals open to every stranger—while chemists heated liquid inside long-spouted glass bulbs like this al-inbīq. How did curving glass pipes invent safer rosewater and clean medicines?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Silk Road Crossings",
+          "eraBadge": "TRADE NETWORKS • c. AD 850–1200",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_early_islamic_baghdad/assets/brick_silk_road_caravanserai.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 50%",
+          "startScale": 1.06,
+          "startSec": 69.11,
+          "speechStartSec": 69.17,
+          "speechEndSec": 84.76,
+          "durSec": 15.65,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Beyond city gates, camel caravans rested inside brick desert inns along the Silk Roads—while ocean dhows linked Basra markets with China, East Africa, and silver coins found as far north as York."
+        },
+        {
+          "id": "b6",
+          "label": "6. Traveller’s Clay Canteen",
+          "eraBadge": "SILK ROAD • WATER FLASK",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_early_islamic_baghdad/museum/museum_04_silk_road_canteen_flask_met_cc0.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 84.8,
+          "speechStartSec": 84.86,
+          "speechEndSec": 97.11,
+          "durSec": 12.31,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Notice why this traveller’s clay flask was left completely unglazed on the outside. Beneath blazing desert sun, how could unsealed clay actually keep drinking water cool inside?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Courtyards & Golden Lustre",
+          "eraBadge": "EVERYDAY BAGHDAD • AD 900s",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks2_early_islamic_baghdad/museum/museum_05_abbasid_lustre_bowl_baghdad_cma_cc0.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_early_islamic_baghdad/assets/mustansiriya_madrasa_brick_portal.jpg",
+              "label": "Baghdad Courtyard Halls",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_05_abbasid_lustre_bowl_baghdad_cma_cc0.jpg",
+              "label": "Baghdad Golden Lustre Bowl",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 97.19,
+          "speechStartSec": 97.25,
+          "speechEndSec": 114.93,
+          "durSec": 17.74,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Inside shaded Baghdad homes, families played chess over cool courtyards while local potters baked clay bowls shimmering like solid gold—crafted from copper and silver smoke in special double-fired kilns."
+        },
+        {
+          "id": "b8",
+          "label": "8. Number Zero & Star-Charts",
+          "eraBadge": "AL-KHWARIZMI • MATHEMATICS",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_early_islamic_baghdad/assets/bab_al_wastani_medieval_baghdad_gate.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 50%",
+          "startScale": 1.06,
+          "startSec": 114.99,
+          "speechStartSec": 115.05,
+          "speechEndSec": 128.29,
+          "durSec": 13.3,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Mathematicians like al-Khwarizmi taught the world algebra and Indian numerals with zero—making modern science, banking, and computer algorithms possible centuries later."
+        },
+        {
+          "id": "b9",
+          "label": "9. Beyond the 1258 Siege",
+          "eraBadge": "NEW CHAPTERS • AD 1258",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_early_islamic_baghdad/assets/abbasid_palace_muqarnas_arch_baghdad.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 128.37,
+          "speechStartSec": 128.43,
+          "speechEndSec": 141.81,
+          "durSec": 13.44,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "In 1258, Mongol armies shattered Baghdad’s libraries—yet stone colleges, notebooks, and scientific traditions had already travelled safely from Cairo to Córdoba and Samarkand."
+        },
+        {
+          "id": "b10",
+          "label": "10. Mapping the Stars in Brass",
+          "eraBadge": "SURVIVING ASTRONOMY • AD 1285",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_early_islamic_baghdad/museum/museum_06_celestial_globe_khalili.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 142.29,
+          "speechStartSec": 142.61,
+          "speechEndSec": 160.89,
+          "durSec": 18.6,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Barely thirty years after Baghdad fell, craftspeople engraved over a thousand silver stars and constellations onto this rotating brass sphere—proving the golden age of sky-watching never truly went dark."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "AD 750–1258 • STEP THROUGH THE GATES",
+          "speaker": "The Big Question",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_early_islamic_baghdad/assets/banner_unit_hero.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.44,
+          "startSec": 161.19,
+          "speechStartSec": 161.74,
+          "speechEndSec": 181.43,
+          "durSec": 20.24,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "So did Baghdad shine because powerful caliphs drew a circular city—or because curious translators, glassmakers, and Silk Road travellers shared ideas across three continents? Step through Baghdad’s gates and trace the ideas that outlasted empires."
+        }
+      ]
+    },
     "baghdad_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

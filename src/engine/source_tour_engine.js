@@ -112,6 +112,13 @@ export const UNITS_WITH_OVERTURES = new Set([
   'ks2_ancient_egypt',
   'ks2_ancient_greece',
   'ks2_romans',
+  'ks2_anglo_saxons_vikings',
+  'ks2_early_islamic_baghdad',
+  'ks2_maya_civilisation',
+  'ks2_kingdom_of_benin',
+  'ks2_crime_and_punishment',
+  'ks2_victorian_britain',
+  'ks2_local_history_detective',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

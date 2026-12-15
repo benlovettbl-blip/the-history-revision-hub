@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T22:26:18.183Z",
+  "updatedAt": "2026-12-14T23:56:06.286Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -3021,11 +3021,11 @@
       "uploadedAt": "2026-11-30T09:23:31.972Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_1_b1.mp3": {
-      "sha256": "9a9e49323dfb80ed7edf1cdd00c430636dee458623da17b8a5407825efdf7a70",
-      "md5": "21e673be45e1f3bbb161154a303207f6",
-      "bytes": 233612,
-      "mtimeMs": 1796542884123,
-      "uploadedAt": "2026-12-06T08:16:16.622Z"
+      "sha256": "ec564435d4d41ea503e42b66ac11692996d49514582256b8c61c1c64de25d5bb",
+      "md5": "0da16a4605519bc2448e943b288355aa",
+      "bytes": 215564,
+      "mtimeMs": 1797292352558,
+      "uploadedAt": "2026-12-14T23:52:45.072Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_11_b2.mp3": {
       "sha256": "ed8ed0523da176fce8b42ba28df7cf21cb845d9439cf79b6469adce32d2a1f61",
@@ -3378,11 +3378,11 @@
       "uploadedAt": "2026-11-30T09:23:32.344Z"
     },
     "audio/lessons/anglo_saxon_norman/timings.json": {
-      "sha256": "98103771673db3df39ad844b536f748be910def781adf78bfb6c727b313a1922",
-      "md5": "13ca5702c1c55e8e376664add834d7e0",
-      "bytes": 23370,
-      "mtimeMs": 1797113981091,
-      "uploadedAt": "2026-12-12T22:30:37.540Z"
+      "sha256": "5b24b629e025147b692655ad3b5ec9f6cdedd71102b461e4fe88524fc360ad51",
+      "md5": "1f7d2ea25be2e6e1bbc82716ff3be554",
+      "bytes": 23361,
+      "mtimeMs": 1797292361675,
+      "uploadedAt": "2026-12-14T23:52:45.127Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_7_b3.mp3": {
       "sha256": "a32c3090ab085ccc7bc89cb55dc437756d7ecd6346ee16b98b8ca319f9b850ab",
@@ -25361,7 +25361,7 @@
       "sha256": "c5865142b25c4508d1536bc80a4ff71b8f54fcfa7a30478754af763048260192",
       "md5": "55d3581fb6caf85e521cfb34ec29352d",
       "bytes": 6969,
-      "mtimeMs": 1797113989627,
+      "mtimeMs": 1797292328791,
       "uploadedAt": "2026-11-30T09:24:06.447Z"
     },
     "audio/sources/anglo_saxon_norman/lesson_8_sE.mp3": {
@@ -176565,11 +176565,11 @@
       "uploadedAt": "2026-12-12T22:30:37.332Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_11_prologue.mp3": {
-      "sha256": "27613f8e54c1ab68099b7de823d184a8f5505c4715baa2b84f4f1a7efcb735ac",
-      "md5": "e5f823e9a382b717e8c34f928433af85",
-      "bytes": 79436,
-      "mtimeMs": 1797113593162,
-      "uploadedAt": "2026-12-12T22:30:37.430Z"
+      "sha256": "45ea993924b79c7907d1e6ab70de74978d1cf1650a335de661fbebdb7702d720",
+      "md5": "12d360b7fd9de6035916f377a7c5473b",
+      "bytes": 70412,
+      "mtimeMs": 1797292312780,
+      "uploadedAt": "2026-12-14T23:52:45.118Z"
     },
     "audio/lessons/american_west/lesson_5_prologue.mp3": {
       "sha256": "0a0d09bbec4f24fa59d8747412171aac0a8436e80ae10f6e8e981e0fe37bae48",
@@ -176607,18 +176607,18 @@
       "uploadedAt": "2026-12-12T22:30:37.363Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_1_prologue.mp3": {
-      "sha256": "2e9079fd26bc29480bad7d4c911b8ef76fa71fb29ede2520b40876359a8e333f",
-      "md5": "d1c17395bff82053285e8e27ba782379",
-      "bytes": 86156,
-      "mtimeMs": 1797113569809,
-      "uploadedAt": "2026-12-12T22:30:37.464Z"
+      "sha256": "f86f0f1278f1ac775ec19423ae432b623d415da85b4efdb80d6efdf2464bd7bc",
+      "md5": "4dd497805ab3acfdc9887bcfd729803c",
+      "bytes": 83468,
+      "mtimeMs": 1797292320364,
+      "uploadedAt": "2026-12-14T23:52:45.136Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_10_prologue.mp3": {
-      "sha256": "8065647e62b584e326db5932d66ea07371e07285b4be7fbf398a34ea69ff57e1",
-      "md5": "1a07278cc50ffa8dc43e64c8ef63c072",
-      "bytes": 92780,
-      "mtimeMs": 1797113592549,
-      "uploadedAt": "2026-12-12T22:30:37.411Z"
+      "sha256": "8ad451896f6bf600d8462dffc4e40555d0716945296f6c86b92d8d7f6142b2db",
+      "md5": "40497f9ab257ca592f7df5151983b301",
+      "bytes": 82604,
+      "mtimeMs": 1797292323214,
+      "uploadedAt": "2026-12-14T23:52:45.017Z"
     },
     "audio/lessons/american_west/lesson_7_prologue.mp3": {
       "sha256": "84301f6dfb240adbefcc557ad2784e9bd78d3672daac978cab8275cf3e6b998b",
@@ -176635,11 +176635,11 @@
       "uploadedAt": "2026-12-12T22:30:37.357Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_3_prologue.mp3": {
-      "sha256": "d8a822d6113a3a88ae88d3a2e31430cc25c5908df89fc694c632ae30d867b729",
-      "md5": "1f4d1865e920e08bfe77ca40291f2946",
-      "bytes": 86060,
-      "mtimeMs": 1797113570698,
-      "uploadedAt": "2026-12-12T22:30:37.469Z"
+      "sha256": "7fef46028229171c63ae82d3883647cd378058854c2c9af788b0e76628e4f210",
+      "md5": "956dc724fcdaf72dc5e1143ea2fff500",
+      "bytes": 87308,
+      "mtimeMs": 1797292320695,
+      "uploadedAt": "2026-12-14T23:52:45.119Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_9_prologue.mp3": {
       "sha256": "74d808c909b8266ecd8b7499684ae2fef8ddc76e17cd7fe11d4a8870d6b72ddb",
@@ -176656,11 +176656,11 @@
       "uploadedAt": "2026-12-12T22:30:37.461Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_4_prologue.mp3": {
-      "sha256": "9803de442a20fa188375cb4210ed42fd825dfc62fa733b30773d4871329b5f8d",
-      "md5": "ec95654a8784ab0ab1041dec69e9ed56",
-      "bytes": 82412,
-      "mtimeMs": 1797113571334,
-      "uploadedAt": "2026-12-12T22:30:37.544Z"
+      "sha256": "a994f1eda1b9b947f457ce5d1d883df2aeb284ccf0238963de3be5f746178959",
+      "md5": "4eeb43f9cb64370237b4743ce15b9185",
+      "bytes": 78572,
+      "mtimeMs": 1797292321131,
+      "uploadedAt": "2026-12-14T23:52:45.098Z"
     },
     "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_prologue.mp3": {
       "sha256": "063d9cf14d2627b64311e5d0f2ab0a7eab9e9371c9bf51753818569aa6a19c40",
@@ -176705,11 +176705,11 @@
       "uploadedAt": "2026-12-12T22:30:37.658Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_6_prologue.mp3": {
-      "sha256": "9e47b206ef1cf1bd60bfc357cd50b8432d413fc730b02ddb0f7024a7e9d5c9a3",
-      "md5": "961550cd1ffed518ae368eb74e084c18",
-      "bytes": 79436,
-      "mtimeMs": 1797113572687,
-      "uploadedAt": "2026-12-12T22:30:37.524Z"
+      "sha256": "8ec91d5fd9a7fdf666c7818f096b0a58fa5fda122bc1d3b358627a9cf709cfc8",
+      "md5": "b8ce949231786335de9e1ad1c12f6319",
+      "bytes": 84236,
+      "mtimeMs": 1797292321998,
+      "uploadedAt": "2026-12-14T23:52:45.026Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_12_prologue.mp3": {
       "sha256": "4625324e6dbfda7db96bc070014f29c5b28d26bc55a3d7a7f9690d1519f2c378",
@@ -176719,18 +176719,18 @@
       "uploadedAt": "2026-12-12T22:30:37.497Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_7_prologue.mp3": {
-      "sha256": "273493451ed57cfa2f0ea8891a8d64ef4cacd4b1ca7870b3be987c5e895dc9b0",
-      "md5": "0e143078b7e801c2774e21bf3583e6e9",
-      "bytes": 78956,
-      "mtimeMs": 1797113573247,
-      "uploadedAt": "2026-12-12T22:30:37.521Z"
+      "sha256": "9308f2523d4cc36d83cb4adb0632cca6fb612663bf5e7c00819906f8be778098",
+      "md5": "d4b20e266e29328f5ba763ed671bb2de",
+      "bytes": 76364,
+      "mtimeMs": 1797292322472,
+      "uploadedAt": "2026-12-14T23:52:45.128Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_5_prologue.mp3": {
-      "sha256": "757ba3be927976754cc90f0c78a4b416f170c981ce4f262973ffbe1115e8659c",
-      "md5": "97a5cb04b1404c7944e0f3908226dae5",
-      "bytes": 88844,
-      "mtimeMs": 1797113572029,
-      "uploadedAt": "2026-12-12T22:30:37.509Z"
+      "sha256": "eef3b6825c431997ed81ac921ed5e27c74bba6c2eadd4f2de62083a8eec3069a",
+      "md5": "f31d08ea5e99dc689ef8cfdc715f5fc0",
+      "bytes": 82796,
+      "mtimeMs": 1797292321520,
+      "uploadedAt": "2026-12-14T23:52:45.110Z"
     },
     "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_prologue.mp3": {
       "sha256": "b096d5b26d67d4d8928bd9044e958f155a70ecdd3bbd617d5f78c08c8345de7e",
@@ -176754,11 +176754,11 @@
       "uploadedAt": "2026-12-12T22:30:37.701Z"
     },
     "audio/lessons/anglo_saxon_norman/lesson_8_prologue.mp3": {
-      "sha256": "6ca999c71ee035b31acfedb283c4038c7dbcbee9d6a9857063443f2a74ff6514",
-      "md5": "b01526ecdc57871626dd5e3e87210fa3",
-      "bytes": 84524,
-      "mtimeMs": 1797113591036,
-      "uploadedAt": "2026-12-12T22:30:37.526Z"
+      "sha256": "607a0dbe78e739e47da06acae7a2fe2f92e5ddd0ea9f59ccdf0bd2f642d82ff9",
+      "md5": "f1d5fe61fb8b1c409bdfad879a2c5835",
+      "bytes": 79916,
+      "mtimeMs": 1797292322846,
+      "uploadedAt": "2026-12-14T23:52:45.135Z"
     },
     "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_prologue.mp3": {
       "sha256": "9c6073629ef105e785d7a78f2a57ac145e6072443ff4b7ec0f57e64d5d246630",
@@ -195057,6 +195057,104 @@
       "bytes": 2141666,
       "mtimeMs": 1797287011082,
       "uploadedAt": "2026-12-14T22:26:17.554Z"
+    },
+    "audio/source_tours/ks2_crime_and_punishment_unit_cover_voice.mp3": {
+      "sha256": "e4a1c42fc435b77b2e27cd61a79e88e4145fbd6b294a74742b095cff64e7a9ce",
+      "md5": "62c96f30bb004853a6698dbeb4dffff2",
+      "bytes": 1474988,
+      "mtimeMs": 1797292090701,
+      "uploadedAt": "2026-12-14T23:52:45.133Z"
+    },
+    "audio/source_tours/ks2_anglo_saxons_vikings_unit_cover_voice.mp3": {
+      "sha256": "99bc7adaaca5f7633acfd773b38cc1a42c76e232b305725e7c2433fcbe56f954",
+      "md5": "e2e7c40baf153565918775ee3e7eb94d",
+      "bytes": 1399148,
+      "mtimeMs": 1797292058304,
+      "uploadedAt": "2026-12-14T23:52:45.135Z"
+    },
+    "audio/source_tours/ks2_crime_and_punishment_unit_cover_score.mp3": {
+      "sha256": "0e7abdcf1cb07ea0d6eef97903dca02629c9b2a0c3982a35b4ce13c1ca6d5c4c",
+      "md5": "9f4c539fa9d5e26b88992fbdd0c3a7b2",
+      "bytes": 2212197,
+      "mtimeMs": 1797292131593,
+      "uploadedAt": "2026-12-14T23:52:45.195Z"
+    },
+    "audio/source_tours/ks2_anglo_saxons_vikings_unit_cover_score.mp3": {
+      "sha256": "6a15fd7f3495fb0868ae4fd017e394481fa90d7eb474a2b5b515d17021244de8",
+      "md5": "fc76d940ae4c8c6a97e44f48211d015e",
+      "bytes": 2098408,
+      "mtimeMs": 1797292091234,
+      "uploadedAt": "2026-12-14T23:52:45.196Z"
+    },
+    "audio/source_tours/ks2_early_islamic_baghdad_unit_cover_score.mp3": {
+      "sha256": "54fc8246d01f59500c5c910ce2c5f2c35c8a823de0aed2349c2a21c7e31fb326",
+      "md5": "00bf9a29c75f0522b8e4c7d0d8a6faaf",
+      "bytes": 2223482,
+      "mtimeMs": 1797292232232,
+      "uploadedAt": "2026-12-14T23:52:45.233Z"
+    },
+    "audio/source_tours/ks2_maya_civilisation_unit_cover_score.mp3": {
+      "sha256": "6676b9519cc1a4f2d9d947757a2738aed7d774031d71d10e2766132354e6a2cc",
+      "md5": "f8747b67cc3e409c8413fdfb796e1f4d",
+      "bytes": 2311567,
+      "mtimeMs": 1797292356064,
+      "uploadedAt": "2026-12-14T23:52:45.264Z"
+    },
+    "audio/source_tours/ks2_maya_civilisation_unit_cover_voice.mp3": {
+      "sha256": "76c4249c1d4dc411b891ff25824aea3faa1cbe1f210965b6260ba7f41eebdaef",
+      "md5": "2d46387f5e160bbe1b89ec6512a09073",
+      "bytes": 1541228,
+      "mtimeMs": 1797292319421,
+      "uploadedAt": "2026-12-14T23:52:45.314Z"
+    },
+    "audio/source_tours/ks2_early_islamic_baghdad_unit_cover_voice.mp3": {
+      "sha256": "236094ab16cd88ff69fd9dc2089e411e2da3ae5a944609aa0aed43e336c75035",
+      "md5": "85e4ed4f70c6ff1a483cab681c234b7f",
+      "bytes": 1482476,
+      "mtimeMs": 1797292197329,
+      "uploadedAt": "2026-12-14T23:52:45.318Z"
+    },
+    "audio/source_tours/ks2_victorian_britain_unit_cover_voice.mp3": {
+      "sha256": "beea4bc6a6b79c8229ce6f6c856839c40f7d5abcc72227b053c7e712e7bddb06",
+      "md5": "05000249ab8b4e874824a8cdfe52cb8b",
+      "bytes": 1479980,
+      "mtimeMs": 1797292250361,
+      "uploadedAt": "2026-12-14T23:52:45.359Z"
+    },
+    "audio/source_tours/ks2_victorian_britain_unit_cover_score.mp3": {
+      "sha256": "c32002922c13631dfa7b29026d0fb8b18a66d250efb105df7088e8242395b161",
+      "md5": "ca40b1568bd2b91969d67cef73028991",
+      "bytes": 2219720,
+      "mtimeMs": 1797292289238,
+      "uploadedAt": "2026-12-14T23:52:45.394Z"
+    },
+    "audio/source_tours/ks2_local_history_detective_unit_cover_voice.mp3": {
+      "sha256": "23d09919758ec8e4a6697a9deff2e91d6f3aa88157a37f3076b8d3ece0cb425b",
+      "md5": "2d9347fda39e26ccddd4128d596c4ab8",
+      "bytes": 1401260,
+      "mtimeMs": 1797292438692,
+      "uploadedAt": "2026-12-14T23:56:06.131Z"
+    },
+    "audio/source_tours/ks2_kingdom_of_benin_unit_cover_voice.mp3": {
+      "sha256": "3946c1e97dfc656fb80021942d0fe454504851d97f61aad91a488bc8827981a9",
+      "md5": "63b4f0bfa6d5c0f9085b87c89c8775be",
+      "bytes": 1477676,
+      "mtimeMs": 1797292485123,
+      "uploadedAt": "2026-12-14T23:56:06.181Z"
+    },
+    "audio/source_tours/ks2_kingdom_of_benin_unit_cover_score.mp3": {
+      "sha256": "9c26d41c32ae4f3755c49a87a421695c30201ab3dd612dbdedfde9cf42964706",
+      "md5": "9d2916ec10fd070476b32a81330c24b4",
+      "bytes": 2216272,
+      "mtimeMs": 1797292522108,
+      "uploadedAt": "2026-12-14T23:56:06.189Z"
+    },
+    "audio/source_tours/ks2_local_history_detective_unit_cover_score.mp3": {
+      "sha256": "279b9d0435884603bc839544c49d43c1b834296dc69d95b92228bfc2d9d73144",
+      "md5": "10666354520cb42e62a5b4e12a5c0b77",
+      "bytes": 2101542,
+      "mtimeMs": 1797292470287,
+      "uploadedAt": "2026-12-14T23:56:06.286Z"
     }
   }
 }
