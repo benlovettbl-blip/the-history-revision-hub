@@ -368,11 +368,15 @@
     ]
   },
   "l6_militancy_martyrdom_backlash_sD": {
-    "dur": 17.97,
+    "dur": 27.77,
     "sentences": [
       [
         0.08,
-        17.29
+        23.65
+      ],
+      [
+        24.01,
+        27.44
       ]
     ]
   },

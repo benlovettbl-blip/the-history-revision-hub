@@ -1,14 +1,18 @@
 {
   "unitId": "us_civil_rights",
-  "version": 1,
+  "preserveExisting": true,
   "tours": [
     {
       "id": "uscr_r1_oklahoma_water_cooler_1939",
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "ctaLabel": "Audio Tour: 1939 Oklahoma Water Cooler",
-      "matchSourceIds": ["l1_jim_crow_brown_till_source_a"],
-      "matchImageSubstrings": ["usa_l01_b1_colored_water_cooler_oklahoma_1939"],
+      "matchSourceIds": [
+        "l1_jim_crow_brown_till_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l01_b1_colored_water_cooler_oklahoma_1939"
+      ],
       "eyebrow": "Enquiry 1 · Visual Evidence Tour · Oklahoma City, 1939",
       "title": "Russell Lee’s Segregated Water Cooler Photograph (1939)",
       "credit": "Russell Lee, Segregated drinking water cooler at a streetcar terminal, Oklahoma City (July 1939, FSA / Library of Congress, Public Domain).",
@@ -17,13 +21,13 @@
       "beats": [
         {
           "id": "b0",
-          "label": "The Stark Printed Wall Sign",
+          "label": "The Printed Segregation Signs",
           "scale": 2.0,
           "originX": 78,
           "originY": 22,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Start in the top-right corner with the dark framed sign reading COLORED. Jim Crow laws did not leave segregation to chance—state rules nailed permanent labels onto waiting rooms, stairs, and even drinking coolers."
+          "text": "Start in the top-right corner with the printed wall sign dividing WHITE MEN and COLORED MEN—echoed by the Reserved for COLORED plate fixed directly onto the water cooler below. Jim Crow laws did not leave segregation to chance; state rules nailed permanent labels onto waiting rooms, stairs, and even drinking coolers."
         },
         {
           "id": "b1",
@@ -52,8 +56,12 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "ctaLabel": "Audio Tour: Bus 2857 Court Diagram",
-      "matchSourceIds": ["l2_montgomery_little_rock_source_a"],
-      "matchImageSubstrings": ["usa_l03_rosa_parks_bus_diagram_nara_1955"],
+      "matchSourceIds": [
+        "l2_montgomery_little_rock_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l03_rosa_parks_bus_diagram_nara_1955"
+      ],
       "eyebrow": "Enquiry 2 · Forensic Court Evidence · Montgomery, 1956",
       "title": "Federal Court Exhibit 'A': Montgomery Bus 2857 Plan",
       "credit": "Official seating diagram entered in Browder v. Gayle (22 February 1956, US National Archives, Public Domain).",
@@ -97,8 +105,12 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "ctaLabel": "Audio Tour: Durham Sit-In Photo (1960)",
-      "matchSourceIds": ["l3_sit_ins_freedom_rides_source_a"],
-      "matchImageSubstrings": ["usa_l2_1_s0_durham_woolworth_sitin_1960"],
+      "matchSourceIds": [
+        "l3_sit_ins_freedom_rides_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_1_s0_durham_woolworth_sitin_1960"
+      ],
       "eyebrow": "Enquiry 3 · Direct Action Tour · North Carolina, Feb 1960",
       "title": "Durham Woolworth Lunch Counter Sit-In (10 February 1960)",
       "credit": "Black college students seated at a segregated Woolworth’s counter in Durham, North Carolina (10 February 1960, Herald-Sun / Public Domain).",
@@ -142,8 +154,12 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "ctaLabel": "Audio Tour: Children’s Crusade (Birmingham, 1963)",
-      "matchSourceIds": ["l4_birmingham_march_washington_source_b"],
-      "matchImageSubstrings": ["birmingham-protests-dogs-1963"],
+      "matchSourceIds": [
+        "l4_birmingham_march_washington_source_b"
+      ],
+      "matchImageSubstrings": [
+        "birmingham-protests-dogs-1963"
+      ],
       "eyebrow": "Enquiry 4 · Media Shock Tour · Birmingham, May 1963",
       "title": "Police Dogs Turned on Teenagers in Birmingham (May 1963)",
       "credit": "Associated Press / Birmingham civil rights demonstration, 3 May 1963 (Fair Dealing Educational Study Record / Public Press Archive).",
@@ -187,23 +203,27 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "ctaLabel": "Audio Tour: Selma Edmund Pettus Bridge (1965)",
-      "matchSourceIds": ["l5_selma_voting_rights_source_c"],
-      "matchImageSubstrings": ["usa_l2_2_s3_bloody_sunday_troopers_doj_1965"],
+      "matchSourceIds": [
+        "l5_selma_voting_rights_source_c"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_2_s3_bloody_sunday_troopers_doj_1965"
+      ],
       "eyebrow": "Enquiry 5 · Confrontation Tour · Selma, 7 March 1965",
       "title": "Alabama State Troopers Blocking Edmund Pettus Bridge",
       "credit": "State troopers confronting voting-rights marchers on Edmund Pettus Bridge, Selma (7 March 1965, US Department of Justice / NARA, Public Domain).",
       "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
-      "watchQuestion": "Compare the wall of white helmets and clubs in the foreground against the unarmed column topping the bridge behind: why did television cameras decide the outcome?",
+      "watchQuestion": "Compare the line of white-helmeted state troopers across the highway against the unarmed column topping the bridge behind: why did television cameras decide the outcome?",
       "beats": [
         {
           "id": "b0",
-          "label": "The Foreground Wall of State Troopers",
+          "label": "White-Helmeted Troopers Across Highway 80",
           "scale": 1.95,
           "originX": 35,
           "originY": 62,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Look first across the lower foreground of this Justice Department photo from 7 March 1965. A dense phalanx of Alabama state troopers stands shoulder to shoulder in riot helmets with wooden batons raised before a single step is taken."
+          "text": "Look first across the lower foreground of this Justice Department photo from 7 March 1965. White-helmeted Alabama state troopers stand spaced in a blocking line across Highway 80, waiting beside patrol cars before a single step is taken."
         },
         {
           "id": "b1",
@@ -217,13 +237,13 @@
         },
         {
           "id": "b2",
-          "label": "Mounted Force & National TV Shock",
+          "label": "Patrol Cars & National TV Shock",
           "scale": 1.75,
           "originX": 82,
           "originY": 55,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Glance right toward the waiting vehicles and mounted possemen standing ready along Highway 80. Minutes after this standoff, ABC cut into Sunday night television with footage of the Bloody Sunday charge, forcing Congress toward the August 1965 Voting Rights Act."
+          "text": "Glance right toward the waiting patrol cars and white bystanders lining the roadside along Highway 80. Minutes after this standoff, troopers and Sheriff Jim Clark’s mounted posse charged; ABC cut into Sunday night television with Bloody Sunday footage, forcing Congress toward the August 1965 Voting Rights Act."
         }
       ]
     },
@@ -232,8 +252,12 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "ctaLabel": "Audio Tour: MLK & Malcolm X (26 March 1964)",
-      "matchSourceIds": ["l6_malcolm_x_black_power_source_a"],
-      "matchImageSubstrings": ["usa_l07_banner_mlk_malcolm_x_capitol_1964"],
+      "matchSourceIds": [
+        "l6_malcolm_x_black_power_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l07_banner_mlk_malcolm_x_capitol_1964"
+      ],
       "eyebrow": "Enquiry 6 · Leadership Contrast · US Capitol, March 1964",
       "title": "Martin Luther King Jr. Meets Malcolm X at the US Capitol",
       "credit": "Marion S. Trikosko, Dr Martin Luther King Jr. and Malcolm X smiling during a brief meeting at the US Capitol (26 March 1964, Library of Congress, Public Domain).",
@@ -277,8 +301,12 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "ctaLabel": "Audio Tour: Bristol Bus Boycott March (1963)",
-      "matchSourceIds": ["l7_global_protest_bristol_mexico_source_a"],
-      "matchImageSubstrings": ["bristol_bus_boycott_student_march_1963"],
+      "matchSourceIds": [
+        "l7_global_protest_bristol_mexico_source_a"
+      ],
+      "matchImageSubstrings": [
+        "bristol_bus_boycott_student_march_1963"
+      ],
       "eyebrow": "Enquiry 7 · Transatlantic Tour · Bristol, May 1963",
       "title": "University of Bristol Students Marching Against the Colour Bar",
       "credit": "Bristol University students marching through Bristol with handmade placards supporting the Bristol Bus Boycott (May 1963, Public Domain).",
@@ -322,33 +350,37 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "ctaLabel": "Centrefold Tour A · Little Rock (1957)",
-      "matchSourceIds": ["l2_montgomery_little_rock_centrefold"],
-      "matchImageSubstrings": ["usa_l02_101st_airborne_little_rock_1957"],
+      "matchSourceIds": [
+        "l2_montgomery_little_rock_centrefold"
+      ],
+      "matchImageSubstrings": [
+        "usa_l02_101st_airborne_little_rock_1957"
+      ],
       "eyebrow": "Centrefold Compare A · Arkansas, September 1957",
       "title": "101st Airborne Soldiers Escorting the Little Rock Nine",
       "credit": "Troops of the 101st Airborne Division escorting Black students at Central High School, Little Rock (September 1957, NARA, Public Domain).",
       "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
-      "watchQuestion": "Look at the steel helmets, rifles, and classroom walk: what forced reluctant President Eisenhower to send federal soldiers to enforce school integration?",
+      "watchQuestion": "Look at the steel helmets, Army convoy, and school entrance: what forced reluctant President Eisenhower to send federal soldiers to enforce school integration?",
       "beats": [
         {
           "id": "b0",
-          "label": "Fixed Bayonets & Federal Paratroopers",
+          "label": "Federal Paratroopers & Convoy Escort",
           "scale": 2.0,
-          "originX": 30,
-          "originY": 52,
+          "originX": 28,
+          "originY": 56,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Notice the combat-helmeted paratroopers gripping rifles beside school lockers in September 1957. After Governor Orval Faubus defied federal courts and white mobs attacked reporters, Eisenhower sent 1,000 elite soldiers of the 101st Airborne."
+          "text": "Notice the combat-helmeted paratroopers beside the 101st Airborne jeep and US Army station wagon outside Little Rock Central High in September 1957. After Governor Orval Faubus defied federal courts and white mobs attacked reporters, Eisenhower sent 1,000 elite soldiers of the 101st Airborne."
         },
         {
           "id": "b1",
-          "label": "The Nine Teenagers in Neat School Clothes",
-          "scale": 2.2,
+          "label": "Arriving Under Armed Guard",
+          "scale": 2.15,
           "originX": 54,
-          "originY": 44,
+          "originY": 52,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Look closely at the teenagers walking calmly up the stone staircase carrying school notebooks. Nine pupils integrated Central High under constant daily hostility until Ernest Green graduated in May 1958."
+          "text": "Look closely at the Black teenagers stepping out from the Army car beneath the brick facade of Central High. Nine pupils integrated the school under constant daily hostility until Ernest Green graduated in May 1958."
         },
         {
           "id": "b2",
@@ -367,23 +399,27 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "ctaLabel": "Centrefold Tour B · Selma to Montgomery (1965)",
-      "matchSourceIds": ["l5_selma_voting_rights_centrefold"],
-      "matchImageSubstrings": ["usa_l2_2_b3_selma_march_frontline_1965"],
+      "matchSourceIds": [
+        "l5_selma_voting_rights_centrefold"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_2_b3_selma_march_frontline_1965"
+      ],
       "eyebrow": "Centrefold Compare B · Highway 80, March 1965",
       "title": "Front Line of the Selma to Montgomery March (March 1965)",
-      "credit": "Martin Luther King Jr., Coretta Scott King, Ralph Bunche, and civil rights leaders marching along Highway 80 (March 1965, LOC, Public Domain).",
+      "credit": "Martin Luther King Jr., Coretta Scott King, children, and civil rights marchers along the Selma to Montgomery route (March 1965, Library of Congress / Peter Pettus, Public Domain).",
       "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
       "watchQuestion": "Look along the linked arms stretching down Highway 80 two weeks after Bloody Sunday: how did ordinary families turn state terror into the 1965 Voting Rights Act?",
       "beats": [
         {
           "id": "b0",
-          "label": "Locked Arms Across Races & Faiths",
+          "label": "Families & Leaders on the Front Line",
           "scale": 2.05,
           "originX": 52,
           "originY": 44,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Study the front rank walking beneath white flower garlands: Dr King and Coretta Scott King link hands alongside UN Nobel laureate Ralph Bunche, clergy, nuns, and Black Alabama voters days after Bloody Sunday."
+          "text": "Study the front rank marching together down the road: three children in striped jumpers step out alongside a white minister, Dr King in a cloth cap, and Coretta Scott King in pearls and a headscarf days after Bloody Sunday."
         },
         {
           "id": "b1",

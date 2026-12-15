@@ -358,38 +358,38 @@
       "image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
       "audio": "/audio/source_tours/aor_enq1_awakening.mp3",
       "credit": "Anonymous 1789 French etching, Le Réveil du Tiers État (Musée Carnavalet, CC0).",
-      "durationSec": 43.95,
+      "durationSec": 44.52,
       "beats": [
         {
           "id": "b0",
-          "label": "Shock on the Left & Right",
+          "label": "Shock on the Left",
           "startSec": 0,
           "scale": 1.85,
-          "originX": 25,
+          "originX": 30,
           "originY": 36,
-          "subtitle": "Look at the two privileged men shrinking back in sheer alarm—a crimson-robed Church official and a sword-wearing nobleman clutching his chest. Before May 1789, those two Estates expected the commoner at their feet to stay silent and pay every royal tax."
+          "subtitle": "Look at the two privileged men shrinking back in sheer alarm—a black-robed clergyman and a blue-coated nobleman flinging their arms up in shock. Before May 1789, those two Estates expected the commoner at their feet to stay silent and pay every royal tax."
         },
         {
           "id": "b1",
-          "label": "Snapping Chains & Dropped Spade",
-          "startSec": 16.31,
+          "label": "Snapping Chains & Reaching for Arms",
+          "startSec": 16.48,
           "scale": 2.1,
-          "originX": 48,
-          "originY": 66,
-          "subtitle": "Now drop your eyes to the farmer in the centre. Heavy iron handcuffs dangle snapped from his wrists, while his wooden spade lies abandoned beside a drum, muskets, and a sharp bayonet."
+          "originX": 74,
+          "originY": 70,
+          "subtitle": "Now drop your eyes to the Third Estate figure on the right. Heavy iron chains snap open at his wrists as he reaches across the grass for muskets, bayonets, a sword, and a pistol."
         },
         {
           "id": "b2",
           "label": "Distant Bastille Warning",
-          "startSec": 28.8,
+          "startSec": 28.39,
           "scale": 2.25,
           "originX": 78,
           "originY": 30,
-          "subtitle": "Check the distant skyline behind his shoulder: crowds storm the tall stone towers of the Bastille fortress. This cheap street print warned nobles nationwide that 1789 commoners would not return quietly to their ploughs."
+          "subtitle": "Check the distant skyline behind his shoulder: the tall stone towers of the Bastille rise above a line of armed citizens. This cheap street print warned nobles nationwide that 1789 commoners had thrown off their chains and taken up arms."
         }
       ],
-      "watchQuestion": "Look closely at the snapped wrist irons, abandoned farm tool, and distant fortress: how does this 1789 print explain why the First and Second Estates lost control?",
-      "audioHash": "88c3602105a8"
+      "watchQuestion": "Look closely at the snapped chains, the weapons on the grass, and the distant Bastille fortress: how does this 1789 print explain why the First and Second Estates lost control?",
+      "audioHash": "7383b45cabf2"
     },
     "aor_enq2_marat": {
       "mode": "source_tour",
@@ -1314,50 +1314,49 @@
     "aor_enq7_1918_act": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Guide (1918 Act)",
+      "ctaLabel": "Audio Guide (1918 Act) (1:03)",
+      "watchQuestion": "Why did political parties rush out annotated guidebooks to the 1918 Reform Act—and why do Revisionists argue real equality still took ten more years?",
       "matchSourceIds": [
         "l7_war_1918_and_equal_vote_recto"
       ],
       "matchImageSubstrings": [
         "l07_b3_act_1918_document"
       ],
-      "title": "Representation of the People Act (6 February 1918)",
-      "eyebrow": "UK Statute Book · Westminster, 1918",
+      "title": "The Reform Act of 1918 — Contemporary Annotated Handbook",
+      "eyebrow": "Liberal Publication Department · London, 1918",
       "image": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
       "audio": "/audio/source_tours/aor_enq7_1918_act.mp3",
-      "credit": "First page of the Representation of the People Act, 6 February 1918 (Parliamentary Archives, Open Government Licence).",
-      "durationSec": 39.1,
+      "credit": "Title page of J. Renwick Seager, The Reform Act of 1918: Full Text, Annotated with Explanatory Notes (Liberal Publication Department, London, 1918; Wikimedia Commons / LSE Library, Public Domain).",
+      "durationSec": 62.8,
       "beats": [
         {
           "id": "b0",
-          "label": "Royal Assent Opening",
+          "label": "The 1918 Handbook Title",
           "startSec": 0,
           "scale": 1.85,
           "originX": 50,
           "originY": 24,
-          "subtitle": "Inspect the clean printed crest of Chapter 64 dated 6 February 1918. Within months of the Great War’s final year, Parliament officially abolished the 1832 “male person” ban."
+          "subtitle": "Inspect the bold printed title of this 1918 Liberal Publication Department handbook: The Reform Act of 1918, Full Text, Annotated with Explanatory Notes. Within months of the Great War’s final year, Parliament officially ended the 1832 male-only lock."
         },
         {
           "id": "b1",
-          "label": "Universal Male Clauses First",
-          "startSec": 13.97,
+          "label": "Speaker’s Conference & Soldier Rules",
+          "startSec": 18.6,
           "scale": 2.1,
-          "originX": 44,
+          "originX": 50,
           "originY": 56,
-          "subtitle": "Look closely at Section 1 at the top of the clauses: Parliament opened by fixing six-month residency rules so millions of returning male soldiers aged 21—or 19 on active service—could vote."
+          "subtitle": "Look down the middle of the title page naming J. Renwick Seager, J. M. Robertson, and Sir W. H. Dickinson’s account of the Speaker’s Conference. Parties needed detailed handbooks because the Act first rewrote residency rules so millions of returning male soldiers aged 21—or 19 on active service—could vote."
         },
         {
           "id": "b2",
           "label": "Why 1928 Took Ten More Years",
-          "startSec": 26.82,
+          "startSec": 42.5,
           "scale": 1.9,
-          "originX": 52,
-          "originY": 78,
-          "subtitle": "Only after male reform came the women’s clause setting age thirty and property tests—leaving young twenty-something Canary Girls shut out until the Equal Franchise Act of July 1928."
+          "originX": 50,
+          "originY": 82,
+          "subtitle": "Glance toward the 1918 London imprint and British Library of Political Science stamp below. Even in this landmark law, women faced an age-thirty and property bar—leaving young twenty-something Canary Girls shut out until the Equal Franchise Act of July 1928."
         }
-      ],
-      "watchQuestion": "Why does reading the printed 1918 statute itself prove both that 1918 was historic AND why Revisionists say equality took ten more years?",
-      "audioHash": "075b81212931"
+      ]
     },
     "aor_l1_banner": {
       "mode": "banner_intro",
@@ -1404,8 +1403,7 @@
           "originY": 50,
           "subtitle": "By seizing cannon and dragging down the drawbridge on the fourteenth of July, armed citizens proved King Louis could no longer command his capital."
         }
-      ],
-      "audioHash": "14a82e7a857f"
+      ]
     },
     "aor_l1_cameo": {
       "mode": "cameo_intro",
@@ -1451,8 +1449,7 @@
           "originY": 52,
           "subtitle": "Seven thousand women forced Louis the Sixteenth back to Paris the next morning. From that day on, the monarchy was the crowd’s prisoner."
         }
-      ],
-      "audioHash": "52d628ea3ddc"
+      ]
     },
     "aor_l1_src": {
       "mode": "source_tour",
@@ -1498,8 +1495,7 @@
           "originY": 24,
           "subtitle": "Yet look at the title carved at the top: it names Rights of Man and Citizen. Women and enslaved colonial workers soon demanded their share."
         }
-      ],
-      "audioHash": "ed07bff3ca8b"
+      ]
     },
     "aor_l2_banner": {
       "mode": "banner_intro",
@@ -1547,8 +1543,7 @@
           "originY": 62,
           "subtitle": "Once France put its monarch beneath the guillotine blade, Britain, Spain, and Austria united against the Republic—pushing revolutionaries straight into the Terror."
         }
-      ],
-      "audioHash": "84546440a4e9"
+      ]
     },
     "aor_l2_cameo": {
       "mode": "cameo_intro",
@@ -1594,8 +1589,7 @@
           "originY": 50,
           "subtitle": "Her reward for demanding free speech and equal legal rights for women? Robespierre’s revolutionary tribunal sent her to the guillotine in November 1793."
         }
-      ],
-      "audioHash": "1b5c5cec396d"
+      ]
     },
     "aor_l2_src": {
       "mode": "source_tour",
@@ -1641,8 +1635,7 @@
           "originY": 50,
           "subtitle": "Although Napoleon later tricked and imprisoned him in France, Toussaint’s revolution forged independent Haiti in 1804—finishing what Paris started, yet feared."
         }
-      ],
-      "audioHash": "863ebc590663"
+      ]
     },
     "aor_l3_banner": {
       "mode": "banner_intro",
@@ -1689,8 +1682,7 @@
           "originY": 52,
           "subtitle": "In truth, Napoleon crossed the Saint-Bernard Pass bundled in a grey coat on a sure-footed mule. Five painted copies turned caution into legend."
         }
-      ],
-      "audioHash": "557d6e85cc9f"
+      ]
     },
     "aor_l3_cameo": {
       "mode": "cameo_intro",
@@ -1737,8 +1729,7 @@
           "originY": 55,
           "subtitle": "France claimed to spread liberty across Europe, yet brutal reprisals in Spain ignited guerrilla warfare that bled Napoleon’s finest armies dry."
         }
-      ],
-      "audioHash": "804df6b599a5"
+      ]
     },
     "aor_l3_src": {
       "mode": "source_tour",
@@ -1784,8 +1775,7 @@
           "originY": 55,
           "subtitle": "Horatio Nelson died below decks, yet destroying the combined French and Spanish fleet ended Napoleon’s invasion threat and locked Britain’s mastery of the seas."
         }
-      ],
-      "audioHash": "9474b284a1a4"
+      ]
     },
     "aor_l4_banner": {
       "mode": "banner_intro",
@@ -1832,8 +1822,7 @@
           "originY": 48,
           "subtitle": "From Paris to Vienna and Berlin, uprisings rattled thrones throughout 1848—yet Britain responded not with barricades, but mass petitions and cautious reform."
         }
-      ],
-      "audioHash": "9779d14c0e82"
+      ]
     },
     "aor_l4_cameo": {
       "mode": "cameo_intro",
@@ -1879,8 +1868,7 @@
           "originY": 50,
           "subtitle": "Conservative writers mocked her as a radical during the 1790s, yet Chartist daughters and twentieth-century suffragists built directly upon her words."
         }
-      ],
-      "audioHash": "6917ca2b8bde"
+      ]
     },
     "aor_l4_src": {
       "mode": "source_tour",
@@ -1926,8 +1914,7 @@
           "originY": 82,
           "subtitle": "While troops guarded London’s bridges, Chartist leader Feargus O’Connor cancelled the march to avoid bloodshed—proving British democracy moved by inches, not revolution."
         }
-      ],
-      "audioHash": "fd5b63ca4e71"
+      ]
     },
     "aor_l5_banner": {
       "mode": "banner_intro",
@@ -1974,8 +1961,7 @@
           "originY": 52,
           "subtitle": "Huge London crowds cheered seven processions into Hyde Park that Sunday—yet Prime Minister Asquith ignored the rally, convincing many suffragettes that peace had failed."
         }
-      ],
-      "audioHash": "0336558f0e7f"
+      ]
     },
     "aor_l5_cameo": {
       "mode": "cameo_intro",
@@ -2021,8 +2007,7 @@
           "originY": 50,
           "subtitle": "When bailiffs seized her diamond ring and pearl necklace at auction, fellow campaigners bought them straight back—turning British high society into front-page protest."
         }
-      ],
-      "audioHash": "cd3ddeb3994c"
+      ]
     },
     "aor_l6_banner": {
       "mode": "banner_intro",
@@ -2069,8 +2054,7 @@
           "originY": 50,
           "subtitle": "When Asquith torpedoed their compromise Conciliation Bill that November, window-smashing and arson returned within hours—triggering Britain’s fiercest militant wave."
         }
-      ],
-      "audioHash": "ffcf942d21e5"
+      ]
     },
     "aor_l6_cameo": {
       "mode": "cameo_intro",
@@ -2117,8 +2101,7 @@
           "originY": 50,
           "subtitle": "Newspaper photographers flooded Britain with images of silent crowds lining every balcony—turning one woman’s death into an unforgettable moral crisis for Parliament."
         }
-      ],
-      "audioHash": "3135d957b318"
+      ]
     },
     "aor_l6_src": {
       "mode": "source_tour",
@@ -2165,8 +2148,7 @@
           "originY": 48,
           "subtitle": "Did she step out to pin Votes for Women colours onto the royal horse, or intend to give her life? The photograph leaves the motive open."
         }
-      ],
-      "audioHash": "5d8eafcd1641"
+      ]
     },
     "aor_l7_banner": {
       "mode": "banner_intro",
@@ -2213,8 +2195,7 @@
           "originY": 55,
           "subtitle": "On the second of July 1928, Royal Assent lowered the female voting age to twenty-one—matching men on identical terms at last."
         }
-      ],
-      "audioHash": "45d53fabaf04"
+      ]
     },
     "aor_l7_cameo": {
       "mode": "cameo_intro",
@@ -2260,8 +2241,7 @@
           "originY": 50,
           "subtitle": "Her East End marches warned Parliament early: leaving poor and younger working women off the 1918 roll would never settle democracy fairly."
         }
-      ],
-      "audioHash": "7ab3e28d4375"
+      ]
     },
     "aor_l7_src": {
       "mode": "source_tour",
@@ -2307,8 +2287,7 @@
           "originY": 55,
           "subtitle": "Her quiet family portrait reminds us that suffrage campaigners lived full lives beyond prison hunger strikes—continuing to campaign against fascism abroad."
         }
-      ],
-      "audioHash": "ddd55a9b529e"
+      ]
     }
   }
 }

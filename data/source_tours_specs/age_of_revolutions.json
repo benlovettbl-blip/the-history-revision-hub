@@ -888,6 +888,55 @@
           "text": "Her quiet family portrait reminds us that suffrage campaigners lived full lives beyond prison hunger strikes—continuing to campaign against fascism abroad."
         }
       ]
+    },
+    {
+      "id": "aor_enq7_1918_act",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide (1918 Act)",
+      "matchSourceIds": [
+        "l7_war_1918_and_equal_vote_recto"
+      ],
+      "matchImageSubstrings": [
+        "l07_b3_act_1918_document"
+      ],
+      "title": "The Reform Act of 1918 — Contemporary Annotated Handbook",
+      "eyebrow": "Liberal Publication Department · London, 1918",
+      "image": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
+      "credit": "Title page of J. Renwick Seager, The Reform Act of 1918: Full Text, Annotated with Explanatory Notes (Liberal Publication Department, London, 1918; Wikimedia Commons / LSE Library, Public Domain).",
+      "watchQuestion": "Why did political parties rush out annotated guidebooks to the 1918 Reform Act—and why do Revisionists argue real equality still took ten more years?",
+      "beats": [
+        {
+          "id": "b0",
+          "label": "The 1918 Handbook Title",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 24,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.5,
+          "text": "Inspect the bold printed title of this 1918 Liberal Publication Department handbook: The Reform Act of 1918, Full Text, Annotated with Explanatory Notes. Within months of the Great War’s final year, Parliament officially ended the 1832 male-only lock."
+        },
+        {
+          "id": "b1",
+          "label": "Speaker’s Conference & Soldier Rules",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 56,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.5,
+          "text": "Look down the middle of the title page naming J. Renwick Seager, J. M. Robertson, and Sir W. H. Dickinson’s account of the Speaker’s Conference. Parties needed detailed handbooks because the Act first rewrote residency rules so millions of returning male soldiers aged 21—or 19 on active service—could vote."
+        },
+        {
+          "id": "b2",
+          "label": "Why 1928 Took Ten More Years",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 82,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.5,
+          "text": "Glance toward the 1918 London imprint and British Library of Political Science stamp below. Even in this landmark law, women faced an age-thirty and property bar—leaving young twenty-something Canary Girls shut out until the Equal Franchise Act of July 1928."
+        }
+      ]
     }
   ]
 }

@@ -345,7 +345,7 @@
     "uscr_r1_oklahoma_water_cooler_1939": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour: 1939 Oklahoma Water Cooler (0:55)",
+      "ctaLabel": "Audio Tour: 1939 Oklahoma Water Cooler (1:00)",
       "watchQuestion": "Inspect the printed sign, the paper cup, and the doors behind: how did everyday Jim Crow signs enforce separation before a single word was spoken?",
       "matchSourceIds": [
         "l1_jim_crow_brown_till_source_a"
@@ -358,21 +358,21 @@
       "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
       "audio": "/audio/source_tours/uscr_r1_oklahoma_water_cooler_1939.mp3",
       "credit": "Russell Lee, Segregated drinking water cooler at a streetcar terminal, Oklahoma City (July 1939, FSA / Library of Congress, Public Domain).",
-      "durationSec": 54.8,
+      "durationSec": 59.6,
       "beats": [
         {
           "id": "b0",
-          "label": "The Stark Printed Wall Sign",
+          "label": "The Printed Segregation Signs",
           "startSec": 0,
           "scale": 2,
           "originX": 78,
           "originY": 22,
-          "subtitle": "Start in the top-right corner with the dark framed sign reading COLORED. Jim Crow laws did not leave segregation to chance—state rules nailed permanent labels onto waiting rooms, stairs, and even drinking coolers."
+          "subtitle": "Start in the top-right corner with the printed wall sign dividing WHITE MEN and COLORED MEN—echoed by the Reserved for COLORED plate fixed directly onto the water cooler below. Jim Crow laws did not leave segregation to chance; state rules nailed permanent labels onto waiting rooms, stairs, and even drinking coolers."
         },
         {
           "id": "b1",
           "label": "Cup, Cooler & Separate Utility",
-          "startSec": 16.4,
+          "startSec": 23.7,
           "scale": 2.15,
           "originX": 62,
           "originY": 62,
@@ -381,14 +381,13 @@
         {
           "id": "b2",
           "label": "Everyday Architecture Behind Him",
-          "startSec": 35.8,
+          "startSec": 41.7,
           "scale": 1.65,
           "originX": 22,
           "originY": 48,
           "subtitle": "Look left toward the wooden doorframes inside the Oklahoma City terminal. Photographed by Russell Lee in July 1939, this streetcar station reveals why Brown v. Board in 1954 could not erase daily Southern segregation on paper alone."
         }
-      ],
-      "audioHash": "8949ac0bf411"
+      ]
     },
     "uscr_r2_parks_bus_diagram_1955": {
       "mode": "source_tour",
@@ -435,8 +434,7 @@
           "originY": 52,
           "subtitle": "Notice the rear door on the right. Bus drivers forced Black passengers to pay at the front, step back into the rain, and re-board from behind. Federal lawyers used this exact diagram in Browder v. Gayle to win integrated buses in 1956."
         }
-      ],
-      "audioHash": "db12bb0a5856"
+      ]
     },
     "uscr_r3_durham_sitin_1960": {
       "mode": "source_tour",
@@ -483,8 +481,7 @@
           "originY": 38,
           "subtitle": "Look behind the counter on the left: the row stands deserted because managers refused service rather than integrate. Guided soon after by Ella Baker into SNCC, calm sit-in teams cost Southern chain stores thousands of dollars until counters opened."
         }
-      ],
-      "audioHash": "b7877bc12944"
+      ]
     },
     "uscr_r4_birmingham_jail_1963": {
       "mode": "source_tour",
@@ -531,14 +528,13 @@
           "originY": 42,
           "subtitle": "Notice the watching officers and bystanders on the right. President John F. Kennedy later admitted this single image made him 'sick', helping persuade the White House to propose the sweeping Civil Rights Bill weeks later."
         }
-      ],
-      "audioHash": "8994aad8c8b1"
+      ]
     },
     "uscr_r5_edmund_pettus_1965": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour: Selma Edmund Pettus Bridge (1965) (0:59)",
-      "watchQuestion": "Compare the wall of white helmets and clubs in the foreground against the unarmed column topping the bridge behind: why did television cameras decide the outcome?",
+      "ctaLabel": "Audio Tour: Selma Edmund Pettus Bridge (1965) (0:58)",
+      "watchQuestion": "Compare the line of white-helmeted state troopers across the highway against the unarmed column topping the bridge behind: why did television cameras decide the outcome?",
       "matchSourceIds": [
         "l5_selma_voting_rights_source_c"
       ],
@@ -550,21 +546,21 @@
       "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
       "audio": "/audio/source_tours/uscr_r5_edmund_pettus_1965.mp3",
       "credit": "State troopers confronting voting-rights marchers on Edmund Pettus Bridge, Selma (7 March 1965, US Department of Justice / NARA, Public Domain).",
-      "durationSec": 58.8,
+      "durationSec": 57.5,
       "beats": [
         {
           "id": "b0",
-          "label": "The Foreground Wall of State Troopers",
+          "label": "White-Helmeted Troopers Across Highway 80",
           "startSec": 0,
           "scale": 1.95,
           "originX": 35,
           "originY": 62,
-          "subtitle": "Look first across the lower foreground of this Justice Department photo from 7 March 1965. A dense phalanx of Alabama state troopers stands shoulder to shoulder in riot helmets with wooden batons raised before a single step is taken."
+          "subtitle": "Look first across the lower foreground of this Justice Department photo from 7 March 1965. White-helmeted Alabama state troopers stand spaced in a blocking line across Highway 80, waiting beside patrol cars before a single step is taken."
         },
         {
           "id": "b1",
           "label": "Over the Arch: Unarmed Marchers",
-          "startSec": 19.5,
+          "startSec": 17.7,
           "scale": 2.2,
           "originX": 62,
           "originY": 40,
@@ -572,15 +568,14 @@
         },
         {
           "id": "b2",
-          "label": "Mounted Force & National TV Shock",
-          "startSec": 38.1,
+          "label": "Patrol Cars & National TV Shock",
+          "startSec": 34.9,
           "scale": 1.75,
           "originX": 82,
           "originY": 55,
-          "subtitle": "Glance right toward the waiting vehicles and mounted possemen standing ready along Highway 80. Minutes after this standoff, ABC cut into Sunday night television with footage of the Bloody Sunday charge, forcing Congress toward the August 1965 Voting Rights Act."
+          "subtitle": "Glance right toward the waiting patrol cars and white bystanders lining the roadside along Highway 80. Minutes after this standoff, troopers and Sheriff Jim Clark’s mounted posse charged; ABC cut into Sunday night television with Bloody Sunday footage, forcing Congress toward the August 1965 Voting Rights Act."
         }
-      ],
-      "audioHash": "e97c4611ff7c"
+      ]
     },
     "uscr_r6_mlk_malcolm_1964": {
       "mode": "source_tour",
@@ -627,8 +622,7 @@
           "originY": 55,
           "subtitle": "Look at the crowded corridor of photographers and reporters around them. Weeks later Malcolm X warned of 'The Ballot or the Bullet', while after 1965 King himself moved north into Chicago slums—proving both saw Southern laws could not heal northern poverty alone."
         }
-      ],
-      "audioHash": "5c65304cd700"
+      ]
     },
     "uscr_r7_bristol_march_1963": {
       "mode": "source_tour",
@@ -675,14 +669,13 @@
           "originY": 72,
           "subtitle": "Notice the British terraced shops and coats along the pavement. Inspired by Rosa Parks yet organised by Paul Stephenson, Roy Hackett, and Owen Henry, Bristol Omnibus ended its ban on 28 August 1963—the same day King spoke in Washington."
         }
-      ],
-      "audioHash": "c9196b42dd64"
+      ]
     },
     "uscr_cf_little_rock_1957": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Centrefold Tour A · Little Rock (1957) (0:53)",
-      "watchQuestion": "Look at the steel helmets, rifles, and classroom walk: what forced reluctant President Eisenhower to send federal soldiers to enforce school integration?",
+      "ctaLabel": "Centrefold Tour A · Little Rock (1957) (0:56)",
+      "watchQuestion": "Look at the steel helmets, Army convoy, and school entrance: what forced reluctant President Eisenhower to send federal soldiers to enforce school integration?",
       "matchSourceIds": [
         "l2_montgomery_little_rock_centrefold"
       ],
@@ -694,42 +687,41 @@
       "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
       "audio": "/audio/source_tours/uscr_cf_little_rock_1957.mp3",
       "credit": "Troops of the 101st Airborne Division escorting Black students at Central High School, Little Rock (September 1957, NARA, Public Domain).",
-      "durationSec": 52.9,
+      "durationSec": 55.7,
       "beats": [
         {
           "id": "b0",
-          "label": "Fixed Bayonets & Federal Paratroopers",
+          "label": "Federal Paratroopers & Convoy Escort",
           "startSec": 0,
           "scale": 2,
-          "originX": 30,
-          "originY": 52,
-          "subtitle": "Notice the combat-helmeted paratroopers gripping rifles beside school lockers in September 1957. After Governor Orval Faubus defied federal courts and white mobs attacked reporters, Eisenhower sent 1,000 elite soldiers of the 101st Airborne."
+          "originX": 28,
+          "originY": 56,
+          "subtitle": "Notice the combat-helmeted paratroopers beside the 101st Airborne jeep and US Army station wagon outside Little Rock Central High in September 1957. After Governor Orval Faubus defied federal courts and white mobs attacked reporters, Eisenhower sent 1,000 elite soldiers of the 101st Airborne."
         },
         {
           "id": "b1",
-          "label": "The Nine Teenagers in Neat School Clothes",
-          "startSec": 18.1,
-          "scale": 2.2,
+          "label": "Arriving Under Armed Guard",
+          "startSec": 21.5,
+          "scale": 2.15,
           "originX": 54,
-          "originY": 44,
-          "subtitle": "Look closely at the teenagers walking calmly up the stone staircase carrying school notebooks. Nine pupils integrated Central High under constant daily hostility until Ernest Green graduated in May 1958."
+          "originY": 52,
+          "subtitle": "Look closely at the Black teenagers stepping out from the Army car beneath the brick facade of Central High. Nine pupils integrated the school under constant daily hostility until Ernest Green graduated in May 1958."
         },
         {
           "id": "b2",
           "label": "1957 vs 1965: When Troops Arrived",
-          "startSec": 34.6,
+          "startSec": 39,
           "scale": 1.65,
           "originX": 78,
           "originY": 45,
           "subtitle": "Compare this 1957 scene with Selma eight years later in your centrefold: whether defending nine teenagers or 25,000 voting marchers, federal force moved only when local courage exposed crisis on world television."
         }
-      ],
-      "audioHash": "4c4a4e4f6ed9"
+      ]
     },
     "uscr_cf_selma_frontline_1965": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Centrefold Tour B · Selma to Montgomery (1965) (0:54)",
+      "ctaLabel": "Centrefold Tour B · Selma to Montgomery (1965) (0:58)",
       "watchQuestion": "Look along the linked arms stretching down Highway 80 two weeks after Bloody Sunday: how did ordinary families turn state terror into the 1965 Voting Rights Act?",
       "matchSourceIds": [
         "l5_selma_voting_rights_centrefold"
@@ -741,22 +733,22 @@
       "eyebrow": "Centrefold Compare B · Highway 80, March 1965",
       "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
       "audio": "/audio/source_tours/uscr_cf_selma_frontline_1965.mp3",
-      "credit": "Martin Luther King Jr., Coretta Scott King, Ralph Bunche, and civil rights leaders marching along Highway 80 (March 1965, LOC, Public Domain).",
-      "durationSec": 54.3,
+      "credit": "Martin Luther King Jr., Coretta Scott King, children, and civil rights marchers along the Selma to Montgomery route (March 1965, Library of Congress / Peter Pettus, Public Domain).",
+      "durationSec": 57.6,
       "beats": [
         {
           "id": "b0",
-          "label": "Locked Arms Across Races & Faiths",
+          "label": "Families & Leaders on the Front Line",
           "startSec": 0,
           "scale": 2.05,
           "originX": 52,
           "originY": 44,
-          "subtitle": "Study the front rank walking beneath white flower garlands: Dr King and Coretta Scott King link hands alongside UN Nobel laureate Ralph Bunche, clergy, nuns, and Black Alabama voters days after Bloody Sunday."
+          "subtitle": "Study the front rank marching together down the road: three children in striped jumpers step out alongside a white minister, Dr King in a cloth cap, and Coretta Scott King in pearls and a headscarf days after Bloody Sunday."
         },
         {
           "id": "b1",
           "label": "Highway 80 Crowd Behind the Leaders",
-          "startSec": 17.7,
+          "startSec": 20.9,
           "scale": 2.1,
           "originX": 22,
           "originY": 50,
@@ -765,14 +757,13 @@
         {
           "id": "b2",
           "label": "From 1957 Escort to 1965 Mass Victory",
-          "startSec": 35.4,
+          "startSec": 38.6,
           "scale": 1.65,
           "originX": 82,
           "originY": 58,
           "subtitle": "Compare this joyful column with the tense bayonets at Little Rock in 1957. Eight years of grassroots boycotts, sit-ins, and bravery turned lonely federal protection of nine pupils into 250,000 newly registered Black voters."
         }
-      ],
-      "audioHash": "3bc02ca9637e"
+      ]
     },
     "uscr_l1_banner": {
       "mode": "banner_intro",
@@ -816,8 +807,7 @@
           "originY": 82,
           "subtitle": "Peek at the tiny door directly beneath those stairs — ‘White Men Only’. When segregation was nailed into every street corner like this, why did 1954 and 1955 ignite mass anger?"
         }
-      ],
-      "audioHash": "f01065c99309"
+      ]
     },
     "uscr_l1_cameo": {
       "mode": "cameo_intro",
@@ -860,8 +850,7 @@
           "originY": 50,
           "subtitle": "In May 1954, his Brown v. Board victory declared segregated schools unlawful. Yet why did winning in court prove only the opening round?"
         }
-      ],
-      "audioHash": "a296c9970157"
+      ]
     },
     "uscr_l2_banner": {
       "mode": "banner_intro",
@@ -905,8 +894,7 @@
           "originY": 82,
           "subtitle": "In September 1957, armed state guards blocked nine Black students right at these front steps. How did a bus boycott and nine brave pupils force Washington to act?"
         }
-      ],
-      "audioHash": "9c742c344f5f"
+      ]
     },
     "uscr_l2_cameo": {
       "mode": "cameo_intro",
@@ -949,8 +937,7 @@
           "originY": 48,
           "subtitle": "When she refused to give up her middle-row seat, an entire community was ready overnight. How did ordinary walkers bring a segregated bus company to its knees?"
         }
-      ],
-      "audioHash": "4a50a15f3952"
+      ]
     },
     "uscr_l3_banner": {
       "mode": "banner_intro",
@@ -994,8 +981,7 @@
           "originY": 56,
           "subtitle": "On 1 February 1960, they sat politely at the lunch counter and refused to leave. Within weeks, thousands of students copied them — why did young people suddenly set the pace?"
         }
-      ],
-      "audioHash": "67fba0c11259"
+      ]
     },
     "uscr_l3_cameo": {
       "mode": "cameo_intro",
@@ -1038,8 +1024,7 @@
           "originY": 48,
           "subtitle": "‘Strong people don’t need strong leaders,’ she insisted. How did Baker’s grassroots belief transform sit-ins and Freedom Rides into a fearless national campaign?"
         }
-      ],
-      "audioHash": "a135f3b12a61"
+      ]
     },
     "uscr_l4_banner": {
       "mode": "banner_intro",
@@ -1083,8 +1068,7 @@
           "originY": 36,
           "subtitle": "Even the march’s full title demanded both jobs and freedom. How did Birmingham’s children and a quarter-million marchers here finally force a federal Civil Rights Bill?"
         }
-      ],
-      "audioHash": "774a626b835b"
+      ]
     },
     "uscr_l4_cameo": {
       "mode": "cameo_intro",
@@ -1127,8 +1111,7 @@
           "originY": 50,
           "subtitle": "Remembered most for his ‘I Have a Dream’ speech, King was also a shrewd tactician who knew television cameras could expose brutality to the entire world."
         }
-      ],
-      "audioHash": "751218edc2bc"
+      ]
     },
     "uscr_l4_src": {
       "mode": "source_tour",
@@ -1174,8 +1157,7 @@
           "originY": 56,
           "subtitle": "President Kennedy had feared riots and begged organisers to cancel. Instead, this disciplined, joyful sea of American flags on live television made blocking civil rights far harder for Congress."
         }
-      ],
-      "audioHash": "40df05668ce2"
+      ]
     },
     "uscr_l5_banner": {
       "mode": "banner_intro",
@@ -1219,8 +1201,7 @@
           "originY": 30,
           "subtitle": "The 1964 Civil Rights Act had already outlawed segregated cafes and hotels. So why did Black voters in Selma still face clubs, gas, and rigged tests just to register?"
         }
-      ],
-      "audioHash": "9137e72fc5e7"
+      ]
     },
     "uscr_l5_cameo": {
       "mode": "cameo_intro",
@@ -1263,8 +1244,7 @@
           "originY": 48,
           "subtitle": "In March 1965, Lewis walked at the very front across Selma’s Edmund Pettus Bridge — where state troopers fractured his skull on national television."
         }
-      ],
-      "audioHash": "58b465c570bb"
+      ]
     },
     "uscr_l5_src": {
       "mode": "source_tour",
@@ -1310,8 +1290,7 @@
           "originY": 74,
           "subtitle": "Now read the neat cursive below: Alice Irby of 1119 Morgan Alley, Selma — paying hard-earned cash on 29 January 1966 so nobody could keep her off the ballot."
         }
-      ],
-      "audioHash": "a45acbd03d6d"
+      ]
     },
     "uscr_l6_banner": {
       "mode": "banner_intro",
@@ -1355,8 +1334,7 @@
           "originY": 42,
           "subtitle": "Malcolm X smiles warmly down at King — yet sharply questioned turning the other cheek while northern cities boiled with poverty. Why did many Black Americans challenge non-violence after 1965?"
         }
-      ],
-      "audioHash": "1abd44ef8aa4"
+      ]
     },
     "uscr_l6_cameo": {
       "mode": "cameo_intro",
@@ -1399,8 +1377,7 @@
           "originY": 50,
           "subtitle": "Assassinated in February 1965, his insistence on Black pride and self-defence lit the fuse for Black Power — and changed how a whole generation saw freedom."
         }
-      ],
-      "audioHash": "b1f6f877cbed"
+      ]
     },
     "uscr_l6_src": {
       "mode": "source_tour",
@@ -1446,8 +1423,7 @@
           "originY": 75,
           "subtitle": "Now spot the bold pull-quote underneath: the white-run newspaper claimed the uprising had ‘less to do with race than with color TV sets’ — ignoring decades of housing segregation and police raids."
         }
-      ],
-      "audioHash": "0ae368518cdf"
+      ]
     },
     "uscr_l7_banner": {
       "mode": "banner_intro",
@@ -1491,8 +1467,7 @@
           "originY": 66,
           "subtitle": "Look at the double-decker bus glimpsed on the far left. Organised by local Caribbean campaigners inspired by Montgomery, how far did US Civil Rights connect with protest across Britain and the wider world?"
         }
-      ],
-      "audioHash": "3ed28f45b628"
+      ]
     },
     "uscr_l7_cameo": {
       "mode": "cameo_intro",
@@ -1535,8 +1510,7 @@
           "originY": 48,
           "subtitle": "Following the 1958 Notting Hill racist riots, Jones launched London’s first Caribbean Carnival to heal and unite communities — proving civil rights was always a transatlantic story."
         }
-      ],
-      "audioHash": "a5c5c0471425"
+      ]
     },
     "uscr_l7_src": {
       "mode": "source_tour",
@@ -1582,8 +1556,7 @@
           "originY": 48,
           "subtitle": "Bristol Omnibus surrendered on 28 August 1963 — the very day Martin Luther King spoke in Washington — helping pave the road to Britain’s first Race Relations Act in 1965."
         }
-      ],
-      "audioHash": "ec1ac966f51a"
+      ]
     }
   }
 }

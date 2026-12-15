@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:39:10.887Z",
+  "generatedAt": "2026-12-15T16:39:45.091Z",
   "totalSources": 1417,
   "verifiedCount": 1388,
   "sharedCount": 0,
@@ -179,7 +179,7 @@
       "caption": "",
       "context": "Backed by prominent MPs and even several wealthy conservative women writers like Mrs Humphry Ward, the Anti-Suffrage League ran rival branches nationwide.",
       "provenance": "Anti-Suffrage election/campaign poster, c. 1910 (John Hassall / National League for Opposing Woman Suffrage, Wikimedia Commons, Public Domain).",
-      "hinge_question": "Look closely at the crying baby, broken lamp, and kettle in Source D: what fear did anti-suffragists try to plant in male voters?",
+      "hinge_question": "Look closely at the scowling father, weeping children, smoking oil lamp, and wall notes in Source D: what fear did anti-suffragists try to plant in male voters?",
       "discussion_ideas": [
         "The poster warned male voters that giving women political rights would destroy homes, neglect children, and break men’s authority inside the family."
       ],
@@ -11446,7 +11446,7 @@
       "locationType": "Lesson Sources Drawer",
       "letter": "B",
       "title": "Source B (Official Diplomatic Accord): Protocol of Proceedings of the Crimea (Yalta) Conference (11 February 1945)",
-      "caption": "Official facsimile plate of the Declaration on Liberated Europe signed at Yalta, guaranteeing free and democratic elections across war-torn Europe.",
+      "caption": "Archival facsimile of the Big Three’s signed Yalta Agreement (11 February 1945, NARA), illustrating the formal diplomatic accords signed alongside the conference’s public Declaration on Liberated Europe.",
       "context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow.",
       "provenance": "Jointly drafted and signed by Stalin, Roosevelt, and Churchill at Livadia Palace, Yalta, on 11 February 1945.",
       "hinge_question": "Why did Stalin's definition of 'democracy' in Poland completely contradict what Churchill and Roosevelt expected when they signed this declaration?",
@@ -11499,15 +11499,15 @@
       "lessonTitle": "The Iron Curtain & The Berlin Blockade (1946–1949)",
       "locationType": "Lesson Sources Drawer",
       "letter": "A",
-      "title": "Source A (Archival Speech Manuscript): Winston Churchill’s \"Sinews of Peace\" Reading Copy (Fulton, 5 March 1946)",
-      "caption": "Facsimile of the reading copy of Winston Churchill’s historic address at Westminster College in Fulton, Missouri, coining the defining phrase of the Cold War.",
+      "title": "Source A (Broadcast Photograph & Speech): Winston Churchill’s \"Sinews of Peace\" Address (Fulton, 5 March 1946)",
+      "caption": "Photograph of British Opposition Leader Winston Churchill speaking in academic robes behind three microphones at Westminster College in Fulton, Missouri, on 5 March 1946, delivering the speech that coined the phrase 'Iron Curtain'.",
       "context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states.",
       "provenance": "Delivered in person by former British Prime Minister Winston Churchill at Westminster College, Fulton, Missouri, on 5 March 1946, with President Harry S. Truman seated beside him on the platform.",
       "hinge_question": "Why did Soviet newspapers immediately attack Churchill as a 'warmonger' following this speech?",
       "discussion_ideas": [
         "Churchill warned that Moscow had imposed total military, political, and police control across Eastern and Central Europe, completely cutting those captive nations off from Western democratic contact."
       ],
-      "expectedMedium": "Historical Document / Manuscript",
+      "expectedMedium": "Archival Photograph",
       "imagePath": "/images/cold_war/iron_curtain_churchill_speech_page.png",
       "exists": true,
       "fileSize": 304661,
@@ -11545,10 +11545,10 @@
       "lessonTitle": "The Iron Curtain & The Berlin Blockade (1946–1949)",
       "locationType": "Lesson Sources Drawer",
       "letter": "C",
-      "title": "Source C (Cartographic Operational Map): Allied Flight Corridors into Blockaded West Berlin (1948–1949)",
-      "caption": "Cartographic diagram of the three 20-mile-wide Allied air corridors crossing 110 miles of Soviet-occupied East Germany into West Berlin from West German airfields (Fuhlsbüttel/Hamburg, Bückeburg, and Rhein-Main/Frankfurt).",
+      "title": "Source C (Reference Map): Allied Occupation Zones & Berlin Airlift Corridors (1948–1949)",
+      "caption": "Historical reference map showing the four Allied occupation zones of Germany and the three 20-mile-wide air corridors linking British and American airfields into West Berlin across Soviet-occupied East Germany.",
       "context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties.",
-      "provenance": "Drawn by Allied Air Safety Centre navigators in Berlin, June 1948, establishing the designated flight corridors (Northern Corridor from Hamburg, Central Corridor from Bueckeburg/Hanover, Southern Corridor from Frankfurt).",
+      "provenance": "Modern reference map reconstructing the three 20-mile-wide Allied flight corridors agreed with Soviet authorities in 1945 and used during the 1948–1949 Berlin Airlift (Northern Corridor from Hamburg, Central Corridor from Hanover/Bückeburg, Southern Corridor from Frankfurt).",
       "hinge_question": "Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?",
       "discussion_ideas": [
         "Any aircraft drifting outside the strict 20-mile boundary faced Soviet fighter buzzing or anti-aircraft radar tracking, requiring flights every three minutes in all weather conditions."
@@ -11646,12 +11646,12 @@
       "locationType": "Lesson Sources Drawer",
       "letter": "D",
       "title": "Source D (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
-      "caption": "Declassified archival draft of President Kennedy’s urgent personal letter to Nikita Khrushchev, demanding that Soviet ships halt and warning against triggering an uncontrollable catastrophe.",
-      "context": "This remarkable letter revealed to Kennedy that Khrushchev was terrified of the crisis spiraling out of control. It opened the diplomatic path that allowed both sides to reach a face-saving compromise.",
-      "provenance": "Dictated by Soviet Premier Nikita Khrushchev in Moscow on the evening of 26 October 1962 and cabled urgently in cipher to the Soviet Embassy in Washington for delivery to JFK.",
-      "hinge_question": "Does Khrushchev’s emotional, unedited letter show a dangerous dictator backing down, or a terrified human being desperate to prevent a nuclear apocalypse?",
+      "caption": "Declassified archival draft of President Kennedy’s urgent letter to Nikita Khrushchev (24 October 1962), with handwritten ink edits setting the quarantine start time at 14:00 GMT and urging Soviet ships not to challenge the blockade.",
+      "context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
+      "provenance": "Typed and edited in ink at the White House on 24 October 1962—the morning the US naval quarantine around Cuba took effect at 14:00 GMT—and cabled urgently to Premier Nikita Khrushchev in Moscow.",
+      "hinge_question": "Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?",
       "discussion_ideas": [
-        "Khrushchev warned that escalating military ultimatums would pull the knot so tight that neither leader would be able to untie it, leaving war as the only horrific outcome."
+        "Kennedy stood firm by blaming Moscow for secretly sending missiles and insisting Soviet ships obey the OAS-backed quarantine, yet showed caution by calling for mutual prudence and giving Khrushchev time to issue new orders before 14:00 GMT."
       ],
       "expectedMedium": "Historical Document / Manuscript",
       "imagePath": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
@@ -11692,10 +11692,10 @@
       "locationType": "Lesson Sources Drawer",
       "letter": "D",
       "title": "Source D (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
-      "caption": "A US Army combat engineer 'tunnel rat' armed with a flashlight and pistol prepares to descend into a concealed trapdoor of the vast Củ Chi subterranean guerrilla tunnel network during Operation Cedar Falls (1967).",
+      "caption": "A US Army combat engineer works at a concealed entrance shaft of the Củ Chi guerrilla tunnel network during Operation Cedar Falls (January 1967), using canvas demolition satchels and firing cord to collapse the underground passage.",
       "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
       "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
-      "hinge_question": "Why did cramped underground tunnels and pistol-armed \"tunnel rats\" turn America’s huge firepower advantage into a deadly stalemate?",
+      "hinge_question": "Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?",
       "discussion_ideas": [
         "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies."
       ],
@@ -11884,17 +11884,17 @@
       "locationType": "Lesson Sources Drawer",
       "letter": "D",
       "title": "Source D (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
-      "caption": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the American flag and the Lunar Module Eagle.",
+      "caption": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the planted American flag and the Lunar Module Eagle (AS11-40-5875).",
       "context": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism.",
       "provenance": "Photographed on colour film with a modified 70mm Hasselblad camera on the lunar surface on 20 July 1969; broadcast live to 650 million viewers worldwide.",
       "hinge_question": "Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?",
       "discussion_ideas": [
         "It proved overwhelming American technological, industrial, and economic superiority over the Soviet Union before a global television audience of over 600 million people."
       ],
-      "expectedMedium": "Archival Photograph",
-      "imagePath": "/images/cold_war/apollo_11_aldrin_moon.jpg",
+      "expectedMedium": "Cartographic Map / Plan",
+      "imagePath": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
       "exists": true,
-      "fileSize": 632300,
+      "fileSize": 485372,
       "status": "VERIFIED",
       "flags": []
     },
