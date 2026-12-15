@@ -2612,7 +2612,7 @@ window.UNIT_DATA = {
       "prologue_audio": "/audio/lessons/usa/lesson_1_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "In the early 1950s, seventeen Southern states and Washington DC enforced racial separation by law under the Supreme Court's 1896 Plessy ruling. Behind the legal claim of equal treatment lay run-down Black schools, denied votes, and a rising demand to dismantle Jim Crow."
+      "prologue": "By 1950, Black families across the American South lived in a society divided sharply by colour. Judges claimed separate rules were fair, leaving Black citizens to ask how to defeat a system backed by white power."
     },
     {
       "id": "lesson_1_2",
@@ -4339,7 +4339,7 @@ window.UNIT_DATA = {
       "banner_caption": "Little Rock Central High School in Little Rock, Arkansas — the national flashpoint of the September 1957 school desegregation crisis between Governor Orval Faubus and President Dwight D. Eisenhower (Carol M. Highsmith Archive, Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_1_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In 1951, Oliver Brown and the NAACP challenged segregated public schooling in Topeka, backing their legal case with psychological doll tests on Black children. Yet winning a landmark Supreme Court ruling soon collided with fierce Southern defiance that threatened the authority of federal law."
+      "prologue": "In the early 1950s, Black children still walked past smart white classrooms to reach cramped, poorly funded schools. Even if judges struck down unfair school rules in court, nobody knew whether Southern states would ever obey them."
     },
     {
       "id": "lesson_1_3",
@@ -6623,7 +6623,7 @@ window.UNIT_DATA = {
       "banner_caption": "Sanctuary and wooden pulpit of the historic Dexter Avenue Baptist Church in Montgomery, Alabama, where Dr Martin Luther King Jr. served as pastor while leading the 1955–1956 Montgomery Bus Boycott (Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_1_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "On 1 December 1955 in Montgomery, Alabama, seamstress and NAACP secretary Rosa Parks refused to surrender her bus seat and was arrested under city law. That evening, Black women activists printed 52,000 leaflets, launching a community stand against humiliating daily segregation."
+      "prologue": "By autumn 1955, school court rulings had not stopped the daily insults Black riders faced on Southern transport. One cold evening's stand would soon test whether a whole Black town could hold firm against white city power."
     },
     {
       "id": "lesson_1_4",
@@ -8975,7 +8975,7 @@ window.UNIT_DATA = {
       "banner_caption": "Brick ruins of Bryant’s Grocery and Meat Market and Mississippi Freedom Trail marker in Money, Leflore County, Mississippi, visited by fourteen-year-old Emmett Till in August 1955.",
       "prologue_audio": "/audio/lessons/usa/lesson_1_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Within weeks of the 1954 Brown ruling, white bankers, planters, and politicians across Mississippi organised White Citizens' Councils to defend segregation through economic pressure. Alongside lost jobs and evictions, escalating racial terror tested whether federal promises could protect ordinary Black families in the South."
+      "prologue": "As Black protests gained ground in the mid-1950s, fierce anger grew among groups sworn to keep old racial lines. Facing lost jobs and deadly threats, ordinary Black families wondered if Washington would ever step in to protect them."
     },
     {
       "id": "lesson_2_1",
@@ -10775,7 +10775,7 @@ window.UNIT_DATA = {
       "banner_caption": "Historic storefront of the F. W. Woolworth building in Greensboro, North Carolina—preserved today as the International Civil Rights Centre & Museum—where four North Carolina A&T freshmen launched the February 1960 lunch counter sit-in movement.",
       "prologue_audio": "/audio/lessons/usa/lesson_2_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "On 1 February 1960, four Black college students sat quietly at a whites-only Woolworth's lunch counter in Greensboro, North Carolina, refusing to leave. Their disciplined defiance sparked youth-led protests across the South, daring white authorities and cautious federal leaders to respond."
+      "prologue": "By 1960, slow court battles and fierce white backlash left a younger generation impatient for faster change across the South. Young campaigners soon turned to bold public protests, daring local police and cautious leaders in Washington to take a stand."
     },
     {
       "id": "lesson_2_2",
@@ -12527,7 +12527,7 @@ window.UNIT_DATA = {
       "banner_caption": "The steel-arch Edmund Pettus Bridge spanning the Alabama River in Selma, Alabama—where state troopers and sheriff’s posses attacked peaceful voting-rights marchers on \"Bloody Sunday\" (7 March 1965), galvanising passage of the Voting Rights Act.",
       "prologue_audio": "/audio/lessons/usa/lesson_2_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "In April 1963, Martin Luther King and the SCLC targeted Birmingham, Alabama, after quiet talks in Albany had drawn scant press attention. Confronting Bull Connor's police in a deeply segregated city endangered young marchers, yet promised to expose Jim Crow on television."
+      "prologue": "By spring 1963, brave street protests had shaken Southern buses, yet Jim Crow laws still ruled major towns. Leading peaceful marches into hostile white strongholds risked grave harm, yet campaigners hoped TV pictures might force Congress to act."
     },
     {
       "id": "lesson_2_3",
@@ -14259,7 +14259,7 @@ window.UNIT_DATA = {
           "teacher_guidance": "BBC News interview and archival report exploring Tommie Smith and John Carlos's 1968 Mexico City Olympics Black Power salute and the fierce domestic backlash they faced."
         }
       ],
-      "prologue": "By the mid-1960s, Black residents in northern ghettos grew frustrated as Southern legal victories failed to end poverty, police abuse, or daily racism. Speaking from the Nation of Islam, Malcolm X challenged non-violent integration and sparked a fierce debate over pride, self-defence, and strategy."
+      "prologue": "Even as new laws ended Southern signs by 1965, millions of Black families elsewhere still faced deep poverty. Rising anger in crowded cities sparked a fierce debate over whether peaceful protests could ever win real power and safety."
     },
     {
       "id": "lesson_2_4",
@@ -16694,7 +16694,7 @@ window.UNIT_DATA = {
       "banner_caption": "Armed U.S. federal soldiers guarding the intersection of 7th and N Streets NW beside smouldering ruins in Washington, D.C. during the nationwide urban uprisings triggered by the assassination of Dr Martin Luther King Jr. (8 April 1968, Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_2_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "Five days after the 1965 Voting Rights Act passed, a rough arrest in Watts, Los Angeles, sparked six days of deadly street unrest. Even without Southern Jim Crow signs, northern and western cities exposed deep anger that civil rights laws had yet to resolve."
+      "prologue": "By August 1965, bright hopes from new laws clashed with grim housing, jobless youth, and harsh policing in American cities. As fury threatened to boil over, campaigners faced a stark test of whether non-violence could still heal a divided nation."
     },
     {
       "id": "lesson_3_1",
@@ -18440,7 +18440,7 @@ window.UNIT_DATA = {
           "teacher_guidance": "Edexcel GCSE revision breakdown of the 1954 French defeat at Dien Bien Phu, the 17th Parallel Geneva partition, and growing US financial and military commitment to South Vietnam."
         }
       ],
-      "prologue": "After Vietnamese forces defeated France at Dien Bien Phu in 1954, the Geneva Accords temporarily divided Vietnam along the 17th Parallel pending 1956 elections. Fearing a communist victory across Southeast Asia, President Eisenhower backed a fragile southern leader whose rule soon alienated his own people."
+      "prologue": "While Americans clashed over civil rights in 1954, Cold War fears pulled Washington deep into Southeast Asia. Fearing communism would spread across the region, US leaders sought a local ally strong enough to hold the line."
     },
     {
       "id": "lesson_3_2",
@@ -20275,7 +20275,7 @@ window.UNIT_DATA = {
       "banner_caption": "Captain John J. Herrick (Commander Destroyer Division 192, left) and Commander Herbert L. Ogier (Commanding Officer, right) in battle helmets aboard the destroyer USS Maddox (DD-731) following the Gulf of Tonkin Incident (13 August 1964).",
       "prologue_audio": "/audio/lessons/usa/lesson_3_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "prologue": "After Ngo Dinh Diem's murder in November 1963, ten military governments rose and fell in Saigon within eighteen months as southern army desertions mounted. Facing an expanding Vietcong insurgency, President Johnson confronted a fateful choice ahead of the 1964 election."
+      "prologue": "By late 1963, chaos in South Vietnam left America's new leader, Lyndon Johnson, trying to prop up a failing ally. With rebel forces gaining ground before an election, Johnson faced a hard choice between pulling back and deeper US war."
     },
     {
       "id": "lesson_3_3",
@@ -22628,7 +22628,7 @@ window.UNIT_DATA = {
       "prologue_audio": "/audio/lessons/usa/lesson_3_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "Outgunned by American jets, helicopters, and artillery after 1965, Vietcong fighters dressed as rice farmers and struck from hidden village trails at night. By fighting within metres of US patrols, guerrillas threatened to turn America's vast firepower against its own troops."
+      "prologue": "Once US combat troops poured into Vietnam in 1965, Washington expected modern weapons to beat a much poorer foe. Yet across thick jungle and rice fields, hidden fighters threatened to turn America's vast war machine into a deadly trap."
     },
     {
       "id": "lesson_3_4",
@@ -25090,7 +25090,7 @@ window.UNIT_DATA = {
           "teacher_guidance": "Archival explainer showing why the January 1968 Tet Offensive was a tactical military defeat for communist forces yet a decisive political shock that shattered US public trust."
         }
       ],
-      "prologue": "On 30 January 1968, during the Lunar New Year truce, eighty thousand communist troops launched surprise attacks across more than a hundred South Vietnamese cities. Although US forces crushed the assault militarily, shocking television scenes shattered Washington's optimistic claims and reshaped American strategy."
+      "prologue": "By early 1968, half a million American troops were in Vietnam while Washington still claimed victory lay around the corner. One sudden shock would soon test whether American voters still trusted their leaders or wanted a way out of war."
     },
     {
       "id": "lesson_4_1",
@@ -27414,7 +27414,7 @@ window.UNIT_DATA = {
           "teacher_guidance": "Focused overview of Daniel Ellsberg's 1971 leak of the classified Pentagon Papers and how revelations of government deception deepened anti-war opposition across America."
         }
       ],
-      "prologue": "By the late 1960s, colour television carried uncensored footage of helicopter raids, burning villages, and body bags into ninety percent of American homes every evening. As college students gained draft deferments while working-class youths fought overseas, anger at home began fracturing national unity."
+      "prologue": "As fighting dragged past 1968, rising troop deaths overseas began to shake daily life in American towns. Grim news and growing doubts soon filled quiet homes, turning grief into bitter anger that split the nation."
     },
     {
       "id": "lesson_4_2",
@@ -29146,7 +29146,7 @@ window.UNIT_DATA = {
           "teacher_guidance": "Comprehensive GCSE lesson reviewing Cold War patriotism, Nixon's November 1969 'Silent Majority' appeal, the 1970 Hard Hat Riots, congressional hawks, and the 1972 election."
         }
       ],
-      "prologue": "Despite noisy anti-war marches on evening television, millions of older American voters feared communist expansion across Asia and backed US troops overseas. When mass peace protests filled cities in autumn 1969, President Nixon appealed past campus critics to a quieter, conservative public."
+      "prologue": "While loud campus protests filled the evening news after 1968, demonstrators did not speak for every American home. As street clashes split towns, leaders waited to see if quieter voters would join critics or back the White House."
     },
     {
       "id": "lesson_4_3",
@@ -30865,7 +30865,7 @@ window.UNIT_DATA = {
           "teacher_guidance": "Animated historical narrative tracing US troop withdrawal after the 1973 Paris Peace Accords, North Vietnam's 1975 offensive, Operation Frequent Wind, and the fall of Saigon."
         }
       ],
-      "prologue": "With official four-party talks in Paris deadlocked over minor rules, Henry Kissinger began secret villa negotiations with North Vietnamese diplomat Le Duc Tho in August 1969. Reaching an American exit deal meant bargaining behind Saigon's back, risking the survival of South Vietnam's government."
+      "prologue": "By 1972, war-weary voters wanted US soldiers brought home, yet heavy fighting still raged across Vietnam. Trying to strike an exit deal meant trading with bitter enemies while putting South Vietnam's weak government at grave risk."
     },
     {
       "id": "lesson_4_4",
@@ -33300,7 +33300,7 @@ window.UNIT_DATA = {
       "prologue_audio": "/audio/lessons/usa/lesson_4_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "prologue": "By late 1974, oil price shocks and deep US aid cuts left South Vietnam's army short of fuel, spare parts, and artillery shells. Confident Washington would stay out after Watergate, Hanoi prepared a decisive spring invasion that exposed twenty years of fragile American strategy."
+      "prologue": "Once American combat troops left and Congress curbed White House war powers, South Vietnam stood almost alone in 1974. As Hanoi weighed a final strike, a larger puzzle remained over why the world's richest superpower could not win."
     }
   ],
   "keyStage": "GCSE",

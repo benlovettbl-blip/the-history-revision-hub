@@ -356,7 +356,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Analyse how First World War defeats, economic hardship, and political mismanagement eroded Tsar Nicholas II’s autocratic authority by early 1917."
       ],
-      "prologue": "When war began in August 1914, patriotic crowds cheered Tsar Nicholas II outside Petrograd’s Winter Palace. Within two brutal winters, shattering defeats, five million casualties, and shortages of boots and shells turned early loyalty into deepening fury against the crown.",
+      "prologue": "In 1914, Russia's old crown entered a vast fight expecting firm support from all classes. Yet draining a weak state in brutal battle soon tested whether royal rule could last.",
       "banner_image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
       "banner": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
       "hero_image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
@@ -1816,7 +1816,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Trace the eight-day escalation in Petrograd from Putilov lockouts and Women’s Day marches to the garrison mutiny and Nicholas II’s abdication."
       ],
-      "prologue": "Bitter winter frosts gripped Petrograd in February 1917, stalling supply locomotives and emptying city bakeries of flour. When locked-out steelworkers joined women textile marchers demanding bread on frozen streets, a centuries-old monarchy faced a sudden test of survival.",
+      "prologue": "By early 1917, long war strain and bare shelves pushed Russia's capital close to breaking point. As fierce protests filled the icy roads, an old royal house faced a sudden fight to survive.",
       "banner_image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
       "banner": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
       "hero_image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
@@ -3201,7 +3201,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Evaluate how Dual Control, Soviet Order Number 1, the decision to continue WWI, and the Kornilov Revolt destroyed the Provisional Government’s authority."
       ],
-      "prologue": "On 2 March 1917, twelve unelected Duma deputies formed a temporary Provisional Government to bridge Russia toward nationwide Constituent Assembly elections. Yet privileged ministers shared uneasy authority with the workers’ and soldiers’ Petrograd Soviet, leaving an anxious country unsure who truly ruled.",
+      "prologue": "With the Tsar gone, Russia entered spring without a monarch for the first time in centuries. Yet rival claims to rule and an ongoing war soon tested whether divided leaders could hold power.",
       "banner_image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
       "banner": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
       "hero_image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
@@ -4589,7 +4589,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain how Lenin’s April Theses, recovery after the July Days, and Trotsky’s Military Revolutionary Committee enabled the Bolshevik seizure of power in October 1917."
       ],
-      "prologue": "In early April 1917, exiled Bolshevik leader Vladimir Lenin stepped off a sealed train at Petrograd’s Finland Station into glaring searchlights. Rejecting cautious compromise with Russia’s temporary ministers, Lenin’s bold call for peace, bread, and land stunned rivals and allies alike.",
+      "prologue": "By spring 1917, angry troops and hungry townsfolk were losing faith in weak rulers who kept fighting. Into this chaos stepped a bold Marxist ready to reject compromise and drive his party towards revolt.",
       "banner_image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
       "banner": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
       "hero_image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
@@ -6388,7 +6388,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain how early Bolshevik decrees built support, why Lenin shut down the Constituent Assembly, and why the Treaty of Brest-Litovsk divided Russia."
       ],
-      "prologue": "Taking office on 26 October 1917, Lenin’s Sovnarkom cabinet won swift support with decrees promising exhausted soldiers peace and peasants noble land. Yet alongside popular reforms came press bans and outlawed rivals, testing how far Bolshevik rule would go.",
+      "prologue": "Seizing the Winter Palace in late autumn gave power to a small socialist movement ringed by foes. Now its leaders faced a hard choice between ruling by consent or force while ending a ruinous war.",
       "banner_image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
       "banner": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
       "hero_image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
@@ -7830,7 +7830,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Analyse the causes and nature of the Civil War, evaluate Trotsky’s Red Army leadership and foreign intervention, and explain why the Reds defeated the Whites."
       ],
-      "prologue": "By May 1918, anger over peace terms, grain seizures, and a closed parliament erupted when armed Czech troops seized the Trans-Siberian Railway. Soon Red forces faced White generals, rebellious peasant armies, and foreign troops in a brutal struggle across Russia’s vast rail network.",
+      "prologue": "By spring 1918, a costly peace deal and communist rule had turned bitter foes against Moscow. As armed rivals gathered on every side, the fragile new state entered a fierce struggle to survive.",
       "banner_image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
       "banner": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
       "hero_image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
@@ -9304,7 +9304,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain the Red Terror and execution of the Romanovs, analyse War Communism’s effects and unpopularity, and evaluate why the Kronstadt Mutiny and Politburo centralisation reshaped Soviet power."
       ],
-      "prologue": "In summer 1918, advancing enemy forces, an attempt on Lenin’s life, and lost Ukrainian grain pushed Bolshevik survival to the edge. Turning to Cheka executions and harsh state control, Moscow risked breaking the loyalty of workers and soldiers alike.",
+      "prologue": "In summer 1918, enemy armies squeezed Red lands from all sides while city food supplies failed. To win at any cost, party chiefs chose brutal control, risking revolt by the very people they led.",
       "banner_image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
       "banner": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
       "hero_image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
@@ -10769,7 +10769,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Evaluate the reasons for and effects of the New Economic Policy, and assess how far Bolshevik policies transformed the lives of women, education and culture by 1924."
       ],
-      "prologue": "By March 1921, peasant revolts, city strikes, and the Kronstadt Mutiny proved War Communism had wrecked output and alienated ordinary Russians. Calling his New Economic Policy \"one step backward to take two steps forward\", Lenin permitted private trade—sparking fierce debate over revolutionary ideals.",
+      "prologue": "Winning the war left Soviet Russia broken, hungry, and facing sharp revolts from weary townsfolk. Healing a ruined land forced rulers to weigh pure Marxist goals against urgent needs and social change.",
       "banner_image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
       "banner": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
       "hero_image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
@@ -12636,7 +12636,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Compare the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev and Bukharin, and explain how Stalin outmanoeuvred every rival to emerge as sole leader by 1929."
       ],
-      "prologue": "When Vladimir Lenin died in January 1924 without a named heir, senior Bolsheviks hid his secret Testament warning against Joseph Stalin’s \"unlimited authority\". With charismatic rivals underestimating the quiet General Secretary, a fierce contest opened for Soviet leadership.",
+      "prologue": "As the young Soviet Union steadied after years of crisis, its towering founder neared the end of his life. With strong rivals split over Russia's path, a ruthless contest loomed over who would claim full rule.",
       "banner_image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
       "banner": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
       "hero_image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
@@ -14084,7 +14084,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain the reasons for and nature of the 1930s purges, analyse the NKVD, Gulag labour camps, show trials and purges of the armed forces, and evaluate their devastating consequences."
       ],
-      "prologue": "By late 1934, harsh Soviet policies stirred quiet unease inside the Communist Party, surfacing when Leningrad chief Sergei Kirov outpolled Stalin at congress. After an assassin shot Kirov dead that December, Stalin used emergency arrest decrees to turn suspicion into nationwide fear.",
+      "prologue": "Having crushed every rival by the early 1930s, the Soviet chief stood at the peak of his power. Yet fear of betrayal inside the ruling ranks soon threatened to turn doubt into a deadly hunt for traitors.",
       "banner_image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "banner": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "hero_image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
@@ -15517,7 +15517,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Examine how Stalin’s regime controlled media, arts and religion via censorship and socialist realism, analyse the New Constitution of 1936, and assess the Cult of Stalin."
       ],
-      "prologue": "Across 1930s Soviet cities and farms, wired loudspeakers and state newspapers broadcast glowing boasts while concealing famine and industrial breakdowns. Alongside secret-police fear, Stalin’s regime harnessed art, faith, and law to capture every citizen’s mind.",
+      "prologue": "During the 1930s, secret police arrests alone could not win true support across a vast union of millions. To gain active backing, the regime set out to rule not just public duty, but every private thought.",
       "banner_image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
       "banner": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
       "hero_image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
@@ -16975,7 +16975,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain how 1930s schools returned to strict discipline and state propaganda, assess youth groups like Pioneers and Komsomol, and examine how Stalin rewrote Soviet history."
       ],
-      "prologue": "Between 1931 and 1935, Soviet schools swapped relaxed classrooms for strict uniforms, exams, and posters thanking Comrade Stalin for a happy childhood. Spreading literacy while dictating belief, the state aimed to mould loyal young minds across every republic.",
+      "prologue": "While posters and radio reshaped adult culture in the 1930s, Moscow turned its gaze towards the young. Teaching millions to read meant opening fresh minds, yet the regime demanded blind faith in one set truth.",
       "banner_image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
       "banner": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
       "hero_image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
@@ -18834,7 +18834,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain why Stalin ended the NEP for collectivisation and mechanisation, analyse the brutal war on kulaks, and evaluate the 1932–33 Famine in Ukraine."
       ],
-      "prologue": "Between 1928 and 1929, Stalin abruptly ended Lenin’s New Economic Policy to feed growing factory cities and export grain for foreign machinery. Forcing peasants to merge family strips into state collectives soon met fierce resistance across the countryside.",
+      "prologue": "In the late 1920s, most Russian peasants still farmed small family plots with wooden ploughs and old ways. Forcing rural villages to give up private land and grain soon risked sparking fierce revolt across the countryside.",
       "banner_image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
       "banner": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
       "hero_image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
@@ -20275,7 +20275,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Analyse the reasons for rapid industrialisation, explain how Gosplan directed three Five-Year Plans, weigh genuine successes against serious failures, and evaluate the Stakhanovite Movement."
       ],
-      "prologue": "In 1928, Soviet iron and coal lagged far behind Western powers, prompting Stalin to warn the USSR risked being crushed within ten years. Turning to central Gosplan quotas, Moscow launched a relentless industrial drive that pushed workers to the limit.",
+      "prologue": "As grain seizures shook the countryside, Moscow staked all on turning a farming land into a factory giant. Pushing output to record highs promised modern strength, yet breakneck haste risked waste, chaos, and bitter human cost.",
       "banner_image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "banner": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "hero_image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
@@ -21699,7 +21699,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Compare living and working conditions in rapidly growing Soviet towns and collective-farm countryside, and evaluate how Stalinist policies affected distinct social groups."
       ],
-      "prologue": "From 1926, millions of peasants flooded booming Soviet cities, squeezing into shared kommunalki flats or freezing barracks beside new steelworks. While planners prioritised blast furnaces over housing, citizens faced strict rationing, queues, and tightening rules at work and home.",
+      "prologue": "As giant works rose across the Soviet land in the 1930s, working families paid the daily price of growth. Behind loud boasts of shared progress, life tested whether citizens gained real comfort or faced harsher want.",
       "banner_image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "banner": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "hero_image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
@@ -23169,7 +23169,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain why Stalin reversed 1920s radical policies via the 1936 Family Code, evaluate changes in women’s employment and political position, and examine persecution of ethnic minorities up to 1941."
       ],
-      "prologue": "By the early 1930s, crowded flats, easy divorces, and famine had left homeless orphans roaming Soviet streets as birth rates plunged. Abolishing the women’s department and turning back toward traditional motherhood, Stalin’s regime still demanded millions more female hands in factories and fields.",
+      "prologue": "Fast social change shook Soviet life in the 1930s, straining working families and ethnic groups alike. Needing women in jobs while curbing freedom, the Kremlin soon ruled private homes and diverse cultures tightly.",
       "banner_image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
       "banner": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
       "hero_image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",

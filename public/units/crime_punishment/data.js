@@ -2118,7 +2118,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Around the year 1000, nine out of ten English people farmed small villages without salaried police or county jails. Keeping the King’s Peace across scattered shires forced royal codes to rely on neighbours policing neighbours and blood-money tariffs instead of prisons.",
+      "prologue": "At the dawn of the eleventh century, scattered English hamlets lay miles apart behind forests and fens. When theft or murder struck, distant kings had to catch culprits and stop fierce cycles of private revenge.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_1_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3491,7 +3491,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "After 1066, King William and roughly ten thousand Normans ruled two million resentful English subjects from stone-and-timber castles. Facing secret ambushes and angry villagers, Norman kings invented harsh new offences that turned collective fines and peasant hunting into bitter battles over authority.",
+      "prologue": "The sudden conquest of autumn 1066 toppled native kings and placed armed foreign barons over uneasy shires. Outnumbered by sullen locals, the new regime had to crush secret resistance and stamp royal control onto daily life.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_1_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4873,7 +4873,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Crowned in 1154 after civil war, King Henry II sought to curb quarrelsome barons and replace messy local manor customs across the shires. By sending travelling royal judges onto fixed circuits, the Crown began binding central power directly to town and village policing.",
+      "prologue": "By the mid-twelfth century, years of bitter fighting had left proud lords running patchwork manors across the countryside. Restoring firm order meant bringing growing towns under one crown system while keeping wealthy elites on the king's side.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_1_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -6252,7 +6252,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "In the early thirteenth century, the Catholic Church owned a fifth of England’s wealth and barred royal courts from trying clergy accused of theft or murder. While bishops favoured spiritual penance over hanging, angry kings saw sacred sanctuaries shielding violent felons from justice.",
+      "prologue": "Across medieval towns and villages, towering stone cathedrals stood beside the crown's new courts as a rival source of power. While kings demanded one rule for all subjects, bishops fiercely guarded ancient sacred rights that shielded suspects from the gallows.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_1_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7637,7 +7637,7 @@ const crimePunishmentData = {
           "channel": "The History Revision Hub"
         }
       ],
-      "prologue": "Across early modern England, petty theft changed little, yet Henry VIII’s 1534 break with Rome fused royal authority directly to religious belief. As successive Tudor rulers reversed official faith between 1547 and 1558, ordinary subjects suddenly risked execution simply for praying wrongly.",
+      "prologue": "As the sixteenth century dawned, English parishes still followed the Pope in Rome as their ancestors had for ages. When royal politics tore that old faith apart, ordinary subjects faced a deadly choice between crown loyalty and true belief.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_2_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -9013,7 +9013,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Between 1500 and 1600, England’s population nearly doubled while sheep enclosures and closed monasteries drove landless families onto country highways. Alarmed by sensational pamphlets about secret beggar gangs, wealthy magistrates began treating jobless poverty itself as a dangerous crime.",
+      "prologue": "Across Tudor shires, dusty country lanes and crowded market towns filled with ragged drifters hunting for work and bread. Nervous landowners saw these rootless travellers as a dangerous threat, sparking a sharp clash between harsh punishment and local relief.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_2_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -10392,7 +10392,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "When King James I renewed Catholic recusancy fines in 1604, disillusioned gentleman Robert Catesby recruited Guy Fawkes to strike Parliament at its State Opening. After an anonymous warning reached Lord Monteagle, terrified Protestant rulers answered treason with brutal public deterrence and overseas exile.",
+      "prologue": "After the last Tudor queen died, a Scottish king rode south to rule a tense nation split by faith. Bitter plots soon shook Stuart rule, forcing frightened leaders to search for harsher ways to crush hidden threats.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_2_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11764,7 +11764,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "During the Middle Ages, Church courts handled minor magic calmly, until Tudor and Stuart laws turned witchcraft into a hanging offence. When Civil War halted royal assize circuits across East Anglia in 1645, wartime fear and hungry parishes gave self-appointed witchfinders deadly power.",
+      "prologue": "In the dark 1640s, civil war tore eastern England apart, leaving scared villages short of food and order. As wild panic over hidden evil spread, local folk faced a grim test when bold hunters took charge.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_2_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13138,7 +13138,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "After 1700, wealthy travellers carrying gold guineas along dark turnpike roads outside London became prime targets for pistol-armed horsemen. Even after Parliament threatened road robbers with the gallows, unpaid parish constables struggled to stop banditry until changing streets and banks transformed Britain.",
+      "prologue": "After 1700, growing trade filled Georgian Britain with richer merchants, busy ports, and lonely coaching tracks far from town watchmen. Yet fierce laws struggled to stop bold gangs whose daring offences often won quiet backing from ordinary communities.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_3_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -14519,7 +14519,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "As Enlightenment science spread after 1660, educated judges stopped blaming storms and illness on Satanic pacts, turning magic claims into petty fraud by 1736. Yet even as superstition faded, nervous landowners in the 1830s forged fresh legal weapons against organised farmworkers.",
+      "prologue": "From the 1730s to the 1830s, shifting ideas and restless rural parishes reshaped what British rulers saw as dangerous. While old fears faded from courts, anxious landowners sought fresh legal tools to silence poor workers who dared to organise.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_3_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15920,7 +15920,7 @@ const crimePunishmentData = {
           "channel": "The History Revision Hub"
         }
       ],
-      "prologue": "In 1749, London magistrate Henry Fielding faced soaring street robbery armed only with unpaid parish constables and corrupt thief-takers. Paying six honest runners from Bow Street marked a modest gamble that slowly grew into Britain’s first professional uniformed police and detective force.",
+      "prologue": "By the 1740s, packed London lanes swarmed with thieves while ageing town watchmen failed to guard dark streets. Yet hiring trained officers scared Britons who feared state spies, forcing leaders to prove steady patrols kept folk free.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_3_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -17294,7 +17294,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "By 1810, over two hundred offences carried the death penalty, yet rowdy scaffold crowds mocked public hangings while juries acquitted petty thieves. With American colonies closed and typhus choking river hulks, reformers and politicians faced an urgent search for punishments that truly worked.",
+      "prologue": "By the early 1800s, foul cells, rotting ship hulks, and wild public hangings showed a justice system in crisis. As gallows crowds mocked harsh laws, rulers clashed with reformers over whether jails should break convicts or mend lives.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_3_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -18670,7 +18670,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Since 1900, everyday stealing has remained Britain’s commonest offence, yet mass car ownership, supermarkets, and home computers opened fresh opportunities for thieves and smugglers. As border duties, motorways, and online banking multiplied, governments constantly redrew the boundary between old crimes and new ones.",
+      "prologue": "After the old queen died, fast engines, crowded cities, and global trade reshaped daily life across British streets. As inventions raced ahead and habits shifted, lawmakers argued over which fresh dangers to ban and what to drop.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_4_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -20052,7 +20052,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Since 1900, salaried police forces have grown far beyond unarmed foot beats, yet rising crime still pushed Cheshire villagers in 1982 to revive neighbourly vigilance. From women constables to forensic laboratories, modern policing balanced public trust against rapid scientific specialisation.",
+      "prologue": "Faced with fast getaway cars and sprawling suburbs, post-1900 constables could no longer patrol their beats on foot alone. As crime rates climbed and public trust wavered, forces had to balance clever science with friendly street ties.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_4_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -21441,7 +21441,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "When Britain introduced conscription in 1916, sixteen thousand pacifists refused to fight, facing hostile military tribunals and brutal hard labour. By 1939, however, shame over First World War prison deaths pushed ministers to rethink how the state treated both objectors and prisoners.",
+      "prologue": "Through two global wars and packed jails, modern Britain wrestled with a hard choice over who belonged behind bars. Leaders had to weigh public anger and national needs against growing calls to treat rebels and youngsters fairly.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_4_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -22824,7 +22824,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Although early twentieth-century laws spared children from the gallows, hanging remained mandatory for adult murderers until mid-century miscarriages shook public trust. After Timothy Evans was executed in 1950, a fatal 1952 Croydon rooftop shooting brought Britain’s capital punishment debate to breaking point.",
+      "prologue": "Even after two world wars changed British life, the hangman's noose still waited inside quiet jail yards for killers. When grim court errors shook public trust, leaders faced a fierce fight between angry voters and groups seeking mercy.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_4_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -24411,7 +24411,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Just east of London’s wealthy financial district lay Whitechapel, where soot-stained rookeries crammed nine people into damp, partitioned rooms sharing one outdoor tap. Even when philanthropists cleared slums to build model flats in 1881, the poorest residents remained trapped outside their gates.",
+      "prologue": "In the late 1880s, a short walk from rich stone banks lay a grim East End parish wrapped in damp fog. Reformers hoped cleaner streets and charity could rescue desperate families, yet crushing rents kept trapping the poorest in dangerous alleys.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_5_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -25998,7 +25998,7 @@ const crimePunishmentData = {
       },
       "video": [],
       "extra_videos": [],
-      "prologue": "Apart from breweries and rail yards, Whitechapel offered few steady factory wages, forcing hundreds of dockers to fight each dawn for a few hours’ work. Packed into fourpenny lodging houses alongside newcomers, desperate poverty quickly sharpened suspicion across cramped East End streets.",
+      "prologue": "Inside those packed East End lanes, crowds of tired drifters and hungry folk fought each dawn for bread and shelter. Sharp rivalry for scarce coins and cheap beds soon bred deep mistrust between older locals and strangers fleeing hate abroad.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_5_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -27662,7 +27662,7 @@ const crimePunishmentData = {
         "key_distinction": "Never confuse **H Division** (Metropolitan Police uniform beat constables under Home Secretary Henry Matthews) with the **City of London Police** (independent force policing Mitre Square inside the Square Mile).",
         "limitations": "Lacked fingerprints (adopted 1901), blood-grouping, or crime-scene cordons; buried under hundreds of hoax letters like *\"Dear Boss\"*; and suffered deep working-class hostility after the 1887 *\"Bloody Sunday\"* clash."
       },
-      "prologue": "By 1885, barely fourteen hundred Metropolitan constables patrolled Greater London’s five million residents at any one hour, while Whitechapel’s H Division worked under bitter public distrust. Fresh from a 1877 detective scandal and Whitehall crackdowns, officers struggled to control London’s roughest streets.",
+      "prologue": "Keeping order in those rough East End lanes fell to lone constables in thick wool coats with wooden truncheons. Facing angry crowds, hidden courts, and stern orders from Whitehall, local patrols fought a tough battle for control and trust.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_5_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -29314,7 +29314,7 @@ const crimePunishmentData = {
         "key_distinction": "Explain BOTH sides in Q2(a)/Q1 answers: the Vigilance Committee showed genuine local solidarity and pressure on Matthews, **yet** its noisy torchlit patrols and private rewards frequently hindered quiet CID surveillance.",
         "limitations": "Patrols carried no powers of arrest, scared suspects off before plainclothes officers could observe them, and attracted sensational hoax letters such as the *\"From Hell\"* package mailed to George Lusk."
       },
-      "prologue": "Between August and November 1888, five brutal murders in Whitechapel pushed Inspector Abberline’s detectives to try crime-scene sketches, photographs, and thousands of interviews. Yet split police borders, frenzied newspapers, and surviving paperwork still raise hard questions about why the killer escaped.",
+      "prologue": "In the dark autumn of 1888, a string of savage killings plunged London's East End into panic and worldwide headlines. Under fierce public glare, stretched detectives hunted an unseen killer while leaving behind tangled paper trails for future historians.",
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_5_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

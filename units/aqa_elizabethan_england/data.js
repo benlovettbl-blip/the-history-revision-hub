@@ -1734,7 +1734,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Taking the English throne in 1558, twenty-five-year-old Elizabeth I had already survived her mother’s execution and eight weeks inside the Tower of London. Inheriting a fragile, suspicious kingdom, she had to turn royal court spectacle and carefully rationed favours into lasting authority.",
+      "prologue": "On a crisp autumn day, a young Tudor princess rode into London to take a fragile throne. With proud lords watching her every step, the new queen had to win loyalty without giving up power.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3022,7 +3022,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "While Elizabeth’s royal court dazzled foreign guests, daily governance fell to a slimmed-down council of nineteen ministers meeting almost daily at Whitehall. Balancing ambitious advisers against occasional parliaments and distant county magistrates tested how smoothly one queen could command an entire realm.",
+      "prologue": "Beyond the gilded palace gates, no single Tudor ruler could run an entire kingdom alone. Turning her will into order meant keeping rival advisers, bold MPs, and distant county leaders firmly in step.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4322,7 +4322,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In sixteenth-century England, ruling as an unmarried queen defied law, custom, and preachers who doubted a woman could command soldiers or outwit kings. Pressured to wed before sudden illness left the crown heirless, Elizabeth faced a choice that risked losing royal sovereignty itself.",
+      "prologue": "Once Elizabeth settled onto the throne, rival courts waited eagerly to see which prince would win her hand. Yet choosing a husband risked handing England away, while staying single left the crown without an heir.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -5599,7 +5599,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "By the late 1590s, death had stripped an ageing, childless Elizabeth of her closest lifelong advisers while war and four failed harvests strained the realm. Inside Whitehall, bitter rivals scrambled for royal favour, pushing late Tudor stability toward an explosive crisis at court.",
+      "prologue": "After three decades of rule, an ageing, childless monarch faced costly war and bitter winter harvests. Inside Whitehall, younger rivals fought fiercely for favour, pushing the crown’s grip on power to breaking point.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -6994,7 +6994,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Elizabethan society held that God fixed every person inside a strict ladder, from velvet-clad nobles dining on spiced venison down to smoky two-room cottages. Yet as ambitious landowners bought former monastery estates, rising fortunes tested whether prosperity truly reached across the kingdom.",
+      "prologue": "Across England’s shires, sharp contrasts divided grand stone halls from cramped cottages with smoky earthen floors. Yet as abbey lands changed hands, rising fortunes raised hard questions about who truly shared in Tudor wealth.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -8342,7 +8342,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In early Elizabethan London, wandering players performed inside noisy inn yards while city authorities worried fiercely about rowdy apprentices and spreading plague. When officials banned public plays inside the walls in 1574, ingenious actor-managers faced an unexpected chance to reinvent English entertainment.",
+      "prologue": "In Tudor towns and London’s bustling streets, working people looked eagerly for lively escapes from hard labour. As noisy crowds flocked to travelling players, worried city rulers wondered how far public fun should go.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -9739,7 +9739,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Between 1540 and 1600, England’s population surged past four million while food prices quadrupled and landowners fenced open fields for profitable sheep. Driven onto dusty roads without work or parish shelter, wandering families forced Tudor lawmakers to rethink why poverty was spreading.",
+      "prologue": "While rich landowners rebuilt fine homes, growing bands of hungry families tramped Tudor roads seeking work and bread. Fearing unrest, towns and rulers faced a stark choice between harsh punishment and organised care.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11083,7 +11083,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "When disputes with Catholic Spain closed vital wool markets in the Netherlands during the 1560s, London merchants urgently sought new ocean routes. Armed with printed atlases, brass astrolabes, and sleeker warships, daring English captains launched voyages that blended trade, plunder, and human exploitation.",
+      "prologue": "For centuries, island sailors kept near home waters while rival empires claimed the world’s vast oceans. Now daring captains steered into uncharted seas, chasing silver and distant markets at a dark human price.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -12432,7 +12432,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Inheriting a realm bruised by violent religious swings under Edward VI and Mary I, Elizabeth crafted a careful Protestant settlement in 1559. For a decade most subjects conformed quietly, yet lingering Catholic loyalties and foreign schemes threatened whether compromise could survive.",
+      "prologue": "Inside Tudor parish churches, families still recalled years of torn prayer books, altered shrines, and martyrs’ fires. Seeking peace, the Queen offered one middle path, yet loyalty to Rome and crown soon clashed.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13779,7 +13779,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Returning from Geneva after Mary I’s burnings, zealous English reformers insisted Elizabeth’s new Church had stopped halfway toward true scripture. From plain clerical gowns to demands for sweeping church reform, stubborn disputes soon tested how much dissent the Queen would tolerate.",
+      "prologue": "Even as Rome’s anger mounted, devout English exiles sailed home eager to finish cleansing their nation’s faith. When their strict ideals jarred with bishops and royal rules, the Queen had to decide how much dissent to allow.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15082,7 +15082,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In May 1568, a deposed Scottish queen slipped across the English border seeking protection from her royal cousin Elizabeth. Carrying a strong claim to England’s throne and fierce Catholic backing, this unwelcome guest confronted Whitehall with a nineteen-year dilemma of custody, loyalty, and treason.",
+      "prologue": "Driven from her own northern realm, a Catholic cousin fled south across the border begging for shelter. Holding a rival claim to the throne, this royal guest trapped Elizabeth between mercy and survival.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -16429,7 +16429,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "By 1585, decades of maritime raids, religious hatred, and Spanish victories across the nearby Netherlands had pushed England and King Philip II to open war. Gathering 130 warships to ferry an invasion army across the Channel, Madrid staked everything on toppling Elizabeth’s Protestant crown.",
+      "prologue": "By 1585, years of hidden raids and bitter hatred finally pushed London and Madrid into open war. As giant warships massed to cross the Channel, a small island kingdom braced to fight for its life.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -17829,7 +17829,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Elizabethan stone halls, garden castles, and coastal battlefields offer far more than scenic backdrops; they preserve Tudor power, faith, and ambition in physical form. Examining location, design, and key figures across these historic sites reveals how terrain and architecture shaped an entire age.",
+      "prologue": "From windswept seas to grand stone castles and quiet town shelters, real places still guard Tudor England’s past. Yet turning brick, garden, and shoreline into sharp proof means asking whose pride or fear shaped each setting.",
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_13_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

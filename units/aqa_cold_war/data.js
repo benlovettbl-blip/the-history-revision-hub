@@ -1846,7 +1846,7 @@ export default {
           }
         ]
       },
-      "prologue": "In early 1945, British, American, and Soviet armies closed in on Berlin as wartime allies bound together by Hitler’s aggression. With Nazi Germany nearing collapse, deep ideological distrust between capitalism and communism threatened to tear their fragile partnership apart before peace even began.",
+      "prologue": "As Hitler’s rule crumbled in spring 1945, Allied armies closed in on Berlin from east and west. Once their common enemy fell, rival capitalist and communist leaders faced a bitter test of whether wartime trust could survive peace.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3314,7 +3314,7 @@ export default {
           }
         ]
       },
-      "prologue": "On 5 March 1946, Winston Churchill stepped onto a Missouri college stage as Soviet armies still occupied the ruined capitals of Eastern Europe. Warning that Moscow was sealing off half a continent, he forced a war-weary West to confront Stalin’s growing reach.",
+      "prologue": "By early 1946, Soviet troops still held the ruined towns of Eastern Europe months after peace returned. As Stalin tightened control over those states, Western leaders faced a stark choice over how to answer Moscow.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4762,7 +4762,7 @@ export default {
           }
         ]
       },
-      "prologue": "In February 1947, a bankrupt, snowbound Britain informed Washington it could no longer afford troops defending Greece and Turkey against communist pressure. Forced to abandon isolation, the United States faced an urgent choice over whether American money and power could hold back Soviet expansion.",
+      "prologue": "By 1947, empty shelves and a bitter winter left Western Europe struggling while communist support grew. With Britain too broke to guard weak allies alone, Washington had to decide whether to step in or stay out.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -6216,7 +6216,7 @@ export default {
           }
         ]
       },
-      "prologue": "In June 1948, Western allies launched a new currency across their German zones without consulting Moscow, leaving Berlin deep inside Soviet-held territory. When Stalin shut every road, railway, and canal into the western sectors, the West faced an agonising choice between retreat and war.",
+      "prologue": "By spring 1948, West Berlin sat like a lonely island deep inside Soviet-held land. As Western leaders pushed ahead with money and trade reforms, Stalin weighed how hard he dared strike back.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7551,7 +7551,7 @@ export default {
           }
         ]
       },
-      "prologue": "On 1 October 1949, Mao Zedong proclaimed a communist republic in Beijing, bringing a quarter of humanity into Moscow’s orbit alongside a newly tested Soviet bomb. Across the divided Korean peninsula nearby, two rival regimes stood ready to turn Cold War rivalry into open warfare.",
+      "prologue": "By autumn 1949, Cold War tension reached far beyond Berlin into troubled lands across East Asia. As communist forces gained ground, rival powers faced a sharp test of whether Asian clashes would trigger wider war.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -8942,7 +8942,7 @@ export default {
           }
         ]
       },
-      "prologue": "After 1945, French troops fought an exhausting guerrilla war to hold colonial rule in Indochina against Ho Chi Minh’s forces. Fearing a domino chain of communist victories across Asia, Washington edged closer to a distant conflict that neither Paris nor its allies could win.",
+      "prologue": "While eyes stayed fixed on Korea, a fierce revolt against foreign rule burned in Southeast Asia’s jungles. Fearing one loss could topple whole regions, Washington weighed how far to back a fading empire.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -10297,7 +10297,7 @@ export default {
           }
         ]
       },
-      "prologue": "When the Soviet Union tested its first atomic bomb in August 1949, America’s four-year nuclear monopoly vanished overnight. Locked in mutual terror, both superpowers soon raced to build deadlier weapons, rival alliances, and rockets that pushed rivalry from Europe’s borders into outer space.",
+      "prologue": "By the 1950s, Cold War strength was no longer judged only by troops and tanks along borders. Afraid of falling behind, both capitals poured vast wealth into proving which side owned sharper minds and greater reach.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11692,7 +11692,7 @@ export default {
           }
         ]
       },
-      "prologue": "Stalin’s death in March 1953 raised hopes of a gentler Cold War as Nikita Khrushchev preached peaceful coexistence and denounced his predecessor’s crimes. Yet any promise of relaxed Soviet control soon collided with popular anger in Eastern Europe and suspicious skies above superpower diplomacy.",
+      "prologue": "In early 1953, a sudden power shift inside the Kremlin offered a rare break from years of rigid fear. Yet warmer talk of peace soon tested how much dissent Moscow would allow and how far rivals dared trust.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13114,7 +13114,7 @@ export default {
           }
         ]
       },
-      "prologue": "Throughout the 1950s, millions of skilled East Germans slipped through Berlin’s open subways and streets to escape shortages and secret-police rule. As this relentless exodus drained communist authority, Nikita Khrushchev issued ultimatums that pushed divided Berlin to the brink of a fresh superpower crisis.",
+      "prologue": "By 1961, after summit talks collapsed, Europe’s deepest Cold War fault line still ran right through divided Berlin. As thousands fled across open streets each week, Moscow faced mounting alarm while Western troops refused to leave.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -14500,7 +14500,7 @@ export default {
           }
         ]
       },
-      "prologue": "In January 1959, Fidel Castro toppled a pro-American dictator on the island of Cuba, just ninety miles from the Florida coast. As Washington cut trade ties and plotted covert revenge, Castro’s turn toward Moscow planted Cold War confrontation directly on America’s doorstep.",
+      "prologue": "By the late 1950s, Washington trusted nearby rulers to keep Soviet power far away from its coasts. Yet rebel anger in neighbouring Cuba soon threatened to bring superpower clashes within sight of the United States.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15917,7 +15917,7 @@ export default {
           }
         ]
       },
-      "prologue": "By late 1967, twenty years of rigid planning had left Czechoslovakia’s proud factories stagnating and Prague students marching against shortages. When loyal communist reformer Alexander Dubček promised socialism with a human face, Moscow had to decide how much freedom an ally could tolerate.",
+      "prologue": "By late 1967, anger was rising in Prague as people tired of strict rules, bare shelves, and silent presses. When new voices inside the party promised reform, Moscow faced a hard test over how much freedom an ally could keep.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -17349,7 +17349,7 @@ export default {
           }
         ]
       },
-      "prologue": "By 1968, both superpowers possessed enough nuclear missiles to obliterate each other several times over, while proxy wars and border clashes raged from Vietnam to China. Caught between rising military costs and fierce human-rights criticism, rival leaders quietly began searching for safer rules of coexistence.",
+      "prologue": "As the 1960s closed, Washington and Moscow still stood locked in fear with vast weapons aimed at every city. Tired of constant crises yet slow to trust, rival leaders wondered whether bitter foes could finally set safer limits.",
       "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

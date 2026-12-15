@@ -1777,7 +1777,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "On 5 January 1066, King Edward the Confessor died beside Westminster Abbey leaving an opulent kingdom and no direct heir. With conflicting deathbed promises and three ambitious rivals eyeing the crown, England stood days away from a brutal succession war.",
+      "prologue": "By midwinter 1066, England stood rich in silver and farmland, yet its childless throne faced an empty future. With rival lords at home and abroad eyeing the crown, one sudden crisis could tear the kingdom apart.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3130,7 +3130,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In September 1066, King Harold II dashed 190 miles north to crush Viking invaders at Stamford Bridge in bloody hand-to-hand fighting. Barely three days later, changing winds carried Duke William’s Norman fleet onto an unguarded Sussex shore, forcing another gruelling march south.",
+      "prologue": "By autumn 1066, England’s new king watched two horizons at once while sea winds held rival fleets at bay. Forced to defend both coasts with one weary army, he faced a desperate race across the country.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4480,7 +4480,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Crowned on Christmas Day 1066, King William commanded fewer than ten thousand Normans ruling roughly two million hostile English subjects. Faced with surging regional rebellions and heavy taxes, the conquerors had to improvise fast timber forts and ruthless control to survive.",
+      "prologue": "Winning a single battle on the south coast had handed Duke William a crown, not a peaceful kingdom. Across shires that had never seen his soldiers, angry subjects and restless nobles waited to test the conqueror’s grip.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -5833,7 +5833,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Ruling both England and Normandy kept King William constantly crossing the Channel to fight French rivals while defending his English crown. Holding two realms together demanded reliable regents, bulging silver treasuries, and shrewd royal rewards that prevented mighty barons from turning rebel.",
+      "prologue": "By the late 1070s, open revolts had faded, yet the Crown still had to run lands on both sides of the sea. Keeping proud barons loyal and choosing the next king would soon test royal power and family peace to the limit.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7188,7 +7188,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "After 1066, King William claimed personal ownership of every English acre and parcelled estates out to roughly two hundred loyal barons. Binding warriors to the throne through oaths, knight service, and manor rents reshaped who held wealth and power across England.",
+      "prologue": "Winning castles and wars could not keep a small foreign elite in power forever without control of the countryside. Turning conquered fields into a strict chain of oaths and service would decide who held wealth, muscle, and freedom.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -8536,7 +8536,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Pre-1066 England already possessed Europe’s tightest local policing, with shire courts, hundred courts, and village tithing groups tracking suspects. Keeping Anglo-Saxon machinery intact while adding Norman battle trials and forest bans soon handed the new Crown unprecedented reach.",
+      "prologue": "Owning the land meant little unless the Crown could also catch lawbreakers, count every coin, and enforce royal will. Blending trusted old customs with harsh new penalties would soon spark quiet anger and give the throne unmatched reach.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -9880,7 +9880,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Norman barons needed English estates profitable rather than ruined, so village plough teams and open-field strips kept turning much as before 1066. Yet beneath familiar farming seasons and English bailiffs, new foreign lords and harsher rents quietly tested ordinary peasant freedom.",
+      "prologue": "Far from royal castles and great courts, nine out of ten people spent their lives working the soil. Under new masters who spoke a strange tongue, ordinary folk soon discovered how much of their old world actually survived.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11224,7 +11224,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Before 1066, barely five per cent of English people lived inside walled trading burhs like London, Winchester, and York. Though early castle building cleared hundreds of timber homes, Norman peace and new fortress boroughs soon sparked dramatic urban growth.",
+      "prologue": "Beyond the quiet fields lay bustling market streets and river ports that held only a tiny slice of the population. Once the dust of invasion settled, fresh trade and new rules would test whether cramped boroughs sank or thrived.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -12573,7 +12573,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Before 1066, England boasted stone parish churches and devout native bishops, yet papal reformers in Rome viewed English clergy with alarm. Accusations of married priests and pluralist bishops gave King William and Archbishop Lanfranc a righteous reason to remake the Church.",
+      "prologue": "Having seized castles, fields, and towns, the conquerors turned toward the faith that guided every English soul from cradle to grave. Proud local customs stood firm, yet Rome and the new king saw flaws that begged for sweeping reform.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13928,7 +13928,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "By 1086, bishops and monasteries owned roughly a quarter of all English land, serving the Norman Crown as judges, regents, and warriors. Sweeping aside smaller Saxon minsters, newly appointed Norman prelates prepared to stamp their authority across England in towering stone.",
+      "prologue": "Once foreign prelates took charge of England’s great sees, they commanded vast incomes and sat close to the throne. Eager to prove their lasting authority, they set out to awe townsfolk and guide every parish across the realm.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15277,7 +15277,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Under William I, England kept polite yet firm boundaries against reforming popes, paying Peter’s Pence while refusing feudal homage to Rome. When irreverent William Rufus inherited the throne and needed fast silver, Crown–Papacy harmony broke into open clash.",
+      "prologue": "Even as great churches rose across England, no one had settled who held the final word over the realm’s clergy. When a reckless new ruler faced a devout scholar over coin and duty, Crown and Rome edged toward open conflict.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -16627,7 +16627,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Before 1066, roughly sixty English monasteries followed relaxed Benedictine ways and acted as proud strongholds of native resistance and relics. Replacing Saxon abbots with Continental reformers would spark bitter cloister clashes before igniting an extraordinary monastic revival.",
+      "prologue": "While kings and popes argued over power, dozens of wealthy cloisters across the shires still beat to an older rhythm. Forcing foreign priors and strict overseas vows inside those quiet walls would test whether proud houses bent or broke.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -18030,7 +18030,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Norman battlefields, stone keeps, and priories offer physical clues to how a tiny elite conquered and governed medieval England. Reading terrain, stonework, and function together tests whether real Norman sites match the tidy claims of royal chroniclers.",
+      "prologue": "Across hills, rivers, and towns, the medieval world still leaves physical clues in earthworks, thick stone walls, and quiet ruins. Proving how one real site reveals wider conquest, power, or faith separates a vague tour from a top exam answer.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_13_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

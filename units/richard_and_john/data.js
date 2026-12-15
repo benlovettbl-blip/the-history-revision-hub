@@ -1696,7 +1696,7 @@ export default {
           }
         ]
       },
-      "prologue": "In law, every acre of twelfth-century England belonged to the Crown, granted downward through kneeling oaths of homage in return for mounted knights. Alongside that land pyramid stood the Catholic Church, binding kings and peasants alike through fear of Hell and parish obedience.",
+      "prologue": "In 1189, life across the realm ran on strict duties linking the king, great barons, and poor ploughmen. Yet keeping order over distant shires and stone abbeys tested how much loyalty land, fear, and faith could command.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3012,7 +3012,7 @@ export default {
           }
         ]
       },
-      "prologue": "Anointed with holy chrism oil at Westminster, a medieval English king swore to defend the realm, shield the Church, and deliver honest justice. When old Henry II died defeated in July 1189, those sacred duties passed to a rebel son whose rule would split Europe.",
+      "prologue": "At the top of that feudal pyramid sat one ruler whose word could make or break a family's fortune. Yet when a crown changed hands, fierce rivalries and personal flaws could quickly turn loyal nobles against the throne.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4327,7 +4327,7 @@ export default {
           }
         ]
       },
-      "prologue": "Ruling England while fighting abroad tested Angevin administration to its limit, especially after arrogant Chancellor William Longchamp was expelled in 1191. Whether governed by Richard I’s trusted ministers or watched by a restless King John at home, Crown survival hinged on sheriffs and silver.",
+      "prologue": "Winning the throne was only half the fight, since paying courts, castles, and armies demanded endless silver. As wars abroad drained the royal purse, raising enough coin without angering proud barons strained the Crown's hold on every shire.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -5810,7 +5810,7 @@ export default {
           }
         ]
       },
-      "prologue": "Nine out of ten subjects under Richard and John laboured on open village strips, paying fees to grind grain at the lord’s mill. Yet inside walled towns, runaway peasants could win freedom within a year—while royal-protected Jewish lenders faced deadly jealousy from indebted nobles.",
+      "prologue": "Behind the Crown's search for tax money lay a bustling world of harvests, market stalls, and borrowed silver. While hard labour bound most families to the soil, rising debts and bitter hatred placed whole communities in deadly peril.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7152,7 +7152,7 @@ export default {
           }
         ]
       },
-      "prologue": "In late-twelfth-century Europe, knights knelt in stone naves to sew woollen crosses onto their shoulders, fusing pilgrimage with papal holy war. When grim riders reported Jerusalem’s fall in 1187, Pope Gregory VIII offered full forgiveness of sins—testing who in England would sacrifice everything.",
+      "prologue": "Late in 1187, grim news from the Levant swept through English parish churches and royal halls alike. Answering Rome's urgent call to fight overseas meant risking wealth, kin, and life itself for an unseen reward.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -8462,7 +8462,7 @@ export default {
           }
         ]
       },
-      "prologue": "After Saladin shattered the Christian field army at Hattin and captured Jerusalem in 1187, King Richard I hurried east seeking glory, relics, and his family’s honour. Yet long before sighting the Holy City, bitter personal quarrels with France’s King Philip II threatened Christian unity.",
+      "prologue": "After draining England's treasury to fund his fleet, King Richard I sailed east for the Levant in 1190. Far from home in scorching desert heat, the warrior monarch would test how much his famed courage could truly win.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -9813,7 +9813,7 @@ export default {
           }
         ]
       },
-      "prologue": "Sailing from Acre in October 1192, Richard I dared not land at French ports where vengeful enemies waited to trap him. Shipwrecked along the Adriatic and disguised as a plain pilgrim near Vienna, England’s warrior king let one careless servant’s gold betray his royal secret.",
+      "prologue": "Once the eastern truce ended in late 1192, the Lionheart hurried home before rivals could snatch his lands. Yet taking a hidden path by winter seas soon plunged both king and realm into a sudden crisis.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11298,7 +11298,7 @@ export default {
           }
         ]
       },
-      "prologue": "Freed in 1194, Richard I fought five relentless years to win back border castles lost to France’s Philip II, crowning his effort with cliff-top Chateau Gaillard. Once Richard died and John inherited an empty treasury, holding Normandy against Paris became a desperate gamble.",
+      "prologue": "Once silver bought the king's freedom in spring 1194, his French lands lay wide open to attack. Holding those prized duchies over the next ten years would push royal cash, stone walls, and nerves to breaking point.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -12612,7 +12612,7 @@ export default {
           }
         ]
       },
-      "prologue": "When Canterbury’s archbishop died in 1205, King John expected to pick a loyal royal servant just as his father and brother had done. Instead, rival monks appealed to assertive Pope Innocent III, sparking a bitter clash that silenced church bells across thousands of English parishes.",
+      "prologue": "After losing his French lands in 1204, the king still leaned on senior clergy to help run the realm. Yet one sharp row over who picked England's chief priest soon pitted royal pride against Rome's vast might.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13959,7 +13959,7 @@ export default {
           }
         ]
       },
-      "prologue": "Losing Normandy in 1204 trapped King John inside England without continental tax revenues to fund French wars. Demanding eleven heavy scutages, crushing feudal fines, and noble children as court hostages, John steadily turned proud barons from loyal vassals into desperate conspirators.",
+      "prologue": "Cut off from rich overseas estates, a cornered king turned homeward to squeeze fresh coin from his island kingdom. Each harsh demand pushed proud noble families closer to breaking point, driving the realm toward a bitter reckoning.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15274,7 +15274,7 @@ export default {
           }
         ]
       },
-      "prologue": "When baronial rebellion opened in May 1215, rebels lacked heavy siege engines and wasted two frustrating weeks outside Northampton before southern allies opened London’s gates. Cornered at Runnymede in June, King John sealed a peace charter neither side truly trusted to last.",
+      "prologue": "By spring 1215, years of broken oaths finally burst into open war between King John and his angry lords. Yet neither steel nor parchment could seal lasting peace while crown and nobles refused to trust each other's word.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -16720,7 +16720,7 @@ export default {
           }
         ]
       },
-      "prologue": "By October 1216, civil war had scorched harvests while French Prince Louis held London and rich eastern shires. Losing his baggage train in the Wash before dying of dysentery, King John left a nine-year-old heir whose survival seemed almost impossible.",
+      "prologue": "With French troops holding London in autumn 1216, England's royal line stood on the brink of total ruin. When fate cut short the old reign, loyal barons faced desperate odds to restore order and save the crown.",
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

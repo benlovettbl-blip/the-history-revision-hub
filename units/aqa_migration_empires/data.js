@@ -1602,7 +1602,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_01_visual_story.html",
         "num": "01"
       },
-      "prologue": "In June 793, shallow Viking longships slipped across the North Sea and raided the isolated coastal abbey of Lindisfarne. Driven by rocky homeland farms and rich English silver, hit-and-run raiders soon faced a choice between plunder and putting down permanent roots.",
+      "prologue": "By the late eighth century, scattered Anglo-Saxon kingdoms farmed quiet coastal fields and guarded wealthy Christian shrines. As sudden seaborne attacks shook these divided realms, English rulers faced a fierce struggle over gold, land, and survival.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -2742,7 +2742,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_02_visual_story.html",
         "num": "02"
       },
-      "prologue": "Crushing Danish raids in the 990s forced King Æthelred II to pay vast silver tribute, before England’s 1002 massacre triggered full-scale invasion. Caught between Scandinavian fleets and Norman kinship, eleventh-century England became the prized prize of rival northern empires.",
+      "prologue": "Decades after Saxon and Norse folk made an uneasy peace, new threats grew around a rich island throne. Caught between sea warlords and foreign dukes, monarchs risked gold, marriage, and blood to hold the realm.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3880,7 +3880,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_03_visual_story.html",
         "num": "03"
       },
-      "prologue": "In 1154, Count Henry of Anjou inherited England as King Henry II, ruling lands from the Scottish border down to the Pyrenees. Yet holding more French soil than France’s own king meant kneeling as a vassal, setting cross-Channel loyalties on a collision course.",
+      "prologue": "Under Norman rule, English kings wore a proud crown while holding wide lands across the Channel. Yet owing homage to a rival French ruler for those lands soon sparked a bitter clash.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4951,7 +4951,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_04_visual_story.html",
         "num": "04"
       },
-      "prologue": "In 1337, King Edward III launched war in France after King Philip VI seized Aquitaine and threatened England’s vital wool trade with Flanders. What began as a feudal clash of French-speaking nobles would reshape ordinary people’s loyalty, language, and national pride across generations.",
+      "prologue": "Even after losing lands abroad, English nobles still spoke French at court and guarded old trading ties. When sharp quarrels with Paris turned into bitter fighting, kings and townsfolk faced a long test.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -6095,7 +6095,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_05_visual_story.html",
         "num": "05"
       },
-      "prologue": "Shut out of Spanish silver mines, Tudor captains like Francis Drake and John Hawkins turned to Atlantic piracy and human trafficking under royal licence. When raiding gave way to settled Caribbean plantations, sweet sugar wealth forged a brutal transatlantic slave economy.",
+      "prologue": "Cut off from mainland Europe by the 1550s, English crews sailed west into seas ruled by rival powers. Chasing fast wealth on distant waves, bold traders soon tied risky sea ventures to a cruel trade in lives.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7225,7 +7225,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_06_visual_story.html",
         "num": "06"
       },
-      "prologue": "In the 1580s, courtier Sir Walter Raleigh backed England’s first North American settlements at Roanoke, only to watch supply lines fail and colonists vanish. Surviving in distant, unfamiliar lands would demand merchant cash, local crops, and uneasy bargains with Indigenous nations.",
+      "prologue": "While bold crews chased fast gold in southern seas, Tudor backers hoped to plant towns further north. Yet staying alive on wild shores would take steady food, hard toil, and peace with local tribes.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -8366,7 +8366,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_07_visual_story.html",
         "num": "07"
       },
-      "prologue": "Winning French Canada in 1763 left Britain victorious in North America yet buried in war debt and policing costly frontier forts. When Westminster taxed colonial paper and blocked western settlement, loyal British subjects rapidly turned into defiant rebels.",
+      "prologue": "By the 1750s, thirteen busy coastal towns gave King George III proud subjects and rich sea trade. When a costly clash reshaped western lands, fierce fights over tax and rule tested if settlers stayed loyal.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -9447,7 +9447,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_08_visual_story.html",
         "num": "08"
       },
-      "prologue": "In October 1685, French king Louis XIV revoked religious protections, driving over 50,000 skilled Protestant Huguenots to seek refuge across the Channel. Meanwhile, Crown settlement schemes in Ireland and harsh Highland clearances sent waves of migrants moving both into and out of Britain.",
+      "prologue": "While ships bore settlers over the sea, harsh laws and greedy lords also drove folk closer to home. As scared exiles sought shelter and locals lost their land, Britain faced sharp rows over faith and welcome.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -10578,7 +10578,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_09_visual_story.html",
         "num": "09"
       },
-      "prologue": "Founded in 1600 to buy pepper and cotton, the East India Company long traded at small coastal forts by permission of Mughal emperors. As central Mughal authority weakened in the 1740s, armed British merchants spotted a dazzling chance to rule provinces themselves.",
+      "prologue": "Long before London governed South Asia, modest English trading posts clung to the edges of a mighty empire. As rival European fleets clashed and local rulers split apart, a private firm faced a startling chance to seize power.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11718,7 +11718,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_10_visual_story.html",
         "num": "10"
       },
-      "prologue": "Before 1857, Lord Dalhousie’s seizure of Indian kingdoms and missionary interference bred quiet fury among veteran Bengal sepoys. When word spread that new Enfield rifle cartridges were greased with cow and pig fat, long-simmering resentment needed only one spark.",
+      "prologue": "By the 1840s, a British trading firm ruled huge lands and took taxes from millions of people. Yet harsh land grabs and deep insults stung local troops, leaving foreign rule perched on a knife-edge.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -12857,7 +12857,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_11_visual_story.html",
         "num": "11"
       },
-      "prologue": "Before 1870, Britain mostly guarded coastal African ports and the Cape, leaving the vast interior to missionaries and palm-oil traders. Once Egypt opened the Suez Canal in 1869, fierce European rivalry turned cautious trade into a frantic continental land grab.",
+      "prologue": "For decades after 1800, outside powers left vast inland tracts alone and held only small coastal forts. Yet fierce greed among rival states soon threatened to turn quiet shore deals into a brutal land grab.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13950,7 +13950,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_12_visual_story.html",
         "num": "12"
       },
-      "prologue": "After 1800, enclosed farms and booming mills pulled rural Britons into crowded industrial towns while navvy gangs carved canals and railways nationwide. Famine in Ireland, persecution abroad, and convict ships across the Empire soon set millions more moving on land and sea.",
+      "prologue": "At the height of Queen Victoria’s global empire, steamships and railways linked smoky British cities with distant overseas ports. As hunger, harsh courts, and terror drove millions to move, families faced hard journeys and fierce debates over who belonged.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15071,7 +15071,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_13_visual_story.html",
         "num": "13"
       },
-      "prologue": "Over a million Indian soldiers alongside African and Caribbean regiments fought for Britain in two world wars, proving London could no longer guard its empire alone. By 1945, war debt and rising nationalist movements left British control across Asia and Africa hanging by a thread.",
+      "prologue": "In 1914, the British Crown still ruled a quarter of the globe and expected loyal support from every colony. Yet global conflict soon drained London’s wealth and raised bold cries for freedom that tested imperial power to breaking point.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_13_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -16214,7 +16214,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_14_visual_story.html",
         "num": "14"
       },
-      "prologue": "Facing severe post-war worker shortages in 1948, Britain invited Commonwealth citizens from Jamaica, Barbados, and Trinidad to rebuild its hospitals and transport. Yet warm recruitment posters clashed sharply with racist guest-house signs and street hostility waiting on arrival.",
+      "prologue": "As old colonies gained freedom after 1945, scarred British cities badly needed hands in wards and mills. Yet when loyal newcomers came to help, state vows of fair play clashed with cold hatred on local streets.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_14_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -17345,7 +17345,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_15_visual_story.html",
         "num": "15"
       },
-      "prologue": "Through the 1949 London Declaration, Britain reshaped its crumbling empire into a voluntary Commonwealth of equal nations including independent India. Even as global alliances shifted and anti-apartheid debates grew fierce, distant crises could still pull British warships across the South Atlantic.",
+      "prologue": "With direct rule fading fast after 1948, British leaders looked for a fresh place in a changing world. Yet even as friendly ties replaced old commands, bitter moral rows and sudden global crises tested London’s nerve.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_15_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -18426,7 +18426,7 @@ const UNIT_DATA = {
         "htmlUrl": "/units/aqa_migration_empires/visual_sheets/lesson_16_visual_story.html",
         "num": "16"
       },
-      "prologue": "Having sheltered wartime refugees from Belgium and Poland, post-war Britain still stood aloof when France and West Germany launched the Common Market in 1957. Slow growth and lost colonies soon forced British leaders to rethink where their island’s economic future and borders belonged.",
+      "prologue": "As empire trade shrank after 1945, an island nation faced hard choices about ties with nearby states. Weighing slow growth, open borders, and proud self-rule soon sparked years of fierce rows over where Britain belonged.",
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_16_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

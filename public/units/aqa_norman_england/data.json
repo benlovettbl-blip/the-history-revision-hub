@@ -20,7 +20,7 @@
   "bg": "linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #b45309 100%)",
   "cover_image": "/images/aqa_norman_england/cover_unit_norman.jpg",
   "cover_caption": "Bayeux Tapestry detail showing Norman knights and Duke William advancing during the 1066 Conquest campaign (Public Domain).",
-  "homepage_background": "/images/aqa_norman_england/cover_unit_norman.jpg",
+  "homepage_background": "/images/aqa_norman_england/l01_bayeux_halley_comet.jpg",
   "thematic_strands": [
     {
       "id": "conquest_control",
@@ -784,7 +784,9 @@
           "model_answer": "Source D explains that practical survival outweighed bloodline in January 1066, since a fourteen-year-old lacked the wealth and military strength needed to deter impending foreign invasions.",
           "context": "English women such as Queen Edith and Harold’s mother Gytha held vast lands and helped shape Wessex political alliances.",
           "discussion_prompt": "Would Edgar Ætheling have stood any chance if Tostig and William had delayed invading by five years?",
-          "id": "aqa_norman_england_l01_source_d"
+          "id": "aqa_norman_england_l01_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_1_sD.mp3",
+          "studio_voice_label": "An Anglo-Saxon Noblewoman Rememb…"
         },
         {
           "letter": "E",
@@ -797,7 +799,9 @@
           "model_answer": "Source E backs Source B by repeating the official Norman legal claim that Edward named William heir and Harold personally swore to uphold it in 1064, branding Harold’s crowning illegal.",
           "context": "William of Poitiers fought as a knight before becoming Duke William’s chaplain and trusted biographer.",
           "discussion_prompt": "What critical facts about Edward’s deathbed and the English Witan does William of Poitiers deliberately leave out?",
-          "id": "aqa_norman_england_l01_source_e"
+          "id": "aqa_norman_england_l01_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_1_sE.mp3",
+          "studio_voice_label": "William of Poitiers Summarises N…"
         }
       ],
       "vocab": [
@@ -1772,9 +1776,9 @@
           }
         ]
       },
-      "prologue": "On 5 January 1066, King Edward the Confessor died beside Westminster Abbey leaving an opulent kingdom and no direct heir. With conflicting deathbed promises and three ambitious rivals eyeing the crown, England stood days away from a brutal succession war.",
+      "prologue": "By midwinter 1066, England stood rich in silver and farmland, yet its childless throne faced an empty future. With rival lords at home and abroad eyeing the crown, one sudden crisis could tear the kingdom apart.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2139,7 +2143,9 @@
           "model_answer": "Source D explicitly notes that Harold engaged William too hastily \"before all his folk had come,\" leaving his army understrength while William’s Hastings castle anchored Norman control.",
           "context": "English chroniclers often blamed national sins alongside practical mistakes like marching south before Edwin and Morcar arrived.",
           "discussion_prompt": "Why did the English monk record \"great slaughter on either hand\" rather than claiming Normans won easily?",
-          "id": "aqa_norman_england_l02_source_d"
+          "id": "aqa_norman_england_l02_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_2_sD.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle (D) Mo…"
         },
         {
           "letter": "E",
@@ -2152,7 +2158,9 @@
           "model_answer": "Source E explains that direct attacks could not pierce the dense Saxon shieldwall (\"forest of lances\"), forcing William to use deliberate feigned retreats that tricked defenders off the ridge.",
           "context": "Calling English warriors \"barbarians\" reflects Norman propaganda portraying the invasion as civilising and divinely guided.",
           "discussion_prompt": "Could raw part-time fyrd troops tell a genuine Breton panic apart from a staged feigned retreat?",
-          "id": "aqa_norman_england_l02_source_e"
+          "id": "aqa_norman_england_l02_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_2_sE.mp3",
+          "studio_voice_label": "William of Poitiers Describes th…"
         }
       ],
       "vocab": [
@@ -3121,9 +3129,9 @@
           }
         ]
       },
-      "prologue": "In September 1066, King Harold II dashed 190 miles north to crush Viking invaders at Stamford Bridge in bloody hand-to-hand fighting. Barely three days later, changing winds carried Duke William’s Norman fleet onto an unguarded Sussex shore, forcing another gruelling march south.",
+      "prologue": "By autumn 1066, England’s new king watched two horizons at once while sea winds held rival fleets at bay. Forced to defend both coasts with one weary army, he faced a desperate race across the country.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3485,7 +3493,9 @@
           "model_answer": "Source D reveals that Orderic Vitalis—despite serving a Norman monastery—condemned William’s winter scorched-earth policy as unrestrained cruelty that starved innocent farming families alongside armed rebels.",
           "context": "Orderic had an English mother and Norman father, giving him sharp empathy for devastated northern villagers.",
           "discussion_prompt": "Does Orderic’s figure of 100,000 dead prove exact numbers, or convey the horrific scale remembered fifty years later?",
-          "id": "aqa_norman_england_l03_source_d"
+          "id": "aqa_norman_england_l03_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_3_sD.mp3",
+          "studio_voice_label": "Orderic Vitalis Condemns the Har…"
         },
         {
           "letter": "E",
@@ -3498,7 +3508,9 @@
           "model_answer": "Source E shows that English villagers and monks viewed new French abbots arriving with armed soldiers as foreign invaders, driving local people to back Hereward’s resistance at Ely.",
           "context": "Notice how Abbot Turold arrived at Peterborough with 160 armed knights—showing Church takeovers relied on military force.",
           "discussion_prompt": "Why did Ely monks eventually help William’s soldiers find a path across the marshes in 1071?",
-          "id": "aqa_norman_england_l03_source_e"
+          "id": "aqa_norman_england_l03_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_3_sE.mp3",
+          "studio_voice_label": "Peterborough Chronicle Account o…"
         }
       ],
       "vocab": [
@@ -4467,9 +4479,9 @@
           }
         ]
       },
-      "prologue": "Crowned on Christmas Day 1066, King William commanded fewer than ten thousand Normans ruling roughly two million hostile English subjects. Faced with surging regional rebellions and heavy taxes, the conquerors had to improvise fast timber forts and ruthless control to survive.",
+      "prologue": "Winning a single battle on the south coast had handed Duke William a crown, not a peaceful kingdom. Across shires that had never seen his soldiers, angry subjects and restless nobles waited to test the conqueror’s grip.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -4834,7 +4846,9 @@
           "model_answer": "Rufus’s promises of milder laws and lower taxes imply that ordinary English freemen saw a strong crown as their best shield against predatory Norman barons like Odo. Even though Orderic Vitalis wrote decades later in Normandy, the episode reflects how royal survival in 1088 depended on native English military support.",
           "context": "English peasants feared tyrannical local barons like Odo far more than a strong crowned king in Westminster.",
           "discussion_prompt": "Why did William Rufus feel safe breaking his 1088 tax promises once Odo was banished?",
-          "id": "aqa_norman_england_l04_source_d"
+          "id": "aqa_norman_england_l04_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_4_sD.mp3",
+          "studio_voice_label": "Orderic Vitalis on English Loyal…"
         },
         {
           "letter": "E",
@@ -4847,7 +4861,9 @@
           "model_answer": "Source E is highly revealing of deep monastic hatred toward Rufus, accurately noting his heavy war taxes and Church vacancies while reflecting clerical outrage that he treated abbeys purely as royal cash machines.",
           "context": "Because monks wrote almost all medieval chronicles, secular kings who taxed churches heavily received scathing portraits.",
           "discussion_prompt": "Compare Source D and Source E: could a king be simultaneously effective at keeping order and deeply hated?",
-          "id": "aqa_norman_england_l04_source_e"
+          "id": "aqa_norman_england_l04_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_4_sE.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle Judges…"
         }
       ],
       "vocab": [
@@ -5816,9 +5832,9 @@
           }
         ]
       },
-      "prologue": "Ruling both England and Normandy kept King William constantly crossing the Channel to fight French rivals while defending his English crown. Holding two realms together demanded reliable regents, bulging silver treasuries, and shrewd royal rewards that prevented mighty barons from turning rebel.",
+      "prologue": "By the late 1070s, open revolts had faded, yet the Crown still had to run lands on both sides of the sea. Keeping proud barons loyal and choosing the next king would soon test royal power and family peace to the limit.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6170,7 +6186,9 @@
           "model_answer": "Source C proves that even abbots and bishops acted as tenants-in-chief, required by royal writ to muster specific quotas of fully armoured knights whenever the king summoned an army.",
           "context": "Evesham Abbey had to supply five knights, while richer bishoprics like Winchester or Canterbury owed sixty knights each.",
           "discussion_prompt": "Why did turning bishops and abbots into feudal tenants-in-chief sometimes create clashes between king and Pope?",
-          "id": "aqa_norman_england_l05_source_c"
+          "id": "aqa_norman_england_l05_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_5_sC.mp3",
+          "studio_voice_label": "King William I Summons Abbot Æth…"
         },
         {
           "letter": "D",
@@ -6183,7 +6201,9 @@
           "model_answer": "Source D highlights the sharp drop in social status suffered by ordinary English landholders, who lost free property rights to Norman knights and faced new unpaid labour and marriage fines.",
           "context": "Domesday Book contains hundreds of \"clamores\" (disputed claims) where English widows and thegns begged commissioners to restore stolen hides.",
           "discussion_prompt": "Why did so few English claimants win their land back even when Domesday proved Norman seizures were illegal?",
-          "id": "aqa_norman_england_l05_source_d"
+          "id": "aqa_norman_england_l05_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_5_sD.mp3",
+          "studio_voice_label": "A Dispossessed Anglo-Saxon Famil…"
         },
         {
           "letter": "E",
@@ -6196,7 +6216,9 @@
           "model_answer": "Judith’s rise and fall demonstrates that even the king’s own niece held baronial estates only on conditional royal favour rather than permanent family right. When she defied William’s choice of husband, the crown treated her disobedience as a breach of feudal loyalty and reclaimed her lands.",
           "context": "Judith remained one of the wealthiest female tenants-in-chief in 1086 despite losing parts of her Northamptonshire estates.",
           "discussion_prompt": "Why did Norman kings guard the marriages of wealthy widows and heiresses so closely?",
-          "id": "aqa_norman_england_l05_source_e"
+          "id": "aqa_norman_england_l05_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_5_sE.mp3",
+          "studio_voice_label": "Countess Judith & The Disputed M…"
         }
       ],
       "vocab": [
@@ -7165,9 +7187,9 @@
           }
         ]
       },
-      "prologue": "After 1066, King William claimed personal ownership of every English acre and parcelled estates out to roughly two hundred loyal barons. Binding warriors to the throne through oaths, knight service, and manor rents reshaped who held wealth and power across England.",
+      "prologue": "Winning castles and wars could not keep a small foreign elite in power forever without control of the countryside. Turning conquered fields into a strict chain of oaths and service would decide who held wealth, muscle, and freedom.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -7527,7 +7549,9 @@
           "model_answer": "Counting every ox, cow, and swine felt like humiliating servitude to an English chronicler who viewed Domesday as royal greed rather than routine governance. While his moral outrage exposes conquered subjects’ bitterness, historians must recognise that monastic bias obscures William’s defensive and administrative motives.",
           "context": "Notice the chronicler admits William himself felt zero shame—believing strong kings had every right to know their kingdom’s full value.",
           "discussion_prompt": "Why did English observers call the survey \"Domesday\" after the Day of Final Judgement?",
-          "id": "aqa_norman_england_l06_source_d"
+          "id": "aqa_norman_england_l06_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_6_sD.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle Reacts…"
         },
         {
           "letter": "E",
@@ -7540,7 +7564,9 @@
           "model_answer": "Reserving vast woodlands for royal deer and threatening poachers with blinding angered both native peasants needing firewood and Norman nobles barred from hunting on their own estates. By adding that William 'cared nothing for their hatred', the writer implies royal power rested on fear rather than consent.",
           "context": "Unlike Saxon kings who let nobles hunt freely on their own estates, Normans monopolised huge royal hunting zones across thirty counties.",
           "discussion_prompt": "Why did chroniclers note even rich Norman barons murmured against royal Forest laws?",
-          "id": "aqa_norman_england_l06_source_e"
+          "id": "aqa_norman_england_l06_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_6_sE.mp3",
+          "studio_voice_label": "English Complaints About William…"
         }
       ],
       "vocab": [
@@ -8509,9 +8535,9 @@
           }
         ]
       },
-      "prologue": "Pre-1066 England already possessed Europe’s tightest local policing, with shire courts, hundred courts, and village tithing groups tracking suspects. Keeping Anglo-Saxon machinery intact while adding Norman battle trials and forest bans soon handed the new Crown unprecedented reach.",
+      "prologue": "Owning the land meant little unless the Crown could also catch lawbreakers, count every coin, and enforce royal will. Blending trusted old customs with harsh new penalties would soon spark quiet anger and give the throne unmatched reach.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8852,7 +8878,9 @@
           "model_answer": "Source C shows that exhausting dawn-till-dusk ox-ploughing under a strict lord’s eye already burdened unfree English workers before 1066, proving tough farm work was a major continuity across Norman rule.",
           "context": "Notice how Ælfric recorded unfree labour around AD 1000—yet Normans expanded unfree villein status over formerly free ceorls.",
           "discussion_prompt": "If peasants already worked hard before 1066, what specifically made life feel worse under new Norman lords?",
-          "id": "aqa_norman_england_l07_source_c"
+          "id": "aqa_norman_england_l07_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_7_sC.mp3",
+          "studio_voice_label": "The Ploughman’s Daily Work"
         },
         {
           "letter": "D",
@@ -8865,7 +8893,9 @@
           "model_answer": "Tracing seven winters of famine followed by southern resettlement implies that the Harrying shattered northern farming long enough for lords to impose tighter French estate management once recovery began. Because this text synthesises later monastic accounts rather than a villager’s diary, it captures real ecological trauma through an ecclesiastical lens.",
           "context": "Archaeology and Domesday both show slow recovery across Yorkshire well into the 1090s.",
           "discussion_prompt": "Why could broken iron ploughs and killed oxen keep a village starving long after soldiers marched away?",
-          "id": "aqa_norman_england_l07_source_d"
+          "id": "aqa_norman_england_l07_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_7_sD.mp3",
+          "studio_voice_label": "A Yorkshire Villager’s Lament Af…"
         },
         {
           "letter": "E",
@@ -8878,7 +8908,9 @@
           "model_answer": "Source E proves Norman lords sharply pushed up cash rents by fifty per cent, enforced profitable watermill monopolies, and stripped formerly free English sokemen down into unfree villeins.",
           "context": "Domesday shows hundreds of eastern and Midland free peasants (\"sokemen\" and \"liberi homines\") losing independent status after 1066.",
           "discussion_prompt": "Why does checking Domesday manor values show change where village houses and ploughs suggest continuity?",
-          "id": "aqa_norman_england_l07_source_e"
+          "id": "aqa_norman_england_l07_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_7_sE.mp3",
+          "studio_voice_label": "Manorial Mill & Rent Changes in…"
         }
       ],
       "vocab": [
@@ -9847,9 +9879,9 @@
           }
         ]
       },
-      "prologue": "Norman barons needed English estates profitable rather than ruined, so village plough teams and open-field strips kept turning much as before 1066. Yet beneath familiar farming seasons and English bailiffs, new foreign lords and harsher rents quietly tested ordinary peasant freedom.",
+      "prologue": "Far from royal castles and great courts, nine out of ten people spent their lives working the soil. Under new masters who spoke a strange tongue, ordinary folk soon discovered how much of their old world actually survived.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -10190,7 +10222,9 @@
           "model_answer": "Exchanging unpaid field labour for a fixed twelve-pence cash rent and the right to sell workshops gave craftsmen rare economic independence beside Norman castles. Because Domesday records French settlers enjoying favoured customs in Marcher towns, historians cannot assume native English residents everywhere shared identical legal freedoms.",
           "context": "Even escaped villeins who lived peacefully inside a chartered town for a year and a day often gained legal freedom.",
           "discussion_prompt": "Why were Norman barons willing to give townspeople cash-only burgage rights they denied rural peasants?",
-          "id": "aqa_norman_england_l08_source_c"
+          "id": "aqa_norman_england_l08_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_8_sC.mp3",
+          "studio_voice_label": "Burgage Tenure Customs in Herefo…"
         },
         {
           "letter": "D",
@@ -10203,7 +10237,9 @@
           "model_answer": "Source D shows guilds protected local burgesses from outside price-cutting while defending town consumers by punishing bakers who cheated on bread weight and guarding fair quality.",
           "context": "By c1100 guilds in Winchester, London, and Oxford paid Crown silver fees for formal trading monopolies.",
           "discussion_prompt": "Could guilds sometimes keep prices artificially high by shutting out newcomers?",
-          "id": "aqa_norman_england_l08_source_d"
+          "id": "aqa_norman_england_l08_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_8_sD.mp3",
+          "studio_voice_label": "Merchant & Weaver Guild Rules in…"
         },
         {
           "letter": "E",
@@ -10216,7 +10252,9 @@
           "model_answer": "Source E proves Norman conquest created a clear linguistic class barrier—with Latin in records and French in castles and courts—while Old English remained the living tongue of everyday trade and village streets.",
           "context": "Modern English absorbed thousands of French words for law (\"court\", \"jury\"), government (\"crown\", \"parliament\"), and dining (\"pork\", \"venison\").",
           "discussion_prompt": "How long would ordinary English townspeople and Norman knights stay separate before intermarriage blended both tongues?",
-          "id": "aqa_norman_england_l08_source_e"
+          "id": "aqa_norman_england_l08_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_8_sE.mp3",
+          "studio_voice_label": "An Anglo-Norman Chronicler Refle…"
         }
       ],
       "vocab": [
@@ -11185,9 +11223,9 @@
           }
         ]
       },
-      "prologue": "Before 1066, barely five per cent of English people lived inside walled trading burhs like London, Winchester, and York. Though early castle building cleared hundreds of timber homes, Norman peace and new fortress boroughs soon sparked dramatic urban growth.",
+      "prologue": "Beyond the quiet fields lay bustling market streets and river ports that held only a tiny slice of the population. Once the dust of invasion settled, fresh trade and new rules would test whether cramped boroughs sank or thrived.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -11533,7 +11571,9 @@
           "model_answer": "Exempting existing married village priests avoided emptying rural parishes overnight, phasing in Gregorian celibacy gradually as older Anglo-Saxon clergy retired. However, formal council decrees state what church leaders commanded rather than proving how strictly distant villages obeyed.",
           "context": "Gradually over a generation, celibacy took root as older married Saxon priests retired or passed away.",
           "discussion_prompt": "Why would instantly sacking every married village priest in 1076 have backfired on Norman rule?",
-          "id": "aqa_norman_england_l09_source_c"
+          "id": "aqa_norman_england_l09_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_9_sC.mp3",
+          "studio_voice_label": "Decrees of Lanfranc’s Council of…"
         },
         {
           "letter": "D",
@@ -11546,7 +11586,9 @@
           "model_answer": "Source D reveals that William saw Church unity under Canterbury as vital political security, fearing an independent Archbishop of York might crown northern rebels or ally with Scotland and Denmark.",
           "context": "Only three years earlier in 1069, York had formed the epicentre of northern rebellion.",
           "discussion_prompt": "How did keeping York subordinate to Canterbury help safeguard William’s throne?",
-          "id": "aqa_norman_england_l09_source_d"
+          "id": "aqa_norman_england_l09_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_9_sD.mp3",
+          "studio_voice_label": "The Accord of Winchester on Cant…"
         },
         {
           "letter": "E",
@@ -11559,7 +11601,9 @@
           "model_answer": "Source E shows that devout English bishops like Wulfstan admired Norman skill yet mourned how rapid Normanisation swept away native English churches, saints’ shrines, and familiar heritage.",
           "context": "Wulfstan kept his post because even Lanfranc respected his spotless personal holiness and pastoral care.",
           "discussion_prompt": "Why did Normans dismiss many Anglo-Saxon saints at first before eventually adopting figures like Edward and Wulfstan?",
-          "id": "aqa_norman_england_l09_source_e"
+          "id": "aqa_norman_england_l09_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_9_sE.mp3",
+          "studio_voice_label": "Bishop Wulfstan of Worcester Def…"
         }
       ],
       "vocab": [
@@ -12528,9 +12572,9 @@
           }
         ]
       },
-      "prologue": "Before 1066, England boasted stone parish churches and devout native bishops, yet papal reformers in Rome viewed English clergy with alarm. Accusations of married priests and pluralist bishops gave King William and Archbishop Lanfranc a righteous reason to remake the Church.",
+      "prologue": "Having seized castles, fields, and towns, the conquerors turned toward the faith that guided every English soul from cradle to grave. Proud local customs stood firm, yet Rome and the new king saw flaws that begged for sweeping reform.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -12852,7 +12896,9 @@
           "model_answer": "Source C reflects Anglo-Norman monastic pride in the sheer speed and gleaming Caen-stone scale of post-1070 rebuilding, seeing soaring Romanesque churches as visible proof of religious revival.",
           "context": "Born to an English mother and Norman father, Malmesbury admired monumental Norman stonework even while valuing Saxon saints.",
           "discussion_prompt": "How might an ordinary taxed English villager contributing tithes and cart-work view that \"white garment of new churches\"?",
-          "id": "aqa_norman_england_l10_source_c"
+          "id": "aqa_norman_england_l10_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_10_sC.mp3",
+          "studio_voice_label": "William of Malmesbury Describes…"
         },
         {
           "letter": "B",
@@ -12895,7 +12941,9 @@
           "model_answer": "Source D exposes the stark wealth gap between prince-bishops acting as rich feudal tenants-in-chief owing sixty knights and humble English-born parish priests farming tiny plots beside villagers.",
           "context": "Bishops of Durham, Lincoln, and Winchester ranked among England’s richest magnates, whereas rural priests rarely learned advanced theology.",
           "discussion_prompt": "Why did having such wealthy feudal bishops make kings eager to control who got appointed to every cathedral?",
-          "id": "aqa_norman_england_l10_source_d"
+          "id": "aqa_norman_england_l10_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_10_sD.mp3",
+          "studio_voice_label": "Domesday Survey & Bishoprics’ Fe…"
         },
         {
           "letter": "E",
@@ -12908,7 +12956,9 @@
           "model_answer": "Norman cathedral schools expanded rigorous Latin literacy and administrative numeracy for a wider pool of urban and manorial boys, yet deliberately erased native English inside formal learning. Education therefore became both a ladder for clerkly careers and an instrument of cultural assimilation.",
           "context": "Most grammar schools remained attached to cathedrals or monasteries, training boys destined for clergy or royal writs.",
           "discussion_prompt": "Who gained and who lost out when Norman cathedral schools banned Old English speech in classrooms?",
-          "id": "aqa_norman_england_l10_source_e"
+          "id": "aqa_norman_england_l10_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_10_sE.mp3",
+          "studio_voice_label": "Rules of a Norman Cathedral Gram…"
         }
       ],
       "vocab": [
@@ -13877,9 +13927,9 @@
           }
         ]
       },
-      "prologue": "By 1086, bishops and monasteries owned roughly a quarter of all English land, serving the Norman Crown as judges, regents, and warriors. Sweeping aside smaller Saxon minsters, newly appointed Norman prelates prepared to stamp their authority across England in towering stone.",
+      "prologue": "Once foreign prelates took charge of England’s great sees, they commanded vast incomes and sat close to the throne. Eager to prove their lasting authority, they set out to awe townsfolk and guide every parish across the realm.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14225,7 +14275,9 @@
           "model_answer": "Source C shows William I kept cordial relations by honouring traditional cash gifts (Peter’s Pence) and backing moral reform, while drawing calm, consistent legal boundaries against papal interference.",
           "context": "Gregory VII respected William’s honesty and moral standards so much he chose not to excommunicate England.",
           "discussion_prompt": "Compare William I’s polite firmness in Source C with Rufus’s open bullying of Anselm at Rockingham.",
-          "id": "aqa_norman_england_l11_source_c"
+          "id": "aqa_norman_england_l11_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_11_sC.mp3",
+          "studio_voice_label": "King William I’s Famous Three-Po…"
         },
         {
           "letter": "D",
@@ -14238,7 +14290,9 @@
           "model_answer": "Contrasting craven royal-appointed bishops with sympathetic Norman barons exposes how Anselm’s principled split between God’s realm and the king’s divided England’s ruling elite. As Anselm’s devoted Canterbury companion, Eadmer offers priceless eyewitness detail while naturally framing the archbishop as morally triumphant.",
           "context": "Eadmer sat beside Anselm throughout the tense Rockingham debates and wrote England’s fullest account of his struggles.",
           "discussion_prompt": "Why did Norman bishops side with King Rufus at Rockingham while lay barons stayed fairer to Anselm?",
-          "id": "aqa_norman_england_l11_source_d"
+          "id": "aqa_norman_england_l11_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_11_sD.mp3",
+          "studio_voice_label": "Eadmer Describes Anselm at the C…"
         },
         {
           "letter": "E",
@@ -14251,7 +14305,9 @@
           "model_answer": "Source E proves Ranulf Flambard’s vacancy policies shocked clergy by treating sacred abbeys and bishoprics like taxable inheritances—leaving posts empty or selling them for royal cash.",
           "context": "When Henry I took power in August 1100, his first popular move was locking Flambard inside the White Tower.",
           "discussion_prompt": "Why was Flambard’s exploitation of Church vacancies even harder for clergy to bear than William I’s stern control?",
-          "id": "aqa_norman_england_l11_source_e"
+          "id": "aqa_norman_england_l11_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_11_sE.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle Condem…"
         }
       ],
       "vocab": [
@@ -15220,9 +15276,9 @@
           }
         ]
       },
-      "prologue": "Under William I, England kept polite yet firm boundaries against reforming popes, paying Peter’s Pence while refusing feudal homage to Rome. When irreverent William Rufus inherited the throne and needed fast silver, Crown–Papacy harmony broke into open clash.",
+      "prologue": "Even as great churches rose across England, no one had settled who held the final word over the realm’s clergy. When a reckless new ruler faced a devout scholar over coin and duty, Crown and Rome edged toward open conflict.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -15569,7 +15625,9 @@
           "model_answer": "Bringing armed retainers to shoot down monks locked inside their own church turned a liturgical dispute into sacrilege, proving native monasteries fiercely defended ancestral English chants and autonomy against French newcomers. Even an English chronicler’s outrage reflects how deeply Norman monastic reform wounded sacred community identity.",
           "context": "Even King William was horrified by bloodshed at the altar, sending Abbot Thurstan back to Normandy.",
           "discussion_prompt": "Why did something seemingly small—changing liturgical music chants—spark such furious resistance at Glastonbury?",
-          "id": "aqa_norman_england_l12_source_c"
+          "id": "aqa_norman_england_l12_source_c",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_12_sC.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle Record…"
         },
         {
           "letter": "D",
@@ -15582,7 +15640,9 @@
           "model_answer": "Source D combines ruthless personal poverty and silent cloister discipline with active daily charity outside the gate, ensuring monks served both God internally and poor neighbours externally.",
           "context": "Lanfranc listed dozens of silent sign-language gestures so monks could ask for bread, ink, or shoes without speaking.",
           "discussion_prompt": "How did strict hand-sign silence help turn monasteries into disciplined scriptoria and schools?",
-          "id": "aqa_norman_england_l12_source_d"
+          "id": "aqa_norman_england_l12_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_12_sD.mp3",
+          "studio_voice_label": "Extracts from Archbishop Lanfran…"
         },
         {
           "letter": "E",
@@ -15595,7 +15655,9 @@
           "model_answer": "Source E shows that barons like the Warennes admired Cluny’s pure reputation and ceaseless sung prayers, trusting disciplined French monks to pray effectively for their dynasty’s salvation.",
           "context": "Cluniac houses remained strictly loyal daughter priories of Cluny in Burgundy, bypassing local interference.",
           "discussion_prompt": "Why did having Cluny’s mother abbey sitting abroad in France later bother English kings during wars with France?",
-          "id": "aqa_norman_england_l12_source_e"
+          "id": "aqa_norman_england_l12_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_12_sE.mp3",
+          "studio_voice_label": "William de Warenne’s Charter for…"
         }
       ],
       "vocab": [
@@ -16564,9 +16626,9 @@
           }
         ]
       },
-      "prologue": "Before 1066, roughly sixty English monasteries followed relaxed Benedictine ways and acted as proud strongholds of native resistance and relics. Replacing Saxon abbots with Continental reformers would spark bitter cloister clashes before igniting an extraordinary monastic revival.",
+      "prologue": "While kings and popes argued over power, dozens of wealthy cloisters across the shires still beat to an older rhythm. Forcing foreign priors and strict overseas vows inside those quiet walls would test whether proud houses bent or broke.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -16932,7 +16994,9 @@
           "model_answer": "Source D proves Senlac’s steep wooded hill made Harold’s shieldwall nearly impenetrable until Norman feigned retreats tricked overeager defenders onto flat lower slopes where cavalry overwhelmed them.",
           "context": "Notice how Source D distinguishes disciplined fighters on the hilltop from \"rustics\" (fyrd) who broke line downhill.",
           "discussion_prompt": "What does Source D suggest about the interaction between terrain, English mistakes, and Norman cunning?",
-          "id": "aqa_norman_england_l13_source_d"
+          "id": "aqa_norman_england_l13_source_d",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_13_sD.mp3",
+          "studio_voice_label": "The Carmen de Hastingae Proelio…"
         },
         {
           "letter": "E",
@@ -16945,7 +17009,9 @@
           "model_answer": "Linking family souls, royal gratitude, and working manorial assets like mills beside his castle shows that Cluniac priories were built as spiritual and economic partners of baronial lordship. Because a formal charter presents pious generosity as settled fact, it conceals local peasant upheaval or the messy politics of shifting the priory onto Castle Acre’s site.",
           "context": "Within one village, Castle Acre paired a mighty baronial earth-and-stone castle with a daughter priory of Lewes and Cluny.",
           "discussion_prompt": "Compare Castle Acre’s charter motives with King William’s motive for raising Battle Abbey over Harold’s death spot.",
-          "id": "aqa_norman_england_l13_source_e"
+          "id": "aqa_norman_england_l13_source_e",
+          "studio_audio": "/audio/sources/aqa_norman_england/lesson_13_sE.mp3",
+          "studio_voice_label": "William de Warenne II’s Foundati…"
         }
       ],
       "vocab": [
@@ -17963,9 +18029,10 @@
           }
         ]
       },
-      "prologue": "Norman battlefields, stone keeps, and priories offer physical clues to how a tiny elite conquered and governed medieval England. Reading terrain, stonework, and function together tests whether real Norman sites match the tidy claims of royal chroniclers.",
+      "prologue": "Across hills, rivers, and towns, the medieval world still leaves physical clues in earthworks, thick stone walls, and quiet ruins. Proving how one real site reveals wider conquest, power, or faith separates a vague tour from a top exam answer.",
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_13_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 45%"
 }

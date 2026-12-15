@@ -1925,7 +1925,7 @@ export default {
           }
         ]
       },
-      "prologue": "By the 1890s, mutual fear had bound Germany, Austria-Hungary, and Italy into a defensive pact, leaving a vengeful France isolated after losing Alsace-Lorraine. As Paris courted Russia and Britain reconsidered Splendid Isolation, rival treaties turned every local European quarrel into a continent-wide danger.",
+      "prologue": "By the late 1800s, proud empires watched their borders closely across a nervous continent. As fearful rulers made secret deals for safety, nobody knew whether those promises would keep peace or spark war.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3442,7 +3442,7 @@ export default {
           }
         ]
       },
-      "prologue": "Dismissing cautious Chancellor Bismarck in 1890, young Kaiser Wilhelm II steered Germany away from quiet European diplomacy toward bold global ambition. Demanding colonies and overseas prestige to match London’s empire, Berlin triggered an escalating contest of fleets and pride across the North Sea.",
+      "prologue": "While rival pacts split mainland Europe, a restless new ruler in Berlin craved the worldwide respect Britain already held. Demanding its own place in the sun, Berlin’s pride soon tested how fiercely London would guard its lead.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4936,7 +4936,7 @@ export default {
           }
         ]
       },
-      "prologue": "In 1905, Kaiser Wilhelm II rode ashore in Moroccan Tangier to test whether Britain would truly honour its fresh friendship with France. Rather than splitting his rivals, Germany’s brinkmanship set off years of diplomatic standoffs from North Africa to the volatile Balkans.",
+      "prologue": "By 1904, competing empires watched every move abroad, yet their fresh treaties stood untried under strain. When Berlin faced Paris in North Africa, the powers waited to see who would hold firm or give way.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -6450,7 +6450,7 @@ export default {
           }
         ]
       },
-      "prologue": "On 28 June 1914, a wrong turn in Sarajevo left Archduke Franz Ferdinand’s car stalled directly before a young Bosnian Serb assassin. Within weeks, one pistol shot in the Balkans tested every rival promise and war plan across an armed, suspicious Europe.",
+      "prologue": "After brutal wars in south-east Europe, rival armies stood primed for action by June 1914. As a royal heir toured a tense frontier city, nobody knew how swiftly one local spark could shatter the peace.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7929,7 +7929,7 @@ export default {
           }
         ]
       },
-      "prologue": "Facing enemies on both east and west, German planners gambled everything on knocking France out via neutral Belgium inside six weeks before Russian armies could gather. Yet cautious changes in Berlin and fierce Belgian defiance soon tested whether speed alone could avert stalemate.",
+      "prologue": "As war broke out in August 1914, Berlin’s generals faced armies massing on two opposite fronts. Their daring plan relied on a swift strike west, yet any delay could wreck the whole gamble.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -9449,7 +9449,7 @@ export default {
           }
         ]
       },
-      "prologue": "By late 1914, armies across France and Flanders had dug deep zig-zag fortress networks stretching from the Swiss border to the sea. Facing mud, machine guns, and industrial shellfire, soldiers and generals alike confronted a gruesome new style of warfare that defied quick breakthroughs.",
+      "prologue": "By late 1914, exhausted armies from the North Sea to Switzerland had stopped marching and dug into the earth. Locked inside wet clay and chalk, commanders now puzzled over how either side could ever force a breakthrough.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -10931,7 +10931,7 @@ export default {
           }
         ]
       },
-      "prologue": "In February 1916, German commanders targeted the ancient French fortress ring at Verdun with one chilling goal: to bleed their enemy white. As both sides hurled millions of men and shells into relentless offensives, leaders debated whether such slaughter could ever force victory.",
+      "prologue": "After fifteen months of deadlock, neither alliance had broken the trench line in the west. Desperate for success, commanders turned to relentless assaults that tested whether sheer sacrifice could bring victory.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -12446,7 +12446,7 @@ export default {
           }
         ]
       },
-      "prologue": "Trapped in muddy deadlock across France by 1915, Allied leaders searched for ways to knock out Germany’s weaker partners and reopen supply lanes to Russia. Yet naval gambles in the Dardanelles and distant campaigns across sea and desert soon revealed deadly obstacles of their own.",
+      "prologue": "While armies bled in the mud of northern France, Allied planners looked far beyond Europe for faster results. Yet shifting the struggle onto distant shores and open oceans soon brought fierce new perils for both sides.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -13926,7 +13926,7 @@ export default {
           }
         ]
       },
-      "prologue": "By late 1917, hunger and staggering casualties had shattered Tsarist Russia, allowing Vladimir Lenin’s Bolsheviks to seize power and halt eastern fighting. With nearly a million German troops freed to head west, both exhausted alliances faced a sudden race to tip the war’s balance.",
+      "prologue": "By autumn 1917, crushing wartime strain had pushed armies and cities across eastern Europe close to collapse. As unrest tore through one major Ally, both sides wondered which power would tip the balance next.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15436,7 +15436,7 @@ export default {
           }
         ]
       },
-      "prologue": "In March 1918, Germany faced starvation at home and fresh American armies pouring into France, yet Russia’s collapse had gifted Berlin fifty battle-ready divisions. Gambling everything on one massive blow, General Ludendorff unleashed surprise stormtroopers to break Allied lines before time ran out.",
+      "prologue": "With fighting over in the east, fresh forces from across the Atlantic began tipping the scales in the Allies’ favour. Knowing time was running out, German chiefs prepared one desperate strike to win before the odds turned against them.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -16926,7 +16926,7 @@ export default {
           }
         ]
       },
-      "prologue": "By August 1918, Germany’s exhausted spring advance had stalled beneath unified Allied command under Marshal Foch and Sir Douglas Haig. Synchronising tanks, aircraft, artillery, and infantry at Amiens, Allied forces soon tested whether new tactics could finally shatter the mighty Hindenburg Line.",
+      "prologue": "By midsummer 1918, Berlin’s great spring push had stalled, leaving weary soldiers exposed on open ground. Seizing their chance to strike back, London and Paris tested whether hard-won lessons could shatter the enemy front.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -18424,7 +18424,7 @@ export default {
           }
         ]
       },
-      "prologue": "By autumn 1918, years of British naval blockade had starved German cities, fuelling deadly disease and million-strong factory strikes behind crumbling front lines. As desperate admirals plotted one final fleet sortie, Germany stood on the edge of collapse from both battlefields and revolution.",
+      "prologue": "By autumn 1918, retreating forces in the west were no longer the Kaiser’s only threat. Behind the fighting, bitter shortages and rising unrest tested how much longer the empire could hold out.",
       "prologue_audio": "/audio/lessons/aqa_conflict_ww1/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

@@ -1914,7 +1914,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Across medieval England, church bells and Zodiac almanacs guided how both priests and educated physicians explained sudden fever. Bound by ancient Greek rules and Christian teaching, healers rarely dared challenge ideas written more than a thousand years earlier.",
+      "prologue": "In England around 1000, a sudden chill or infected wound could kill within days. With little grasp of human organs, healers relied on faith and ancient writings instead of testing why patients died.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -3304,7 +3304,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "While Western Europe lost many ancient Greek medical texts after Rome fell, scholars in Baghdad, Cairo, and Córdoba built clean public hospitals. Yet even as Arabic surgical manuals reached medieval Europe, cutting into a living body remained agonising and deeply dangerous.",
+      "prologue": "While English doctors guarded old rules, scholars across the Muslim world were building a bolder kind of care. Yet in Britain, cutting into living flesh stayed brutal, leaving patients torn between sharp knives and local cures.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -4684,7 +4684,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Medieval monks copied medical manuscripts by hand and founded over a thousand hospices across England to care for sick pilgrims and paupers. Yet the same Church that guarded ancient learning also frowned on human dissection and shielded old errors from testing.",
+      "prologue": "Across medieval Britain, parish bells and stone priories stood at the centre of daily life. Yet the Church’s huge power raised a real puzzle over whether religion guarded public health or kept medicine locked in place.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -6059,7 +6059,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In June 1348, a ship docking in Dorset carried unseen plague bacteria that tore across Britain within months. Watching apple-sized swellings kill victims in days, medieval doctors and priests struggled desperately to explain why medicine could not halt the slaughter.",
+      "prologue": "By the late 1340s, crowded ports and busy trade routes linked English market towns to the wider continent. When a terrifying new plague struck the kingdom, neither priests nor trained doctors knew how to halt the dying.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -7439,7 +7439,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "By 1500, Gutenberg’s printing press was spreading cheaper books filled with sharp anatomical woodcuts far beyond monastic control. When bold Renaissance thinkers began dissecting bodies with their own hands, centuries of blind faith in Galen faced a direct test.",
+      "prologue": "After centuries of plague and failed cures, Europe in the 1500s entered an age of bolder art and enquiry. A handful of daring thinkers now stood ready to challenge ancient medical rules that few had ever doubted.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -8791,7 +8791,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Between 1500 and 1750, British sickrooms blended old bloodletting and Nicholas Culpeper’s herbals with unfamiliar bark shipped from the Americas. Meanwhile, booming cities drew desperate shoppers toward fairground quacks peddling unregulated miracle tonics alongside genuine hospital reform.",
+      "prologue": "Even as scholars mapped the body, bustling towns in the 1600s still faced sudden, deadly outbreaks of sickness. With reliable cures still scarce, desperate families had to gamble on old habits, untested tonics, or harsh city rules.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -10178,7 +10178,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In 1745, London’s surgeons broke free from lowly barber guilds to launch their own Company and walk hospital wards beside real patients. Turning battlefield lessons and careful anatomy into rigorous experiment still meant overcoming centuries of medical snobbery and grave-robbing scandal.",
+      "prologue": "Across London’s growing Georgian wards, men who cut for a living suddenly saw far more cases to treat. Yet turning a bloody craft into trusted science meant beating old class pride and testing how real bodies worked.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -11533,7 +11533,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Smallpox killed roughly thirty per cent of its eighteenth-century British victims, sparing neither royal palaces nor cramped slums. Even after Lady Mary Wortley Montagu imported Turkish inoculation, early prevention remained too risky and expensive to quiet fierce public fear.",
+      "prologue": "Even as Georgian hospitals grew, one dreaded killer swept unchecked through fine homes and cramped alleys alike. With no grasp of what caused infection, any attempt to stop it early faced deep fear and mistrust.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_8_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -12893,7 +12893,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In 1800, Scottish surgeon Robert Liston could amputate a leg in under thirty seconds while assistants pinned down screaming patients. When American ether and James Simpson’s chloroform finally conquered pain, longer operations exposed patients to an unseen killer inside the wound.",
+      "prologue": "As the 1800s began, busy mines and workshops sent growing numbers of injured workers onto British hospital wards. Inside those crowded rooms, fixing one deadly threat during an operation often made the next danger worse.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -14268,7 +14268,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In 1860, most British doctors still blamed illness on foul smells or rotting flesh somehow breeding germs out of thin air. A plea from French brewers about sour wine was about to hand Louis Pasteur the clue that overturned medical science.",
+      "prologue": "By the 1850s, surgeons had begun fighting pain, yet medicine still had no real proof of what triggered disease. An unlikely clue from industry was about to spark a fierce battle over unseen killers inside the human body.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -15632,7 +15632,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "By 1850, Britain’s Industrial Revolution had crammed millions of mill workers into damp back-to-back houses sharing overflowing courtyard toilets beside drinking pumps. When blue-skinned cholera victims began dying within hours, ministers clinging to non-interference faced urgent demands to clean the slums.",
+      "prologue": "Before germs were proved in labs, booming coal and cotton cities turned everyday living into a grim health crisis. When deadly outbreaks struck cramped streets, leaders who hated high taxes clashed over whether the state should act.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -17088,7 +17088,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Thirty thousand poor cholera deaths had failed to budge Westminster, until scorching July heat in 1858 baked raw Thames sewage right outside Parliament. With MPs fleeing debates behind lime-soaked curtains, a stench across London’s corridors finally forced politicians into action.",
+      "prologue": "By the late 1850s, growing proof about dirty water had still not forced Westminster to clean up Britain’s streets. Only when foul waste hit the very doorstep of power did MPs face a bitter choice between inaction and lasting change.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -18453,7 +18453,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Haunted by First World War soldiers dying of wound infection, Alexander Fleming spent the 1920s hunting natural germ-killers in a cluttered London lab. Spotting mould on an unwashed dish in 1928 was only a tiny start, since turning one drop into medicine proved far harder.",
+      "prologue": "By the early twentieth century, cleaner cities and safer theatres saved lives, yet routine cuts could still kill within a week. Even after a lucky accident hinted at nature’s own cure, turning a rare lab find into real medicine proved daunting.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_13_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -19810,7 +19810,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "Trench warfare in 1914 flooded surgeons with jagged shrapnel wounds, forcing rapid leaps in mobile X-rays, thigh splints, and chilled blood banks. Yet saving shattered bodies on the battlefield also left thousands of scarred survivors needing entirely new forms of surgery and care.",
+      "prologue": "Modern war pushed medicine far beyond the lab, bringing shattered bodies to British wards on an awful scale. Yet saving more lives in battle created fresh challenges, forcing teams to find bold ways to repair both mind and flesh.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_14_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -21169,7 +21169,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "By 1900, clean sewers had ended cholera, yet wealthy Britons still blamed urban poverty on laziness or heavy drinking. Careful city surveys and Boer War fitness rejections soon forced politicians to question whether laissez-faire could survive the twentieth century.",
+      "prologue": "At the dawn of the twentieth century, gleaming new hospitals could not hide the hunger inside Britain’s poorest streets. As fresh evidence exposed deep hardship, leaders who valued self-help faced a clash over what the state owed working people.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_15_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     },
@@ -22631,7 +22631,7 @@ const unitData = {
           }
         ]
       },
-      "prologue": "In 1946, Health Minister Aneurin Bevan passed an Act to nationalise over 2,600 hospitals and deliver free medical care across Britain. Yet with nearly ninety per cent of doctors opposing the plan, turning a bold promise into the NHS demanded fierce compromise.",
+      "prologue": "Battered by six years of global war, Britain in peace stood ready to build a bold promise for every household. Yet turning medical treatment into a right sparked sharp fights over money, doctors’ freedom, and what really drives progress.",
       "prologue_audio": "/audio/lessons/aqa_health_people/lesson_16_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }

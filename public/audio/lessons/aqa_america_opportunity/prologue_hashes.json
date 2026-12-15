@@ -2,88 +2,88 @@
   "version": 1,
   "clips": {
     "aqa_america_opportunity_l01_prologue": {
-      "hash": "8deacc630efb3f54",
-      "bytes": 80396,
+      "hash": "3878d196c6289f14",
+      "bytes": 65036,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:13:14.353Z"
+      "updatedAt": "2026-12-15T10:45:41.095Z"
     },
     "aqa_america_opportunity_l02_prologue": {
-      "hash": "b5447fdb26f16e73",
-      "bytes": 88268,
+      "hash": "1d7a190d476a1b04",
+      "bytes": 70796,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:13:15.614Z"
+      "updatedAt": "2026-12-15T10:45:41.377Z"
     },
     "aqa_america_opportunity_l03_prologue": {
-      "hash": "4499b3a8d36d44fd",
-      "bytes": 90668,
+      "hash": "9195e7d725762110",
+      "bytes": 61196,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:08.025Z"
+      "updatedAt": "2026-12-15T10:45:41.638Z"
     },
     "aqa_america_opportunity_l04_prologue": {
-      "hash": "97002530291444a4",
-      "bytes": 78764,
+      "hash": "6314d5973e878f3d",
+      "bytes": 58508,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:08.465Z"
+      "updatedAt": "2026-12-15T10:45:41.904Z"
     },
     "aqa_america_opportunity_l05_prologue": {
-      "hash": "02a3fcf7db8e2eba",
-      "bytes": 86060,
+      "hash": "13496fdb682c16b7",
+      "bytes": 67340,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:09.494Z"
+      "updatedAt": "2026-12-15T10:45:50.321Z"
     },
     "aqa_america_opportunity_l06_prologue": {
-      "hash": "fb5e0384b2f4dbff",
-      "bytes": 84716,
+      "hash": "776d35e456e6c1aa",
+      "bytes": 68972,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:09.977Z"
+      "updatedAt": "2026-12-15T10:45:50.594Z"
     },
     "aqa_america_opportunity_l07_prologue": {
-      "hash": "923b594674931b0f",
-      "bytes": 82988,
+      "hash": "0eec460bc7fe6fa6",
+      "bytes": 62540,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:10.586Z"
+      "updatedAt": "2026-12-15T10:45:50.851Z"
     },
     "aqa_america_opportunity_l08_prologue": {
-      "hash": "c31b4f06b5b6af1e",
-      "bytes": 94220,
+      "hash": "2d34b129537c93bc",
+      "bytes": 60332,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:11.142Z"
+      "updatedAt": "2026-12-15T10:45:51.123Z"
     },
     "aqa_america_opportunity_l09_prologue": {
-      "hash": "69ce15953273705e",
-      "bytes": 91724,
+      "hash": "6e4ff6b86507ea8d",
+      "bytes": 61004,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:11.809Z"
+      "updatedAt": "2026-12-15T10:45:51.392Z"
     },
     "aqa_america_opportunity_l10_prologue": {
-      "hash": "71cf839e4ad3bb43",
-      "bytes": 86060,
+      "hash": "0a61a133149c8099",
+      "bytes": 62060,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:03.979Z"
+      "updatedAt": "2026-12-15T10:45:51.654Z"
     },
     "aqa_america_opportunity_l11_prologue": {
-      "hash": "4d1a431f2e035e2f",
-      "bytes": 102380,
+      "hash": "3d5a9fcb998112f0",
+      "bytes": 73100,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:04.467Z"
+      "updatedAt": "2026-12-15T10:45:51.946Z"
     },
     "aqa_america_opportunity_l12_prologue": {
-      "hash": "5c3d9336966c8797",
-      "bytes": 93356,
+      "hash": "071ae53c1c0c2c44",
+      "bytes": 69068,
       "voiceKey": "female_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:14:04.861Z"
+      "updatedAt": "2026-12-15T10:45:52.237Z"
     }
   }
 }
