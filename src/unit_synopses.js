@@ -968,7 +968,7 @@ function extractConciseHomeHook(rawText, maxSentences = 2, maxWords = 46) {
 
 /**
  * Renders the Uniform Unit Overview Card component across KS2, KS3, and GCSE.
- * Every unit displays a concise 2-sentence hook (<= 46 words) + key milestone tags.
+ * Every unit displays a concise 2-sentence hook (<= 46 words).
  * @param {Object} data - The unit data object
  * @param {string} [unitId] - The identifier of the active unit
  * @returns {string} HTML string for the synopsis card
@@ -997,7 +997,6 @@ export function renderUnitSynopsis(data, unitId) {
   const periodBadge = period
     ? `<span class="archival-shelfmark-stamp" style="font-size: 0.74rem; color: #475569; border-color: #cbd5e1; background: #ffffff;">${period}</span>`
     : '';
-  const tags = Array.isArray(config?.tags) ? config.tags : [];
 
   if (isKs2UnitId(effectiveUnitId, data)) {
     const shortHook = explicitHook || extractKs2ShortHook(fullSynopsisText, 2, 44);
@@ -1007,18 +1006,6 @@ export function renderUnitSynopsis(data, unitId) {
       .replace(/\\/g, '\\\\')
       .replace(/'/g, "\\'")
       .replace(/"/g, '&quot;');
-    const tagsHtml =
-      tags.length > 0
-        ? `
-        <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:11px;">
-          ${tags
-            .map(
-              (t) =>
-                `<span style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;font-family:'Inter',sans-serif;font-size:0.76rem;font-weight:700;padding:3px 10px;border-radius:999px;">✨ ${t}</span>`,
-            )
-            .join('')}
-        </div>`
-        : '';
 
     return `
       <div class="unit-synopsis-card ks2-synopsis-card" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); border: 1.5px solid #cbd5e1; border-left: 5px solid #2563eb; border-radius: 12px; padding: 16px 20px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(15,23,42,0.04);">
@@ -1034,24 +1021,11 @@ export function renderUnitSynopsis(data, unitId) {
         <p style="font-family: 'Inter', system-ui, sans-serif; font-size: 0.98rem; line-height: 1.55; color: #0f172a; margin: 0; font-weight: 500;">
           ${shortHook.replace(/\*([^*]+)\*/g, '<em>$1</em>')}
         </p>
-        ${tagsHtml}
       </div>
     `;
   }
 
   const conciseHook = explicitHook || extractConciseHomeHook(fullSynopsisText, 2, 46);
-  const tagsHtml =
-    tags.length > 0
-      ? `
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;">
-        ${tags
-          .map(
-            (t) =>
-              `<span style="background:#f1f5f9;border:1px solid #cbd5e1;color:#1e293b;font-family:'Inter',system-ui,sans-serif;font-size:0.74rem;font-weight:700;padding:3px 10px;border-radius:999px;">${t}</span>`,
-          )
-          .join('')}
-      </div>`
-      : '';
 
   return `
     <div class="unit-synopsis-card uniform-home-overview" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); border: 1.5px solid #e2e8f0; border-left: 5px solid #1e3a8a; border-radius: 10px; padding: 15px 20px; margin-bottom: 22px; box-shadow: 0 2px 8px rgba(15,23,42,0.03);">
@@ -1064,7 +1038,6 @@ export function renderUnitSynopsis(data, unitId) {
       <p style="font-family: 'Inter', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; color: #1e293b; margin: 0; font-weight: 500;">
         ${conciseHook.replace(/\*([^*]+)\*/g, '<em>$1</em>')}
       </p>
-      ${tagsHtml}
     </div>
   `;
 }
