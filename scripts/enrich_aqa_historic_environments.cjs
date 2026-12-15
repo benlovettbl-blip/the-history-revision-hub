@@ -350,8 +350,8 @@ const CLOSEUP_OVERRIDES = {
       closeupCaption: 'John Pine engraving of the midnight English fireship attack breaking the Armada’s anchorage off Calais, August 1588 (Public Domain).',
     },
     dutch_blockade: {
-      closeupImage: '/images/aqa_elizabethan_england/armada_phase2_calais_fireships.webp',
-      closeupCaption: 'Phase 2 tactical chart: shallow Flemish shoals and Dutch flyboats blocking the Duke of Parma’s Dunkirk invasion barges (HistoryStep Cartography).',
+      closeupImage: '/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg',
+      closeupCaption: 'Sixteenth-century Dutch marine painting by Hendrik Cornelisz Vroom depicting shallow-draft warships patrolling coastal shallows off Flanders (Public Domain).',
     },
     gravelines_broadsides: {
       closeupImage: '/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg',
@@ -806,6 +806,13 @@ for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
   }
   if (EXTRA_STATEMENTS[siteId] && Array.isArray(data.essay_sandbox?.statements) && data.essay_sandbox.statements.length < 3) {
     data.essay_sandbox.statements.push(EXTRA_STATEMENTS[siteId]);
+  }
+  if (Array.isArray(data.essay_sandbox?.statements)) {
+    data.essay_sandbox.statements.forEach((st) => {
+      if (st && typeof st.statement === 'string') {
+        st.statement = st.statement.replace(/\s*\[16\s*marks\]\s*$/i, '').trim();
+      }
+    });
   }
   if (VISUAL_OVERRIDES[siteId] && data.visual) {
     Object.assign(data.visual, VISUAL_OVERRIDES[siteId]);

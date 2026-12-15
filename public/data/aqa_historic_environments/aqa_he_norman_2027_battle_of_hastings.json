@@ -310,7 +310,7 @@
   "essay_sandbox": {
     "statements": [
       {
-        "statement": "‘The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.’ How far does a study of the Battle of Hastings support this statement? [16 marks]",
+        "statement": "‘The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.’ How far does a study of the Battle of Hastings support this statement?",
         "cards": [
           {
             "text": "William lifted his nasal helmet mid-battle to stop panic when Breton troops broke downhill and rallied horsemen against isolated pursuers.",
@@ -341,7 +341,7 @@
         "modelJudgement": "Overall, while Anglo-Saxon exhaustion from Stamford Bridge and strong ridge terrain decisively shaped the first six hours of fighting, William's tactical flexibility—above all combining archers with disciplined feigned retreats and rallying shaken troops in person—was the decisive catalyst that cracked an unbroken shieldwall and won England."
       },
       {
-        "statement": "‘Geography and terrain were the most important factors shaping the outcome of the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement? [16 marks]",
+        "statement": "‘Geography and terrain were the most important factors shaping the outcome of the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement?",
         "cards": [
           {
             "text": "Senlac Ridge's steep 200-foot crest and marshy stream flanks prevented Norman encirclement and blunted uphill cavalry charges until afternoon.",

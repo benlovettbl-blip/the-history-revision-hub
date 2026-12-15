@@ -84,7 +84,7 @@ const PUBLISHER_COVER_CONFIG = {
     courseLabel: 'AQA GCSE History (8145) · Paper 2B: Elizabethan England, c1568–1603',
     displayTitle: 'The Spanish Armada',
     subtitle: '2027 Historic Environment Study & 16-Mark Exam Pack',
-    placeDate: 'English Channel & North Sea · July–September 1588',
+    placeDate: 'English Channel · Jul–Sept 1588',
     accent: '#4a154b',
     accentSoft: '#faf5ff',
     coverImage: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
@@ -228,15 +228,22 @@ async function generateBookletHtml(site) {
         .filter((idx) => hotspots[idx])
         .map((idx) => ({ num: idx + 1, hotspot: hotspots[idx] }));
     }
+    if (hotspots.length === 8) {
+      // For 8-stop Spanish Armada, feature the 6 crisp historical paintings/engravings (skipping 2 phase maps)
+      return [0, 1, 3, 4, 5, 6]
+        .filter((idx) => hotspots[idx])
+        .map((idx) => ({ num: idx + 1, hotspot: hotspots[idx] }));
+    }
     return hotspots.map((h, idx) => ({ num: idx + 1, hotspot: h }));
   })().map(({ num, hotspot }) => ({
     num,
     label: String(hotspot.label || '').replace(/\s*\([^)]*\)\s*$/, ''),
     isContain: /\.(svg|webp|png)$/i.test(String(hotspot.closeupImage || '')),
+    isPineCrop: /l12_pine_armada_/i.test(String(hotspot.closeupImage || '')),
     dataUri: resolveLocalImageDataUri(hotspot.closeupImage || site.visual?.imageUrl || ''),
   }));
   const isDenseTable = hotspots.length >= 8;
-  const galleryCols = galleryItems.length === 8 ? 4 : 3;
+  const galleryCols = 3;
   const keyEventsStrip = (Array.isArray(site.keyEventsStrip) ? site.keyEventsStrip : []).slice(0, 4);
   const quickRecallChecks = (Array.isArray(site.quickRecallChecks) ? site.quickRecallChecks : []).slice(0, 6);
   const tourGuideFixes = (Array.isArray(site.tourGuideFixes) ? site.tourGuideFixes : []).slice(0, 4);
@@ -406,7 +413,7 @@ async function generateBookletHtml(site) {
     border: 0.45mm solid rgba(176, 141, 60, 0.88);
     padding: 1.2mm;
     width: 100%;
-    height: 82mm;
+    height: 97mm;
     overflow: hidden;
     background: #1c1917;
   }
@@ -427,13 +434,13 @@ async function generateBookletHtml(site) {
   }
   .cv-enq {
     flex-shrink: 0;
-    margin-top: 4mm;
+    margin-top: 4.5mm;
     background: linear-gradient(90deg, var(--accent-soft) 0%, #fcfbf8 100%);
     border-left: 1.8mm solid var(--accent);
     border-top: 0.5pt solid var(--gold);
     border-bottom: 0.5pt solid var(--gold);
     border-radius: 0 1.4mm 1.4mm 0;
-    padding: 3mm 4.5mm;
+    padding: 3.4mm 4.6mm;
   }
   .cv-enq-k {
     display: block;
@@ -452,7 +459,7 @@ async function generateBookletHtml(site) {
   }
   .cv-toc-wrap {
     flex-shrink: 0;
-    margin-top: 4mm;
+    margin-top: 4.5mm;
   }
   .cv-toc-k {
     font-size: 7.4pt;
@@ -491,7 +498,7 @@ async function generateBookletHtml(site) {
   }
   .cv-stats {
     flex-shrink: 0;
-    margin-top: 4mm;
+    margin-top: 4.5mm;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     border-top: 0.6pt solid #d1d5db;
@@ -524,11 +531,11 @@ async function generateBookletHtml(site) {
   }
   .cv-name {
     flex-shrink: 0;
-    margin-top: auto;
+    margin-top: 4.5mm;
     display: grid;
     grid-template-columns: 2fr 1.1fr 1.1fr;
     gap: 5mm;
-    padding: 4.5mm 0 4.5mm 0;
+    padding: 3mm 0 4.5mm 0;
   }
   .cv-field {
     display: flex;
@@ -660,6 +667,10 @@ async function generateBookletHtml(site) {
     object-fit: contain;
     background: #ffffff;
     padding: 0.5mm;
+  }
+  .mono-photo-frame img.is-pine-crop {
+    transform: scale(1.28);
+    filter: grayscale(100%) contrast(1.28) brightness(0.96);
   }
   .mono-photo-badge {
     position: absolute;
@@ -999,7 +1010,7 @@ async function generateBookletHtml(site) {
           <div class="mono-photo-frame">
             ${
               g.dataUri
-                ? `<img src="${g.dataUri}" alt="${esc(g.label)}" class="${g.isContain ? 'is-contain' : ''}" />`
+                ? `<img src="${g.dataUri}" alt="${esc(g.label)}" class="${[g.isContain ? 'is-contain' : '', g.isPineCrop ? 'is-pine-crop' : ''].filter(Boolean).join(' ')}" />`
                 : `<div style="height:100%;display:flex;align-items:center;justify-content:center;font-size:7pt;font-weight:700;">Feature ${g.num}</div>`
             }
             <span class="mono-photo-badge">${g.num}</span>
