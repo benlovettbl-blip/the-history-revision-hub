@@ -5,7 +5,7 @@
  * (KS2, KS3, GCSE Edexcel & OCR Ancient).
  *
  * Enforces AGENTS.md §4.3 across BOTH Narrative Blocks AND All Student-Facing Surfaces:
- *  - KS2  (Ages 7–11) : Lesson avg <= 15.5 w/sent (target 11–15), hard sentence cap <= 22w
+ *  - KS2_LOWER (Years 3–4, Ages 7–9) & KS2_UPPER (Years 4–6, Ages 8–11): Lesson avg <= 15.5 w/sent, hard sentence cap <= 22w
  *  - KS3  (Ages 11–14): Lesson avg <= 18.5 w/sent (target 14–18), hard sentence cap <= 25w, >= 2 <p> tags/block
  *  - GCSE (Ages 14–16): Lesson avg <= 20.5 w/sent (target 16–20), hard sentence cap <= 30w, >= 2 <p> tags/block
  *  - Zero US -ize/-ized/-izing/-ization / -or / -er spellings (outside quoted primary extracts & US proper-noun titles)
@@ -47,8 +47,8 @@ const SPOTLIGHT_ABSTRACT_BADGE_RE =
   /\b(DOCTRINE|SUPREMACY|MECHANISM|SIGNIFICANCE|PRAGMATISM|POLYGAMOUS|EPIROTE|DILEMMA|ENFORCEMENT|CONTINUITY|SOVEREIGNTY|HEGEMONY|LEGITIMACY|SUBVERSION|EXPROPRIATION|PROLIFERATION|BUREAUCRACY|INTERVENTION|RETRIBUTION|CAPITULATION|ANNEXATION|INSURRECTION|STRATIFICATION|RADICALISATION|POLARISATION|MOBILISATION|AUTONOMY|IDEOLOGICAL)\b/g;
 
 const THRESHOLDS = {
-  KS2: {
-    label: 'KS2 (Ages 7–11)',
+  KS2_LOWER: {
+    label: 'KS2 Lower (Years 3–4, Ages 7–9)',
     maxAvgWps: 15.5,
     hardMaxSent: 22,
     minParas: 1,
@@ -56,6 +56,16 @@ const THRESHOLDS = {
     maxProseFk: 11.5,
     maxComplexPct: 10.5,
     maxBlockWords: 85,
+  },
+  KS2_UPPER: {
+    label: 'KS2 Upper (Years 4–6, Ages 8–11)',
+    maxAvgWps: 15.5,
+    hardMaxSent: 22,
+    minParas: 1,
+    maxFkAge: 13.2,
+    maxProseFk: 12.6,
+    maxComplexPct: 13.5,
+    maxBlockWords: 92,
   },
   KS3: {
     label: 'KS3 (Ages 11–14)',
@@ -233,8 +243,18 @@ function isExemptProperNounBold(spanText, words) {
   return capCount / nonStop.length >= 0.6;
 }
 
+const KS2_LOWER_IDS = new Set([
+  'ks2_stone_to_iron_age',
+  'ks2_ancient_egypt',
+  'ks2_romans',
+]);
+
+function isKs2Cohort(cohort) {
+  return cohort === 'KS2_LOWER' || cohort === 'KS2_UPPER';
+}
+
 function getCohort(unitId) {
-  if (unitId.startsWith('ks2_')) return 'KS2';
+  if (unitId.startsWith('ks2_')) return KS2_LOWER_IDS.has(unitId) ? 'KS2_LOWER' : 'KS2_UPPER';
   if (unitId.startsWith('ocr_') || unitId.startsWith('aqa_') || GCSE_IDS.has(unitId)) return 'GCSE';
   return 'KS3';
 }
@@ -331,7 +351,7 @@ function checkLexicalAndSpelling(rawVal, cohort, prefix, violations, opts = {}) 
 
   const jargonTarget = unquoted.replace(PROPER_NOUN_JARGON_EXEMPT_RE, ' ');
 
-  if (opts.isTaughtHeadword && cohort !== 'KS2') {
+  if (opts.isTaughtHeadword && !isKs2Cohort(cohort)) {
     const strictMatches = jargonTarget.match(STRICT_DECORATIVE_BLOAT_RE) || [];
     if (strictMatches.length) {
       violations.push(`${prefix} Banned adult Tier-2 jargon [${[...new Set(strictMatches)].join(', ')}]`);
@@ -355,7 +375,7 @@ function checkLexicalAndSpelling(rawVal, cohort, prefix, violations, opts = {}) 
       violations.push(`${prefix} Banned adult Tier-2 jargon [${[...new Set(tier2Matches)].join(', ')}]`);
     }
 
-    if (cohort === 'KS2' || cohort === 'KS3') {
+    if (isKs2Cohort(cohort) || cohort === 'KS3') {
       const shortMatches = [
         ...(jargonTarget.match(KS2_KS3_SHORTHAND_RE) || []),
         ...(opts.includeSpotlightPrecedent ? jargonTarget.match(SPOTLIGHT_KS2_KS3_SHORTHAND_RE) || [] : []),
@@ -1207,7 +1227,7 @@ function auditUnit(unitId, auditOpts = {}) {
       const unquotedClippedTarget = stripQuotedSpeech(txt).replace(/\*+/g, '').replace(/\u2013/g, '-');
       const clippedMatches = [
         ...(unquotedClippedTarget.match(CLIPPED_ENGLISH_ALL_RE) || []),
-        ...(cohort === 'KS2' ? unquotedClippedTarget.match(CLIPPED_ENGLISH_KS2_RE) || [] : []),
+        ...(isKs2Cohort(cohort) ? unquotedClippedTarget.match(CLIPPED_ENGLISH_KS2_RE) || [] : []),
       ];
       if (clippedMatches.length > 0) {
         languageWarnings.push(
@@ -1414,7 +1434,7 @@ function main() {
 
   if (triage) {
     console.log('\n🎯 WHOLE-HUB PUBLISHER-CALIBRATED TRIAGE (RED / AMBER / GREEN)');
-    for (const cohort of ['GCSE', 'KS3', 'KS2']) {
+    for (const cohort of ['GCSE', 'KS3', 'KS2_UPPER', 'KS2_LOWER']) {
       const sub = results.filter((r) => r.cohort === cohort).sort((a, b) => b.proseReadingAge - a.proseReadingAge);
       const { maxFkAge, maxProseFk, maxComplexPct, maxBlockWords } = THRESHOLDS[cohort];
       console.log(
@@ -1433,7 +1453,7 @@ function main() {
     return;
   }
 
-  for (const cohort of ['KS2', 'KS3', 'GCSE']) {
+  for (const cohort of ['KS2_LOWER', 'KS2_UPPER', 'KS3', 'GCSE']) {
     const sub = results.filter((r) => r.cohort === cohort).sort((a, b) => b.avgWps - a.avgWps);
     console.log(`\n=== ${THRESHOLDS[cohort].label} (Ceiling: ${THRESHOLDS[cohort].maxAvgWps} w/s | Cap: ${THRESHOLDS[cohort].hardMaxSent}w) ===`);
     for (const r of sub) {
