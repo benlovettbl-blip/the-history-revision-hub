@@ -42,8 +42,8 @@ Grounded in Zwaan & Radvansky (1998, Event-Indexing), Ausubel (1968) + Sweller's
 ### Wave 1 — Core Edexcel Taught Units (Priority 1–7)
 | ID | Unit | Lessons | Pass Type | Baseline Telemetry (`ov` / `>115w` / `>28wS` / `gloss`) | Status |
 | :--- | :--- | :---: | :--- | :--- | :---: |
-| **KS4-01** | `anglo_saxon_norman` | 12 | Blurb-Only Threshold Tighten (Prose Craft ✅ Done) | `S1ov:2` / `Sp3-5:12` / `Prologue AvgFK:16.6` (Stages FK 15.2 ✅ + Cotton Tiberius plate ✅) | 🔄 BLURB PASS |
-| **KS4-02** | `weimar_nazi_germany` | 16 | Blurb-Only Threshold Tighten (Prose Craft ✅ Done) | `S1ov:4` / `Sp3-5:14` / `Prologue AvgFK:17.0` (Stages FK 14.5 ✅ 16/16) | 🔄 BLURB PASS |
+| **KS4-01** | `anglo_saxon_norman` | 12 | Threshold Frame + Surgical Prose ✅ | `Threshold Frame:12/12 ✅ (AvgFK:13.8, Max:15.1)` / `Stages FK:15.2 (0 viol)` / `Studio Audio+R2 ✅` | ✅ DONE |
+| **KS4-02** | `weimar_nazi_germany` | 16 | Threshold Frame + Surgical Prose ✅ | `Threshold Frame:16/16 ✅ (AvgFK:14.2, Max:15.5)` / `Stages FK:14.5 (16/16 ✅)` / `Studio Audio+R2 ✅` | ✅ DONE |
 | **KS4-03** | `edexcel_medicine` | 26 | Light-Touch (Prologues) | `ov:21` / `>115w:0` / `>28wS:4` / `gloss:0` (FK 14.3 ✅) | ⬜ PENDING |
 | **KS4-04** | `gcse_cold_war` | 12 | Light-Touch (Prologues) | `ov:10` / `>115w:0` / `>28wS:7` / `gloss:0` (FK 14.7 ✅) | ⬜ PENDING |
 | **KS4-05** | `eee` | 12 | Light-Touch (Prologues) | `ov:10` / `>115w:0` / `>28wS:1` / `gloss:0` (FK 15.0 ✅) | ⬜ PENDING |
