@@ -80,4 +80,4 @@ Grounded in Zwaan & Radvansky (1998, Event-Indexing), Ausubel (1968) + Sweller's
 ---
 
 ## Global One-Time UI Micro-Polish (Optional, $0 TTS)
-- [ ] Rename `Studio Cold-Open · Historian` pill label → `Historian Intro` across lesson renderer (zero TTS / zero data rewrite).
+- [x] Rename `Studio Cold-Open · Historian` pill label → `Historian Intro` across lesson renderer (zero TTS / zero data rewrite).

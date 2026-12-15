@@ -63,7 +63,11 @@ export function renderColdOpenLede(lesson, { isKs2 = false, renderAudioPlaybackB
 
   const spec = isKs2 ? COLD_OPEN_SPEC.KS2 : COLD_OPEN_SPEC.SECONDARY;
   const studioAudio = String(lesson.prologue_audio || '').trim();
-  const voiceLabel = String(lesson.prologue_voice_label || 'Studio Historian').trim();
+  const rawVoiceLabel = String(lesson.prologue_voice_label || '').trim();
+  const voiceLabel =
+    !rawVoiceLabel || /^(?:Studio\s+)?Cold-Open\s*[·•-]\s*Historian$|^Studio\s+Historian$/i.test(rawVoiceLabel)
+      ? 'Historian Intro'
+      : rawVoiceLabel;
 
   const studioAttrs = studioAudio
     ? ` data-studio-audio="${escapeAttr(studioAudio)}" data-studio-voice-label="${escapeAttr(voiceLabel)}"`
