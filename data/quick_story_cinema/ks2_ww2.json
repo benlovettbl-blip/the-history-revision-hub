@@ -1,0 +1,2915 @@
+{
+  "unitId": "ks2_ww2",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Outbreak 1939 & Home Front",
+      "takeaway": "On 3 September 1939 Britain declared war by radio; officials issued 38 million gas masks and 1.4 million ARP wardens patrolled blackened streets so ordinary homes stayed safe from air raids.",
+      "cover": {
+        "title": "Why Did British Families Carry Gas Masks and Tape Their Windows in 1939?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did British families carry gas masks and tape their windows in 1939?",
+        "hookSub": "Press Play to watch Chelsea's searchlight sweep London's sky, handle a 1939 gas-mask box, and see blackout rules transform British streets.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Anti-aircraft searchlight and Auxiliary Territorial Service spotters in Chelsea, London (Imperial War Museums H 1291).",
+        "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "War Begins",
+          "date": "3 Sept 1939 · 11:15am",
+          "kicker": "BRITAIN HEARS CHAMBERLAIN",
+          "num": "11:15 AM",
+          "sub": "Families gathered around **wireless radios** on Sunday morning",
+          "tone": "red",
+          "bullets": [
+            "**Nazi Invasion:** Germany invaded Poland on **1 September 1939**, prompting Britain's declaration",
+            "**First Sirens:** air-raid sirens wailed minutes later, sending Londoners scrambling for **shelter**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "38 Million Issued",
+          "date": "Sept 1939",
+          "top": {
+            "kicker": "CARDBOARD BOXES EVERYWHERE",
+            "title": "38 Million Free Gas Masks",
+            "sub": "Civilians carried rubber **respirators**, while toddlers wore red **Mickey Mouse masks**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DAILY SCHOOL DRILLS",
+            "title": "Why? Fear of Poison Gas",
+            "sub": "Officials remembered First World War gas and trained **every pupil**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Total Darkness",
+          "date": "From 1 Sept 1939",
+          "kicker": "1.4 MILLION VOLUNTEER ARP WARDENS",
+          "num": "Blackout",
+          "sub": "Towns hid **every beam of light** from enemy bombers overhead",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · COVER WINDOWS",
+              "title": "Thick Curtains & Tape",
+              "sub": "Paper strips stopped shattered **window glass** flying indoors",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · MASKED LIGHTS",
+              "title": "Slotted Headlamps & White Kerbs",
+              "sub": "Cars fitted metal **headlamp slits** and streets painted white kerbs",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Daily Shift",
+          "date": "Autumn 1939",
+          "top": {
+            "kicker": "PEACETIME AUGUST 1939",
+            "title": "Bright Shop Lights & Normal Routines",
+            "sub": "Families enjoyed seaside holidays and **unlit open curtains**",
+            "tone": "green"
+          },
+          "pill": "OVERNIGHT",
+          "bottom": {
+            "kicker": "HOME FRONT AUTUMN 1939",
+            "title": "Sirens, Boxes & Blackout Patrols",
+            "sub": "Modern war reached **every kitchen table, schoolyard, and railway station**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 1 Verdict",
+          "cards": [
+            {
+              "kicker": "BROADCAST",
+              "title": "War Reached Homes Fast",
+              "sub": "Chamberlain's **3 Sept 1939** broadcast launched **Home Front** precautions",
+              "stat": "3 SEPT 1939",
+              "tone": "red"
+            },
+            {
+              "kicker": "GAS FEARS",
+              "title": "38 Million Respirators",
+              "sub": "Schools and families carried **gas mask boxes** everywhere they went",
+              "stat": "38 MILLION",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BLACKOUT",
+              "title": "1.4 Million Wardens",
+              "sub": "Masked lamps, **taped glass**, and dark curtains hid British cities",
+              "stat": "1.4M WARDENS",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Evening Searchlight",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
+          "caption": "Auxiliary crew operating an anti-aircraft searchlight in Chelsea, London, sweeping skies for enemy aircraft.",
+          "sourceTag": "Air Defence",
+          "sourceMeta": "Imperial War Museums H 1291",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Picture dusk falling over Chelsea as a giant beam sweeps London's dark sky. Why did British families carry gas masks and tape their windows in September 1939?",
+          "ttsText": "Picture dusk falling over Chelsea as a giant beam sweeps London's dark sky. Why did British families carry gas masks and tape their windows in September nineteen thirty-nine?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Sunday Radio",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
+          "caption": "Close view of the massive carbon-arc searchlight drum and crew ready for air raids.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Imperial War Museums H 1291",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 46,
+          "originY": 50,
+          "text": "Focus on that huge searchlight crew! <short pause> At eleven fifteen on Sunday, 3 September 1939, Neville Chamberlain announced war by radio, and sirens soon wailed.",
+          "ttsText": "Focus on that huge searchlight crew! <short pause> At eleven fifteen on Sunday, the third of September nineteen thirty-nine, Neville Chamberlain announced war by radio, and sirens soon wailed."
+        },
+        {
+          "id": "b2",
+          "label": "3. Cardboard Boxes",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
+          "caption": "Standard 1939 civilian black rubber gas mask resting beside its square brown cardboard shoulder box.",
+          "sourceTag": "Gas Mask",
+          "sourceMeta": "Home Front Artefact",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 62,
+          "originY": 46,
+          "text": "Fearing poison gas attacks from above, Britain handed out 38 million free gas masks in cardboard boxes! Schools drilled weekly while toddlers wore Mickey Mouse masks.",
+          "ttsText": "Fearing poison gas attacks from above, Britain handed out thirty-eight million free gas masks in cardboard boxes! Schools drilled weekly while toddlers wore Mickey Mouse masks."
+        },
+        {
+          "id": "b3",
+          "label": "4. Slotted Headlamps",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/blackout_bus_london_1941.jpg",
+          "caption": "Wartime British car fitted with a hooded metal blackout mask directing light downwards through narrow slits.",
+          "sourceTag": "Blackout Mask",
+          "sourceMeta": "Wartime Road Precautions",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 62,
+          "originY": 34,
+          "text": "Look closely at this car's hooded headlamp slit! Blackout laws switched off streetlights and covered windows with heavy curtains, patrolled nightly by 1.4 million ARP wardens.",
+          "ttsText": "Look closely at this car's hooded headlamp slit! Blackout laws switched off streetlights and covered windows with heavy curtains, patrolled nightly by one point four million A R P wardens."
+        },
+        {
+          "id": "b4",
+          "label": "5. Window Tape & Stations",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/evacuees_station_1940_hu36871.jpg",
+          "caption": "Mothers and children carrying shoulder gas-mask boxes alongside a British railway platform.",
+          "sourceTag": "Station Scene",
+          "sourceMeta": "Imperial War Museums HU 36871",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 42,
+          "originY": 48,
+          "text": "Parents criss-crossed window glass with sticky tape so blasts would not shatter bedrooms! Carrying gas-mask boxes everywhere showed modern war now gripped ordinary families.",
+          "ttsText": "Parents cris-crossed window glass with sticky tape so blasts would not shatter bedrooms! Carrying gas-mask boxes everywhere showed modern war now gripped ordinary families."
+        },
+        {
+          "id": "b5",
+          "label": "6. Home Front Alert",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
+          "caption": "Searchlight team guarding wartime Britain after ordinary homes mobilised in September 1939.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Imperial War Museums H 1291",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Overnight, everyday Britain changed completely! From gas-mask boxes and window tape to white-striped kerbs and blackout curtains, every household joined the Home Front effort.",
+          "ttsText": "Overnight, everyday Britain changed completely! From gas-mask boxes and window tape to white-striped kerbs and blackout curtains, every household joined the Home Front effort."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did British officials hand out 38 million gas masks in cardboard boxes?",
+          "opts": [
+            "To keep rain off winter coats",
+            "They feared enemy planes might drop poison gas over cities",
+            "Only postmen wore masks after sunset"
+          ],
+          "ans": 1,
+          "fb": "Remembering poison gas in the First World War, Britain prepared respirators for every man, woman, and child."
+        },
+        {
+          "q": "Why did families criss-cross window panes with paper strips or sticky tape?",
+          "opts": [
+            "To stop broken glass flying across rooms during bomb blasts",
+            "To help ARP wardens count windows from across the street",
+            "To decorate streets for summer parties"
+          ],
+          "ans": 0,
+          "fb": "Tape helped hold cracked panes together so explosions did not spray sharp glass indoors."
+        },
+        {
+          "q": "Who patrolled British streets at night checking for chinks of light during the Blackout?",
+          "opts": [
+            "Forestry Lumberjills",
+            "1.4 million volunteer ARP Wardens",
+            "Village Billeting Officers"
+          ],
+          "ans": 1,
+          "fb": "Air Raid Precautions (ARP) wardens walked streets every night shouting 'Put that light out!' if curtains leaked."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Operation Pied Piper",
+      "takeaway": "From 1 September 1939, Operation Pied Piper evacuated 1.5 million children and mothers from threatened cities to country villages where Billeting Officers matched them with host families.",
+      "cover": {
+        "title": "What Was It Like for Children Sent Away From Home With a Luggage Label?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What was it like for children sent away from home with a luggage label?",
+        "hookSub": "Press Play to meet smiling evacuees clutching gas-mask boxes, follow the countryside map, and feed farm pigs in rural Devon.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Young British evacuees standing on steps with cardboard gas-mask boxes (Imperial War Museums D 824).",
+        "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Giant Departure",
+          "date": "1 Sept 1939",
+          "kicker": "OPERATION PIED PIPER BEGINS",
+          "num": "1.5 Million",
+          "sub": "Children and mothers left big cities in **four days**",
+          "tone": "blue",
+          "bullets": [
+            "**Luggage Labels:** every child wore a string **name-tag** pinned to their coat",
+            "**School crocodile:** pupils marched straight from **school to railway platforms** with gas masks"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Danger to Safety",
+          "date": "1939–1941",
+          "top": {
+            "kicker": "EVACUATION ZONES (CITIES & PORTS)",
+            "title": "London, Glasgow & Docklands",
+            "sub": "Officials expected **heavy bombing raids** near railways and factories",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "RECEPTION ZONES (COUNTRYSIDE)",
+            "title": "Devon, Wales & Quiet Villages",
+            "sub": "Green **rural towns** welcomed city children away from bombs",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Village Hall",
+          "date": "Station Arrival",
+          "kicker": "MEETING BILLETING OFFICERS",
+          "num": "Host Homes",
+          "sub": "Tired evacuees waited anxiously to see **who picked them**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · STAYING TOGETHER",
+              "title": "Siblings Held Tight",
+              "sub": "Billeting Officers tried to place **brothers and sisters** in one cottage",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · STRANGE VOICES",
+              "title": "Mix of Kindness & Tears",
+              "sub": "Many found **warm hearths**, while others missed parents badly",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "City Meets Farm",
+          "date": "1939 Onwards",
+          "top": {
+            "kicker": "WHAT THEY KNEW",
+            "title": "Noisy Trams & Brick Terraces",
+            "sub": "Many London pupils had **never seen cows, pigs**, or quiet starry nights",
+            "tone": "blue"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "COUNTRY REALITY",
+            "title": "Fresh Milk, Mud & Chores",
+            "sub": "Country air brought **apple orchards**, outdoor loos, and farm surprises",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 2 Verdict",
+          "cards": [
+            {
+              "kicker": "OPERATION",
+              "title": "1.5 Million Moved Safely",
+              "sub": "Britain's **largest ever movement** emptied high-risk streets in days",
+              "stat": "1.5 MILLION",
+              "tone": "blue"
+            },
+            {
+              "kicker": "EXPERIENCE",
+              "title": "Joy, Surprises & Homesickness",
+              "sub": "Billeting matched children with **kind hosts** yet separation hurt",
+              "stat": "VILLAGE HALLS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "IMPACT",
+              "title": "Saved a Young Generation",
+              "sub": "Leaving target cities kept **thousands of pupils alive** during raids",
+              "stat": "1939–1945",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Ready to Leave",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
+          "caption": "Young British evacuees smiling on steps while wearing gas-mask boxes over their coats.",
+          "sourceTag": "Operation Pied Piper",
+          "sourceMeta": "Imperial War Museums D 824",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look at these young evacuees gripping leather straps over their Sunday coats! What was it like for children sent away from home wearing just a string luggage label?",
+          "ttsText": "Look at these young evacuees gripping leather straps over their Sunday coats! What was it like for children sent away from home wearing just a string luggage label?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Giant Train Plan",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
+          "caption": "Close view of smiling young faces hugging shoulder boxes before climbing aboard country trains.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Imperial War Museums D 824",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 54,
+          "originY": 46,
+          "text": "Notice those cheerful smiles hiding nerves! <short pause> From 1 September 1939, Operation Pied Piper moved 1.5 million children and mothers away from cities.",
+          "ttsText": "Notice those cheerful smiles hiding nerves! <short pause> From September nineteen thirty-nine, Operation Pied Piper moved one point five million children and mothers from danger."
+        },
+        {
+          "id": "b2",
+          "label": "3. Reception Map",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.png",
+          "caption": "Studio map showing industrial evacuation danger zones and green rural reception areas across Britain.",
+          "sourceTag": "Evacuation Map",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "text": "Follow these green arrows across Britain! Steam trains pulled pupils from crowded ports and factories toward quiet villages in Wales, Somerset, Devon, and Scotland.",
+          "ttsText": "Follow these green arrows across Britain! Steam trains pulled pupils from crowded ports and factories toward quiet villages in Wales, Somerset, Devon, and Scotland."
+        },
+        {
+          "id": "b3",
+          "label": "4. Coat Labels Checked",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/evacuees_railway_1939.jpg",
+          "caption": "Policeman and helper checking young evacuees' cardboard name labels beside a 1939 railway carriage.",
+          "sourceTag": "Station Check",
+          "sourceMeta": "1939 Railway Evacuation",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 40,
+          "originY": 58,
+          "text": "See the helper reading this girl's paper tag! Inside village halls, Billeting Officers matched tired arrivals with local hosts while siblings begged to stay together.",
+          "ttsText": "See the helper reading this girl's paper tag! Inside village halls, Billeting Officers matched tired arrivals with local hosts while siblings begged to stay together."
+        },
+        {
+          "id": "b4",
+          "label": "5. Devon Farm Life",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg",
+          "caption": "Smiling city evacuee boy feeding white farm pigs inside a sunny Devon barn in 1941.",
+          "sourceTag": "Devon Farm",
+          "sourceMeta": "Imperial War Museums Photo",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 34,
+          "text": "What a change for city children! Seeing real cows and feeding Devon pigs felt thrilling, though quiet dark nights still left many youngsters terribly homesick.",
+          "ttsText": "What a change for city children! Seeing real cows and feeding Devon pigs felt thrilling, though quiet dark nights still left many youngsters terribly homesick."
+        },
+        {
+          "id": "b5",
+          "label": "6. Safe From Bombs",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
+          "caption": "Evacuee schoolchildren whose giant wartime journey shielded a generation from heavy city bombing.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Imperial War Museums D 824",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Despite tearful station goodbyes, Britain's biggest evacuation worked! Moving 1.5 million people to the countryside saved young lives and forged lifelong friendships.",
+          "ttsText": "Despite tearful station goodbyes, Britain's biggest evacuation worked! Moving one point five million people to the countryside saved young lives and forged lifelong friendships."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What was the codename for evacuating 1.5 million children and mothers in September 1939?",
+          "opts": [
+            "Operation Pied Piper",
+            "Operation Dig for Victory",
+            "Operation Colossus"
+          ],
+          "ans": 0,
+          "fb": "Britain named the huge 1939 railway evacuation plan Operation Pied Piper."
+        },
+        {
+          "q": "What job did a Billeting Officer do when evacuees reached a country village?",
+          "opts": [
+            "Taught everyone to drive farm tractors",
+            "Found spare bedrooms with local host families for the children",
+            "Checked shopfront blackout curtains at midnight"
+          ],
+          "ans": 1,
+          "fb": "Billeting Officers matched each arriving evacuee with families in safer reception villages."
+        },
+        {
+          "q": "Why did many evacuated children feel amazed—and sometimes puzzled—on farms?",
+          "opts": [
+            "Many had never seen farm animals or pitch-black rural skies before",
+            "Farms banned children from walking outdoors",
+            "Every farm spoke French instead of English"
+          ],
+          "ans": 0,
+          "fb": "City children often saw cows, pigs, and orchard lanes for the very first time in rural villages."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Rights Lost (1933–1938)",
+      "takeaway": "Before 1933, over 9 million European Jewish citizens lived normal, joyful lives; from 1933 to 1938, Nazi rule passed 400+ unfair laws stripping civil rights and culminating in November 1938 violence and school bans.",
+      "cover": {
+        "title": "How Were Everyday Rights Taken Away From Jewish Children After 1933?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How were everyday rights taken away from Jewish children after 1933?",
+        "hookSub": "Press Play to visit ordinary Jewish family life in the 1930s, trace over 400 unfair Nazi laws, and see why parents urgently sought rescue visas.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Everyday street life in Warsaw's Jewish quarter, c. 1934 (Historic Photographic Archive).",
+        "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Normal Lives",
+          "date": "Before 1933",
+          "kicker": "NEIGHBOURS ACROSS EUROPE",
+          "num": "9 Million+",
+          "sub": "Jewish citizens lived as **doctors, bakers, teachers, and friends**",
+          "tone": "green",
+          "bullets": [
+            "**Joyful Childhoods:** children played in **football teams**, biked, and loved swimming",
+            "**First Day Cones:** German Jewish pupils hugged colourful sweet-filled **Schultüte cones**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Family Memories",
+          "date": "1930s Poland",
+          "top": {
+            "kicker": "KRACOWSKI FAMILY, 1935",
+            "title": "Warm Holidays, Books & Music",
+            "sub": "Photos show **ordinary families** laughing together in parks",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "WHY START HERE?",
+            "title": "Real People Before Persecution",
+            "sub": "Understanding **happy communities** shows what unfair laws stole",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Rights Stripped",
+          "date": "1933–1937",
+          "kicker": "OVER 400 UNFAIR NAZI LAWS",
+          "num": "400+ Laws",
+          "sub": "After January **1933**, prejudice became **written law**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · CITIZENSHIP LOST",
+              "title": "1935 Nuremberg Laws",
+              "sub": "Jewish Germans were wrongly stripped of **equal citizenship**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · BANNED FROM FUN",
+              "title": "No Parks, Pools or Bikes",
+              "sub": "Cruel signs barred Jewish children from **playgrounds and cinemas**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "November 1938",
+          "date": "9–15 Nov 1938",
+          "top": {
+            "kicker": "KRISTALLNACHT VIOLENCE",
+            "title": "Shops Smashed & Synagogues Burned",
+            "sub": "On **9–10 November 1938**, organised gangs attacked homes and books",
+            "tone": "red"
+          },
+          "pill": "DAYS LATER",
+          "bottom": {
+            "kicker": "15 NOVEMBER 1938",
+            "title": "Banned From State Schools",
+            "sub": "Every Jewish child was forced out, urging **parents to seek refuge**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 3 Verdict",
+          "cards": [
+            {
+              "kicker": "BEFORE 1933",
+              "title": "Ordinary Loving Lives",
+              "sub": "Jewish families shared **school cones, sports clubs**, and vibrant streets",
+              "stat": "9M+ CITIZENS",
+              "tone": "green"
+            },
+            {
+              "kicker": "STEP BY STEP",
+              "title": "400+ Unfair Restrictions",
+              "sub": "Laws took away **parks, bikes, citizenship**, and finally **state schools**",
+              "stat": "400+ LAWS",
+              "tone": "red"
+            },
+            {
+              "kicker": "BRAVE CHOICE",
+              "title": "Searching for Safety",
+              "sub": "After **November 1938**, loving parents looked abroad for **rescue visas**",
+              "stat": "LATE 1938",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Everyday Warsaw",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
+          "caption": "Lively pre-war Jewish street scene in Warsaw around 1934 with families, stalls, and sunshine.",
+          "sourceTag": "Pre-War Life",
+          "sourceMeta": "European Jewish Community Archive",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Walk along this bright 1934 street filled with friendly conversations and busy shops. How were everyday childhood rights slowly taken away from Jewish children after 1933?",
+          "ttsText": "Walk along this bright nineteen thirty-four street filled with friendly conversations and busy shops. How were everyday childhood rights slowly taken away from Jewish children after nineteen thirty-three?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Nine Million Citizens",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
+          "caption": "Close view of shopkeepers and neighbours chatting peacefully outdoors before Nazi rule reached Poland.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "European Jewish Community Archive",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 58,
+          "originY": 44,
+          "text": "Look into these smiling faces! <short pause> Before 1933, over nine million Jewish Europeans played in football clubs, rode bikes, and hugged sweet school cones.",
+          "ttsText": "Look into these smiling faces! <short pause> Before nineteen thirty-three, over nine million Jewish Europeans played in football clubs, rode bikes, and hugged sweet school cones."
+        },
+        {
+          "id": "b2",
+          "label": "3. Family Together",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kracowski_family_bialystok_1935.jpg",
+          "caption": "The Kracowski family smiling outdoors in Bialystok, 1935, enjoying peaceful days together.",
+          "sourceTag": "Family Photo",
+          "sourceMeta": "Yad Vashem Family Collection",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "text": "Meet the warm Kracowski family in 1935! Remembering ordinary days of music, reading, and picnics reminds us who these vibrant European communities truly were.",
+          "ttsText": "Meet the warm Krah-KOFF-skee family in nineteen thirty-five! Remembering ordinary days of music, reading, and picnics reminds us who these vibrant European communities truly were."
+        },
+        {
+          "id": "b3",
+          "label": "4. Boycotts & Unfair Laws",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/nazi_boycott_jewish_shops_berlin_1933.jpg",
+          "caption": "Guards blocking customers outside a Jewish-owned shop in Berlin during the April 1933 boycott.",
+          "sourceTag": "1933 Boycott",
+          "sourceMeta": "German Historical Archive",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "text": "Everything darkened when Adolf Hitler took power in 1933! Over 400 unfair Nazi laws took away citizenship and barred Jewish pupils from parks, pools, and bicycles.",
+          "ttsText": "Everything darkened when Adolf Hitler took power in nineteen thirty-three! Over four hundred unfair Nazi laws took away citizenship and barred Jewish pupils from parks, pools, and bicycles."
+        },
+        {
+          "id": "b4",
+          "label": "5. Broken Glass 1938",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kristallnacht_berlin_shopfront_1938.jpg",
+          "caption": "Shattered shop windows in Berlin after the November 1938 attacks known as Kristallnacht.",
+          "sourceTag": "November 1938",
+          "sourceMeta": "USHMM Historical Collection",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 28,
+          "originY": 36,
+          "text": "By November 1938, mobs smashed hundreds of Jewish shops and burned prayer houses! Days later, Jewish pupils were banned from state schools, leaving families desperate.",
+          "ttsText": "By November nineteen thirty-eight, mobs smashed hundreds of Jewish shops and burned prayer houses! Days later, Jewish pupils were banned from state schools, leaving families desperate."
+        },
+        {
+          "id": "b5",
+          "label": "6. Seeking Safe Refuge",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
+          "caption": "Pre-war Jewish street life reminding us why parents searched so urgently for rescue visas in late 1938.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "European Jewish Community Archive",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stripped of civil rights and safety at home, loving parents faced a heartbreaking decision! Before 1938 ended, they searched urgently for rescue trains to Britain.",
+          "ttsText": "Stripped of civil rights and safety at home, loving parents faced a heartbreaking decision! Before nineteen thirty-eight ended, they searched urgently for rescue trains to Britain."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What happened to Jewish children's everyday rights between 1933 and 1937 in Nazi Germany?",
+          "opts": [
+            "Over 400 unfair laws barred them from parks, pools, bicycles, and citizenship",
+            "They received free tickets to British summer camps",
+            "Schools doubled their sports clubs and playtimes"
+          ],
+          "ans": 0,
+          "fb": "Nazi persecution removed civil rights step by step, banning Jewish citizens from public life."
+        },
+        {
+          "q": "What did Nazi rulers ban Jewish children from attending on 15 November 1938?",
+          "opts": [
+            "Railway ticket offices",
+            "All German state schools",
+            "Public libraries in London"
+          ],
+          "ans": 1,
+          "fb": "Just days after the November 1938 attacks, Jewish children were barred from all German state schools."
+        },
+        {
+          "q": "Why do historians study joyful photos like the 1935 Kracowski family before teaching persecution?",
+          "opts": [
+            "To prove no cars existed in Europe",
+            "To remember Jewish families as real people with ordinary dreams and communities",
+            "To show every child already wore school uniforms"
+          ],
+          "ans": 1,
+          "fb": "Studying pre-war life honours the individuality, joy, and humanity of families before persecution struck."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "One Small Suitcase",
+      "takeaway": "After November 1938, Britain approved the Kindertransport rescue, bringing nearly 10,000 lone refugee children like nine-year-old Vera Schaufeld across the Netherlands by ferry to Harwich and London.",
+      "cover": {
+        "title": "How Did Ten Thousand Kindertransport Children Travel Alone to Safety in Britain?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did ten thousand Kindertransport children travel alone to safety in Britain?",
+        "hookSub": "Press Play to visit Frank Meisler's Hook of Holland bronze statue, trace trains across borders, and walk down the Harwich gangway.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Bronze Kindertransport memorial 'Channel Crossing to Life' by Frank Meisler at Hook of Holland.",
+        "image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Rescue Approved",
+          "date": "Dec 1938 – Aug 1939",
+          "kicker": "PARLIAMENT OPENS BRITAIN'S DOORS",
+          "num": "10,000",
+          "sub": "Nearly ten thousand **unaccompanied children** reached safety",
+          "tone": "blue",
+          "bullets": [
+            "**Brave Parents:** stayed behind under threat so their **children might live**",
+            "**Kindertransport:** meant *Children's Transport*, funded by British **sponsors and charities**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Route to Freedom",
+          "date": "Two Tense Days",
+          "top": {
+            "kicker": "PRAGUE, BERLIN & VIENNA",
+            "title": "Long Trains Across Borders",
+            "sub": "Children carried **one small suitcase**, a numbered tag, and zero parents",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DUTCH KINDNESS & NORTH SEA",
+            "title": "Hook of Holland → Harwich",
+            "sub": "Volunteers poured warm **hot chocolate** before North Sea ferries sailed",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Vera's Suitcase",
+          "date": "May 1939",
+          "kicker": "PACKING FOR A SOLO JOURNEY",
+          "num": "Age 9",
+          "sub": "Nine-year-old **Vera Schaufeld** carried three precious treasures",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · SIGNED DIARY",
+              "title": "Friends Wrote Goodbyes",
+              "sub": "Classmates penned warm **poems and autographs** to remember them",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · PORCELAIN DOLL",
+              "title": "Wrapped Beside Clothes",
+              "sub": "One fragile keepsake sat tucked inside **one small suitcase**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Arriving in London",
+          "date": "1939 Onwards",
+          "rows": [
+            {
+              "kicker": "LIVERPOOL STREET",
+              "title": "Foster Families Waited",
+              "sub": "Kind British hosts stepped up with **labels matching children's coats**",
+              "tone": "green"
+            },
+            {
+              "kicker": "NEW LANGUAGE",
+              "title": "Learning English Fast",
+              "sub": "Young refugees joined local schools and **adapted bravely**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "BRONZE MEMORIAL",
+              "title": "Forever Honoured",
+              "sub": "Frank Meisler's statues mark **Danzig, Berlin, Hook of Holland**, and London",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 4 Verdict",
+          "cards": [
+            {
+              "kicker": "RESCUE",
+              "title": "Nearly 10,000 Saved",
+              "sub": "Britain sheltered lone **refugee children** after November 1938 attacks",
+              "stat": "10,000 KIDS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "COURAGE",
+              "title": "One Suitcase & Tag",
+              "sub": "Young travellers like **Vera** left parents bravely by train and ferry",
+              "stat": "1 SUITCASE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "WELCOME",
+              "title": "Fosters & Lasting Hope",
+              "sub": "British homes gave safety, schooling, and **new lives** before borders shut",
+              "stat": "1938–1939",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Bronze Departure",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg",
+          "caption": "Frank Meisler's bronze statue at Hook of Holland depicting Kindertransport children clutching suitcases by the sea.",
+          "sourceTag": "Bronze Statue",
+          "sourceMeta": "Hook of Holland Memorial",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Standing beside windy Dutch water, this bronze statue recalls children gripping tiny suitcases and teddy bears. How did ten thousand Kindertransport children travel alone to safety in Britain?",
+          "ttsText": "Standing beside windy Dutch water, this bronze statue recalls children gripping tiny suitcases and teddy bears. How did ten thousand KIN-der-trans-port children travel alone to safety in Britain?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Children's Transport",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg",
+          "caption": "Close detail of the sculpted refugee youngsters gazing anxiously toward the North Sea ferry.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Hook of Holland Memorial",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 44,
+          "originY": 48,
+          "text": "Look at their coats and bundled bags! <short pause> Shocked by November 1938 attacks, Parliament approved Kindertransport trains bringing nearly 10,000 unaccompanied children safely here.",
+          "ttsText": "Look at their coats and bundled bags! <short pause> Shocked by November nineteen thirty-eight attacks, Parliament approved KIN-der-trans-port trains bringing nearly ten thousand unaccompanied children safely here."
+        },
+        {
+          "id": "b2",
+          "label": "3. Route Across Europe",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kindertransport_route_map.jpg",
+          "caption": "Map tracing Kindertransport rail lines from Berlin, Vienna, and Prague to Hook of Holland and Harwich.",
+          "sourceTag": "Rescue Route",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 48,
+          "text": "Trace those long red rail lines! Crossing Germany into the Netherlands, volunteers welcomed cold youngsters with hot chocolate before overnight ferries reached Harwich.",
+          "ttsText": "Trace those long red rail lines! Crossing Germany into the Netherlands, volunteers welcomed cold youngsters with hot chocolate before overnight ferries reached Harwich."
+        },
+        {
+          "id": "b3",
+          "label": "4. Stepping Off Gangway",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kindertransport_arrival.jpg",
+          "caption": "Young Kindertransport children stepping bravely down a ferry gangway into Britain in late 1938.",
+          "sourceTag": "Arrival Photo",
+          "sourceMeta": "Kindertransport Archive",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 36,
+          "originY": 48,
+          "text": "Imagine walking down that wooden gangway aged nine! Young Vera packed one small suitcase holding clothes, a signed class diary, and her treasured porcelain doll.",
+          "ttsText": "Imagine walking down that wooden gangway aged nine! Young Vera packed one small suitcase holding clothes, a signed class diary, and her treasured porcelain doll."
+        },
+        {
+          "id": "b4",
+          "label": "5. Liverpool Street",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kindertransport_liverpool_street_memorial.jpg",
+          "caption": "London Liverpool Street bronze Kindertransport statue remembering young refugees welcomed by British foster homes.",
+          "sourceTag": "London Station",
+          "sourceMeta": "Liverpool Street Memorial",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 58,
+          "originY": 54,
+          "text": "Today this bronze group stands at Liverpool Street Station where foster parents waited! Many survivors like Vera grew up here, though war sadly divided families.",
+          "ttsText": "Today this bronze group stands at Liverpool Street Station where foster parents waited! Many survivors like Vera grew up here, though war sadly divided families."
+        },
+        {
+          "id": "b5",
+          "label": "6. Ten Thousand Lives",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg",
+          "caption": "Hook of Holland bronze memorial honouring parents' sacrifice and British sanctuary.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Hook of Holland Memorial",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "When borders snapped shut in September 1939, nearly ten thousand young lives had reached safety! Kind sponsors, teachers, and hosts gave them a second chance.",
+          "ttsText": "When borders snapped shut in September nineteen thirty-nine, nearly ten thousand young lives had reached safety! Kind sponsors, teachers, and hosts gave them a second chance."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who stayed behind when nearly 10,000 Kindertransport children boarded rescue trains?",
+          "opts": [
+            "Every child's loving parents, who could not get visas to come",
+            "Only British Billeting Officers",
+            "Railway station masters in London"
+          ],
+          "ans": 0,
+          "fb": "Britain permitted children under 17 to enter safely, forcing brave parents to send their children alone."
+        },
+        {
+          "q": "Which English port did many Kindertransport ferries from Hook of Holland sail into?",
+          "opts": [
+            "Dover Castle pier",
+            "Harwich, before trains went to London Liverpool Street",
+            "Lake Windermere harbour"
+          ],
+          "ans": 1,
+          "fb": "North Sea ferries crossed from Hook of Holland to Harwich, followed by trains to Liverpool Street Station."
+        },
+        {
+          "q": "What could each child bring on the Kindertransport journey?",
+          "opts": [
+            "Ten large trunks of furniture",
+            "Just one small suitcase and a numbered tag",
+            "Nothing except a bicycle"
+          ],
+          "ans": 1,
+          "fb": "Children were restricted to one small suitcase or backpack, wearing a numbered identity tag."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "669 Children From Prague",
+      "takeaway": "Cancelling his skiing holiday in December 1938, Nicholas Winton teamed up with Doreen Warriner, Trevor Chadwick, and his mother Babi to rescue 669 children from Prague across eight trains.",
+      "cover": {
+        "title": "How Did Volunteers Like Nicholas Winton Rescue 669 Children From Prague?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did volunteers like Nicholas Winton rescue 669 children from Prague?",
+        "hookSub": "Press Play to board the commemorative Prague–London steam train, read an original numbered tag, and meet the team behind 669 saved lives.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Commemorative steam locomotive 'The Winton Train (1939–2009): Prague–London' arriving at Liverpool Street.",
+        "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Ski Trip Cancelled",
+          "date": "Dec 1938",
+          "kicker": "CHOOSING TO BE AN UPSTANDER",
+          "num": "1 Decision",
+          "sub": "**Nicholas Winton** flew to **Prague** instead of skiing in Switzerland",
+          "tone": "gold",
+          "bullets": [
+            "**Hotel Dining Desk:** parents queued at **Hotel Evropa** to list endangered sons and daughters",
+            "**Upstander Power:** ordinary volunteers chose **action** instead of looking away"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Two-City Teamwork",
+          "date": "Spring 1939",
+          "rows": [
+            {
+              "kicker": "DOREEN WARRINER",
+              "title": "Organised Prague's Office",
+              "sub": "Stayed calmly in **occupied Prague**, matching families with exit papers",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TREVOR CHADWICK",
+              "title": "Guided Children to Trains",
+              "sub": "A Sussex teacher who bravely escorted youngsters onto **crowded platforms**",
+              "tone": "green"
+            },
+            {
+              "kicker": "NICHOLAS & BABI WINTON",
+              "title": "Found London Homes",
+              "sub": "From Hampstead, **Winton and his mother** raised £50 guarantees and hosts",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Eight Rescue Trains",
+          "date": "Mar–Aug 1939",
+          "kicker": "669 YOUNG LIVES REACHED BRITAIN",
+          "num": "669",
+          "sub": "**Eight trains** crossed Europe before war slammed borders shut",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · TRAGIC NINTH TRAIN",
+              "title": "1 September 1939",
+              "sub": "250 children waited in Prague—war began and **only two reached safety**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · NUMBERED TAGS",
+              "title": "Hilfsverein Identity Slips",
+              "sub": "Small stamped tags linked every child to **London foster papers**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Fifty Years Silent",
+          "date": "1939 → 1988",
+          "top": {
+            "kicker": "SECRET SCRAPBOOK",
+            "title": "Hidden Inside an Attic Box",
+            "sub": "Winton kept quiet for **fifty years** until wife Grete found his 1939 book",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "1988 TELEVISION SURPRISE",
+            "title": "That's Life Audience Stood",
+            "sub": "Rows of **grown-up survivors** rose around him in a moving studio thank-you",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 5 Verdict",
+          "cards": [
+            {
+              "kicker": "TEAMWORK",
+              "title": "Four Heroes Across Cities",
+              "sub": "**Warriner, Chadwick, Babi**, and **Nicholas Winton** built a rescue chain",
+              "stat": "2 CITIES",
+              "tone": "blue"
+            },
+            {
+              "kicker": "COURAGE",
+              "title": "8 Trains Saved 669",
+              "sub": "Ordinary **upstanders** forged visas, funds, and kind British homes",
+              "stat": "669 SAVED",
+              "tone": "green"
+            },
+            {
+              "kicker": "LEGACY",
+              "title": "Thousands Alive Today",
+              "sub": "Winton's **1988 reunion** proved kindness ripples down generations",
+              "stat": "1988 REVEAL",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The Winton Train",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
+          "caption": "Historic steam locomotive wearing 'The Winton Train: Prague–London' crest on arrival in Britain.",
+          "sourceTag": "Rescue Train",
+          "sourceMeta": "Liverpool Street Commemoration",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Hissing white steam wraps a green locomotive bearing a bright Prague-to-London crest! How did ordinary volunteers like Nicholas Winton rescue 669 children from danger?",
+          "ttsText": "Hissing white steam wraps a green locomotive bearing a bright Prague-to-London crest! How did ordinary volunteers like Nicholas Winton rescue six hundred and sixty-nine children from danger?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Cancelled Holiday",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
+          "caption": "Close view of the locomotive smokebox plate and crest marking the 1939 Prague rescue.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Liverpool Street Commemoration",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 68,
+          "originY": 30,
+          "text": "Read that round train emblem! <short pause> In December 1938, twenty-nine-year-old Nicholas Winton cancelled his Swiss skiing trip, chose to be an upstander, and hurried straight to Prague.",
+          "ttsText": "Read that round train emblem! <short pause> In December nineteen thirty-eight, twenty-nine-year-old Nicholas Winton cancelled his Swiss skiing trip, chose to be an upstander, and hurried straight to Prague."
+        },
+        {
+          "id": "b2",
+          "label": "3. Prague Platform Team",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/nicholas_winton_memorial_prague_station.jpg",
+          "caption": "Bronze memorial on Prague railway platform depicting Nicholas Winton with two rescued children.",
+          "sourceTag": "Prague Station",
+          "sourceMeta": "Prague Main Station Statue",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 56,
+          "text": "Rescue never came from one hero alone! In Prague, Doreen Warriner and teacher Trevor Chadwick guided children onto trains while Winton and his mother Babi found London homes.",
+          "ttsText": "Rescue never came from one hero alone! In Prague, Doreen Warriner and teacher Trevor Chadwick guided children onto trains while Winton and his mother Babi found London homes."
+        },
+        {
+          "id": "b3",
+          "label": "4. Numbered Rescue Tag",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kindertransport_hilfsverein_tag_pd.jpg",
+          "caption": "Original cardboard German Hilfsverein rescue tag worn around a travelling child's neck.",
+          "sourceTag": "Identity Tag",
+          "sourceMeta": "Kindertransport Tag Archive",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 48,
+          "text": "Wearing cardboard tags like this, 669 children crossed safely on eight rescue trains! Sadly, when war erupted on 1 September, the ninth train could not leave.",
+          "ttsText": "Wearing cardboard tags like this, six hundred and sixty-nine children crossed safely on eight rescue trains! Sadly, when war erupted on the first of September, the ninth train could not leave."
+        },
+        {
+          "id": "b4",
+          "label": "5. Secret 1988 Reveal",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg",
+          "caption": "Tired yet safe young refugee girls seated together aboard a rescue train in Britain.",
+          "sourceTag": "Safe Journey",
+          "sourceMeta": "Federal Archives Rescue Photo",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "text": "Astonishingly, Winton never boasted about saving these girls and boys! Only in 1988 did his wife find his attic scrapbook, leading to an unforgettable television reunion.",
+          "ttsText": "Astonishingly, Winton never boasted about saving these girls and boys! Only in nineteen eighty-eight did his wife find his attic scrapbook, leading to an unforgettable television reunion."
+        },
+        {
+          "id": "b5",
+          "label": "6. Power of Upstanders",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
+          "caption": "The Winton Train honours how ordinary upstanders gave 669 Prague children their future.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Liverpool Street Commemoration",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Grown survivors stood smiling around Sir Nicholas Winton in 1988! Today thousands of children and grandchildren owe their lives to ordinary upstanders acting together.",
+          "ttsText": "Grown survivors stood smiling around Sir Nicholas Winton in nineteen eighty-eight! Today thousands of children and grandchildren owe their lives to ordinary upstanders acting together."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who worked alongside Nicholas Winton inside dangerous Prague to put children onto trains?",
+          "opts": [
+            "Doreen Warriner and Sussex teacher Trevor Chadwick",
+            "Sir Fabian Ware and Octavia Hill",
+            "Only Swiss ski instructors"
+          ],
+          "ans": 0,
+          "fb": "While Winton and his mother arranged British homes, Doreen Warriner and Trevor Chadwick bravely worked in Prague."
+        },
+        {
+          "q": "How many children did the eight Prague rescue trains carry safely to Britain?",
+          "opts": [
+            "Exactly 66",
+            "669 children",
+            "38 million"
+          ],
+          "ans": 1,
+          "fb": "Eight Prague trains reached Britain between March and August 1939, saving 669 children."
+        },
+        {
+          "q": "How was Nicholas Winton's secret discovered nearly fifty years later in 1988?",
+          "opts": [
+            "His wife Grete found his 1939 scrapbook inside their attic",
+            "He wrote a bestselling book in 1945",
+            "A sunken U-boat carried his luggage tag"
+          ],
+          "ans": 0,
+          "fb": "Grete Winton discovered his old 1939 scrapbook of children's photos and addresses in their attic."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "The Blitz & Shelters",
+      "takeaway": "From 7 September 1940, the Blitz bombed London for 57 straight nights alongside Coventry and Clydebank; over 2 million garden Anderson shelters, steel-mesh Morrison tables, 150,000 Tube bunks, and firewatchers helped cities endure.",
+      "cover": {
+        "title": "How Did Ordinary Families Protect Themselves Night After Night During the Blitz?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did ordinary families protect themselves night after night during the Blitz?",
+        "hookSub": "Press Play to watch smoke roll past Tower Bridge on 7 September 1940, step inside Morrison table shelters, and visit Tube platform bunks.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Smoke rising over Tower Bridge and London Docks during the first Blitz raid, 7 September 1940.",
+        "image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Black Saturday",
+          "date": "7 Sept 1940",
+          "kicker": "FIFTY-SEVEN NIGHTS IN A ROW",
+          "num": "57 Nights",
+          "sub": "German bombers raided **London docks**, factories, and terraced homes",
+          "tone": "red",
+          "bullets": [
+            "**Not Just London:** industrial **Coventry, Bristol, Liverpool**, and **Clydebank** suffered fierce attacks",
+            "**Word Origin:** *Blitzkrieg* meant *lightning war*—aiming to crush **civilian morale**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Cities Under Attack",
+          "date": "1940–1941",
+          "rows": [
+            {
+              "kicker": "PORTS & SHIPPING",
+              "title": "London, Liverpool & Hull",
+              "sub": "Bombers targeted **food warehouses and docks** along British rivers",
+              "tone": "red"
+            },
+            {
+              "kicker": "FACTORY CITIES",
+              "title": "Coventry & Birmingham",
+              "sub": "Aircraft engine works made Midlands **factories prime targets**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SHIPYARDS",
+              "title": "Belfast, Cardiff & Clydebank",
+              "sub": "Communities across **all four UK nations** pulled together",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Home Shelters",
+          "date": "1939–1941",
+          "top": {
+            "kicker": "2 MILLION GARDEN SHELTERS",
+            "title": "Curved Steel Anderson Shelters",
+            "sub": "Half-buried under **garden soil**, families grew cabbages atop damp bunkers",
+            "tone": "green"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "INDOOR STEEL CAGES",
+            "title": "Morrison Table Shelters (1941)",
+            "sub": "Served as a **kitchen dining table** by day and steel bed by night",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Underground & Rooftops",
+          "date": "Winter 1940–41",
+          "kicker": "NEIGHBOURS TEAMED UP EVERY NIGHT",
+          "num": "150,000",
+          "sub": "Londoners queued down escalators to sleep on **Tube bunks**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · DEEP TUBE PLATFORMS",
+              "title": "Three-Tier Wooden Bunks",
+              "sub": "Swiss Cottage and **Piccadilly platforms** echoed with bedtime songs",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · ROOFTOP HEROES",
+              "title": "Firewatchers Saved St Paul's",
+              "sub": "Buckets of sand doused **firebombs** above London's proud cathedral",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 6 Verdict",
+          "cards": [
+            {
+              "kicker": "GARDENS & ROOMS",
+              "title": "Anderson & Morrison Shelters",
+              "sub": "**Steel arches** and **indoor cages** saved countless families inside ruined streets",
+              "stat": "2 MILLION+",
+              "tone": "green"
+            },
+            {
+              "kicker": "COMMUNITY",
+              "title": "Tube Bunks & Firewatchers",
+              "sub": "**150,000 sleepers** underground plus rooftop buckets saved **St Paul's**",
+              "stat": "150,000 / NIGHT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "RESILIENCE",
+              "title": "Britain Refused to Break",
+              "sub": "Eight months of **Blitz raids** never forced British cities to surrender",
+              "stat": "MAY 1941",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Black Saturday Smoke",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg",
+          "caption": "Dark smoke drifting past Tower Bridge during the massive daylight raid of 7 September 1940.",
+          "sourceTag": "Black Saturday",
+          "sourceMeta": "London Blitz 1940",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Thick smoke rolls up the River Thames beside Tower Bridge on Black Saturday, 7 September 1940! How did ordinary families protect themselves night after night during the Blitz?",
+          "ttsText": "Thick smoke rolls up the River Thames beside Tower Bridge on Black Saturday, the seventh of September nineteen forty! How did ordinary families protect themselves night after night during the Blitz?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Fifty-Seven Nights",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg",
+          "caption": "Close view of Tower Bridge silhouetted against warehouse flames on the Surrey Docks.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "London Blitz 1940",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 42,
+          "originY": 48,
+          "text": "Frame Tower Bridge inside that wall of smoke! <short pause> Enemy planes bombed London for 57 straight nights, testing whether ordinary British townspeople would lose hope.",
+          "ttsText": "Frame Tower Bridge inside that wall of smoke! <short pause> Enemy planes bombed London for fifty-seven straight nights, testing whether ordinary British townspeople would lose hope."
+        },
+        {
+          "id": "b2",
+          "label": "3. Cities Across UK",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/uk_blitz_cities_map_1940.png",
+          "caption": "Map marking major Blitz target ports and factory centres from London to Coventry, Belfast, and Clydebank.",
+          "sourceTag": "Blitz Map",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "text": "Check this map carefully—the Blitz never struck London alone! From Coventry's workshops to Liverpool docks, Belfast, and Clydebank shipyards, communities across Britain stood strong.",
+          "ttsText": "Check this map carefully—the Blitz never struck London alone! From Coventry's workshops to Liverpool docks, Belfast, and Clydebank shipyards, communities across Britain stood strong."
+        },
+        {
+          "id": "b3",
+          "label": "4. Steel Table Shelter",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg",
+          "caption": "Mother and children resting safely inside a sturdy steel-mesh Morrison shelter table, 1941.",
+          "sourceTag": "Morrison Shelter",
+          "sourceMeta": "Home Office Shelter Archive",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 58,
+          "text": "Peek inside this clever 1941 Morrison shelter! Families without gardens built steel table cages right indoors, while two million gardens buried cold corrugated Anderson bunkers.",
+          "ttsText": "Peek inside this clever nineteen forty-one Morrison shelter! Families without gardens built steel table cages right indoors, while two million gardens buried cold corrugated Anderson bunkers."
+        },
+        {
+          "id": "b4",
+          "label": "5. Tube Bunks Underground",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/tube_station_shelter_1940.jpg",
+          "caption": "Families tucking into three-tier bunks along Swiss Cottage Underground platform, London, 1940.",
+          "sourceTag": "Tube Platform",
+          "sourceMeta": "London Underground 1940",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 52,
+          "text": "Look along Swiss Cottage Tube platform! Every night 150,000 Londoners slept underground, while brave firewatchers dashed across rooftops to save St Paul's Cathedral.",
+          "ttsText": "Look along Swiss Cottage Tube platform! Every night one hundred and fifty thousand Londoners slept underground. Meanwhile, brave firewatchers saved Saint Paul's Cathedral."
+        },
+        {
+          "id": "b5",
+          "label": "6. Standing Proud",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg",
+          "caption": "Thames and Tower Bridge standing intact after months of night raids ended in May 1941.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "London Blitz 1940",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "When heavy raids ended in May 1941, Britain had never surrendered! Garden bunkers, steel tables, underground platforms, and neighbourly teamwork kept families going through the darkest nights.",
+          "ttsText": "When heavy raids ended in May nineteen forty-one, Britain had never surrendered! Garden bunkers, steel tables, underground platforms, and neighbourly teamwork kept families going through the darkest nights."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did an indoor Morrison shelter work differently from a garden Anderson shelter?",
+          "opts": [
+            "An Anderson shelter sat underground outside, while a Morrison served as an indoor steel table",
+            "Morrison shelters floated across the Thames river",
+            "Anderson shelters were made purely from cardboard boxes"
+          ],
+          "ans": 0,
+          "fb": "Families with gardens buried steel Anderson shelters in soil; families without gardens built steel-mesh Morrison tables indoors."
+        },
+        {
+          "q": "Around how many Londoners sheltered nightly on deep Underground Tube platforms?",
+          "opts": [
+            "About 1,500",
+            "Over 150,000 people",
+            "Thirty-eight million"
+          ],
+          "ans": 1,
+          "fb": "At the height of the Blitz, roughly 150,000 Londoners slept in bunks along deep Underground stations."
+        },
+        {
+          "q": "How did volunteer firewatchers keep St Paul's Cathedral standing during incendiary raids?",
+          "opts": [
+            "They hid the cathedral inside blackout curtains",
+            "They ran across rooftops with sand buckets and stirrup pumps to douse firebombs",
+            "They moved every statue down to Devon"
+          ],
+          "ans": 1,
+          "fb": "Volunteer firewatchers risked their lives on roofs knocking small firebombs away before flames spread."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_7",
+      "num": "07",
+      "shortTitle": "Rationing & Dig for Victory",
+      "takeaway": "Because 70% of pre-war British food came by sea across U-boat waters, Britain launched coupon rationing in 1940 and dug 1.4 million Dig for Victory allotments, raising a healthier generation by 1945.",
+      "cover": {
+        "title": "Why Did Britain Ration Food and Ask Families to Dig for Victory?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Britain ration food and ask families to Dig for Victory?",
+        "hookSub": "Press Play to share tea on an Acton vegetable plot, cross U-boat seas, inspect a child's ration book, and meet Potato Pete.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Londoners resting for tea on their Acton Dig for Victory allotment, 1940 (Imperial War Museums D 477).",
+        "image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Atlantic Danger",
+          "date": "Jan 1940",
+          "kicker": "SEVEN OUT OF TEN MEALS CAME BY SHIP",
+          "num": "70%+",
+          "sub": "Before 1939, most **wheat, butter, and sugar** crossed oceans",
+          "tone": "red",
+          "bullets": [
+            "**German U-Boats:** submarines stalked cargo ships in the **North Atlantic**",
+            "**Fair Shares:** rationing from **January 1940** ensured rich and poor ate equally"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Atlantic Convoys",
+          "date": "Sea Lifeline",
+          "top": {
+            "kicker": "ARMED ROYAL NAVY ESCORTS",
+            "title": "Ships Sailed in Convoys",
+            "sub": "Merchant sailors risked icy waves to bring **Canadian flour and cheese**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "EVERY OUNCE PRECIOUS",
+            "title": "Save Food, Save Shipping Space",
+            "sub": "Less imported food meant **fewer sailors risked** at sea",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Coupon Booklets",
+          "date": "1940–1945",
+          "kicker": "ONE EGG A WEEK FOR ADULTS",
+          "num": "1 Egg",
+          "sub": "Grocers snipped **ration stamps** for meat, sugar, tea, and butter",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · CHILDREN'S EXTRAS",
+              "title": "Milk & Orange Juice",
+              "sub": "Under-fives received **free cod-liver oil**, milk, and concentrated orange juice",
+              "tone": "green"
+            },
+            {
+              "label": "2 · STRICT RULES",
+              "title": "No Cheating Black Market",
+              "sub": "Even **Queen Elizabeth** carried coupons for wartime family meals",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Unrationed Greens",
+          "date": "1941–1945",
+          "rows": [
+            {
+              "kicker": "1.4 MILLION PLOTS",
+              "title": "Lawns, Parks & Tower Moat",
+              "sub": "Schools and families dug **1.4 million vegetable plots** by 1943",
+              "tone": "green"
+            },
+            {
+              "kicker": "POTATO PETE & DR CARROT",
+              "title": "Cartoon Kitchen Posters",
+              "sub": "Fun characters encouraged **home-grown potatoes** instead of imported wheat",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SURPRISE HEALTH BOOST",
+              "title": "Taller, Healthier Kids",
+              "sub": "Less sweets plus **fresh carrots and greens** boosted child growth",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 7 Verdict",
+          "cards": [
+            {
+              "kicker": "OCEAN RISK",
+              "title": "U-Boats Forced Fair Shares",
+              "sub": "Sinking merchant ships forced Britain to protect **70% imported diets**",
+              "stat": "JAN 1940",
+              "tone": "red"
+            },
+            {
+              "kicker": "HOME GARDENS",
+              "title": "1.4 Million Allotments",
+              "sub": "**Dig for Victory** turned parks and flowerbeds into rich **veg gardens**",
+              "stat": "1.4M PLOTS",
+              "tone": "green"
+            },
+            {
+              "kicker": "OUTCOME",
+              "title": "Fairness & Stronger Growth",
+              "sub": "**Ration books** and **Potato Pete** kept hunger away across Britain",
+              "stat": "HEALTHIER",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Tea on the Plot",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg",
+          "caption": "Families resting with mugs of tea beside spades on their Acton vegetable plot in 1940.",
+          "sourceTag": "Allotment Tea",
+          "sourceMeta": "Imperial War Museums D 477",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Neighbours sit on overturned buckets for tea after turning a grassy London field into rows of fresh greens! Why did Britain ration food and ask families to Dig for Victory?",
+          "ttsText": "Neighbours sit on overturned buckets for tea after turning a grassy London field into rows of fresh greens! Why did Britain ration food and ask families to Dig for Victory?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Fair Shares Needed",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg",
+          "caption": "Close view of gardeners resting beside their wooden shed and digging tools in Acton.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Imperial War Museums D 477",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 46,
+          "originY": 52,
+          "text": "Notice how every neighbour pitched in! <short pause> Before 1939, seventy percent of Britain's food arrived by sea, until German U-boat submarines sank cargo ships, making fair rationing essential.",
+          "ttsText": "Notice how every neighbour pitched in! <short pause> Before nineteen thirty-nine, seventy percent of Britain's food arrived by sea, until German U-boat submarines sank cargo ships, making fair rationing essential."
+        },
+        {
+          "id": "b2",
+          "label": "3. Atlantic Lifeline",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/atlantic_lifeline_map.jpg",
+          "caption": "Map tracing North Atlantic food convoys from North America past U-boat waters to British ports.",
+          "sourceTag": "Supply Lifeline",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "text": "Follow these brave Atlantic convoys! Every ship carried flour, sugar, and bacon across stormy ocean waters, so saving scraps at home directly saved merchant sailors' lives.",
+          "ttsText": "Follow these brave Atlantic convoys! Every ship carried flour, sugar, and bacon across stormy ocean waters, so saving scraps at home directly saved merchant sailors' lives."
+        },
+        {
+          "id": "b3",
+          "label": "4. Child's Ration Book",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/ration_book_coupons_1940.jpg",
+          "caption": "Child's Ration Book belonging to G. M. E. Bourne showing fair allowances for British shops.",
+          "sourceTag": "Ration Book",
+          "sourceMeta": "Ministry of Food Booklet",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 68,
+          "originY": 50,
+          "text": "Inspect this real Child's Ration Book! Shopkeepers stamped coupons for sugar, butter, and one adult egg weekly, while young children received extra orange juice and milk.",
+          "ttsText": "Inspect this real Child's Ration Book! Shopkeepers stamped coupons for sugar, butter, and one adult egg weekly, while young children received extra orange juice and milk."
+        },
+        {
+          "id": "b4",
+          "label": "5. Potato Pete",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/potato_pete_rationing_poster.jpg",
+          "caption": "Ministry of Food 'Potato Pete' poster cheering families to eat unrationed home-grown potatoes.",
+          "sourceTag": "Ministry Poster",
+          "sourceMeta": "Ministry of Food Poster",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 38,
+          "originY": 46,
+          "text": "Say hello to Potato Pete! Because fresh vegetables stayed unrationed, families dug 1.4 million allotments—even inside the Tower of London moat—growing far healthier kids.",
+          "ttsText": "Say hello to Potato Pete! Because fresh vegetables stayed unrationed, families dug one point four million allotments—even inside the Tower of London moat—growing far healthier kids."
+        },
+        {
+          "id": "b5",
+          "label": "6. Healthy Harvest",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg",
+          "caption": "Acton gardeners sharing community effort on plots that nourished wartime Britain.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Imperial War Museums D 477",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fair shares beat starvation! Eating less sugar and fresh garden greens with Potato Pete helped British children grow taller and healthier by 1945.",
+          "ttsText": "Fair shares beat starvation! Eating less sugar and fresh garden greens with Potato Pete helped British children grow taller and healthier by nineteen forty-five."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Britain start rationing food in January 1940?",
+          "opts": [
+            "Over 70% of pre-war food arrived by ship, and German U-boats sank supply ships",
+            "British farmers forgot how to plant potatoes",
+            "Grocers closed all shops during the Blackout"
+          ],
+          "ans": 0,
+          "fb": "Because Britain imported most food by sea, U-boat attacks forced strict fair shares for everyone."
+        },
+        {
+          "q": "By 1943, roughly how many Dig for Victory vegetable plots were growing food across Britain?",
+          "opts": [
+            "Around 1,400 school lawns",
+            "1.4 million vegetable allotments",
+            "Ten royal greenhouses"
+          ],
+          "ans": 1,
+          "fb": "Families turned gardens, parks, railway verges, and the Tower of London moat into 1.4 million allotments."
+        },
+        {
+          "q": "What surprising health result did wartime rationing and allotments bring to British children?",
+          "opts": [
+            "Less sugar and fresh vegetables helped many children grow taller and healthier",
+            "Every child lost teeth from eating dry bread",
+            "Shopkeepers banned children from eating carrots"
+          ],
+          "ans": 0,
+          "fb": "Fair milk allowances, less sugar, and fresh garden vegetables improved children's health overall."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_8",
+      "num": "08",
+      "shortTitle": "Women at War",
+      "takeaway": "From December 1941, Britain conscripted women for war work: 80,000 Land Girls fed the nation, Lumberjills felled timber, a million women built munitions, and 168 ATA women pilots won equal pay flying Spitfires.",
+      "cover": {
+        "title": "How Did Women on Farms and in Factories Keep Britain Fighting in the War?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did women on farms and in factories keep Britain fighting in the war?",
+        "hookSub": "Press Play to join Land Girls harvesting flax, visit noisy shell factories, meet ATA Spitfire ferry pilots, and watch Princess Elizabeth fix an army truck.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Three Women's Land Army workers harvesting flax beside a Fordson tractor in Huntingdonshire, 1942 (IWM D 9617).",
+        "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Women Called Up",
+          "date": "December 1941",
+          "kicker": "KEEPING FARMS AND FACTORIES RUNNING",
+          "num": "Dec 1941",
+          "sub": "Parliament called up **unmarried women aged 20–30** for vital war service",
+          "tone": "green",
+          "bullets": [
+            "**Three Big Choices:** Women joined **farms, factories**, or military services like the **ATS**",
+            "**Over 80,000 Land Girls:** ploughed mud and milked cows while **Lumberjills** cut pine props"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Dangerous Factories",
+          "date": "1940–1945",
+          "top": {
+            "kicker": "NEARLY 1 MILLION FACTORY WOMEN",
+            "title": "Munitions & 'Canary Girls'",
+            "sub": "Packed explosive shells wearing **wooden-soled shoes** to prevent sparks",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "YELLOW TNT DYE",
+            "title": "Why Called Canary Girls?",
+            "sub": "Fine **explosive powder** turned factory workers' hair and skin bright yellow",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "High in the Clouds",
+          "date": "1943 Equal Pay",
+          "kicker": "AIR TRANSPORT AUXILIARY FERRY PILOTS",
+          "num": "168 Pilots",
+          "sub": "Delivered **Spitfires and heavy bombers** straight to RAF bases",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · ZERO RADIOS",
+              "title": "Paper Maps & Compasses",
+              "sub": "Women pilots dodged **barrage balloons** by checking railways below",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · HISTORIC WIN",
+              "title": "Won Equal Pay in 1943",
+              "sub": "First British pilots to earn **identical wages** to male colleagues",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Princess in Overalls",
+          "date": "1945",
+          "rows": [
+            {
+              "kicker": "AGE EIGHTEEN",
+              "title": "Elizabeth Joined the ATS",
+              "sub": "Future **Queen Elizabeth II** trained as a **lorry driver and mechanic**",
+              "tone": "green"
+            },
+            {
+              "kicker": "OILY WRENCHES",
+              "title": "Fixed Trucks & Tyres",
+              "sub": "Learned to **dismantle engines** alongside ordinary young women",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ATTITUDES SHIFTED",
+              "title": "Proved Equal Skill",
+              "sub": "After 1945, Britain never forgot **what women could achieve**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 8 Verdict",
+          "cards": [
+            {
+              "kicker": "COUNTRYSIDE",
+              "title": "80,000 Land Girls",
+              "sub": "Farm women and **Lumberjills** kept food and **pit timber** flowing",
+              "stat": "80,000+",
+              "tone": "green"
+            },
+            {
+              "kicker": "INDUSTRY",
+              "title": "1 Million Munitions Workers",
+              "sub": "Brave **Canary Girls** risked daily danger in **wooden-soled shoes**",
+              "stat": "1 MILLION",
+              "tone": "gold"
+            },
+            {
+              "kicker": "EQUALITY",
+              "title": "ATA Pilots & Mechanics",
+              "sub": "**168 ferry pilots** won **1943 equal pay**, transforming British society",
+              "stat": "1943 EQUAL PAY",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Harvesting Flax",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
+          "caption": "Three Women's Land Army workers stacking golden flax beside a Fordson tractor in Huntingdonshire, 1942.",
+          "sourceTag": "Land Girls",
+          "sourceMeta": "Imperial War Museums D 9617",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Out in a windswept 1942 field, three Women's Land Army workers bundle flax beside a grumbling tractor! How did women on farms and in factories keep Britain fighting?",
+          "ttsText": "Out in a windswept nineteen forty-two field, three Women's Land Army workers bundle flax beside a grumbling tractor! How did women on farms and in factories keep Britain fighting?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Land & Timber",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
+          "caption": "Close view of Land Girls loading crops while men served in armed forces overseas.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Imperial War Museums D 9617",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 70,
+          "originY": 42,
+          "text": "Look at these sturdy boots and sleeves! <short pause> In December 1941 Britain called up women for war work, sending 80,000 Land Girls and Lumberjills across fields and forests.",
+          "ttsText": "Look at these sturdy boots and sleeves! <short pause> In December nineteen forty-one Britain called up women for war work, sending eighty thousand Land Girls and Lumberjills across fields and forests."
+        },
+        {
+          "id": "b2",
+          "label": "3. Munitions Factories",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/women_munitions_workers_inspecting_shells_1942.jpg",
+          "caption": "Women workers checking rows of gleaming brass artillery shell casings inside a 1942 munitions factory.",
+          "sourceTag": "Munitions Work",
+          "sourceMeta": "Imperial War Museums Factory Photo",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 52,
+          "text": "Nearly a million women stepped into noisy munitions plants like this! Brave Canary Girls wore wooden-soled shoes so no stray spark ignited the yellow explosive dust.",
+          "ttsText": "Nearly a million women stepped into noisy munitions plants like this! Brave Canary Girls wore wooden-soled shoes so no stray spark ignited the yellow explosive dust."
+        },
+        {
+          "id": "b3",
+          "label": "4. Flying Spitfires",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/ata_women_pilots_1942.jpg",
+          "caption": "Smiling Air Transport Auxiliary woman ferry pilot seated in a Spitfire cockpit before delivery flight, 1942.",
+          "sourceTag": "ATA Pilot",
+          "sourceMeta": "Air Transport Auxiliary 1942",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 34,
+          "text": "High above Britain, 168 brave women pilots ferried brand-new Spitfires and bombers using only paper maps! In 1943, these sky pioneers famously won equal pay.",
+          "ttsText": "High above Britain, one hundred and sixty-eight brave women pilots ferried brand-new Spitfires and bombers using only paper maps! In nineteen forty-three, these sky pioneers famously won equal pay."
+        },
+        {
+          "id": "b4",
+          "label": "5. Royal Mechanic",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg",
+          "caption": "Young Princess Elizabeth in ATS khaki overalls changing a military vehicle wheel in 1945.",
+          "sourceTag": "ATS Service",
+          "sourceMeta": "Imperial War Museums 1945",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "text": "Even eighteen-year-old Princess Elizabeth insisted on joining the army! Wearing oily ATS overalls in 1945, she learned to drive heavy ambulances and mend army lorry engines.",
+          "ttsText": "Even eighteen-year-old Princess Elizabeth insisted on joining the army! Wearing oily A T S overalls in nineteen forty-five, she learned to drive heavy ambulances and mend army lorry engines."
+        },
+        {
+          "id": "b5",
+          "label": "6. Changed Forever",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
+          "caption": "Women's Land Army workers whose harvests, factories, and flights reshaped British equality.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Imperial War Museums D 9617",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Without women ploughing farms, building planes, and piloting Spitfires, Britain could never have held out! Their courage forever reshaped ideas about what women could achieve.",
+          "ttsText": "Without women ploughing farms, building planes, and piloting Spitfires, Britain could never have held out! Their courage forever reshaped ideas about what women could achieve."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did munitions workers known as 'Canary Girls' wear special wooden-soled shoes?",
+          "opts": [
+            "Metal nails on boots could make sparks and explode factory powder",
+            "They marched through muddy potato allotments",
+            "Wooden shoes kept pilots warmer inside cockpits"
+          ],
+          "ans": 0,
+          "fb": "Wooden clogs prevented dangerous sparks inside buildings packed with explosive TNT powder."
+        },
+        {
+          "q": "What historic breakthrough did 168 ATA women ferry pilots win in 1943?",
+          "opts": [
+            "Free ration books for every RAF airfield",
+            "Equal pay matching male pilots flying the same planes",
+            "Permission to turn streetlights back on"
+          ],
+          "ans": 1,
+          "fb": "In 1943, ATA women ferry pilots became some of the first workers in Britain to win equal pay."
+        },
+        {
+          "q": "What war job did 18-year-old Princess Elizabeth train for in 1945?",
+          "opts": [
+            "A London Tube ticket inspector",
+            "A codebreaker operating Colossus",
+            "An army mechanic and driver in the ATS"
+          ],
+          "ans": 2,
+          "fb": "Princess Elizabeth joined the Auxiliary Territorial Service (ATS) and learned engine repair and driving."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_9",
+      "num": "09",
+      "shortTitle": "Bletchley Codebreakers",
+      "takeaway": "At secret Station X (Bletchley Park), 10,000 staff—7,500 of them women—used Alan Turing's Bombe machine and Colossus computer to crack German Enigma ciphers, shortening the war by at least two years.",
+      "cover": {
+        "title": "How Did Secret Codebreakers at Bletchley Park Help Shorten the Second World War?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did secret codebreakers at Bletchley Park help shorten the Second World War?",
+        "hookSub": "Press Play to slip inside Victorian Bletchley mansion, inspect Enigma rotors, watch Bombe drums spin, and meet Wrens running Colossus.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Victorian red-brick Bletchley Park mansion in Buckinghamshire, secret wartime headquarters of Station X.",
+        "image": "/units/ks2_ww2/assets/bletchley_park_mansion.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Station X Secret",
+          "date": "1939–1945",
+          "kicker": "QUIET MANSION HID BRITAIN'S BEST PUZZLE SOLVERS",
+          "num": "10,000",
+          "sub": "Codebreakers kept **total silence** for more than **thirty years**",
+          "tone": "blue",
+          "bullets": [
+            "**Polish Head Start:** Polish mathematicians cracked **early Enigma wiring** and shared clues in 1939",
+            "**Every Midnight:** German commanders reset **spinning cipher wheels** across armies and U-boats"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Impossible Scramble",
+          "date": "Every Midnight",
+          "top": {
+            "kicker": "PORTABLE ENIGMA TYPEWRITER",
+            "title": "Three Rotors + Plugboard",
+            "sub": "Created **158 quintillion** ways to scramble one German message",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "STATION X CHALLENGE",
+            "title": "Too Slow by Hand!",
+            "sub": "By the time pens solved Monday's code, **Tuesday's new wheels** clicked in",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Alan Turing's Clues",
+          "date": "1940–1944",
+          "kicker": "ELECTRIC CODE-HUNTING MACHINE",
+          "num": "Bombe",
+          "sub": "Used **crib guesses** (like daily weather reports) to eliminate faults fast",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · NEVER ITSELF",
+              "title": "Enigma Flaw Caught",
+              "sub": "Enigma could **never encode a letter as itself**, giving Turing clues",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · MINUTES NOT WEEKS",
+              "title": "Found Daily Keys",
+              "sub": "Over **200 humming Bombes** raced before lunchtime every day",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "7,500 Women & Colossus",
+          "date": "1941–1945",
+          "rows": [
+            {
+              "kicker": "THREE-QUARTERS WOMEN",
+              "title": "7,500 Secret Workers",
+              "sub": "**Wrens** wired spinning drums and sorted **thousands of intercepts**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "WORLD'S FIRST COMPUTER",
+              "title": "Colossus (Tommy Flowers)",
+              "sub": "Read **5,000 tape characters/sec** using glowing glass valves in **1944**",
+              "tone": "green"
+            },
+            {
+              "kicker": "ULTRA INTELLIGENCE",
+              "title": "Steered Ships Past U-Boats",
+              "sub": "Shortened war by **two+ years**, saving **millions of lives** silently",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 9 Verdict",
+          "cards": [
+            {
+              "kicker": "THE PUZZLE",
+              "title": "Enigma Changed Daily",
+              "sub": "Scrambling **158 quintillion keys** beat ordinary pen-and-paper decoding",
+              "stat": "ENIGMA",
+              "tone": "red"
+            },
+            {
+              "kicker": "THE TEAM",
+              "title": "Turing, Wrens & Colossus",
+              "sub": "**7,500 women**, **Bombe machines**, and **Colossus** broke secret orders fast",
+              "stat": "7,500 WOMEN",
+              "tone": "blue"
+            },
+            {
+              "kicker": "THE IMPACT",
+              "title": "Two Years Shorter",
+              "sub": "Decoded **Ultra secrets** saved food ships and **millions of lives**",
+              "stat": "2+ YRS SAVED",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Secret Station X",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/bletchley_park_mansion.jpg",
+          "caption": "Bletchley Park's quiet Victorian country mansion hiding Britain's top-secret codebreakers.",
+          "sourceTag": "Bletchley Park",
+          "sourceMeta": "Bletchley Park Heritage",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Behind sleepy lawns and red-brick arches stood Britain's greatest secret: Station X! How did codebreakers inside Bletchley Park help shorten the Second World War?",
+          "ttsText": "Behind sleepy lawns and red-brick arches stood Britain's greatest secret: Station X! How did codebreakers inside Bletchley Park help shorten the Second World War?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Puzzle Army",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/bletchley_park_mansion.jpg",
+          "caption": "Close view of the quiet Victorian windows where wooden codebreaking huts sprang up across the gardens.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Bletchley Park Heritage",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 42,
+          "originY": 50,
+          "text": "Peek toward those bay windows! <short pause> Building on heroic Polish clues, 10,000 linguists, chess players, and mathematicians worked inside wooden garden huts without ever telling family.",
+          "ttsText": "Peek toward those bay windows! <short pause> Building on heroic Polish clues, ten thousand linguists, chess players, and mathematicians worked inside wooden garden huts without ever telling family."
+        },
+        {
+          "id": "b2",
+          "label": "3. Spinning Enigma",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/enigma_machine_bletchley.jpg",
+          "caption": "Wooden-cased German Enigma cipher machine with typewriter keys, glowing letters, and rotating wheels.",
+          "sourceTag": "Enigma Machine",
+          "sourceMeta": "Bletchley Park Archive",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 56,
+          "text": "See those three metal wheels inside the German Enigma machine? Scrambling radio orders with 158 quintillion settings—reset every midnight—beat every human brain alone!",
+          "ttsText": "See those three metal wheels inside the German eh-NIG-muh machine? Scrambling radio orders with one hundred and fifty-eight quintillion settings—reset every midnight—beat every human brain alone!"
+        },
+        {
+          "id": "b3",
+          "label": "4. Turing's Bombe",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l09_src1_bombe_bletchley_park_hires.jpg",
+          "caption": "Electric Bombe machine with spinning brass drums built to test daily Enigma rotor combinations.",
+          "sourceTag": "The Bombe",
+          "sourceMeta": "Bletchley Park Trust",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "text": "Listen to those brass Bombe drums clicking! Helped by mathematician Alan Turing, these clever electric machines hunted down Germany's daily cipher key before lunchtime.",
+          "ttsText": "Listen to those brass Bomb drums clicking! Helped by mathematician Alan Turing, these clever electric machines hunted down Germany's daily cipher key before lunchtime."
+        },
+        {
+          "id": "b4",
+          "label": "5. Wrens & Colossus",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
+          "caption": "Two WRNS women operators tending the giant Colossus electronic computer inside Hut F, 1944.",
+          "sourceTag": "Colossus Computer",
+          "sourceMeta": "The National Archives FO 850",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 44,
+          "text": "Three-quarters of Bletchley's staff were women! Here Wrens run Tommy Flowers's Colossus, the world's first programmable electronic computer, cracking high-command orders before D-Day.",
+          "ttsText": "Three-quarters of Bletchley's staff were women! Here Rens run Tommy Flowers's kuh-LOSS-uss, the world's first programmable electronic computer, cracking high-command orders before D-Day."
+        },
+        {
+          "id": "b5",
+          "label": "6. Millions Saved",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/bletchley_park_mansion.jpg",
+          "caption": "Bletchley Park, whose secret Ultra intelligence shortened the war by at least two years.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Bletchley Park Heritage",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Bletchley kept total silence for thirty years! Historians agree their decoded Ultra messages steered food convoys past U-boats, shortened the war by two years, and saved millions.",
+          "ttsText": "Bletchley kept total silence for thirty years! Historians agree their decoded Ultra messages steered food convoys past U-boats, shortened the war by two years, and saved millions."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why couldn't codebreakers solve daily Enigma messages by hand alone?",
+          "opts": [
+            "German crews changed spinning rotor settings every midnight across 158 quintillion keys",
+            "Enigma machines wrote messages inside glass bottles",
+            "Britain ran out of pencils in 1941"
+          ],
+          "ans": 0,
+          "fb": "Because settings reset daily at midnight, hand calculations took far too long without Alan Turing's Bombe."
+        },
+        {
+          "q": "Roughly how many of Bletchley Park's 10,000 secret workers were women?",
+          "opts": [
+            "Only 168",
+            "Around 7,500 women (three-quarters of all staff)",
+            "None until 1945"
+          ],
+          "ans": 1,
+          "fb": "Roughly 7,500 women, including naval Wrens, operated Bombe machines, Colossus, and cipher huts."
+        },
+        {
+          "q": "What did Tommy Flowers build in 1944 to read German messages at 5,000 characters a second?",
+          "opts": [
+            "The Colossus electronic computer",
+            "An Anderson shelter radio",
+            "A steam ferry to Harwich"
+          ],
+          "ans": 0,
+          "fb": "Post Office engineer Tommy Flowers built Colossus—often called the world's first programmable electronic computer."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_10",
+      "num": "10",
+      "shortTitle": "VE Day & Rebuilding",
+      "takeaway": "On 8 May 1945 (VE Day), Britain celebrated Victory in Europe with bunting and street parties while mourning lost British and Commonwealth troops, rebuilding 2 million bombed homes, launching the free NHS in 1948, and keeping Remembrance alive.",
+      "cover": {
+        "title": "Why Was Victory in Europe Day Filled With Both Joyful Parties and Quiet Sadness?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was Victory in Europe Day filled with both joyful parties and quiet sadness?",
+        "hookSub": "Press Play to stand amidst Whitehall's colourful flags, see children wave Union Jacks beside bomb rubble, and visit the NHS's first day.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Colour photograph of VE Day crowds gathering around Whitehall's Cenotaph, 8 May 1945 (IWM TR 2876).",
+        "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Peace in Europe",
+          "date": "8 May 1945 · 3:00pm",
+          "kicker": "VICTORY IN EUROPE DAY",
+          "num": "VE Day",
+          "sub": "Winston Churchill announced **six years of war in Europe** were over",
+          "tone": "red",
+          "bullets": [
+            "**Blackout Curtains Down:** neighbours hung **homemade bunting** and shared scarce tea and cakes",
+            "**Lights Back On:** Buckingham Palace glowed and Londoners **danced past midnight**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Global Courage",
+          "date": "1945 Tears & Cheers",
+          "top": {
+            "kicker": "BRITISH & COMMONWEALTH FORCES",
+            "title": "Indian, Caribbean, Canadian & ANZAC Troops",
+            "sub": "Millions across the **Commonwealth** fought bravely beside Britain",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "QUIET EMPTY CHAIRS",
+            "title": "Families Mourned Missing Loved Ones",
+            "sub": "While crowds cheered, many knew **fathers or siblings** never returned",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Bombed Streets",
+          "date": "1945 Onwards",
+          "top": {
+            "kicker": "JOY ON THE RUBBLE",
+            "title": "Two Young Flags Beside Ruins",
+            "sub": "Even atop **2 million bombed homes**, kids cheered freedom",
+            "tone": "red"
+          },
+          "pill": "REBUILD",
+          "bottom": {
+            "kicker": "FAIRER BRITAIN",
+            "title": "Houses, Parks & Schools",
+            "sub": "Towns cleared bricks to raise **new neighbourhoods and classrooms**",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Shared Care",
+          "date": "5 July 1948",
+          "kicker": "BUILDING A HEALTHIER PEACE",
+          "num": "Free NHS",
+          "sub": "Aneurin Bevan launched **free healthcare for everyone** in 1948",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · FREE DOCTORS & HOSPITALS",
+              "title": "Care From Birth to Old Age",
+              "sub": "No family feared **hospital bills** when illness struck",
+              "tone": "green"
+            },
+            {
+              "label": "2 · EVERY NOVEMBER",
+              "title": "Cenotaph & Red Poppies",
+              "sub": "An **11am two-minute silence** honours all lost courage",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 10 Verdict",
+          "cards": [
+            {
+              "kicker": "RELIEF",
+              "title": "8 May 1945 Celebrations",
+              "sub": "Street parties celebrated **end of European bombing** and blackout nights",
+              "stat": "8 MAY 1945",
+              "tone": "red"
+            },
+            {
+              "kicker": "SORROW",
+              "title": "Honouring Every Sacrifice",
+              "sub": "**Red poppies** and the **Cenotaph** honour British & Commonwealth courage",
+              "stat": "11 AM SILENCE",
+              "tone": "blue"
+            },
+            {
+              "kicker": "REBUILDING",
+              "title": "Homes & Free NHS (1948)",
+              "sub": "Post-war Britain built **new houses** and free **NHS hospitals**",
+              "stat": "5 JULY 1948",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Flags on Whitehall",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
+          "caption": "Rare colour photograph of crowds filling Whitehall around the Cenotaph on VE Day, 8 May 1945.",
+          "sourceTag": "VE Day Colour",
+          "sourceMeta": "Imperial War Museums TR 2876",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Red, white, and blue flags flutter down a sunlit London street on 8 May 1945! Why was Victory in Europe Day filled with both joyful parties and quiet sadness?",
+          "ttsText": "Red, white, and blue flags flutter down a sunlit London street on the eighth of May nineteen forty-five! Why was Victory in Europe Day filled with both joyful parties and quiet sadness?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Beside the Cenotaph",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
+          "caption": "Close view of Whitehall's stone Cenotaph monument framed by celebrating VE Day crowds.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Imperial War Museums TR 2876",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 52,
+          "originY": 54,
+          "text": "Notice the stone Cenotaph standing right amidst those cheering flags! <short pause> At three o'clock, Winston Churchill broadcast peace in Europe, and blacked-out lights blazed back on.",
+          "ttsText": "Notice the stone SEN-uh-tahf standing right amidst those cheering flags! <short pause> At three o'clock, Winston Churchill broadcast peace in Europe, and blacked-out lights blazed back on."
+        },
+        {
+          "id": "b2",
+          "label": "3. Cheers & Empty Chairs",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/ve_day_celebrations_london_1945.jpg",
+          "caption": "Cheering London crowds waving hats and flags around a mounted police constable in May 1945.",
+          "sourceTag": "London Crowd",
+          "sourceMeta": "May 1945 Celebration Archive",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 48,
+          "text": "Crowds danced past midnight, yet peace was not finished globally until August—nor simple! Many families cheered softly beside empty chairs for fallen British and Commonwealth heroes.",
+          "ttsText": "Crowds danced past midnight, yet peace was not finished globally until August—nor simple! Many families cheered softly beside empty chairs for fallen British and Commonwealth heroes."
+        },
+        {
+          "id": "b3",
+          "label": "4. Hope Amidst Rubble",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/ve_day_children_table_1945.jpg",
+          "caption": "Two young Londoners smiling and waving little Union Flags beside bombed brick rubble, 1945.",
+          "sourceTag": "Children's Hope",
+          "sourceMeta": "1945 Home Front Archive",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "text": "Look at these two youngsters waving tiny flags atop brick ruins! Rationing lasted years longer while families cleared two million bombed homes to rebuild fairer streets.",
+          "ttsText": "Look at these two youngsters waving tiny flags atop brick ruins! Rationing lasted years longer while families cleared two million bombed homes to rebuild fairer streets."
+        },
+        {
+          "id": "b4",
+          "label": "5. Free NHS 1948",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/bevan_first_day_nhs_1948.jpg",
+          "caption": "Aneurin Bevan speaking with hospital nurses on the first day of the NHS, 5 July 1948.",
+          "sourceTag": "First NHS Day",
+          "sourceMeta": "Park Hospital Davyhulme 1948",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 40,
+          "originY": 44,
+          "text": "Out of wartime unity grew a gentler Britain! On 5 July 1948, Aneurin Bevan stood in Manchester launching the free National Health Service for every family.",
+          "ttsText": "Out of wartime unity grew a gentler Britain! On the fifth of July nineteen forty-eight, uh-NYE-rin Bevan stood in Manchester launching the free National Health Service for every family."
+        },
+        {
+          "id": "b5",
+          "label": "6. Guarding Peace",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
+          "caption": "Whitehall Cenotaph reminding every new November to honour ordinary courage and guard peace.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Imperial War Museums TR 2876",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every November at eleven o'clock, red poppies gather once more before that Cenotaph! VE Day reminds every generation to honour shared sacrifice and protect peace together.",
+          "ttsText": "Every November at eleven o'clock, red poppies gather once more before that SEN-uh-tahf! V E Day reminds every generation to honour shared sacrifice and protect peace together."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did some British families feel quiet sadness amidst the street parties of 8 May 1945?",
+          "opts": [
+            "Radio broadcasts broke down before afternoon tea",
+            "Many mourned loved ones lost in battle and war in the Far East continued until August",
+            "Blackout curtains stayed banned until 1955"
+          ],
+          "ans": 1,
+          "fb": "Joy over peace in Europe mixed with sorrow for fallen British and Commonwealth troops and ongoing war against Japan."
+        },
+        {
+          "q": "Which major service giving free healthcare to everyone launched on 5 July 1948?",
+          "opts": [
+            "The National Health Service (NHS)",
+            "The Ordnance Survey Benchmark Board",
+            "Operation Pied Piper"
+          ],
+          "ans": 0,
+          "fb": "Aneurin Bevan and post-war leaders founded the free National Health Service on 5 July 1948."
+        },
+        {
+          "q": "What happens at the Cenotaph and local war memorials every November?",
+          "opts": [
+            "People wear red poppies and keep a two-minute silence at 11am",
+            "Grocers hand out free sugar rations",
+            "Steam trains race between London and Devon"
+          ],
+          "ans": 0,
+          "fb": "Communities wear poppies and pause for two minutes at 11am to remember ordinary courage and sacrifice."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_11",
+      "num": "11",
+      "shortTitle": "The Windermere Children",
+      "takeaway": "On 14 August 1945, ten converted RAF Short Stirling bombers flew 300 orphaned Holocaust child survivors from Prague to Cumbria's peaceful Lake Windermere, where kindness at Calgarth Estate and The '45 Aid Society helped rebuild rich lives.",
+      "cover": {
+        "title": "How Did Three Hundred Child Survivors Rebuild Their Lives by Lake Windermere?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did three hundred child survivors rebuild their lives by Lake Windermere?",
+        "hookSub": "Press Play to watch dawn mist rise over calm Cumbria hills, join RAF mercy flights from Prague, and see red bicycles restore childhood joy.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Dawn light across northern Lake Windermere and the Cumbria fells, sanctuary for 300 young survivors in August 1945.",
+        "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Mercy Flight",
+          "date": "14 August 1945",
+          "kicker": "BOMBERS BECAME PLANES OF PEACE",
+          "num": "300 Kids",
+          "sub": "Ten converted **RAF Short Stirling bombers** flew from **Prague**",
+          "tone": "green",
+          "bullets": [
+            "**Orphaned Survivors:** children aged 3 to 16 who had survived **terrible loss** in Europe",
+            "**Warm Landing:** RAF Carlisle officers met them with **sandwiches, soup, and kind smiles**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Flight to Sanctuary",
+          "date": "Prague → Cumbria",
+          "top": {
+            "kicker": "TORN EUROPE (SUMMER 1945)",
+            "title": "Tired, Hungry & Alone",
+            "sub": "Most children had **no parents or home** left to return to",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CALGARTH ESTATE, WINDERMERE",
+            "title": "Green Fells & Quiet Waters",
+            "sub": "Former **flying-boat huts** turned into a gentle mountain sanctuary",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Healing Gently",
+          "date": "Autumn 1945",
+          "kicker": "GENTLE CARERS RESTORED TRUST",
+          "num": "Red Bikes",
+          "sub": "**Oscar Friedmann** and **Alice Goldberger** met trauma with patience",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · BREAD UNDER PILLOWS",
+              "title": "Never Forced to Rush",
+              "sub": "When hungry children hid bread, carers simply **put out fresh loaves**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · PAINT, FOOTBALL & BIKES",
+              "title": "Local Donations Poured In",
+              "sub": "Cumbria neighbours gifted **red bicycles** and cheered lakeside **football**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Friends for Life",
+          "date": "1963 to Today",
+          "rows": [
+            {
+              "kicker": "THE BOYS",
+              "title": "A Chosen Family Forever",
+              "sub": "Survivors like **Sir Ben Helfgott** called their close circle **The Boys**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "1963 CHARITY",
+              "title": "The '45 Aid Society",
+              "sub": "Grown survivors funded **fellowships and mutual support** for each other",
+              "tone": "gold"
+            },
+            {
+              "kicker": "LIVING HISTORY",
+              "title": "Shared Oral Memories",
+              "sub": "Olympians, doctors, and **artists** visited British schools to teach kindness",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 11 Verdict",
+          "cards": [
+            {
+              "kicker": "MERCY AIRLIFT",
+              "title": "10 RAF Bombers of Peace",
+              "sub": "Flew **300 orphaned youngsters** safely from **Prague** to Carlisle in August 1945",
+              "stat": "14 AUG 1945",
+              "tone": "blue"
+            },
+            {
+              "kicker": "SANCTUARY",
+              "title": "Patience at Calgarth",
+              "sub": "Kind carers, **English lessons, art**, and **red bikes** helped children heal",
+              "stat": "300 LIVES",
+              "tone": "green"
+            },
+            {
+              "kicker": "CONTRIBUTION",
+              "title": "Enriched Modern Britain",
+              "sub": "Members of **The '45 Aid Society** shared **living hope** across UK schools",
+              "stat": "1963–TODAY",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Lake Dawn Mist",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
+          "caption": "Morning light glowing across calm Lake Windermere and the green Cumbria fells.",
+          "sourceTag": "Lake Windermere",
+          "sourceMeta": "Cumbria Lake District",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Early morning mist lifts gently across Lake Windermere's silver water and green Cumbria hills. How did three hundred orphaned child survivors rebuild their lives right here in August 1945?",
+          "ttsText": "Early morning mist lifts gently across Lake Windermere's silver water and green Cumbria hills. How did three hundred orphaned child survivors rebuild their lives right here in August nineteen forty-five?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Calm New Start",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
+          "caption": "Close view of wooded bays and quiet slopes beside Calgarth Estate in Cumbria.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Cumbria Lake District",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 52,
+          "originY": 50,
+          "text": "Imagine stepping off a noisy plane into this quiet breeze! <short pause> After years of persecution and loss, Lake Windermere offered 300 orphaned youngsters gentle safety.",
+          "ttsText": "Imagine stepping off a noisy plane into this quiet breeze! <short pause> After years of persecution and loss, Lake Windermere offered three hundred orphaned youngsters gentle safety."
+        },
+        {
+          "id": "b2",
+          "label": "3. Mercy Flight Map",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.png",
+          "caption": "Map tracing the August 1945 mercy airlift from Prague airfield across Europe to Cumbria.",
+          "sourceTag": "Mercy Flight",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "text": "Follow this sky bridge from Prague to Cumbria! In August 1945, Britain cleared ten converted RAF Short Stirling bombers to fly orphaned survivors straight into peace.",
+          "ttsText": "Follow this sky bridge from Prague to Cumbria! In August nineteen forty-five, Britain cleared ten converted R A F Short Stirling bombers to fly orphaned survivors straight into peace."
+        },
+        {
+          "id": "b3",
+          "label": "4. Walking Toward Stirlings",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/windermere_raf_stirling_airlift_1945.jpg",
+          "caption": "Young survivors carrying small suitcases across the airfield toward converted RAF Short Stirling aircraft.",
+          "sourceTag": "RAF Airlift",
+          "sourceMeta": "Imperial War Museums Airlift Photo",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "text": "Warplanes once built for battles became aeroplanes of mercy! At Calgarth Estate, when frightened children hid dinner bread under pillows, patient carers gently promised food forever.",
+          "ttsText": "Warplanes once built for battles became aeroplanes of mercy! At Calgarth Estate, when frightened children hid dinner bread under pillows, patient carers gently promised food forever."
+        },
+        {
+          "id": "b4",
+          "label": "5. Suitcases & Red Bikes",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg",
+          "caption": "RAF helpers carefully handing suitcases down beside peaceful huts as children began anew.",
+          "sourceTag": "Calgarth Estate",
+          "sourceMeta": "'45 Aid Society / IWM Archive",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 50,
+          "text": "Local Cumbria neighbours donated shiny red bicycles, paints, and footballs! Many youngsters formed lifelong bonds, founding the Forty-Five Aid Society in 1963 to teach British schools.",
+          "ttsText": "Local Cumbria neighbours donated shiny red bicycles, paints, and footballs! Many youngsters formed lifelong bonds, founding the Forty-Five Aid Society in nineteen sixty-three to teach British schools."
+        },
+        {
+          "id": "b5",
+          "label": "6. From Loss to Hope",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
+          "caption": "Lake Windermere's calm fells, where kindness helped 300 orphaned survivors build bright new futures.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Cumbria Lake District",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Beside Lake Windermere's peaceful water, 300 young survivors healed and rebuilt proud new lives! Their courage, friendships, and oral history voices continue enriching modern Britain today.",
+          "ttsText": "Beside Lake Windermere's peaceful water, three hundred young survivors healed and rebuilt proud new lives! Their courage, friendships, and oral history voices continue enriching modern Britain today."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did 300 orphaned child survivors travel from Prague to Cumbria in August 1945?",
+          "opts": [
+            "Inside ten converted RAF Short Stirling bombers turned into mercy planes",
+            "On coastal canal narrowboats through Wales",
+            "Aboard Dover Castle submarines"
+          ],
+          "ans": 0,
+          "fb": "In August 1945, ten converted RAF Short Stirling bombers flew 300 orphaned children safely from Prague."
+        },
+        {
+          "q": "How did kind Calgarth Estate carers respond when hungry children hid slices of bread under pillows?",
+          "opts": [
+            "They locked away the kitchen bakery overnight",
+            "They showed endless patience and proved fresh food would always be there",
+            "They sent every child back to London"
+          ],
+          "ans": 1,
+          "fb": "Alice Goldberger and Oscar Friedmann responded gently, helping frightened youngsters trust they were finally safe."
+        },
+        {
+          "q": "Why did Lake Windermere survivors create The '45 Aid Society in 1963?",
+          "opts": [
+            "To buy Victorian steam trains for museums",
+            "To dig new wartime garden Anderson shelters",
+            "To support one another like family and share eyewitness memories in British schools"
+          ],
+          "ans": 2,
+          "fb": "Calling themselves The Boys, survivors stayed close lifelong friends and shared oral history talks with young people."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1603 @@
+{
+  "unitId": "ks2_local_history_detective",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Place-Names & Maps",
+      "takeaway": "British street signs hide Roman (-chester), Anglo-Saxon (-ton, -ham), and Viking (-by) roots preserved in the 1086 Domesday Book, alongside 1880s Ordnance Survey maps and chiseled benchmarks.",
+      "cover": {
+        "title": "How Do Place-Names and Old Maps Unlock Secret History on Our Doorstep?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How do place-names and old maps unlock secret history on our doorstep?",
+        "hookSub": "Press Play to inspect Chester's Eastgate Clock, trace Roman and Viking endings, and read chiseled Ordnance Survey wall arrows.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Chester Eastgate Clock (1897) rising above Roman sandstone fortress walls.",
+        "image": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg"
+      },
+      "graphics": [
+        {
+          "type": "strip3",
+          "badge": "Place-Name Code",
+          "date": "AD 43–1086",
+          "rows": [
+            {
+              "kicker": "ROMAN (-CHESTER)",
+              "title": "Chester = Roman Castra",
+              "sub": "From Latin **castra** (fort) guarding **sandstone city walls**",
+              "tone": "red"
+            },
+            {
+              "kicker": "SAXON (-TON, -HAM)",
+              "title": "Sutton & Birmingham",
+              "sub": "**-ton** (fenced farm) and **-ham** (homestead) trace **Saxon villages**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "VIKING (-BY, -THORPE)",
+              "title": "Whitby & Scunthorpe",
+              "sub": "**-by** marks **Norse farmsteads** recorded in the **1086 Domesday Book**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Detective Key",
+          "date": "Three Languages",
+          "kicker": "EVERY ROAD SIGN IS A CLUE",
+          "num": "13,000+",
+          "sub": "Towns and villages named inside **William's 1086 survey**",
+          "tone": "gold",
+          "bullets": [
+            "**Overlap Rule:** settlers stacked **Celtic rivers**, Roman forts, and Saxon farms",
+            "**Sound Clues:** check endings like **-caster, -ham, -by, and -thwaite**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "First National Roll",
+          "date": "1086 Survey",
+          "top": {
+            "kicker": "DOMESDAY CLERKS",
+            "title": "Great & Little Domesday Books",
+            "sub": "Sent royal scribes to list **every plough, mill, and manor name**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "PRESERVED AT KEW",
+            "title": "900 Years of Continuity",
+            "sub": "Spellings match **thousands of modern British postcodes** today",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Field Surveyors",
+          "date": "1791–1936",
+          "kicker": "ORDNANCE SURVEY OUTDOORS",
+          "num": "500,000+",
+          "sub": "Chiseled **wall arrows** plus **6,500 hilltop trig pillars**",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · 1880s MAPS",
+              "title": "Spot Vanished Tracks",
+              "sub": "Compare **Victorian street plans** to find buried mills and orchards",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · STONE BENCHMARKS",
+              "title": "Chiseled Broad Arrows",
+              "sub": "Surveyors rested **levelling staffs** right under the horizontal cut",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 1 Verdict",
+          "cards": [
+            {
+              "kicker": "NAMES",
+              "title": "Decode Early Settlers",
+              "sub": "**-chester, -ham, and -by** prove who built your street centuries ago",
+              "stat": "AD 43–1086",
+              "tone": "red"
+            },
+            {
+              "kicker": "ARCHIVES",
+              "title": "1086 & 1880s Records",
+              "sub": "**Domesday Books** and **OS maps** reveal vanished local landmarks",
+              "stat": "13,000+ PLACES",
+              "tone": "gold"
+            },
+            {
+              "kicker": "OUTDOORS",
+              "title": "Spot Real Wall Marks",
+              "sub": "**Chiseled benchmarks** still measure height above sea level today",
+              "stat": "500,000+ ARROWS",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Ancient Gateway",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg",
+          "caption": "Chester's Victorian Eastgate Clock standing atop sandstone walls first built by Roman soldiers.",
+          "sourceTag": "Historic Gateway",
+          "sourceMeta": "Chester Eastgate Wall",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look up at Chester's sparkling Eastgate Clock standing atop ancient red sandstone walls. How can a street name or an old map unlock secret history on your doorstep?",
+          "ttsText": "Look up at Chester's sparkling Eastgate Clock standing atop ancient red sandstone walls. How can a street name or an old map unlock secret history on your doorstep?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Castra Clues",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg",
+          "caption": "Close view of the 1897 ironwork clock crowning stones raised around a Roman camp (castra).",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Chester Eastgate Wall",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 48,
+          "originY": 40,
+          "text": "Zoom onto that stone gateway! <short pause> Chester comes from Roman castra, meaning fort, showing how Victorian ironwork still sits right on ancient walls.",
+          "ttsText": "Zoom onto that stone gateway! <short pause> Chester comes from Roman KASS-truh, meaning fort, showing how Victorian ironwork still sits right on ancient walls."
+        },
+        {
+          "id": "b2",
+          "label": "3. Settler Map",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/local_history_place_names_detective_map_ks2.png",
+          "caption": "Detective map decoding Roman (-chester), Anglo-Saxon (-ton, -ham), and Viking (-by) endings.",
+          "sourceTag": "Studio Map",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "text": "Check this map key! Towns ending in ton or ham began as Anglo-Saxon farms, while Viking settlers left by and thorpe across the north.",
+          "ttsText": "Check this map key! Towns ending in tun or ham began as Anglo-Saxon farms, while Viking settlers left bee and thorpe across the north."
+        },
+        {
+          "id": "b3",
+          "label": "4. Domesday Record",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l1_src_c_domesday_book_place_names_folio.jpg",
+          "caption": "Archival view of Great and Little Domesday Books kept today at The National Archives in Kew.",
+          "sourceTag": "1086 Survey",
+          "sourceMeta": "The National Archives, Kew",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "text": "In 1086, Norman scribes filled these heavy Domesday volumes with over 13,000 English places. Amazingly, most local village names barely changed!",
+          "ttsText": "In ten eighty-six, Norman scribes filled these heavy DOOMZ-day volumes with over thirteen thousand English places. Amazingly, most local village names barely changed!"
+        },
+        {
+          "id": "b4",
+          "label": "5. Stone Benchmarks",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l1_src_b_os_carved_benchmark_stone_arrow.jpg",
+          "caption": "Chiseled Ordnance Survey broad-arrow benchmark carved deep into historic British stone.",
+          "sourceTag": "Wall Evidence",
+          "sourceMeta": "Ordnance Survey Benchmark",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "text": "Ordnance Survey teams also carved half a million broad arrows like this onto stone walls! Comparing their 1880s maps today reveals vanished mills and railways.",
+          "ttsText": "Ordnance Survey teams also carved half a million broad arrows like this onto stone walls! Comparing their eighteen-eighties maps today reveals vanished mills and railways."
+        },
+        {
+          "id": "b5",
+          "label": "6. Street Detectives",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg",
+          "caption": "Layered history at Chester's Eastgate where Roman stones, medieval lanes, and Victorian clocks meet.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Chester Eastgate Wall",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every town holds clues hiding in plain sight! By pairing settler place-names with 1880s Ordnance Survey maps and wall benchmarks, you can read any neighbourhood.",
+          "ttsText": "Every town holds clues hiding in plain sight! By pairing settler place-names with eighteen-eighties Ordnance Survey maps and wall benchmarks, you can read any neighbourhood."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What does the Roman word 'castra' (found in Chester or Lancaster) mean?",
+          "opts": [
+            "A Roman military fort or camp",
+            "A thatched river boat",
+            "A Tudor brick schoolhouse"
+          ],
+          "ans": 0,
+          "fb": "Cities ending in -chester, -caster, or -cester mark ancient Roman forts (castra)."
+        },
+        {
+          "q": "Which famous 1086 record listed more than 13,000 English places?",
+          "opts": [
+            "A Victorian railway timetable",
+            "William the Conqueror's Domesday Book",
+            "A 1971 coin register"
+          ],
+          "ans": 1,
+          "fb": "King William's 1086 Domesday Book preserved medieval town and village spellings across England."
+        },
+        {
+          "q": "Why did 19th-century Ordnance Survey teams carve broad-arrow benchmarks into stone walls?",
+          "opts": [
+            "To point shoppers toward bakeries",
+            "To mark exact height above sea level",
+            "To warn steam trains at crossings"
+          ],
+          "ans": 1,
+          "fb": "Surveyors rested measuring staffs inside the horizontal cut to calculate exact heights above sea level."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "High Street Clues",
+      "takeaway": "Looking above modern shopfronts reveals Tudor oak jetties, Georgian sash windows, Victorian red brick, carved datestones, Royal Cyphers on postboxes, and faded brick ghost signs.",
+      "cover": {
+        "title": "How Can Timber Frames, Brickwork, and Postboxes Date a British Street?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How can timber frames, brickwork, and postboxes date a British street?",
+        "hookSub": "Press Play to scan historic gables, Bath's curved stone terraces, and painted brick advertisements high above today's pavements.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Historic British high street pairing Tudor timber gables with Georgian red-brick sash windows.",
+        "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "Look Up Rule",
+          "date": "1485–Present",
+          "top": {
+            "kicker": "GROUND FLOOR",
+            "title": "Modern Glass & Plastic Signs",
+            "sub": "Street-level shops change **names and paint** every few years",
+            "tone": "gold"
+          },
+          "pill": "LOOK UP",
+          "bottom": {
+            "kicker": "UPPER STOREYS",
+            "title": "Original Oak, Stone & Brick",
+            "sub": "Windows and **roof gables** quietly keep centuries of architectural proof",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Tudor Style",
+          "date": "1485–1603",
+          "kicker": "OAK BEAMS & WATTLE",
+          "num": "Jetties",
+          "sub": "Upper rooms jutted forward to save **busy street space**",
+          "tone": "gold",
+          "bullets": [
+            "**Black-and-White Frames:** hand-carved oak timber held **wattle-and-daub** plaster panels",
+            "**Tall Brick Chimneys:** spiralled smoke safely above steep **clay-tiled roofs**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Brick & Stone",
+          "date": "1714–1901",
+          "top": {
+            "kicker": "GEORGIAN ORDER (1714–1837)",
+            "title": "Calm Stone Terraces & Sash Windows",
+            "sub": "Rows of equal rectangles slid **glass panes smoothly up and down**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "VICTORIAN RAILWAYS (1837–1901)",
+            "title": "Machine-Made Red Brick & Bay Windows",
+            "sub": "Trains carried **bright red clay bricks** and Welsh slate everywhere",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Street Clues",
+          "date": "1852–Present",
+          "rows": [
+            {
+              "kicker": "CAST-IRON POSTBOXES",
+              "title": "Check Royal Cyphers",
+              "sub": "**V.R.** (Victoria), **G.R.** (George), or **E.IIR** stamp who ruled then",
+              "tone": "red"
+            },
+            {
+              "kicker": "ABOVE DOORWAYS",
+              "title": "Carved Stone Datestones",
+              "sub": "Builders chiselled **exact years** like 1874 beside **owner initials**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BRICK GABLES",
+              "title": "Painted Ghost Signs",
+              "sub": "Faded Victorian lettering on side walls advertises **old grocers' teas**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 2 Verdict",
+          "cards": [
+            {
+              "kicker": "TUDOR",
+              "title": "Oak Beams & Jetties",
+              "sub": "**Timber frames** and overhanging rooms mark **1485–1660s** streets",
+              "stat": "1485–1603",
+              "tone": "gold"
+            },
+            {
+              "kicker": "GEORGIAN VS VICTORIAN",
+              "title": "Sash Rows vs Red Brick",
+              "sub": "Tall **sliding sashes** contrast with railway-delivered **red brick**",
+              "stat": "1714–1901",
+              "tone": "blue"
+            },
+            {
+              "kicker": "EXACT DATES",
+              "title": "Cyphers, Dates & Ghost Signs",
+              "sub": "**Postbox initials**, carved stones, and wall adverts nail down exact years",
+              "stat": "1852+",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Above the Shops",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
+          "caption": "Timber-framed Tudor gables rising beside Georgian red-brick sash windows along a historic English lane.",
+          "sourceTag": "Historic Street",
+          "sourceMeta": "English High Street",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Walk down any British high street and stop outside the shops! How can timber frames, brickwork, and postboxes date the buildings towering above your head?",
+          "ttsText": "Walk down any British high street and stop outside the shops! How can timber frames, brickwork, and postboxes date the buildings towering above your head?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Look Up Rule",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
+          "caption": "Close detail of black-and-white overhanging Tudor timber gables beside sliding Georgian sash windows.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "English High Street",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 48,
+          "originY": 42,
+          "text": "Always look above shopfronts! <short pause> Notice pointed Tudor gables pressing right beside neat brick sash windows, proving one street links two separate centuries.",
+          "ttsText": "Always look above shopfronts! <short pause> Notice pointed Tudor gables pressing right beside neat brick sash windows, proving one street links two separate centuries."
+        },
+        {
+          "id": "b2",
+          "label": "3. Tudor Jetties",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l2_p1_tudor_timber_jetty_house.jpg",
+          "caption": "Moated Tudor hall built with dark oak timber framing, pale plaster panels, and overhanging upper rooms.",
+          "sourceTag": "Tudor Style",
+          "sourceMeta": "Historic Timber Hall",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 38,
+          "text": "Spot those dark oak beams and creamy plaster panels! Tudor carpenters built overhanging upper floors called jetties, giving families extra room above narrow medieval lanes.",
+          "ttsText": "Spot those dark oak beams and creamy plaster panels! Tudor carpenters built overhanging upper floors called jetties, giving families extra room above narrow medieval lanes."
+        },
+        {
+          "id": "b3",
+          "label": "4. Georgian Terraces",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l2_p2_georgian_sash_terrace_bath.jpg",
+          "caption": "Bath's Royal Crescent showing matching Georgian stonework and tall, evenly spaced sash windows.",
+          "sourceTag": "Georgian Order",
+          "sourceMeta": "Bath Architecture",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 56,
+          "text": "By Georgian times, architects traded crooked wood for symmetrical rows of stone and smooth sash windows. Later, Victorian steam trains delivered factory-made red brick everywhere.",
+          "ttsText": "By Georgian times, architects traded crooked wood for symmetrical rows of stone and smooth sash windows. Later, Victorian steam trains delivered factory-made red brick everywhere."
+        },
+        {
+          "id": "b4",
+          "label": "5. Brick Ghost Signs",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l2_src_c_faded_brick_ghost_sign_uk.jpg",
+          "caption": "Faded white Victorian lettering painted high on a red-brick gable: 'Consumers Teas Always Please'.",
+          "sourceTag": "Ghost Sign",
+          "sourceMeta": "Historic British Gable",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 52,
+          "text": "Check brick side walls for faded ghost signs like Consumers Teas! Pair them with carved doorway datestones and V R postboxes to date buildings to the year.",
+          "ttsText": "Check brick side walls for faded ghost signs like Consumers Teas! Pair them with carved doorway datestones and V R postboxes to date buildings to the year."
+        },
+        {
+          "id": "b5",
+          "label": "6. Living Timeline",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
+          "caption": "Century-by-century British streetscape showing Tudor timber alongside brick and stone architecture.",
+          "sourceTag": "Full Street",
+          "sourceMeta": "English High Street",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Five hundred years stand side by side on one British pavement! Looking up at oak beams, sash windows, and royal postboxes turns every walk into time travel.",
+          "ttsText": "Five hundred years stand side by side on one British pavement! Looking up at oak beams, sash windows, and royal postboxes turns every walk into time travel."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why should building detectives look above modern ground-floor shops?",
+          "opts": [
+            "Modern glass roofs hide Victorian postboxes",
+            "Upper floors preserve original windows, oak beams, and roofs",
+            "Shops never painted doors before 1950"
+          ],
+          "ans": 1,
+          "fb": "Shopfronts are replaced often, while upper storeys usually keep original Tudor, Georgian, or Victorian clues."
+        },
+        {
+          "q": "What does the Royal Cypher 'V.R.' on a cast-iron pillar postbox stand for?",
+          "opts": [
+            "Village Road Delivery",
+            "Victorian Railway Freight",
+            "Victoria Regina (Queen Victoria)"
+          ],
+          "ans": 2,
+          "fb": "V.R. stands for Victoria Regina, proving the postbox dates from Queen Victoria's reign (1837–1901)."
+        },
+        {
+          "q": "What is a 'ghost sign' in local history?",
+          "opts": [
+            "A faded painted advert left on an old brick wall",
+            "A glowing Victorian streetlight bulb",
+            "An empty stone frame above a castle gate"
+          ],
+          "ans": 0,
+          "fb": "Ghost signs are weathered hand-painted advertisements surviving on historic brick gable walls."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Voices From Number 12",
+      "takeaway": "Ten-yearly UK Censuses (since 1801, names from 1841), 1538 church parish registers, carved headstones, and 1862 School Logbooks rescue real working families from historical silence.",
+      "cover": {
+        "title": "What Can Censuses, Parish Books, and School Logbooks Reveal About Past Families?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What can censuses, parish books, and school logbooks reveal about past families?",
+        "hookSub": "Press Play to inspect an 1881 household schedule, a 1728 headstone, and a Victorian slate classroom dated 1856.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Historic English parish church and weathered churchyard headstones preserving centuries of family lives.",
+        "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Church Heart",
+          "date": "From 1538",
+          "kicker": "BEFORE PHOTOGRAPHS OR RAILWAYS",
+          "num": "500 Years",
+          "sub": "Local churches recorded **every baby, wedding, and burial**",
+          "tone": "green",
+          "bullets": [
+            "**1538 Parish Rule:** Thomas Cromwell ordered vicars to keep **handwritten registers**",
+            "**Stone Cousins:** churchyard **headstones** carved names, ages, and local trades"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Door-to-Door Count",
+          "date": "Every 10 Years",
+          "top": {
+            "kicker": "1801 ONWARDS (NAMES FROM 1841)",
+            "title": "Enumerator Visits Number 12",
+            "sub": "Officials collected **street forms** on one night every ten years",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "TREASURE TROVE OF JOBS",
+            "title": "Ostlers, Lamplighters & Dressmakers",
+            "sub": "Sheets reveal **ages, birthplaces, servants**, and vanished Victorian trades",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Tracing Further Back",
+          "date": "1728 Stone",
+          "kicker": "LINKING PAPER TO CARVED STONE",
+          "num": "1538+",
+          "sub": "Registers and **graveyards** unlock names before 1801",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · CHISELLED CLUES",
+              "title": "Read Real Gravestones",
+              "sub": "Dated **inscriptions** show lifespans and **family bonds**",
+              "tone": "green"
+            },
+            {
+              "label": "2 · LOCKED CHESTS",
+              "title": "Parish Baptisms & Weddings",
+              "sub": "Ink entries trace **four centuries** of village neighbours",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Voices of Children",
+          "date": "From 1862",
+          "rows": [
+            {
+              "kicker": "HEADTEACHER DIARY",
+              "title": "Weekly School Logbooks",
+              "sub": "Started in **1862** to note attendance, weather, and lessons",
+              "tone": "blue"
+            },
+            {
+              "kicker": "SEASONAL WORK",
+              "title": "Harvest & Boot Absences",
+              "sub": "Pupils stayed off for **potato picking** or shared **one pair of boots**",
+              "tone": "red"
+            },
+            {
+              "kicker": "GREY SLATES",
+              "title": "Chalk, Arithmetic & Sewing",
+              "sub": "Separate **BOYS and GIRLS** doors led to rows of wooden benches",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 3 Verdict",
+          "cards": [
+            {
+              "kicker": "HOUSEHOLDS",
+              "title": "10-Yearly UK Censuses",
+              "sub": "**1841+ schedules** show exact streets, ages, and lost trades",
+              "stat": "EVERY 10 YRS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DEEP ROOTS",
+              "title": "1538 Parish & Stone Clues",
+              "sub": "**Church registers** and **headstones** bridge back past 1801",
+              "stat": "1538+",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CHILDHOOD",
+              "title": "1862 School Logbooks",
+              "sub": "Headteachers recorded **real pupil absences** and slate lessons",
+              "stat": "FROM 1862",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The Old Parish",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
+          "caption": "Flint parish church and weathered graveyard where centuries of local names survive in paper and stone.",
+          "sourceTag": "Parish Church",
+          "sourceMeta": "English Parish Churchyard",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stand quietly beside an old parish churchyard where grass grows around weathered stones. What can censuses, parish books, and school logbooks reveal about past local families?",
+          "ttsText": "Stand quietly beside an old parish churchyard where grass grows around weathered stones. What can censuses, parish books, and school logbooks reveal about past local families?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Five Centuries",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
+          "caption": "Close view of the parish flint tower overlooking stone gravestones from the 1700s and 1800s.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "English Parish Churchyard",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 48,
+          "originY": 52,
+          "text": "Look closely past the tower! <short pause> Since 1538, vicars wrote every local christening, wedding, and funeral into church books, long before cameras existed.",
+          "ttsText": "Look closely past the tower! <short pause> Since fifteen thirty-eight, vicars wrote every local christening, wedding, and funeral into church books, long before cameras existed."
+        },
+        {
+          "id": "b2",
+          "label": "3. 1881 Census Page",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l3_src_a_uk_census_household_schedule_page.jpg",
+          "caption": "Original 1881 Census page for Chelsea listing household ages, birthplaces, and Victorian trades.",
+          "sourceTag": "Census Schedule",
+          "sourceMeta": "The National Archives RG11",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 44,
+          "originY": 42,
+          "text": "Read this 1881 Census page! Every ten years, door-to-door enumerators listed each address's names, ages, and vanished Victorian trades like ostlers and lamplighters.",
+          "ttsText": "Read this eighteen eighty-one Census page! Every ten years, door-to-door ee-NOO-muh-ray-terz listed each address's names, ages, and vanished Victorian trades like ostlers and lamplighters."
+        },
+        {
+          "id": "b3",
+          "label": "4. Robert May 1728",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l3_src_c_carved_churchyard_headstone_inscription.jpg",
+          "caption": "Carved English churchyard headstone: 'HERE LYETH THE BODY OF ROBERT MAY WHO DIED IANVARY THE 10 1728'.",
+          "sourceTag": "1728 Headstone",
+          "sourceMeta": "Parish Churchyard Memorial",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 52,
+          "text": "Before censuses began in 1801, detectives check churchyard stones! Notice that carved J shaped like an I, dating Robert May's burial to January 1728.",
+          "ttsText": "Before censuses began in eighteen oh-one, detectives check churchyard stones! Notice that carved J shaped like an I, dating Robert May's burial to January seventeen twenty-eight."
+        },
+        {
+          "id": "b4",
+          "label": "5. Slate Classroom",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l3_p3_victorian_schoolroom_desks_slates.jpg",
+          "caption": "Victorian classroom oak desks, grey slates dated 1856, and separate doors marked BOYS and GIRLS.",
+          "sourceTag": "1862 Logbooks",
+          "sourceMeta": "Victorian Schoolroom Archive",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 44,
+          "originY": 52,
+          "text": "Step through those boys and girls doors! Victorian School Logbooks begun in 1862 explain why half a class missed school during harvest or deep winter snow.",
+          "ttsText": "Step through those boys and girls doors! Victorian School Logbooks begun in eighteen sixty-two explain why half a class missed school during harvest or deep winter snow."
+        },
+        {
+          "id": "b5",
+          "label": "6. Everyday Voices",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
+          "caption": "Parish church and churchyard connecting paper archives to real neighbours on local streets.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "English Parish Churchyard",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Working families never stayed invisible in local records! Linking censuses, 1538 parish books, and School Logbooks brings real children from Number 12 vividly back to life.",
+          "ttsText": "Working families never stayed invisible in local records! Linking censuses, fifteen thirty-eight parish books, and School Logbooks brings real children from Number 12 vividly back to life."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "When did the British Census start recording people's names every ten years?",
+          "opts": [
+            "1538 under King Henry VIII",
+            "Counts began in 1801, with individual names from 1841",
+            "Right after the 1965 railway closures"
+          ],
+          "ans": 1,
+          "fb": "National headcounts began in 1801, and from 1841 onwards household schedules recorded every person's name and job."
+        },
+        {
+          "q": "What Victorian job on an 1881 Census meant someone cared for horses at an inn?",
+          "opts": [
+            "An ostler",
+            "A tram conductor",
+            "An aqueduct captain"
+          ],
+          "ans": 0,
+          "fb": "Ostlers fed and stabled horses at coaching inns before motor cars replaced horse transport."
+        },
+        {
+          "q": "What clues fill Victorian School Logbooks started in 1862?",
+          "opts": [
+            "Only football league tables",
+            "Weekly attendance, weather, illness, and harvest absences",
+            "Ancient Roman legion lists"
+          ],
+          "ans": 1,
+          "fb": "Headteachers wrote weekly logbook entries noting weather, boots, harvests, and classroom work."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "How Our Town Worked",
+      "takeaway": "Market crosses, turnpike milestones, waterwheels, 30-tonne canal narrowboats, and Victorian steam railways show how British towns earned their living—echoed in today's street names.",
+      "cover": {
+        "title": "How Do Street Names, Canals, Mills, and Stations Show Past Local Work?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How do street names, canals, mills, and stations show past local work?",
+        "hookSub": "Press Play to glide across Telford's cast-iron canal aqueduct, visit a 1618 timber market hall, and trace puffing steam trains.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Narrowboat crossing Thomas Telford's 1805 cast-iron Pontcysyllte Canal Aqueduct.",
+        "image": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Transport Revolution",
+          "date": "1760–1840",
+          "kicker": "HORSEPOWER TO IRON TROUGHS",
+          "num": "30 Tonnes",
+          "sub": "One gentle **canal horse** pulled thirty times its cart load",
+          "tone": "blue",
+          "bullets": [
+            "**Waterwheels & Mills:** fast rivers powered **cotton, wool, and corn wheels**",
+            "**Telford's Aqueduct (1805):** carried **narrowboats in iron troughs** across valleys"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Old Market Hub",
+          "date": "1600–1830",
+          "top": {
+            "kicker": "TOWN CENTRE STALLS",
+            "title": "1618 Market Crosses",
+            "sub": "Roofed oak **market halls** kept butter, wool, and corn dry",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "TOLL ROADS (1700s)",
+            "title": "Turnpikes & Stone Milestones",
+            "sub": "Carved **miles stones** guided stagecoaches and farm wagons",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Climbing Hills",
+          "date": "Canal Locks",
+          "kicker": "WATER STAIRCASES FOR CARGO",
+          "num": "Locks",
+          "sub": "Wooden **balance gates** lifted 30-tonne boats over hills",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · HEAVY CARGO",
+              "title": "Coal, Clay & Bricks",
+              "sub": "Potteries and **iron foundries** needed smooth water travel",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · TOWPATH HORSES",
+              "title": "Steady Walking Pace",
+              "sub": "Families lived aboard bright **painted narrowboats**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Steam & Today",
+          "date": "1830–Present",
+          "rows": [
+            {
+              "kicker": "1830s RAIL BOOM",
+              "title": "Steam Stations Arrive",
+              "sub": "Fast locomotives sped **fresh milk, fish, and workers** nationwide",
+              "tone": "red"
+            },
+            {
+              "kicker": "1960s CLOSURES",
+              "title": "Branch Lines Closed",
+              "sub": "Quiet country **embankments** became tree-lined cycle tracks",
+              "tone": "green"
+            },
+            {
+              "kicker": "STREET CLUES",
+              "title": "Mill Lane & Wharf Road",
+              "sub": "Today's **street nameplates** remember factories long knocked down",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 4 Verdict",
+          "cards": [
+            {
+              "kicker": "MARKETS",
+              "title": "Crosses & Milestones",
+              "sub": "Farm markets and **turnpike roads** connected 17th-century parishes",
+              "stat": "1600–1830",
+              "tone": "gold"
+            },
+            {
+              "kicker": "INDUSTRY",
+              "title": "Waterwheels & Locks",
+              "sub": "Canals moved **30-tonne loads** between coalfields and mills",
+              "stat": "30 TONNES",
+              "tone": "blue"
+            },
+            {
+              "kicker": "RAILWAYS",
+              "title": "Stations & Road Names",
+              "sub": "**Station Road**, cycle paths, and **Mill Lane** preserve working roots",
+              "stat": "1830s–1965",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Sky Canal",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg",
+          "caption": "Thomas Telford's Pontcysyllte Aqueduct carrying canal boats high across a Welsh valley.",
+          "sourceTag": "Pontcysyllte",
+          "sourceMeta": "Canal Heritage Archive",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Imagine floating a wooden boat across a valley inside an iron river in the sky! How do street names, canals, mills, and stations reveal past local work?",
+          "ttsText": "Imagine floating a wooden boat across a valley inside an iron river in the sky! How do street names, canals, mills, and stations reveal past local work?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Cast-Iron Trough",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg",
+          "caption": "Close detail of a narrowboat gliding along the top iron water trough high above the valley.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Canal Heritage Archive",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 54,
+          "originY": 34,
+          "text": "Follow that narrowboat on top! <short pause> One towpath horse pulling on smooth canal water could haul thirty tonnes of coal, thirty times more than bumpy mud tracks.",
+          "ttsText": "Follow that narrowboat on top! <short pause> One towpath horse pulling on smooth canal water could haul thirty tonnes of coal, thirty times more than bumpy mud tracks."
+        },
+        {
+          "id": "b2",
+          "label": "3. Market Cross",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l4_p1_historic_market_cross_hall.jpg",
+          "caption": "1618 octagonal timber-framed Wymondham Market Cross hall where local farmers sold butter and wool.",
+          "sourceTag": "Market Hall",
+          "sourceMeta": "Norfolk Heritage Landmark",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 36,
+          "originY": 38,
+          "text": "Before canals and rails, towns traded under roofed oak market crosses like this 1618 hall! Outside town, carved turnpike milestones counted exact coach miles.",
+          "ttsText": "Before canals and rails, towns traded under roofed oak market crosses like this sixteen eighteen hall! Outside town, carved turnpike milestones counted exact coach miles."
+        },
+        {
+          "id": "b3",
+          "label": "4. Canal Locks",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l4_src_b_british_canal_lock_narrowboat.jpg",
+          "caption": "Narrowboat emerging beside heavy wooden lock balance beams at Cowley Lock, Grand Union Canal.",
+          "sourceTag": "Canal Lock",
+          "sourceMeta": "Grand Union Canal",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 58,
+          "originY": 52,
+          "text": "See these sturdy timber balance beams? Workers swung lock gates open to fill water chambers, lifting heavy coal and china narrowboats step by step over hills.",
+          "ttsText": "See these sturdy timber balance beams? Workers swung lock gates open to fill water chambers, lifting heavy coal and china narrowboats step by step over hills."
+        },
+        {
+          "id": "b4",
+          "label": "5. Steam & Rails",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg",
+          "caption": "Steam locomotive puffing beside Victorian railway goods wagons at a British heritage station.",
+          "sourceTag": "Steam Era",
+          "sourceMeta": "British Heritage Railway",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 34,
+          "originY": 62,
+          "text": "From the 1830s, steam trains sped fresh milk and goods into red-brick stations! Even when 1960s branch lines closed, old embankments often became leafy cycle paths.",
+          "ttsText": "From the eighteen-thirties, steam trains sped fresh milk and goods into red-brick stations! Even when nineteen-sixties branch lines closed, old embankments often became leafy cycle paths."
+        },
+        {
+          "id": "b5",
+          "label": "6. Street Name Clues",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg",
+          "caption": "Historic British canal viaduct reminding travellers how bridges, locks, and mills built local towns.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Canal Heritage Archive",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every town street sign remembers how neighbours worked! From Market Square and Wharf Road to Mill Lane and Station Road, Britain's working landscape still speaks today.",
+          "ttsText": "Every town street sign remembers how neighbours worked! From Market Square and Wharf Road to Mill Lane and Station Road, Britain's working landscape still speaks today."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why could one horse haul about 30 tonnes by canal narrowboat?",
+          "opts": [
+            "Narrowboats used coal jet engines inside",
+            "Smooth water removed wheel friction compared with muddy roads",
+            "Horses wore steel ice-skates on towpaths"
+          ],
+          "ans": 1,
+          "fb": "Floating boats experienced tiny friction, so a single horse pulled thirty times what a wagon carried."
+        },
+        {
+          "q": "How do canal locks help narrowboats travel over hilly countryside?",
+          "opts": [
+            "Water fills enclosed chambers to raise or lower boats smoothly",
+            "Cranes lift every boat onto steam flatbeds",
+            "Sailors dig tunnels completely dry"
+          ],
+          "ans": 0,
+          "fb": "Opening lock sluices fills or drains water chambers between heavy gates, acting like water stairs."
+        },
+        {
+          "q": "If your neighbourhood has a street called 'Tannery Lane' or 'Wharf Road', what does it prove?",
+          "opts": [
+            "Only postboxes ever stood along that path",
+            "Local trades or canal docks once operated right there",
+            "Roman legions banned houses on that hill"
+          ],
+          "ans": 1,
+          "fb": "Old British street names frequently preserve the vanished factories, mills, wharves, or stations on that spot."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Names Carved in Stone",
+      "takeaway": "After 1918, towns erected over 100,000 War Memorials for soldiers buried abroad; matching carved names with Sir Fabian Ware's equal white CWGC headstones, medals, and the 1911 Census links local streets to world history.",
+      "cover": {
+        "title": "How Can War Memorials and Commonwealth Records Trace One Local Soldier's Story?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How can War Memorials and Commonwealth records trace one local soldier's story?",
+        "hookSub": "Press Play to honour local stone crosses with poppies, step inside equal white headstone rows, and trace medals back home.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Port Sunlight stone War Memorial cross and bronze figures commemorating local service.",
+        "image": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Graves Overseas",
+          "date": "After 1918",
+          "kicker": "FAMILIES NEEDED A PLACE TO MOURN",
+          "num": "100,000+",
+          "sub": "Local **War Memorials** raised across British villages and towns",
+          "tone": "red",
+          "bullets": [
+            "**Buried Far Away:** soldiers were laid to rest overseas where **they fell**",
+            "**Brothers Side by Side:** matching **carved surnames** show family losses on one street"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Reading Crosses",
+          "date": "1914–1945",
+          "rows": [
+            {
+              "kicker": "CHISELLED DETAILS",
+              "title": "Ranks & Regiments",
+              "sub": "Abbreviations like **Pte** or **Sgt** tell each soldier's role",
+              "tone": "gold"
+            },
+            {
+              "kicker": "TWO LISTS",
+              "title": "1914–1918 & 1939–1945",
+              "sub": "Second World War names were **added carefully** beneath Great War rolls",
+              "tone": "blue"
+            },
+            {
+              "kicker": "RED POPPIES",
+              "title": "Every November 11th",
+              "sub": "Fresh **poppy wreaths** keep local names alive across generations",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Equality Forever",
+          "date": "1917 Rule",
+          "top": {
+            "kicker": "SIR FABIAN WARE (1917)",
+            "title": "Commonwealth War Graves Commission",
+            "sub": "Recorded **every grave location** with no class or wealth divide",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IDENTICAL WHITE STONE",
+            "title": "Equal Portland Stone Headstones",
+            "sub": "Generals and teenage **privates** share the **exact same stone size**",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Detective Chain",
+          "date": "4 Free Clues",
+          "kicker": "STONE SURNAME → HOME ADDRESS",
+          "num": "1911 Census",
+          "sub": "Match **carved stone names** back to childhood terraces",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · MEDALS & PLAQUES",
+              "title": "Bronze Memorial Penny",
+              "sub": "Families kept **service medals** and circular bronze plaques",
+              "tone": "red"
+            },
+            {
+              "label": "2 · CWGC + 1911 CENSUS",
+              "title": "Find Childhood Doors",
+              "sub": "Free archives reveal **age, parents, street**, and regimental badge",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 5 Verdict",
+          "cards": [
+            {
+              "kicker": "MEMORIALS",
+              "title": "100,000+ Stone Crosses",
+              "sub": "Honoured local villagers whose **graves lay far overseas**",
+              "stat": "1918–1945",
+              "tone": "red"
+            },
+            {
+              "kicker": "DIGNITY",
+              "title": "Equal White Headstones",
+              "sub": "Fabian Ware ensured **every fallen soldier** received equal honour",
+              "stat": "1917 RULE",
+              "tone": "blue"
+            },
+            {
+              "kicker": "NEIGHBOURS",
+              "title": "Street Back to History",
+              "sub": "CWGC records, **medals**, and the **1911 Census** turn initials into people",
+              "stat": "LOCAL HEROES",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Village Crosses",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg",
+          "caption": "Port Sunlight stone War Memorial cross surrounded by bronze figures honouring local service.",
+          "sourceTag": "War Memorial",
+          "sourceMeta": "Port Sunlight Memorial",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Nearly every British town and village square holds a stone War Memorial carved with local surnames. How can those quiet stones and Commonwealth records trace one soldier's story?",
+          "ttsText": "Nearly every British town and village square holds a stone War Memorial carved with local surnames. How can those quiet stones and Commonwealth records trace one soldier's story?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Carved Surnames",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg",
+          "caption": "Close view of carved stone cross and bronze soldiers standing guard over local casualty rolls.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Port Sunlight Memorial",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 52,
+          "originY": 46,
+          "text": "Look closely at these tall stone pillars! <short pause> After 1918, communities built over 100,000 memorials because soldiers were buried overseas, often showing brothers side by side.",
+          "ttsText": "Look closely at these tall stone pillars! <short pause> After nineteen eighteen, communities built over one hundred thousand memorials because soldiers were buried overseas, often showing brothers side by side."
+        },
+        {
+          "id": "b2",
+          "label": "3. Poppies & Rolls",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l5_p1_poppy_wreaths_cenotaph_remembrance.jpg",
+          "caption": "Garstang carved stone War Memorial flanked by bright red poppy wreaths for both World Wars.",
+          "sourceTag": "Remembrance",
+          "sourceMeta": "Garstang War Memorial",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "text": "Red poppy wreaths gather here every November! Local detectives check carved ranks like Private alongside 1914 and 1939 dates to link neighbours to national history.",
+          "ttsText": "Red poppy wreaths gather here every November! Local detectives check carved ranks like Private alongside nineteen fourteen and nineteen thirty-nine dates to link neighbours to national history."
+        },
+        {
+          "id": "b3",
+          "label": "4. Equal White Stones",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l5_p2_cwgc_cemetery_portland_headstones.jpg",
+          "caption": "Rows of identical white Portland stone Commonwealth War Graves headstones marking equality in death.",
+          "sourceTag": "1917 Equality",
+          "sourceMeta": "CWGC Cemetery Record",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 50,
+          "text": "In 1917, Fabian Ware made a bold promise: generals and teenage privates would share identical white Portland stone headstones! Every name stands equal in Commonwealth cemeteries.",
+          "ttsText": "In nineteen seventeen, Fabian Ware made a bold promise: generals and teenage privates would share identical white Portland stone headstones! Every name stands equal in Commonwealth cemeteries."
+        },
+        {
+          "id": "b4",
+          "label": "5. Medals & 1911 Census",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg",
+          "caption": "First World War trio of 1914–15 Star, British War Medal, and Victory Medal edged with soldier details.",
+          "sourceTag": "Service Trio",
+          "sourceMeta": "Great War Medal Archive",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 42,
+          "originY": 46,
+          "text": "Look along a medal rim for stamped service numbers and regiments! Pairing free CWGC registers with medals and the 1911 Census locates a soldier's childhood street.",
+          "ttsText": "Look along a medal rim for stamped service numbers and regiments! Pairing free C W G C registers with medals and the nineteen eleven Census locates a soldier's childhood street."
+        },
+        {
+          "id": "b5",
+          "label": "6. Neighbours Remembered",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg",
+          "caption": "Local stone memorial reminding communities that world events touched ordinary streets.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Port Sunlight Memorial",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "World history never happened far away from your street! Careful detective work turns carved stone initials back into real sons, daughters, and neighbours worth remembering.",
+          "ttsText": "World history never happened far away from your street! Careful detective work turns carved stone initials back into real sons, daughters, and neighbours worth remembering."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did towns across Britain build over 100,000 War Memorials after 1918?",
+          "opts": [
+            "To mark county borders for steam trains",
+            "Because soldiers were buried overseas and families needed a local place to remember",
+            "To advertise bronze coin factories"
+          ],
+          "ans": 1,
+          "fb": "Because fallen soldiers were buried abroad near battlefields, communities built local memorials for families to mourn."
+        },
+        {
+          "q": "What special equality rule did Sir Fabian Ware create for Commonwealth War Graves cemeteries?",
+          "opts": [
+            "Every fallen soldier receives an identical white Portland stone headstone regardless of rank",
+            "Only generals receive names carved in stone",
+            "Headstones are painted different bright colours by trade"
+          ],
+          "ans": 0,
+          "fb": "Wealth and military rank made no difference: generals and ordinary privates lie beneath identical white headstones."
+        },
+        {
+          "q": "Which four records link a carved memorial name back to a local house?",
+          "opts": [
+            "Ghost signs, Roman milestones, Tudor beams, and Domesday oak",
+            "CWGC registers, Memorial Plaques, medals, and the 1911 Census",
+            "Turnpike tolls, Decimal shillings, and ration books"
+          ],
+          "ans": 1,
+          "fb": "Matching CWGC entries, Memorial Plaques, medals, and the 1911 Census traces one soldier straight to their home street."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Oral History & Heritage",
+      "takeaway": "Open-ended oral history interviews cross-checked with photos preserve living memories like pre-1971 shillings, while Octavia Hill's National Trust (1895), Blue Plaques, and 1947 Listing protect local heritage.",
+      "cover": {
+        "title": "How Do Oral History, Blue Plaques, and Trails Protect Local Heritage Today?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How do oral history, Blue Plaques, and trails protect local heritage today?",
+        "hookSub": "Press Play to visit a preserved historic mill, handle a vintage tape recorder, inspect Octavia Hill's Blue Plaque, and launch your local trail.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Preserved historic Strutt North Mill beside the River Derwent in Belper.",
+        "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Saved From Bulldozers",
+          "date": "1895–Present",
+          "kicker": "PEOPLE FOUGHT TO KEEP LOCAL STORIES",
+          "num": "Living Past",
+          "sub": "Spoken memories and **conservation laws** save everyday heritage",
+          "tone": "green",
+          "bullets": [
+            "**Open Questions:** ask *'What did the high street smell and sound like?'*—never just yes/no",
+            "**Cross-Check Clues:** compare spoken memories with **1950s photos** and **old shillings**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Listening Carefully",
+          "date": "Since 1945",
+          "top": {
+            "kicker": "ORAL HISTORY INTERVIEWS",
+            "title": "Recording Real Voices",
+            "sub": "Elders recall **corner grocers, tin baths**, and counting **twelve pence per shilling**",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "1971 DECIMAL DAY CHECK",
+            "title": "Verify Dates Gently",
+            "sub": "Humans sometimes mix years—always check against **coins or papers**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Heritage Shields",
+          "date": "1866–1947",
+          "rows": [
+            {
+              "kicker": "BLUE PLAQUES (1866)",
+              "title": "Spotting Famous Walls",
+              "sub": "Ceramic discs honour real pioneers—like **Octavia Hill** in London",
+              "tone": "blue"
+            },
+            {
+              "kicker": "NATIONAL TRUST (1895)",
+              "title": "Octavia Hill's Charity",
+              "sub": "Founded to keep **mills, hills, and gardens** open for everyone forever",
+              "tone": "green"
+            },
+            {
+              "kicker": "LISTED BUILDINGS (1947)",
+              "title": "Grade I, II* & Grade II Laws",
+              "sub": "Stop historic streets and cottages from **careless demolition**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Young Historians",
+          "date": "6 Clues → 1 Trail",
+          "kicker": "BUILD YOUR COMMUNITY HERITAGE TRAIL",
+          "num": "Toolkit",
+          "sub": "Put all **six detective enquiries** together on your street",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · ARCHIVE CHECK",
+              "title": "Pair Photos & Interviews",
+              "sub": "Compare **c. 1900 high street views** with spoken family stories",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · MAP & SHARE",
+              "title": "Guide Your Community",
+              "sub": "Link **place-names, buildings**, and memorials into one **walking map**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 6 Verdict",
+          "cards": [
+            {
+              "kicker": "ORAL HISTORY",
+              "title": "Voices + Cross-Checking",
+              "sub": "Record open **human memories** and test dates with **archive photos**",
+              "stat": "1945–TODAY",
+              "tone": "blue"
+            },
+            {
+              "kicker": "PROTECTION",
+              "title": "Trusts, Plaques & Listing",
+              "sub": "**Octavia Hill (1895)**, Blue Plaques, and **1947 law** guard heritage",
+              "stat": "1866–1947",
+              "tone": "green"
+            },
+            {
+              "kicker": "YOUR ACTION",
+              "title": "Local Heritage Guardian",
+              "sub": "Young historians read **every street** and help preserve **community memory**",
+              "stat": "6 ENQUIRIES",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Saved From Wreckers",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
+          "caption": "Historic red-brick Strutt North Mill overlooking the River Derwent in Belper, protected as world heritage.",
+          "sourceTag": "Historic Mill",
+          "sourceMeta": "Derwent Valley Heritage",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Beside the tumbling River Derwent stands a red-brick mill saved for future generations! How do oral history, Blue Plaques, and local trails protect heritage today?",
+          "ttsText": "Beside the tumbling River Derwent stands a red-brick mill saved for future generations! How do oral history, Blue Plaques, and local trails protect heritage today?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Keeping Real Stories",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
+          "caption": "Close view of arched brick mill windows and weir water powering Derbyshire's preserved mill.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Derwent Valley Heritage",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 56,
+          "originY": 48,
+          "text": "Notice every brick arch reflected in the water! <short pause> Without people campaigning to protect old mills, voices, and streets, priceless local stories would vanish under bulldozers.",
+          "ttsText": "Notice every brick arch reflected in the water! <short pause> Without people campaigning to protect old mills, voices, and streets, priceless local stories would vanish under bulldozers."
+        },
+        {
+          "id": "b2",
+          "label": "3. Tape & Memories",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
+          "caption": "Vintage portable reel-to-reel audio recorder used for twentieth-century oral history interviews.",
+          "sourceTag": "Oral History",
+          "sourceMeta": "Sound Archive Equipment",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 60,
+          "text": "Press record on oral history! Open questions invite older neighbours to describe pre-1971 shillings and corner shops, while detectives gently cross-check dates using real artefacts.",
+          "ttsText": "Press record on oral history! Open questions invite older neighbours to describe pre-nineteen seventy-one shillings and corner shops, while detectives gently cross-check dates using real artefacts."
+        },
+        {
+          "id": "b3",
+          "label": "4. Octavia Hill's Plaque",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg",
+          "caption": "Blue Plaque in Marylebone remembering Octavia Hill (1838–1912), co-founder of The National Trust.",
+          "sourceTag": "Blue Plaque",
+          "sourceMeta": "English Heritage Plaque",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 50,
+          "text": "Look at Octavia Hill's ceramic Blue Plaque! In 1895 she co-founded the National Trust, followed by 1947 Listed Building laws shielding historic places forever.",
+          "ttsText": "Look at Octavia Hill's ceramic Blue Plaque! In eighteen ninety-five she co-founded the National Trust, followed by nineteen forty-seven Listed Building laws shielding historic places forever."
+        },
+        {
+          "id": "b4",
+          "label": "5. Old High Streets",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg",
+          "caption": "Sepia photograph around 1900 of Curzon Street in Calne, Wiltshire, showing a pony cart and clocktower.",
+          "sourceTag": "Archive Photo",
+          "sourceMeta": "Wiltshire Street Archive",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 42,
+          "originY": 56,
+          "text": "Compare this 1900 pony-cart street photo with voices and buildings today! Combine place-names, 1880s maps, architecture, censuses, memorials, and interviews into your own heritage trail.",
+          "ttsText": "Compare this nineteen hundred pony-cart street photo with voices and buildings today! Combine place-names, eighteen-eighties maps, architecture, censuses, memorials, and interviews into your own heritage trail."
+        },
+        {
+          "id": "b5",
+          "label": "6. Guardians Now",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
+          "caption": "Saved river mill proving young historians can understand and protect community heritage.",
+          "sourceTag": "Full Scene",
+          "sourceMeta": "Derwent Valley Heritage",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Young historians do not only read history books—they protect their own community story! Armed with six detective tools, every British walk reveals real human lives.",
+          "ttsText": "Young historians do not only read history books—they protect their own community story! Armed with six detective tools, every British walk reveals real human lives."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What makes a good 'oral history' interview question?",
+          "opts": [
+            "Open questions inviting detailed memories, not quick yes/no answers",
+            "Only asking people what bus number stops outside today",
+            "Refusing to compare spoken stories with photos"
+          ],
+          "ans": 0,
+          "fb": "Open-ended prompts encourage rich memories, which historians then cross-check carefully with photos or coins."
+        },
+        {
+          "q": "Who co-founded the National Trust in 1895 to protect open spaces and historic places for everyone?",
+          "opts": [
+            "Sir Fabian Ware",
+            "Octavia Hill",
+            "Thomas Telford"
+          ],
+          "ans": 1,
+          "fb": "Octavia Hill co-founded the National Trust in 1895 to keep green spaces and heritage buildings open to all."
+        },
+        {
+          "q": "What happened on Decimal Day (15 February 1971) in Britain?",
+          "opts": [
+            "Old shillings and 12-pence systems changed to 100 new pence per pound",
+            "Every Blue Plaque was painted red",
+            "The first UK Census counted households"
+          ],
+          "ans": 0,
+          "fb": "Britain switched from shillings and old pennies to 100 decimal pence per pound in February 1971."
+        }
+      ]
+    }
+  ]
+}

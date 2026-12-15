@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-15T16:31:27.371Z",
+  "updatedAt": "2026-12-15T16:40:26.622Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -180250,7 +180250,7 @@
       "sha256": "74193aa20051c124be058b3739d80e8238f59ce067a6ca519216e87e0a8b2229",
       "md5": "f57c9b193a67430cc185e64e1fc420fa",
       "bytes": 12778,
-      "mtimeMs": 1797334605793,
+      "mtimeMs": 1797352332429,
       "uploadedAt": "2026-12-15T11:43:27.498Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b1.mp3": {
@@ -180611,11 +180611,11 @@
       "uploadedAt": "2026-12-15T12:16:07.711Z"
     },
     "audio/source_tours/aor_enq7_1918_act.mp3": {
-      "sha256": "075b81212931cb371bf735128fd4fc0753828b5ba383d735784665676e632a8e",
-      "md5": "a7075ad7282ee6650b640596ecea3608",
-      "bytes": 313580,
-      "mtimeMs": 1797110155700,
-      "uploadedAt": "2026-12-12T21:28:05.063Z"
+      "sha256": "c4866a63f1fd7b8d677fd18b546ab0edc6f10328095f37177dd2395f64b7557b",
+      "md5": "5aa137ec558947b88caa14df0f26dbdf",
+      "bytes": 377084,
+      "mtimeMs": 1797352360956,
+      "uploadedAt": "2026-12-15T16:37:00.632Z"
     },
     "audio/source_tours/aor_cf_versailles_1789.mp3": {
       "sha256": "b6c4a7b357fedc9b2dc153160eae1583592618ab522067bc53ca2ca30a611846",
@@ -180667,18 +180667,18 @@
       "uploadedAt": "2026-12-12T21:28:05.327Z"
     },
     "audio/source_tours/uscr_cf_selma_frontline_1965.mp3": {
-      "sha256": "3bc02ca9637e90b0a9f37d0768a0d6d5e8ee8e3dfff95472835479e05be89e25",
-      "md5": "267267409da3336473833129049c4839",
-      "bytes": 326252,
-      "mtimeMs": 1797111933657,
-      "uploadedAt": "2026-12-12T21:46:44.217Z"
+      "sha256": "97a0ca77e4adaf0e75b65d95a34552c43b15f24ba447a627a7d110d37bdcc187",
+      "md5": "2ddb7486226ef10b483d291cfde2ef95",
+      "bytes": 345980,
+      "mtimeMs": 1797352349303,
+      "uploadedAt": "2026-12-15T16:37:00.502Z"
     },
     "audio/source_tours/uscr_cf_little_rock_1957.mp3": {
-      "sha256": "4c4a4e4f6ed93cb3c628b6cafa6cf3d16b46a3f49cbdefaf8333ef0b575c9f6b",
-      "md5": "dadad8ef92047ef68c570fada1f5a745",
-      "bytes": 318188,
-      "mtimeMs": 1797111927345,
-      "uploadedAt": "2026-12-12T21:46:44.359Z"
+      "sha256": "f6e105d566482b37cd08996f94113ae58bbe4f4016614541f2221730ba96319b",
+      "md5": "54e9f96672ff88699d5df02134a00175",
+      "bytes": 334748,
+      "mtimeMs": 1797352348619,
+      "uploadedAt": "2026-12-15T16:37:00.541Z"
     },
     "audio/source_tours/uscr_r2_parks_bus_diagram_1955.mp3": {
       "sha256": "db12bb0a585698b98fd9e05fcf8d13e857fceafb4d264bb683ac57788bf10493",
@@ -180702,11 +180702,11 @@
       "uploadedAt": "2026-12-12T21:46:44.211Z"
     },
     "audio/source_tours/uscr_r5_edmund_pettus_1965.mp3": {
-      "sha256": "e97c4611ff7c746e516401e0d19649f80f1bc587fa187881a8fc09602d342867",
-      "md5": "c6e16d13e2ab04d05b57b4ceb3b45747",
-      "bytes": 353324,
-      "mtimeMs": 1797111925531,
-      "uploadedAt": "2026-12-12T21:46:44.259Z"
+      "sha256": "7e9aee1f931e457d9c7f6970427b7975fb9ab5ff7e0efcdb9721c8d03793af34",
+      "md5": "f629b431895d79d3a09f236188c9d009",
+      "bytes": 345548,
+      "mtimeMs": 1797352349788,
+      "uploadedAt": "2026-12-15T16:37:00.502Z"
     },
     "audio/source_tours/uscr_r6_mlk_malcolm_1964.mp3": {
       "sha256": "5c65304cd7004cedc77daee3a0c582ab99ef79801cc9c2347b33538ec496aa16",
@@ -180730,11 +180730,11 @@
       "uploadedAt": "2026-12-12T21:28:05.685Z"
     },
     "audio/source_tours/uscr_r1_oklahoma_water_cooler_1939.mp3": {
-      "sha256": "8949ac0bf41168ffa5d8572c9f5cb444566ea3dd5d909c7e45a91be1b7ab01fb",
-      "md5": "73b6bbeaa2510b0ab35db4c544a862ab",
-      "bytes": 329564,
-      "mtimeMs": 1797111922239,
-      "uploadedAt": "2026-12-12T21:46:44.407Z"
+      "sha256": "3b8fb0f36c620220fb3ccde84ff8a60e3c60cd3e8dc69d98268fdf8a24ab1dbd",
+      "md5": "27930cac1f2b26a00b29441388bb5235",
+      "bytes": 358220,
+      "mtimeMs": 1797352350264,
+      "uploadedAt": "2026-12-15T16:37:00.578Z"
     },
     "audio/sources/age_of_revolutions/l1_fall_of_old_regime_sC.mp3": {
       "sha256": "1dc76ba919d4cc196802cf718b07de290cd312dceedaec697d52519d62f6c2f6",
@@ -180926,11 +180926,11 @@
       "uploadedAt": "2026-12-12T22:30:46.784Z"
     },
     "audio/sources/age_of_revolutions/l6_militancy_martyrdom_backlash_sD.mp3": {
-      "sha256": "73e99d1c2863be8d52bf0406474f45d5c8e5a3585e1ddf0436d20c5490f877dc",
-      "md5": "a74c9bcad309cbe8a156c1564a4751bb",
-      "bytes": 72332,
-      "mtimeMs": 1797112289531,
-      "uploadedAt": "2026-12-12T22:30:46.786Z"
+      "sha256": "0f58ed3c32cd9699b08667ae844eb75c6b05dbbe3b3246303dec375c8348118c",
+      "md5": "4cb4fe49c444c014b6b128470e8bdffc",
+      "bytes": 111596,
+      "mtimeMs": 1797352331647,
+      "uploadedAt": "2026-12-15T16:37:00.501Z"
     },
     "audio/sources/age_of_revolutions/l7_war_1918_and_equal_vote_sA.mp3": {
       "sha256": "cdb3a832c0e71309b828acc32b6a11887b985192bd760f23ea4a89e3103a8f90",
@@ -190873,11 +190873,11 @@
       "uploadedAt": "2026-12-15T10:58:56.320Z"
     },
     "audio/sources/age_of_revolutions/timings.json": {
-      "sha256": "d825d3a6dcd0421cacfabd8751c6296e63a69f40ac82ae25548ab79b5fc5f6b9",
-      "md5": "de0f38dcf84599dd66faabc9d6a23c41",
-      "bytes": 6063,
-      "mtimeMs": 1797334609926,
-      "uploadedAt": "2026-12-12T22:30:46.891Z"
+      "sha256": "b9ab4a945266627429f896363168df83df606cf5606b0b1b8351ac7d31eab24d",
+      "md5": "81b8e1e9ffef9e470f584199fa500c98",
+      "bytes": 6109,
+      "mtimeMs": 1797352336064,
+      "uploadedAt": "2026-12-15T16:37:00.542Z"
     },
     "audio/sources/aqa_migration_empires/lesson_1_sA.mp3": {
       "sha256": "373237cc76e86ff91235635048349c2b7e8938dd95de1351bfb7637467ea9504",
@@ -197115,6 +197115,125 @@
       "bytes": 681836,
       "mtimeMs": 1797352140894,
       "uploadedAt": "2026-12-15T16:31:27.371Z"
+    },
+    "audio/visual_sheets/ks2_local_history_detective/l02_cinema.mp3": {
+      "sha256": "2f6affe3fa792a2db2465e3087184b27acfbfd38716324c66a7fd212c76fa51c",
+      "md5": "b147f79cfbd495b2cc2f9f9644ad340a",
+      "bytes": 658796,
+      "mtimeMs": 1797352635542,
+      "uploadedAt": "2026-12-15T16:40:26.290Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l08_cinema.mp3": {
+      "sha256": "28d0e0dc8c0bfcdbf0ec8827ead523fa2e7de2af0f430d180b3631aa48baae55",
+      "md5": "9352912a0bbca6f16b048a8571afe94b",
+      "bytes": 707756,
+      "mtimeMs": 1797352819625,
+      "uploadedAt": "2026-12-15T16:40:26.345Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l10_cinema.mp3": {
+      "sha256": "fa83ff54a8a5d6efcd157e07fc977383f714254f69ccf9ac652b35fc874f456c",
+      "md5": "e565b3d89df06c6cf75533bc97104bb4",
+      "bytes": 712556,
+      "mtimeMs": 1797352823082,
+      "uploadedAt": "2026-12-15T16:40:26.346Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l06_cinema.mp3": {
+      "sha256": "4282df7cf5c1dcde0db7fb2439c9db0c4c5b836b036018db9ada3ae5b0511f63",
+      "md5": "4aec82dad0b616e6d7826de2ac89b8cd",
+      "bytes": 715436,
+      "mtimeMs": 1797352816095,
+      "uploadedAt": "2026-12-15T16:40:26.352Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l07_cinema.mp3": {
+      "sha256": "001584cf73b0987cab0efa5fcfb031482af28fbfa49a5f9d2af4d6772c2cffbb",
+      "md5": "0f3f294d5c6ffac50ecf12a2cab16d03",
+      "bytes": 692396,
+      "mtimeMs": 1797352817766,
+      "uploadedAt": "2026-12-15T16:40:26.365Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l05_cinema.mp3": {
+      "sha256": "bc131618b6120d11b5cc74724074693a938f1e17f6b9bf25563d894726f32ff1",
+      "md5": "393142e3c1b85a60da53a0643a608f3f",
+      "bytes": 706220,
+      "mtimeMs": 1797352814408,
+      "uploadedAt": "2026-12-15T16:40:26.375Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l01_cinema.mp3": {
+      "sha256": "281997bec8732fa5ab8b66232b74aa0751521be03722ff1c8be32d88f6ffe178",
+      "md5": "ec69a1657698d3a603101de35e49f3a2",
+      "bytes": 689516,
+      "mtimeMs": 1797352807678,
+      "uploadedAt": "2026-12-15T16:40:26.393Z"
+    },
+    "audio/visual_sheets/ks2_local_history_detective/l05_cinema.mp3": {
+      "sha256": "f18f6dec5decaf582b210d8393e655b29dcc7007d65a285d5b9235ca9b53c067",
+      "md5": "adb5eb9b6e0dd9ea52b58f4663fd9d45",
+      "bytes": 722924,
+      "mtimeMs": 1797352641440,
+      "uploadedAt": "2026-12-15T16:40:26.397Z"
+    },
+    "audio/visual_sheets/ks2_local_history_detective/l06_cinema.mp3": {
+      "sha256": "078e217d40b110757ddfaeb6f831bb4aeab2dcf9dba6b9c7108a61fee2be32a3",
+      "md5": "bb2d8f55e133b16eb4cdd5ee7981aac4",
+      "bytes": 710252,
+      "mtimeMs": 1797352643176,
+      "uploadedAt": "2026-12-15T16:40:26.404Z"
+    },
+    "audio/visual_sheets/ks2_local_history_detective/l04_cinema.mp3": {
+      "sha256": "a371e4c34f8ba50bd46a7ee26bf8b64990826571e723bf3eb6d6cb9262ded2f5",
+      "md5": "d4c4a882926e660710348b365f681742",
+      "bytes": 684716,
+      "mtimeMs": 1797352639331,
+      "uploadedAt": "2026-12-15T16:40:26.408Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l03_cinema.mp3": {
+      "sha256": "38d23302bf75b239559eaae1c7fe281da144d485fee9028d391a1ce134eb5099",
+      "md5": "4406bd4cf4c9f00f8c9caaf1b71bda27",
+      "bytes": 714476,
+      "mtimeMs": 1797352810999,
+      "uploadedAt": "2026-12-15T16:40:26.409Z"
+    },
+    "audio/visual_sheets/ks2_local_history_detective/l01_cinema.mp3": {
+      "sha256": "d7356de6cbdc0461a7d56a006f91a1a7d33ccd89eff8265da8ef9a4aa5b6615f",
+      "md5": "71cb324f4abd8a2ef417da38002e4826",
+      "bytes": 644588,
+      "mtimeMs": 1797352633698,
+      "uploadedAt": "2026-12-15T16:40:26.413Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l09_cinema.mp3": {
+      "sha256": "98c55f786fa40e5887f40b22ebb44172f9a30edb5ae2d430c37a39ecfda4d07b",
+      "md5": "f83317cfb68a0da06c6f42f1c3abb0f1",
+      "bytes": 716012,
+      "mtimeMs": 1797352821355,
+      "uploadedAt": "2026-12-15T16:40:26.426Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l02_cinema.mp3": {
+      "sha256": "6c7d675cff50d77a9369c123b0347c07c979d058b421fc78ec303702e9c80623",
+      "md5": "847d454140381bd3a6104f044f703049",
+      "bytes": 655532,
+      "mtimeMs": 1797352809380,
+      "uploadedAt": "2026-12-15T16:40:26.426Z"
+    },
+    "audio/visual_sheets/ks2_local_history_detective/l03_cinema.mp3": {
+      "sha256": "956a69a676c65f061209378ffb65fc7be0c66724697d84a839fea9e5654fedd6",
+      "md5": "3369a1215f1f3ca216af0bdd352fb839",
+      "bytes": 708332,
+      "mtimeMs": 1797352637411,
+      "uploadedAt": "2026-12-15T16:40:26.533Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l04_cinema.mp3": {
+      "sha256": "19da28233fdd2c6255825e5d3e58bba9b593d3c386adc8cc6c742a3c76698825",
+      "md5": "4f7b15e9d97cb65c23ba5ced3361e249",
+      "bytes": 677036,
+      "mtimeMs": 1797352812688,
+      "uploadedAt": "2026-12-15T16:40:26.580Z"
+    },
+    "audio/visual_sheets/ks2_ww2/l11_cinema.mp3": {
+      "sha256": "07cd99d8315110ab14fe1d58d6f5c0da35610947f3cf4486845c65e186e399b0",
+      "md5": "2f2104e74524782167ae99a8e82f85c2",
+      "bytes": 779180,
+      "mtimeMs": 1797352824911,
+      "uploadedAt": "2026-12-15T16:40:26.622Z"
     }
   }
 }
