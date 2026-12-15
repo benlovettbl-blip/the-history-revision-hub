@@ -208,9 +208,9 @@ const ILLUSTRATED_KEYS = {
       'An air raid or poison gas attack could happen suddenly at any time of day, so carrying the mask in a labelled cardboard box kept the rubber safe and ready within reach.',
     ],
     t2: [
-      'Even one chink of bedroom light could help enemy bomber pilots spot towns and streets from the sky after dark.',
-      'Families felt anxious and frightened hearing Britain was at war—especially when the false-alarm air raid siren wailed fifteen minutes later—yet also relieved to be prepared together.',
-      'Britain remembered poison gas and air raids from the First World War, so issuing 38 million gas masks and drilling families early saved time before heavy bombing began.',
+      'At 11:15am on Sunday 3 September 1939, families gathered around wooden wireless radios to hear Prime Minister Neville Chamberlain announce Britain was at war—followed 15 minutes later by a false-alarm air raid siren.',
+      'Remembering poison gas from the First World War, the government feared bombers might gas towns and issued 38 million free rubber gas masks in cardboard boxes (plus Mickey Mouse masks for toddlers and baby gas helmets).',
+      'Families hung thick black curtains and dimmed headlamps while councils painted white kerb stripes and 1.4 million volunteer ARP wardens patrolled dark streets calling "Put that light out!" so bombers could not spot towns.',
     ],
     t3: [
       'The stiff cardboard box protected the fragile rubber and clear eyepiece from scratches or squashing, while the string strap left children’s hands free to walk safely.',
@@ -235,9 +235,9 @@ const ILLUSTRATED_KEYS = {
       'Devon, Cornwall, and Wales lay far to the west away from German airfields across the English Channel, whereas Kent was directly on the bombing route towards London.',
     ],
     t2: [
-      'Travelling in organised school classes with familiar teachers kept hundreds of thousands of children calm, ordered, and together during the three-day evacuation.',
-      'Many city children had never left London or industrial towns before and were amazed to see green fields, cows, sheep, and quiet country lanes instead of brick streets.',
-      'Billeting Officers placed children with different host families in village halls—some hosts were warm and generous, while others felt overwhelmed or strict.',
+      'Operation Pied Piper moved 1.5 million schoolchildren, teachers, and mothers with young toddlers out of crowded ports and factory cities to protect them from expected heavy bombing.',
+      'Children stood tired and nervous with brown cardboard luggage labels tied to their coats waiting in village halls to be chosen by strangers through a local Billeting Officer.',
+      'City children were amazed by green fields, sheep, cows, and orchards—and while many loved country life and formed lifelong bonds, others felt terribly homesick or faced strict hosts.',
     ],
     t3: [
       'Even in quiet country villages, nobody knew for certain whether German planes or poison gas might reach smaller towns, so every child had to keep their gas mask ready.',
@@ -250,8 +250,8 @@ const ILLUSTRATED_KEYS = {
       'We have aired spare beds, prepared hot soup and bread, and swept the bedrooms so the tired, homesick children arriving from the city feel safe and welcomed tonight.',
     ],
     t5Paras: [
-      'Dear Mum and Dad, I arrived safely in the countryside after a long <strong>steam train</strong> ride with my school class. Before boarding, our teachers tied a cardboard <strong>luggage label</strong> to my coat and checked my gas mask box as part of Operation Pied Piper.',
-      'When we stepped off at the village station, the <strong>Billeting Officer</strong> walked us to the hall and introduced me to my new <strong>host family</strong>. I miss home already, yet the quiet green fields feel very safe and kind people are looking after us well.',
+      'Evacuation from the city felt both scary and strange for children sent away in September 1939. Dear Mum and Dad, I arrived safely in the countryside after a long <strong>steam train</strong> ride with my school class, keeping my brown <strong>luggage label</strong> tied to my coat and my gas mask box over my shoulder.',
+      'At the village hall, I waited nervously while the <strong>Billeting Officer</strong> matched everyone to strangers, until I met my new <strong>host family</strong>. Today I saw green fields and farm animals for the first time—I feel safe here, though I miss home terribly!',
     ],
     discussion:
       'Class Discussion: Why might two children from the very same city street tell completely different stories about being evacuated?',
@@ -262,9 +262,9 @@ const ILLUSTRATED_KEYS = {
       'Studying pre-war photographs first reminds us that Jewish families had rich, happy everyday lives and belonged to their towns long before unfair Nazi laws took their rights away.',
     ],
     t2: [
-      'Being banned from sports teams or parks left children feeling lonely, confused, and unfairly shut out by friends they had played alongside for years.',
-      'The 1935 Nuremberg Laws stripped Jewish families of their German citizenship, turning loyal neighbours into outsiders with no legal protection in their own country.',
-      'After the violent attacks of Kristallnacht in November 1938 and the school ban on 15 November, parents realised their children were no longer safe and urgently sought escape routes.',
+      'Before Hitler took power in 1933, Jewish children across Europe lived settled everyday lives—carrying sweet Schultüte cones to school, playing in football clubs, and belonging to local towns.',
+      'Step by step between 1933 and 1937, Nazi exclusion signs shut Jewish families out of parks, pools, and shops, before the 1935 Nuremberg Laws stripped away their German citizenship.',
+      'During Kristallnacht (9–10 November 1938), Nazi mobs burned synagogues, smashed shops, and arrested around 30,000 Jewish men—and days later on 15 November all Jewish children were expelled from German state schools.',
     ],
     t3: [
       'Before 1933, Jewish children shared ordinary state classrooms and friendships with all neighbours; on 15 November 1938, the Nazi government banned Jewish children from attending German state schools altogether.',
@@ -289,9 +289,9 @@ const ILLUSTRATED_KEYS = {
       'Once the train crossed into the Netherlands, Nazi guards left the carriages and kind Dutch volunteers welcomed frightened children with hot chocolate and white bread.',
     ],
     t2: [
-      'Sending a child away alone was lifesaving because it rescued them from Nazi danger, yet heartbreaking because parents were not allowed to travel with them and many never saw their children again.',
-      'Dutch volunteers met the exhausted trains at the border with warm hot chocolate, white bread, and gentle smiles—the first kindness the children had felt in months.',
-      'Arriving at Harwich and London Liverpool Street, a nine-year-old who spoke no English had to understand new rules, settle with stranger foster families, and cope with missing home.',
+      'Days after Kristallnacht, Parliament agreed to admit unaccompanied refugee children under 17 if British families or charities promised a £50 guarantee per child, though parents were refused visas.',
+      'Allowed just one small suitcase and no money or valuables, Vera’s parents packed slightly larger warm clothes to grow into, a family photo, her porcelain doll, and her signed autograph diary.',
+      'Sealed trains carried children across the Dutch border at Bentheim (where Dutch volunteers served warm cocoa) to Hook of Holland, overnight by ferry to Harwich, and on to London Liverpool Street Station.',
     ],
     t3: [
       'Vera’s parents knew she would grow quickly while separated from them and might not have spare money for new clothes in England.',
@@ -316,9 +316,9 @@ const ILLUSTRATED_KEYS = {
       'Accurate scrapbook records matched each child safely to foster homes in 1939 and later reunited survivors with their hidden rescue story—and each other—in 1988.',
     ],
     t2: [
-      'After Nazi Germany occupied parts of Czechoslovakia in late 1938, thousands of Jewish and anti-Nazi families crowded into freezing Prague refugee camps with borders closing fast.',
-      'Winton in London could not put children on trains without Chadwick, Warriner, and local helpers in Prague—while the Prague team could not legally send children without Winton’s British permits and £50 sponsors.',
-      'All 250 children scheduled for the ninth train on 1 September 1939 were trapped when Germany invaded Poland and war slammed the borders shut.',
+      'Hearing how thousands of endangered refugee children were trapped in freezing Prague camps without British visas, 29-year-old Nicholas Winton cancelled his Swiss ski holiday and set up a desk at the Hotel Alcron.',
+      'Winton and his mother Babette secured £50 British foster guarantees and permits in London while Trevor Chadwick and Doreen Warriner gathered papers in Prague and got 669 children safely onto eight trains before war began.',
+      'Winton kept his 1939 scrapbook quietly in his attic for 50 years until his wife Grete found it in 1988, leading to the emotional BBC That’s Life! reunion with grown-up survivors.',
     ],
     t3: [
       'Winton worked his regular London stockbroking job by day and stayed up late typing letters, raising £50 sponsor funds, and chasing Home Office permits at night.',
@@ -343,9 +343,9 @@ const ILLUSTRATED_KEYS = {
       'Many city families lived in flats or terraces with no back garden, so from 1941 they used indoor Morrison table shelters or Underground stations, keeping spirits up with singing, card games, books, and WVS tea.',
     ],
     t2: [
-      'Families grabbed gas masks, warm blankets, torches, a thermos of tea, first-aid kits, and small books or card games when the siren wailed.',
-      'Rooftop firewatchers quickly threw sandbags or pumped water from stirrup pumps onto small incendiary bombs before fires could spread across roofs and landmarks like St Paul’s Cathedral.',
-      'Neighbours dug through rubble together and Women’s Voluntary Services (WVS) mobile canteens handed out hot sweet tea and helped rehouse bombed-out families.',
+      'Starting on 7 September 1940 ("Black Saturday"), Hitler bombed London for 57 consecutive nights plus ports and factory cities like Coventry, Liverpool, and Clydebank to try to break British supplies and morale.',
+      'Families with gardens buried curved steel Anderson shelters under 15 inches of soil, while households without gardens sheltered indoors beneath strong steel-mesh Morrison table cages.',
+      'Over 150,000 Londoners sheltered deep underground on Tube platforms with WVS tea and community songs while above ground ARP wardens, fire watchers, and Auxiliary Firefighters smothered blazing bombs.',
     ],
     t3: [
       'Curved steel distributed blast pressure evenly, and 15 inches of soil absorbed shockwaves and stopped deadly flying shrapnel from piercing the roof.',
@@ -370,9 +370,9 @@ const ILLUSTRATED_KEYS = {
       'Colourful "Dig for Victory" posters showed spades, wheelbarrows, and fresh vegetables as wartime weapons, helping children feel proud that weeding garden plots helped beat the U-boat blockade.',
     ],
     t2: [
-      'Growing potatoes and cabbages at home meant Britain needed fewer cargo ships across the Atlantic, putting fewer merchant sailors in danger of U-boat torpedoes.',
-      'Growing babies and toddlers needed calcium and vitamins to form strong bones and healthy teeth, so the government guaranteed extra milk and concentrated orange juice.',
-      'With less sugary sweets and lots of fresh home-grown vegetables plus daily milk, British children actually grew taller and healthier than before the war.',
+      'Because Britain imported over two-thirds of its food by ship, German U-boat submarine attacks on Atlantic convoys forced the country to cut imports and share food fairly.',
+      'From January 1940, registered coupon ration books guaranteed everyone equal weekly allowances (like 1 egg and 2oz butter) plus green priority books with extra milk and vitamins for expectant mothers and toddlers.',
+      'Growing unrationed potatoes and carrots across 1.4 million "Dig for Victory" allotments, eating far less sugar, and getting free school milk helped wartime children grow taller and healthier.',
     ],
     t3: [
       'Cooks mixed yellow dried egg powder with water for scrambling or baking, and used naturally sweet grated carrots in cakes and puddings instead of scarce sugar and butter.',
@@ -397,9 +397,9 @@ const ILLUSTRATED_KEYS = {
       'With millions of men serving overseas, Britain would have run short of home-grown food, coal-mine timber, ammunition, and fighter planes without millions of skilled women stepping in.',
     ],
     t2: [
-      'Before 1939 most women left paid jobs upon marriage, so once millions of male farmhands and factory workers joined the armed forces, Britain faced an urgent worker shortage.',
-      'In December 1941, Britain passed the National Service Act, becoming the first country in history to conscript unmarried women aged 20–30 into vital war work.',
-      'Seeing women drive tractors, pilot Spitfires, and run complex radar stations shattered old beliefs that women were only suited to housework or typing.',
+      'With millions of men away in the armed forces leaving acute shortages on farms and in factories, Parliament passed the December 1941 National Service Act calling up unmarried women aged 20–30 for essential war work.',
+      'Over 80,000 Women’s Land Army workers milked cows, ploughed fields, and harvested crops, while Lumberjills in the Women’s Timber Corps felled trees to keep coal mines open.',
+      '"Canary Girls" risked toxic yellow TNT powder packing shells in munitions factories, uniformed women operated radar screens and naval bases, and 168 ATA female pilots ferried Spitfires and bombers to airfields.',
     ],
     t3: [
       'Land Girls got up around 5:00am in freezing mud to milk cows, plough heavy fields, harvest crops, and catch farm rats.',
@@ -424,9 +424,9 @@ const ILLUSTRATED_KEYS = {
       'Alan Turing and Gordon Welchman’s Bombe machine used electrical circuits to test thousands of rotor settings at high speed each morning, cutting out impossible combinations in minutes.',
     ],
     t2: [
-      'Y-Station listeners copied every Morse code letter accurately, yet Enigma scrambled each key press through spinning wired wheels so the raw letters looked like total nonsense.',
-      'German weather ships sent predictable daily phrases like "Wetterbericht" (weather report), giving codebreakers vital "cribs" to test against Enigma settings.',
-      'Reading decoded U-boat positions let the Royal Navy steer food convoys safely around German wolf packs, keeping vital bread and supplies reaching British ports.',
+      'Enigma’s spinning wired rotors and plugboard created over 158 million million million possible settings that German operators reset every midnight, making pencil-and-paper decoding impossible in time.',
+      'Building on earlier Polish mathematics breakthroughs at Station X (Bletchley Park), Alan Turing and Gordon Welchman designed the spinning Bombe machine to test predictable daily clues ("cribs") fast.',
+      'Around 7,500 women (mostly Wrens—75% of Station X’s 10,000 staff) ran Bombe machines and kept total silence under the Official Secrets Act for 30 years, sending Ultra clues that helped shorten the war by ~2 years.',
     ],
     t3: [
       'Every key press clicked one rotor forward by one step, changing the electrical path completely so pressing the same letter twice lit up two different coded letters.',
@@ -451,9 +451,9 @@ const ILLUSTRATED_KEYS = {
       'Many street parties stood right beside bomb-damaged rubble because whole streets had been hit during the Blitz; neighbours pooled saved sugar, jam, and margarine coupons so every child had party food.',
     ],
     t2: [
-      'For six dark years, children had only known pitch-black streets and curtained windows, so seeing bright streetlamps and floodlights lit up again felt magical.',
-      'Although fighting in Europe ended on VE Day, British and Commonwealth soldiers were still fighting Japan in Asia and the Pacific until VJ Day on 15 August 1945.',
-      'German bombs had damaged or destroyed over two million British homes and Britain owed huge war debts, so rebuilding towns and ending food rationing lasted until July 1954.',
+      'On 8 May 1945 (VE Day), Winston Churchill broadcast peace in Europe at 3:00pm and neighbours tore down blackout curtains, lit bonfires, and pooled saved coupons for joyful street parties.',
+      'Over 450,000 British lives had been lost, fighting against Japan continued until VJ Day (15 August 1945), food rationing lasted until July 1954, and Britain rebuilt homes and launched the free NHS in July 1948.',
+      'Every November, families and leaders gather at The Cenotaph in London and local war memorials wearing red poppies and keeping a two-minute silence to honour British and Commonwealth sacrifice.',
     ],
     t3: [
       'Neighbours shared their small saved coupons for sugar, margarine, and jam so streets could bake sponge cakes and cut sandwiches for every child together.',
@@ -1228,25 +1228,33 @@ async function compilePdf(browser, htmlPath, pdfPath, label) {
 }
 
 async function run() {
+  const parsedCheck = parseIllustratedWorkbook();
+  if (parsedCheck.missions.length !== 11) {
+    throw new Error(`Expected 11 missions parsed from pupil_workbook.html, got ${parsedCheck.missions.length}`);
+  }
+  const badSteps = parsedCheck.missions.filter((m) => m.t2Steps.length !== 3);
+  if (badSteps.length > 0) {
+    throw new Error(`Expected 3 Task 2 timeline steps on every mission; failed on missions: ${badSteps.map((m) => m.mNum).join(', ')}`);
+  }
+  if (parsedCheck.kcQuestions.length !== 44 || parsedCheck.vocabRows.length !== 14 || parsedCheck.chronoItems.length !== 10) {
+    throw new Error(
+      `Workbook parser mismatch: kc=${parsedCheck.kcQuestions.length}/44, vocab=${parsedCheck.vocabRows.length}/14, chrono=${parsedCheck.chronoItems.length}/10`
+    );
+  }
+  console.log(`🔎 Parsed 28p pupil_workbook.html cleanly: 11/11 missions, 33/33 Task 2 steps, 44 KC Qs, 14 vocab, 10 chronology.`);
+
   fs.mkdirSync(PUBLIC_UNIT_DIR, { recursive: true });
   fs.mkdirSync(UNIT_DIR, { recursive: true });
   fs.mkdirSync(PDFS_DIR, { recursive: true });
 
   const illHtml = buildIllustratedTeacherHtml();
-  const spineHtml = buildSpineTeacherHtml();
 
   const pubIllHtml = path.join(PUBLIC_UNIT_DIR, 'workbook_markscheme_illustrated.html');
   const unitIllHtml = path.join(UNIT_DIR, 'workbook_markscheme_illustrated.html');
   const illPdf = path.join(PDFS_DIR, 'ks2_ww2_pupil_workbook_markscheme.pdf');
 
-  const pubSpineHtml = path.join(PUBLIC_UNIT_DIR, 'workbook_markscheme_spine.html');
-  const unitSpineHtml = path.join(UNIT_DIR, 'workbook_markscheme_spine.html');
-  const spinePdf = path.join(PDFS_DIR, 'ks2_ww2_pupil_workbook_spine_markscheme.pdf');
-
   fs.writeFileSync(pubIllHtml, illHtml, 'utf8');
   fs.writeFileSync(unitIllHtml, illHtml, 'utf8');
-  fs.writeFileSync(pubSpineHtml, spineHtml, 'utf8');
-  fs.writeFileSync(unitSpineHtml, spineHtml, 'utf8');
 
   const chromePath =
     process.env.PUPPETEER_EXECUTABLE_PATH ||
@@ -1262,7 +1270,6 @@ async function run() {
 
   try {
     await compilePdf(browser, pubIllHtml, illPdf, 'KS2 WWII Illustrated Teacher Copy');
-    await compilePdf(browser, pubSpineHtml, spinePdf, 'KS2 WWII Structured Spine Teacher Copy');
   } finally {
     await browser.close();
   }

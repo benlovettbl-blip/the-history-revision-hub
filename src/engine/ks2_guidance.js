@@ -111,8 +111,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_stone_to_iron_age/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_stone_to_iron_age_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_stone_to_iron_age/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_stone_to_iron_age_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_stone_to_iron_age/ks2_stone_to_iron_age_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -128,8 +126,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_romans/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_romans_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_romans/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_romans_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_romans/ks2_romans_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -145,8 +141,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_anglo_saxons_vikings/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_anglo_saxons_vikings/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_anglo_saxons_vikings/ks2_anglo_saxons_vikings_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -162,8 +156,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_ancient_egypt/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_ancient_egypt_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_ancient_egypt/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_ancient_egypt_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_ancient_egypt/ks2_ancient_egypt_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -179,8 +171,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_ancient_greece/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_ancient_greece_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_ancient_greece/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_ancient_greece_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_ancient_greece/ks2_ancient_greece_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -196,8 +186,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_early_islamic_baghdad/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_early_islamic_baghdad/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -213,8 +201,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_maya_civilisation/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_maya_civilisation_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_maya_civilisation/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_maya_civilisation_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_maya_civilisation/ks2_maya_civilisation_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -230,8 +216,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_crime_and_punishment/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_crime_and_punishment_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_crime_and_punishment/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_crime_and_punishment_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_crime_and_punishment/ks2_crime_and_punishment_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -247,8 +231,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_kingdom_of_benin/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_kingdom_of_benin/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_kingdom_of_benin_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_kingdom_of_benin/ks2_kingdom_of_benin_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -264,8 +246,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_victorian_britain/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_victorian_britain_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_victorian_britain/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_victorian_britain_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_victorian_britain/ks2_victorian_britain_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -281,8 +261,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_local_history_detective/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_local_history_detective_pupil_workbook.pdf',
-      spineWorkbookUrl: '/units/ks2_local_history_detective/pupil_workbook_spine.html',
-      spineWorkbookPdf: '/pdfs/ks2_local_history_detective_pupil_workbook_spine.pdf',
       sowUrl: '/units/ks2_local_history_detective/ks2_local_history_detective_scheme_of_work.html',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -297,8 +275,6 @@ function getActiveKs2UnitConfig(explicitUnitId) {
     workbookPagesLabel: '28-Page',
     fullWorkbookUrl: '/units/ks2_ww2/pupil_workbook.html',
     fullWorkbookPdf: '/pdfs/ks2_ww2_pupil_workbook.pdf',
-    spineWorkbookUrl: '/units/ks2_ww2/pupil_workbook_spine.html',
-    spineWorkbookPdf: '/pdfs/ks2_ww2_pupil_workbook_spine.pdf',
     sowUrl: '/units/ks2_ww2/ks2_ww2_scheme_of_work.html',
     sowLabel: '11-Lesson Scheme of Work',
     wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
@@ -439,7 +415,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Look for pupils explaining that leaders remembered poison gas in the First World War and feared enemy bomber planes might drop gas on crowded cities without warning, so families had to be protected in advance.`,
     answers: {
       task1: `1) Rubber Mask, Eyepiece & Filter Tin: The tight black rubber seal kept poisoned air out, the clear window let the wearer see, and chemicals inside the front green metal filter tin cleaned poisonous gas from the air breathed in. 2) Cardboard Box & String Strap: Carried over the shoulder everywhere (school, shops, and play) so nobody would be caught outdoors without protection if a gas rattle sounded, while protecting the rubber mask from tearing.`,
-      task2: `Step 1 (Invasion & Blackout): Even one tiny chink of bedroom light could shine out in the dark and help enemy bomber pilots spot towns, factories, and streets below. Step 2 (11:15am Radio Broadcast): Families felt worried and silent listening to Neville Chamberlain announce war, and many rushed down to cellars minutes later when the false-alarm siren wailed. Step 3 (Daily Home Front Rules): Leaders remembered poison gas in the First World War and wanted everyone trained with gas masks, taped windows, Identity Cards, and ARP wardens before real raids started.`,
+      task2: `Step 1 (The Sunday Morning Radio Broadcast): At 11:15am on Sunday 3 September 1939, families gathered around wooden wireless radios to hear Prime Minister Neville Chamberlain announce Britain was at war with Germany—followed fifteen minutes later by a false-alarm air raid siren. Step 2 (38 Million Gas Masks on Shoulder Strings): Remembering poison gas from the First World War, the government feared bombers might gas towns and issued 38 million free rubber gas masks in cardboard boxes (with Mickey Mouse masks for toddlers and gas helmets for babies). Step 3 (The Blackout & Volunteer ARP Wardens): Families hung thick black curtains and dimmed car headlamps while councils painted white kerb stripes and 1.4 million volunteer ARP wardens patrolled streets calling "Put that light out!" so enemy bombers could not spot towns below.`,
       task3: `1) Cardboard Box & String Strap: Protected the rubber mask from knocks and rain while leaving both hands free. 2) Anti-Dimming Stick: Rubbed inside the eyepieces so warm breath would not mist up the clear window. 3) Criss-Cross Window Tape: Stopped glass panes shattering into sharp flying splinters during bomb blasts. 4) National Identity Card: Proved every citizen’s identity for rationing and helped reunite families separated in air raids.`,
       task4: `Viewpoint 1 (10-Year-Old Schoolchild): Hot rubber smells strange and makes voices sound muffled, yet practising together with classmates and teachers makes air raid drills feel calmer. Viewpoint 2 (ARP Warden): Even one chink of bedroom light could guide night bombers towards the whole neighbourhood, so checking curtains protects every neighbour on the street.`,
       task5_wagoll: `In September 1939, British families carried cardboard gas mask boxes and blacked out their windows because the government feared enemy planes would drop poison gas and high-explosive bombs on towns and cities. Every citizen received one of 38 million rubber gas masks to carry on a shoulder string wherever they went. At sunset, strict Blackout curtains hid towns from bombers overhead, criss-cross brown paper tape stopped glass splintering indoors, and 1.4 million volunteer ARP wardens patrolled dark streets to keep the Home Front safe.`,
@@ -463,10 +439,10 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Guide pupils to spot that Kent lay closest to mainland Europe directly beneath enemy bomber flight paths, whereas western rural counties were much further away and had fewer large factories or docks.`,
     answers: {
       task1: `1) Brown Luggage Label & Helpers: Every child wore a tied coat label showing their name, school, and destination so nobody got lost among 1.5 million travellers; schoolteachers, railway staff, police, and WVS volunteers guided lines onto the trains. 2) Why West to Devon, Cornwall & Wales Instead of Kent: Source B shows Kent lay right across the narrow English Channel near enemy bomber routes, whereas western countryside counties were far away from bomber airfields and crowded city docks.`,
-      task2: `Step 1 (Goodbye at the Station): Mothers stayed home to care for babies or do vital city work, and keeping children in calm school groups with their teachers helped prevent panic on crowded station platforms. Step 2 (Heading to Reception Areas): Many city children had never visited the countryside before and were amazed by green fields, apple orchards, farm cottages, and live cows and sheep. Step 3 (Billeting Officer Placement): Children were paired with total strangers at the village hall—some host families were warm and loving for years, while others were strict or left children feeling homesick.`,
+      task2: `Step 1 (Operation Pied Piper Begins): To protect 1.5 million schoolchildren, teachers, and mothers with young toddlers from expected heavy city bombing, moving them out of ports and industrial cities to safer countryside reception areas. Step 2 (The Village Hall & The Billeting Officer): Children stood tired and nervous with brown luggage labels on their coats waiting to be picked by total strangers—not knowing if their new host family would be warm and kind or strict. Step 3 (Countryside Shocks & Mixed Experiences): City children were amazed by green fields, sheep, cows, and orchards, though while many loved farm life and stayed friends for years, others felt deeply homesick or faced unfair hosts.`,
       task3: `1) Compulsory Gas Mask: Enemy planes might still fly over or drop gas near country towns, so masks had to be carried everywhere. 2) Warm Jumper, Nightclothes & Boots: Country cottages had cold bedrooms and muddy lanes in autumn and winter. 3) Wash Kit (Toothbrush, Towel & Soap): Host families had limited supplies, so each child brought their own hygiene kit. 4) Sandwiches, Apple & Stamped Postcard: Kept children fed on long delayed train journeys and let them post their safe arrival address straight home to worried parents.`,
       task4: `Viewpoint 1 (City Evacuee in the Village Hall): Missing Mum and Dad after waving goodbye at the barrier, amazed by green fields and cows, yet anxious wondering which stranger will take me home. Viewpoint 2 (Countryside Host Mother): Preparing spare beds, hot soup, and a warm welcome to keep tired, homesick city children safe from air raids.`,
-      task5_wagoll: `Dear Mum and Dad, I arrived safely in Devon after a long steam train ride with my school class! My brown luggage label stayed tied to my coat and I kept my gas mask box safe over my shoulder. At the village hall, the Billeting Officer placed me with Mrs Evans, who lives in a stone cottage beside a farm. Today I helped feed pigs and saw orchards for the first time, though it feels very quiet at night without London buses. I miss you both lots—please write soon! Love, Sam.`,
+      task5_wagoll: `Dear Mum and Dad, evacuation from the city has felt both scary and strange! I arrived safely in Devon after a long steam train ride with my school class, keeping my brown luggage label tied to my coat and my gas mask box over my shoulder. At the village hall, I waited nervously until the Billeting Officer placed me with Mrs Evans in a stone cottage beside a farm. Today I saw green fields and fed pigs for the first time, though it feels very quiet at night and I miss you both lots! Love, Sam.`,
     },
   },
 
@@ -488,7 +464,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Look for pupils explaining that Jewish families enjoyed ordinary sports, teamwork, community pride, and everyday life, showing how much was unfairly taken away between 1933 and 1938.`,
     answers: {
       task1: `1) What Source A Proves: Shows proud footballers of Jewish club SC Hakoah Vienna before a packed stadium, proving Jewish communities had thriving hobbies, sports teams, pride, and ordinary everyday lives. 2) Why Study Pre-War Photos First: Seeing real families and children enjoying normal life first helps historians remember them as full human beings rather than only looking at Nazi exclusion signs like Source B.`,
-      task2: `Step 1 (Early Bans Begin): Being shut out of parks, swimming pools, and local sports teams made Jewish children feel lonely, confused, and left out from friends they had grown up beside. Step 2 (The Nuremberg Laws): Losing German citizenship stripped away equal legal protection and told loyal families they no longer belonged as full citizens in their own homeland. Step 3 (Kristallnacht & School Ban): After synagogues burned, 30,000 men were locked up during Kristallnacht, and Jewish children were expelled from school on 15 November 1938, parents knew staying was no longer safe.`,
+      task2: `Step 1 (Ordinary Childhoods Across Europe Before 1933): Before Hitler took power in 1933, over 9 million Jewish people across Europe lived settled everyday lives—children carried Schultüte sweet cones on their first day at school, played football in local clubs, and celebrated family festivals. Step 2 (Unfair Laws Step by Step, 1933–1937): Nazi rules closed off ordinary life piece by piece through "No Jews Allowed" exclusion signs in parks, pools, and shops, before the 1935 Nuremberg Laws stripped Jewish families of German citizenship and equal protection. Step 3 (Banned from School & November 1938): During Kristallnacht (9–10 November 1938), Nazi mobs smashed shops, burned synagogues, and arrested ~30,000 Jewish men—and days later on 15 November all Jewish children were expelled from German state schools.`,
       task3: `1) School & Friendships: Before 1933 Jewish children learned beside classmates in local schools; on 15 Nov 1938 they were banned from state schools altogether. 2) Football, Pools & Parks: Shut out of sports teams, swimming baths, cinemas, and park benches by exclusion signs. 3) 1935 Nuremberg Laws: Stripped German Jewish families of citizenship and equal legal protection. 4) After Kristallnacht (Nov 1938): Violent attacks on synagogues, homes, and shops showed staying had become physically dangerous, so parents searched urgently for rescue visas.`,
       task4: `Viewpoint 1 (Jewish Pupil Shut Out of School, Nov 1938): Hurt, bewildered, and lonely standing outside closed school gates despite having done nothing wrong. Viewpoint 2 (Non-Jewish Classmate Inside): Troubled looking at a friend’s empty desk, realising how unfair adult laws have separated classmates.`,
       task5_wagoll: `Jewish children’s everyday rights in Nazi Germany were taken away step by step between 1933 and 1938 before the war even began. Before 1933, Jewish families in cities like Berlin and Vienna lived settled lives, sharing schools and sports clubs. After Hitler took power in 1933, exclusion signs ("Jews are not served here") shut families out of shops, parks, and swimming pools, and the 1935 Nuremberg Laws stripped away their citizenship. Finally, after the violent Kristallnacht attacks in November 1938, Jewish children were banned from state schools altogether, forcing parents to seek urgent safety abroad.`,
@@ -513,7 +489,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Inside Nazi-controlled territory, armed guards searched trains and suitcases; once across the Dutch border into the neutral Netherlands, kind volunteers welcomed the children with hot cocoa, buns, and reassurance before the ferry to Harwich.`,
     answers: {
       task1: `1) Numbered Neck Tags: Worn on string around each child’s neck so British helpers at Harwich and London Liverpool Street could safely match young children who spoke no English yet with their sponsors and foster families. 2) Crossing Into the Netherlands: Inside Nazi Germany armed guards inspected trains, so crossing the border at Bentheim meant leaving Nazi control behind and being greeted with hot cocoa and kindness by Dutch volunteers.`,
-      task2: `Step 1 (Parliament Approves Rescue): Allowing unaccompanied under-17s into Britain saved nearly 10,000 young lives, yet it was heartbreaking because parents were refused visas and had to send their children away alone. Step 2 (Goodbye at Prague Station): Once trains crossed out of Nazi control at Bentheim into the neutral Netherlands, kind Dutch volunteers greeted the children with warm cocoa, buns, and comforting smiles. Step 3 (Meeting Foster Families): Children had to miss their families far away while learning a brand-new language, getting used to unfamiliar foods and schools, and living with strangers.`,
+      task2: `Step 1 (Britain Agrees to a Rescue, November 1938): Days after Kristallnacht, Parliament agreed to admit unaccompanied refugee children under 17 if British families or charities guaranteed £50 per child, though parents were refused visas. Step 2 (Nine-Year-Old Vera's One Small Suitcase): With only one small suitcase allowed and no money or valuables permitted, Vera's parents packed slightly larger warm clothes for growing, a family photo, her English porcelain doll, and her signed autograph diary. Step 3 (Across the Sea to Liverpool Street Station): Sealed Kindertransport trains crossed the Dutch border at Bentheim (where Dutch volunteers brought cocoa and buns), sailed overnight from Hook of Holland to Harwich, and reached London Liverpool Street Station.`,
       task3: `1) Slightly Larger Warm Clothes: Vera’s mother knew Vera was growing and did not know how long they would be apart. 2) Family Photograph: Kept precious faces of Mum, Dad, and Grandmother close in a strange country. 3) English Porcelain Doll: Familiar comfort object for a frightened 9-year-old travelling alone. 4) Signed Autograph Diary: Held her parents’ loving handwritten Czech messages, which Vera treasured all her life.`,
       task4: `Viewpoint 1 (Nine-Year-Old Vera on the Train): Trying to be brave waving to Mum and Dad on Prague platform, clutching my doll and diary while wondering what England will be like. Viewpoint 2 (British Foster Mother at Liverpool Street): Smiling gently, using simple gestures, a warm meal, and a cosy bedroom to help a tired Czech-speaking child feel safe.`,
       task5_wagoll: `Nearly 10,000 Kindertransport children travelled alone to safety in Britain between December 1938 and August 1939 after Parliament allowed under-17s in with a £50 sponsor guarantee following Kristallnacht. Because parents were not granted visas, nine-year-old Vera Löwyová (Vera Schaufeld) had to wave goodbye to her mother and father in Prague carrying just one small suitcase, her doll, and a signed diary. Travelling on sealed trains across the Dutch border, by overnight ferry from Hook of Holland to Harwich, and into London Liverpool Street Station brought life-saving safety alongside deep family heartbreak.`,
@@ -537,7 +513,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `In London, Winton and Babette had to secure a named foster family and £50 Home Office permit for every child; in Prague, Chadwick and Warriner had to gather travel papers and get the children safely onto sealed trains.`,
     answers: {
       task1: `1) Newspaper Appeals (Source B): Placing children’s photographs and urgent appeals in local British papers like Stoke-on-Trent reached ordinary families across Britain willing to offer a foster home and £50 guarantee. 2) Why Accurate Scrapbook Records Mattered: Ensured every arriving child matched a verified foster address in 1939, and fifty years later in 1988 allowed grown-up "Nicky’s Children" to trace how they had been rescued.`,
-      task2: `Step 1 (Hotel Desk in Prague): Thousands of parents were desperate in freezing refugee camps with no British foster sponsors or visas yet, so someone had to list every child and start matching them to UK homes. Step 2 (London & Prague Team): In London, Nicholas Winton and Babette secured the £50 guarantees and Home Office permits, while in Prague, Trevor Chadwick and Doreen Warriner gathered travel papers and put children safely onto the trains. Step 3 (8 Trains & Closed Borders): The ninth train was carrying 250 more children on 1 September 1939 when war broke out and closed the borders, meaning most of those children never escaped to Britain.`,
+      task2: `Step 1 (A Cancelled Skiing Holiday, December 1938): Hearing how desperate refugee parents were crowding into freezing Prague camps without British visas, 29-year-old Nicholas Winton cancelled his ski trip and set up a desk in the Hotel Alcron dining room. Step 2 (The Rescue Chain in Prague & London): Back in London, Winton and his mother Babette placed photo appeals in British newspapers to win £50 foster guarantees, while Trevor Chadwick and Doreen Warriner gathered travel papers in Prague and boarded 669 children onto eight trains before war closed the border on 1 September 1939. Step 3 (669 Children Saved & The Attic Scrapbook): Winton kept quiet for nearly 50 years until his wife Grete found his 1939 scrapbook in the attic in 1988, leading to the BBC That's Life! reunion where dozens of grown-up survivors stood up around him.`,
       task3: `1) Fitting Rescue Around a Day Job: Worked at the London Stock Exchange by day, then typed Home Office letters and foster appeals late every evening. 2) Kept Quiet for 50 Years: He helped children out of moral duty rather than for fame, and felt lasting sorrow for the ninth train stopped on 1 September 1939. 3) Upstander: Someone who steps forward to help others facing unfairness or danger instead of looking away as a bystander. 4) British Foster Families: Without hundreds of ordinary families opening their homes and promising £50, the Home Office would not have issued visas.`,
       task4: `Viewpoint 1 (Trevor Chadwick on Prague Platform): Keeping a steady voice while armed Gestapo guards watch, checking every visa stamp and comforting crying parents as the whistle blows. Viewpoint 2 (Nicholas Winton Late at Night in London): Every extra foster sponsor and Home Office permit completed tonight means another child reaches Britain before war slams borders shut.`,
       task5_wagoll: `Ordinary volunteers rescued 669 children from Prague before war began through determined teamwork across two countries. After cancelling his skiing holiday in December 1938, 29-year-old Nicholas Winton listed endangered children at Prague’s Hotel Alcron, then worked every evening in London with his mother Babette placing newspaper appeals for British foster homes and £50 guarantees. Meanwhile, Doreen Warriner and schoolteacher Trevor Chadwick braved danger in Prague to put children onto eight trains before war broke out on 1 September 1939—showing what ordinary upstanders can achieve.`,
@@ -562,7 +538,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Liverpool and Clydebank unloaded and built Atlantic ships, while Coventry made aircraft engines—raiding ports and factories aimed to break Britain’s supplies and morale.`,
     answers: {
       task1: `1) How Anderson & Tube Shelters Protected Families: Curved corrugated steel buried under 15 inches of garden soil absorbed blast waves and flying shrapnel, while deep Underground Tube platforms lay tens of feet beneath London clay. 2) Why Not Everyone Built an Anderson Shelter & Keeping Spirits Up: Families in flats or paved terraces had no garden soil to dig into; underground, people shared blankets, WVS mugs of hot tea, and community singing.`,
-      task2: `Step 1 (The Wailing Siren): Families grabbed their cardboard gas mask boxes, warm coats and woollen blankets, a torch, drinking water, biscuits, and a small tin of first-aid supplies. Step 2 (Shelters & Firefighters): Fire watchers spotted small incendiary firebombs landing on roofs right away and smothered them with sand or stirrup pumps before whole streets caught fire. Step 3 (The Steady "All Clear"): Neighbours, ARP wardens, and WVS volunteers dug survivors from rubble, shared hot cups of tea, offered spare bedrooms, and helped clear broken glass.`,
+      task2: `Step 1 (Black Saturday & 57 Nights of Bombing, September 1940): Hitler launched the Blitz on 7 September 1940—bombing London for 57 straight nights plus ports and factory towns like Coventry, Liverpool, and Clydebank—trying to break British supplies and morale. Step 2 (Anderson & Morrison Shelters at Home): Families with gardens buried curved corrugated steel Anderson shelters under 15 inches of blast-absorbing soil, while families in flats or terraces sheltered under strong indoor steel Morrison table cages. Step 3 (Tube Station Platforms & Rooftop Volunteers): Over 150,000 Londoners slept deep underground on Tube platforms with WVS tea and songs, while above ground ARP wardens, rooftop fire watchers, and Auxiliary Firefighters smothered blazing incendiary bombs.`,
       task3: `1) 15 Inches of Garden Soil: Thick earth cushioned blast shockwaves and stopped sharp metal shrapnel (and families even grew vegetables on top!). 2) Indoor Morrison Cage: Its thick steel tabletop supported falling brickwork if upper floors collapsed during a raid. 3) Blankets, Hot Tea & Biscuits: Sunken garden shelters were freezing and damp on winter nights. 4) Torch, First-Aid Tin & Games: Blackout rules meant pitch darkness, and quiet card games, knitting, or songs calmed frightened children during long raids.`,
       task4: `Viewpoint 1 (Child in a Garden Anderson Shelter): Shivering under woollen blankets listening to distant thuds, feeling braver singing together with Mum by torchlight. Viewpoint 2 (Auxiliary Firefighter / Fire Watcher): Braving smoke, sparks, and falling shrapnel with sand buckets and hoses so incendiary fires do not spread down the street.`,
       task5_wagoll: `British families kept safe during the Blitz of 1940–1941 through clever shelter engineering and brave community teamwork. When the wailing siren sounded across cities from London to Coventry, Liverpool, and Clydebank, families with gardens hurried into corrugated steel Anderson shelters buried under 15 inches of blast-absorbing soil. Families without gardens slept inside strong steel-mesh Morrison table cages indoors or on deep London Underground platforms, while ARP wardens and Auxiliary Firefighters risked their lives fighting fires until the All Clear sounded at dawn.`,
@@ -586,7 +562,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Every ton of food grown at home freed up cargo space on ships and meant fewer sailors had to risk crossing U-boat wolf-pack danger zones.`,
     answers: {
       task1: `1) Coupons in Source A: Shopkeepers snipped or stamped dated coupons for every rationed item, so wealthy shoppers could not buy extra bacon, butter, or sugar without coupons. 2) Source B ("Dig for Victory" Poster): Showing a young child in a sunhat proudly carrying a spade and hoe persuaded everyone—even schoolchildren—that growing vegetables at home directly helped win the war.`,
-      task2: `Step 1 (U-Boat Wolf Packs): Every ton of potatoes and vegetables grown on British gardens and allotments freed up cargo space on ships and meant fewer sailors had to cross dangerous U-boat waters. Step 2 (Ration Books Begin): Young children and expectant mothers needed extra calcium and vitamins to grow strong bones and stay healthy even while sugary treats and imported fruit were scarce. Step 3 (Allotments & Woolton Pie): Guaranteed fair shares of protein and dairy, far less white sugar, extra free school milk and cod liver oil, and plenty of fresh home-grown vegetables made children taller and stronger.`,
+      task2: `Step 1 (The Atlantic Lifeline & Why Rationing Started): Before 1939 Britain imported over two-thirds of its food by ship, so German U-boat submarine attacks on Atlantic convoys forced Britain to cut imports and feed everyone safely with less ship space. Step 2 (Ration Books, Weekly Allowances & Fair Shares): From January 1940, registered coupon books gave every person the same fair weekly allowance (like 1 fresh egg and 2oz butter) plus green priority books with extra milk and vitamins for expectant mothers and toddlers. Step 3 (Dig for Victory, Potato Pete & Healthier Children): Turning 1.4 million allotments and parks into unrationed vegetable gardens, cutting white sugar, and giving free school milk and cod liver oil helped British children grow taller and healthier than before the war.`,
       task3: `1) Baking with 1 Egg & 2oz Butter: Cooks reconstituted tins of dried egg powder with water and grated naturally sweet carrots into cakes and puddings instead of sugar and fat. 2) Digging Up Lawns & Parks: Fresh vegetables and potatoes were unrationed and filled hungry stomachs while saving ship space. 3) Lord Woolton Pie: Chopped carrots, potatoes, cauliflower, and swede baked under oatmeal pastry instead of rationed beef. 4) Sample 1942 Dinner: Allotment leek & potato soup, Lord Woolton vegetable pie, and steamed carrot sponge pudding.`,
       task4: `Viewpoint 1 (Local Corner Grocer): Clipping every registered coupon book strictly and fairly guarantees poorer families down the road still get their weekly share of butter, bacon, and tea. Viewpoint 2 (Parent Tending an Allotment): Combining small weekly meat and cheese rations with baskets of home-grown potatoes, cabbages, and carrots keeps my children full and healthy.`,
       task5_wagoll: `Britain rationed food from January 1940 and asked families to "Dig for Victory" because the island imported over two-thirds of its food by ship and German U-boats were attacking Atlantic convoys. Registered coupon books guaranteed "Fair Shares for All"—such as 1 fresh egg, 2oz of butter, and 4oz of bacon per adult each week—so wealthy shoppers could not buy everything. Meanwhile, growing unrationed potatoes and carrots across 1.4 million allotments saved vital ship space and helped British children grow up healthier.`,
@@ -609,7 +585,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Millions of men were fighting overseas, so without women stepping into farms, forests, shell factories, and radar stations, Britain’s food supply and air defence could not continue.`,
     answers: {
       task1: `1) Practical Clothes & Tools (Sources A & B): Land Girls wear sturdy jumpers, breeches, and boots with pitchforks for heavy harvest labour; munitions workers wear protective overalls and hair coverings while measuring metal shells with precision gauges. 2) Why Britain Needed Millions of Women: With millions of men away in the forces, women harvested food during the U-boat blockade and built the shells, Spitfires, and radar networks defending Britain.`,
-      task2: `Step 1 (Volunteers Step Forward): Millions of young British men had left their peacetime jobs on farms, in mines, and in workshops to serve as soldiers, sailors, and airmen overseas. Step 2 (National Service Act): For the first time in British history, Parliament passed a law calling up unmarried women aged 20 to 30 for essential national war work. Step 3 (Over 7 Million Women): Seeing women drive tractors, fell timber, build Spitfires, operate radar, and ferry warplanes proved they could master tough skilled jobs once reserved only for men.`,
+      task2: `Step 1 (Calling Up Women for War Work): With millions of men away in the armed forces leaving urgent shortages on farms and in factories, Parliament passed the December 1941 National Service Act conscripting unmarried women aged 20–30 for essential war work. Step 2 (Land Girls & Lumberjills in Fields and Forests): Over 80,000 Women's Land Army workers milked cows, ploughed fields, and harvested food during the blockade, while Lumberjills in the Timber Corps felled trees to keep coal-mine tunnels propped open. Step 3 (Canary Girls & Spitfire Ferry Pilots): "Canary Girls" risked toxic yellow TNT powder packing shells in munitions factories, uniformed women in the ATS, WAAF, and WRNS ran radar and naval bases, and 168 ATA female pilots ferried Spitfires and bombers to airfields.`,
       task3: `1) Women’s Land Army (80,000): Milking cows before dawn, driving tractors, ploughing clay fields, digging ditches, and harvesting crops. 2) Lumberjills (Timber Corps): Sawing down tall pine trees so coal mines had wooden pit props to stay open. 3) Canary Girls: Toxic yellow TNT powder stained their skin and hair bright yellow, and a single metal spark could cause an explosion. 4) ATS, WAAF, WRNS & ATA: Operated coastal radar screens and anti-aircraft searchlights, crewed naval bases, and ferried warplanes.`,
       task4: `Viewpoint 1 ("Canary Girl" on Night Shift): Wearing wooden-soled shoes with no metal hairpins so nothing sparks near TNT powder—my hands and hair are stained yellow, but every shell protects our troops. Viewpoint 2 (Former Typist Turned Land Girl): My hands are calloused from tractor steering wheels and frosty 5am milking, yet I feel proud seeing fields of wheat ready for harvest.`,
       task5_wagoll: `Women’s work on farms, in forests, and in factories kept Britain fighting throughout the Second World War. After Parliament passed the December 1941 National Service Act calling up unmarried women aged 20 to 30, over 80,000 Land Girls harvested food and Lumberjills cut timber for coal mines. In munitions factories, nearly a million women including "Canary Girls" filled artillery shells despite dangerous TNT powder, while women in the ATS, WAAF, and ATA operated radar and ferried Spitfires to RAF airfields.`,
@@ -632,7 +608,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Germany would immediately have changed its cipher machines, blinding Allied commanders and putting Atlantic food convoys back in mortal danger.`,
     answers: {
       task1: `1) Why Pencil & Paper Alone Couldn’t Crack Enigma in Time: Enigma had over 158 million million million possible settings and German operators changed the key every midnight, giving codebreakers less than 24 hours. 2) How the Bombe Helped (Source B): Its rows of spinning electrical drums tested thousands of wheel combinations automatically using clues like German weather reports to rule out wrong settings each morning.`,
-      task2: `Step 1 (Listening to Morse Radio): German Enigma machines scrambled every plain letter through spinning wired rotors and plugboard cables, turning real orders into random-looking Morse letters. Step 2 (Running the Bombe): Because German ships sent daily weather reports using repeated words like "Wetter", codebreakers could use those "cribs" to let Alan Turing's Bombe machine rule out false rotor keys fast. Step 3 (Saving Atlantic Ships): Secret "Ultra" intelligence from Bletchley Park showed where German U-boats were waiting so Allied food convoys could steer safely around wolf packs to British ports.`,
+      task2: `Step 1 (The "Unbreakable" German Enigma Machine): Enigma's spinning wired rotors and plugboard created over 158 million million million possible settings that operators changed every midnight, making hand-cracking impossible within 24 hours. Step 2 (Station X, Alan Turing & The Bombe Machine): Building on earlier Polish maths breakthroughs at Station X (Bletchley Park), Alan Turing and Gordon Welchman designed the spinning-drum Bombe machine to test predictable daily German message clues ("cribs" like weather reports) at high speed. Step 3 (7,500 Women & A Thirty-Year Secret): Around three-quarters of Bletchley's 10,000 staff were women (mostly Wrens) operating Bombe machines and decoding messages in total secrecy under the Official Secrets Act—producing Ultra intelligence that guided convoys past U-boats and helped shorten the war by about two years.`,
       task3: `Cipher Wheel Solution: I V U  F J H I U = H U T  E I G H T ("HUT EIGHT" — Alan Turing’s Naval Enigma hut!). 1) Pressing the Same Key Twice: Each key press stepped the rotors forward a notch, creating a brand-new electrical path so pressing A twice lit up two different letters. 2) Giant Team Effort (75% Women): Needed wireless listeners, engineers, mathematicians, and thousands of Wrens and clerks working 24-hour shifts. 3) Official Secrets Act: If Germany suspected Enigma was broken, it would replace the cipher immediately. 4) Silent for 30 Years: Wartime oaths remained classified until the 1970s, so workers never even told their parents.`,
       task4: `Viewpoint 1 (Alan Turing in Hut 8): Every hour saved finding today’s Naval Enigma key before midnight means Atlantic merchant ships can dodge U-boat wolf packs tonight. Viewpoint 2 (Young Wren Operating a Bombe): My ears ring from clattering metal drums on night shift, yet when I go home on leave I simply smile and say I do dull office filing.`,
       task5_wagoll: `Secret codebreakers at Bletchley Park helped win and shorten the Second World War by cracking Germany’s Enigma cipher. Because Enigma had 158 million million million settings and reset every midnight, Alan Turing and Gordon Welchman designed spinning Bombe machines to find the daily key rapidly. Around 7,500 women—three-quarters of Station X’s 10,000 staff—operated machines and wireless stations while keeping total silence under the Official Secrets Act, allowing "Ultra" warnings to steer Atlantic food convoys safely past U-boats.`,
@@ -656,7 +632,7 @@ export const KS2_TEACHER_GUIDANCE_DATA = {
     hingeGuidance: `Balance joyful relief that European air raids and blackouts were over with quiet grief for fallen loved ones, bombed homes, and troops still fighting in Asia.`,
     answers: {
       task1: `1) Celebrating Peace (Sources A & B): Huge crowds cheered along Whitehall, tore down blackout curtains, hung Union Flag bunting, and laid long tables in neighbourhood streets for children’s parties. 2) Bomb-Damaged Streets & Rationed Food: Over 2 million British homes had been damaged by raids, and neighbours pooled saved sugar, jam, and margarine coupons so every child on the street could share sandwiches and cake.`,
-      task2: `Step 1 (Victory in Europe (VE Day)): Many young children had never seen brightly lit streets, glowing shop windows, or celebratory bonfires before, so tearing down blackout curtains felt magical and meant night bombing was over. Step 2 (VJ Day Ends World War II): Although war in Europe had ended on 8 May 1945, bitter fighting against Japan in Asia continued for three more months until VJ Day on 15 August 1945. Step 3 (Rebuilding & Remembrance): Over two million homes had been damaged or destroyed and Britain faced huge war debts and ship shortages, so food rationing lasted until 1954 while new council homes and the 1948 NHS were built.`,
+      task2: `Step 1 (Victory in Europe Day, 8 May 1945): After Germany surrendered, Winston Churchill broadcast peace at 3:00pm and neighbours tore down blackout curtains, lit bonfires, and pooled saved ration coupons for joyful VE Day street parties. Step 2 (Joy Mixed with Sorrow & Rebuilding Britain): Over 450,000 British lives were lost, fighting in Asia lasted until VJ Day (15 August 1945), food rationing continued until July 1954, and Britain rebuilt bombed homes and opened the free NHS in July 1948. Step 3 (The Cenotaph & Why We Remember Today): Every November, families and leaders gather at The Cenotaph in London and local war memorials wearing red poppies and keeping a two-minute silence to remember British and Commonwealth service and sacrifice.`,
       task3: `1) Sharing Saved Coupons: Neighbours each brought a spoonful of saved sugar, jam, flour, or margarine to bake cakes together for the street’s children. 2) Empty Chairs: Over 450,000 British soldiers and civilians had died, and families still worried for loved ones fighting in Asia until VJ Day (15 Aug 1945). 3) Rebuilding & the 1948 NHS: Sharing wartime hardships inspired people to build new homes and free healthcare for rich and poor alike. 4) Poppies & Remembrance: Honours service and sacrifice across Britain and the Commonwealth so future generations value peace.`,
       task4: `Viewpoint 1 (Young Child at a VE Day Street Party): Magical staying up late seeing glowing streetlamps, bonfires, and red-white-and-blue flags without ever fearing the air raid siren again! Viewpoint 2 (Bereaved Parent at the Party): Clapping and smiling for the children’s joy while quietly remembering a loved one who never came home.`,
       task5_wagoll: `VE Day on 8 May 1945 brought both joyful street parties and quiet sadness across Britain. After Winston Churchill announced at 3:00pm that war in Europe was won, neighbours tore down blackout curtains, hung bunting, and pooled saved ration coupons to give children cakes and sandwiches in the street. At the same time, families grieved for over 450,000 British military and civilian dead, stood beside bombed houses, and worried for soldiers still fighting in Asia until VJ Day in August 1945.`,
@@ -1006,8 +982,6 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
   const currentSheet = activeWsMap[targetId] || activeWsMap.lesson_1;
   const fullWorkbookUrl = cfg.fullWorkbookUrl;
   const fullWorkbookPdf = cfg.fullWorkbookPdf;
-  const spineWorkbookUrl = cfg.spineWorkbookUrl || null;
-  const spineWorkbookPdf = cfg.spineWorkbookPdf || null;
 
   // Close teacher guidance modal if open to prevent stacked modal overlays
   const existingGuidance = document.getElementById('ks2TeacherGuidanceModalOverlay');
@@ -1051,16 +1025,8 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
           </button>
           <button id="toggleMasterWorkbook" class="inactive-doc-toggle" style="background: transparent; color: #94a3b8; border: none; padding: 6px 14px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
             <i class="fa-solid fa-book-bookmark" style="color: #f59e0b;"></i>
-            <span>Full ${cfg.workbookPagesLabel} Workbook${spineWorkbookUrl ? ' (Illustrated)' : ''}</span>
+            <span>Full ${cfg.workbookPagesLabel} Illustrated Workbook</span>
           </button>
-          ${
-            spineWorkbookUrl
-              ? `<button id="toggleSpineWorkbook" class="inactive-doc-toggle" style="background: transparent; color: #94a3b8; border: none; padding: 6px 14px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
-            <i class="fa-solid fa-pen-nib" style="color: #38bdf8;"></i>
-            <span>Spine Workbook (B&amp;W • Tasks 1–2)</span>
-          </button>`
-              : ''
-          }
         </div>
 
         <!-- Right: Actions & Close -->
@@ -1125,7 +1091,6 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
   const iframe = overlay.querySelector('#worksheetPreviewFrame');
   const singleBtn = overlay.querySelector('#toggleSingleWorksheet');
   const masterBtn = overlay.querySelector('#toggleMasterWorkbook');
-  const spineBtn = overlay.querySelector('#toggleSpineWorkbook');
   const titleEl = overlay.querySelector('#activeDocTitle');
   const modeLabel = overlay.querySelector('#activeDocModeLabel');
   const downloadLink = overlay.querySelector('#downloadPdfLink');
@@ -1147,16 +1112,12 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
     singleBtn.style.color = '#ffffff';
     masterBtn.style.background = 'transparent';
     masterBtn.style.color = '#94a3b8';
-    if (spineBtn) {
-      spineBtn.style.background = 'transparent';
-      spineBtn.style.color = '#94a3b8';
-    }
   };
 
   const setMasterView = () => {
     isViewingMaster = true;
     iframe.src = fullWorkbookUrl;
-    titleEl.textContent = `${cfg.workbookPagesLabel} Master Pupil Workbook${spineWorkbookUrl ? ' (Illustrated)' : ''}`;
+    titleEl.textContent = `${cfg.workbookPagesLabel} Master Illustrated Workbook`;
     modeLabel.textContent = `Complete ${cfg.totalLessons}-Enquiry Course Companion`;
     downloadLink.href = fullWorkbookPdf;
     lessonSelect.style.display = 'none';
@@ -1165,34 +1126,10 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
     masterBtn.style.color = '#0f172a';
     singleBtn.style.background = 'transparent';
     singleBtn.style.color = '#94a3b8';
-    if (spineBtn) {
-      spineBtn.style.background = 'transparent';
-      spineBtn.style.color = '#94a3b8';
-    }
-  };
-
-  const setSpineView = () => {
-    if (!spineWorkbookUrl) return;
-    isViewingMaster = true;
-    iframe.src = spineWorkbookUrl;
-    titleEl.textContent = `${cfg.workbookPagesLabel} Spine Workbook (B&W • Tasks 1–2)`;
-    modeLabel.textContent = `Complete ${cfg.totalLessons}-Enquiry B&W Chronological Spine & Extended Writing Companion`;
-    downloadLink.href = spineWorkbookPdf || spineWorkbookUrl;
-    lessonSelect.style.display = 'none';
-
-    if (spineBtn) {
-      spineBtn.style.background = '#0ea5e9';
-      spineBtn.style.color = '#ffffff';
-    }
-    singleBtn.style.background = 'transparent';
-    singleBtn.style.color = '#94a3b8';
-    masterBtn.style.background = 'transparent';
-    masterBtn.style.color = '#94a3b8';
   };
 
   singleBtn.onclick = () => setSingleView(lessonSelect.value);
   masterBtn.onclick = () => setMasterView();
-  if (spineBtn) spineBtn.onclick = () => setSpineView();
 
   lessonSelect.onchange = (e) => {
     setSingleView(e.target.value);
@@ -1404,15 +1341,8 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
                 <i class="fa-solid fa-file-pdf"></i> Open Lesson Worksheet
               </button>
               <a href="${cfg.fullWorkbookPdf}" target="_blank" style="background: #ffffff; color: #1e3a8a; border: 1.5px solid #bfdbfe; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
-                <i class="fa-solid fa-book-bookmark"></i> ${cfg.workbookPagesLabel} Pupil Workbook (PDF)
+                <i class="fa-solid fa-book-bookmark"></i> ${cfg.workbookPagesLabel} Illustrated Workbook (PDF)
               </a>
-              ${
-                cfg.spineWorkbookPdf
-                  ? `<a href="${cfg.spineWorkbookPdf}" target="_blank" style="background: #ffffff; color: #0f172a; border: 1.5px solid #cbd5e1; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
-                <i class="fa-solid fa-pen-nib"></i> Spine Workbook (B&amp;W • Tasks 1–2)
-              </a>`
-                  : ''
-              }
               <a href="${cfg.sowUrl}" target="_blank" style="background: #ffffff; color: #0f766e; border: 1.5px solid #99f6e4; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
                 <i class="fa-solid fa-table-list"></i> ${cfg.sowLabel}
               </a>

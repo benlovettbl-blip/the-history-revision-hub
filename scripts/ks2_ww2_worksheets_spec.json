@@ -1,0 +1,684 @@
+{
+  "unitId": "ks2_ww2",
+  "lessons": [
+    {
+      "num": 1,
+      "file": "lesson_01_outbreak_gasmasks_worksheet.html",
+      "hasPage3": false,
+      "h1": "Outbreak 1939 & Home Front Mobilisation",
+      "srcAImg": "../assets/gas_masks_children_1939.jpg",
+      "srcAAlt": "British schoolchildren marching in pairs across their playground carrying cardboard gas mask boxes during a drill",
+      "srcACap": "<strong>Source A (Photograph):</strong> British schoolchildren marching in pairs across their playground during a gas mask drill. (Imperial War Museum)",
+      "storyProse": "On <strong>1 September 1939</strong>, Nazi Germany invaded Poland and Britain began a nationwide <strong>Blackout</strong> at sunset. Two days later, at 11:15am on <strong>Sunday 3 September 1939</strong>, Prime Minister Neville Chamberlain announced on BBC wireless radio that Britain was at war. Within minutes, a false-alarm air raid siren wailed across London.<br><br>Remembering poison gas from the First World War, the government issued <strong>38 million rubber gas masks</strong> in cardboard boxes with string shoulder straps. Families hung black curtains and stuck brown paper tape across glass panes to stop sharp splinters flying indoors.",
+      "t1Title": "Task 1: Source Detective • The Civilian Rubber Gas Mask",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/gas_mask_box_1939.jpg",
+      "srcBAlt": "1939 British civilian black rubber gas mask with clear oval eyepiece window and detached green perforated metal filter tin",
+      "srcBCap": "<strong>Source B (Artefact):</strong> 1939 British civilian black rubber gas mask with clear eyepiece window and green metal filter tin.",
+      "t1Qs": [
+        "1. Look at Source B. How did the rubber mask, eyepiece, and front filter tin protect a person during a gas alert?",
+        "2. Why was every child told to carry their mask inside a cardboard box on a string strap wherever they went (to school, the shops, and play)?"
+      ],
+      "t1Starter": "Looking at Source B, the rubber mask, eyepiece, and green filter tin protected people because...",
+      "t1WordBank": ["rubber seal", "eyepiece", "filter tin", "cardboard box"],
+      "t2Title": "Task 2: September 1939 Timeline • Britain Prepares",
+      "t2Tag": "Chronology",
+      "p2Brand": "Gas Masks, Blackout Curtains & Home Front Readiness",
+      "t3Title": "Task 3: Home Front Emergency Kit • Inspect & Explain",
+      "t3Tag": "Visual Investigation",
+      "t3Subcap": "Complete the gas mask carrier label clearly in pencil",
+      "t3Starter": "British families used these four Home Front safety items to protect themselves because...",
+      "t3WordBank": ["cardboard box", "anti-dim soap", "window tape", "Identity Card"],
+      "t3Items": [
+        { "title": "1. Cardboard Gas Mask Box & String Strap", "prompt": "How did the box protect the rubber mask while keeping hands free?" },
+        { "title": "2. Anti-Dimming Stick (Eyepiece Soap)", "prompt": "Why was this rubbed inside the clear eyepieces before wearing the mask?" },
+        { "title": "3. Criss-Cross Gummed Window Tape", "prompt": "Why did families stick brown paper strips across glass window panes?" },
+        { "title": "4. National Identity Card", "prompt": "Why did every adult and child carry an official Identity Card?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "10-Year-Old Schoolchild in a Gas Mask Drill",
+          "prompt": "Using the clues we read, what was carrying a gas mask and practising drills together like for a schoolchild in 1939?",
+          "starter": "In 1939, practising gas mask drills at school meant..."
+        },
+        {
+          "name": "ARP Warden Patrolling Dark Streets at Night",
+          "prompt": "Why was checking curtains and calling \"Put that light out!\" so important for your whole street?",
+          "starter": "As an ARP warden, I checked blackout curtains every night because..."
+        }
+      ],
+      "t5Starter": "In September 1939, ordinary British families carried cardboard boxes and taped their windows because...",
+      "t5WordBank": ["38 million gas masks", "Blackout curtains", "criss-cross tape", "ARP wardens"]
+    },
+    {
+      "num": 2,
+      "file": "lesson_02_evacuation_worksheet.html",
+      "hasPage3": true,
+      "h1": "Operation Pied Piper & British Evacuation",
+      "srcAImg": "../assets/evacuees_railway_1939.jpg",
+      "srcAAlt": "British evacuated schoolchildren walking in pairs to a railway station wearing luggage labels and gas mask boxes in September 1939",
+      "srcACap": "<strong>Source A (Photograph):</strong> Schoolchildren walking to a railway station in September 1939 wearing brown luggage labels and gas mask boxes.",
+      "storyProse": "On <strong>Friday 1 September 1939</strong>—two days before war was officially declared—Britain launched <strong>Operation Pied Piper</strong>. Across three days, <strong>1.5 million</strong> schoolchildren, teachers, and mothers with toddlers under five left crowded industrial cities such as London, Manchester, Liverpool, and Glasgow.<br><br>School-age children travelled in class groups without their parents to safer countryside <strong>reception areas</strong> like Devon, Cornwall, and Wales, where <strong>Billeting Officers</strong> placed them with local host families.",
+      "t1Title": "Task 1: Luggage Label & Map Detective • Operation Pied Piper",
+      "t1Tag": "Dual Source Enquiry",
+      "srcBImg": "../assets/evacuation_map_ks2_pupil.svg",
+      "srcBAlt": "Map of Great Britain showing crowded city danger zones and safer rural evacuation reception areas in 1939",
+      "srcBCap": "<strong>Source B (Map):</strong> City danger zones (ports and factories) and safer countryside reception areas in 1939.",
+      "t1Qs": [
+        "1. Why did every evacuee wear a brown paper luggage label tied to their coat, and who helped guide school lines safely onto the trains?",
+        "2. Looking at Source B, why did trains take London children west to Devon, Cornwall, and Wales rather than south-east to Kent?"
+      ],
+      "t1Starter": "Every evacuee wore a brown paper luggage label tied to their coat so that...",
+      "t1WordBank": ["luggage label", "schoolteachers", "Devon and Wales", "reception areas"],
+      "t2Title": "Task 2: Pied Piper Timeline • City Platform to Country Billet",
+      "t2Tag": "Chronology",
+      "p2Brand": "1.5 Million Children Sent to Safer Countryside Reception Areas",
+      "t3Title": "Task 3: The Sept 1939 Evacuee Suitcase • Essential Packing List",
+      "t3Tag": "Historical Enquiry",
+      "t3Subcap": "Fill in an authentic September 1939 luggage tag above",
+      "t3Starter": "Evacuee packing lists included these essential items in September 1939 because...",
+      "t3WordBank": ["gas mask box", "sturdy boots", "wash kit", "stamped postcard"],
+      "t3Items": [
+        { "title": "1. Gas Mask in Cardboard Box (Compulsory)", "prompt": "Why did evacuees still carry gas masks even in quiet country villages?" },
+        { "title": "2. Warm Woollen Jumper, Nightclothes & Boots", "prompt": "Why did government lists insist on warm clothes and sturdy boots?" },
+        { "title": "3. Toothbrush, Comb, Towel & Soap", "prompt": "Why did each child pack their own wash kit for their host family?" },
+        { "title": "4. Sandwiches, Apple & Stamped Postcard Home", "prompt": "Why was a pre-addressed postcard so important on arrival?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "City Evacuee Waiting in the Village Hall",
+          "prompt": "Based on historical accounts, what was waving goodbye at the station and waiting to meet a host family like for a city child?",
+          "starter": "Arriving in the village hall after a long train ride, a city evacuee felt..."
+        },
+        {
+          "name": "Countryside Host Mother Welcoming Evacuees",
+          "prompt": "What preparations did country host families make to keep tired, homesick city children safe and fed?",
+          "starter": "To help arriving evacuees settle into the countryside, a host mother prepared..."
+        }
+      ],
+      "t5Starter": "Evacuation under Operation Pied Piper changed city children's lives in 1939 because...",
+      "t5WordBank": ["Operation Pied Piper", "luggage label", "Billeting Officer", "host family"]
+    },
+    {
+      "num": 3,
+      "file": "lesson_03_prewar_life_worksheet.html",
+      "hasPage3": false,
+      "h1": "Pre-War Life & Rights Lost (1933–1938)",
+      "srcAImg": "../assets/hakoah_vienna_football_1925.jpg",
+      "srcAAlt": "Footballers of Jewish sports club SC Hakoah Vienna standing before a stadium crowd with their Star of David banner in 1925",
+      "srcACap": "<strong>Source A (Photograph, 1925):</strong> Footballers of Jewish sports club SC Hakoah Vienna standing proudly before a packed stadium with their Star of David banner (Public Domain).",
+      "storyProse": "Before Adolf Hitler and the Nazi Party took power in Germany in <strong>January 1933</strong>, Jewish families across Germany, Austria, and Czechoslovakia lived ordinary, settled lives as neighbours, doctors, shopkeepers, musicians, and schoolchildren.<br><br>Between <strong>1933 and 1938</strong>—before the Second World War had even begun—the Nazi government passed hundreds of unfair anti-Jewish laws step by step, taking away citizenship in <strong>1935</strong> and banning Jewish children from state schools in <strong>November 1938</strong>.",
+      "t1Title": "Task 1: Pre-War Photo & Exclusion Sign Detective • Before and After",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/anti_jewish_sign_germany_1935.jpg",
+      "srcBAlt": "Enamel anti-Jewish exclusion sign from Germany c. 1935 reading 'Juden werden hier nicht bedient'",
+      "srcBCap": "<strong>Source B (Metal Sign, Germany, c. 1935–1937):</strong> Original anti-Jewish sign reading <em>\"Juden werden hier nicht bedient\"</em> (\"Jews are not served here\"), preserved in the Jewish Museum Berlin.",
+      "t1Qs": [
+        "1. What does Source A (the 1925 Jewish sports club football team) prove about Jewish communities’ hobbies, pride, and everyday lives?",
+        "2. Why do historians study pre-war family photographs like Source A before examining exclusion signs like Source B and the November 1938 school ban?"
+      ],
+      "t1Starter": "Source A proves that before 1933 Jewish families lived ordinary lives, while studying it before Source B shows...",
+      "t1WordBank": ["SC Hakoah Vienna", "everyday life", "exclusion sign", "rights lost"],
+      "t2Title": "Task 2: 1933–1938 Timeline • Rights Taken Away Step by Step",
+      "t2Tag": "Chronology",
+      "p2Brand": "Everyday Jewish Childhoods & How Unfair Laws Took Rights Step by Step",
+      "t3Title": "Task 3: Before 1933 vs Late 1938 • Comparing Everyday Rights",
+      "t3Tag": "Historical Comparison",
+      "t3Subcap": "Unfair laws built up over 5 peacetime years before war began",
+      "t3Starter": "Between 1933 and November 1938, Nazi laws took away Jewish families' everyday freedoms step by step by...",
+      "t3WordBank": ["state schools", "Nuremberg Laws", "citizenship", "Kristallnacht"],
+      "t3Items": [
+        { "title": "1. School & Classroom Friendships", "prompt": "Compare going to local school before 1933 with 15 November 1938:" },
+        { "title": "2. Football Teams, Swimming Pools & Parks", "prompt": "How did everyday play and hobbies change for Jewish children?" },
+        { "title": "3. Citizenship & Belonging (1935 Nuremberg Laws)", "prompt": "What rights were taken away from Jewish parents and neighbours?" },
+        { "title": "4. Safety After Kristallnacht (9–10 November 1938)", "prompt": "Why did staying in Germany or Austria suddenly become too dangerous?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Jewish Pupil Shut Out of School (November 1938)",
+          "prompt": "Based on historical evidence, how did the 15 November 1938 school ban affect Jewish pupils' friendships and education?",
+          "starter": "Being banned from ordinary state schools in November 1938 meant..."
+        },
+        {
+          "name": "Non-Jewish Classmate Looking at an Empty Desk",
+          "prompt": "What did seeing a Jewish classmate's empty desk reveal about how Nazi rules split neighbourhoods apart?",
+          "starter": "Seeing an empty desk in the classroom showed that unfair laws..."
+        }
+      ],
+      "t5Starter": "Between 1933 and 1938, Jewish children's everyday rights in Nazi Germany were taken away step by step as...",
+      "t5WordBank": ["Berlin and Vienna", "exclusion signs", "Nuremberg Laws", "Kristallnacht"]
+    },
+    {
+      "num": 4,
+      "file": "lesson_04_kindertransport_worksheet.html",
+      "hasPage3": true,
+      "h1": "One Small Suitcase — The Kindertransport (1938–1939)",
+      "srcAImg": "../assets/kindertransport_arrival.jpg",
+      "srcAAlt": "Young Kindertransport refugee children wearing numbered identification tags arriving in Britain in December 1938",
+      "srcACap": "<strong>Source A (Photograph, Dec 1938):</strong> Young Kindertransport refugee children arriving in Britain wearing numbered tags and holding dolls.",
+      "storyProse": "Days after <strong>Kristallnacht</strong> in November 1938, Britain agreed to let unaccompanied refugee children aged under 17 enter the country quickly if sponsors promised a <strong>£50 guarantee</strong> per child. Heartbreakingly, parents were not given visas to travel with them.<br><br>Between December 1938 and August 1939, nearly <strong>10,000</strong> mostly Jewish children escaped on the <strong>Kindertransport</strong>. In May 1939, nine-year-old <strong>Vera Löwyová</strong> (later <strong>Vera Schaufeld</strong>) left Prague with one small suitcase, her porcelain doll, and a little autograph diary signed by her parents.",
+      "t1Title": "Task 1: Identity Tag & Route Map Detective • Crossing to Safety",
+      "t1Tag": "Dual Source Enquiry",
+      "srcBImg": "../assets/kindertransport_route_map.svg",
+      "srcBAlt": "Map of the Kindertransport rescue route from Central Europe through the Netherlands and Hook of Holland to Harwich and London",
+      "srcBCap": "<strong>Source B (Map):</strong> Kindertransport trains across Europe via the Dutch border and Hook of Holland ferry to Harwich and London.",
+      "t1Qs": [
+        "1. Why did Kindertransport children wear numbered cardboard tags on string around their necks when arriving at Harwich and London?",
+        "2. Using Source B, why did crossing the border into the Netherlands feel like the first real moment of safety on the journey?"
+      ],
+      "t1Starter": "Kindertransport children wore numbered tags around their necks so officials could...",
+      "t1WordBank": ["numbered tag", "Harwich", "Netherlands", "Hook of Holland"],
+      "t2Title": "Task 2: Kindertransport Rescue Timeline • Prague to Liverpool Street",
+      "t2Tag": "Chronology",
+      "p2Brand": "10,000 Unaccompanied Refugee Children Rescued to Britain",
+      "t3Title": "Task 3: Vera's One Small Suitcase • Treasured Memories",
+      "t3Tag": "Historical Evidence",
+      "t3Subcap": "Children were allowed only one small case and no valuables",
+      "t3Starter": "Every item inside nine-year-old Vera's single small suitcase mattered deeply because...",
+      "t3WordBank": ["warm coat", "family photo", "porcelain doll", "signed diary"],
+      "t3Items": [
+        { "title": "1. Warm Coat, Dresses & Sturdy Shoes", "prompt": "Why did Vera’s mother pack clothes slightly too big for a 9-year-old?" },
+        { "title": "2. Black-and-White Family Photograph", "prompt": "Why was a photo of Mum, Dad, and Grandmother so precious?" },
+        { "title": "3. Vera's Treasured English Porcelain Doll", "prompt": "How could a familiar toy comfort a young child travelling alone?" },
+        { "title": "4. Small Autograph Diary Signed by Mum & Dad", "prompt": "Why did Vera treasure her parents’ handwritten messages all her life?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Nine-Year-Old Vera on the Train from Prague",
+          "prompt": "Based on Vera's story, what made leaving Prague with her doll and signed diary both brave and heartbreaking?",
+          "starter": "Travelling alone from Prague without her parents, nine-year-old Vera held onto..."
+        },
+        {
+          "name": "British Foster Mother at Liverpool Street Station",
+          "prompt": "How did British foster families help newly arrived Czech and German children feel safe and welcome?",
+          "starter": "Meeting a tired refugee child at Liverpool Street Station, a foster family could..."
+        }
+      ],
+      "t5Starter": "Between December 1938 and August 1939, 10,000 Kindertransport children travelled alone to safety in Britain by...",
+      "t5WordBank": ["10,000 children", "£50 guarantee", "Vera Schaufeld", "Liverpool Street"]
+    },
+    {
+      "num": 5,
+      "file": "lesson_05_rescuers_winton_worksheet.html",
+      "hasPage3": false,
+      "h1": "Who Were the Rescuers? (1938–1939)",
+      "srcAImg": "../assets/fuer_das_kind_winton_memorial_liverpool_st.jpg",
+      "srcAAlt": "Bronze Kindertransport memorial sculpture Für Das Kind unveiled at London Liverpool Street Station",
+      "srcACap": "<strong>Source A (Memorial, Liverpool Street Station):</strong> Bronze Kindertransport sculpture <em>\"Für Das Kind\"</em> (\"For the Child\"), unveiled by rescuer Sir Nicholas Winton in 2003 (CC BY-SA 2.0).",
+      "storyProse": "In December 1938, 29-year-old London office worker <strong>Nicholas Winton</strong> cancelled his skiing holiday to visit refugee camps in Prague. Setting up a desk in his hotel dining room, he listed thousands of endangered children.<br><br>Back in London, Winton and his mother <strong>Babette</strong> worked every evening finding British foster homes and £50 guarantees, while schoolteacher <strong>Trevor Chadwick</strong> and <strong>Doreen Warriner</strong> organised eight trains in Prague—saving <strong>669 children</strong> before war closed the borders on 1 September 1939.",
+      "t1Title": "Task 1: Scrapbook Detective • The 1939 Foster Home Appeal",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/kindertransport_girls_england_1938_ba.jpg",
+      "srcBAlt": "Newspaper clipping and photograph of young refugee girls arriving in Britain in 1938 from Nicholas Winton's foster home appeal",
+      "srcBCap": "<strong>Source B (Scrapbook Clipping, 1939):</strong> Stoke-on-Trent newspaper appeal (<em>\"Among The Ladies — Refugee Children\"</em>) pasted inside Nicholas Winton's scrapbook seeking British foster homes.",
+      "t1Qs": [
+        "1. Look closely at Source B. Why did Nicholas Winton place appeals and children's photos in local British newspapers across towns like Stoke-on-Trent?",
+        "2. Why was keeping accurate scrapbook records of every child and foster address so valuable both in 1939 and when survivors saw it in 1988?"
+      ],
+      "t1Starter": "Nicholas Winton placed photos in local British newspapers like Source B so that...",
+      "t1WordBank": ["foster homes", "£50 sponsor", "scrapbook", "1988"],
+      "t2Title": "Task 2: The Rescue Chain • Teamwork in Prague and London",
+      "t2Tag": "Cause & Consequence",
+      "p2Brand": "Nicholas Winton, Trevor Chadwick & The 669 Prague Children",
+      "t3Title": "Task 3: The 50-Year Attic Secret & Being an Upstander",
+      "t3Tag": "Moral Courage",
+      "t3Subcap": "Teamwork across two countries made every train possible",
+      "t3Starter": "Ordinary volunteers became upstanders in 1938–1939 by...",
+      "t3WordBank": ["upstander", "ordinary citizen", "attic scrapbook", "foster parents"],
+      "t3Items": [
+        { "title": "1. Not a Politician — An Ordinary 29-Year-Old Volunteer", "prompt": "How did Winton fit rescue work around his ordinary London day job?" },
+        { "title": "2. The Scrapbook Kept Quietly in the Attic (1939–1988)", "prompt": "Why did Winton never boast or seek medals for 50 years after the war?" },
+        { "title": "3. Bystander vs Upstander", "prompt": "In your own words, what makes someone an \"upstander\"?" },
+        { "title": "4. Foster Parents Across Britain", "prompt": "Why were ordinary British foster families vital heroes in the chain too?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Trevor Chadwick on the Platform in Prague",
+          "prompt": "Why was Trevor Chadwick's calm courage on the Prague railway platform so vital for seeing eight trains depart safely?",
+          "starter": "On the busy station platform in Prague, Trevor Chadwick helped save children by..."
+        },
+        {
+          "name": "Nicholas Winton Working Late at Night in London",
+          "prompt": "Why did Nicholas Winton and his mother Babette spend evenings writing letters and chasing Home Office permits?",
+          "starter": "Back in London each evening, Nicholas Winton kept chasing visas and sponsors because..."
+        }
+      ],
+      "t5Starter": "Ordinary volunteers like Nicholas Winton, Trevor Chadwick, and Doreen Warriner rescued 669 children from Prague by...",
+      "t5WordBank": ["Hotel Alcron", "£50 guarantees", "Trevor Chadwick", "eight trains"]
+    },
+    {
+      "num": 6,
+      "file": "lesson_06_the_blitz_shelters_worksheet.html",
+      "hasPage3": false,
+      "h1": "The Blitz & Air Raids (1940–1941)",
+      "srcAImg": "../assets/anderson_shelter_family.jpg",
+      "srcAAlt": "British family standing outside their corrugated steel Anderson shelter covered in garden soil",
+      "srcACap": "<strong>Source A (Photograph):</strong> A British family outside their corrugated steel Anderson shelter covered in garden soil.",
+      "storyProse": "From <strong>7 September 1940</strong> until May 1941, German aircraft launched the <strong>Blitz</strong> (from <em>Blitzkrieg</em>, meaning \"lightning war\"). London was bombed for <strong>57 nights in a row</strong>, alongside major port and factory cities including <strong>Coventry, Liverpool, Birmingham, Plymouth, Glasgow (Clydebank), Hull, and Belfast</strong>.<br><br>Families sheltered in garden <strong>Anderson shelters</strong> covered with <strong>15 inches of earth</strong>, indoor steel <strong>Morrison table cages</strong>, or deep <strong>London Underground</strong> platforms.",
+      "t1Title": "Task 1: Shelter Detective • Gardens and Underground Platforms",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/tube_station_shelter_1940.jpg",
+      "srcBAlt": "Londoners sleeping on blankets along a deep London Underground station platform during a 1940 Blitz air raid",
+      "srcBCap": "<strong>Source B (Photograph, 1940):</strong> Families sleeping with blankets on a deep London Underground station platform during a night raid.",
+      "t1Qs": [
+        "1. Compare Sources A and B. How did corrugated steel Anderson shelters and deep Underground platforms protect people from bomb blasts?",
+        "2. Why couldn’t every city family build an Anderson shelter, and how did families keep spirits up during noisy nights underground?"
+      ],
+      "t1Starter": "Comparing Sources A and B, both Anderson shelters and deep Underground stations protected families by...",
+      "t1WordBank": ["Anderson shelter", "15 inches of soil", "Underground", "terraced flats"],
+      "t2Title": "Task 2: A Night in the Blitz • Dusk to Dawn",
+      "t2Tag": "Chronology",
+      "p2Brand": "Anderson & Morrison Shelters, Underground Stations & Fire Watchers",
+      "t3Title": "Task 3: Shelter Engineering & Night Raid Survival Kit",
+      "t3Tag": "Visual Investigation",
+      "t3Subcap": "Cities across Britain — ports, shipyards & factories — faced raids",
+      "t3Starter": "During night air raids, shelter designs and emergency kits protected families by...",
+      "t3WordBank": ["15 inches of soil", "Morrison shelter", "blankets", "quiet games"],
+      "t3Items": [
+        { "title": "1. 15 Inches of Garden Soil Over Curved Steel", "prompt": "Why was piling thick earth on top of an Anderson shelter so effective?" },
+        { "title": "2. Indoor Steel Morrison Table Shelter (1941)", "prompt": "How did a Morrison shelter protect a family if upstairs floors collapsed?" },
+        { "title": "3. Warm Blankets, Flask of Hot Tea & Biscuits", "prompt": "Why were garden shelters cold and damp during winter nights?" },
+        { "title": "4. Torch, First-Aid Tin & Card Games / Knitting", "prompt": "Why did parents pack quiet games and singing books for children?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Child Inside a Damp Garden Anderson Shelter",
+          "prompt": "Using the evidence we studied, how did singing, blankets, and family company help children cope in cold Anderson shelters?",
+          "starter": "Inside a cold garden Anderson shelter during a night raid, families..."
+        },
+        {
+          "name": "Auxiliary Firefighter / Fire Watcher Above Ground",
+          "prompt": "What dangers did volunteer firefighters and fire watchers face in dark streets while neighbours sheltered below?",
+          "starter": "Above ground during the Blitz, Auxiliary Firefighters and fire watchers..."
+        }
+      ],
+      "t5Starter": "During the Blitz of 1940–1941, British families kept safe when bombs fell by...",
+      "t5WordBank": ["Black Saturday", "Anderson shelter", "Morrison cage", "Underground"]
+    },
+    {
+      "num": 7,
+      "file": "lesson_07_dig_for_victory_rationing_worksheet.html",
+      "hasPage3": false,
+      "h1": "Dig for Victory & Wartime Rationing (1940–1945)",
+      "srcAImg": "../assets/ration_book_coupons_1940.jpg",
+      "srcAAlt": "1940 British Ministry of Food ration book open to show numbered wartime food coupons",
+      "srcACap": "<strong>Source A (Artefact, 1940):</strong> Ministry of Food Ration Book containing numbered coupons snipped or stamped by local grocers.",
+      "storyProse": "Before 1939, island Britain imported more than <strong>two-thirds of its food</strong> by ship across the oceans. When German <strong>U-boat submarines</strong> attacked merchant convoys in the Atlantic, food supplies dropped sharply.<br><br>In <strong>January 1940</strong>, the Ministry of Food introduced <strong>ration books</strong> so rich and poor families received fair shares. Meanwhile, <strong>\"Dig for Victory\"</strong> turned <strong>1.4 million allotments</strong>, parks, and school fields into vegetable gardens.",
+      "t1Title": "Task 1: Ration Book & Poster Detective • Fair Shares for All",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/dig_for_victory_poster.jpg",
+      "srcBAlt": "Mary Tunbridge Ministry of Information 'Dig for Victory' poster showing a young child carrying a hoe and spade",
+      "srcBCap": "<strong>Source B (Poster):</strong> Mary Tunbridge’s Ministry of Information \"Dig for Victory\" poster showing a young child in a white sunhat carrying a hoe and spade.",
+      "t1Qs": [
+        "1. How did the coupons inside Source A make sure wealthy families could not buy up all the bacon, butter, and sugar in the shops?",
+        "2. How does Source B persuade ordinary families—even young children—that growing potatoes and carrots helped win the war?"
+      ],
+      "t1Starter": "Coupons in Source A ensured fair shares for all families, while Source B encouraged children to...",
+      "t1WordBank": ["ration coupons", "fair shares", "allotments", "merchant ships"],
+      "t2Title": "Task 2: Feeding Island Britain • From Atlantic Ships to Allotments",
+      "t2Tag": "Cause & Consequence",
+      "p2Brand": "Atlantic Convoys, Coupon Ration Books & 1.4 Million Allotments",
+      "t3Title": "Task 3: Weekly Adult Ration Allowance & Wartime Kitchen Menu",
+      "t3Tag": "Numerical & Practical Enquiry",
+      "t3Subcap": "Rationing continued after VE Day and finally ended in July 1954",
+      "t3Starter": "To stretch small weekly rations and keep families healthy, wartime kitchens...",
+      "t3WordBank": ["dried egg", "allotments", "Woolton Pie", "unrationed veg"],
+      "t3Items": [
+        { "title": "1. Only 1 Fresh Egg & 2 oz of Butter Per Week", "prompt": "How did cooks bake cakes and omelettes using dried egg powder and carrots?" },
+        { "title": "2. Unrationed Potatoes, Carrots, Cabbages & Swedes", "prompt": "Why did families dig up flower lawns and park grass for allotments?" },
+        { "title": "3. Lord Woolton Pie (Named After the Minister of Food)", "prompt": "What ingredients went into Woolton Pie instead of rationed beef?" },
+        { "title": "4. Plan Your Own Healthy 1942 Wartime Dinner", "prompt": "Starter, main course, and pudding using ration-friendly ingredients:" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Local Corner Grocer Snipping Ration Coupons",
+          "prompt": "Why did shopkeepers have to clip every registered customer's ration book strictly by the rules?",
+          "starter": "Behind the grocery counter, clipping ration coupons strictly ensured that..."
+        },
+        {
+          "name": "Parent Tending an Allotment & Cooking Dinner",
+          "prompt": "How did families combine allotment vegetables and weekly rations to feed growing children well?",
+          "starter": "By growing fresh vegetables on an allotment and using recipes like Woolton Pie, parents..."
+        }
+      ],
+      "t5Starter": "Britain rationed food from January 1940 and launched \"Dig for Victory\" because...",
+      "t5WordBank": ["U-boat attacks", "ration books", "1.4 million allotments", "Woolton Pie"]
+    },
+    {
+      "num": 8,
+      "file": "lesson_08_women_at_war_land_army_worksheet.html",
+      "hasPage3": false,
+      "h1": "Women at War (1941–1945)",
+      "srcAImg": "../assets/womens_land_army_harvest.jpg",
+      "srcAAlt": "Wartime watercolour painting of Women's Land Army workers resting beside a haystack with pitchforks",
+      "srcACap": "<strong>Source A (Wartime Watercolour):</strong> Women's Land Army workers in jumpers and breeches resting beside a haystack with pitchforks.",
+      "storyProse": "With millions of men away in the armed forces, Britain urgently needed workers on farms and in factories. In <strong>December 1941</strong>, Parliament passed the <strong>National Service Act</strong>, calling up unmarried women aged 20–30 for vital war work.<br><br>Over <strong>80,000 Land Girls</strong> ploughed fields and milked cows, <strong>Lumberjills</strong> in the Women's Timber Corps felled trees for coal mines, nearly a million women made shells and aircraft, and hundreds of thousands served in the <strong>ATS, WAAF, and WRNS</strong>.",
+      "t1Title": "Task 1: Visual Source Detective • Farms and Munitions Factories",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/women_munitions_workers_inspecting_shells_1942.jpg",
+      "srcBAlt": "Women munitions workers in overalls and headscarves inspecting metal artillery shells on a 1942 British factory line",
+      "srcBCap": "<strong>Source B (Photograph, 1942):</strong> Women factory workers carefully inspecting metal artillery shells on a wartime production line.",
+      "t1Qs": [
+        "1. Look at Source A (the Land Army harvest watercolour) and Source B (munitions workers). What practical clothes and tools do you notice?",
+        "2. Why would Britain’s food supply and air defence have struggled without millions of women stepping into these skilled jobs?"
+      ],
+      "t1Starter": "In Sources A and B, the practical work clothes and equipment show that women...",
+      "t1WordBank": ["breeches", "pitchforks", "headscarves", "artillery shells"],
+      "t2Title": "Task 2: Mobilising Women • 1939 Volunteers to 1943 Peak",
+      "t2Tag": "Chronology",
+      "p2Brand": "Land Girls, Lumberjills, Munitions 'Canary Girls' & Auxiliary Services",
+      "t3Title": "Task 3: Four Vital Wartime Roles • Duties and Hazards",
+      "t3Tag": "Role Investigation",
+      "t3Subcap": "In 1945 even Princess Elizabeth trained as an ATS mechanic!",
+      "t3Starter": "Across farms, forests, factories, and military bases, women kept Britain supplied by...",
+      "t3WordBank": ["Land Girls", "Lumberjills", "Canary Girls", "ATA pilots"],
+      "t3Items": [
+        { "title": "1. Women's Land Army ('Land Girls' — 80,000 Workers)", "prompt": "What tough jobs did Land Girls do in winter mud from 5:00am?" },
+        { "title": "2. Women's Timber Corps ('Lumberjills')", "prompt": "Why did Lumberjills saw down tall pine trees for coal mines and railways?" },
+        { "title": "3. Munitions Factory 'Canary Girls' & Aircraft Builders", "prompt": "Why were shell-packers nicknamed \"Canary Girls\", and what risks did they face?" },
+        { "title": "4. ATS, WAAF, WRNS & ATA Ferry Pilots", "prompt": "How did uniformed women support the army, navy, and Royal Air Force?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "\"Canary Girl\" Working a Munitions Night Shift",
+          "prompt": "What hazards did women packing explosive TNT shells face, and why was their night-shift work crucial?",
+          "starter": "Working inside a wartime munitions factory, a Canary Girl faced..."
+        },
+        {
+          "name": "Former City Typist Working as a Land Girl or Lumberjill",
+          "prompt": "How did daily life change for women who swapped city offices for tractors, cowsheds, and pine forests?",
+          "starter": "Moving from a city office to a wartime farm or forest meant..."
+        }
+      ],
+      "t5Starter": "Women's work on farms, in forests, and in factories kept Britain fighting because...",
+      "t5WordBank": ["1941 National Service Act", "Land Girls", "Canary Girls", "ATA pilots"]
+    },
+    {
+      "num": 9,
+      "file": "lesson_09_bletchley_codebreakers_worksheet.html",
+      "hasPage3": false,
+      "h1": "Secret Codebreakers & Bletchley Park (1941–1945)",
+      "srcAImg": "../assets/enigma_machine_bletchley.jpg",
+      "srcAAlt": "Portable three-rotor German Enigma cipher machine in its wooden case at Bletchley Park",
+      "srcACap": "<strong>Source A (Artefact):</strong> Portable 3-rotor German Enigma cipher machine in its wooden box at Bletchley Park, showing keys, lampboard, and rotor wheels.",
+      "storyProse": "At <strong>Bletchley Park (\"Station X\")</strong> in Buckinghamshire, Britain ran its top-secret codebreaking headquarters. German commanders scrambled radio messages using the <strong>Enigma</strong> machine, which had over <strong>158 million million million</strong> settings and reset every midnight.<br><br>Building on earlier Polish maths breakthroughs, <strong>Alan Turing</strong> and <strong>Gordon Welchman</strong> designed the <strong>Bombe</strong> machine. Around <strong>three-quarters of Bletchley’s 10,000 staff were women</strong>, and everyone kept total silence under the <strong>Official Secrets Act</strong>.",
+      "t1Title": "Task 1: Machine Detective • Enigma & Alan Turing's Bombe",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/bombe_bletchley_park.jpg",
+      "srcBAlt": "Spinning circular metal drums on a Bombe codebreaking machine at Bletchley Park operated by Wrens",
+      "srcBCap": "<strong>Source B (Photograph):</strong> Spinning metal drums on a Bombe machine operated by Wrens at Bletchley Park to find daily Enigma settings.",
+      "t1Qs": [
+        "1. Why couldn’t human codebreakers solve Enigma’s daily settings using only pencil and paper before the clock struck midnight?",
+        "2. Looking at Source B, how did Alan Turing and Gordon Welchman’s Bombe machine help codebreakers crack German messages each morning?"
+      ],
+      "t1Starter": "Humans with pencil and paper could not beat midnight resets, so the Bombe machine in Source B...",
+      "t1WordBank": ["158 million million million", "midnight reset", "Bombe", "daily keys"],
+      "t2Title": "Task 2: The Secret Signal Pipeline • Radio Wave to Safe Convoy",
+      "t2Tag": "Cause & Consequence",
+      "p2Brand": "Enigma Machines, Alan Turing’s Bombe & Keeping Station X Secret",
+      "t3Title": "Task 3: Cipher Challenge & The 30-Year Official Secret",
+      "t3Tag": "Codebreaking Enquiry",
+      "t3Subcap": "Real Enigma machines changed every letter’s path on every key press!",
+      "t3Starter": "Bletchley Park succeeded because thousands of codebreakers combined maths, machines, and...",
+      "t3WordBank": ["rotors", "75% women", "Official Secrets Act", "30 years"],
+      "t3Items": [
+        { "title": "1. Spinning Numbered Wheels & Plugboard Wires", "prompt": "How did Enigma scramble a letter if you pressed the same key twice?" },
+        { "title": "2. 10,000 Staff — Around 75% Women (Wrens & Clerks)", "prompt": "Why was Bletchley Park a giant team effort rather than one lone inventor?" },
+        { "title": "3. Signing the Official Secrets Act", "prompt": "What would have happened if Germany found out Britain could read Enigma?" },
+        { "title": "4. Keeping Silent for 30 Years After 1945", "prompt": "Why couldn’t codebreakers tell even their parents what they had done?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Alan Turing Working Against the Clock in Hut 8",
+          "prompt": "Why was testing Enigma settings fast each morning so urgent for merchant sailors crossing the Atlantic?",
+          "starter": "In Hut 8, cracking the daily Enigma key before noon was vital because..."
+        },
+        {
+          "name": "Young Wren Operating a Clattering Bombe Machine",
+          "prompt": "Why did thousands of Wrens keep their clattering Bombe machine work completely secret even from their families?",
+          "starter": "Operating a Bombe machine at Bletchley Park under the Official Secrets Act meant..."
+        }
+      ],
+      "t5Starter": "Secret codebreakers at Bletchley Park helped win the war by...",
+      "t5WordBank": ["Enigma machine", "Alan Turing's Bombe", "7,500 women", "Official Secrets Act"]
+    },
+    {
+      "num": 10,
+      "file": "lesson_10_ve_day_remembrance_worksheet.html",
+      "hasPage3": false,
+      "h1": "VE Day, Rebuilding Britain & Remembrance (1945)",
+      "srcAImg": "../assets/ve_day_trafalgar_square_1945.jpg",
+      "srcAAlt": "Crowds packed along Whitehall in London celebrating Victory in Europe Day on 8 May 1945",
+      "srcACap": "<strong>Source A (Photograph, 8 May 1945):</strong> Jubilant crowds packed along Whitehall in London around a double-decker bus celebrating Victory in Europe (VE) Day.",
+      "storyProse": "After Germany surrendered on 7 May 1945, <strong>Tuesday 8 May 1945</strong> was declared <strong>Victory in Europe (VE) Day</strong>. At 3:00pm, Prime Minister <strong>Winston Churchill</strong> announced on BBC radio that the war in Europe was won, and King George VI waved from Buckingham Palace balcony.<br><br>Neighbours tore down blackout curtains and shared saved ration coupons for children’s street parties. Yet over <strong>450,000 British lives</strong> had been lost, fighting continued in Asia until <strong>VJ Day (15 August 1945)</strong>, and rationing lasted until <strong>1954</strong>.",
+      "t1Title": "Task 1: VE Day Photo Detective • Joy Amid Bomb Rubble",
+      "t1Tag": "Primary Evidence",
+      "srcBImg": "../assets/ve_day_children_table_1945.jpg",
+      "srcBAlt": "Children smiling around a street party table decorated with Union Flags on VE Day in May 1945",
+      "srcBCap": "<strong>Source B (Photograph, May 1945):</strong> Children smiling at a neighbourhood VE Day street party table decorated with flags.",
+      "t1Qs": [
+        "1. Look closely at Sources A and B. How did ordinary streets and families celebrate peace in Europe on Tuesday 8 May 1945?",
+        "2. Why were many VE Day street parties held right beside bomb-damaged houses, and how could neighbours host parties while food was still rationed?"
+      ],
+      "t1Starter": "Sources A and B show British families celebrating peace in May 1945 by...",
+      "t1WordBank": ["Whitehall crowds", "street parties", "saved coupons", "bomb damage"],
+      "t2Title": "Task 2: Peace & Rebuilding Timeline • 1945 to 1954",
+      "t2Tag": "Chronology",
+      "p2Brand": "8 May 1945 Street Parties, Mixed Emotions & Post-War Rebuilding",
+      "t3Title": "Task 3: \"Laughter Through Tears\" & Why We Remember",
+      "t3Tag": "Historical Reflection",
+      "t3Subcap": "Commonwealth volunteers from India, the Caribbean, Africa, Canada & ANZAC also served",
+      "t3Starter": "After May 1945, British communities combined joy with remembrance and rebuilding by...",
+      "t3WordBank": ["shared coupons", "empty chairs", "1948 NHS", "Remembrance"],
+      "t3Items": [
+        { "title": "1. Sharing Saved Sugar, Jam & Margarine Coupons", "prompt": "How did neighbours work together so every child had cake and sandwiches?" },
+        { "title": "2. Empty Chairs at Family Tables", "prompt": "Why did many adults feel quiet grief alongside relief on 8 May 1945?" },
+        { "title": "3. Rebuilding Bombed Homes & Founding the NHS (1948)", "prompt": "How did wartime teamwork inspire Britain to build a fairer peacetime society?" },
+        { "title": "4. Poppies & the Cenotaph on Remembrance Sunday", "prompt": "Why do communities across Britain and the Commonwealth still remember today?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Young Child Staying Up Late at a VE Day Street Party",
+          "prompt": "Why was seeing bright streetlamps, bonfires, and bunting on 8 May 1945 such a dramatic change for children?",
+          "starter": "For children who had grown up during six years of Blackout, VE Day meant..."
+        },
+        {
+          "name": "Parent Smiling at the Party While Remembering Lost Loved Ones",
+          "prompt": "Why did people describe VE Day as \"laughter through tears\" across Britain?",
+          "starter": "Many parents felt both relief and sadness on VE Day because..."
+        }
+      ],
+      "t5Starter": "VE Day on 8 May 1945 brought both joyful street parties and quiet sadness across Britain because...",
+      "t5WordBank": ["Winston Churchill", "street parties", "450,000 fallen", "VJ Day"]
+    },
+    {
+      "num": 11,
+      "file": "lesson_11_windermere_children_worksheet.html",
+      "hasPage3": false,
+      "h1": "After the War — The Windermere Children (1945)",
+      "srcAImg": "../assets/windermere_raf_stirling_airlift_1945.jpg",
+      "srcAAlt": "RAF Transport Command Short Stirling aircraft at Prague Airport in August 1945 during the airlift of 300 child survivors",
+      "srcACap": "<strong>Source A (Photograph, Aug 1945):</strong> An RAF Transport Command Short Stirling aircraft on the tarmac at Prague Airport during the airlift of 300 child camp survivors. (Imperial War Museum)",
+      "storyProse": "In <strong>August 1945</strong>—three months after VE Day—charity leader <strong>Leonard Montefiore</strong> arranged for orphaned Jewish child survivors from liberated camps in Europe to recover in Britain. <strong>Ten RAF Short Stirling bombers</strong> flew the first <strong>300 children</strong> from Prague to Carlisle.<br><br>Coaches drove them to the peaceful <strong>Calgarth Estate</strong> by <strong>Lake Windermere</strong>. Helped by <strong>Dr Oscar Friedman</strong> and art therapist <strong>Marie Paneth</strong>, they formed a lifelong family called the <strong>'45 Aid Society</strong>.",
+      "t1Title": "Task 1: Arrival & Recovery Detective • Stepping Onto Safe British Soil",
+      "t1Tag": "Primary Evidence Enquiry",
+      "srcBImg": "../assets/windermere_raf_orphans_arrival_ch15903.jpg",
+      "srcBAlt": "Orphaned Jewish child survivors stepping out of an RAF Short Stirling aircraft with a small suitcase in August 1945",
+      "srcBCap": "<strong>Source B (Photograph, Aug 1945):</strong> Smiling child survivors peering from an RAF Short Stirling doorway with their suitcase as a British helper lifts the youngest down (Imperial War Museum, Public Domain).",
+      "t1Qs": [
+        "1. Look closely at Source B. What clues in the children’s faces and the helper’s arms show relief, kindness, and a safe new start?",
+        "2. Why did newly arrived children hide crusts of bread under their pillows at night, and why did kind staff never scold them for it?"
+      ],
+      "t1Starter": "In Source B, the children's expressions and the helper lifting the youngest down show...",
+      "t1WordBank": ["RAF Stirling", "safe welcome", "bread under pillows", "trust"],
+      "t2Title": "Task 2: Prague to Lake Windermere • Journey to Recovery",
+      "t2Tag": "Chronology",
+      "p2Brand": "10 RAF Stirling Bombers, The Calgarth Estate & Rebuilding Young Lives",
+      "t3Title": "Task 3: Comparing Rescues & Rebuilding Lives at Calgarth",
+      "t3Tag": "Unit Synthesis",
+      "t3Subcap": "\"It was like arriving in paradise.\" — Windermere survivor memory",
+      "t3Starter": "At Calgarth Estate beside Lake Windermere, gentle care helped the 300 child survivors rebuild their lives through...",
+      "t3WordBank": ["Calgarth Estate", "Marie Paneth", "red bicycles", "'45 Aid Society"],
+      "t3Items": [
+        { "title": "1. Clean Beds & Hiding Bread Under Pillows", "prompt": "How did plentiful breakfasts every morning slowly rebuild trust?" },
+        { "title": "2. Art Therapy with Marie Paneth & English Classes", "prompt": "Why did painting and learning English help teenagers look to the future?" },
+        { "title": "3. Football Matches, Swimming & Donated Bicycles", "prompt": "Why did riding bicycles freely along country lanes mean so much?" },
+        { "title": "4. Lifelong Friendship in the '45 Aid Society", "prompt": "Why did the Windermere survivors stay close friends for over 75 years?" }
+      ],
+      "t4Heads": [
+        {
+          "name": "Teenage Survivor Arriving at Lake Windermere (August 1945)",
+          "prompt": "Why did clean sheets, hot meals, and bicycles along the Lake District lanes mean so much to young survivors?",
+          "starter": "Arriving at Calgarth Estate by Lake Windermere, teenagers felt..."
+        },
+        {
+          "name": "Calgarth Care Worker / Art Therapist Marie Paneth",
+          "prompt": "Why did patience, art sessions, and warm meals help traumatised children without forcing them to talk before they were ready?",
+          "starter": "Care workers like Marie Paneth helped children heal gently by..."
+        }
+      ],
+      "t5Starter": "In August 1945, 300 orphaned child survivors rebuilt their lives by Lake Windermere through...",
+      "t5WordBank": ["10 RAF Stirling bombers", "Calgarth Estate", "Marie Paneth", "’45 Aid Society"]
+    }
+  ],
+  "masterKnowledgeCheck": [
+    {
+      "missionNum": 1,
+      "heading": "Mission 01: Outbreak 1939 & Home Front Mobilisation",
+      "questions": [
+        "On what exact date in September 1939 did Prime Minister Neville Chamberlain announce Britain was at war?",
+        "On what date did the nationwide Blackout begin across Britain?",
+        "How many rubber gas masks in cardboard boxes did the British government issue to civilians?",
+        "Why did families stick criss-cross brown paper tape across their glass window panes?"
+      ]
+    },
+    {
+      "missionNum": 2,
+      "heading": "Mission 02: Operation Pied Piper & British Evacuation",
+      "questions": [
+        "What was the official code name for the September 1939 evacuation of 1.5 million children and mothers?",
+        "What did every evacuee wear tied to their coat so teachers and officials knew who they were?",
+        "Which local official met evacuees in village halls and placed them with countryside host families?",
+        "Name two safer countryside reception areas where children from cities like London were sent."
+      ]
+    },
+    {
+      "missionNum": 3,
+      "heading": "Mission 03: Pre-War Jewish Life & Rights Lost (1933–1938)",
+      "questions": [
+        "In which month and year did Adolf Hitler and the Nazi Party take power in Germany?",
+        "Which unfair laws passed in September 1935 took away German citizenship from Jewish people?",
+        "What happened across Germany and Austria on the night of 9–10 November 1938 (Kristallnacht)?",
+        "What unfair order shut Jewish children out of German state schools on 15 November 1938?"
+      ]
+    },
+    {
+      "missionNum": 4,
+      "heading": "Mission 04: One Small Suitcase — The Kindertransport (1938–1939)",
+      "questions": [
+        "Roughly how many unaccompanied refugee children reached safety in Britain on the Kindertransport?",
+        "How much money had to be guaranteed by sponsors to cover each Kindertransport child?",
+        "Which English port in Essex and London station welcomed Kindertransport trains via Hook of Holland?",
+        "Name two treasured items nine-year-old Vera Löwyová (Vera Schaufeld) packed in her suitcase from Prague."
+      ]
+    },
+    {
+      "missionNum": 5,
+      "heading": "Mission 05: Rescuing 669 Children from Prague (1938–1939)",
+      "questions": [
+        "How many children were rescued from Prague on eight trains organised by Nicholas Winton and his team?",
+        "Which British schoolteacher stayed in Prague putting refugee children safely onto the trains?",
+        "Why could the ninth train from Prague scheduled for 1 September 1939 never leave the station?",
+        "Where did Nicholas Winton keep his scrapbook of rescued children quietly for 50 years until 1988?"
+      ]
+    },
+    {
+      "missionNum": 6,
+      "heading": "Mission 06: The Blitz & Air Raids (1940–1941)",
+      "questions": [
+        "On what date in September 1940 did the Blitz begin, bombing London for 57 nights in a row?",
+        "At least how many inches of garden soil were piled over a corrugated steel Anderson shelter?",
+        "What indoor steel-mesh table cage shelter was introduced in 1941 for houses without back gardens?",
+        "Name two British port or factory cities outside London that were heavily bombed during the Blitz."
+      ]
+    },
+    {
+      "missionNum": 7,
+      "heading": "Mission 07: Dig for Victory & Wartime Rationing (1940–1945)",
+      "questions": [
+        "Why did German U-boat submarines in the Atlantic Ocean threaten Britain’s food supply?",
+        "In which month and year did the Ministry of Food introduce food ration books?",
+        "How many fresh eggs per week was a typical adult allowed on their weekly ration?",
+        "Which campaign turned 1.4 million allotments and parks into gardens growing unrationed vegetables?"
+      ]
+    },
+    {
+      "missionNum": 8,
+      "heading": "Mission 08: Women at War (1941–1945)",
+      "questions": [
+        "In which month and year did Parliament pass the National Service Act calling up unmarried women aged 20–30?",
+        "Roughly how many \"Land Girls\" worked on British farms in the Women’s Land Army?",
+        "What nickname was given to women in the Women’s Timber Corps who felled trees for pit props?",
+        "Why were women packing explosive shells in munitions factories nicknamed \"Canary Girls\"?"
+      ]
+    },
+    {
+      "missionNum": 9,
+      "heading": "Mission 09: Secret Codebreakers & Bletchley Park (1941–1945)",
+      "questions": [
+        "Where in Buckinghamshire was Britain’s top-secret codebreaking centre (\"Station X\")?",
+        "What was the name of the portable German cipher machine that changed its settings every midnight?",
+        "What spinning-drum machine did Alan Turing and Gordon Welchman design to find daily Enigma settings?",
+        "Roughly what fraction of Bletchley Park’s 10,000 staff were women, and what law kept them silent?"
+      ]
+    },
+    {
+      "missionNum": 10,
+      "heading": "Mission 10: VE Day, Rebuilding Britain & Remembrance (1945)",
+      "questions": [
+        "On what exact date was Victory in Europe (VE) Day celebrated across Britain?",
+        "Which Prime Minister announced Victory in Europe on BBC radio at 3:00pm on VE Day?",
+        "On what date three months later did VJ Day mark the end of fighting in Asia and the Pacific?",
+        "In which year did the NHS open, and in which year did food rationing finally end in Britain?"
+      ]
+    },
+    {
+      "missionNum": 11,
+      "heading": "Mission 11: After the War — The Windermere Children (1945)",
+      "questions": [
+        "In August 1945, how many RAF Short Stirling bombers flew 300 child survivors from Prague to Carlisle?",
+        "On which estate beside Lake Windermere did the 300 young survivors stay and begin to heal?",
+        "Why did newly arrived child survivors at Calgarth hide crusts of bread under their pillows at night?",
+        "What lifelong society did the Windermere survivors form, and who wrote After the War with them?"
+      ]
+    }
+  ],
+  "vocabMatch": [
+    { "num": 1, "term": "Blackout", "letter": "A", "def": "Moving 1.5 million British children from cities to safer countryside homes." },
+    { "num": 2, "term": "ARP Warden", "letter": "B", "def": "Rescue of nearly 10,000 unaccompanied refugee children to Britain in 1938–39." },
+    { "num": 3, "term": "Evacuation", "letter": "C", "def": "Unfair 1935 Nazi laws that took away German citizenship from Jewish people." },
+    { "num": 4, "term": "Billeting Officer", "letter": "D", "def": "Covering windows and switching off streetlamps so enemy bombers could not see towns." },
+    { "num": 5, "term": "Nuremberg Laws", "letter": "E", "def": "Someone who chooses to help others treated unfairly instead of looking away." },
+    { "num": 6, "term": "Kindertransport", "letter": "F", "def": "Coupon system from January 1940 giving rich and poor families fair shares of food." },
+    { "num": 7, "term": "Sponsor Guarantee", "letter": "G", "def": "Local official who placed evacuated children with countryside host families." },
+    { "num": 8, "term": "Upstander", "letter": "H", "def": "Heavy night-time bombing of British cities between September 1940 and May 1941." },
+    { "num": 9, "term": "The Blitz", "letter": "I", "def": "300 young camp survivors brought to the Lake District in August 1945 to recover." },
+    { "num": 10, "term": "Rationing", "letter": "J", "def": "Portable German cipher machine cracked by codebreakers at Bletchley Park." },
+    { "num": 11, "term": "Land Girls", "letter": "K", "def": "Local volunteer who patrolled dark streets checking curtains and guiding families to shelters." },
+    { "num": 12, "term": "Enigma", "letter": "L", "def": "£50 promised per refugee child by British charities or foster sponsors in 1938–39." },
+    { "num": 13, "term": "NHS (1948)", "letter": "M", "def": "Over 80,000 women in the Women’s Land Army who ploughed fields and harvested food." },
+    { "num": 14, "term": "Windermere Children", "letter": "N", "def": "Free National Health Service opened in July 1948 as Britain rebuilt after the war." }
+  ],
+  "chronologyReview": [
+    { "bold": "VE Day", "detail": "celebrates peace in Europe (8 May 1945)" },
+    { "bold": "Nuremberg Laws", "detail": "strip German citizenship (Sept 1935)" },
+    { "bold": "Operation Pied Piper", "detail": "&amp; Britain declares war (Sept 1939)" },
+    { "bold": "Food rationing finally ends", "detail": "across Britain (July 1954)" },
+    { "bold": "Hitler takes power", "detail": "in Germany (January 1933)" },
+    { "bold": "Windermere Children", "detail": "fly to Carlisle in RAF bombers (Aug 1945)" },
+    { "bold": "The Blitz", "detail": "begins 57 nights of London raids (7 Sept 1940)" },
+    { "bold": "Kindertransport", "detail": "rescues begin after Kristallnacht (Dec 1938)" },
+    { "bold": "Food ration books", "detail": "introduced in Britain (January 1940)" },
+    { "bold": "National Health Service (NHS)", "detail": "opens for free care (July 1948)" }
+  ]
+}

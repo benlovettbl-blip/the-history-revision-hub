@@ -1119,7 +1119,7 @@ function renderTrackerTab(container) {
           Cross-listed <strong>KS2–KS3 Bridge Local History Detective Toolkit</strong> (6 enquiries: place-names, 1880s OS maps, High Street clues, 1881 Census, CWGC War Memorials &amp; oral history) + opt-in <strong>Regional Local History Packs</strong> (e.g. <em>Solent &amp; Hampshire</em> — toggleable per school in School Controls).
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
-          ${pillLink('/pdfs/ks2_local_history_detective_pupil_workbook_spine.pdf', '<i class="fa-solid fa-file-pen"></i> KS3-Bridge Workbook (16p)', '#ffffff', '#0f766e', '#5eead4', 'B&W Structured Spine Workbook (KS3-Bridge)')}
+          ${pillLink('/pdfs/ks2_local_history_detective_pupil_workbook.pdf', '<i class="fa-solid fa-file-pen"></i> Illustrated Local History Workbook (16p)', '#ffffff', '#0f766e', '#5eead4', 'Illustrated Primary Pupil Workbook (16p)')}
           ${pillLink('/pdfs/ks2_local_history_detective_textbook.pdf', '<i class="fa-solid fa-book-open"></i> Bridge Textbook (16p)', '#ffffff', '#0f766e', '#5eead4')}
           ${pillLink('/pdfs/fareham_red_brick_chimneys_local_study.pdf', '<i class="fa-solid fa-landmark"></i> Solent Regional Study (4p)', '#ffffff', '#1e3a8a', '#bfdbfe', 'Regional Local History Pack: Fareham Red Brick, Clay Pits & Tallboy Chimneys (1780–1914)')}
           <button type="button" onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()" style="padding: 4px 10px; background: #0f766e; color: #ffffff; border: none; border-radius: 5px; font-size: 0.74rem; font-weight: 700; cursor: pointer;">
@@ -1163,14 +1163,6 @@ function renderTrackerTab(container) {
                 if (cat.workbook.markSchemePdfUrl || cat.workbook.markSchemeHtmlUrl) {
                   const msHref = cat.workbook.markSchemePdfUrl && isVerifiedPdf(cat.workbook.markSchemePdfUrl) ? cat.workbook.markSchemePdfUrl : cat.workbook.markSchemeHtmlUrl;
                   wbPills.push(pillLink(msHref, `<i class="fa-solid fa-key"></i> Mark Scheme`, '#ecfdf5', '#065f46', '#a7f3d0'));
-                }
-              }
-              if (cat.spineWorkbook) {
-                const spHref = cat.spineWorkbook.pdfUrl && isVerifiedPdf(cat.spineWorkbook.pdfUrl) ? cat.spineWorkbook.pdfUrl : cat.spineWorkbook.htmlUrl;
-                wbPills.push(pillLink(spHref, `<i class="fa-solid fa-file-lines"></i> Spine WB (${cat.spineWorkbook.pages || 'PDF'})`, '#f1f5f9', '#0f172a', '#94a3b8', cat.spineWorkbook.title));
-                if (cat.spineWorkbook.markSchemePdfUrl || cat.spineWorkbook.markSchemeHtmlUrl) {
-                  const spMsHref = cat.spineWorkbook.markSchemePdfUrl && isVerifiedPdf(cat.spineWorkbook.markSchemePdfUrl) ? cat.spineWorkbook.markSchemePdfUrl : cat.spineWorkbook.markSchemeHtmlUrl;
-                  wbPills.push(pillLink(spMsHref, `<i class="fa-solid fa-key"></i> Spine MS`, '#ecfdf5', '#065f46', '#a7f3d0', `${cat.spineWorkbook.title} — Teacher Copy`));
                 }
               }
 

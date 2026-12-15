@@ -3,13 +3,14 @@
  *
  * Builds `public/data/ks2_workbook_tasks/<unitId>.json` for all 12 KS2 units (77 lessons),
  * extracting exact printed tasks from `pupil_workbook.html` (Illustrated Tasks 1-5) and
- * `pupil_workbook_spine.html` (B&W Spine Tasks 1-2) and pairing them 1:1 with verified
- * model answers and PDF references.
+ * `scripts/ks2_ww2_worksheets_spec.json`, pairing them 1:1 with verified source images,
+ * Carbon SVGs, sentence starters, word banks, model answers, and PDF references.
  */
 
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'data', 'ks2_workbook_tasks');
@@ -184,6 +185,128 @@ function buildQuickExplainFallback(chronoOrder) {
   return `Key turning point: ${items[items.length - 1].replace(/\.$/, '')}—while earlier steps built towards this change over time.`;
 }
 
+const EXPLICIT_CHRONO_ORDERS = {
+  'ks2_romans.lesson_2': [4, 1, 3, 2],
+  'ks2_romans.lesson_3': [4, 1, 3, 2],
+  'ks2_romans.lesson_5': [3, 1, 4, 2],
+  'ks2_romans.lesson_6': [4, 1, 3, 2],
+};
+
+function normChronoStr(s) {
+  return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function parseChronoSortKey(evStr) {
+  const s = String(evStr || '');
+  if (/\b21st\s+century\b|\btoday\b|\bcenturies later\b/i.test(s)) {
+    return 2020;
+  }
+  const monthMap = {
+    jan: 0.01, feb: 0.02, mar: 0.03, apr: 0.04, may: 0.05, jun: 0.06,
+    jul: 0.07, aug: 0.08, sep: 0.09, sept: 0.09, oct: 0.1, nov: 0.11, dec: 0.12,
+  };
+  let monthFrac = 0.0;
+  const mMon = s.match(/\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b/i);
+  if (mMon) {
+    monthFrac = monthMap[mMon[1].slice(0, 3).toLowerCase()] || 0;
+  }
+
+  const mBcComma = s.match(/\b(\d{1,3}),(\d{3})\s*BC\b/i);
+  if (mBcComma) {
+    return -(Number(mBcComma[1]) * 1000 + Number(mBcComma[2]));
+  }
+  const mBc = s.match(/\b(\d{1,4})(?:[–-](\d{1,4}))?\s*BC\b/i);
+  if (mBc) {
+    const startY = -Number(mBc[1]);
+    const endTie = mBc[2] ? (-Number(mBc[2]) - startY) * 0.001 : 0;
+    return startY - monthFrac + endTie;
+  }
+  const mAdRange = s.match(/\bAD\s+(\d{1,4})(s?)(?:[–-](\d{1,4}))?/i) || s.match(/\b(\d{1,4})\s*AD\b/i);
+  if (mAdRange) {
+    const startY = Number(mAdRange[1]);
+    const decadeBump = mAdRange[2] ? 0.5 : 0;
+    const endTie = mAdRange[3] ? (Number(mAdRange[3]) - startY) * 0.001 : 0;
+    return startY + decadeBump + monthFrac + endTie;
+  }
+  const mCent = s.match(/\b(\d{1,2})(?:st|nd|rd|th)\s+century\b/i);
+  if (mCent) {
+    return (Number(mCent[1]) - 1) * 100 + 50;
+  }
+  const mModRange = s.match(/\b(1[0-9]\d{2}|20[0-2]\d)(s?)(?:[–-](\d{2,4}))?\b/);
+  if (mModRange) {
+    const startY = Number(mModRange[1]);
+    const decadeBump = mModRange[2] ? 0.5 : 0;
+    let endTie = 0;
+    if (mModRange[3]) {
+      const endNum = mModRange[3].length === 2 ? Number(String(startY).slice(0, 2) + mModRange[3]) : Number(mModRange[3]);
+      endTie = Math.max(0, endNum - startY) * 0.001;
+    }
+    return startY + decadeBump + monthFrac + endTie;
+  }
+  return null;
+}
+
+function tokenOverlapScore(a, b) {
+  const tok = (x) => new Set(normChronoStr(x).split(' ').filter((w) => w.length > 2));
+  const ta = tok(a);
+  const tb = tok(b);
+  let score = 0;
+  for (const w of ta) if (tb.has(w)) score++;
+  return score;
+}
+
+function computeChronoEventOrder(unitId, lessonId, events, chronoOrder) {
+  const key = `${unitId}.${lessonId}`;
+  if (EXPLICIT_CHRONO_ORDERS[key]) {
+    return EXPLICIT_CHRONO_ORDERS[key].slice();
+  }
+  if (!Array.isArray(events) || events.length !== 4) return [1, 2, 3, 4];
+
+  const normToNum = new Map();
+  (chronoOrder || []).forEach((c) => {
+    normToNum.set(normChronoStr(c.text), Number(c.num));
+  });
+  const exactMapped = events.map((ev) => normToNum.get(normChronoStr(ev)) || 0);
+  if (exactMapped.every((n) => n >= 1 && n <= 4) && new Set(exactMapped).size === 4) {
+    return exactMapped;
+  }
+
+  const keyed = events.map((ev, idx) => ({
+    idx,
+    ev,
+    yearKey: parseChronoSortKey(ev),
+  }));
+  if (keyed.some((k) => k.yearKey === null)) {
+    throw new Error(`Could not compute chronological key for ${key}: ${JSON.stringify(keyed)}`);
+  }
+
+  // Sort by parsed historical timestamp, breaking equal-key ties by token overlap rank against chronoOrder
+  keyed.sort((a, b) => {
+    if (Math.abs(a.yearKey - b.yearKey) > 1e-6) return a.yearKey - b.yearKey;
+    const rankInCo = (evStr) => {
+      let bestNum = 99;
+      let bestScore = -1;
+      for (const c of chronoOrder || []) {
+        const sc = tokenOverlapScore(evStr, c.text);
+        if (sc > bestScore) {
+          bestScore = sc;
+          bestNum = Number(c.num);
+        }
+      }
+      return bestNum;
+    };
+    const rA = rankInCo(a.ev);
+    const rB = rankInCo(b.ev);
+    return rA !== rB ? rA - rB : a.idx - b.idx;
+  });
+
+  const out = [0, 0, 0, 0];
+  keyed.forEach((item, rankIdx) => {
+    out[item.idx] = rankIdx + 1;
+  });
+  return out;
+}
+
 function parseSpinePages(unitId, unitData, guidance, spineT1ForUnit) {
   const spPath = path.join(ROOT, 'public', 'units', unitId, 'pupil_workbook_spine.html');
   const spHtml = fs
@@ -272,23 +395,80 @@ function assertFileExists(relUrl) {
   return relUrl;
 }
 
+function buildAssetHashMap(unitId) {
+  const hashMap = new Map();
+  const dirs = [
+    { dir: path.join(ROOT, 'public', 'units', unitId, 'assets'), prefix: `/units/${unitId}/assets/` },
+    { dir: path.join(ROOT, 'public', 'images', 'upgraded', 'ks2-ancient'), prefix: '/images/upgraded/ks2-ancient/' },
+    { dir: path.join(ROOT, 'public', 'images'), prefix: '/images/' },
+  ];
+  for (const { dir, prefix } of dirs) {
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir)) {
+      const p = path.join(dir, f);
+      if (fs.statSync(p).isFile()) {
+        const b64 = fs.readFileSync(p).toString('base64');
+        const h = crypto.createHash('md5').update(b64).digest('hex');
+        if (!hashMap.has(h)) hashMap.set(h, `${prefix}${f}`);
+      }
+    }
+  }
+  return hashMap;
+}
+
+function resolveSixLessonTask1Visual(unitId, rawPageHtml, t1Caption, dLesson, hashMap) {
+  const imgTag = (rawPageHtml.match(/<div class="src-img-box"[\s\S]*?<img[^>]+>/i) || [''])[0];
+  const srcMatch = imgTag.match(/\bsrc="([^"]+)"/i);
+  const altMatch = imgTag.match(/\balt="([^"]*)"/i);
+  const rawSrc = srcMatch ? srcMatch[1].trim() : '';
+  let resolvedUrl = '';
+
+  if (rawSrc.startsWith('data:')) {
+    const b64 = rawSrc.split(',')[1] || '';
+    if (b64) {
+      const h = crypto.createHash('md5').update(b64).digest('hex');
+      if (hashMap.has(h)) resolvedUrl = hashMap.get(h);
+    }
+  } else if (rawSrc) {
+    if (rawSrc.startsWith('/')) resolvedUrl = rawSrc;
+    else resolvedUrl = `/units/${unitId}/${rawSrc.replace(/^\.\//, '').replace(/^\.\.\//, '')}`;
+  }
+
+  if (!resolvedUrl) {
+    const letterMatch = String(t1Caption || '').match(/Source\s+([A-E])\b/i);
+    const idx = letterMatch ? letterMatch[1].toUpperCase().charCodeAt(0) - 65 : 0;
+    const sources = Array.isArray(dLesson.sources) ? dLesson.sources : [];
+    const chosen = sources[idx] || sources[0] || {};
+    resolvedUrl = chosen.image || chosen.image_url || '';
+  }
+
+  const cleanRel = String(resolvedUrl || '').replace(/^\/+/, '');
+  const diskPath = path.join(ROOT, 'public', cleanRel);
+  if (!cleanRel || !fs.existsSync(diskPath)) {
+    throw new Error(`Missing resolved Task 1 sourceImage for ${unitId} (${dLesson.id}): "${resolvedUrl}"`);
+  }
+
+  const sourceAlt = cleanText((altMatch && altMatch[1]) || t1Caption.replace(/^Source\s+[A-E]:\s*/i, '') || dLesson.title || 'Historical primary source');
+  return { sourceImage: `/${cleanRel}`, sourceAlt };
+}
+
 function buildSixLessonUnit(unitCfg) {
   const unitId = unitCfg.id;
   const unitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${unitId}.json`), 'utf8'));
   const { worksheetsMap, guidance } = loadGuidanceModule(unitCfg.guidanceFile);
-  const illHtml = fs
-    .readFileSync(path.join(ROOT, 'public', 'units', unitId, 'pupil_workbook.html'), 'utf8')
-    .replace(/data:image\/[^"']+/g, '');
+  const illHtmlRaw = fs.readFileSync(path.join(ROOT, 'public', 'units', unitId, 'pupil_workbook.html'), 'utf8');
+  const rawPages = illHtmlRaw.split(/<div class="wb-page(?:\s|")/).slice(1);
+  const illHtml = illHtmlRaw.replace(/data:image\/[^"']+/g, '');
   const pages = illHtml.split(/<div class="wb-page(?:\s|")/).slice(1);
-  const spineLessons = parseSpinePages(unitId, unitData, guidance, spineT1Models[unitId]);
+  const assetHashMap = buildAssetHashMap(unitId);
 
   const illustratedPdfUrl = assertFileExists(`/pdfs/${unitId}_pupil_workbook.pdf`);
-  const spinePdfUrl = assertFileExists(`/pdfs/${unitId}_pupil_workbook_spine.pdf`);
 
   const lessonsObj = {};
   for (let L = 1; L <= 6; L++) {
     const lessonId = `lesson_${L}`;
     const pA = pages[2 * L] || '';
+    const pARaw = rawPages[2 * L] || '';
     const pB = pages[2 * L + 1] || '';
     const pageNumA = 2 * L + 1;
     const pageNumB = 2 * L + 2;
@@ -309,6 +489,7 @@ function buildSixLessonUnit(unitCfg) {
     const t1Title = stripLeadingBadgeLabel(t1TitleRaw, /^TASK\s*1\s*/i);
     const t1Caption = cleanText((box1.match(/<div class="archival-caption">([\s\S]*?)<\/div>/) || [, ''])[1]);
     const t1Clue = cleanText((box1.match(/<div class="src-clue-note">([\s\S]*?)<\/div>/) || [, ''])[1]);
+    const t1Visual = resolveSixLessonTask1Visual(unitId, pARaw, t1Caption, dLesson, assetHashMap);
     const t1QRaw = (box1.match(/<p class="q-item">([\s\S]*?)<\/p>/) || [, ''])[1];
     const t1Question = cleanText(t1QRaw).replace(/^1[a-z]?\.\s*/i, '');
     const t1Scaf = parseStarterAndWordBank((box1.match(/<div class="starter-hint">([\s\S]*?)<\/div>/) || [, ''])[1]);
@@ -362,8 +543,6 @@ function buildSixLessonUnit(unitCfg) {
     const t5Scaf = parseStarterAndWordBank((box5.match(/<div class="scaffold-bar">([\s\S]*?)<div class="lines-stack">/) || [, box5])[1]);
     const t5Model = cleanText(g.answers.task5_wagoll);
 
-    const spLesson = spineLessons[L - 1] || { spreadLabel: '', rectoPageLabel: 'Right Page', tasks: [] };
-
     lessonsObj[lessonId] = {
       lessonId,
       lessonNum: L,
@@ -377,6 +556,8 @@ function buildSixLessonUnit(unitCfg) {
             type: 'source_detective',
             badge: 'Source Detective',
             title: t1Title,
+            sourceImage: t1Visual.sourceImage,
+            sourceAlt: t1Visual.sourceAlt,
             sourceCaption: t1Caption,
             sourceClue: t1Clue,
             prompt: t1Question,
@@ -392,6 +573,7 @@ function buildSixLessonUnit(unitCfg) {
             title: t2Title,
             prompt: 'Number these four events in chronological order from 1 (Earliest) to 4 (Latest).',
             events: t2Events,
+            eventOrder: computeChronoEventOrder(unitId, lessonId, t2Events, chronoOrder),
             quickExplainPrompt: t2QuickPrompt,
             chronoOrder,
             quickExplainAnswer,
@@ -432,11 +614,6 @@ function buildSixLessonUnit(unitCfg) {
           },
         ],
       },
-      spine: {
-        spreadLabel: spLesson.spreadLabel,
-        rectoPageLabel: spLesson.rectoPageLabel,
-        tasks: spLesson.tasks,
-      },
     };
   }
 
@@ -444,7 +621,6 @@ function buildSixLessonUnit(unitCfg) {
     unitId,
     unitTitle: unitData.title,
     illustratedPdfUrl,
-    spinePdfUrl,
     lessons: lessonsObj,
   };
   writeJsonIfChanged(path.join(OUT_DIR, `${unitId}.json`), outObj);
@@ -499,49 +675,66 @@ function parseWw2Viewpoints(rawTask4) {
 function buildWw2Unit() {
   const unitId = 'ks2_ww2';
   const unitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${unitId}.json`), 'utf8'));
+  const wsSpec = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'ks2_ww2_worksheets_spec.json'), 'utf8'));
   const { worksheetsMap, guidance } = loadWw2Guidance();
   const illHtml = fs
     .readFileSync(path.join(ROOT, 'public', 'units', unitId, 'pupil_workbook.html'), 'utf8')
     .replace(/data:image\/[^"']+/g, '');
   const pages = illHtml.split(/<div class="wb-page(?:\s|")/).slice(1);
-  const spineLessons = parseSpinePages(unitId, unitData, guidance, null);
 
   const illustratedPdfUrl = assertFileExists(`/pdfs/${unitId}_pupil_workbook.pdf`);
-  const spinePdfUrl = assertFileExists(`/pdfs/${unitId}_pupil_workbook_spine.pdf`);
 
   const lessonsObj = {};
   for (let L = 1; L <= 11; L++) {
     const lessonId = `lesson_${L}`;
+    const pad = String(L).padStart(2, '0');
     const pA = pages[2 * L] || '';
     const pB = pages[2 * L + 1] || '';
     const pageNumA = 2 * L + 1;
     const pageNumB = 2 * L + 2;
 
     const g = guidance[lessonId];
+    const specLesson = (wsSpec.lessons || [])[L - 1] || {};
     const wsInfo = worksheetsMap[lessonId] || {};
     const looseWorksheetPdfUrl = wsInfo.pdf ? assertFileExists(wsInfo.pdf) : '';
 
-    const cardsA = pA.split(/<div class="wb-card(?:\s|")/).slice(1);
+    const cardsA = pA.split(/<div class="task-card(?:\s|")/).slice(1);
     const card1 = cardsA[0] || '';
     const card2 = cardsA[1] || '';
 
-    const cardsB = pB.split(/<div class="wb-card(?:\s|")/).slice(1);
+    const cardsB = pB.split(/<div class="task-card(?:\s|")/).slice(1);
     const card3 = cardsB[0] || '';
     const card4 = cardsB[1] || '';
     const card5 = cardsB[2] || '';
 
+    const toPublicWw2Asset = (rel) => {
+      const cleaned = String(rel || '').replace(/^\.\.\//, '').replace(/^\/+/, '');
+      const full = path.join(ROOT, 'public', 'units', unitId, cleaned);
+      if (!cleaned || !fs.existsSync(full)) {
+        throw new Error(`Missing ks2_ww2 asset for ${lessonId}: ${full}`);
+      }
+      return `/units/${unitId}/${cleaned}`;
+    };
+    let rawSrcB = specLesson.srcBImg;
+    if (L === 2) rawSrcB = 'assets/evacuation_map_ks2_pupil.svg';
+    if (L === 4) rawSrcB = 'assets/kindertransport_route_map.svg';
+    const sourceImage = toPublicWw2Asset(rawSrcB);
+    const sourceImage2 = toPublicWw2Asset(specLesson.srcAImg);
+    const visualSvgUrl = toPublicWw2Asset(`assets/task3_svg_l${pad}.svg`);
+
     // Task 1: Source Detective
-    const t1Head = cleanText((card1.match(/<div class="wb-card-head">[\s\S]*?<span>([\s\S]*?)<\/span>/) || [, ''])[1]);
-    const t1Title = t1Head.replace(/^Task\s*1:\s*/i, '').trim();
-    const t1Caption = cleanText((card1.match(/<p class="artifact-caption">([\s\S]*?)<\/p>/) || [, ''])[1]);
+    const t1Head = cleanText((card1.match(/<span class="task-num-title">([\s\S]*?)<\/span>\s*<span class="task-tag">/) || [, ''])[1]);
+    const t1Title = t1Head.replace(/^Task\s*1:\s*/i, '').trim() || cleanText(specLesson.t1Title).replace(/^Task\s*1:\s*/i, '');
+    const t1Caption = cleanText((card1.match(/<p class="artifact-caption">([\s\S]*?)<\/p>/) || [, specLesson.srcBCap])[1]);
+    const t1Caption2 = cleanText(specLesson.srcACap || '');
     const t1SubQuestions = [...card1.matchAll(/<p class="q-item">([\s\S]*?)<\/p>/g)].map((m) =>
       cleanText(m[1]).replace(/^\d+\.\s*/, ''),
     );
     const t1Parsed = parseNumberedList(g.answers.task1);
 
     // Task 2: 3-Step Timeline
-    const t2Head = cleanText((card2.match(/<div class="wb-card-head">[\s\S]*?<span>([\s\S]*?)<\/span>/) || [, ''])[1]);
-    const t2Title = t2Head.replace(/^Task\s*2:\s*/i, '').trim();
+    const t2Head = cleanText((card2.match(/<span class="task-num-title">([\s\S]*?)<\/span>\s*<span class="task-tag">/) || [, ''])[1]);
+    const t2Title = t2Head.replace(/^Task\s*2:\s*/i, '').trim() || cleanText(specLesson.t2Title).replace(/^Task\s*2:\s*/i, '');
     const t2Steps = [...card2.matchAll(/<div class="timeline-step-card">([\s\S]*?)<div class="ruled-lines-box">/g)].map(
       (m, sIdx) => {
         const blk = m[1];
@@ -556,10 +749,10 @@ function buildWw2Unit() {
     );
     const t2StepAnswers = parseWw2StepAnswers(g.answers.task2);
 
-    // Task 3: Visual Investigation Ledger (4 items)
-    const t3Head = cleanText((card3.match(/<div class="wb-card-head">[\s\S]*?<span>([\s\S]*?)<\/span>/) || [, ''])[1]);
-    const t3Title = t3Head.replace(/^Task\s*3:\s*/i, '').trim();
-    const t3LedgerItems = [...card3.matchAll(/<div class="ledger-row">[\s\S]*?<div class="ledger-item-title">([\s\S]*?)<\/div>[\s\S]*?<p class="ledger-reason-prompt">([\s\S]*?)<\/p>/g)].map(
+    // Task 3: Visual Investigation Ledger (4 items + Carbon SVG)
+    const t3Head = cleanText((card3.match(/<span class="task-num-title">([\s\S]*?)<\/span>\s*<span class="task-tag">/) || [, ''])[1]);
+    const t3Title = t3Head.replace(/^Task\s*3:\s*/i, '').trim() || cleanText(specLesson.t3Title).replace(/^Task\s*3:\s*/i, '');
+    const t3LedgerItems = [...card3.matchAll(/<div class="ledger-row">[\s\S]*?<div class="ledger-item-title">([\s\S]*?)<\/div>\s*<p class="ledger-reason-prompt">([\s\S]*?)<\/p>/g)].map(
       (m) => ({
         title: cleanText(m[1]).replace(/^\d+\.\s*/, ''),
         prompt: cleanText(m[2]),
@@ -568,27 +761,26 @@ function buildWw2Unit() {
     const t3Parsed = parseNumberedList(g.answers.task3);
 
     // Task 4: Thinking Heads
-    const t4Head = cleanText((card4.match(/<div class="wb-card-head">[\s\S]*?<span>([\s\S]*?)<\/span>/) || [, ''])[1]);
-    const t4Title = t4Head.replace(/^Task\s*4:\s*/i, '').trim();
+    const t4Head = cleanText((card4.match(/<span class="task-num-title">([\s\S]*?)<\/span>/) || [, ''])[1]);
+    const t4Title = t4Head.replace(/^Task\s*4:\s*/i, '').trim() || 'Thinking Heads • Two Historical Viewpoints';
     const t4Personas = [...card4.matchAll(/<div class="head-card">[\s\S]*?<span class="head-name">([\s\S]*?)<\/span>[\s\S]*?<p class="thought-prompt">([\s\S]*?)<\/p>/g)].map(
-      (m) => ({
+      (m, hIdx) => ({
         name: cleanText(m[1]),
         prompt: cleanText(m[2]),
+        starter: (specLesson.t4Heads && specLesson.t4Heads[hIdx] && specLesson.t4Heads[hIdx].starter) || '',
       }),
     );
     const t4Viewpoints = parseWw2Viewpoints(g.answers.task4);
 
     // Task 5: Historian Mission Challenge (Extended Writing)
-    const t5Head = cleanText((card5.match(/<div class="wb-card-head">[\s\S]*?<span>([\s\S]*?)<\/span>/) || [, ''])[1]);
-    const t5Title = t5Head.replace(/^Task\s*5:\s*/i, '').trim();
+    const t5Head = cleanText((card5.match(/<span class="task-num-title">([\s\S]*?)<\/span>/) || [, ''])[1]);
+    const t5Title = t5Head.replace(/^Task\s*5:\s*/i, '').trim() || 'Historian Mission Challenge • Answering the Enquiry';
     const t5Prompt = cleanText((card5.match(/<p class="synthesis-header">([\s\S]*?)<\/p>/) || [, ''])[1]).replace(
       /^(?:Enquiry Answer|Historical Postcard|Mission Paragraph|Enquiry Summary):\s*/i,
       '',
     );
     const t5Scaf = parseStarterAndWordBank((card5.match(/<div class="wb-scaffold-strip">([\s\S]*?)<\/div>/) || [, ''])[1]);
     const t5Model = cleanText(g.answers.task5_wagoll);
-
-    const spLesson = spineLessons[L - 1] || { spreadLabel: '', rectoPageLabel: 'Right Page', tasks: [] };
 
     lessonsObj[lessonId] = {
       lessonId,
@@ -603,9 +795,16 @@ function buildWw2Unit() {
             type: 'source_detective_multi',
             badge: 'Primary Evidence',
             title: t1Title,
+            sourceImage,
+            sourceAlt: specLesson.srcBAlt || t1Caption,
             sourceCaption: t1Caption,
+            sourceImage2,
+            sourceAlt2: specLesson.srcAAlt || t1Caption2,
+            sourceCaption2: t1Caption2,
             subQuestions: t1SubQuestions,
             prompt: t1SubQuestions[0] || t1Title,
+            starter: specLesson.t1Starter || '',
+            wordBank: Array.isArray(specLesson.t1WordBank) ? specLesson.t1WordBank : [],
             answerParts: t1Parsed.items,
             modelAnswer: cleanText(g.answers.task1),
           },
@@ -626,7 +825,11 @@ function buildWw2Unit() {
             type: 'visual_investigation',
             badge: 'Visual Investigation',
             title: t3Title,
+            visualSvgUrl,
+            visualCaption: specLesson.t3Subcap || t3Title,
             prompt: 'Inspect and explain all four evidence clues.',
+            starter: specLesson.t3Starter || '',
+            wordBank: Array.isArray(specLesson.t3WordBank) ? specLesson.t3WordBank : [],
             ledgerItems: t3LedgerItems,
             introNote: t3Parsed.introNote,
             answerParts: t3Parsed.items,
@@ -650,16 +853,11 @@ function buildWw2Unit() {
             badge: 'Extended Writing • WAGOLL',
             title: t5Title,
             prompt: t5Prompt,
-            starter: t5Scaf.starter,
-            wordBank: t5Scaf.wordBank,
+            starter: t5Scaf.starter || specLesson.t5Starter || '',
+            wordBank: t5Scaf.wordBank.length ? t5Scaf.wordBank : (specLesson.t5WordBank || []),
             modelAnswer: t5Model,
           },
         ],
-      },
-      spine: {
-        spreadLabel: spLesson.spreadLabel,
-        rectoPageLabel: spLesson.rectoPageLabel,
-        tasks: spLesson.tasks,
       },
     };
   }
@@ -668,7 +866,6 @@ function buildWw2Unit() {
     unitId,
     unitTitle: unitData.title,
     illustratedPdfUrl,
-    spinePdfUrl,
     lessons: lessonsObj,
   };
   writeJsonIfChanged(path.join(OUT_DIR, `${unitId}.json`), outObj);

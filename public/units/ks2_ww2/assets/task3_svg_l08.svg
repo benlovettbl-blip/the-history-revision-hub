@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="440" height="620" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="212" height="302" rx="6" fill="#f0fdf4" stroke="#166534" stroke-width="1.6"/>
+      <rect x="4" y="4" width="212" height="23" rx="5" fill="#166534"/>
+      <text x="110" y="19" text-anchor="middle" font-size="8.3" font-weight="900" fill="#ffffff" letter-spacing="0.4">FOUR VITAL WARTIME ROLES</text>
+      <!-- Badge 1: Land Army -->
+      <rect x="14" y="36" width="92" height="114" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+      <circle cx="60" cy="70" r="22" fill="#fef3c7" stroke="#15803d" stroke-width="1.6"/>
+      <line x1="60" y1="54" x2="60" y2="86" stroke="#78350f" stroke-width="2"/>
+      <path d="M52,62 Q60,54 68,62 M52,70 Q60,62 68,70" fill="none" stroke="#b45309" stroke-width="2"/>
+      <text x="60" y="108" text-anchor="middle" font-size="7.8" font-weight="900" fill="#14532d">LAND GIRLS</text>
+      <text x="60" y="120" text-anchor="middle" font-size="6.9" font-weight="700" fill="#334155">80,000 WLA</text>
+      <text x="60" y="131" text-anchor="middle" font-size="6.8" font-weight="600" fill="#475569">Plough &amp; harvest</text>
+      <!-- Badge 2: Lumberjills -->
+      <rect x="114" y="36" width="92" height="114" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+      <circle cx="160" cy="70" r="22" fill="#dcfce7" stroke="#166534" stroke-width="1.6"/>
+      <polygon points="160,52 148,76 172,76" fill="#166534"/>
+      <rect x="157" y="76" width="6" height="9" fill="#78350f"/>
+      <text x="160" y="108" text-anchor="middle" font-size="7.8" font-weight="900" fill="#14532d">LUMBERJILLS</text>
+      <text x="160" y="120" text-anchor="middle" font-size="6.9" font-weight="700" fill="#334155">Timber Corps</text>
+      <text x="160" y="131" text-anchor="middle" font-size="6.8" font-weight="600" fill="#475569">Pit props &amp; wood</text>
+      <!-- Badge 3: Canary Girls -->
+      <rect x="14" y="160" width="92" height="114" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+      <circle cx="60" cy="194" r="22" fill="#fef08a" stroke="#b45309" stroke-width="1.6"/>
+      <path d="M54,208 L54,186 Q60,174 66,186 L66,208 Z" fill="#f59e0b" stroke="#78350f" stroke-width="1.5"/>
+      <text x="60" y="232" text-anchor="middle" font-size="7.8" font-weight="900" fill="#92400e">CANARY GIRLS</text>
+      <text x="60" y="244" text-anchor="middle" font-size="6.9" font-weight="700" fill="#334155">Munitions (~1M)</text>
+      <text x="60" y="255" text-anchor="middle" font-size="6.8" font-weight="600" fill="#475569">TNT shell filling</text>
+      <!-- Badge 4: ATA & Auxiliaries -->
+      <rect x="114" y="160" width="92" height="114" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/>
+      <circle cx="160" cy="194" r="22" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.6"/>
+      <path d="M142,194 L178,194 M160,180 L160,208 M152,205 L168,205" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="160" y="232" text-anchor="middle" font-size="7.8" font-weight="900" fill="#1e3a8a">ATA &amp; SERVICES</text>
+      <text x="160" y="244" text-anchor="middle" font-size="6.9" font-weight="700" fill="#334155">ATS • WAAF • WRNS</text>
+      <text x="160" y="255" text-anchor="middle" font-size="6.8" font-weight="600" fill="#475569">Radar &amp; Spitfires</text>
+      <text x="110" y="293" text-anchor="middle" font-size="7.1" font-weight="800" fill="#166534">Dec 1941 National Service Act (Ages 20–30)</text>
+    </svg>

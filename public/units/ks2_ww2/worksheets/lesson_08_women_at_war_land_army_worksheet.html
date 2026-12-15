@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #0f172a;
@@ -654,15 +653,51 @@
     }
 
     .wb-scaffold-strip {
-      font-size: 6.9pt;
-      line-height: 1.2;
+      font-size: 6.7pt;
+      line-height: 1.18;
       color: #1e293b;
       background: #fffbeb;
       border: 1px solid #f59e0b;
       border-radius: 3px;
-      padding: 0.6mm 1.5mm;
-      margin-bottom: 0.4mm;
+      padding: 0.5mm 1.4mm;
+      margin-bottom: 0.45mm;
       flex-shrink: 0;
+    }
+
+    .wb-scaffold-strip.compact {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      padding: 0.4mm 1.2mm;
+      margin-bottom: 0.35mm;
+    }
+
+    .head-starter-hint {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 3px;
+      padding: 0.35mm 1.1mm;
+      margin-bottom: 0.35mm;
+      flex-shrink: 0;
+    }
+
+    .my-check-bar {
+      font-size: 6.4pt;
+      line-height: 1.15;
+      color: #0f172a;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 0.4mm 1.3mm;
+      margin-top: 0.45mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-weight: 600;
     }
 
     .synthesis-header {
@@ -832,58 +867,89 @@
     body,
     .screen-toolbar a,
     .screen-toolbar button,
-    .bg-text,
-    .hero-eq,
-    .ws-hero-banner h1,
-    .mission-starter {
+    .brand-badge,
+    .enquiry-banner h1,
+    .enquiry-question,
+    .story-prose,
+    .task-num-title,
+    .step-title,
+    .step-desc,
+    .step-prompt,
+    .ledger-item-title,
+    .ledger-reason-prompt,
+    .head-name,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .artifact-caption,
+    .archival-caption,
+    .mission-title-wrap h2,
+    .mission-eq,
+    .synthesis-header,
+    .cover-title-area h1,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .cert-box,
+    .cert-title {
       font-family: 'Lexend', 'Segoe UI', Arial, sans-serif !important;
       font-style: normal !important;
+      letter-spacing: 0.008em !important;
     }
-    .ws-hero-banner h1 {
-      font-size: 11.4pt !important;
-      letter-spacing: 0.01em !important;
-      line-height: 1.2 !important;
+    .enquiry-banner h1,
+    .mission-title-wrap h2 {
+      font-size: 10.6pt !important;
+      font-weight: 800 !important;
+      line-height: 1.18 !important;
     }
-    .hero-eq {
-      font-size: 8.6pt !important;
+    .enquiry-question,
+    .mission-eq {
+      font-size: 8.1pt !important;
       font-weight: 500 !important;
       font-style: normal !important;
     }
-    .bg-text {
-      font-size: 8.4pt !important;
+    .story-prose {
+      font-size: 8.2pt !important;
       line-height: 1.38 !important;
     }
     .q-item {
-      font-size: 8.5pt !important;
-      line-height: 1.26 !important;
+      font-size: 8.1pt !important;
+      font-weight: 700 !important;
+      line-height: 1.24 !important;
     }
-    .timeline-step-title {
-      font-size: 8pt !important;
-    }
-    .timeline-step-desc,
-    .timeline-step-q,
-    .task3-q-prompt,
-    .head-prompt,
-    .mission-starter {
+    .step-title,
+    .ledger-item-title,
+    .head-name {
       font-size: 7.7pt !important;
-      line-height: 1.26 !important;
+      font-weight: 800 !important;
     }
-    .mission-starter em {
+    .step-desc,
+    .step-prompt,
+    .ledger-reason-prompt,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .starter-hint {
+      font-size: 7.2pt !important;
+      line-height: 1.22 !important;
+    }
+    .wb-scaffold-strip em,
+    .starter-hint em,
+    .synthesis-header,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .howto-grid em {
       font-style: normal !important;
     }
-    .ruled-line {
+    .ruled-line,
+    .kc-ans-line {
       border-bottom: 1.15px solid #64748b !important;
     }
-    .ruled-lines-box .ruled-line {
-      min-height: 5.4mm;
-      max-height: 8.8mm;
+    .task-num-title,
+    .wb-card-head span:first-child {
+      font-size: 8.5pt !important;
     }
-    .task-heading {
-      font-size: 9.2pt !important;
-    }
-    .source-caption {
-      font-size: 7.4pt !important;
-      line-height: 1.25 !important;
+    .artifact-caption,
+    .archival-caption {
+      font-size: 7.1pt !important;
+      line-height: 1.22 !important;
     }
   
   </style>
@@ -931,7 +997,7 @@
 
       <div class="story-evidence-grid">
         <div class="archival-plate-box">
-          <img src="../assets/womens_land_army_harvest.jpg" class="archival-img" alt="Source A">
+          <img src="../assets/womens_land_army_harvest.jpg" class="archival-img" alt="Wartime watercolour painting of Women's Land Army workers resting beside a haystack with pitchforks">
           <p class="archival-caption"><strong>Source A (Wartime Watercolour):</strong> Women's Land Army workers in jumpers and breeches resting beside a haystack with pitchforks.</p>
         </div>
         <div class="story-text-box">
@@ -947,14 +1013,14 @@
         </div>
         <div class="artifact-detective-grid">
           <div class="artifact-container">
-            <img src="../assets/women_munitions_workers_inspecting_shells_1942.jpg" class="artifact-img" alt="Source B">
+            <img src="../assets/women_munitions_workers_inspecting_shells_1942.jpg" class="artifact-img" alt="Women munitions workers in overalls and headscarves inspecting metal artillery shells on a 1942 British factory line">
             <p class="artifact-caption"><strong>Source B (Photograph, 1942):</strong> Women factory workers carefully inspecting metal artillery shells on a wartime production line.</p>
           </div>
           <div class="detective-questions">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;In Sources A and B, the practical work clothes and equipment show that women...&rdquo;<br><strong>Word Bank:</strong> breeches &bull; pitchforks &bull; headscarves &bull; artillery shells</div>
             <div class="q-block">
               <p class="q-item">1. Look at Source A (the Land Army harvest watercolour) and Source B (munitions workers). What practical clothes and tools do you notice?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -962,7 +1028,6 @@
             <div class="q-block">
               <p class="q-item">2. Why would Britain’s food supply and air defence have struggled without millions of women stepping into these skilled jobs?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -1060,8 +1125,7 @@
         <div class="visual-investigation-grid">
           <div class="canvas-drawing-col">
             <div class="svg-showcase-slot">
-              
-    <svg viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <rect x="4" y="4" width="212" height="302" rx="6" fill="#f0fdf4" stroke="#166534" stroke-width="1.6"/>
       <rect x="4" y="4" width="212" height="23" rx="5" fill="#166534"/>
       <text x="110" y="19" text-anchor="middle" font-size="8.3" font-weight="900" fill="#ffffff" letter-spacing="0.4">FOUR VITAL WARTIME ROLES</text>
@@ -1101,6 +1165,7 @@
             <p class="canvas-subcaption">In 1945 even Princess Elizabeth trained as an ATS mechanic!</p>
           </div>
           <div class="investigation-ledger">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;Across farms, forests, factories, and military bases, women kept Britain supplied by...&rdquo;<br><strong>Word Bank:</strong> Land Girls &bull; Lumberjills &bull; Canary Girls &bull; ATA pilots</div>
             
             <div class="ledger-row">
               <div style="flex-shrink:0;">
@@ -1159,10 +1224,10 @@
                 <span class="head-badge">1</span>
                 <span class="head-name">&quot;Canary Girl&quot; Working a Munitions Night Shift</span>
               </div>
-              <p class="thought-prompt">What safety rules must you follow around explosive TNT powder that stains your skin yellow, and why are you proud of your work?</p>
+              <p class="thought-prompt">What hazards did women packing explosive TNT shells face, and why was their night-shift work crucial?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Working inside a wartime munitions factory, a Canary Girl faced...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1174,10 +1239,10 @@
                 <span class="head-badge">2</span>
                 <span class="head-name">Former City Typist Working as a Land Girl or Lumberjill</span>
               </div>
-              <p class="thought-prompt">How have your hands and daily routine changed moving from a city office to driving tractors or sawing timber?</p>
+              <p class="thought-prompt">How did daily life change for women who swapped city offices for tractors, cowsheds, and pine forests?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Moving from a city office to a wartime farm or forest meant...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1193,12 +1258,18 @@
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">Enquiry Answer: How did women’s work on farms and in factories keep Britain fighting?</p>
-          <div class="wb-scaffold-strip"><strong>Starter:</strong> <em>"Women kept Britain fighting during the Second World War by stepping into skilled, essential jobs across..."</em> • <strong>Word Bank:</strong> 1941 National Service Act  •  Land Girls  •  Canary Girls  •  radar and Spitfires</div>
+          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Women's work on farms, in forests, and in factories kept Britain fighting because...&rdquo;<br><strong>Historian Word Bank:</strong> 1941 National Service Act &bull; Land Girls &bull; Canary Girls &bull; ATA pilots</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
+          </div>
+          <div class="my-check-bar">
+            <span><strong>My Check:</strong></span>
+            <span>&#9744; Full sentences</span>
+            <span>&#9744; Word bank used</span>
+            <span>&#9744; Answered Enquiry Question</span>
           </div>
         </div>
       </div>

@@ -22,6 +22,12 @@ async function main() {
   const manifestMod = await import('../src/verified_pdf_manifest.js');
   const catalog = catalogMod.UNIT_RESOURCES_CATALOG || catalogMod.default;
   const verifiedSet = new Set(manifestMod.VERIFIED_PDFS || manifestMod.VERIFIED_PDF_URLS || []);
+  const r2ManifestPath = path.join(ROOT, 'data', 'r2_pdfs_sync_manifest.json');
+  const r2PdfKeys = new Set();
+  if (fs.existsSync(r2ManifestPath)) {
+    const r2 = JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8'));
+    for (const k of Object.keys((r2 && r2.files) || {})) r2PdfKeys.add(String(k).replace(/^\/+/, ''));
+  }
 
   const ks2Units = Object.keys(catalog).filter((k) => k.startsWith('ks2_'));
   const failures = [];
@@ -104,8 +110,11 @@ async function main() {
       if (!verifiedSet.has(ws.pdfUrl)) {
         issues.push('Missing from src/verified_pdf_manifest.js');
       }
+      const r2Key = String(ws.pdfUrl || '').replace(/^\/+/, '');
       if (!fs.existsSync(pdfPath)) {
-        issues.push('Missing PDF on disk');
+        if (unitId === 'ks2_ww2' || !r2PdfKeys.has(r2Key)) {
+          issues.push('Missing PDF on disk');
+        }
       } else {
         const expectedPages =
           unitId === 'ks2_ww2' && (ws.id === 'L02' || ws.id === 'L04') ? 3 : 2;

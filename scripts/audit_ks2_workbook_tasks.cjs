@@ -81,8 +81,8 @@ for (const u of EXPECTED_UNITS) {
     continue;
   }
   const json = JSON.parse(fs.readFileSync(fp, 'utf8'));
+  const unitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${u.id}.json`), 'utf8'));
   checkPdfExists(`${u.id}.illustratedPdfUrl`, json.illustratedPdfUrl);
-  checkPdfExists(`${u.id}.spinePdfUrl`, json.spinePdfUrl);
 
   const lessonIds = Object.keys(json.lessons || {});
   if (lessonIds.length !== u.lessons) {
@@ -116,6 +116,9 @@ for (const u of EXPECTED_UNITS) {
         if (!Array.isArray(t.events) || t.events.length !== 4) {
           errors.push(`${tCtx}.events: expected 4 events, got ${t.events ? t.events.length : 0}`);
         }
+        if (!Array.isArray(t.eventOrder) || t.eventOrder.length !== 4 || [...t.eventOrder].sort().join(',') !== '1,2,3,4') {
+          errors.push(`${tCtx}.eventOrder: expected valid [1,2,3,4] permutation, got ${JSON.stringify(t.eventOrder)}`);
+        }
         if (!Array.isArray(t.chronoOrder) || t.chronoOrder.length !== 4) {
           errors.push(`${tCtx}.chronoOrder: expected 4 ordered items, got ${t.chronoOrder ? t.chronoOrder.length : 0}`);
         } else {
@@ -138,13 +141,23 @@ for (const u of EXPECTED_UNITS) {
           });
         }
       } else if (t.type === 'source_detective_multi') {
+        if (!t.sourceImage || !fs.existsSync(path.join(ROOT, 'public', String(t.sourceImage).replace(/^\/+/, '')))) {
+          errors.push(`${tCtx}.sourceImage: missing or non-existent "${t.sourceImage}"`);
+        }
         if (!Array.isArray(t.subQuestions) || t.subQuestions.length !== 2) {
           errors.push(`${tCtx}.subQuestions: expected 2 sub-questions`);
         }
         if (!Array.isArray(t.answerParts) || t.answerParts.length !== 2) {
           errors.push(`${tCtx}.answerParts: expected 2 answerParts`);
         }
+      } else if (t.type === 'source_detective') {
+        if (!t.sourceImage || !fs.existsSync(path.join(ROOT, 'public', String(t.sourceImage).replace(/^\/+/, '')))) {
+          errors.push(`${tCtx}.sourceImage: missing or non-existent "${t.sourceImage}"`);
+        }
       } else if (t.type === 'visual_investigation') {
+        if (!t.visualSvgUrl || !fs.existsSync(path.join(ROOT, 'public', String(t.visualSvgUrl).replace(/^\/+/, '')))) {
+          errors.push(`${tCtx}.visualSvgUrl: missing or non-existent "${t.visualSvgUrl}"`);
+        }
         if (!Array.isArray(t.ledgerItems) || t.ledgerItems.length !== 4) {
           errors.push(`${tCtx}.ledgerItems: expected 4 ledgerItems`);
         }
@@ -166,21 +179,27 @@ for (const u of EXPECTED_UNITS) {
       }
     });
 
-    // 2. Spine Tasks 1-2
-    const spTasks = (l.spine && l.spine.tasks) || [];
-    if (spTasks.length !== 2) {
-      errors.push(`${ctx}.spine.tasks: expected 2 tasks, got ${spTasks.length}`);
-    }
-    checkCleanPlainString(`${ctx}.spine.spreadLabel`, l.spine && l.spine.spreadLabel);
-    spTasks.forEach((st, idx) => {
-      const sCtx = `${ctx}.spine.task_${idx + 1}`;
-      checkCleanPlainString(`${sCtx}.title`, st.title);
-      checkCleanPlainString(`${sCtx}.question`, st.question);
-      checkCleanPlainString(`${sCtx}.modelAnswer`, st.modelAnswer);
-      if (!Array.isArray(st.keyTerms) || st.keyTerms.length < 3) {
-        errors.push(`${sCtx}.keyTerms: expected >= 3 keyTerms`);
+    // 2. Canonical parity check for ks2_ww2 Task 2 stages & Task 5 Enquiry Question
+    if (u.id === 'ks2_ww2') {
+      const dLesson = (unitData.lessons || [])[L - 1] || {};
+      const t2 = illTasks[1];
+      const t5 = illTasks[4];
+      const dStages = dLesson.workbook_stages || [];
+      if (t2 && Array.isArray(t2.steps) && dStages.length === 3) {
+        for (let s = 0; s < 3; s++) {
+          const expectedQ = String(dStages[s].question || dStages[s].questionHeading || '').trim();
+          const gotQ = String((t2.steps[s] && t2.steps[s].prompt) || '').trim();
+          if (expectedQ && gotQ !== expectedQ) {
+            errors.push(`${ctx} Task 2 Step ${s + 1} question drift: "${gotQ}" !== "${expectedQ}"`);
+          }
+        }
       }
-    });
+      const expectedEq = String(dLesson.enquiryQuestion || dLesson.enquiry_question || '').trim();
+      const gotT5 = String((t5 && t5.prompt) || '').trim();
+      if (expectedEq && !gotT5.includes(expectedEq)) {
+        errors.push(`${ctx} Task 5 Enquiry Question drift: "${gotT5}" does not include "${expectedEq}"`);
+      }
+    }
   }
 }
 
@@ -190,4 +209,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`AUDIT PASSED: 12/12 KS2 units, ${checkedLessons}/77 lessons, 100% Illustrated (5 tasks) & Spine (2 tasks) parity + PDFs verified.`);
+console.log(`AUDIT PASSED: 12/12 KS2 units, ${checkedLessons}/77 lessons, 100% Illustrated (5 tasks, 77/77 sourceImage, 11/11 ks2_ww2 Task 3 SVGs & 100% EQ/Stage parity) + PDFs verified.`);

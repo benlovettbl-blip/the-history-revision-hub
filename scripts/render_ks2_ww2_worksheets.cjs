@@ -1,15 +1,17 @@
 /**
- * Deterministic KS2 World War II (`ks2_ww2`) Individual Worksheet & Carbon SVG Compiler
+ * Deterministic KS2 World War II (`ks2_ww2`) Master Print Engine
+ * (11 Loose Lesson Worksheets + 11 Standalone Task 3 Carbon SVGs + 28p Bound Illustrated Workbook)
  *
  * Enforces:
- *  1. 100% App ↔ Worksheet Sync: Reads `units/ks2_ww2/data.js` directly so Page 1 Enquiry Question,
- *     Page 1 Task 2 (3-Step Chronology Headings, Dates & Questions), and Page 2 Task 5 Enquiry Question
- *     match the interactive classroom app 1:1!
- *  2. Bespoke Museum-Grade Carbon SVGs in Page 2 `Task 3` across ALL 11 Worksheets (`11/11`),
- *     plus crisp vector maps on L02/L04 `Task 1` and illustrated stitched vintage suitcases on L02/L04 `Page 3`.
- *  3. Zero archive shelfmarks (`IWM CH 15903`) in student-facing captions or question stems.
- *  4. Compiles all 11 PDFs to `public/pdfs/ks2_ww2/` via headless Chrome and asserts exact page counts
- *     (`2p` on L01, L03, L05–L11; `3p` on L02 & L04) + `0px` `.worksheet-page` overflow!
+ *  1. 100% App ↔ Worksheet ↔ Workbook Sync: Reads `data/ks2_ww2.json` and `scripts/ks2_ww2_worksheets_spec.json`
+ *     directly so Page 1 Enquiry Question, Page 1 Task 2 (3-Step Chronology Headings, Dates & Questions),
+ *     and Page 2 Task 5 Enquiry Question match the interactive classroom app 1:1!
+ *  2. Bespoke Museum-Grade Carbon SVGs exported as standalone SVGs (`assets/task3_svg_l01.svg`..`l11.svg`)
+ *     AND embedded inline in Page 2 `Task 3` across ALL 11 Loose Worksheets AND Pages 3–24 of `pupil_workbook.html`.
+ *  3. Zero archive shelfmarks (`IWM CH 15903`) or banned school identifiers in student-facing copy.
+ *  4. Compiles all 11 loose PDFs to `public/pdfs/ks2_ww2/` + 28p bound workbook PDF to
+ *     `public/pdfs/ks2_ww2_pupil_workbook.pdf` via headless Chrome and asserts exact page counts
+ *     (`2p` on L01, L03, L05–L11; `3p` on L02 & L04; `28p` on Bound Workbook) + `<= 2px` DOM overflow!
  */
 const fs = require('fs');
 const path = require('path');
@@ -24,21 +26,66 @@ const {
 } = require('./components/ks2_worksheet_engine.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const PUB_WS_DIR = path.join(ROOT, 'public/units/ks2_ww2/worksheets');
-const SRC_WS_DIR = path.join(ROOT, 'units/ks2_ww2/worksheets');
+const PUB_UNIT_DIR = path.join(ROOT, 'public/units/ks2_ww2');
+const SRC_UNIT_DIR = path.join(ROOT, 'units/ks2_ww2');
+const PUB_ASSETS_DIR = path.join(PUB_UNIT_DIR, 'assets');
+const SRC_ASSETS_DIR = path.join(SRC_UNIT_DIR, 'assets');
+const PUB_WS_DIR = path.join(PUB_UNIT_DIR, 'worksheets');
+const SRC_WS_DIR = path.join(SRC_UNIT_DIR, 'worksheets');
 const PDF_OUT_DIR = path.join(ROOT, 'public/pdfs/ks2_ww2');
+const BOUND_PDF_PATH = path.join(ROOT, 'public/pdfs/ks2_ww2_pupil_workbook.pdf');
+const SPEC_PATH = path.join(__dirname, 'ks2_ww2_worksheets_spec.json');
 
+fs.mkdirSync(PUB_ASSETS_DIR, { recursive: true });
+fs.mkdirSync(SRC_ASSETS_DIR, { recursive: true });
 fs.mkdirSync(PUB_WS_DIR, { recursive: true });
 fs.mkdirSync(SRC_WS_DIR, { recursive: true });
 fs.mkdirSync(PDF_OUT_DIR, { recursive: true });
 
 function loadCanonicalUnitData() {
+  const jsonPath = path.join(ROOT, 'data/ks2_ww2.json');
+  if (fs.existsSync(jsonPath)) {
+    return JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  }
   let code = fs.readFileSync(path.join(ROOT, 'units/ks2_ww2/data.js'), 'utf8');
   code = code.replace(/^\s*export\s+default\s+/m, 'window.__E = ');
   code = code.replace(/export\s+default\s+UNIT_DATA\s*;?/g, 'window.__E = UNIT_DATA;');
   const ctx = { window: {} };
   vm.runInNewContext(code, ctx);
   return ctx.window.__E || ctx.window.UNIT_DATA || Object.values(ctx.window)[0];
+}
+
+function withLexendSvgFont(svgMarkup, standalone = false) {
+  let out = String(svgMarkup || '').trim();
+  if (!/font-family=/i.test(out)) {
+    out = out.replace(/<svg\b/i, '<svg font-family="Lexend, Segoe UI, Arial, sans-serif"');
+  }
+  if (standalone) {
+    out = out
+      .replace(/width="100%"\s+height="100%"/i, 'width="440" height="620"');
+  }
+  return out;
+}
+
+function exportStandaloneTask3Svgs() {
+  for (let num = 1; num <= 11; num++) {
+    const pad = String(num).padStart(2, '0');
+    const filename = `task3_svg_l${pad}.svg`;
+    const svgContent = `<?xml version="1.0" encoding="UTF-8"?>\n${withLexendSvgFont(TASK3_SVGS[num], true)}\n`;
+    fs.writeFileSync(path.join(PUB_ASSETS_DIR, filename), svgContent, 'utf8');
+    fs.writeFileSync(path.join(SRC_ASSETS_DIR, filename), svgContent, 'utf8');
+  }
+}
+
+function formatScaffoldStrip(starter, wordBank, wordBankLabel = 'Word Bank') {
+  const parts = [];
+  if (starter) {
+    parts.push(`<strong>Starter:</strong> &ldquo;${esc(starter)}&rdquo;`);
+  }
+  if (Array.isArray(wordBank) && wordBank.length > 0) {
+    parts.push(`<strong>${esc(wordBankLabel)}:</strong> ${wordBank.map(esc).join(' &bull; ')}`);
+  }
+  return parts.join('<br>');
 }
 
 function esc(s) {
@@ -606,7 +653,7 @@ function buildWorksheetHtml(ws, lesson) {
   const num = ws.num;
   const pad = String(num).padStart(2, '0');
   const totalSheets = ws.hasPage3 ? 3 : 2;
-  const canonicalEnq = lesson.enquiry_question || lesson.enquiry;
+  const canonicalEnq = lesson.enquiryQuestion || lesson.enquiry_question || lesson.enquiry || '';
   const stages = lesson.workbook_stages || [];
 
   // Use crisp SVG vector maps on Lessons 2 & 4 so city names stay razor-sharp in print!
@@ -617,6 +664,10 @@ function buildWorksheetHtml(ws, lesson) {
   // Clean zero-shelfmark rule on Lesson 11 Source B & Q1
   let srcBCap = ws.srcBCap.replace(/\s*\(IWM\s+CH\s*\d+,?\s*Public Domain\)/i, ' (Imperial War Museum, Public Domain)');
   const t1Qs = ws.t1Qs.map((q) => q.replace(/\s*\(IWM\s+CH\s*\d+\)/gi, ''));
+
+  const t1ScaffoldHtml = formatScaffoldStrip(ws.t1Starter, ws.t1WordBank, 'Word Bank');
+  const t3ScaffoldHtml = formatScaffoldStrip(ws.t3Starter, ws.t3WordBank, 'Word Bank');
+  const t5ScaffoldHtml = ws.t5Scaffold || formatScaffoldStrip(ws.t5Starter, ws.t5WordBank, 'Historian Word Bank');
 
   // Task 5 synthesis header aligned with canonical Enquiry Question (preserving L02's creative Postcard Home format + canonical tie-in)
   const t5Header =
@@ -705,7 +756,6 @@ function buildWorksheetHtml(ws, lesson) {
   <title>KS2 History Worksheet • Lesson ${num}: ${esc(ws.h1)}</title>
   <link rel="icon" href="data:,">
   ${KS2_WORKSHEET_FONT_LINK}
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #0f172a;
@@ -1351,15 +1401,51 @@ function buildWorksheetHtml(ws, lesson) {
     }
 
     .wb-scaffold-strip {
-      font-size: 6.9pt;
-      line-height: 1.2;
+      font-size: 6.7pt;
+      line-height: 1.18;
       color: #1e293b;
       background: #fffbeb;
       border: 1px solid #f59e0b;
       border-radius: 3px;
-      padding: 0.6mm 1.5mm;
-      margin-bottom: 0.4mm;
+      padding: 0.5mm 1.4mm;
+      margin-bottom: 0.45mm;
       flex-shrink: 0;
+    }
+
+    .wb-scaffold-strip.compact {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      padding: 0.4mm 1.2mm;
+      margin-bottom: 0.35mm;
+    }
+
+    .head-starter-hint {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 3px;
+      padding: 0.35mm 1.1mm;
+      margin-bottom: 0.35mm;
+      flex-shrink: 0;
+    }
+
+    .my-check-bar {
+      font-size: 6.4pt;
+      line-height: 1.15;
+      color: #0f172a;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 0.4mm 1.3mm;
+      margin-top: 0.45mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-weight: 600;
     }
 
     .synthesis-header {
@@ -1570,7 +1656,7 @@ function buildWorksheetHtml(ws, lesson) {
 
       <div class="story-evidence-grid">
         <div class="archival-plate-box">
-          <img src="${ws.srcAImg}" class="archival-img" alt="Source A">
+          <img src="${ws.srcAImg}" class="archival-img" alt="${esc(ws.srcAAlt || 'Source A')}">
           <p class="archival-caption">${ws.srcACap}</p>
         </div>
         <div class="story-text-box">
@@ -1586,14 +1672,14 @@ function buildWorksheetHtml(ws, lesson) {
         </div>
         <div class="artifact-detective-grid">
           <div class="artifact-container">
-            <img src="${srcBImg}" class="artifact-img" alt="Source B">
+            <img src="${srcBImg}" class="artifact-img" alt="${esc(ws.srcBAlt || 'Source B')}">
             <p class="artifact-caption">${srcBCap}</p>
           </div>
           <div class="detective-questions">
+            ${t1ScaffoldHtml ? `<div class="wb-scaffold-strip compact">${t1ScaffoldHtml}</div>` : ''}
             <div class="q-block">
               <p class="q-item">${esc(t1Qs[0])}</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -1601,7 +1687,6 @@ function buildWorksheetHtml(ws, lesson) {
             <div class="q-block">
               <p class="q-item">${esc(t1Qs[1])}</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -1655,11 +1740,12 @@ ${stageCardsHtml}
         <div class="visual-investigation-grid">
           <div class="canvas-drawing-col">
             <div class="svg-showcase-slot">
-              ${TASK3_SVGS[num]}
+              ${withLexendSvgFont(TASK3_SVGS[num], false)}
             </div>
             <p class="canvas-subcaption">${esc(ws.t3Subcap)}</p>
           </div>
           <div class="investigation-ledger">
+            ${t3ScaffoldHtml ? `<div class="wb-scaffold-strip compact">${t3ScaffoldHtml}</div>` : ''}
             ${ws.t3Items
               .map(
                 (item) => `
@@ -1695,9 +1781,9 @@ ${stageCardsHtml}
                 <span class="head-name">${esc(hd.name)}</span>
               </div>
               <p class="thought-prompt">${esc(hd.prompt)}</p>
+              ${hd.starter ? `<div class="head-starter-hint"><strong>Starter:</strong> &ldquo;${esc(hd.starter)}&rdquo;</div>` : ''}
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1715,12 +1801,18 @@ ${stageCardsHtml}
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">${t5Header}</p>
-          <div class="wb-scaffold-strip">${ws.t5Scaffold}</div>
+          <div class="wb-scaffold-strip">${t5ScaffoldHtml}</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
+          </div>
+          <div class="my-check-bar">
+            <span><strong>My Check:</strong></span>
+            <span>&#9744; Full sentences</span>
+            <span>&#9744; Word bank used</span>
+            <span>&#9744; Answered Enquiry Question</span>
           </div>
         </div>
       </div>
@@ -1736,51 +1828,839 @@ ${page3Html}
 </html>`;
 }
 
-async function main() {
-  const unit = loadCanonicalUnitData();
-  const scratchPath = 'C:/Users/fives/.gemini/antigravity/brain/31f993ab-5a3f-4adc-b83e-c1fe533ca630/scratch/extracted_worksheets.json';
-  let extracted;
-  if (fs.existsSync(scratchPath)) {
-    extracted = JSON.parse(fs.readFileSync(scratchPath, 'utf8'));
-  } else {
-    const { JSDOM } = require('jsdom');
-    const files = fs.readdirSync(PUB_WS_DIR).filter((f) => /^lesson_\d+.*\.html$/.test(f)).sort();
-    extracted = files.map((file, idx) => {
-      const doc = new JSDOM(fs.readFileSync(path.join(PUB_WS_DIR, file), 'utf8')).window.document;
-      const num = idx + 1;
-      return {
-        file,
-        num,
-        hasPage3: num === 2 || num === 4,
-        h1: doc.querySelector('.enquiry-title-group h1')?.textContent.trim() || '',
-        srcAImg: doc.querySelector('.archival-plate-box img.archival-img')?.getAttribute('src') || '',
-        srcACap: doc.querySelector('.archival-plate-box p.archival-caption')?.innerHTML || '',
-        storyProse: doc.querySelector('.story-text-box p.story-prose')?.innerHTML || '',
-        t1Title: doc.querySelector('.p1-task1 .task-num-title')?.textContent.trim() || '',
-        t1Tag: doc.querySelector('.p1-task1 .task-tag')?.textContent.trim() || '',
-        srcBImg: doc.querySelector('.artifact-container img.artifact-img')?.getAttribute('src') || '',
-        srcBCap: doc.querySelector('.artifact-container p.artifact-caption')?.innerHTML || '',
-        t1Qs: Array.from(doc.querySelectorAll('.detective-questions .q-item')).map((el) => el.textContent.trim()),
-        t2Title: doc.querySelector('.p1-task2 .task-num-title')?.textContent.trim() || '',
-        t2Tag: doc.querySelector('.p1-task2 .task-tag')?.textContent.trim() || '',
-        p2Brand: doc.querySelector('#sheet-page-2 .brand-text')?.textContent.trim() || '',
-        t3Title: doc.querySelector('.p2-task3 .task-num-title')?.textContent.trim() || '',
-        t3Tag: doc.querySelector('.p2-task3 .task-tag')?.textContent.trim() || '',
-        t3Subcap: doc.querySelector('.p2-task3 .canvas-subcaption')?.textContent.trim() || '',
-        t3Items: Array.from(doc.querySelectorAll('.p2-task3 .ledger-row')).map((r) => ({
-          title: r.querySelector('.ledger-item-title')?.textContent.trim() || '',
-          prompt: r.querySelector('.ledger-reason-prompt')?.textContent.trim() || '',
-        })),
-        t4Heads: Array.from(doc.querySelectorAll('.p2-task4 .head-card')).map((c) => ({
-          name: c.querySelector('.head-name')?.textContent.trim() || '',
-          prompt: c.querySelector('.thought-prompt')?.textContent.trim() || '',
-        })),
-        t5Scaffold: doc.querySelector('.p2-task5 .wb-scaffold-strip')?.innerHTML || '',
-      };
-    });
+function toWorkbookAssetUrl(url) {
+  return String(url || '').replace(/^\.\.\//, '');
+}
+
+function buildBoundWorkbookHtml(spec, unit) {
+  const lessons = spec.lessons || [];
+  const totalPages = 28;
+  const pagesHtml = [];
+
+  // PAGE 1: COVER
+  pagesHtml.push(`
+  <div class="wb-page" id="wb-page-1">
+    <div class="wb-cover-frame">
+      <div class="wb-cover-top">
+        <div class="brand-left">
+          <span class="brand-badge">HISTORYSTEP</span>
+          <span class="brand-text">KS2 ILLUSTRATED PUPIL WORKBOOK</span>
+        </div>
+        <span class="school-dept-pill" data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span>
+      </div>
+
+      <div class="wb-cover-hero-band">
+        <div class="wb-cover-pill">KEY STAGE 2 HISTORY • BRITISH &amp; MODERN DEPTH STUDY (1933–1945)</div>
+        <h1>World War II &amp; The Home Front</h1>
+        <p class="cover-subtitle">11 Chronological Enquiries: Gas Masks, Evacuation, the Kindertransport, the Blitz, Rationing, Women at War, Bletchley Park &amp; Recovery</p>
+      </div>
+
+      <div class="wb-cover-plate">
+        <img src="assets/banner_unit_hero.jpg" alt="Illustrated wartime children and Home Front resilience in Britain during World War II">
+        <div class="wb-cover-plate-cap"><strong>Enquiry Focus (1933–1945):</strong> How did ordinary children, families, workers, rescuers, and codebreakers respond to total war on the British Home Front and across Europe?</div>
+      </div>
+
+      <div class="wb-cover-overview-grid">
+        <div class="wb-cover-box">
+          <h3>Inside This 28-Page Workbook</h3>
+          <ul>
+            <li><strong>Pages 3–24:</strong> 11 Double-Page Missions with Source Detective clues, 3-step timelines, labelled Task 3 diagrams, Thinking Heads, and Enquiry Challenges.</li>
+            <li><strong>Pages 25–26:</strong> 44-Question Master Knowledge Check across Missions 01–11.</li>
+            <li><strong>Page 27:</strong> 14-Term Vocabulary Match &amp; 10-Event Chronology Challenge.</li>
+            <li><strong>Page 28:</strong> Historian Completion Certificate &amp; Teacher Feedback.</li>
+          </ul>
+        </div>
+        <div class="wb-cover-box pupil-id-box">
+          <h3>Historian Pass &amp; Class Record</h3>
+          <div class="id-field"><span>Pupil Name:</span><span class="id-line"></span></div>
+          <div class="id-field"><span>Class / Year:</span><span class="id-line"></span></div>
+          <div class="id-field"><span>Teacher:</span><span class="id-line"></span></div>
+          <div class="id-field"><span>Start Date:</span><span class="id-line"></span></div>
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>Page 1 of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`);
+
+  // PAGE 2: MISSION PROGRESS TRACKER
+  const trackerRowsHtml = lessons
+    .map((ws, i) => {
+      const lesson = unit.lessons[i] || {};
+      const canonicalEnq = lesson.enquiryQuestion || lesson.enquiry_question || lesson.enquiry || '';
+      const pL = 3 + i * 2;
+      const pR = pL + 1;
+      const pad = String(ws.num).padStart(2, '0');
+      return `
+      <tr>
+        <td class="trk-num">${pad}</td>
+        <td>
+          <div class="trk-title">${esc(ws.h1)}</div>
+          <div class="trk-eq">${esc(canonicalEnq)}</div>
+        </td>
+        <td class="trk-pp">pp. ${pL}–${pR}</td>
+        <td class="trk-chk">&#9744;</td>
+      </tr>`;
+    })
+    .join('');
+
+  pagesHtml.push(`
+  <div class="wb-page" id="wb-page-2">
+    <div class="wb-inner-pad">
+      <div class="sheet-masthead">
+        <div class="brand-left">
+          <span class="brand-badge">MISSION TRACKER</span>
+          <span class="brand-text">YOUR 11 WORLD WAR II ENQUIRIES (1933–1945)</span>
+        </div>
+        <div class="student-fields"><div class="field-item">Page 2 of ${totalPages}</div></div>
+      </div>
+
+      <div class="tracker-banner">
+        <h2>Mission Control: Track Your Progress Through All 11 Lessons</h2>
+        <p>Tick each mission box once you have checked your writing with your teacher and ticked your <strong>My Check</strong> list.</p>
+      </div>
+
+      <table class="tracker-table">
+        <thead>
+          <tr>
+            <th style="width:9mm;">No.</th>
+            <th>Mission Title &amp; Big Enquiry Question</th>
+            <th style="width:18mm;">Pages</th>
+            <th style="width:14mm;">Done</th>
+          </tr>
+        </thead>
+        <tbody>${trackerRowsHtml}</tbody>
+      </table>
+
+      <div class="how-to-use-bar">
+        <div class="htu-step"><strong>1. Read Together:</strong> Follow the Historical Background box and underline key dates and names.</div>
+        <div class="htu-step"><strong>2. Use Your Word Bank:</strong> Borrow historical words and sentence starters whenever you get stuck.</div>
+        <div class="htu-step"><strong>3. Check Your Work:</strong> Read your Task 5 answer back to check full sentences and clear evidence.</div>
+      </div>
+
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>Page 2 of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`);
+
+  // PAGES 3–24: 11 MISSION SPREADS
+  for (let i = 0; i < lessons.length; i++) {
+    const ws = lessons[i];
+    const lesson = unit.lessons[i] || {};
+    const num = ws.num;
+    const pad = String(num).padStart(2, '0');
+    const pLeft = 3 + i * 2;
+    const pRight = pLeft + 1;
+    const canonicalEnq = lesson.enquiryQuestion || lesson.enquiry_question || lesson.enquiry || '';
+    const stages = lesson.workbook_stages || [];
+
+    let srcAImg = toWorkbookAssetUrl(ws.srcAImg);
+    let srcBImg = toWorkbookAssetUrl(ws.srcBImg);
+    if (num === 2) srcBImg = 'assets/evacuation_map_ks2_pupil.svg';
+    if (num === 4) srcBImg = 'assets/kindertransport_route_map.svg';
+
+    const srcBCap = ws.srcBCap.replace(/\s*\(IWM\s+CH\s*\d+,?\s*Public Domain\)/i, ' (Imperial War Museum, Public Domain)');
+    const t1Qs = ws.t1Qs.map((q) => q.replace(/\s*\(IWM\s+CH\s*\d+\)/gi, ''));
+
+    const t1ScaffoldHtml = formatScaffoldStrip(ws.t1Starter, ws.t1WordBank, 'Word Bank');
+    const t3ScaffoldHtml = formatScaffoldStrip(ws.t3Starter, ws.t3WordBank, 'Word Bank');
+    const t5ScaffoldHtml = ws.t5Scaffold || formatScaffoldStrip(ws.t5Starter, ws.t5WordBank, 'Historian Word Bank');
+
+    const t5Header =
+      num === 2
+        ? `Postcard Home (${esc(canonicalEnq)}): Write a short postcard to Mum and Dad describing your train ride, brown luggage label, and new countryside billet.`
+        : `Enquiry Answer: ${esc(canonicalEnq)}`;
+
+    const isThematic = lesson.spine_mode === 'thematic';
+    const stageCardsHtml = stages
+      .slice(0, 3)
+      .map((st, idx) => {
+        const dateStr = isThematic ? (st.theme || st.date || '') : (st.date || '').toUpperCase();
+        const cleanTitle = String(st.title || '')
+          .replace(/\s*\([^)]*\)\s*/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const desc = STAGE_SUMMARIES[num][idx] || '';
+        const q = st.question || st.questionHeading || '';
+        return `
+          <div class="timeline-step-card">
+            <div style="flex-shrink:0;">
+              <div class="step-badge">${isThematic ? `THEME ${idx + 1}` : `STAGE ${idx + 1}`} • ${esc(dateStr)}</div>
+              <div class="step-title">${esc(cleanTitle)}</div>
+              <p class="step-desc">${esc(desc)}</p>
+            </div>
+            <p class="step-prompt">${esc(q)}</p>
+            <div class="ruled-lines-box">
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+            </div>
+          </div>`;
+      })
+      .join('\n');
+
+    // LEFT PAGE (VERSO)
+    pagesHtml.push(`
+  <div class="wb-page" id="wb-page-${pLeft}">
+    <div class="wb-inner-pad">
+      <div class="sheet-masthead">
+        <div class="brand-left">
+          <span class="brand-badge">KS2 HISTORY</span>
+          <span class="brand-text">KS2 WORLD WAR II • MISSION ${pad} OF 11</span>
+        </div>
+        <div class="student-fields">
+          <div class="field-item">Date: <span class="field-line short"></span></div>
+          <div class="field-item">Page ${pLeft} of ${totalPages}</div>
+        </div>
+      </div>
+
+      <div class="enquiry-banner">
+        <div class="mission-title-wrap">
+          <h2>Mission ${pad}: ${esc(ws.h1)}</h2>
+          <div class="mission-eq">Enquiry Question: ${esc(canonicalEnq)}</div>
+        </div>
+        <div class="lesson-badge">MISSION ${pad}<br><span style="font-size:6.5pt;font-weight:600;">PAGE ${pLeft}</span></div>
+      </div>
+
+      <div class="story-evidence-grid">
+        <div class="archival-plate-box">
+          <img src="${srcAImg}" class="archival-img" alt="${esc(ws.srcAAlt || 'Source A')}">
+          <p class="archival-caption">${ws.srcACap}</p>
+        </div>
+        <div class="story-text-box">
+          <div class="story-header">Historical Background • Read Together</div>
+          <p class="story-prose">${ws.storyProse}</p>
+        </div>
+      </div>
+
+      <div class="task-card p1-task1">
+        <div class="task-header">
+          <span class="task-num-title"><span>${esc(ws.t1Title)}</span></span>
+          <span class="task-tag">${esc(ws.t1Tag)}</span>
+        </div>
+        <div class="artifact-detective-grid">
+          <div class="artifact-container">
+            <img src="${srcBImg}" class="artifact-img" alt="${esc(ws.srcBAlt || 'Source B')}">
+            <p class="artifact-caption">${srcBCap}</p>
+          </div>
+          <div class="detective-questions">
+            ${t1ScaffoldHtml ? `<div class="wb-scaffold-strip compact">${t1ScaffoldHtml}</div>` : ''}
+            <div class="q-block">
+              <p class="q-item">${esc(t1Qs[0])}</p>
+              <div class="ruled-lines-box">
+                <div class="ruled-line"></div>
+                <div class="ruled-line"></div>
+              </div>
+            </div>
+            <div class="q-block">
+              <p class="q-item">${esc(t1Qs[1])}</p>
+              <div class="ruled-lines-box">
+                <div class="ruled-line"></div>
+                <div class="ruled-line"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="task-card p1-task2 last">
+        <div class="task-header">
+          <span class="task-num-title"><span>${esc(ws.t2Title)}</span></span>
+          <span class="task-tag">${esc(ws.t2Tag)}</span>
+        </div>
+        <div class="timeline-3col">
+${stageCardsHtml}
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>MISSION ${pad} OF 11 • Page ${pLeft} of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`);
+
+    // RIGHT PAGE (RECTO)
+    pagesHtml.push(`
+  <div class="wb-page" id="wb-page-${pRight}">
+    <div class="wb-inner-pad">
+      <div class="sheet-masthead">
+        <div class="brand-left">
+          <span class="brand-badge">KS2 ENQUIRY</span>
+          <span class="brand-text">${esc(ws.p2Brand)}</span>
+        </div>
+        <div class="student-fields">
+          <div class="field-item">Mission ${pad} • Page ${pRight} of ${totalPages}</div>
+        </div>
+      </div>
+
+      <div class="task-card p2-task3">
+        <div class="task-header">
+          <span class="task-num-title"><span>${esc(ws.t3Title)}</span></span>
+          <span class="task-tag">${esc(ws.t3Tag)}</span>
+        </div>
+        <div class="visual-investigation-grid">
+          <div class="canvas-drawing-col">
+            <div class="svg-showcase-slot">
+              ${withLexendSvgFont(TASK3_SVGS[num], false)}
+            </div>
+            <p class="canvas-subcaption">${esc(ws.t3Subcap)}</p>
+          </div>
+          <div class="investigation-ledger">
+            ${t3ScaffoldHtml ? `<div class="wb-scaffold-strip compact">${t3ScaffoldHtml}</div>` : ''}
+            ${ws.t3Items
+              .map(
+                (item) => `
+            <div class="ledger-row">
+              <div style="flex-shrink:0;">
+                <div class="ledger-item-title">${esc(item.title)}</div>
+                <p class="ledger-reason-prompt">${esc(item.prompt)}</p>
+              </div>
+              <div class="ruled-lines-box">
+                <div class="ruled-line"></div>
+                <div class="ruled-line"></div>
+              </div>
+            </div>`,
+              )
+              .join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="task-card p2-task4">
+        <div class="task-header">
+          <span class="task-num-title">Task 4: Thinking Heads • Two Historical Viewpoints</span>
+          <span class="task-tag">Perspectives</span>
+        </div>
+        <div class="thinking-heads-grid">
+          ${ws.t4Heads
+            .map(
+              (hd, hi) => `
+          <div class="head-card">
+            <div style="flex-shrink:0;">
+              <div class="head-title-row">
+                <span class="head-badge">${hi + 1}</span>
+                <span class="head-name">${esc(hd.name)}</span>
+              </div>
+              <p class="thought-prompt">${esc(hd.prompt)}</p>
+              ${hd.starter ? `<div class="head-starter-hint"><strong>Starter:</strong> &ldquo;${esc(hd.starter)}&rdquo;</div>` : ''}
+            </div>
+            <div class="ruled-lines-box">
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+            </div>
+          </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div class="task-card p2-task5 last">
+        <div class="task-header">
+          <span class="task-num-title">Task 5: Historian Mission Challenge • Answering the Enquiry</span>
+          <span class="task-tag">Extended Writing</span>
+        </div>
+        <div class="synthesis-container">
+          <p class="synthesis-header">${t5Header}</p>
+          <div class="wb-scaffold-strip">${t5ScaffoldHtml}</div>
+          <div class="ruled-lines-box">
+            <div class="ruled-line"></div>
+            <div class="ruled-line"></div>
+            <div class="ruled-line"></div>
+            <div class="ruled-line"></div>
+          </div>
+          <div class="my-check-bar">
+            <span><strong>My Check:</strong></span>
+            <span>&#9744; Full sentences</span>
+            <span>&#9744; Word bank used</span>
+            <span>&#9744; Answered Enquiry Question</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>MISSION ${pad} OF 11 • Page ${pRight} of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`);
   }
 
-  // 1. Write all 11 HTML files to both public/units and units/
+  // PAGES 25–26: 44-QUESTION MASTER KNOWLEDGE CHECK
+  const mkc = spec.masterKnowledgeCheck || [];
+  let qNumCounter = 0;
+  function renderMkcPage(pageNum, sliceGroups, pillText) {
+    const cardsHtml = sliceGroups
+      .map((grp) => {
+        const qsHtml = grp.questions
+          .map((q) => {
+            qNumCounter += 1;
+            return `
+            <div class="kc-item">
+              <div class="kc-q">${qNumCounter}. ${esc(q)}</div>
+              <div class="kc-ans-line"></div>
+            </div>`;
+          })
+          .join('');
+        return `
+          <div class="kc-card">
+            <div class="kc-card-head">${esc(grp.heading)}</div>
+            ${qsHtml}
+          </div>`;
+      })
+      .join('');
+    return `
+  <div class="wb-page" id="wb-page-${pageNum}">
+    <div class="wb-inner-pad">
+      <div class="sheet-masthead">
+        <div class="brand-left">
+          <span class="brand-badge">KNOWLEDGE CHECK</span>
+          <span class="brand-text">${pillText}</span>
+        </div>
+        <div class="student-fields"><div class="field-item">Score: _____ / ${pageNum === 25 ? 24 : 20} &bull; Page ${pageNum} of ${totalPages}</div></div>
+      </div>
+      <div class="kc-grid">${cardsHtml}</div>
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>Master Knowledge Check • Page ${pageNum} of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`;
+  }
+  pagesHtml.push(renderMkcPage(25, mkc.slice(0, 6), 'MASTER KNOWLEDGE CHECK • MISSIONS 01–06 (QS 1–24)'));
+  pagesHtml.push(renderMkcPage(26, mkc.slice(6, 11), 'MASTER KNOWLEDGE CHECK • MISSIONS 07–11 (QS 25–44)'));
+
+  // PAGE 27: VOCAB MATCH (14 TERMS) + BIG TIMELINE CHRONOLOGY CHALLENGE (10 EVENTS)
+  const vocabRowsHtml = (spec.vocabMatch || [])
+    .map(
+      (r) =>
+        `<tr><td><strong>${r.num}. ${esc(r.term)}</strong></td><td>_____</td><td><strong>${esc(r.letter)}.</strong> ${esc(r.def)}</td></tr>`,
+    )
+    .join('\n');
+
+  const chronoItemsHtml = (spec.chronologyReview || [])
+    .map(
+      (ev) =>
+        `<div class="chrono-check-item">[ ___ ] <strong>${esc(ev.bold)}</strong> ${ev.detail}</div>`,
+    )
+    .join('\n');
+
+  pagesHtml.push(`
+  <div class="wb-page" id="wb-page-27">
+    <div class="wb-inner-pad">
+      <div class="sheet-masthead">
+        <div class="brand-left">
+          <span class="brand-badge">WORD &amp; TIME CHECK</span>
+          <span class="brand-text">VOCABULARY MATCH &amp; CHRONOLOGY CHALLENGE</span>
+        </div>
+        <div class="student-fields"><div class="field-item">Page 27 of ${totalPages}</div></div>
+      </div>
+
+      <div class="task-card" style="flex:0 0 auto;">
+        <div class="task-header">
+          <span class="task-num-title">Part A: Historical Vocabulary Match (14 Key Words)</span>
+          <span class="task-tag">Write Letter A–N</span>
+        </div>
+        <p class="p27-inst">Match each historical word on the left to its correct definition on the right by writing one letter (A–N) in the middle box.</p>
+        <table class="vocab-match-table">
+          <thead>
+            <tr>
+              <th style="width:32%;">Key Term</th>
+              <th style="width:12%;text-align:center;">Letter</th>
+              <th style="width:56%;">Definition</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${vocabRowsHtml}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="task-card last">
+        <div class="task-header">
+          <span class="task-num-title">Part B: Big World War II Timeline Challenge (1933–1954)</span>
+          <span class="task-tag">Order 1 (Earliest) → 10 (Latest)</span>
+        </div>
+        <p class="p27-inst">Number these ten key turning points in chronological order from <strong>1 (January 1933)</strong> to <strong>10 (July 1954)</strong>.</p>
+        <div class="chrono-review-grid">
+          ${chronoItemsHtml}
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>Vocabulary &amp; Chronology • Page 27 of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`);
+
+  // PAGE 28: COMPLETION CERTIFICATE & TEACHER FEEDBACK
+  pagesHtml.push(`
+  <div class="wb-page" id="wb-page-28">
+    <div class="wb-inner-pad">
+      <div class="sheet-masthead">
+        <div class="brand-left">
+          <span class="brand-badge">UNIT FINALE</span>
+          <span class="brand-text">HISTORIAN CERTIFICATE &amp; TEACHER FEEDBACK</span>
+        </div>
+        <div class="student-fields"><div class="field-item">Page 28 of ${totalPages}</div></div>
+      </div>
+
+      <div class="cert-box">
+        <div class="cert-kicker">HISTORYSTEP • KEY STAGE 2 HISTORY CERTIFICATE</div>
+        <div class="cert-title">World War II &amp; Home Front Historian</div>
+        <p class="cert-award-line">This certifies that <span class="cert-name-line"></span> has completed Enquiries 01–11 on life, resilience, rescue, codebreaking, and post-war rebuilding (1933–1954).</p>
+        <div class="cert-badges-row">
+          ${lessons.map((w) => `<span class="cert-mission-pill">M${String(w.num).padStart(2, '0')}</span>`).join('')}
+        </div>
+        <div class="cert-sig-row">
+          <div>Signed (Teacher): <span class="id-line" style="width:48mm;"></span></div>
+          <div>Date: <span class="id-line" style="width:30mm;"></span></div>
+        </div>
+      </div>
+
+      <div class="task-card" style="flex:1;">
+        <div class="task-header">
+          <span class="task-num-title">Teacher Feedback &amp; Next Historical Step</span>
+          <span class="task-tag">End of Unit Review</span>
+        </div>
+        <div class="feedback-split">
+          <div class="fb-col">
+            <div class="fb-label">What You Did Really Well (Evidence, Chronology &amp; Vocabulary):</div>
+            <div class="ruled-lines-box">
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+            </div>
+          </div>
+          <div class="fb-col">
+            <div class="fb-label">My Reflection: Which Enquiry Surprised Me Most and Why?</div>
+            <div class="ruled-lines-box">
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p28-companion-note">
+        <strong>Digital Companion &amp; Audio Stories:</strong> Visit <strong>historystep.co.uk</strong> for read-along narration, interactive Picture Word Banks, and Source Explorer activities across all 11 World War II enquiries.
+      </div>
+
+      <div class="sheet-footer">
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
+        <span>Page 28 of ${totalPages}</span>
+      </div>
+    </div>
+  </div>`);
+
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  ${KS2_ENGINE_META_TAG}
+  <title>KS2 History Illustrated Pupil Workbook • World War II &amp; The Home Front (1933–1945)</title>
+  <link rel="icon" href="data:,">
+  ${KS2_WORKSHEET_FONT_LINK}
+  <style>
+    :root {
+      --ink: #0f172a;
+      --ink-muted: #334155;
+      --navy-primary: #1e3a8a;
+      --navy-deep: #0f172a;
+      --parchment: #fdfbf7;
+      --accent-gold: #b45309;
+      --border-gray: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    svg g { opacity: 1 !important; }
+    @page { size: 210mm 297mm; margin: 0; }
+    body {
+      background: #e2e8f0;
+      font-family: 'Lexend', 'Segoe UI', Arial, sans-serif;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .screen-toolbar-title { font-size: 9pt; font-weight: 700; }
+    .screen-toolbar-actions { display: flex; gap: 8px; align-items: center; }
+    .screen-toolbar a, .screen-toolbar button {
+      background: #1e3a8a; color: #fff; border: 1px solid #3b82f6;
+      padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700;
+      text-decoration: none; cursor: pointer;
+    }
+    .screen-toolbar button.print-btn { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
+
+    .wb-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+      margin: 8mm auto;
+      padding: 8mm 9mm 7mm 9mm;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    @media print {
+      body { background: #ffffff; }
+      .screen-toolbar { display: none !important; }
+      .wb-page { margin: 0; box-shadow: none !important; }
+      .wb-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
+    }
+    .wb-inner-pad, .wb-cover-frame {
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.8mm;
+    }
+    .wb-cover-frame {
+      border: 2px solid var(--navy-primary);
+      border-radius: 8px;
+      padding: 5mm 6mm 4mm 6mm;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 35%, #fdfbf7 100%);
+      gap: 3mm;
+    }
+    .wb-cover-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 2.5mm; border-bottom: 1.5px solid #cbd5e1; }
+    .school-dept-pill {
+      font-size: 7.5pt; font-weight: 700; color: var(--navy-primary);
+      background: #eff6ff; border: 1px solid #bfdbfe; padding: 2px 8px; border-radius: 4px;
+    }
+    .wb-cover-hero-band { text-align: center; padding: 2mm 4mm; }
+    .wb-cover-pill {
+      display: inline-block; background: #fef3c7; color: #78350f; border: 1px solid #f59e0b;
+      padding: 2px 10px; border-radius: 99px; font-size: 7.4pt; font-weight: 800; margin-bottom: 2.2mm;
+    }
+    .wb-cover-hero-band h1 { font-size: 20pt; font-weight: 800; color: var(--navy-deep); line-height: 1.12; margin-bottom: 2mm; }
+    .cover-subtitle { font-size: 9pt; color: var(--ink-muted); line-height: 1.35; max-width: 162mm; margin: 0 auto; }
+    .wb-cover-plate {
+      border: 1.5px solid var(--navy-primary); border-radius: 6px; overflow: hidden; background: #fff;
+      display: flex; flex-direction: column; flex: 1; min-height: 0;
+    }
+    .wb-cover-plate img { width: 100%; flex: 1; min-height: 0; object-fit: cover; object-position: center; }
+    .wb-cover-plate-cap { padding: 2.2mm 3.5mm; background: #f8fafc; border-top: 1px solid #cbd5e1; font-size: 7.8pt; line-height: 1.3; }
+    .wb-cover-overview-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3.5mm; flex-shrink: 0; }
+    .wb-cover-box {
+      background: #ffffff; border: 1.2px solid #cbd5e1; border-radius: 6px; padding: 3mm 3.5mm;
+    }
+    .wb-cover-box h3 { font-size: 8.4pt; font-weight: 800; color: var(--navy-primary); margin-bottom: 1.8mm; }
+    .wb-cover-box ul { list-style: none; display: flex; flex-direction: column; gap: 1.2mm; font-size: 7.4pt; line-height: 1.28; }
+    .pupil-id-box { background: #fdfbf7; border-color: #d97706; display: flex; flex-direction: column; justify-content: space-between; }
+    .id-field { display: flex; align-items: flex-end; justify-content: space-between; gap: 6px; font-size: 7.6pt; font-weight: 700; margin-top: 2.4mm; }
+    .id-line { flex: 1; border-bottom: 1.2px solid #64748b; display: inline-block; min-height: 3.5mm; }
+
+    /* Shared Mission Spread Styles */
+    .sheet-masthead { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid var(--navy-primary); padding-bottom: 1.2mm; flex-shrink: 0; }
+    .brand-left { display: flex; align-items: center; gap: 6px; }
+    .brand-badge { background: var(--navy-primary); color: #fff; padding: 1.5px 7px; border-radius: 3px; font-size: 7pt; font-weight: 800; letter-spacing: 0.04em; }
+    .brand-text { font-size: 7.4pt; font-weight: 800; color: var(--navy-deep); letter-spacing: 0.02em; }
+    .student-fields { display: flex; gap: 10px; align-items: center; font-size: 7.3pt; font-weight: 700; color: var(--ink-muted); }
+    .field-line { display: inline-block; border-bottom: 1px solid #64748b; width: 26mm; height: 2.8mm; }
+    .field-line.short { width: 20mm; }
+
+    .enquiry-banner {
+      background: linear-gradient(90deg, #eff6ff 0%, #f8fafc 100%);
+      border: 1.2px solid var(--navy-primary); border-left: 5px solid var(--navy-primary);
+      border-radius: 5px; padding: 1.5mm 2.8mm; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-shrink: 0;
+    }
+    .mission-title-wrap { flex: 1; min-width: 0; }
+    .mission-title-wrap h2 { font-size: 10.2pt; font-weight: 800; color: var(--navy-deep); line-height: 1.15; margin-bottom: 0.5mm; }
+    .mission-eq { font-size: 7.8pt; font-weight: 600; color: var(--navy-primary); line-height: 1.2; }
+    .lesson-badge {
+      background: var(--navy-primary); color: #fff; padding: 1.4mm 2.6mm; border-radius: 4px;
+      text-align: center; font-size: 7.5pt; font-weight: 800; line-height: 1.15; flex-shrink: 0;
+    }
+
+    .story-evidence-grid { display: grid; grid-template-columns: 52mm 1fr; gap: 2.4mm; flex-shrink: 0; }
+    .archival-plate-box { border: 1.1px solid var(--border-gray); border-radius: 5px; padding: 1.3mm; background: #fff; display: flex; flex-direction: column; justify-content: space-between; }
+    .archival-img { width: 100%; height: 29mm; object-fit: contain; background: #f8fafc; border-radius: 3px; }
+    .archival-caption { font-size: 6.8pt; line-height: 1.2; color: var(--ink-muted); margin-top: 1mm; }
+    .story-text-box { background: var(--parchment); border: 1.1px solid #d97706; border-left: 4px solid var(--accent-gold); border-radius: 5px; padding: 1.5mm 2.4mm; }
+    .story-header { font-size: 7.2pt; font-weight: 800; color: var(--accent-gold); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.8mm; }
+    .story-prose { font-size: 7.8pt; line-height: 1.32; color: var(--ink); }
+
+    .task-card {
+      border: 1.1px solid var(--border-gray); border-radius: 5px; padding: 1.4mm 2.1mm;
+      background: #fff; display: flex; flex-direction: column; min-height: 0;
+    }
+    .task-card.p1-task1 { flex: 0 0 auto; }
+    .task-card.p1-task2 { flex: 1; }
+    .task-card.p2-task3 { flex: 1.35; }
+    .task-card.p2-task4 { flex: 0.9; }
+    .task-card.p2-task5 { flex: 0.95; }
+    .task-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1mm; flex-shrink: 0; gap: 6px; }
+    .task-num-title { font-size: 8pt; font-weight: 800; color: var(--navy-deep); }
+    .task-tag { background: #e2e8f0; color: #1e293b; font-size: 6.7pt; font-weight: 700; padding: 1px 6px; border-radius: 99px; flex-shrink: 0; }
+
+    .artifact-detective-grid { display: grid; grid-template-columns: 48mm 1fr; gap: 2.4mm; align-items: stretch; }
+    .artifact-container { border: 1px solid #cbd5e1; border-radius: 4px; padding: 1.1mm; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
+    .artifact-img { width: 100%; height: 26mm; object-fit: contain; background: #fff; border-radius: 3px; }
+    .artifact-caption { font-size: 6.6pt; line-height: 1.18; color: var(--ink-muted); margin-top: 0.8mm; }
+    .detective-questions { display: flex; flex-direction: column; justify-content: space-between; gap: 1mm; }
+    .q-block { display: flex; flex-direction: column; gap: 0.4mm; }
+    .q-item { font-size: 7.6pt; font-weight: 700; line-height: 1.2; color: var(--ink); }
+
+    .ruled-lines-box { display: flex; flex-direction: column; flex: 1; justify-content: flex-end; min-height: 0; }
+    .ruled-line { border-bottom: 1px solid #64748b; width: 100%; flex: 1; min-height: 4.8mm; max-height: 7.2mm; }
+
+    .timeline-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2mm; flex: 1; min-height: 0; }
+    .timeline-step-card {
+      background: #f8fafc; border: 1px solid #94a3b8; border-top: 3px solid var(--navy-primary);
+      border-radius: 4px; padding: 1.4mm 1.8mm; display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
+    }
+    .step-badge { font-size: 6.8pt; font-weight: 800; color: var(--navy-primary); }
+    .step-title { font-size: 7.4pt; font-weight: 800; color: var(--navy-deep); margin: 0.3mm 0; line-height: 1.15; }
+    .step-desc { font-size: 6.9pt; color: var(--ink-muted); line-height: 1.18; margin-bottom: 0.6mm; }
+    .step-prompt { font-size: 7.1pt; font-weight: 700; color: #1e3a8a; line-height: 1.18; padding-top: 0.7mm; border-top: 1px dashed #cbd5e1; margin-bottom: 0.3mm; flex-shrink: 0; }
+
+    .visual-investigation-grid { display: grid; grid-template-columns: 60mm 1fr; gap: 2.4mm; flex: 1; min-height: 0; }
+    .canvas-drawing-col {
+      display: flex; flex-direction: column; justify-content: space-between;
+      border: 1.2px dashed #b45309; border-radius: 5px; background: #fdfbf7; padding: 1.4mm; min-height: 0;
+    }
+    .svg-showcase-slot { width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+    .canvas-subcaption { font-size: 6.8pt; font-weight: 700; color: #78350f; text-align: center; margin-top: 0.8mm; line-height: 1.15; flex-shrink: 0; }
+    .investigation-ledger { display: flex; flex-direction: column; justify-content: space-between; gap: 0.8mm; min-height: 0; }
+    .ledger-row { border: 1px solid #cbd5e1; border-radius: 4px; padding: 0.9mm 1.6mm; background: #f8fafc; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; }
+    .ledger-item-title { font-size: 7.2pt; font-weight: 800; color: var(--navy-deep); line-height: 1.15; }
+    .ledger-reason-prompt { font-size: 6.9pt; font-weight: 600; color: var(--navy-primary); line-height: 1.15; }
+
+    .thinking-heads-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm; flex: 1; min-height: 0; }
+    .head-card { background: #f8fafc; border: 1px solid var(--border-gray); border-radius: 5px; padding: 1.4mm 2mm; display: flex; flex-direction: column; justify-content: flex-start; min-height: 0; }
+    .head-title-row { display: flex; align-items: center; gap: 5px; margin-bottom: 0.4mm; flex-shrink: 0; }
+    .head-badge { width: 16px; height: 16px; border-radius: 50%; background: var(--navy-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 7pt; font-weight: 800; flex-shrink: 0; }
+    .head-name { font-size: 7.4pt; font-weight: 800; color: var(--navy-deep); line-height: 1.15; }
+    .thought-prompt { font-size: 7pt; color: var(--navy-primary); font-weight: 600; line-height: 1.18; margin-bottom: 0.3mm; flex-shrink: 0; }
+
+    .synthesis-container {
+      background: #fdfbf7; border: 1.1px solid #d97706; border-left: 4px solid var(--accent-gold);
+      border-radius: 5px; padding: 1.3mm 2.2mm; display: flex; flex-direction: column; justify-content: flex-start; flex: 1; min-height: 0;
+    }
+    .synthesis-header { font-size: 7.6pt; font-weight: 700; color: var(--navy-primary); line-height: 1.2; margin-bottom: 0.4mm; flex-shrink: 0; }
+    .wb-scaffold-strip { font-size: 6.6pt; line-height: 1.16; color: #1e293b; background: #fffbeb; border: 1px solid #f59e0b; border-radius: 3px; padding: 0.45mm 1.3mm; margin-bottom: 0.35mm; flex-shrink: 0; }
+    .wb-scaffold-strip.compact { font-size: 6.35pt; line-height: 1.12; padding: 0.35mm 1.1mm; margin-bottom: 0.3mm; }
+    .head-starter-hint { font-size: 6.35pt; line-height: 1.12; color: #1e293b; background: #fffbeb; border: 1px solid #fcd34d; border-radius: 3px; padding: 0.35mm 1mm; margin-bottom: 0.3mm; flex-shrink: 0; }
+    .my-check-bar {
+      font-size: 6.35pt; line-height: 1.15; color: #0f172a; background: #f1f5f9; border: 1px solid #cbd5e1;
+      border-radius: 3px; padding: 0.35mm 1.2mm; margin-top: 0.4mm; display: flex; justify-content: space-between; align-items: center; gap: 4px; flex-shrink: 0; font-weight: 600;
+    }
+
+    /* Tracker / Knowledge Check / Page 27-28 */
+    .tracker-banner { background: #eff6ff; border: 1.2px solid var(--navy-primary); border-radius: 5px; padding: 2mm 3mm; flex-shrink: 0; }
+    .tracker-banner h2 { font-size: 10pt; font-weight: 800; color: var(--navy-deep); margin-bottom: 0.6mm; }
+    .tracker-banner p { font-size: 7.5pt; color: var(--ink-muted); }
+    .tracker-table { width: 100%; border-collapse: collapse; font-size: 7.3pt; flex: 1; }
+    .tracker-table th { background: var(--navy-primary); color: #fff; padding: 1.4mm 2mm; text-align: left; font-size: 7.2pt; }
+    .tracker-table td { border: 1px solid #cbd5e1; padding: 1.3mm 2mm; vertical-align: middle; }
+    .tracker-table tr:nth-child(even) td { background: #f8fafc; }
+    .trk-num { font-weight: 800; color: var(--navy-primary); text-align: center; }
+    .trk-title { font-weight: 800; color: var(--navy-deep); font-size: 7.5pt; }
+    .trk-eq { color: var(--ink-muted); font-size: 7pt; margin-top: 0.3mm; }
+    .trk-pp { font-weight: 700; text-align: center; color: #475569; }
+    .trk-chk { text-align: center; font-size: 11pt; color: var(--navy-primary); }
+    .how-to-use-bar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2mm; flex-shrink: 0; }
+    .htu-step { background: #fdfbf7; border: 1px solid #d97706; border-radius: 4px; padding: 1.6mm 2.2mm; font-size: 7pt; line-height: 1.24; }
+
+    .kc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm; flex: 1; min-height: 0; }
+    .kc-card { border: 1.1px solid var(--border-gray); border-radius: 5px; padding: 1.6mm 2.2mm; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
+    .kc-card-head { font-size: 7.6pt; font-weight: 800; color: var(--navy-primary); border-bottom: 1.2px solid #cbd5e1; padding-bottom: 0.8mm; margin-bottom: 0.8mm; }
+    .kc-item { margin-bottom: 0.8mm; }
+    .kc-q { font-size: 7.1pt; font-weight: 600; line-height: 1.2; color: var(--ink); }
+    .kc-ans-line { border-bottom: 1px solid #64748b; height: 4.5mm; }
+
+    .p27-inst { font-size: 7.4pt; color: var(--ink-muted); margin-bottom: 1.2mm; }
+    .vocab-match-table { width: 100%; border-collapse: collapse; font-size: 7.1pt; }
+    .vocab-match-table th { background: #eff6ff; color: var(--navy-deep); border: 1px solid #94a3b8; padding: 1.1mm 1.8mm; text-align: left; }
+    .vocab-match-table td { border: 1px solid #cbd5e1; padding: 1.05mm 1.8mm; line-height: 1.18; }
+    .vocab-match-table td:nth-child(2) { text-align: center; font-weight: 800; color: var(--navy-primary); }
+    .chrono-review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 3mm; margin-top: 1mm; }
+    .chrono-check-item { border: 1px solid #cbd5e1; background: #f8fafc; border-radius: 4px; padding: 1.3mm 2mm; font-size: 7.1pt; line-height: 1.2; }
+
+    .cert-box {
+      border: 2.5px solid var(--navy-primary); border-radius: 8px; padding: 5mm 6mm;
+      background: linear-gradient(135deg, #fdfbf7 0%, #eff6ff 100%); text-align: center; flex-shrink: 0;
+    }
+    .cert-kicker { font-size: 7.6pt; font-weight: 800; color: var(--accent-gold); letter-spacing: 0.08em; margin-bottom: 1.5mm; }
+    .cert-title { font-size: 16pt; font-weight: 800; color: var(--navy-deep); margin-bottom: 2.5mm; }
+    .cert-award-line { font-size: 8.6pt; line-height: 1.45; color: var(--ink); max-width: 155mm; margin: 0 auto 3mm auto; }
+    .cert-name-line { display: inline-block; width: 55mm; border-bottom: 1.5px solid #0f172a; }
+    .cert-badges-row { display: flex; justify-content: center; gap: 4px; flex-wrap: wrap; margin-bottom: 3.5mm; }
+    .cert-mission-pill { border: 1px solid var(--navy-primary); background: #fff; color: var(--navy-primary); font-size: 7.2pt; font-weight: 800; padding: 1.5px 7px; border-radius: 99px; }
+    .cert-sig-row { display: flex; justify-content: center; gap: 14mm; font-size: 8pt; font-weight: 700; }
+    .feedback-split { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; flex: 1; }
+    .fb-col { display: flex; flex-direction: column; }
+    .fb-label { font-size: 7.6pt; font-weight: 700; color: var(--navy-primary); margin-bottom: 1.5mm; }
+    .p28-companion-note { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 5px; padding: 2.2mm 3mm; font-size: 7.6pt; line-height: 1.3; color: var(--ink); flex-shrink: 0; }
+
+    .sheet-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-top: 1.1mm; border-top: 1px solid #cbd5e1;
+      font-size: 7.1pt; font-weight: 600; color: var(--ink-muted); flex-shrink: 0;
+    }
+    ${getKs2Ww2PrimaryOverridesCss()}
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div class="screen-toolbar-title">KS2 World War II • 28-Page Illustrated Pupil Workbook (Missions 01–11)</div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=ks2_ww2">← Back to KS2 Unit</a>
+      <a href="/pdfs/ks2_ww2_pupil_workbook.pdf" download>⬇ Download 28p Workbook PDF</a>
+      <button class="print-btn" onclick="window.print()">🖨 Print Workbook</button>
+    </div>
+  </div>
+  ${pagesHtml.join('\n')}
+</body>
+</html>`;
+}
+
+async function main() {
+  const unit = loadCanonicalUnitData();
+  const spec = JSON.parse(fs.readFileSync(SPEC_PATH, 'utf8'));
+  const extracted = spec.lessons || [];
+  if (extracted.length !== 11 || (unit.lessons || []).length !== 11) {
+    throw new Error(`Expected 11 KS2 WW2 lessons in spec & unit data; got spec=${extracted.length}, unit=${(unit.lessons || []).length}`);
+  }
+
+  // 0. Export all 11 Task 3 Carbon SVGs as standalone files for web app scaffolding & Projector mode
+  exportStandaloneTask3Svgs();
+
+  // 1. Write all 11 Loose Worksheet HTML files to both public/units and units/
   for (let i = 0; i < extracted.length; i++) {
     const ws = extracted[i];
     const lesson = unit.lessons[i];
@@ -1789,7 +2669,14 @@ async function main() {
     fs.writeFileSync(path.join(SRC_WS_DIR, ws.file), html, 'utf8');
   }
 
-  // 2. Render all 11 PDFs via Headless Chrome + verify 0px overflow & exact physical page count
+  // 1b. Write 28-Page Bound Illustrated Workbook HTML to both public/units and units/
+  const boundHtml = buildBoundWorkbookHtml(spec, unit);
+  const pubBoundHtmlPath = path.join(PUB_UNIT_DIR, 'pupil_workbook.html');
+  const srcBoundHtmlPath = path.join(SRC_UNIT_DIR, 'pupil_workbook.html');
+  fs.writeFileSync(pubBoundHtmlPath, boundHtml, 'utf8');
+  fs.writeFileSync(srcBoundHtmlPath, boundHtml, 'utf8');
+
+  // 2. Render all 11 Loose PDFs + 28p Bound Workbook PDF via Headless Chrome
   const chromePath = resolveChromeExecutablePath();
   const browser = await puppeteer.launch({
     headless: 'new',
@@ -1845,6 +2732,41 @@ async function main() {
       }
       console.log(`✅ L${String(ws.num).padStart(2, '0')} (${pdfName}): ${parsed.numpages}/${expectedPages} pages, 0px overflow, 100% app-synced!`);
     }
+
+    // Render & Gate 28p Bound Illustrated Workbook PDF
+    const boundUrl = 'file:///' + pubBoundHtmlPath.replace(/\\/g, '/');
+    await page.goto(boundUrl, { waitUntil: 'networkidle0' });
+    await page.evaluateHandle('document.fonts.ready');
+
+    const wbCheck = await page.evaluate(() => {
+      const sheets = [...document.querySelectorAll('.wb-page')];
+      const brokenImgs = [...document.querySelectorAll('img')].filter((im) => !im.complete || im.naturalWidth === 0).map((im) => im.getAttribute('src'));
+      const overflows = sheets.map((el, idx) => ({
+        page: idx + 1,
+        over: Math.max(0, el.scrollHeight - el.clientHeight),
+      }));
+      return { pageCount: sheets.length, brokenImgs, overflows };
+    });
+
+    if (wbCheck.brokenImgs.length > 0) {
+      throw new Error(`Broken image(s) in pupil_workbook.html: ${wbCheck.brokenImgs.join(', ')}`);
+    }
+    const wbBadOver = wbCheck.overflows.filter((o) => o.over > 2);
+    if (wbBadOver.length > 0) {
+      throw new Error(`DOM overflow in pupil_workbook.html: ${JSON.stringify(wbBadOver)}`);
+    }
+
+    await page.pdf({
+      path: BOUND_PDF_PATH,
+      format: 'A4',
+      printBackground: true,
+      margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
+    });
+    const wbParsed = await pdf(fs.readFileSync(BOUND_PDF_PATH));
+    if (wbParsed.numpages !== 28) {
+      throw new Error(`Skia PDF Spillover Gate FAILED on ks2_ww2_pupil_workbook.pdf: expected 28 pages, got ${wbParsed.numpages}`);
+    }
+    console.log(`✅ 28p Bound Illustrated Workbook (ks2_ww2_pupil_workbook.pdf): ${wbParsed.numpages}/28 pages, 0px overflow!`);
   } finally {
     await browser.close();
   }

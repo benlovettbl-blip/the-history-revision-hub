@@ -2,7 +2,6 @@
   "unitId": "ks2_kingdom_of_benin",
   "unitTitle": "KS2: The Kingdom of Benin — Rainforest Earthworks, Royal Oba Court and Master Bronzes (c. AD 900–1897)",
   "illustratedPdfUrl": "/pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf",
-  "spinePdfUrl": "/pdfs/ks2_kingdom_of_benin_pupil_workbook_spine.pdf",
   "lessons": {
     "lesson_1": {
       "lessonId": "lesson_1",
@@ -17,6 +16,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_terracotta_head_early.jpg",
+            "sourceAlt": "Source A: Sculpted Terracotta Head From Benin City’s Brass-Casters’ Quarter",
             "sourceCaption": "Source A: Sculpted Terracotta Head From Benin City’s Brass-Casters’ Quarter (16th–17th Century Tradition, Rooted in Early Edo Clay Art)",
             "sourceClue": "Rainforest Craft Clue: Long before European ships arrived, Edo sculptors modelled lifelike terracotta and metal heads for sacred altars!",
             "prompt": "Look at Source B. How can you tell these iron eben swords were made for royal ceremonies rather than battlefield fighting?",
@@ -41,6 +42,12 @@
               "Early Edo farming villages clear sunlit rainforest plots for yams and oil palms (c. AD 500–800)",
               "Anglo-Saxon rulers in Britain build smaller timber burh forts while Ogiso rule Edo (c. AD 900)",
               "Edo elders banish the last Ogiso ruler and invite help from sacred Ife (c. AD 1180)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              2,
+              4
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -126,44 +133,6 @@
             "modelAnswer": "By AD 900 in southern Nigeria’s tropical rainforest, Edo communities harvested oil palms and yams, united under Ogiso rulers, and dug 16,000 kilometres of linked red-clay Iya earthworks—creating monumental engineering far larger than contemporary Anglo-Saxon timber forts."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 2–3",
-        "rectoPageLabel": "p. 3",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "SIMILARITY & CONTRAST",
-            "question": "How did Edo communities use rainforest wealth and Ogiso leadership to dig 16,000 km of Iya earthworks—and how did AD 900 Britain compare?",
-            "connectives": "In southern Nigeria’s rainforest, Edo villages... • Ruled by early Ogiso kings,... • Using iron hoes and woven baskets,... • By contrast, in AD 900 Britain,...",
-            "keyTerms": [
-              "southern Nigeria",
-              "Edo rainforest",
-              "oil palms & yams",
-              "Ogiso (Kings of the Sky)",
-              "16,000 km Iya moats",
-              "Anglo-Saxon burhs"
-            ],
-            "modelAnswer": "Around AD 900, Edo communities in southern Nigeria's rainforest grew yams and oil palms under early Ogiso (\"Kings of the Sky\") rulers and dug 16,000 kilometres of steep red clay banks and moats called Iya using iron hoes and woven baskets. Meanwhile, Anglo-Saxon Britain built smaller timber burhs to defend farms against Viking raids."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Edo communities build a vast rainforest kingdom by AD 900?",
-            "connectives": "First, remember historic Benin lay in... • Sun-baked red laterite clay stood... • Linking over 500 settlements proved... • Overall,...",
-            "keyTerms": [
-              "Edo State (not Republic of Benin)",
-              "red laterite clay",
-              "iron hoes",
-              "ceremonial eben swords",
-              "village teamwork",
-              "global wonder"
-            ],
-            "modelAnswer": "By AD 900 in southern Nigeria’s tropical rainforest, Edo communities harvested oil palms and yams, united under Ogiso rulers, and dug 16,000 kilometres of linked red-clay Iya earthworks—creating monumental engineering far larger than contemporary Anglo-Saxon timber forts."
-          }
-        ]
       }
     },
     "lesson_2": {
@@ -179,6 +148,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
+            "sourceAlt": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
             "sourceCaption": "Source A: Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower (16th–17th Century)",
             "sourceClue": "Coral Weight Clue: Polished red sea-coral crowns, collars, and tunics were so heavy and sacred that attendants supported the Oba’s arms!",
             "prompt": "Inspect Source A. How did the artist show who held the highest rank on this brass court plaque?",
@@ -203,6 +174,12 @@
               "Prince Oranmiyan arrives from sacred Ife and his Edo-born son becomes Oba Eweka I (c. AD 1180)",
               "Oba Ewedo moves the royal palace to its grand central site in Benin City (c. AD 1255)",
               "Oba Ozolua expands Benin’s power before Oba Esigie’s sixteenth-century Golden Age (c. AD 1480)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              2,
+              4
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -288,44 +265,6 @@
             "modelAnswer": "Following the founding of the Oba dynasty from Ife under Oba Eweka I around AD 1180, Oba Ewuare the Great transformed fifteenth-century Benin City with nine fortified gates, broad straight avenues lit by palm-oil lamps, red coral regalia, and royal craft guilds."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 4–5",
-        "rectoPageLabel": "p. 5",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "CAUSE & CONSEQUENCE",
-            "question": "How did Benin’s royal dynasty begin through sacred Ife, and how did Oba Ewuare the Great turn Benin City into a golden capital?",
-            "connectives": "Around AD 1180, Edo elders invited... • His son Oba Eweka I founded... • Around 1440, Oba Ewuare the Great built... • After dark, tall lamps...",
-            "keyTerms": [
-              "sacred Ife",
-              "Prince Oranmiyan",
-              "Oba Eweka I",
-              "Oba Ewuare the Great",
-              "nine guarded gates",
-              "palm-oil street lamps"
-            ],
-            "modelAnswer": "When Uzama elders sent to sacred Ife for a fair ruler, Prince Oranmiyan came south and his Edo son became Oba Eweka I, starting an 800-year royal dynasty. Later, around AD 1440, Oba Ewuare the Great rebuilt Benin City with an inner moat, nine guarded gates, wide drained streets, and iron palm-oil street lamps."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Oba Ewuare the Great turn Benin City into a golden capital?",
-            "connectives": "Surrounding Edo with a deep inner moat... • Broad straight avenues and drains... • Inside the palace, red coral beads... • Clearly,...",
-            "keyTerms": [
-              "inner city moat",
-              "toll gates",
-              "underground drains",
-              "red coral regalia",
-              "Igue festival",
-              "royal craft guilds"
-            ],
-            "modelAnswer": "Following the founding of the Oba dynasty from Ife under Oba Eweka I around AD 1180, Oba Ewuare the Great transformed fifteenth-century Benin City with nine fortified gates, broad straight avenues lit by palm-oil lamps, red coral regalia, and royal craft guilds."
-          }
-        ]
       }
     },
     "lesson_3": {
@@ -341,6 +280,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_warrior_chief_shield_plaque.jpg",
+            "sourceAlt": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box",
             "sourceCaption": "Source A: Benin Brass Pillar Plaque of a Court Official Holding a Tribute Box (16th Century)",
             "sourceClue": "Visual Archive Clue: Over 900 cast brass plaques nailed onto palace pillars recorded kings, chiefs, armour, and court ceremonies!",
             "prompt": "Inspect Source A. What physical clue on the corners proves how this brass plaque was displayed inside the Oba’s palace?",
@@ -365,6 +306,12 @@
               "West African metalworkers in Ife and early Benin master beeswax-and-clay lost-wax casting (c. AD 1300)",
               "Oba Oguola organises royal brass-casting traditions inside Benin City (c. AD 1380)",
               "Increased brass manilla trade lets Igun Street casters pour hundreds of detailed court plaques (c. AD 1500)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              2,
+              3
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -450,44 +397,6 @@
             "modelAnswer": "Mastering complex beeswax-and-clay lost-wax casting long before European contact, Benin’s hereditary Igun Street guild cast over 900 brass plaques and royal heads that partnered with carved ivory tusks as the palace’s shining visual history archive."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 6–7",
-        "rectoPageLabel": "p. 7",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "PROCESS & EVIDENCE",
-            "question": "How did the royal guild on Igun Street cast \"lost-wax\" brass sculptures, and how did palace plaques record Benin’s history?",
-            "connectives": "Although often called Benin Bronzes, most... • First, Igun Street sculptors carved... • Heating the clay mould melted... • Nailed onto palace pillars,...",
-            "keyTerms": [
-              "brass (copper & zinc)",
-              "Igun Street guild",
-              "beeswax model",
-              "lost-wax casting",
-              "clay crucible",
-              "900+ pillar plaques"
-            ],
-            "modelAnswer": "Benin's royal guild on Igun Street cast gleaming brass (copper and zinc) using the lost-wax method: sculpting a clay core in finely detailed yellow beeswax, packing wet clay over it, melting the wax out, and pouring molten brass from a clay crucible. Over 900 brass pillar plaques nailed onto palace columns formed a visual history record."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Igun Street artists cast brass plaques to record Benin’s history?",
-            "connectives": "Because casters cracked open each clay mould,... • Alongside brass heads, ivory-carvers... • Together with spoken court songs,... • Therefore,...",
-            "keyTerms": [
-              "one-of-a-kind sculptures",
-              "hierarchical scale",
-              "carved elephant tusks",
-              "Igbesanmwan guild",
-              "royal altars",
-              "visual history books"
-            ],
-            "modelAnswer": "Mastering complex beeswax-and-clay lost-wax casting long before European contact, Benin’s hereditary Igun Street guild cast over 900 brass plaques and royal heads that partnered with carved ivory tusks as the palace’s shining visual history archive."
-          }
-        ]
       }
     },
     "lesson_4": {
@@ -503,6 +412,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/queen_mother_idia_ivory_mask_bm.jpg",
+            "sourceAlt": "Source A: Sixteenth-Century Carved Ivory Pendant Mask of Queen Mother Idia",
             "sourceCaption": "Source A: Sixteenth-Century Carved Ivory Pendant Mask of Queen Mother Idia (Early 16th Century, Reign of Oba Esigie)",
             "sourceClue": "Symbolism Clue: Creamy white ivory represented purity and sea-god Olokun, honouring Iyoba Idia’s wisdom beside her son Oba Esigie!",
             "prompt": "Inspect Source A. Why did Oba Esigie commission this carved ivory mask of his mother Idia, and what is carved along her crown?",
@@ -527,6 +438,12 @@
               "Oba Ewuare establishes the annual Igue royal thanksgiving festival in Benin City (c. AD 1450)",
               "Oba Esigie defeats invading rivals from Idah with Queen Mother Idia’s wise counsel (c. AD 1515)",
               "British explorer Cyril Punch photographs a working Benin ancestral altar with tusks and bells (AD 1891)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              2,
+              4
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -612,44 +529,6 @@
             "modelAnswer": "Sixteenth-century Benin combined sacred court leadership—led by Oba Esigie and wise Queen Mother Idia, symbolised by royal leopards and Olokun’s mudfish—with thriving rainforest villages where families farmed yams, pressed palm oil, and wove cotton cloth."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 10–11",
-        "rectoPageLabel": "p. 11",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "BELIEFS & SOCIETY",
-            "question": "What role did the sacred Oba, wise Queen Mother Idia, and everyday village farmers play in Golden Age Benin?",
-            "connectives": "Edo people revered the Oba as... • Under Oba Esigie, Queen Mother Idia... • Each year at the Igue festival,... • Meanwhile, in rainforest villages,...",
-            "keyTerms": [
-              "Leopard of the House",
-              "Olokun & mudfish",
-              "Oba Esigie",
-              "Queen Mother (Iyoba) Idia",
-              "carved ivory mask",
-              "Igue festival"
-            ],
-            "modelAnswer": "Subjects revered the sacred Oba (\"Leopard of the House\") as a spiritual bridge to river god Olokun, symbolised by mudfish plaques. Around AD 1504, wise Queen Mother (Iyoba) Idia helped Oba Esigie defeat Idah invaders, earning her own palace and carved ivory hip mask, while village farmers grew yams and gathered each winter for the Igue festival."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "What was life like inside the Oba’s court and Edo rainforest villages?",
-            "connectives": "Spotted leopards showed royal rule over land, while... • Giving Iyoba Idia her own palace proved... • Outside the court, families farmed... • Overall,...",
-            "keyTerms": [
-              "Uselu palace",
-              "brass altar bells",
-              "white yams & plantains",
-              "red palm oil",
-              "woven cotton cloth",
-              "courtyard compounds"
-            ],
-            "modelAnswer": "Sixteenth-century Benin combined sacred court leadership—led by Oba Esigie and wise Queen Mother Idia, symbolised by royal leopards and Olokun’s mudfish—with thriving rainforest villages where families farmed yams, pressed palm oil, and wove cotton cloth."
-          }
-        ]
       }
     },
     "lesson_5": {
@@ -665,6 +544,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/benin_portuguese_merchant_manilla_plaque.jpg",
+            "sourceAlt": "Source A: Benin Brass Plaque of Two Portuguese Merchants Holding Manillas",
             "sourceCaption": "Source A: Benin Brass Plaque of Two Portuguese Merchants Holding Manillas (16th–17th Century)",
             "sourceClue": "Trade Metal Clue: Benin exported pepper, cloth, and ivory in exchange for European brass manillas—then melted manillas into African art!",
             "prompt": "Inspect Source A. What trade goods are the two bearded Portuguese visitors holding, and how did these boost Benin’s art?",
@@ -689,6 +570,12 @@
               "Portuguese explorer João Afonso de Aveiro reaches Gwato port and visits Benin City (AD 1485)",
               "English Captain Thomas Windham meets a Benin Oba speaking fluent Portuguese (AD 1553)",
               "The Oba sends a royal Benin ambassador by ship to King Manuel’s court in Lisbon (c. AD 1514)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -774,44 +661,6 @@
             "modelAnswer": "From Portuguese arrival in 1485 through the 1600s, the Oba strictly regulated foreign ships at Gwato port, trading pepper, ivory, and cotton cloth for cowrie shells and brass manillas melted into plaques—while Olfert Dapper’s 1668 book praised Benin City’s thirty wide, spotless streets."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 12–13",
-        "rectoPageLabel": "p. 13",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "TRADE & INTERPRETATIONS",
-            "question": "How did Benin control trade with European ships after 1485, and why did Olfert Dapper’s 1668 book praise Benin City so highly?",
-            "connectives": "When João Afonso de Aveiro arrived in 1485,... • At Gwato river port, the Oba insisted... • Benin exported pepper and cloth for... • In 1668, Olfert Dapper wrote...",
-            "keyTerms": [
-              "AD 1485",
-              "Gwato river port",
-              "ambassadors to Lisbon",
-              "Benin pepper & cloth",
-              "brass manillas & cowries",
-              "Olfert Dapper (1668)"
-            ],
-            "modelAnswer": "After Portuguese sailors reached Gwato river port in AD 1485, the Oba traded on equal terms—requiring passes, banning sales of male Edo citizens, and sending ambassadors to Lisbon. Ships bought Benin pepper and cloth using cowrie shells and brass manillas, and in 1668 Dutch writer Olfert Dapper praised Benin City's thirty wide streets and spotless palace walls."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "Why were European visitors so amazed by Benin’s trade and wide streets?",
-            "connectives": "Melting thousands of imported brass manillas... • Meanwhile, white cowrie shells worked as... • Comparing Benin’s palace to Haarlem showed... • Careful historians note...",
-            "keyTerms": [
-              "fluent Portuguese (1553)",
-              "Igun Street plaque boom",
-              "thirty 120-foot streets",
-              "town of Haarlem",
-              "polished red-clay walls",
-              "Dutch merchant diaries"
-            ],
-            "modelAnswer": "From Portuguese arrival in 1485 through the 1600s, the Oba strictly regulated foreign ships at Gwato port, trading pepper, ivory, and cotton cloth for cowrie shells and brass manillas melted into plaques—while Olfert Dapper’s 1668 book praised Benin City’s thirty wide, spotless streets."
-          }
-        ]
       }
     },
     "lesson_6": {
@@ -827,6 +676,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_kingdom_of_benin/assets/british_officers_looted_benin_bronzes_1897.jpg",
+            "sourceAlt": "Source A: British Expedition Officers Seated Amidst Seized Benin Bronzes (Feb 1897)",
             "sourceCaption": "Source A: British Expedition Officers Seated Amidst Seized Benin Bronzes (Feb 1897)",
             "sourceClue": "1897 Looting Clue: Over 4,000 royal works seized in February 1897 were sold in London to pay expedition costs—sparking modern restitution!",
             "prompt": "Inspect Source A. What does this 18 February 1897 photograph prove about how the Benin Bronzes ended up in foreign museums?",
@@ -851,6 +702,12 @@
               "Oba Ovonramwen Nogbaisi becomes Oba and defends Benin’s palm-oil trade tolls (AD 1888)",
               "The Benin monarchy is restored under Oba Eweka II while Igun Street revives royal casting (AD 1914)",
               "Twelve hundred British troops capture Benin City, exile Ovonramwen, and loot 4,000+ bronzes (Feb 1897)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -932,44 +789,6 @@
               "restitution",
               "Oba Ewuare II",
               "Igun Street"
-            ],
-            "modelAnswer": "In February 1897, British empire-building over palm-oil and rubber trade led troops to exile Oba Ovonramwen and loot over 4,000 sacred bronzes—yet today Edo royal culture and Igun Street casting thrive in Nigeria as museums worldwide begin rightful restitution."
-          }
-        ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 14–15",
-        "rectoPageLabel": "p. 15",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "CONSEQUENCE & RESTITUTION",
-            "question": "Why did British forces invade Benin City in February 1897, and why have museums begun returning looted Benin Bronzes to Nigeria today?",
-            "connectives": "In the 1890s, Britain wanted control over... • When Oba Ovonramwen defended Benin’s tolls,... • In February 1897, 1,200 British troops... • Today, restitution means...",
-            "keyTerms": [
-              "palm oil & rubber trade",
-              "Oba Ovonramwen",
-              "February February 1897 invasion",
-              "4,000+ looted bronzes",
-              "restitution",
-              "Nigeria"
-            ],
-            "modelAnswer": "In February 1897, Britain sent 1,200 troops in a Punitive Expedition after an uninvited British party marched during sacred Igue rites while firms sought Benin's palm oil and rubber trade. Soldiers exiled Oba Ovonramwen and looted over 4,000 Benin Bronzes. Since 2021, museums have begun restitution, returning stolen heritage home to Nigeria."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "Why did Britain invade Benin in 1897, and should looted bronzes return?",
-            "connectives": "Selling 4,000+ royal plaques and tusks scattered... • Stunned curators in London and Berlin realised... • Since 2021, Cambridge, Horniman, and Germany... • Best of all, in Benin City today,...",
-            "keyTerms": [
-              "160+ world museums",
-              "sacred visual archive",
-              "Cambridge & Berlin returns",
-              "Oba Ewuare II",
-              "living Igun Street guild",
-              "Edo heritage"
             ],
             "modelAnswer": "In February 1897, British empire-building over palm-oil and rubber trade led troops to exile Oba Ovonramwen and loot over 4,000 sacred bronzes—yet today Edo royal culture and Igun Street casting thrive in Nigeria as museums worldwide begin rightful restitution."
           }

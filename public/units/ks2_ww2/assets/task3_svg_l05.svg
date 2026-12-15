@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="440" height="620" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="212" height="302" rx="6" fill="#f0fdf4" stroke="#166534" stroke-width="1.6"/>
+      <rect x="4" y="4" width="212" height="24" rx="5" fill="#166534"/>
+      <text x="110" y="20" text-anchor="middle" font-size="8.5" font-weight="900" fill="#ffffff" letter-spacing="0.4">THE PRAGUE RESCUE CHAIN</text>
+      <!-- Link 1 -->
+      <rect x="16" y="36" width="188" height="52" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+      <circle cx="34" cy="62" r="11" fill="#166534"/><text x="34" y="66" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff">1</text>
+      <text x="52" y="53" font-size="8" font-weight="900" fill="#14532d">HOTEL ALCRON DESK (PRAGUE)</text>
+      <text x="52" y="66" font-size="7.2" font-weight="600" fill="#334155">Dec 1938: Winton cancels ski trip;</text>
+      <text x="52" y="77" font-size="7.2" font-weight="600" fill="#334155">lists endangered refugee children.</text>
+      <line x1="110" y1="88" x2="110" y2="100" stroke="#166534" stroke-width="2.2"/>
+      <!-- Link 2 -->
+      <rect x="16" y="100" width="188" height="52" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+      <circle cx="34" cy="126" r="11" fill="#166534"/><text x="34" y="130" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff">2</text>
+      <text x="52" y="117" font-size="8" font-weight="900" fill="#14532d">LONDON FOSTER HOMES &amp; £50</text>
+      <text x="52" y="130" font-size="7.2" font-weight="600" fill="#334155">Winton &amp; mother Babette place</text>
+      <text x="52" y="141" font-size="7.2" font-weight="600" fill="#334155">press photo appeals for sponsors.</text>
+      <line x1="110" y1="152" x2="110" y2="164" stroke="#166534" stroke-width="2.2"/>
+      <!-- Link 3 -->
+      <rect x="16" y="164" width="188" height="52" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+      <circle cx="34" cy="190" r="11" fill="#166534"/><text x="34" y="194" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff">3</text>
+      <text x="52" y="181" font-size="8" font-weight="900" fill="#14532d">8 TRAINS FROM PRAGUE (1939)</text>
+      <text x="52" y="194" font-size="7.2" font-weight="600" fill="#334155">Trevor Chadwick &amp; Doreen Warriner</text>
+      <text x="52" y="205" font-size="7.2" font-weight="600" fill="#334155">see 8 trains safely across Europe.</text>
+      <line x1="110" y1="216" x2="110" y2="228" stroke="#166534" stroke-width="2.2"/>
+      <!-- Link 4 -->
+      <rect x="16" y="228" width="188" height="54" rx="5" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+      <circle cx="34" cy="255" r="11" fill="#b45309"/><text x="34" y="259" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff">4</text>
+      <text x="52" y="245" font-size="8" font-weight="900" fill="#78350f">669 CHILDREN SAVED!</text>
+      <text x="52" y="258" font-size="7.2" font-weight="700" fill="#334155">9th train stopped on 1 Sept 1939;</text>
+      <text x="52" y="269" font-size="7.2" font-weight="700" fill="#78350f">scrapbook kept quiet until 1988.</text>
+      <text x="110" y="297" text-anchor="middle" font-size="7.3" font-weight="800" fill="#166534">Upstanders: Ordinary Citizens Taking Action</text>
+    </svg>

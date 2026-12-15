@@ -655,58 +655,89 @@ function getKs2Ww2PrimaryOverridesCss() {
     body,
     .screen-toolbar a,
     .screen-toolbar button,
-    .bg-text,
-    .hero-eq,
-    .ws-hero-banner h1,
-    .mission-starter {
+    .brand-badge,
+    .enquiry-banner h1,
+    .enquiry-question,
+    .story-prose,
+    .task-num-title,
+    .step-title,
+    .step-desc,
+    .step-prompt,
+    .ledger-item-title,
+    .ledger-reason-prompt,
+    .head-name,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .artifact-caption,
+    .archival-caption,
+    .mission-title-wrap h2,
+    .mission-eq,
+    .synthesis-header,
+    .cover-title-area h1,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .cert-box,
+    .cert-title {
       font-family: 'Lexend', 'Segoe UI', Arial, sans-serif !important;
       font-style: normal !important;
+      letter-spacing: 0.008em !important;
     }
-    .ws-hero-banner h1 {
-      font-size: 11.4pt !important;
-      letter-spacing: 0.01em !important;
-      line-height: 1.2 !important;
+    .enquiry-banner h1,
+    .mission-title-wrap h2 {
+      font-size: 10.6pt !important;
+      font-weight: 800 !important;
+      line-height: 1.18 !important;
     }
-    .hero-eq {
-      font-size: 8.6pt !important;
+    .enquiry-question,
+    .mission-eq {
+      font-size: 8.1pt !important;
       font-weight: 500 !important;
       font-style: normal !important;
     }
-    .bg-text {
-      font-size: 8.4pt !important;
+    .story-prose {
+      font-size: 8.2pt !important;
       line-height: 1.38 !important;
     }
     .q-item {
-      font-size: 8.5pt !important;
-      line-height: 1.26 !important;
+      font-size: 8.1pt !important;
+      font-weight: 700 !important;
+      line-height: 1.24 !important;
     }
-    .timeline-step-title {
-      font-size: 8pt !important;
-    }
-    .timeline-step-desc,
-    .timeline-step-q,
-    .task3-q-prompt,
-    .head-prompt,
-    .mission-starter {
+    .step-title,
+    .ledger-item-title,
+    .head-name {
       font-size: 7.7pt !important;
-      line-height: 1.26 !important;
+      font-weight: 800 !important;
     }
-    .mission-starter em {
+    .step-desc,
+    .step-prompt,
+    .ledger-reason-prompt,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .starter-hint {
+      font-size: 7.2pt !important;
+      line-height: 1.22 !important;
+    }
+    .wb-scaffold-strip em,
+    .starter-hint em,
+    .synthesis-header,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .howto-grid em {
       font-style: normal !important;
     }
-    .ruled-line {
+    .ruled-line,
+    .kc-ans-line {
       border-bottom: 1.15px solid #64748b !important;
     }
-    .ruled-lines-box .ruled-line {
-      min-height: 5.4mm;
-      max-height: 8.8mm;
+    .task-num-title,
+    .wb-card-head span:first-child {
+      font-size: 8.5pt !important;
     }
-    .task-heading {
-      font-size: 9.2pt !important;
-    }
-    .source-caption {
-      font-size: 7.4pt !important;
-      line-height: 1.25 !important;
+    .artifact-caption,
+    .archival-caption {
+      font-size: 7.1pt !important;
+      line-height: 1.22 !important;
     }
   `;
 }

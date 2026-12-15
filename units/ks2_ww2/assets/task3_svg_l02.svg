@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="440" height="620" xmlns="http://www.w3.org/2000/svg">
+      <!-- Twine loop at top -->
+      <path d="M110,4 C82,4 86,44 110,48 C134,44 138,4 110,4 Z" fill="none" stroke="#92400e" stroke-width="2.4" stroke-dasharray="4,2"/>
+      <!-- Chamfered Manila Luggage Label -->
+      <polygon points="48,34 172,34 198,62 198,296 22,296 22,62" fill="#fef3c7" stroke="#78350f" stroke-width="2.2"/>
+      <polygon points="52,40 168,40 192,65 192,290 28,290 28,65" fill="none" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"/>
+      <!-- Reinforced Brass Eyelet -->
+      <circle cx="110" cy="54" r="11" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+      <circle cx="110" cy="54" r="5.5" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+      <!-- Header Stamp -->
+      <rect x="38" y="76" width="144" height="24" rx="3" fill="#78350f"/>
+      <text x="110" y="88" text-anchor="middle" font-size="7.8" font-weight="900" fill="#ffffff" letter-spacing="0.5">OPERATION PIED PIPER</text>
+      <text x="110" y="97" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fde68a">SEPT 1939 EVACUEE COAT LABEL</text>
+      <!-- Fillable Lines -->
+      <rect x="36" y="110" width="148" height="142" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.3"/>
+      <text x="44" y="132" font-size="7.8" font-weight="800" fill="#0f172a">CHILD’S NAME:</text>
+      <line x1="44" y1="148" x2="176" y2="148" stroke="#64748b" stroke-width="1.1" stroke-dasharray="2,2"/>
+      <text x="44" y="168" font-size="7.8" font-weight="800" fill="#0f172a">CITY SCHOOL:</text>
+      <line x1="44" y1="184" x2="176" y2="184" stroke="#64748b" stroke-width="1.1" stroke-dasharray="2,2"/>
+      <text x="44" y="204" font-size="7.8" font-weight="800" fill="#0f172a">HOME CITY:</text>
+      <line x1="44" y1="220" x2="176" y2="220" stroke="#64748b" stroke-width="1.1" stroke-dasharray="2,2"/>
+      <text x="44" y="241" font-size="7.6" font-weight="800" fill="#15803d">BILLET: Devon / Rural Wales</text>
+      <text x="110" y="272" text-anchor="middle" font-size="7.3" font-weight="800" fill="#78350f">TIE SECURELY TO COAT LAPEL</text>
+      <text x="110" y="284" text-anchor="middle" font-size="6.8" font-weight="700" fill="#92400e">1.5 Million Evacuated • 1–3 Sept 1939</text>
+    </svg>

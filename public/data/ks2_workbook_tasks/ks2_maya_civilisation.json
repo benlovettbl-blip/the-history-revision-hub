@@ -2,7 +2,6 @@
   "unitId": "ks2_maya_civilisation",
   "unitTitle": "KS2: The Ancient Maya — Rainforest Cities, Calendar Maths, Cacao & Pok-ta-Pok (c. 2000 BC–AD 1500)",
   "illustratedPdfUrl": "/pdfs/ks2_maya_civilisation_pupil_workbook.pdf",
-  "spinePdfUrl": "/pdfs/ks2_maya_civilisation_pupil_workbook_spine.pdf",
   "lessons": {
     "lesson_1": {
       "lessonId": "lesson_1",
@@ -17,6 +16,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_maya_civilisation/assets/colourful_mesoamerican_maize_cobs.jpg",
+            "sourceAlt": "Source A: Multi-Coloured Mesoamerican Maize Cobs (Sacred Maya Staple Crop)",
             "sourceCaption": "Source A: Multi-Coloured Mesoamerican Maize Cobs (Sacred Maya Staple Crop)",
             "sourceClue": "Three Sisters Clue: Grown alongside climbing beans and squash, maize fed every Maya town—and the Popol Vuh said humans were made from maize dough!",
             "prompt": "Inspect Source A. Why was maize the most important crop across every Maya city?",
@@ -41,6 +42,12 @@
               "Early Mesoamerican villagers domesticate maize, beans, and squash in settled hamlets (c. 2000 BC)",
               "Classic Maya trade networks carry highland obsidian, green jade, and coastal salt (c. AD 400)",
               "Northern Yucatán settlements cluster around deep freshwater limestone cenotes (c. 800 BC)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              4,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -126,44 +133,6 @@
             "modelAnswer": "The Ancient Maya built thriving cities across three Mesoamerican zones—volcanic highlands, tropical rainforests, and northern limestone plains—without iron tools, horses, or wheeled carts. Where northern rivers ran underground, cities used deep natural cenote sinkholes, while rainforest engineers plastered giant reservoirs and cut hillside terraces. Most cleverly, Three Sisters farming grew maize, beans, and squash together to keep soil fertile and feed tens of thousands."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 2–3",
-        "rectoPageLabel": "p. 3",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "ENVIRONMENT & INGENUITY",
-            "question": "How did natural sinkholes (cenotes), underground chultun reservoirs, and Three Sisters crops feed huge Maya rainforest cities?",
-            "connectives": "With few surface rivers in Yucatán,... • Maya engineers plastered plazas to... • On terraced fields, farmers planted... • Together, these crops...",
-            "keyTerms": [
-              "cenotes",
-              "chultunes (stone cisterns)",
-              "Three Sisters",
-              "maize, beans & squash",
-              "obsidian blades",
-              "limestone"
-            ],
-            "modelAnswer": "Across porous Yucatán limestone where rivers sank underground, Maya communities drew water from deep natural sinkholes called cenotes and dug plastered chultunes (stone cisterns) at Tikal to store rain. Farmers planted Three Sisters crops—maize, climbing beans, and shading squash—together, feeding stone pyramid cities carved with flint and sharp obsidian blades."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did the Maya build stone rainforest cities without metal or wheels?",
-            "connectives": "Across Mesoamerica’s three zones,... • Even without iron tools or pack animals,... • Compared with Anglo-Saxon Britain c. AD 900,... • Overall,...",
-            "keyTerms": [
-              "Mesoamerica",
-              "obsidian & limestone",
-              "cenotes",
-              "Tikal & Palenque",
-              "stone plazas",
-              "Anglo-Saxon timber halls"
-            ],
-            "modelAnswer": "The Ancient Maya built thriving cities across three Mesoamerican zones—volcanic highlands, tropical rainforests, and northern limestone plains—without iron tools, horses, or wheeled carts. Where northern rivers ran underground, cities used deep natural cenote sinkholes, while rainforest engineers plastered giant reservoirs and cut hillside terraces. Most cleverly, Three Sisters farming grew maize, beans, and squash together to keep soil fertile and feed tens of thousands."
-          }
-        ]
       }
     },
     "lesson_2": {
@@ -179,6 +148,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_maya_civilisation/assets/king_pakal_jade_funerary_mask.jpg",
+            "sourceAlt": "Source A: Green Jade Mosaic Funerary Mask of King Pakal (AD 683)",
             "sourceCaption": "Source A: Green Jade Mosaic Funerary Mask of King Pakal (AD 683)",
             "sourceClue": "Jade Clue (AD 683): More precious to the Maya than gold, green jade symbolised sprouting maize, royal breath, and eternal life for Pakal the Great!",
             "prompt": "Inspect Source A. What do the green jade tiles and eyes reveal about King Pakal’s status?",
@@ -203,6 +174,12 @@
               "Twelve-year-old K’inich Janaab’ Pakal becomes ruler of Palenque (AD 615)",
               "Masons raise 70-metre pyramid temples above the rainforest canopy at Tikal (c. AD 740)",
               "Pakal the Great is buried wearing his mosaic green jade funerary mask (AD 683)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -288,44 +265,6 @@
             "modelAnswer": "Classic Maya civilisation was a network of rival city-states like Tikal, Calakmul, Copán, and Palenque, each governed by a holy ruler called a K’uhul Ajaw (alongside powerful royal queens like Lady Six Sky). Builders raised brightly painted limestone step-pyramids topped with sky temples. Beneath Palenque’s Temple of the Inscriptions, archaeologists in 1952 discovered the untouched tomb and 200-piece green jade mask of King Pakal, who ruled for 68 years."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 4–5",
-        "rectoPageLabel": "p. 5",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "KINGSHIP & ARCHAEOLOGY",
-            "question": "What did Archaeologist Alberto Ruz Lhuillier’s discovery inside Palenque’s Temple of the Inscriptions reveal about King Pakal?",
-            "connectives": "Classic Maya cities had no single emperor; instead,... • Ruling Palenque for 68 years,... • Deep inside his step-pyramid,... • His carved jade mask shows...",
-            "keyTerms": [
-              "rival city-states",
-              "k’uhul ajaw (holy lord)",
-              "King Pakal the Great",
-              "Palenque",
-              "mosaic jade mask",
-              "carved sarcophagus"
-            ],
-            "modelAnswer": "Inside Palenque's Temple of the Inscriptions, Alberto Ruz Lhuillier uncovered hidden stairs leading to a carved stone sarcophagus belonging to King Pakal the Great, who became Palenque's holy lord (k'uhul ajaw) at age twelve in AD 615. Inside lay Pakal's royal skeleton wearing a green mosaic jade mask and jade jewellery."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did powerful kings and queens rule rival Maya city-states?",
-            "connectives": "Each Maya city-state was led by... • Tall stone stelae and pyramids... • Royal Maya women such as Lady Six Sky also... • Overall,...",
-            "keyTerms": [
-              "ajaw",
-              "step-pyramids",
-              "corbelled stone vaults",
-              "stelae monuments",
-              "Lady Six Sky",
-              "royal alliances"
-            ],
-            "modelAnswer": "Classic Maya civilisation was a network of rival city-states like Tikal, Calakmul, Copán, and Palenque, each governed by a holy ruler called a K’uhul Ajaw (alongside powerful royal queens like Lady Six Sky). Builders raised brightly painted limestone step-pyramids topped with sky temples. Beneath Palenque’s Temple of the Inscriptions, archaeologists in 1952 discovered the untouched tomb and 200-piece green jade mask of King Pakal, who ruled for 68 years."
-          }
-        ]
       }
     },
     "lesson_3": {
@@ -341,6 +280,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
+            "sourceAlt": "Source A: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers",
             "sourceCaption": "Source A: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers (c. AD 1200, Copied from Classic Maya Tables)",
             "sourceClue": "Zero Clue: Painted on lime-coated fig-bark paper, the Dresden Codex uses a shell symbol for zero—centuries before zero reached Europe!",
             "prompt": "Inspect Source A. How did the Maya scribe write numbers and sky tables on bark paper?",
@@ -365,6 +306,12 @@
               "Maya mathematicians carve the earliest surviving Long Count zero shell inscriptions (c. 36 BC–AD 357)",
               "Spanish Bishop Diego de Landa burns Maya codices—leaving only four surviving bark books (AD 1562)",
               "Maya astronomers paint accurate Venus and eclipse tables inside the Dresden Codex (c. AD 1200)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -450,44 +397,6 @@
             "modelAnswer": "Maya scribes and astronomers achieved extraordinary breakthroughs without metal tools or glass telescopes. Using over 800 hieroglyphic signs, they carved history onto stone stelae and painted accordion-folded fig-bark books called codices, four of which still survive. Even more remarkably, they independently invented place-value zero (drawn as a shell) in a base-20 number system of dots and bars, allowing astronomers at observatories like El Caracol to mesh 260-day and 365-day calendars with pinpoint accuracy."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 6–7",
-        "rectoPageLabel": "p. 7",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "WRITING & MATHEMATICS",
-            "question": "How did Maya scribes write bark-paper codices, and why was inventing a shell symbol for place-value zero such a breakthrough?",
-            "connectives": "Using over 800 picture-and-syllable glyphs,... • On folded huun bark paper,... • In base-20 maths, scribes used... • Inventing zero meant...",
-            "keyTerms": [
-              "hieroglyphs",
-              "bark-paper codices",
-              "base-20 maths",
-              "shell (0), dot (1) & bar (5)",
-              "place value",
-              "Dresden Codex"
-            ],
-            "modelAnswer": "Maya scribes beat fig-tree bark smooth with lime paste and painted over 800 hieroglyphs into folding bark-paper codices like the Dresden Codex. In maths, while Europe still struggled with Roman numerals, Maya scholars invented place-value zero using base-20 stacked symbols: a carved shell for 0, a dot for 1, and a bar for 5."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "Why were Maya writers, sky-watchers, and mathematicians so ahead of their time?",
-            "connectives": "Unlike most ancient peoples, the Maya... • Their shell-zero and base-20 system... • From observatories like El Caracol,... • Altogether,...",
-            "keyTerms": [
-              "complete writing system",
-              "place-value zero",
-              "naked-eye astronomy",
-              "El Caracol",
-              "Venus tables",
-              "260-day Tzolk’in & 365-day Haab’"
-            ],
-            "modelAnswer": "Maya scribes and astronomers achieved extraordinary breakthroughs without metal tools or glass telescopes. Using over 800 hieroglyphic signs, they carved history onto stone stelae and painted accordion-folded fig-bark books called codices, four of which still survive. Even more remarkably, they independently invented place-value zero (drawn as a shell) in a base-20 number system of dots and bars, allowing astronomers at observatories like El Caracol to mesh 260-day and 365-day calendars with pinpoint accuracy."
-          }
-        ]
       }
     },
     "lesson_4": {
@@ -503,6 +412,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg",
+            "sourceAlt": "Source A: Sliced Ripe Cacao Pods & Valuable Chocolate Beans",
             "sourceCaption": "Source A: Sliced Ripe Cacao Pods & Valuable Chocolate Beans (Classic Maya Period, c. AD 600–900)",
             "sourceClue": "Chocolate Clue: Cacao beans worked as real marketplace money to buy food and cloth—AND were whipped into frothy, chilli-spiced royal drinks!",
             "prompt": "Look closely at Source A. Mention two ways the Classic Maya used cacao beans.",
@@ -527,6 +438,12 @@
               "Olmec and early Maya makers mix latex tree sap with morning-glory juice for rubber balls (c. 1600 BC)",
               "Classic Maya nobles drink frothy spiced cacao from painted cylinder vases (c. AD 750)",
               "Builders construct Chichén Itzá’s monumental Great Ballcourt with high stone rings (c. AD 900)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              2,
+              3
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -612,44 +529,6 @@
             "modelAnswer": "Everyday Maya life revolved around maize, clever trade, and sacred sport. Families soaked maize in limewater and ground it on stone metates into tortillas, tamales, and porridge alongside beans, avocados, tomatoes, and chillies. Wealthy nobles drank frothy, bitter chocolate spiced with chilli from painted vases, while everyone spent dried cacao beans as market money to buy volcanic obsidian blades and cotton. In stone ballcourts, padded athletes bounced heavy rubber balls off their hips in Pok-ta-Pok!"
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 10–11",
-        "rectoPageLabel": "p. 11",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "DAILY LIFE & TRADE",
-            "question": "Why were maize and cacao beans so valuable in Maya daily life, and how was the sacred rubber-ball game Pok-ta-Pok played?",
-            "connectives": "Soaking dried maize in limewater... • Valuable cacao beans were whisked into... • Merchants also used cacao beans as... • Inside stone ballcourts,...",
-            "keyTerms": [
-              "maize tortillas",
-              "stone metate",
-              "spiced frothy cacao",
-              "cacao-bean currency",
-              "solid rubber ball",
-              "Pok-ta-Pok stone rings"
-            ],
-            "modelAnswer": "Maize soaked in limewater fed every Maya family with flat tortillas ground on stone metates, while roasted cacao beans became both a frothy spiced drink with honey and official cacao-bean currency in markets. Next to temples, teams played sacred Pok-ta-Pok, bouncing a heavy four-kilo solid rubber ball off leather-padded hips toward high stone rings."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "What did Maya families eat, trade, and play in everyday life?",
-            "connectives": "Every morning, Maya kitchens... • Without pack animals or metal coins, traders... • Meanwhile, roaring stone ballcourts... • Overall,...",
-            "keyTerms": [
-              "maize & chilli cacao",
-              "obsidian, salt & quetzal feathers",
-              "dugout canoes",
-              "Pok-ta-Pok",
-              "padded hips",
-              "Hero Twins myth"
-            ],
-            "modelAnswer": "Everyday Maya life revolved around maize, clever trade, and sacred sport. Families soaked maize in limewater and ground it on stone metates into tortillas, tamales, and porridge alongside beans, avocados, tomatoes, and chillies. Wealthy nobles drank frothy, bitter chocolate spiced with chilli from painted vases, while everyone spent dried cacao beans as market money to buy volcanic obsidian blades and cotton. In stone ballcourts, padded athletes bounced heavy rubber balls off their hips in Pok-ta-Pok!"
-          }
-        ]
       }
     },
     "lesson_5": {
@@ -665,6 +544,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_maya_civilisation/assets/carved_greenstone_maize_god_yoke.jpg",
+            "sourceAlt": "Source A: Carved Greenstone Ceremonial Ballgame Yoke Showing the Maize God (Classic Period)",
             "sourceCaption": "Source A: Carved Greenstone Ceremonial Ballgame Yoke Showing the Maize God (Classic Period)",
             "sourceClue": "Sacred Sport Clue: Bouncing the rubber ball off padded hips honoured the Hero Twins and the rebirth of the Maize God from Xibalba!",
             "prompt": "Look at the carved face on Source A. How does it connect Pok-ta-Pok to Maya beliefs?",
@@ -689,6 +570,12 @@
               "Classic Maya sculptors carve images of the Maize God and Rain God Chaac (c. AD 600)",
               "K’iche’ Maya scribes preserve the Popol Vuh creation story in alphabetic script (c. AD 1550)",
               "Astronomer-builders align El Castillo (365 steps) and El Caracol observatory at Chichén Itzá (c. AD 950)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -774,44 +661,6 @@
             "modelAnswer": "Maya beliefs connected nature, sport, and astronomy into one sacred story. In the Popol Vuh creation myth, the gods shaped humans from yellow and white maize dough, while the Hero Twins defeated the underworld lords of Xibalba at Pok-ta-Pok. Farmers honoured rain god Chaac at caves and sacred cenotes, and architects at Chichén Itzá built El Castillo with 365 steps so every spring and autumn equinox casts a wriggling sunlit serpent shadow down onto Kukulkan’s stone head!"
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 12–13",
-        "rectoPageLabel": "p. 13",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "BELIEF & ARCHITECTURE",
-            "question": "How did Maya builders design El Castillo at Chichén Itzá as a giant 365-day stone calendar for the feathered serpent Kukulcán?",
-            "connectives": "In the sacred Popol Vuh story,... • At Chichén Itzá, architects built... • Four staircases of 91 steps plus... • Every spring and autumn equinox,...",
-            "keyTerms": [
-              "Popol Vuh",
-              "maize-dough humans",
-              "Rain God Chaac",
-              "El Castillo",
-              "365 steps",
-              "Kukulcán equinox shadow"
-            ],
-            "modelAnswer": "Honouring Popol Vuh tales of maize-dough humans and Rain God Chaac, Maya builders designed El Castillo at Chichén Itzá as a stone calendar for feathered serpent Kukulcán. Its four staircases have 91 steps each plus one top platform, equalling 365 days, while spring and autumn equinox sunlight casts a creeping serpent shadow down to Kukulcán's carved stone head."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Maya beliefs about gods and calendars shape their temples?",
-            "connectives": "Maya religion taught that gods... • Caves and cenotes mattered because... • By aligning El Castillo with the sun,... • Clearly,...",
-            "keyTerms": [
-              "Maize God",
-              "Chaac",
-              "Xibalba underworld",
-              "Chichén Itzá",
-              "spring & autumn equinox",
-              "stone calendar"
-            ],
-            "modelAnswer": "Maya beliefs connected nature, sport, and astronomy into one sacred story. In the Popol Vuh creation myth, the gods shaped humans from yellow and white maize dough, while the Hero Twins defeated the underworld lords of Xibalba at Pok-ta-Pok. Farmers honoured rain god Chaac at caves and sacred cenotes, and architects at Chichén Itzá built El Castillo with 365 steps so every spring and autumn equinox casts a wriggling sunlit serpent shadow down onto Kukulkan’s stone head!"
-          }
-        ]
       }
     },
     "lesson_6": {
@@ -827,6 +676,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_maya_civilisation/assets/volcanic_obsidian_blades_display.jpg",
+            "sourceAlt": "Source A: Flaked Volcanic Obsidian Blades & Ceremonial Flint Eccentrics (c. AD 600–900)",
             "sourceCaption": "Source A: Flaked Volcanic Obsidian Blades & Ceremonial Flint Eccentrics (c. AD 600–900)",
             "sourceClue": "Multi-Cause Clue: Alongside severe droughts and deforestation around AD 800–950, fierce warfare between rival southern kings pushed families north!",
             "prompt": "What do sharp obsidian spear points like Source A suggest happened between rival cities around AD 800?",
@@ -851,6 +702,12 @@
               "Severe droughts, deforestation, and warfare empty southern cities like Tikal (c. AD 800–950)",
               "Walled Caribbean sea-trading port of Tulum thrives right up to Spanish arrival (c. AD 1200–1520)",
               "Northern Yucatán cenote cities like Chichén Itzá and Uxmal flourish after AD 900 (c. AD 900–1100)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -932,44 +789,6 @@
               "Tulum",
               "seven million",
               "huipil"
-            ],
-            "modelAnswer": "Historians no longer call AD 900 a single mystery: lake-mud science and archaeology show that severe multi-year droughts, deforestation from burning wood for lime plaster, and fierce warfare between rival kings emptied southern rainforest cities like Tikal and Palenque. Yet the Maya never vanished! Families thrived for centuries more in northern cenote cities like Chichén Itzá and coastal ports like Tulum, and today over seven million Maya people proudly speak Mayan languages, farm maize, and weave vibrant textiles across Central America and Mexico."
-          }
-        ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 14–15",
-        "rectoPageLabel": "p. 15",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "CAUSATION & CONTINUITY",
-            "question": "Which linked causes emptied southern cities like Tikal around AD 900 — and what proves the Maya people never vanished?",
-            "connectives": "Between AD 800 and 950, southern cities... • Cave-mineral clues prove severe... • Linked with deforestation and warfare,... • Yet further north and today,...",
-            "keyTerms": [
-              "multi-causal",
-              "severe droughts",
-              "deforestation",
-              "rival warfare",
-              "Chichén Itzá & Mayapán",
-              "7 million living Maya"
-            ],
-            "modelAnswer": "Around AD 900, southern cities like Tikal emptied due to multi-causal pressures: severe droughts recorded in lake shells, deforestation washing away soil, and rival warfare. Yet the Maya never vanished—people moved north to cenote cities like Chichén Itzá and Mayapán, and over seven million living Maya still speak thirty Mayan languages today."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "Why did southern Maya cities empty—and why didn’t the Maya vanish?",
-            "connectives": "No single disaster emptied Tikal; instead,... • After AD 900, Maya families thrived in... • Even today across Central America,... • Therefore,...",
-            "keyTerms": [
-              "AD 900 southern shift",
-              "drought & trade routes",
-              "northern Yucatán cities",
-              "over 30 Mayan languages",
-              "woven huipil",
-              "living culture"
             ],
             "modelAnswer": "Historians no longer call AD 900 a single mystery: lake-mud science and archaeology show that severe multi-year droughts, deforestation from burning wood for lime plaster, and fierce warfare between rival kings emptied southern rainforest cities like Tikal and Palenque. Yet the Maya never vanished! Families thrived for centuries more in northern cenote cities like Chichén Itzá and coastal ports like Tulum, and today over seven million Maya people proudly speak Mayan languages, farm maize, and weave vibrant textiles across Central America and Mexico."
           }

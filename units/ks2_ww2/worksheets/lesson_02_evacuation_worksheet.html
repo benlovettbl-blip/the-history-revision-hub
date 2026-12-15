@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #0f172a;
@@ -654,15 +653,51 @@
     }
 
     .wb-scaffold-strip {
-      font-size: 6.9pt;
-      line-height: 1.2;
+      font-size: 6.7pt;
+      line-height: 1.18;
       color: #1e293b;
       background: #fffbeb;
       border: 1px solid #f59e0b;
       border-radius: 3px;
-      padding: 0.6mm 1.5mm;
-      margin-bottom: 0.4mm;
+      padding: 0.5mm 1.4mm;
+      margin-bottom: 0.45mm;
       flex-shrink: 0;
+    }
+
+    .wb-scaffold-strip.compact {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      padding: 0.4mm 1.2mm;
+      margin-bottom: 0.35mm;
+    }
+
+    .head-starter-hint {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 3px;
+      padding: 0.35mm 1.1mm;
+      margin-bottom: 0.35mm;
+      flex-shrink: 0;
+    }
+
+    .my-check-bar {
+      font-size: 6.4pt;
+      line-height: 1.15;
+      color: #0f172a;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 0.4mm 1.3mm;
+      margin-top: 0.45mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-weight: 600;
     }
 
     .synthesis-header {
@@ -832,58 +867,89 @@
     body,
     .screen-toolbar a,
     .screen-toolbar button,
-    .bg-text,
-    .hero-eq,
-    .ws-hero-banner h1,
-    .mission-starter {
+    .brand-badge,
+    .enquiry-banner h1,
+    .enquiry-question,
+    .story-prose,
+    .task-num-title,
+    .step-title,
+    .step-desc,
+    .step-prompt,
+    .ledger-item-title,
+    .ledger-reason-prompt,
+    .head-name,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .artifact-caption,
+    .archival-caption,
+    .mission-title-wrap h2,
+    .mission-eq,
+    .synthesis-header,
+    .cover-title-area h1,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .cert-box,
+    .cert-title {
       font-family: 'Lexend', 'Segoe UI', Arial, sans-serif !important;
       font-style: normal !important;
+      letter-spacing: 0.008em !important;
     }
-    .ws-hero-banner h1 {
-      font-size: 11.4pt !important;
-      letter-spacing: 0.01em !important;
-      line-height: 1.2 !important;
+    .enquiry-banner h1,
+    .mission-title-wrap h2 {
+      font-size: 10.6pt !important;
+      font-weight: 800 !important;
+      line-height: 1.18 !important;
     }
-    .hero-eq {
-      font-size: 8.6pt !important;
+    .enquiry-question,
+    .mission-eq {
+      font-size: 8.1pt !important;
       font-weight: 500 !important;
       font-style: normal !important;
     }
-    .bg-text {
-      font-size: 8.4pt !important;
+    .story-prose {
+      font-size: 8.2pt !important;
       line-height: 1.38 !important;
     }
     .q-item {
-      font-size: 8.5pt !important;
-      line-height: 1.26 !important;
+      font-size: 8.1pt !important;
+      font-weight: 700 !important;
+      line-height: 1.24 !important;
     }
-    .timeline-step-title {
-      font-size: 8pt !important;
-    }
-    .timeline-step-desc,
-    .timeline-step-q,
-    .task3-q-prompt,
-    .head-prompt,
-    .mission-starter {
+    .step-title,
+    .ledger-item-title,
+    .head-name {
       font-size: 7.7pt !important;
-      line-height: 1.26 !important;
+      font-weight: 800 !important;
     }
-    .mission-starter em {
+    .step-desc,
+    .step-prompt,
+    .ledger-reason-prompt,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .starter-hint {
+      font-size: 7.2pt !important;
+      line-height: 1.22 !important;
+    }
+    .wb-scaffold-strip em,
+    .starter-hint em,
+    .synthesis-header,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .howto-grid em {
       font-style: normal !important;
     }
-    .ruled-line {
+    .ruled-line,
+    .kc-ans-line {
       border-bottom: 1.15px solid #64748b !important;
     }
-    .ruled-lines-box .ruled-line {
-      min-height: 5.4mm;
-      max-height: 8.8mm;
+    .task-num-title,
+    .wb-card-head span:first-child {
+      font-size: 8.5pt !important;
     }
-    .task-heading {
-      font-size: 9.2pt !important;
-    }
-    .source-caption {
-      font-size: 7.4pt !important;
-      line-height: 1.25 !important;
+    .artifact-caption,
+    .archival-caption {
+      font-size: 7.1pt !important;
+      line-height: 1.22 !important;
     }
   
   </style>
@@ -931,7 +997,7 @@
 
       <div class="story-evidence-grid">
         <div class="archival-plate-box">
-          <img src="../assets/evacuees_railway_1939.jpg" class="archival-img" alt="Source A">
+          <img src="../assets/evacuees_railway_1939.jpg" class="archival-img" alt="British evacuated schoolchildren walking in pairs to a railway station wearing luggage labels and gas mask boxes in September 1939">
           <p class="archival-caption"><strong>Source A (Photograph):</strong> Schoolchildren walking to a railway station in September 1939 wearing brown luggage labels and gas mask boxes.</p>
         </div>
         <div class="story-text-box">
@@ -947,14 +1013,14 @@
         </div>
         <div class="artifact-detective-grid">
           <div class="artifact-container">
-            <img src="../assets/evacuation_map_ks2_pupil.svg" class="artifact-img" alt="Source B">
+            <img src="../assets/evacuation_map_ks2_pupil.svg" class="artifact-img" alt="Map of Great Britain showing crowded city danger zones and safer rural evacuation reception areas in 1939">
             <p class="artifact-caption"><strong>Source B (Map):</strong> City danger zones (ports and factories) and safer countryside reception areas in 1939.</p>
           </div>
           <div class="detective-questions">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;Every evacuee wore a brown paper luggage label tied to their coat so that...&rdquo;<br><strong>Word Bank:</strong> luggage label &bull; schoolteachers &bull; Devon and Wales &bull; reception areas</div>
             <div class="q-block">
               <p class="q-item">1. Why did every evacuee wear a brown paper luggage label tied to their coat, and who helped guide school lines safely onto the trains?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -962,7 +1028,6 @@
             <div class="q-block">
               <p class="q-item">2. Looking at Source B, why did trains take London children west to Devon, Cornwall, and Wales rather than south-east to Kent?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -1060,8 +1125,7 @@
         <div class="visual-investigation-grid">
           <div class="canvas-drawing-col">
             <div class="svg-showcase-slot">
-              
-    <svg viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <!-- Twine loop at top -->
       <path d="M110,4 C82,4 86,44 110,48 C134,44 138,4 110,4 Z" fill="none" stroke="#92400e" stroke-width="2.4" stroke-dasharray="4,2"/>
       <!-- Chamfered Manila Luggage Label -->
@@ -1090,6 +1154,7 @@
             <p class="canvas-subcaption">Fill in an authentic September 1939 luggage tag above</p>
           </div>
           <div class="investigation-ledger">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;Evacuee packing lists included these essential items in September 1939 because...&rdquo;<br><strong>Word Bank:</strong> gas mask box &bull; sturdy boots &bull; wash kit &bull; stamped postcard</div>
             
             <div class="ledger-row">
               <div style="flex-shrink:0;">
@@ -1148,10 +1213,10 @@
                 <span class="head-badge">1</span>
                 <span class="head-name">City Evacuee Waiting in the Village Hall</span>
               </div>
-              <p class="thought-prompt">How do you feel waving goodbye at the railway station, seeing green fields and cows, and waiting to meet your host family?</p>
+              <p class="thought-prompt">Based on historical accounts, what was waving goodbye at the station and waiting to meet a host family like for a city child?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Arriving in the village hall after a long train ride, a city evacuee felt...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1163,10 +1228,10 @@
                 <span class="head-badge">2</span>
                 <span class="head-name">Countryside Host Mother Welcoming Evacuees</span>
               </div>
-              <p class="thought-prompt">What preparations are you making in your cottage to keep tired, homesick city children safe and fed?</p>
+              <p class="thought-prompt">What preparations did country host families make to keep tired, homesick city children safe and fed?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;To help arriving evacuees settle into the countryside, a host mother prepared...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1182,12 +1247,18 @@
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">Postcard Home (What was it like for evacuated children to be sent away in 1939?): Write a short postcard to Mum and Dad describing your train ride, brown luggage label, and new countryside billet.</p>
-          <div class="wb-scaffold-strip"><strong>Starter:</strong> <em>"Dear Mum and Dad, I arrived safely in the countryside after a long steam train ride with my school class..."</em> • <strong>Word Bank:</strong> steam train  •  luggage label  •  Billeting Officer  •  host family</div>
+          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Evacuation under Operation Pied Piper changed city children's lives in 1939 because...&rdquo;<br><strong>Historian Word Bank:</strong> Operation Pied Piper &bull; luggage label &bull; Billeting Officer &bull; host family</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
+          </div>
+          <div class="my-check-bar">
+            <span><strong>My Check:</strong></span>
+            <span>&#9744; Full sentences</span>
+            <span>&#9744; Word bank used</span>
+            <span>&#9744; Answered Enquiry Question</span>
           </div>
         </div>
       </div>

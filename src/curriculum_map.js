@@ -949,9 +949,9 @@ function renderPedagogyView() {
             </p>
           </div>
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-top: 4px solid #0f766e; border-radius: 8px; padding: 16px;">
-            <div style="font-weight: 800; font-size: 0.92rem; color: #0f172a; margin-bottom: 6px;">2. The KS3-Bridge Spine Workbook (Y5&ndash;Y6)</div>
+            <div style="font-weight: 800; font-size: 0.92rem; color: #0f172a; margin-bottom: 6px;">2. Illustrated Workbooks &amp; Cut-and-Stick Sheets (Y3&ndash;Y6)</div>
             <p style="margin: 0; font-size: 0.82rem; color: #475569; line-height: 1.5;">
-              Every KS2 unit offers both an Illustrated Primary Workbook and an optional B&amp;W <strong>KS3-Bridge Structured Spine Workbook</strong> (10.5mm lines, 3-stage left spine + 2 structured paragraphs) mirroring our Year 7 layout.
+              Every KS2 unit provides an Illustrated Primary Pupil Workbook synced 1:1 with cut-and-stick 2-page lesson worksheets (Lexend typography, primary writing lines, source detective tasks, and Big Question scaffolds).
             </p>
           </div>
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-top: 4px solid #4c1d95; border-radius: 8px; padding: 16px;">

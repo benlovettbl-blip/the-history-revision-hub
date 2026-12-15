@@ -640,7 +640,7 @@ export function initLessonExamPractice(unitId, lesson) {
 
     const rawExtract = String(q.sourceExtract || '').trim();
     const hasSourceExtract = Boolean(rawExtract);
-    const hasStructuredGrid = /class="proj-(?:quad-matrix|pair-grid|single-card)"/i.test(rawExtract);
+    const hasStructuredGrid = /class="proj-(?:quad-matrix|pair-grid|single-card|ks2-visual)"/i.test(rawExtract);
 
     let stimulusHtml = '';
     if (q.stimulus && q.stimulus.length > 0) {

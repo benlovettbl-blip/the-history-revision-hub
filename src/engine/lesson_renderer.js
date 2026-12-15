@@ -916,10 +916,10 @@ export function renderLesson(lesson) {
         }
         if (isKs2) {
           printItems.push(
-            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Lesson Worksheet, Full Illustrated Workbook &amp; B&amp;W Spine Workbook (PDF &amp; Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Worksheet &amp; Workbooks</span></button>`,
+            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Lesson Worksheet &amp; Full Illustrated Workbook (PDF &amp; Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Worksheet &amp; Workbook</span></button>`,
           );
           const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
-          if (staffNow && unitCatalogEntry?.schemeOfWork?.htmlUrl) {
+          if (unitCatalogEntry?.schemeOfWork?.htmlUrl) {
             printItems.push(
               `<a href="${unitCatalogEntry.schemeOfWork.htmlUrl}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil" title="Open Walk-In Teacher Guide &amp; Scheme of Work"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,
             );
@@ -957,11 +957,9 @@ export function renderLesson(lesson) {
           studyItems.push(
             `<button type="button" class="hh-menu-item btn-ks2-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Lesson Quiz</span></button>`,
           );
-          if (staffNow) {
-            studyItems.push(
-              `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
-            );
-          }
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
+          );
         }
 
         hasPupilStudyTools = studyItems.length > 0;

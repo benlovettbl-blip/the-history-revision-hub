@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="440" height="620" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="212" height="302" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6"/>
+      <rect x="4" y="4" width="212" height="23" rx="5" fill="#0f172a"/>
+      <text x="110" y="19" text-anchor="middle" font-size="8.4" font-weight="900" fill="#ffffff" letter-spacing="0.4">SHELTER CUTAWAY COMPARISON</text>
+      <!-- TOP: GARDEN ANDERSON SHELTER -->
+      <text x="110" y="40" text-anchor="middle" font-size="8" font-weight="900" fill="#14532d">1. GARDEN ANDERSON SHELTER (1939)</text>
+      <!-- Lawn level -->
+      <line x1="14" y1="106" x2="206" y2="106" stroke="#15803d" stroke-width="2.2"/>
+      <rect x="14" y="106" width="192" height="40" fill="#e7e5e4"/>
+      <!-- Earth mound (15 inches) -->
+      <path d="M36,106 Q110,36 184,106 L160,106 Q110,58 60,106 Z" fill="#a8a29e" stroke="#57534e" stroke-width="1.5"/>
+      <!-- Corrugated steel arch sunk 3ft -->
+      <path d="M62,138 L62,92 Q110,54 158,92 L158,138 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="5,2"/>
+      <!-- Benches inside -->
+      <rect x="68" y="122" width="24" height="5" fill="#78350f"/>
+      <rect x="128" y="122" width="24" height="5" fill="#78350f"/>
+      <text x="110" y="54" text-anchor="middle" font-size="7.1" font-weight="800" fill="#0f172a">15 in. earth absorbs blast &amp; shrapnel</text>
+      <text x="110" y="114" text-anchor="middle" font-size="7.1" font-weight="800" fill="#1e3a8a">6 curved steel sheets</text>
+      <text x="110" y="136" text-anchor="middle" font-size="7" font-weight="700" fill="#475569">Sunk 3 ft into garden soil</text>
+      <line x1="16" y1="156" x2="204" y2="156" stroke="#cbd5e1" stroke-width="1.2"/>
+      <!-- BOTTOM: INDOOR MORRISON SHELTER -->
+      <text x="110" y="173" text-anchor="middle" font-size="8" font-weight="900" fill="#1e3a8a">2. INDOOR MORRISON CAGE (1941)</text>
+      <!-- Heavy steel tabletop -->
+      <rect x="28" y="186" width="164" height="9" rx="2" fill="#334155" stroke="#0f172a" stroke-width="1.6"/>
+      <!-- Corner steel legs -->
+      <rect x="32" y="195" width="7" height="58" fill="#334155"/>
+      <rect x="181" y="195" width="7" height="58" fill="#334155"/>
+      <rect x="28" y="250" width="164" height="5" fill="#475569"/>
+      <!-- Wire mesh grid -->
+      <rect x="39" y="195" width="142" height="55" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.2"/>
+      <path d="M59,195 V250 M79,195 V250 M99,195 V250 M119,195 V250 M139,195 V250 M159,195 V250 M39,213 H181 M39,231 H181" stroke="#64748b" stroke-width="0.9"/>
+      <rect x="82" y="212" width="56" height="18" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1"/>
+      <text x="110" y="224" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">Wire-mesh cage</text>
+      <text x="110" y="268" text-anchor="middle" font-size="7.1" font-weight="700" fill="#334155">Thick steel top holds falling ceiling</text>
+      <rect x="16" y="276" width="188" height="22" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+      <text x="110" y="290" text-anchor="middle" font-size="7.2" font-weight="800" fill="#92400e">3. Deep Tube Platforms: Up to 177,000 nightly</text>
+    </svg>

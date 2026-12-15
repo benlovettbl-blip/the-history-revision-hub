@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #0f172a;
@@ -654,15 +653,51 @@
     }
 
     .wb-scaffold-strip {
-      font-size: 6.9pt;
-      line-height: 1.2;
+      font-size: 6.7pt;
+      line-height: 1.18;
       color: #1e293b;
       background: #fffbeb;
       border: 1px solid #f59e0b;
       border-radius: 3px;
-      padding: 0.6mm 1.5mm;
-      margin-bottom: 0.4mm;
+      padding: 0.5mm 1.4mm;
+      margin-bottom: 0.45mm;
       flex-shrink: 0;
+    }
+
+    .wb-scaffold-strip.compact {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      padding: 0.4mm 1.2mm;
+      margin-bottom: 0.35mm;
+    }
+
+    .head-starter-hint {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 3px;
+      padding: 0.35mm 1.1mm;
+      margin-bottom: 0.35mm;
+      flex-shrink: 0;
+    }
+
+    .my-check-bar {
+      font-size: 6.4pt;
+      line-height: 1.15;
+      color: #0f172a;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 0.4mm 1.3mm;
+      margin-top: 0.45mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-weight: 600;
     }
 
     .synthesis-header {
@@ -832,58 +867,89 @@
     body,
     .screen-toolbar a,
     .screen-toolbar button,
-    .bg-text,
-    .hero-eq,
-    .ws-hero-banner h1,
-    .mission-starter {
+    .brand-badge,
+    .enquiry-banner h1,
+    .enquiry-question,
+    .story-prose,
+    .task-num-title,
+    .step-title,
+    .step-desc,
+    .step-prompt,
+    .ledger-item-title,
+    .ledger-reason-prompt,
+    .head-name,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .artifact-caption,
+    .archival-caption,
+    .mission-title-wrap h2,
+    .mission-eq,
+    .synthesis-header,
+    .cover-title-area h1,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .cert-box,
+    .cert-title {
       font-family: 'Lexend', 'Segoe UI', Arial, sans-serif !important;
       font-style: normal !important;
+      letter-spacing: 0.008em !important;
     }
-    .ws-hero-banner h1 {
-      font-size: 11.4pt !important;
-      letter-spacing: 0.01em !important;
-      line-height: 1.2 !important;
+    .enquiry-banner h1,
+    .mission-title-wrap h2 {
+      font-size: 10.6pt !important;
+      font-weight: 800 !important;
+      line-height: 1.18 !important;
     }
-    .hero-eq {
-      font-size: 8.6pt !important;
+    .enquiry-question,
+    .mission-eq {
+      font-size: 8.1pt !important;
       font-weight: 500 !important;
       font-style: normal !important;
     }
-    .bg-text {
-      font-size: 8.4pt !important;
+    .story-prose {
+      font-size: 8.2pt !important;
       line-height: 1.38 !important;
     }
     .q-item {
-      font-size: 8.5pt !important;
-      line-height: 1.26 !important;
+      font-size: 8.1pt !important;
+      font-weight: 700 !important;
+      line-height: 1.24 !important;
     }
-    .timeline-step-title {
-      font-size: 8pt !important;
-    }
-    .timeline-step-desc,
-    .timeline-step-q,
-    .task3-q-prompt,
-    .head-prompt,
-    .mission-starter {
+    .step-title,
+    .ledger-item-title,
+    .head-name {
       font-size: 7.7pt !important;
-      line-height: 1.26 !important;
+      font-weight: 800 !important;
     }
-    .mission-starter em {
+    .step-desc,
+    .step-prompt,
+    .ledger-reason-prompt,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .starter-hint {
+      font-size: 7.2pt !important;
+      line-height: 1.22 !important;
+    }
+    .wb-scaffold-strip em,
+    .starter-hint em,
+    .synthesis-header,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .howto-grid em {
       font-style: normal !important;
     }
-    .ruled-line {
+    .ruled-line,
+    .kc-ans-line {
       border-bottom: 1.15px solid #64748b !important;
     }
-    .ruled-lines-box .ruled-line {
-      min-height: 5.4mm;
-      max-height: 8.8mm;
+    .task-num-title,
+    .wb-card-head span:first-child {
+      font-size: 8.5pt !important;
     }
-    .task-heading {
-      font-size: 9.2pt !important;
-    }
-    .source-caption {
-      font-size: 7.4pt !important;
-      line-height: 1.25 !important;
+    .artifact-caption,
+    .archival-caption {
+      font-size: 7.1pt !important;
+      line-height: 1.22 !important;
     }
   
   </style>
@@ -931,8 +997,8 @@
 
       <div class="story-evidence-grid">
         <div class="archival-plate-box">
-          <img src="../assets/windermere_raf_stirling_airlift_1945.jpg" class="archival-img" alt="Source A">
-          <p class="archival-caption"><strong>Source A (Photograph, Aug 1945):</strong> An RAF Transport Command Short Stirling aircraft on the tarmac at Prague Airport during the airlift of 300 child camp survivors. (IWM)</p>
+          <img src="../assets/windermere_raf_stirling_airlift_1945.jpg" class="archival-img" alt="RAF Transport Command Short Stirling aircraft at Prague Airport in August 1945 during the airlift of 300 child survivors">
+          <p class="archival-caption"><strong>Source A (Photograph, Aug 1945):</strong> An RAF Transport Command Short Stirling aircraft on the tarmac at Prague Airport during the airlift of 300 child camp survivors. (Imperial War Museum)</p>
         </div>
         <div class="story-text-box">
           <div class="story-header">Historical Background • Read Together</div>
@@ -947,14 +1013,14 @@
         </div>
         <div class="artifact-detective-grid">
           <div class="artifact-container">
-            <img src="../assets/windermere_raf_orphans_arrival_ch15903.jpg" class="artifact-img" alt="Source B">
+            <img src="../assets/windermere_raf_orphans_arrival_ch15903.jpg" class="artifact-img" alt="Orphaned Jewish child survivors stepping out of an RAF Short Stirling aircraft with a small suitcase in August 1945">
             <p class="artifact-caption"><strong>Source B (Photograph, Aug 1945):</strong> Smiling child survivors peering from an RAF Short Stirling doorway with their suitcase as a British helper lifts the youngest down (Imperial War Museum, Public Domain).</p>
           </div>
           <div class="detective-questions">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;In Source B, the children's expressions and the helper lifting the youngest down show...&rdquo;<br><strong>Word Bank:</strong> RAF Stirling &bull; safe welcome &bull; bread under pillows &bull; trust</div>
             <div class="q-block">
               <p class="q-item">1. Look closely at Source B. What clues in the children’s faces and the helper’s arms show relief, kindness, and a safe new start?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -962,7 +1028,6 @@
             <div class="q-block">
               <p class="q-item">2. Why did newly arrived children hide crusts of bread under their pillows at night, and why did kind staff never scold them for it?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -1060,8 +1125,7 @@
         <div class="visual-investigation-grid">
           <div class="canvas-drawing-col">
             <div class="svg-showcase-slot">
-              
-    <svg viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <rect x="4" y="4" width="212" height="302" rx="6" fill="#f0fdf4" stroke="#166534" stroke-width="1.6"/>
       <rect x="4" y="4" width="212" height="23" rx="5" fill="#166534"/>
       <text x="110" y="19" text-anchor="middle" font-size="8.3" font-weight="900" fill="#ffffff" letter-spacing="0.4">COMPARING TWO CHILD RESCUES</text>
@@ -1096,6 +1160,7 @@
             <p class="canvas-subcaption">&quot;It was like arriving in paradise.&quot; — Windermere survivor memory</p>
           </div>
           <div class="investigation-ledger">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;At Calgarth Estate beside Lake Windermere, gentle care helped the 300 child survivors rebuild their lives through...&rdquo;<br><strong>Word Bank:</strong> Calgarth Estate &bull; Marie Paneth &bull; red bicycles &bull; '45 Aid Society</div>
             
             <div class="ledger-row">
               <div style="flex-shrink:0;">
@@ -1154,10 +1219,10 @@
                 <span class="head-badge">1</span>
                 <span class="head-name">Teenage Survivor Arriving at Lake Windermere (August 1945)</span>
               </div>
-              <p class="thought-prompt">What does it feel like sleeping in clean white sheets with no guards outside and riding a bicycle beside the quiet lake?</p>
+              <p class="thought-prompt">Why did clean sheets, hot meals, and bicycles along the Lake District lanes mean so much to young survivors?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Arriving at Calgarth Estate by Lake Windermere, teenagers felt...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1169,10 +1234,10 @@
                 <span class="head-badge">2</span>
                 <span class="head-name">Calgarth Care Worker / Art Therapist Marie Paneth</span>
               </div>
-              <p class="thought-prompt">Why do patience, listening, hot meals, and art matter so much when helping traumatised young people feel safe again?</p>
+              <p class="thought-prompt">Why did patience, art sessions, and warm meals help traumatised children without forcing them to talk before they were ready?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Care workers like Marie Paneth helped children heal gently by...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1188,12 +1253,18 @@
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">Enquiry Answer: How did 300 child survivors rebuild their lives by Lake Windermere?</p>
-          <div class="wb-scaffold-strip"><strong>Starter:</strong> <em>"In August 1945, 300 orphaned child survivors began to rebuild their lives by Lake Windermere through..."</em> • <strong>Word Bank:</strong> 10 RAF Stirling bombers  •  Calgarth Estate  •  Marie Paneth  •  ’45 Aid Society</div>
+          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;In August 1945, 300 orphaned child survivors rebuilt their lives by Lake Windermere through...&rdquo;<br><strong>Historian Word Bank:</strong> 10 RAF Stirling bombers &bull; Calgarth Estate &bull; Marie Paneth &bull; ’45 Aid Society</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
+          </div>
+          <div class="my-check-bar">
+            <span><strong>My Check:</strong></span>
+            <span>&#9744; Full sentences</span>
+            <span>&#9744; Word bank used</span>
+            <span>&#9744; Answered Enquiry Question</span>
           </div>
         </div>
       </div>

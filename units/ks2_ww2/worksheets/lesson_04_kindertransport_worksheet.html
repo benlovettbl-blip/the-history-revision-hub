@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #0f172a;
@@ -654,15 +653,51 @@
     }
 
     .wb-scaffold-strip {
-      font-size: 6.9pt;
-      line-height: 1.2;
+      font-size: 6.7pt;
+      line-height: 1.18;
       color: #1e293b;
       background: #fffbeb;
       border: 1px solid #f59e0b;
       border-radius: 3px;
-      padding: 0.6mm 1.5mm;
-      margin-bottom: 0.4mm;
+      padding: 0.5mm 1.4mm;
+      margin-bottom: 0.45mm;
       flex-shrink: 0;
+    }
+
+    .wb-scaffold-strip.compact {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      padding: 0.4mm 1.2mm;
+      margin-bottom: 0.35mm;
+    }
+
+    .head-starter-hint {
+      font-size: 6.45pt;
+      line-height: 1.14;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 3px;
+      padding: 0.35mm 1.1mm;
+      margin-bottom: 0.35mm;
+      flex-shrink: 0;
+    }
+
+    .my-check-bar {
+      font-size: 6.4pt;
+      line-height: 1.15;
+      color: #0f172a;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 0.4mm 1.3mm;
+      margin-top: 0.45mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-weight: 600;
     }
 
     .synthesis-header {
@@ -832,58 +867,89 @@
     body,
     .screen-toolbar a,
     .screen-toolbar button,
-    .bg-text,
-    .hero-eq,
-    .ws-hero-banner h1,
-    .mission-starter {
+    .brand-badge,
+    .enquiry-banner h1,
+    .enquiry-question,
+    .story-prose,
+    .task-num-title,
+    .step-title,
+    .step-desc,
+    .step-prompt,
+    .ledger-item-title,
+    .ledger-reason-prompt,
+    .head-name,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .artifact-caption,
+    .archival-caption,
+    .mission-title-wrap h2,
+    .mission-eq,
+    .synthesis-header,
+    .cover-title-area h1,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .cert-box,
+    .cert-title {
       font-family: 'Lexend', 'Segoe UI', Arial, sans-serif !important;
       font-style: normal !important;
+      letter-spacing: 0.008em !important;
     }
-    .ws-hero-banner h1 {
-      font-size: 11.4pt !important;
-      letter-spacing: 0.01em !important;
-      line-height: 1.2 !important;
+    .enquiry-banner h1,
+    .mission-title-wrap h2 {
+      font-size: 10.6pt !important;
+      font-weight: 800 !important;
+      line-height: 1.18 !important;
     }
-    .hero-eq {
-      font-size: 8.6pt !important;
+    .enquiry-question,
+    .mission-eq {
+      font-size: 8.1pt !important;
       font-weight: 500 !important;
       font-style: normal !important;
     }
-    .bg-text {
-      font-size: 8.4pt !important;
+    .story-prose {
+      font-size: 8.2pt !important;
       line-height: 1.38 !important;
     }
     .q-item {
-      font-size: 8.5pt !important;
-      line-height: 1.26 !important;
+      font-size: 8.1pt !important;
+      font-weight: 700 !important;
+      line-height: 1.24 !important;
     }
-    .timeline-step-title {
-      font-size: 8pt !important;
-    }
-    .timeline-step-desc,
-    .timeline-step-q,
-    .task3-q-prompt,
-    .head-prompt,
-    .mission-starter {
+    .step-title,
+    .ledger-item-title,
+    .head-name {
       font-size: 7.7pt !important;
-      line-height: 1.26 !important;
+      font-weight: 800 !important;
     }
-    .mission-starter em {
+    .step-desc,
+    .step-prompt,
+    .ledger-reason-prompt,
+    .thought-prompt,
+    .wb-scaffold-strip,
+    .starter-hint {
+      font-size: 7.2pt !important;
+      line-height: 1.22 !important;
+    }
+    .wb-scaffold-strip em,
+    .starter-hint em,
+    .synthesis-header,
+    .cover-subtitle,
+    .cover-enquiry-q,
+    .howto-grid em {
       font-style: normal !important;
     }
-    .ruled-line {
+    .ruled-line,
+    .kc-ans-line {
       border-bottom: 1.15px solid #64748b !important;
     }
-    .ruled-lines-box .ruled-line {
-      min-height: 5.4mm;
-      max-height: 8.8mm;
+    .task-num-title,
+    .wb-card-head span:first-child {
+      font-size: 8.5pt !important;
     }
-    .task-heading {
-      font-size: 9.2pt !important;
-    }
-    .source-caption {
-      font-size: 7.4pt !important;
-      line-height: 1.25 !important;
+    .artifact-caption,
+    .archival-caption {
+      font-size: 7.1pt !important;
+      line-height: 1.22 !important;
     }
   
   </style>
@@ -931,7 +997,7 @@
 
       <div class="story-evidence-grid">
         <div class="archival-plate-box">
-          <img src="../assets/kindertransport_arrival.jpg" class="archival-img" alt="Source A">
+          <img src="../assets/kindertransport_arrival.jpg" class="archival-img" alt="Young Kindertransport refugee children wearing numbered identification tags arriving in Britain in December 1938">
           <p class="archival-caption"><strong>Source A (Photograph, Dec 1938):</strong> Young Kindertransport refugee children arriving in Britain wearing numbered tags and holding dolls.</p>
         </div>
         <div class="story-text-box">
@@ -947,14 +1013,14 @@
         </div>
         <div class="artifact-detective-grid">
           <div class="artifact-container">
-            <img src="../assets/kindertransport_route_map.svg" class="artifact-img" alt="Source B">
+            <img src="../assets/kindertransport_route_map.svg" class="artifact-img" alt="Map of the Kindertransport rescue route from Central Europe through the Netherlands and Hook of Holland to Harwich and London">
             <p class="artifact-caption"><strong>Source B (Map):</strong> Kindertransport trains across Europe via the Dutch border and Hook of Holland ferry to Harwich and London.</p>
           </div>
           <div class="detective-questions">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;Kindertransport children wore numbered tags around their necks so officials could...&rdquo;<br><strong>Word Bank:</strong> numbered tag &bull; Harwich &bull; Netherlands &bull; Hook of Holland</div>
             <div class="q-block">
               <p class="q-item">1. Why did Kindertransport children wear numbered cardboard tags on string around their necks when arriving at Harwich and London?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -962,7 +1028,6 @@
             <div class="q-block">
               <p class="q-item">2. Using Source B, why did crossing the border into the Netherlands feel like the first real moment of safety on the journey?</p>
               <div class="ruled-lines-box">
-                <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
               </div>
@@ -1055,13 +1120,12 @@
       <div class="task-card p2-task3">
         <div class="task-header">
           <span class="task-num-title">Task 3: Vera's One Small Suitcase • Treasured Memories</span>
-          <span class="task-tag">Historical Empathy</span>
+          <span class="task-tag">Historical Evidence</span>
         </div>
         <div class="visual-investigation-grid">
           <div class="canvas-drawing-col">
             <div class="svg-showcase-slot">
-              
-    <svg viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <!-- Neck cord -->
       <path d="M72,6 Q110,48 148,6" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-dasharray="4,2"/>
       <!-- Kindertransport Landing Tag -->
@@ -1098,6 +1162,7 @@
             <p class="canvas-subcaption">Children were allowed only one small case and no valuables</p>
           </div>
           <div class="investigation-ledger">
+            <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;Every item inside nine-year-old Vera's single small suitcase mattered deeply because...&rdquo;<br><strong>Word Bank:</strong> warm coat &bull; family photo &bull; porcelain doll &bull; signed diary</div>
             
             <div class="ledger-row">
               <div style="flex-shrink:0;">
@@ -1156,10 +1221,10 @@
                 <span class="head-badge">1</span>
                 <span class="head-name">Nine-Year-Old Vera on the Train from Prague</span>
               </div>
-              <p class="thought-prompt">What are you feeling as your parents wave on the platform and you hold your doll and autograph diary on the way to Britain?</p>
+              <p class="thought-prompt">Based on Vera's story, what made leaving Prague with her doll and signed diary both brave and heartbreaking?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Travelling alone from Prague without her parents, nine-year-old Vera held onto...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1171,10 +1236,10 @@
                 <span class="head-badge">2</span>
                 <span class="head-name">British Foster Mother at Liverpool Street Station</span>
               </div>
-              <p class="thought-prompt">How can you help a tired refugee child who speaks Czech feel safe and welcome in your home tonight?</p>
+              <p class="thought-prompt">How did British foster families help newly arrived Czech and German children feel safe and welcome?</p>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Meeting a tired refugee child at Liverpool Street Station, a foster family could...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
-              <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
@@ -1190,12 +1255,18 @@
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">Enquiry Answer: How did 10,000 Kindertransport children travel alone to safety in Britain?</p>
-          <div class="wb-scaffold-strip"><strong>Starter:</strong> <em>"The Kindertransport of 1938–1939 brought both life-saving safety and deep heartbreak because..."</em> • <strong>Word Bank:</strong> 10,000 children  •  £50 guarantee  •  Vera Schaufeld  •  Liverpool Street</div>
+          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Between December 1938 and August 1939, 10,000 Kindertransport children travelled alone to safety in Britain by...&rdquo;<br><strong>Historian Word Bank:</strong> 10,000 children &bull; £50 guarantee &bull; Vera Schaufeld &bull; Liverpool Street</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
+          </div>
+          <div class="my-check-bar">
+            <span><strong>My Check:</strong></span>
+            <span>&#9744; Full sentences</span>
+            <span>&#9744; Word bank used</span>
+            <span>&#9744; Answered Enquiry Question</span>
           </div>
         </div>
       </div>

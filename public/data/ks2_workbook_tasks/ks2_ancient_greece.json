@@ -2,7 +2,6 @@
   "unitId": "ks2_ancient_greece",
   "unitTitle": "KS2: Ancient Greece — City-States, Democracy, Myths & Lasting Legacy (c. 800–146 BC)",
   "illustratedPdfUrl": "/pdfs/ks2_ancient_greece_pupil_workbook.pdf",
-  "spinePdfUrl": "/pdfs/ks2_ancient_greece_pupil_workbook_spine.pdf",
   "lessons": {
     "lesson_1": {
       "lessonId": "lesson_1",
@@ -17,6 +16,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_ancient_greece/assets/mycenae_bronze_age_lion_gate.jpg",
+            "sourceAlt": "Source A: Carved Stone Lion Gate at Bronze Age Mycenae (c. 1250 BC)",
             "sourceCaption": "Source A: Carved Stone Lion Gate at Bronze Age Mycenae (c. 1250 BC)",
             "sourceClue": "Bronze Age Clue: Giant Mycenaean stone citadels like the Lion Gate inspired Homer’s later epic stories of King Agamemnon and Troy!",
             "prompt": "Look at the giant blocks and lions in Source A. What message did this gate send visitors?",
@@ -41,6 +42,12 @@
               "Minoan palace builders paint leaping dolphins at Knossos on the island of Crete (c. 1600 BC)",
               "Athens mints silver owl coins and trades painted pottery across the Mediterranean (c. 520 BC)",
               "Mycenaean warrior-kings build the giant stone Lion Gate on mainland Greece (c. 1250 BC)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              4,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -126,44 +133,6 @@
             "modelAnswer": "Steep mountains and sea straits divided Ancient Greece into independent city-states called poleis, such as Athens, Sparta, and Corinth. Each polis guarded its freedom around a high rocky Acropolis and an open marketplace called the Agora, minting its own coins like Athens’s silver owl. Even so, all Greeks felt connected by their shared Greek language, 24-letter alphabet, sea trade in olive oil and pottery, and worship of the Olympian gods."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 2–3",
-        "rectoPageLabel": "p. 3",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "GEOGRAPHY & CULTURE",
-            "question": "How did Greece’s steep mountains and islands split Greeks into rival city-states (poleis), and how did the Acropolis and Agora work?",
-            "connectives": "Steep mountain ridges and islands... • Each independent polis built... • High on the rocky Acropolis,... • Down in the busy Agora,...",
-            "keyTerms": [
-              "mountains & Aegean Sea",
-              "polis (city-state)",
-              "Acropolis",
-              "Agora marketplace",
-              "sea trade",
-              "colonies"
-            ],
-            "modelAnswer": "Steep mountains split Ancient Greece into isolated valleys while the Aegean Sea dotted a thousand islands, keeping towns apart as independent city-states called poleis. Most shared a fortified hilltop Acropolis for safety and temple shrines, plus an open Agora marketplace below for trading olive oil, pottery, and news. Sea trade and colonies connected Greeks across the Mediterranean."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "Why was Ancient Greece split into rival city-states, yet united by culture?",
-            "connectives": "Geography divided Greece into... • However, all Hellenes shared... • In addition, Greeks wrote with... • Overall,...",
-            "keyTerms": [
-              "independent poleis",
-              "Hellenes",
-              "24-letter Greek alphabet",
-              "Homer’s epics",
-              "Olympic gods",
-              "shared culture"
-            ],
-            "modelAnswer": "Steep mountains and sea straits divided Ancient Greece into independent city-states called poleis, such as Athens, Sparta, and Corinth. Each polis guarded its freedom around a high rocky Acropolis and an open marketplace called the Agora, minting its own coins like Athens’s silver owl. Even so, all Greeks felt connected by their shared Greek language, 24-letter alphabet, sea trade in olive oil and pottery, and worship of the Olympian gods."
-          }
-        ]
       }
     },
     "lesson_2": {
@@ -179,6 +148,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
+            "sourceAlt": "Source A: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
             "sourceCaption": "Source A: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
             "sourceClue": "Democracy Clue: Elected strategos (general) by citizen vote on the Pnyx hill, Pericles led democratic Athens rather than ruling as a king.",
             "prompt": "Why does Pericles wear a raised soldier’s helmet instead of a king’s crown in Source A?",
@@ -203,6 +174,12 @@
               "Cleisthenes establishes demokratia (\"people power\") in Athens (508 BC)",
               "Sparta organises its strict agoge barracks system to train full-time hoplites (c. 650 BC)",
               "Athenians scratch Cimon’s name onto ostrakon pot shards to banish him for ten years (461 BC)"
+            ],
+            "eventOrder": [
+              4,
+              2,
+              1,
+              3
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -288,44 +265,6 @@
             "modelAnswer": "Growing up in Athens and Sparta felt like living in two different worlds. Athens invented direct democracy around 508 BC, letting male citizens debate on the Pnyx hill, scratch ostrakon shards, and pick random juries with a stone kleroterion—though women and enslaved people could not vote. Meanwhile, Sparta was ruled by two kings and trained boys from age seven in strict agoge barracks to become fearless hoplites, while giving Spartan girls outdoor athletics and far greater property rights than women in Athens."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 4–5",
-        "rectoPageLabel": "p. 5",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "GOVERNMENT & COMPARISON",
-            "question": "How did direct democracy work on the Pnyx hill in Athens — and which groups living in Athens were shut out from voting?",
-            "connectives": "From 508 BC, adult male citizens... • On the Pnyx hill, speakers... • Using a stone kleroterion,... • However, Athens excluded...",
-            "keyTerms": [
-              "demokratia (people-power)",
-              "Pnyx Assembly",
-              "kleroterion",
-              "ostrakon",
-              "women & metics",
-              "enslaved people"
-            ],
-            "modelAnswer": "Around 508 BC, Athens built demokratia (\"people-power\"), where male citizens climbed the Pnyx hill to debate and vote on laws, used a marble kleroterion to pick 500 jurors fairly, and scratched names on ostrakon pot shards to banish dangerous leaders. However, Athenian direct democracy completely shut out women, foreign-born metics, and enslaved people from voting."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How different was daily life in democratic Athens and warrior Sparta?",
-            "connectives": "In democratic Athens, boys studied... • By contrast, in warrior Sparta,... • Furthermore, Spartan girls and women... • Overall,...",
-            "keyTerms": [
-              "Athens",
-              "reading, music & debate",
-              "Sparta",
-              "two kings",
-              "agoge barracks (age 7)",
-              "Spartan women & land"
-            ],
-            "modelAnswer": "Growing up in Athens and Sparta felt like living in two different worlds. Athens invented direct democracy around 508 BC, letting male citizens debate on the Pnyx hill, scratch ostrakon shards, and pick random juries with a stone kleroterion—though women and enslaved people could not vote. Meanwhile, Sparta was ruled by two kings and trained boys from age seven in strict agoge barracks to become fearless hoplites, while giving Spartan girls outdoor athletics and far greater property rights than women in Athens."
-          }
-        ]
       }
     },
     "lesson_3": {
@@ -341,6 +280,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_ancient_greece/assets/artemision_bronze_zeus_poseidon.jpg",
+            "sourceAlt": "Source A: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
             "sourceCaption": "Source A: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
             "sourceClue": "Missing Weapon Clue: Raised empty right hand! Holding a thunderbolt would prove Zeus; holding a three-pronged trident would prove sea-god Poseidon!",
             "prompt": "Why can’t historians be certain whether Source A shows Zeus or Poseidon?",
@@ -365,6 +306,12 @@
               "First recorded Ancient Olympic Games take place at Olympia in honour of Zeus (776 BC)",
               "Modern international Olympic Games are revived in Athens’ marble stadium (AD 1896)",
               "Sculptor Phidias creates the giant statue of Zeus inside Olympia’s temple (c. 435 BC)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              4,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -450,44 +397,6 @@
             "modelAnswer": "Religion and myth wove into every part of Ancient Greek life. Cities raised gleaming marble temples like Athens’s Parthenon for gods such as Athena and Zeus, while potters painted thrilling myths like Heracles and the Hydra onto clay jars. Best of all, every four years from 776 BC a Sacred Truce paused wars between rival city-states so Greeks could gather at Olympia to honour Zeus with sprinting, wrestling, discus, and chariot races."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 6–7",
-        "rectoPageLabel": "p. 7",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "BELIEF & TRADITION",
-            "question": "How did the Sacred Truce and events at Olympia unite rival Greek city-states every four years from 776 BC?",
-            "connectives": "Starting in 776 BC at Olympia,... • Before athletes travelled, heralds... • Competitors raced and wrestled to honour... • Victors won...",
-            "keyTerms": [
-              "776 BC",
-              "Olympia",
-              "King Zeus",
-              "Sacred Truce (ekecheiria)",
-              "stadion & chariot races",
-              "wild olive crown (kotinos)"
-            ],
-            "modelAnswer": "From 776 BC, rival Greek city-states met at Olympia every four summers to honour King Zeus. Runners announced a Sacred Truce (ekecheiria) so fighting paused and travellers arrived safely. Crowds cheered athletes in stadion sprints, wrestling, and chariot races, where winners earned glory and a wild olive crown called a kotinos."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Greek gods inspire temples, myths, and the Olympic Games?",
-            "connectives": "Greeks honoured the twelve Olympians by... • At mountain Delphi and on vases,... • Every four years at Olympia,... • Together, this...",
-            "keyTerms": [
-              "Mount Olympus",
-              "Parthenon",
-              "Oracle of Delphi",
-              "hero myths",
-              "Sacred Truce",
-              "kotinos wreath"
-            ],
-            "modelAnswer": "Religion and myth wove into every part of Ancient Greek life. Cities raised gleaming marble temples like Athens’s Parthenon for gods such as Athena and Zeus, while potters painted thrilling myths like Heracles and the Hydra onto clay jars. Best of all, every four years from 776 BC a Sacred Truce paused wars between rival city-states so Greeks could gather at Olympia to honour Zeus with sprinting, wrestling, discus, and chariot races."
-          }
-        ]
       }
     },
     "lesson_4": {
@@ -503,6 +412,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_ancient_greece/assets/hoplite_warriors_clashing_vase.jpg",
+            "sourceAlt": "Source A: Black-Figure Greek Vase Showing Hoplites in Battle (c. 510 BC)",
             "sourceCaption": "Source A: Black-Figure Greek Vase Showing Hoplites in Battle (c. 510 BC)",
             "sourceClue": "Phalanx Clue: Locking heavy round shields side by side protected each hoplite’s neighbour at Marathon (490 BC) and narrow Thermopylae (480 BC).",
             "prompt": "Look closely at the warriors on Source A. What armour and weapons made a phalanx so tough?",
@@ -527,6 +438,12 @@
               "Athenian and Plataean hoplites charge in phalanx to win the Battle of Marathon (490 BC)",
               "Allied Greek armies win the final land battle at Plataea, ending Persia’s invasion (479 BC)",
               "King Leonidas, 300 Spartans, and Greek allies hold narrow Thermopylae for three days (Aug 480 BC)"
+            ],
+            "eventOrder": [
+              2,
+              1,
+              4,
+              3
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -612,44 +529,6 @@
             "modelAnswer": "Tiny Greek city-states defeated the mighty Persian Empire by setting aside rivalries, using clever geography, and fighting as disciplined teams. At Marathon in 490 BC, charging Athenian hoplites in a tight shield phalanx defeated King Darius’s landing force. When Xerxes returned in 480 BC, King Leonidas and Greek allies held the narrow pass of Thermopylae long enough for Athens’s families to escape, before Themistocles lured Persia’s giant fleet into the cramped Strait of Salamis where fast 170-oar wooden triremes rammed them to victory."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 10–11",
-        "rectoPageLabel": "p. 11",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "STRATEGY & WARFARE",
-            "question": "How did the locked hoplite phalanx at Marathon (490 BC) and fast wooden triremes at Salamis (480 BC) defeat the vast Persian Empire?",
-            "connectives": "At Marathon in 490 BC, Athenian hoplites... • Ten years later at Thermopylae,... • Next, Themistocles lured Persian ships... • Inside narrow Salamis,...",
-            "keyTerms": [
-              "King Darius & Xerxes",
-              "hoplite phalanx",
-              "Marathon (490 BC)",
-              "Leonidas at Thermopylae",
-              "trireme bronze rams",
-              "Strait of Salamis"
-            ],
-            "modelAnswer": "At Marathon in 490 BC, Athenian hoplites locked shields and spears in a tight phalanx wall to smash King Darius's Persian army. Ten years later, after King Leonidas's 300 Spartans delayed King Xerxes at Thermopylae, Themistocles lured Persian ships into the narrow Strait of Salamis, where nimble Greek triremes tore enemy hulls apart with bronze rams."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did tiny Greek city-states defeat the giant Persian Empire?",
-            "connectives": "On paper, Persia looked unstoppable, yet... • On land, Greek soldiers used... • At sea, clever geography helped... • Consequently,...",
-            "keyTerms": [
-              "Persian Empire",
-              "overlapping bronze shields",
-              "narrow mountain pass",
-              "170-oar triremes",
-              "Strait of Salamis",
-              "Greek independence"
-            ],
-            "modelAnswer": "Tiny Greek city-states defeated the mighty Persian Empire by setting aside rivalries, using clever geography, and fighting as disciplined teams. At Marathon in 490 BC, charging Athenian hoplites in a tight shield phalanx defeated King Darius’s landing force. When Xerxes returned in 480 BC, King Leonidas and Greek allies held the narrow pass of Thermopylae long enough for Athens’s families to escape, before Themistocles lured Persia’s giant fleet into the cramped Strait of Salamis where fast 170-oar wooden triremes rammed them to victory."
-          }
-        ]
       }
     },
     "lesson_5": {
@@ -665,6 +544,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_ancient_greece/assets/greek_terracotta_theatre_mask.jpg",
+            "sourceAlt": "Source A: Ancient Greek Clay Theatre Masks With Open Mouths (c. 300 BC)",
             "sourceCaption": "Source A: Ancient Greek Clay Theatre Masks With Open Mouths (c. 300 BC)",
             "sourceClue": "Theatre Clue: Three masked actors could switch between many characters clearly visible to 14,000 spectators on hillside stone benches!",
             "prompt": "Inspect Source A. Mention two clever reasons Greek actors wore masks like these on stage.",
@@ -689,6 +570,12 @@
               "Pericles and Phidias begin building the marble Parthenon atop the Acropolis (447 BC)",
               "Aristotle studies plants, animals, and logic before tutoring young Alexander (c. 343 BC)",
               "Philosopher Socrates questions Athenians in the Agora while Hippocrates teaches on Kos (c. 410 BC)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -774,43 +661,6 @@
             "modelAnswer": "Greek thinkers transformed human knowledge by asking brave questions and observing nature closely. Playwrights invented tragedy and comedy in acoustic stone theatres like Epidaurus, while philosophers Socrates, Plato, and Aristotle taught people to debate ethics and classify living things. At the same time, Pythagoras, Euclid, and Archimedes unlocked geometry and levers, and Hippocrates of Kos proved illnesses had natural causes rather than divine curses."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 12–13",
-        "rectoPageLabel": "p. 13",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "IDEAS & SCIENCE",
-            "question": "How did Socrates’s questioning, Hippocrates’s medical notes, and Greek mathematicians change how people understood the world?",
-            "connectives": "In Athens, philosophers like Socrates... • On the island of Kos, Hippocrates... • Instead of blaming angry gods,... • Meanwhile, Euclid and Archimedes...",
-            "keyTerms": [
-              "philosopher (“lover of wisdom”)",
-              "Socrates & Aristotle",
-              "Hippocrates",
-              "careful observation",
-              "geometry",
-              "Archimedes (“Eureka!”)"
-            ],
-            "modelAnswer": "Greek philosophers (\"lovers of wisdom\") reshaped human thinking: Socrates questioned everyday ideas in Athens's Agora while Aristotle sorted real plants and animals. On Kos, doctor Hippocrates used careful observation and bedside notes instead of magic cures, while Euclid advanced geometry and Archimedes discovered lever and bath clues shouting \"Eureka!\""
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Greek thinkers, doctors, and writers change human knowledge?",
-            "connectives": "On open-air hillsides, Greek theatres... • At the same time, thinkers asked... • Doctors and mathematicians proved... • Overall,...",
-            "keyTerms": [
-              "amphitheatre & Epidaurus",
-              "tragedy & comedy masks",
-              "Socrates & Plato",
-              "Hippocratic Oath",
-              "levers & water-screw"
-            ],
-            "modelAnswer": "Greek thinkers transformed human knowledge by asking brave questions and observing nature closely. Playwrights invented tragedy and comedy in acoustic stone theatres like Epidaurus, while philosophers Socrates, Plato, and Aristotle taught people to debate ethics and classify living things. At the same time, Pythagoras, Euclid, and Archimedes unlocked geometry and levers, and Hippocrates of Kos proved illnesses had natural causes rather than divine curses."
-          }
-        ]
       }
     },
     "lesson_6": {
@@ -826,6 +676,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_ancient_greece/assets/alexander_heracles_silver_coin.jpg",
+            "sourceAlt": "Source A: Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
             "sourceCaption": "Source A: Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
             "sourceClue": "Hellenistic Clue: Shared silver coinage and the Greek language linked cities from Greece and Egypt’s Alexandria all the way toward India.",
             "prompt": "Look closely at Source A. Why did minting coins like this help unite Alexander’s vast empire?",
@@ -850,6 +702,12 @@
               "Twenty-year-old Alexander the Great becomes King of Macedon and rides east (336 BC)",
               "Roman legions conquer mainland Greece—yet Romans adopt Greek art and tutors (146 BC)",
               "Euclid and Eratosthenes study geometry and Earth’s size at Alexandria’s Great Library (c. 250 BC)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
@@ -931,44 +789,6 @@
               "history",
               "columns",
               "Modern Olympic Games"
-            ],
-            "modelAnswer": "Although Alexander the Great died aged thirty-two in 323 BC, his conquests spread Greek language, theatres, and libraries like Alexandria across three continents, and even conquering Romans copied Greek teachers and buildings. Today, Ancient Greece’s legacy surrounds us every single day: citizens voting in democracies and serving on juries, Doric, Ionic, and Corinthian columns on museums, Pythagoras and Euclid in maths lessons, Hippocrates in medicine, English words from \"school\" and \"history\" to \"dinosaur\", and the modern Olympic Games!"
-          }
-        ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 14–15",
-        "rectoPageLabel": "p. 15",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "EMPIRE & CULTURAL DIFFUSION",
-            "question": "How did Alexander the Great build an empire across three continents, and why did Alexandria become famous across the ancient world?",
-            "connectives": "Becoming king of Macedon aged twenty,... • Trained by Aristotle, Alexander led... • Across Egypt and Persia, he founded... • In Alexandria,...",
-            "keyTerms": [
-              "Macedon",
-              "Alexander the Great",
-              "three continents",
-              "Hellenistic age",
-              "Great Library of Alexandria",
-              "Pharos Lighthouse"
-            ],
-            "modelAnswer": "Tutored by Aristotle in Macedon, Alexander the Great led Greek armies at age twenty across Egypt, Persia, and north-west India, spreading Greek speech and culture in a new Hellenistic age. His Egyptian port of Alexandria became famous worldwide for its towering white Pharos Lighthouse and its Great Library packed with scrolls."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Alexander spread Greek ideas that still shape our world today?",
-            "connectives": "First, Alexander’s conquests spread... • Even after Rome conquered Greece in 146 BC,... • Today, every time we vote or... • Clearly,...",
-            "keyTerms": [
-              "Hellenistic culture",
-              "Alexandria",
-              "Roman admiration (146 BC)",
-              "democracy & jury trials",
-              "Greek roots (biology, theatre)",
-              "1896 Modern Olympics"
             ],
             "modelAnswer": "Although Alexander the Great died aged thirty-two in 323 BC, his conquests spread Greek language, theatres, and libraries like Alexandria across three continents, and even conquering Romans copied Greek teachers and buildings. Today, Ancient Greece’s legacy surrounds us every single day: citizens voting in democracies and serving on juries, Doric, Ionic, and Corinthian columns on museums, Pythagoras and Euclid in maths lessons, Hippocrates in medicine, English words from \"school\" and \"history\" to \"dinosaur\", and the modern Olympic Games!"
           }

@@ -42,7 +42,7 @@ export const DISCIPLINARY_STRANDS = [
         scaffold:
           'Multi-Reason Bridge Frame: "One important reason [Event] happened was... A second connected reason was... Together, this meant that..."',
         assessmentFormat:
-          'Two structured paragraphs on wide-lined KS3-Bridge Spine Workbooks linking multiple causes to consequences.',
+          'Illustrated Primary Workbooks and 2-page lesson sheets combining source detective tasks, chronology, two viewpoints, and a structured Big Question paragraph.',
         modelQuestion:
           'Why did the British government evacuate 1.5 million children during Operation Pied Piper in September 1939?',
       },

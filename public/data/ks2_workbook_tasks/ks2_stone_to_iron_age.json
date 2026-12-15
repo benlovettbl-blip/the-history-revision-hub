@@ -2,7 +2,6 @@
   "unitId": "ks2_stone_to_iron_age",
   "unitTitle": "KS2: Stone Age to Iron Age Britain — Hunter-Gatherers to Hillforts (c. 800,000 BC–AD 43)",
   "illustratedPdfUrl": "/pdfs/ks2_stone_to_iron_age_pupil_workbook.pdf",
-  "spinePdfUrl": "/pdfs/ks2_stone_to_iron_age_pupil_workbook_spine.pdf",
   "lessons": {
     "lesson_1": {
       "lessonId": "lesson_1",
@@ -17,6 +16,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_stone_to_iron_age/assets/palaeolithic_flint_handaxe.jpg",
+            "sourceAlt": "Source A: Tear-Drop Chipped Flint Handaxe (c. 400,000 BC)",
             "sourceCaption": "Source A: Tear-Drop Chipped Flint Handaxe (c. 400,000 BC)",
             "sourceClue": "Archaeology Clue: With zero written books in prehistory, flaked flint handaxes prove early humans shaped sharp multi-purpose tools hundreds of thousands of years ago!",
             "prompt": "Look closely at the chipped edges on Source A. How was it made, and what jobs did it do?",
@@ -41,6 +42,12 @@
               "Early humans leave footprints in mud at Happisburgh in Norfolk (c. 850,000 BC)",
               "Melting ice floods Doggerland and turns Britain into an island (c. 6500 BC)",
               "Ice Age hunters shelter in limestone caves at Creswell Crags (c. 40,000–12,000 BC)"
+            ],
+            "eventOrder": [
+              3,
+              1,
+              4,
+              2
             ],
             "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
             "chronoOrder": [
@@ -126,44 +133,6 @@
             "modelAnswer": "During the Palaeolithic Ice Age, nomadic hunter-gatherers survived freezing weather by flaking sharp flint handaxes, sewing warm animal skins, and following mammoth and reindeer herds. After the ice sheets melted around 9600 BC, Mesolithic families like those at Star Carr hunted woodland deer and fished beside lakes. Melting ice also poured water into the North Sea until around 6500 BC, flooding the grassy land bridge of Doggerland and turning Britain into an island."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 2–3",
-        "rectoPageLabel": "p. 3",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "SURVIVAL & CLIMATE",
-            "question": "How did flint tools and fire help Ice Age families survive, and why did Doggerland sink beneath the North Sea?",
-            "connectives": "During the freezing Ice Age,... • By knapping sharp flint,... • After 10,000 BC, melting ice... • Around 6500 BC,...",
-            "keyTerms": [
-              "Palaeolithic",
-              "knapping",
-              "flint handaxes",
-              "Cheddar Man",
-              "Star Carr",
-              "Doggerland"
-            ],
-            "modelAnswer": "During the freezing Palaeolithic Ice Age, early families sheltered inside caves like Creswell Crags and used flint knapping to chip sharp tear-drop handaxes for cutting meat and wood. After 10,000 BC, warming forests brought new camps such as Cheddar Man's cave and lakeside Star Carr. Finally, around 6500 BC, melting ice sheets flooded low Doggerland beneath the North Sea and turned Britain into an island."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Stone Age hunters survive—and how did Britain become an island?",
-            "connectives": "At first, nomadic hunters... • When forests warmed,... • Finally, rising seas... • Overall,...",
-            "keyTerms": [
-              "mammoths",
-              "Creswell Crags",
-              "Mesolithic",
-              "red-deer masks",
-              "North Sea",
-              "island"
-            ],
-            "modelAnswer": "During the Palaeolithic Ice Age, nomadic hunter-gatherers survived freezing weather by flaking sharp flint handaxes, sewing warm animal skins, and following mammoth and reindeer herds. After the ice sheets melted around 9600 BC, Mesolithic families like those at Star Carr hunted woodland deer and fished beside lakes. Melting ice also poured water into the North Sea until around 6500 BC, flooding the grassy land bridge of Doggerland and turning Britain into an island."
-          }
-        ]
       }
     },
     "lesson_2": {
@@ -179,6 +148,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
+            "sourceAlt": "Source A: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
             "sourceCaption": "Source A: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
             "sourceClue": "Orkney Storm Clue (1850): Buried under sand dunes for over 4,000 years, Skara Brae’s flat sandstone cupboards, beds, and drains survived completely intact.",
             "prompt": "Spot three pieces of indoor stone furniture in Source A. How did families stay warm inside?",
@@ -203,6 +174,12 @@
               "First Neolithic farmers bring wheat, barley, sheep, and cattle across the Channel (c. 4000 BC)",
               "Villagers build stone houses with dressers and beds at Skara Brae in Orkney (c. 3100 BC)",
               "Communities build stone ancestor tombs like West Kennet Long Barrow (c. 3650 BC)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
             "chronoOrder": [
@@ -288,44 +265,6 @@
             "modelAnswer": "Around 4000 BC, Neolithic farming transformed Britain as families cleared forests with polished stone axes to grow wheat and barley and raise tame cattle, sheep, and pigs. Because crops and herds needed daily care, people built permanent homes and clay storage pots. At Skara Brae in Orkney (uncovered by a storm in 1850), treeless islanders built snug stone houses linked by roofed passages, with central hearths, stone beds, dressers, and drains."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 4–5",
-        "rectoPageLabel": "p. 5",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "ARCHAEOLOGY & SETTLEMENT",
-            "question": "What did the great storm of 1850 uncover inside the stone houses of Skara Brae in Orkney?",
-            "connectives": "Around 4000 BC, newcomers brought... • In 1850, a fierce storm... • Inside each cosy stone house,... • This proves...",
-            "keyTerms": [
-              "Neolithic",
-              "agriculture",
-              "Skara Brae",
-              "Orkney",
-              "stone dressers",
-              "central hearth"
-            ],
-            "modelAnswer": "Around 4000 BC, Neolithic newcomers brought agriculture, polished stone axes, and permanent villages to Britain. In winter 1850, a fierce storm blew sand dunes off Orkney and uncovered Skara Brae, a stone village built around 3100 BC. Inside eight snug flagstone houses linked by roofed passages, archaeologists found stone box beds, central hearths, shelved stone dressers, and indoor drains."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did farming and stone villages change Stone Age life?",
-            "connectives": "Before farming arrived,... • Growing wheat and barley meant... • Villagers also built... • As a result,...",
-            "keyTerms": [
-              "permanent villages",
-              "flint sickles",
-              "pottery",
-              "Skara Brae",
-              "West Kennet Long Barrow",
-              "ancestors"
-            ],
-            "modelAnswer": "Around 4000 BC, Neolithic farming transformed Britain as families cleared forests with polished stone axes to grow wheat and barley and raise tame cattle, sheep, and pigs. Because crops and herds needed daily care, people built permanent homes and clay storage pots. At Skara Brae in Orkney (uncovered by a storm in 1850), treeless islanders built snug stone houses linked by roofed passages, with central hearths, stone beds, dressers, and drains."
-          }
-        ]
       }
     },
     "lesson_3": {
@@ -341,6 +280,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_stone_to_iron_age/assets/stonehenge_aerial_henge_ditch_1928.jpg",
+            "sourceAlt": "Source A: 1928 Aeroplane Photograph of Stonehenge's Circular Chalk Henge",
             "sourceCaption": "Source A: 1928 Aeroplane Photograph of Stonehenge's Circular Chalk Henge (c. 3000 BC earthwork (1928 photograph))",
             "sourceClue": "Engineering Clue: Without cranes, wheels, or metal tools, Neolithic masons pounded stone mortise holes and tenon pegs to lock 7-tonne lintels safely overhead!",
             "prompt": "Look beyond the centre stones in Source A. What giant outer shape can you spot in the grass?",
@@ -365,6 +306,12 @@
               "Workers dig Stonehenge’s circular chalk ditch and bank with deer-antler picks (c. 3000 BC)",
               "Royal Air Force aerial photos reveal buried prehistoric avenues around Stonehenge (AD 1928)",
               "Families travel across Britain for midwinter feasts at Durrington Walls (c. 2500–2400 BC)"
+            ],
+            "eventOrder": [
+              2,
+              1,
+              4,
+              3
             ],
             "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
             "chronoOrder": [
@@ -450,44 +397,6 @@
             "modelAnswer": "Neolithic communities built Stonehenge in stages between 3000 BC and 2200 BC using teamwork rather than metal tools or cranes. Workers dug chalk ditches with deer-antler picks, hauled Welsh bluestones 150 miles from the Preseli Hills, and dragged 25-tonne sarsens on wooden sledges before locking lintels on top with mortise-and-tenon joints. Lined up with the midwinter sunset and midsummer sunrise beside feasts at Durrington Walls, Stonehenge united tribes to honour ancestors and track the seasons."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 6–7",
-        "rectoPageLabel": "p. 7",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "ENGINEERING & BELIEF",
-            "question": "How did Neolithic builders quarry, haul, and lock giant Welsh bluestones and 25-tonne sarsen stones together at Stonehenge?",
-            "connectives": "Around 3000 BC, workers dug... • From the Preseli Hills in Wales,... • Next, 25-tonne sarsens were... • Builders locked lintels using...",
-            "keyTerms": [
-              "red-deer antler picks",
-              "bluestones",
-              "Preseli Hills",
-              "sarsen trilithons",
-              "mortise-and-tenon joints",
-              "Durrington Walls"
-            ],
-            "modelAnswer": "Around 3000 BC, workers used red-deer antler picks and cattle bone shovels to dig Stonehenge's circular chalk bank. Later, huge teams hauled eighty Welsh bluestones 140 miles from the Preseli Hills and dragged 25-tonne sarsen boulders on wooden sledges. Builders locked top lintels onto upright trilithons with carved mortise-and-tenon joints while sharing winter feasts nearby at Durrington Walls."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How and why did Stone Age people build giant Stonehenge?",
-            "connectives": "Stonehenge took centuries because... • Nearby at Durrington Walls,... • Aligning the Heel Stone with... • Overall,...",
-            "keyTerms": [
-              "henge",
-              "wooden sledges",
-              "Heel Stone",
-              "summer & winter solstice",
-              "midwinter feasts",
-              "sacred calendar"
-            ],
-            "modelAnswer": "Neolithic communities built Stonehenge in stages between 3000 BC and 2200 BC using teamwork rather than metal tools or cranes. Workers dug chalk ditches with deer-antler picks, hauled Welsh bluestones 150 miles from the Preseli Hills, and dragged 25-tonne sarsens on wooden sledges before locking lintels on top with mortise-and-tenon joints. Lined up with the midwinter sunset and midsummer sunrise beside feasts at Durrington Walls, Stonehenge united tribes to honour ancestors and track the seasons."
-          }
-        ]
       }
     },
     "lesson_4": {
@@ -503,6 +412,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
+            "sourceAlt": "Source A: Decorated Bell Beaker Clay Pots & Early Bronze Blades (c. 2400–1900 BC)",
             "sourceCaption": "Source A: Decorated Bell Beaker Clay Pots & Early Bronze Blades (c. 2400–1900 BC)",
             "sourceClue": "Science Clue (2002): Oxygen-isotope tests on the Amesbury Archer’s tooth enamel proved he drank icy mountain water near the Alps in central Europe as a boy!",
             "prompt": "Look closely at Source A. What clues show how skilled Beaker craftworkers were with both clay and metal?",
@@ -527,6 +438,12 @@
               "Bell Beaker newcomers cross from Europe bringing copper and gold working (c. 2450 BC)",
               "Miners dig copper at Great Orme and smiths hammer the Mold Gold Cape (c. 1900–1600 BC)",
               "The Amesbury Archer (raised near the Alps) is buried with 100+ items (c. 2300 BC)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
             "chronoOrder": [
@@ -612,44 +529,6 @@
             "modelAnswer": "Discovered three miles from Stonehenge in 2002, the Amesbury Archer (c. 2300 BC) was buried with over 100 treasures including five Beaker pots, copper knives, flint arrowheads, gold hair ornaments, and a metalworker's cushion stone. Tests on his tooth enamel proved he grew up near the Alps in central Europe! Soon smiths melted Welsh copper with Cornish tin to cast strong, recyclable bronze axes and dazzling treasures like the Mold Gold Cape."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 10–11",
-        "rectoPageLabel": "p. 11",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "TECHNOLOGY & TRADE",
-            "question": "How did Bronze Age smiths smelt copper and Cornish tin to cast tough bronze axes, and what did the Amesbury Archer’s grave reveal?",
-            "connectives": "Around 2400 BC, Beaker newcomers... • Pure copper was soft, so... • Pouring molten bronze into... • Near Stonehenge, the Amesbury Archer...",
-            "keyTerms": [
-              "Beaker people",
-              "smelting",
-              "copper & Cornish tin",
-              "stone moulds",
-              "Amesbury Archer",
-              "Alps"
-            ],
-            "modelAnswer": "Around 2400 BC, the Beaker people brought early metalworking skills to Britain. Smiths mined copper at Great Orme and Cornish tin, then used smelting over hot fires to mix tough golden bronze and pour it into two-piece stone moulds for sharp axes. Near Stonehenge, the 2300 BC grave of the Amesbury Archer held copper knives, beakers, and gold rings, and tooth-enamel tests proved he grew up near the Alps."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did Beaker newcomers and bronze metal change life in Britain?",
-            "connectives": "Metalworking transformed Britain because... • Unlike chipped flint,... • Long-distance trade also brought... • Consequently,...",
-            "keyTerms": [
-              "cast bronze axes",
-              "Great Orme mines",
-              "gold lunula",
-              "Mold Gold Cape",
-              "status",
-              "European trade"
-            ],
-            "modelAnswer": "Discovered three miles from Stonehenge in 2002, the Amesbury Archer (c. 2300 BC) was buried with over 100 treasures including five Beaker pots, copper knives, flint arrowheads, gold hair ornaments, and a metalworker's cushion stone. Tests on his tooth enamel proved he grew up near the Alps in central Europe! Soon smiths melted Welsh copper with Cornish tin to cast strong, recyclable bronze axes and dazzling treasures like the Mold Gold Cape."
-          }
-        ]
       }
     },
     "lesson_5": {
@@ -665,6 +544,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
+            "sourceAlt": "Source A: Bronze Axes with Wooden Handles from Must Farm (c. 900 BC)",
             "sourceCaption": "Source A: Bronze Axes with Wooden Handles from Must Farm (c. 900 BC)",
             "sourceClue": "Fenland Mud Clue: Wet, oxygen-free river silt beneath Must Farm stopped rot bacteria—saving wooden handles, Britain’s oldest wheel, woven cloth, and porridge!",
             "prompt": "Look closely at Source A. Why was finding wooden handles still attached to bronze blades so exciting?",
@@ -689,6 +570,12 @@
               "Boatbuilders stitch thick oak planks with yew branches for the Dover Boat (c. 1550 BC)",
               "Fire sweeps Must Farm stilt village, dropping bowls and wheels into mud (c. 850 BC)",
               "Communities build the Flag Fen timber causeway and offer bronze shields in water (c. 1300–900 BC)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
             "chronoOrder": [
@@ -774,44 +661,6 @@
             "modelAnswer": "Around 850 BC at Must Farm in Cambridgeshire, families built roundhouses on oak stilts above a quiet Fenland river. When a sudden fire struck, everyone escaped safely, and their homes splashed into wet, oxygen-free mud that stopped bacteria rotting wood or cloth. Nicknamed \"Britain's Pompeii\", Must Farm preserved socketed bronze axes, wicker eel traps, Britain's oldest complete wheel, fine woven cloth, bowls of porridge, and Mediterranean glass beads."
           }
         ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 12–13",
-        "rectoPageLabel": "p. 13",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "PRESERVATION & DAILY LIFE",
-            "question": "Why did Must Farm earn the nickname \"Britain’s Pompeii\", and what everyday objects survived in the oxygen-free river mud?",
-            "connectives": "Around 900 BC, families built... • Suddenly, a fierce fire... • Because everything splashed into wet silt,... • Archaeologists uncovered...",
-            "keyTerms": [
-              "Must Farm",
-              "wooden stilts",
-              "oxygen-free mud",
-              "lime-bast cloth",
-              "porridge bowls & spoons",
-              "wooden wheel"
-            ],
-            "modelAnswer": "Around 900 BC, a sudden fire swept across Bronze Age wooden roundhouses built on oak stilts above a river at Must Farm. Burning homes dropped into thick, oxygen-free mud that sealed objects away from rot, earning Must Farm the nickname \"Britain's Pompeii\". Diggers uncovered bowls still holding charred porridge and wooden spoons, woven plant-fibre and lime-bast cloth, bronze axes, and Britain's oldest complete wooden wheel."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "What did the sunken village at Must Farm reveal about Bronze Age homes?",
-            "connectives": "Usually, wooden homes rot away, but... • Inside Must Farm’s roundhouses,... • Beyond the fens, oak boats... • Altogether, this proves...",
-            "keyTerms": [
-              "waterlogged",
-              "Bronze Age axes",
-              "glass beads",
-              "Britain’s oldest wheel",
-              "Dover Bronze Age Boat",
-              "Channel trade"
-            ],
-            "modelAnswer": "Around 850 BC at Must Farm in Cambridgeshire, families built roundhouses on oak stilts above a quiet Fenland river. When a sudden fire struck, everyone escaped safely, and their homes splashed into wet, oxygen-free mud that stopped bacteria rotting wood or cloth. Nicknamed \"Britain's Pompeii\", Must Farm preserved socketed bronze axes, wicker eel traps, Britain's oldest complete wheel, fine woven cloth, bowls of porridge, and Mediterranean glass beads."
-          }
-        ]
       }
     },
     "lesson_6": {
@@ -827,6 +676,8 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Archaeological Evidence Detective • Inspect the Clue",
+            "sourceImage": "/units/ks2_stone_to_iron_age/assets/iron_age_rotary_quern_stone.jpg",
+            "sourceAlt": "Source A: Spinning Iron Age Rotary Quern Stone for Grinding Grain (c. 200 BC)",
             "sourceCaption": "Source A: Spinning Iron Age Rotary Quern Stone for Grinding Grain (c. 200 BC)",
             "sourceClue": "Scale Clue: Maiden Castle’s triple chalk ramparts in Dorset enclosed space for 47 football pitches—protecting Celtic roundhouses, workshops, and winter grain.",
             "prompt": "Look closely at the round stone with a hole in Source A. How did families use it?",
@@ -851,6 +702,12 @@
               "Blacksmiths begin smelting common iron ore and hammering strong ploughs (c. 800 BC)",
               "Craftworkers twist Snettisham gold torcs, decorate shields, and mint gold coins (c. 150–50 BC)",
               "Celtic tribes expand giant multi-rampart hillforts like Maiden Castle (c. 450–100 BC)"
+            ],
+            "eventOrder": [
+              4,
+              1,
+              3,
+              2
             ],
             "quickExplainPrompt": "Which of these four events changed people's lives the most, and why?",
             "chronoOrder": [
@@ -932,44 +789,6 @@
               "Skara Brae",
               "bronze",
               "hillforts"
-            ],
-            "modelAnswer": "After 800 BC, blacksmiths hammered glowing local iron into tough ploughs and axes that farmed heavy soils and fed growing Celtic tribes. Families lived in warm wattle-and-daub roundhouses, ground flour on rotary querns, and gathered inside giant earthwork hillforts like Maiden Castle to store grain, trade, and shelter from raids. Twisted gold torcs, swirling bronze shields like the Battersea Shield, and gold coins prove Iron Age Britain was skilled and wealthy right before the Romans invaded in AD 43."
-          }
-        ]
-      },
-      "spine": {
-        "spreadLabel": "pp. 14–15",
-        "rectoPageLabel": "p. 15",
-        "tasks": [
-          {
-            "taskNum": 1,
-            "title": "Task 1: Focused Historian Paragraph",
-            "badge": "DEFENCE & CRAFTSMANSHIP",
-            "question": "Why did Iron Age tribes build giant earth ramparts at hillforts like Maiden Castle, and what do torcs and coins prove about Celtic Britain?",
-            "connectives": "After 800 BC, blacksmiths forged... • As rival tribes grew richer,... • Giant hillforts like Maiden Castle... • Fine treasures such as...",
-            "keyTerms": [
-              "iron ploughshares",
-              "rotary quern",
-              "hillfort",
-              "Maiden Castle ramparts",
-              "Snettisham Gold Torc",
-              "Celtic coins"
-            ],
-            "modelAnswer": "As Britain's Iron Age population grew after 800 BC, rival Celtic tribes built giant hillforts like Maiden Castle in Dorset, ringing high ridges with steep earth ramparts, deep ditches, and winding sling-defended gates. Meanwhile, twisted gold neck rings like the Snettisham Great Torc and gold stater coins stamped with horses by 50 BC prove Iron Age Britons were master craftworkers and active European traders."
-          },
-          {
-            "taskNum": 2,
-            "title": "Task 2: Answer Today’s Big Enquiry Question",
-            "badge": "BIG ENQUIRY PARAGRAPH",
-            "question": "How did iron tools and giant hillforts shape Celtic Britain?",
-            "connectives": "Iron tools changed farming by... • Across Britain, Celtic tribes... • Skilled smiths and merchants also... • By AD 43,...",
-            "keyTerms": [
-              "blacksmiths",
-              "roundhouses",
-              "Iceni & Brigantes",
-              "hillforts",
-              "Battersea Shield",
-              "Roman Empire"
             ],
             "modelAnswer": "After 800 BC, blacksmiths hammered glowing local iron into tough ploughs and axes that farmed heavy soils and fed growing Celtic tribes. Families lived in warm wattle-and-daub roundhouses, ground flour on rotary querns, and gathered inside giant earthwork hillforts like Maiden Castle to store grain, trade, and shelter from raids. Twisted gold torcs, swirling bronze shields like the Battersea Shield, and gold coins prove Iron Age Britain was skilled and wealthy right before the Romans invaded in AD 43."
           }

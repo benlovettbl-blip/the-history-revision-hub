@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg font-family="Lexend, Segoe UI, Arial, sans-serif" viewBox="0 0 220 310" width="440" height="620" xmlns="http://www.w3.org/2000/svg">
+      <!-- Neck cord -->
+      <path d="M72,6 Q110,48 148,6" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-dasharray="4,2"/>
+      <!-- Kindertransport Landing Tag -->
+      <rect x="20" y="26" width="180" height="196" rx="8" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.2"/>
+      <circle cx="110" cy="42" r="8" fill="#e2e8f0" stroke="#1e3a8a" stroke-width="2"/>
+      <circle cx="110" cy="42" r="3.8" fill="#ffffff"/>
+      <rect x="20" y="56" width="180" height="26" fill="#1e3a8a"/>
+      <text x="110" y="69" text-anchor="middle" font-size="8.2" font-weight="900" fill="#ffffff" letter-spacing="0.5">KINDERTRANSPORT PASS</text>
+      <text x="110" y="78" text-anchor="middle" font-size="6.6" font-weight="700" fill="#fde68a">£50 SPONSOR GUARANTEE • UNDER 17</text>
+      <rect x="70" y="88" width="80" height="22" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+      <text x="110" y="103" text-anchor="middle" font-size="11" font-weight="900" fill="#92400e">NO. 152</text>
+      <text x="32" y="128" font-size="7.8" font-weight="800" fill="#0f172a">NAME: <tspan font-weight="600">Vera Löwyová (Age 9)</tspan></text>
+      <text x="32" y="147" font-size="7.8" font-weight="800" fill="#0f172a">FROM: <tspan font-weight="600">Prague (May 1939)</tspan></text>
+      <text x="32" y="166" font-size="7.8" font-weight="800" fill="#0f172a">FERRY: <tspan font-weight="600">Hook of Holland → Harwich</tspan></text>
+      <text x="32" y="185" font-size="7.8" font-weight="800" fill="#0f172a">ARRIVAL: <tspan font-weight="600">London Liverpool St</tspan></text>
+      <line x1="32" y1="196" x2="188" y2="196" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="110" y="211" text-anchor="middle" font-size="7.2" font-weight="800" fill="#b91c1c">ONE SMALL SUITCASE • NO PARENTS</text>
+      <!-- Mini icons of Vera's items -->
+      <rect x="20" y="232" width="180" height="68" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+      <text x="110" y="247" text-anchor="middle" font-size="7.8" font-weight="900" fill="#78350f">INSIDE VERA’S SMALL CASE</text>
+      <!-- Suitcase + Diary + Doll icons -->
+      <rect x="34" y="256" width="38" height="26" rx="3" fill="#fde68a" stroke="#78350f" stroke-width="1.5"/>
+      <path d="M46,256 L46,251 L60,251 L60,256" fill="none" stroke="#78350f" stroke-width="1.5"/>
+      <text x="53" y="293" text-anchor="middle" font-size="6.6" font-weight="700" fill="#78350f">1 Case</text>
+      <rect x="92" y="255" width="34" height="27" rx="2" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/>
+      <line x1="98" y1="263" x2="120" y2="263" stroke="#64748b" stroke-width="1"/>
+      <line x1="98" y1="270" x2="120" y2="270" stroke="#64748b" stroke-width="1"/>
+      <text x="109" y="293" text-anchor="middle" font-size="6.6" font-weight="700" fill="#1e3a8a">Signed Diary</text>
+      <circle cx="166" cy="262" r="6" fill="#fde68a" stroke="#78350f" stroke-width="1.4"/>
+      <path d="M156,282 L166,268 L176,282 Z" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.4"/>
+      <text x="166" y="293" text-anchor="middle" font-size="6.6" font-weight="700" fill="#1e3a8a">Porcelain Doll</text>
+    </svg>
