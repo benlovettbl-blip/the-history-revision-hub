@@ -1,0 +1,1690 @@
+{
+  "unitId": "ks2_victorian_britain",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Railways & Penny Black",
+      "takeaway": "Crowned aged eighteen in 1837, Queen Victoria rode her first steam train in 1842 while Brunel's railways, shared Railway Time clocks, and Rowland Hill's 1840 Penny Black shrank Britain from days to hours.",
+      "cover": {
+        "title": "How Did Steam Railways and the Penny Post Shrink Queen Victoria's Britain?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did steam railways and the penny post shrink Queen Victoria's Britain?",
+        "hookSub": "Press Play to glimpse J. M. W. Turner's speeding Great Western locomotive, cross Brunel's Clifton Bridge, and inspect the 1840 Penny Black.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "J. M. W. Turner, Rain, Steam and Speed — The Great Western Railway, 1844 (Public Domain).",
+        "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Steam Revolution",
+          "date": "1837–1860",
+          "kicker": "DAYS BY HORSE → HOURS BY STEAM",
+          "num": "6,000 Miles",
+          "sub": "Iron tracks, shared **clock time**, and one-penny stamps linked towns",
+          "tone": "blue",
+          "bullets": [
+            "**Young Queen Victoria:** crowned aged eighteen in **1837**; rode steam into Paddington in **1842**",
+            "**Railway Mania:** navvies laid **6,000 miles of track** across tunnels and viaducts"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Shrinking Nation",
+          "date": "Great Western Era",
+          "rows": [
+            {
+              "kicker": "ISAMBARD KINGDOM BRUNEL",
+              "title": "Railways, Bridges & Steamships",
+              "sub": "Designed the **Great Western Railway**, Clifton Suspension Bridge, and **SS Great Britain**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "MANCHESTER TO GLASGOW",
+              "title": "Coal Pits Met Cotton Mills",
+              "sub": "Fast goods trains sped **Welsh coal and Lancashire cloth** to sea ports",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BALMORAL TO WIGHT",
+              "title": "Royal Trains United Britain",
+              "sub": "Victoria sped from **London to Osborne House** and Scottish Balmoral smoothly",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Brunel's Engineering",
+          "date": "1838–1864",
+          "kicker": "GIANTS OF IRON & STONE",
+          "num": "Brunel",
+          "sub": "Bold iron chains and wide-gauge rails crossed **valleys and oceans**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · CLIFTON SUSPENSION BRIDGE",
+              "title": "High Over Bristol's Gorge",
+              "sub": "Wrought-iron chains spanned **214 metres** far above the muddy River Avon",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · BOX TUNNEL & STEAMSHIPS",
+              "title": "Carved Through Limestone",
+              "sub": "Propeller iron ships like **SS Great Britain** crossed oceans cleanly",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Time & Mail",
+          "date": "May 1840",
+          "top": {
+            "kicker": "GREENWICH RAILWAY TIME",
+            "title": "One Shared Clock Nationwide",
+            "sub": "Towns ditched local sundial minutes so **timetables never caused crashes**",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "ROWLAND HILL'S 1840 STAMP",
+            "title": "Penny Black & Red Pillar Boxes",
+            "sub": "Families anywhere sent letters for **just one penny** inside envelopes",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 1 Verdict",
+          "cards": [
+            {
+              "kicker": "SPEED",
+              "title": "Hours Replaced Horse Days",
+              "sub": "Brunel's **6,000-mile steam tracks** cut week-long trips to one afternoon",
+              "stat": "1842 TRAIN",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CLOCKS",
+              "title": "Standard Railway Time",
+              "sub": "Every station clock ticked cleanly together from **London to Scotland**",
+              "stat": "SYNCED TIME",
+              "tone": "gold"
+            },
+            {
+              "kicker": "POST",
+              "title": "1d Penny Black Connected All",
+              "sub": "Cheap letters let **rich and poor families** stay closely in touch",
+              "stat": "MAY 1840",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Rain, Steam & Speed",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
+          "caption": "J. M. W. Turner's 1844 painting Rain, Steam and Speed — The Great Western Railway.",
+          "sourceTag": "1844 Painting",
+          "sourceMeta": "National Gallery, London",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 17.42,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step into Queen Victoria's Britain between 1837 and 1860. How did hissing steam trains and a tiny black stamp shrink whole journeys from days to hours?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Engine Over the Viaduct",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
+          "caption": "Zooming onto the dark glowing chimney of a Great Western steam engine crossing the Thames.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "National Gallery, London",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 17.42,
+          "durSec": 15.96,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 65,
+          "originY": 58,
+          "subtitle": "Spot that glowing firebox thundering straight through rain and mist! Crowned aged eighteen in 1837, young Queen Victoria rode a train into Paddington in just twenty-five minutes in 1842."
+        },
+        {
+          "id": "b2",
+          "label": "3. Network of Tracks",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/victorian_britain_railways_industry_map_ks2.png",
+          "caption": "Map tracing Victorian trunk railways linking London, Bristol, Manchester, Yorkshire, and Scotland.",
+          "sourceTag": "Studio Map",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 33.38,
+          "durSec": 14.53,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Railway Mania laid over six thousand miles of gleaming iron track across Britain! Navvies blasted hillside tunnels so fresh fish, newspapers, coal, and cotton raced between cities."
+        },
+        {
+          "id": "b3",
+          "label": "4. Brunel's Iron Giants",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/brunel_clifton_suspension_bridge_bristol.jpg",
+          "caption": "Isambard Kingdom Brunel's Clifton Suspension Bridge spanning Bristol's Avon Gorge.",
+          "sourceTag": "Victorian Bridge",
+          "sourceMeta": "Clifton Suspension Bridge, Bristol · CC BY-SA 3.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 47.92,
+          "durSec": 14.93,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Engineer Isambard Kingdom Brunel built Bristol's soaring Clifton Suspension Bridge alongside the Great Western Railway. He even launched the giant iron liner SS Great Britain."
+        },
+        {
+          "id": "b4",
+          "label": "5. Clocks & Penny Black",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
+          "caption": "Sheet of original May 1840 One Penny Black adhesive postage stamps.",
+          "sourceTag": "1840 Stamp",
+          "sourceMeta": "Rowland Hill's Penny Black (1840)",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 62.85,
+          "durSec": 14.55,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Stations agreed on Greenwich Railway Time so trains ran safely. In May 1840, Rowland Hill's Penny Black let ordinary families send letters anywhere for just one penny!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Britain Linked in Hours",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
+          "caption": "Steam power, unified clocks, and penny post connected every corner of Victorian Britain.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "National Gallery, London",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 77.4,
+          "durSec": 15.19,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back from Turner's flying iron locomotive! Steam railways, Greenwich Railway Time, and the 1840 Penny Black transformed Britain into one connected nation."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did towns across Britain switch their clocks to standard Greenwich 'Railway Time'?",
+          "opts": [
+            "So fast steam trains shared one accurate timetable everywhere",
+            "Because Big Ben chimed loudly enough to hear in Edinburgh",
+            "To help horse carriages trot faster on cobbles"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Before trains, Bristol ran ten minutes behind London; shared Railway Time prevented dangerous timetable mix-ups."
+        },
+        {
+          "q": "Who invented the 1840 Penny Black stamp so letters cost just one penny nationwide?",
+          "opts": [
+            "Queen Victoria",
+            "Rowland Hill",
+            "Isambard Kingdom Brunel"
+          ],
+          "ans": 1,
+          "fb": "Exactly right! Rowland Hill created prepaid sticky Penny Black stamps so both rich and poor families could stay in touch."
+        },
+        {
+          "q": "Which engineer designed the Great Western Railway, Clifton Suspension Bridge, and SS Great Britain?",
+          "opts": [
+            "Lord Shaftesbury",
+            "Sir Robert Peel",
+            "Isambard Kingdom Brunel"
+          ],
+          "ans": 2,
+          "fb": "Brilliant work! Isambard Kingdom Brunel built famous bridges, long limestone tunnels, wide railways, and record-breaking iron steamships."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l01_cinema.mp3?v=7acb0192",
+      "durationSec": 92.6
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Mills & Mines",
+      "takeaway": "As booming Manchester became 'Cottonopolis' and half of Britain moved to cities by 1851, poor children worked dangerous twelve-hour shifts as mill piecers, scavengers, underground coal trappers, and chained hurriers until the 1842 Royal Commission exposed the truth.",
+      "cover": {
+        "title": "Why Was Factory and Coal-Mine Work So Dangerous for Victorian Children?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was factory and coal-mine work so dangerous for Victorian children?",
+        "hookSub": "Press Play to gaze over smoky Manchester's factory chimneys, enter roaring cotton-loom sheds, and read the 1842 coal-mine drawings that shocked Britain.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "1857 painting of Manchester skyline bristling with smoking cotton-mill chimneys ('Cottonopolis') (Public Domain).",
+        "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Cottonopolis",
+          "date": "1837–1851",
+          "kicker": "FIRST URBAN NATION IN HISTORY",
+          "num": "50%+ Towns",
+          "sub": "By **1851**, more Britons lived in smoky towns than countryside villages",
+          "tone": "red",
+          "bullets": [
+            "**Cottonopolis:** Manchester spun cloth for the world while families crowded into **damp cellars**",
+            "**Low Adult Pay:** poor parents needed children's small weekly wages just to **buy bread**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Textile Mills",
+          "date": "12-Hour Shifts",
+          "kicker": "DEAFENING STEAM SHEDS",
+          "num": "Fast Looms",
+          "sub": "Hot, dusty factory air damaged lungs while **unprotected gears raced**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · NIMBLE PIECERS",
+              "title": "Tied Snapped Cotton Threads",
+              "sub": "Children stood on tired feet twisting **snapping yarn** while machines roared",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · BAREFOOT SCAVENGERS",
+              "title": "Crawled Under Moving Looms",
+              "sub": "Swept fluffy white cotton waste beneath **clattering iron pistons**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Coal Mines Underground",
+          "date": "Age 8 in the Dark",
+          "top": {
+            "kicker": "EIGHT-YEAR-OLD TRAPPERS",
+            "title": "Sat Twelve Hours Alone by Air Doors",
+            "sub": "Like brave **Sarah Gooder**, children pulled heavy trapdoor ropes to keep **air flowing**",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "CHAINED HURRIERS",
+            "title": "Pulled Heavy Coal Corves Through Tunnels",
+            "sub": "Crawled on hands and knees past explosive **firedamp gas** in narrow seams",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Candle Safety",
+          "date": "Pit Danger",
+          "top": {
+            "kicker": "NAKED CANDLES",
+            "title": "Sparked Deadly Mine Explosions",
+            "sub": "Invisible **firedamp gas** caught fire easily around open candle flames",
+            "tone": "red"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "DAVY SAFETY LAMP",
+            "title": "Wire Gauze Trapped the Flame",
+            "sub": "Fine wire mesh let **miners see safely** without igniting tunnel gas",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 2 Verdict",
+          "cards": [
+            {
+              "kicker": "MILLS",
+              "title": "Deafening 12-Hour Loom Shifts",
+              "sub": "Young **piecers and scavengers** risked fingers in hot dusty mills",
+              "stat": "NO GUARDS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MINES",
+              "title": "Dark Tunnels & Firedamp Gas",
+              "sub": "**Trappers and hurriers** worked pitch-black pits aged eight",
+              "stat": "1842 REPORT",
+              "tone": "red"
+            },
+            {
+              "kicker": "OUTCRY",
+              "title": "Truth Shocked Parliament",
+              "sub": "Printed **1842 woodcut drawings** launched Britain's fight for child safety",
+              "stat": "CHANGE BEGAN",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Smoking Cottonopolis",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
+          "caption": "1857 view across Manchester ('Cottonopolis') with lines of smoking steam-factory chimneys.",
+          "sourceTag": "Industrial City",
+          "sourceMeta": "Manchester Cottonopolis Painting, 1857",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.98,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look out over Victorian Manchester between 1837 and 1850. Why was factory and coal-mine work so tough and dangerous for young children?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Forest of Chimneys",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
+          "caption": "Zooming onto tall brick mill chimneys billowing coal smoke across Manchester.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Manchester Cottonopolis Painting, 1857",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.98,
+          "durSec": 15.07,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 62,
+          "originY": 50,
+          "subtitle": "Count all those smoking mill chimneys! People called Manchester Cottonopolis; by 1851, over half of Britain's population crowded into fast-growing industrial towns."
+        },
+        {
+          "id": "b2",
+          "label": "3. Mill Weaving Sheds",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l2_a_lancashire_power_loom_weaving_shed.jpg",
+          "caption": "1835 engraving of steam-driven Lancashire cotton power looms inside a noisy factory shed.",
+          "sourceTag": "Mill Engraving",
+          "sourceMeta": "Lancashire Power-Loom Shed, 1835",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 28.05,
+          "durSec": 16.17,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "Inside noisy cotton mills, children worked twelve-hour days to help poor families buy food. Nimble piecers tied snapped threads while barefoot scavengers ducked under clattering looms."
+        },
+        {
+          "id": "b3",
+          "label": "4. Coal Pits Exposed",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
+          "caption": "1842 Royal Commission woodcut showing young coal hurriers pushing and pulling heavy tubs.",
+          "sourceTag": "1842 Evidence",
+          "sourceMeta": "Royal Commission Mines Report, 1842",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 44.22,
+          "durSec": 12.3,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Deeper underground in coal mines, eight-year-old trappers like Sarah Gooder pulled air doors in pitch darkness. Chained hurriers dragged heavy coal corves along low seams."
+        },
+        {
+          "id": "b4",
+          "label": "5. Firedamp & Davy Lamp",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
+          "caption": "Early Sir Humphry Davy wire-gauze safety lamp alongside a miner's lantern.",
+          "sourceTag": "Safety Lamp",
+          "sourceMeta": "Davy Miner's Safety Lamp Archive",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 56.52,
+          "durSec": 13.12,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Explosive firedamp gas haunted every tunnel! Fine wire mesh inside Sir Humphry Davy's safety lamp kept open flames from blowing up underground coal pits."
+        },
+        {
+          "id": "b5",
+          "label": "6. Truth Reaches London",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
+          "caption": "Exposing 12-hour child labour led MPs to demand new safety laws and schools.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Manchester Cottonopolis Painting, 1857",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 69.64,
+          "durSec": 15.24,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back above Manchester's rooftops! When the 1842 Royal Commission printed pictures of child hurriers and mill scavengers, outraged citizens demanded laws to protect children."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "In a Victorian cotton mill, what dangerous job did young 'scavengers' have to do?",
+          "opts": [
+            "Crawl beneath moving iron power looms to sweep up fluffy cotton waste",
+            "Drive steam trains along seaside piers",
+            "Paint golden portraits of factory owners"
+          ],
+          "ans": 0,
+          "fb": "Exactly right! Scavengers risked serious injury crawling beneath fast-moving looms, while piecers tied snapped threads on twelve-hour shifts."
+        },
+        {
+          "q": "What did eight-year-old coal-mine 'trappers' like Sarah Gooder do underground?",
+          "opts": [
+            "Sold sweet hot pies beside ticket offices",
+            "Sat in dark tunnels opening and closing wooden trapdoors for fresh air",
+            "Operated electric computers for pit bosses"
+          ],
+          "ans": 1,
+          "fb": "Spot on! Brave young trappers stayed twelve hours in pitch dark pulling air-door ropes so explosive firedamp gas cleared away."
+        },
+        {
+          "q": "What surprised MPs when the 1842 Royal Commission published its coal-mine report?",
+          "opts": [
+            "Pit owners already paid children huge wages for two-hour shifts",
+            "Nobody used coal anymore in 1842",
+            "Woodcut drawings revealed young children chained to heavy coal tubs"
+          ],
+          "ans": 2,
+          "fb": "Right answer! Seeing real evidence and drawings from the 1842 report shocked the whole nation into passing protective laws."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l02_cinema.mp3?v=5683fb1f",
+      "durationSec": 84.9
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Reformers & Rescuers",
+      "takeaway": "Shamed by Charles Dickens's Oliver Twist against bleak 1834 workhouses, reformers led by Lord Shaftesbury won the 1842 Mines Act while free Ragged Schools and Dr Barnardo's homes sheltered over 60,000 orphans.",
+      "cover": {
+        "title": "How Did Victorian Reformers Rescue Children From Workhouses, Pits, and Streets?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Victorian reformers rescue children from workhouses, pits, and streets?",
+        "hookSub": "Press Play to peer into Doré's crowded London tenements, inspect a real brick workhouse, and meet Ragged Schools and Dr Barnardo's homes.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Gustave Doré, Over London — By Rail, 1872 engraving of crowded Victorian tenement yards (Public Domain).",
+        "image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Law & Charity",
+          "date": "1834–1880",
+          "kicker": "THREE STEPS TOWARD SAFETY",
+          "num": "Reformers",
+          "sub": "Writers, MPs, and charities **changed life for poor children**",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · DICKENS & SHAFTESBURY",
+              "title": "1842 Mines Act & Inspectors",
+              "sub": "Shamed workhouses in **Oliver Twist** and banned females and under-10s from pits",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · RAGGED SCHOOLS & BARNARDO",
+              "title": "Warm Shelter & Free Meals",
+              "sub": "Charities fed shoeless orphans and **sheltered 60,000+ children**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "1834 Poor Law",
+          "date": "Workhouse Reality",
+          "top": {
+            "kicker": "WORKHOUSE RULES",
+            "title": "Split Families, Gruel & Oakum",
+            "sub": "Mothers and children separated; picked rough **tarred oakum rope** for pennies",
+            "tone": "red"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "CHARLES DICKENS (1838)",
+            "title": "Oliver Twist Outraged Readers",
+            "sub": "Famous boy asking **'Please, sir, I want some more'** woke up Britain's conscience",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Parliament & Kind Owners",
+          "date": "1833–1853",
+          "rows": [
+            {
+              "kicker": "1842 MINES ACT",
+              "title": "Lord Shaftesbury's Landmark Law",
+              "sub": "Banned **all girls, women, and boys under ten** from underground coal pits",
+              "tone": "blue"
+            },
+            {
+              "kicker": "PAID INSPECTORS",
+              "title": "Factory Checks That Actually Worked",
+              "sub": "Real government inspectors checked **young mill shifts and schooling hours**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "TITUS SALT (1853)",
+              "title": "Saltaire Clean Workers' Village",
+              "sub": "Showed **clean housing, parks, and baths** helped mills and workers thrive together",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Street Rescues",
+          "date": "1844–1880",
+          "top": {
+            "kicker": "FREE RAGGED SCHOOLS",
+            "title": "Taught Shoeless Children Warm Meals Included",
+            "sub": "Backed by **Shaftesbury**, kindly volunteers taught reading, sewing, and trades",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "DR BARNARDO & JIM JARVIS (1870)",
+            "title": "Door Never Turned Any Hungry Child Away",
+            "sub": "Stepney homes clothed, taught, and housed **over 60,000 orphans**",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 3 Verdict",
+          "cards": [
+            {
+              "kicker": "LAW",
+              "title": "Under-10s Out of Coal Mines",
+              "sub": "**Shaftesbury's 1842 Act** and mill inspectors guarded children's hours",
+              "stat": "1842 ACT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CHARITY",
+              "title": "Ragged Schools & Barnardo",
+              "sub": "Free classes and warm beds replaced **lonely freezing streets**",
+              "stat": "60,000+ SAVED",
+              "tone": "green"
+            },
+            {
+              "kicker": "NEXT STEP",
+              "title": "Led Toward Schools for All",
+              "sub": "Taking children out of work posed one big goal: **schools for every child**",
+              "stat": "TOWARDS 1870",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Crowded London Yards",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
+          "caption": "Gustave Doré's 1872 engraving Over London — By Rail showing packed back-to-back yards.",
+          "sourceTag": "London Streets",
+          "sourceMeta": "Gustave Doré Engraving, 1872",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.57,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Peer down into London's packed tenement alleys between 1834 and 1880. How did brave reformers rescue children from bleak workhouses, mines, and streets?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Tiny Brick Courtyards",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
+          "caption": "Zooming into crowded laundry lines and small brick yards beneath railway arches.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Gustave Doré Engraving, 1872",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.57,
+          "durSec": 13.24,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 32,
+          "originY": 66,
+          "subtitle": "Look down inside those narrow smoky yards beneath the railway bridge! Thousands of poor orphans slept in damp alleys because parents couldn't afford food or rent."
+        },
+        {
+          "id": "b2",
+          "label": "3. Grim 1834 Workhouses",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/southwell_workhouse_brick_wings.jpg",
+          "caption": "Red-brick Victorian workhouse at Southwell with separate guarded yards for men, women, and children.",
+          "sourceTag": "Workhouse",
+          "sourceMeta": "Southwell Workhouse, Nottinghamshire · CC BY-SA 3.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 27.81,
+          "durSec": 16.65,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "The harsh 1834 Poor Law built grim brick workhouses like Southwell! Separated from mothers onto watery gruel and rough oakum rope, families inspired Charles Dickens's Oliver Twist."
+        },
+        {
+          "id": "b3",
+          "label": "4. Free Ragged Schools",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/src_l3_c_ragged_school_engraving_london.jpg",
+          "caption": "Engraving of a crowded free London Ragged School teaching reading, times tables, and maps.",
+          "sourceTag": "Charity School",
+          "sourceMeta": "Whitechapel Ragged School Engraving · CC BY 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 44.46,
+          "durSec": 15.74,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 42,
+          "originY": 62,
+          "subtitle": "Lord Shaftesbury passed the 1842 Mines Act banning under-tens underground and championed free Ragged Schools! Kind teachers welcomed shoeless street children with slates and hot soup."
+        },
+        {
+          "id": "b4",
+          "label": "5. Dr Barnardo's Promise",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l3_b_barnardo_children_archival_photo.jpg",
+          "caption": "Historic Stepney Causeway photograph of children welcomed into Dr Barnardo's Homes.",
+          "sourceTag": "1870s Photo",
+          "sourceMeta": "Dr Barnardo Stepney Homes Archive · CC BY 4.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 60.2,
+          "durSec": 17.05,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In 1870, orphan Jim Jarvis led young doctor Thomas Barnardo over freezing London roofs to find sleeping boys! Barnardo opened warm homes sheltering sixty thousand children."
+        },
+        {
+          "id": "b5",
+          "label": "6. Paving the Way to School",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
+          "caption": "Dickens, Shaftesbury, Ragged Schools, and Barnardo sparked universal schooling.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Gustave Doré Engraving, 1872",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 77.25,
+          "durSec": 16.54,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back above London's chimneypots! Together, Dickens, Lord Shaftesbury, Ragged Schools, and Dr Barnardo rescued thousands — raising one new question: where should every child learn?"
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which famous Victorian author attacked harsh 1834 workhouses in his novel 'Oliver Twist'?",
+          "opts": [
+            "Charles Dickens",
+            "Joseph Swan",
+            "Isambard Kingdom Brunel"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Charles Dickens made readers care deeply when hungry Oliver asked, 'Please, sir, I want some more.'"
+        },
+        {
+          "q": "Who did Lord Shaftesbury's 1842 Mines Act ban from working underground?",
+          "opts": [
+            "Only adult captains over fifty",
+            "All women, girls, and boys aged under ten",
+            "Railway station ticket clerks"
+          ],
+          "ans": 1,
+          "fb": "Right answer! The 1842 Mines Act immediately kept boys under ten and all females out of dark coal pits."
+        },
+        {
+          "q": "Who inspired Dr Barnardo to open children's homes in London in 1870?",
+          "opts": [
+            "Queen Victoria's prime minister",
+            "A rich Manchester mill owner",
+            "Jim Jarvis, a young orphan sleeping out on cold rooftops"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! After Jim Jarvis showed him homeless boys sleeping on freezing roofs, Dr Barnardo never turned a hungry child away."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l03_cinema.mp3?v=0b636711",
+      "durationSec": 93.8
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Inside Board Schools",
+      "takeaway": "Forster's 1870 Education Act built Board Schools, 1880 made school compulsory to ten, and 1891 made it free — lifting British literacy past 95% with Welsh slates, copperplate inkwells, needlework, and strict discipline.",
+      "cover": {
+        "title": "What Was Daily Life Really Like Inside a Strict Victorian Classroom?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What was daily life really like inside a strict Victorian classroom?",
+        "hookSub": "Press Play to check the 1895 chalkboard and Dunce caps, write sums on a genuine Welsh slate, and hear children chant the Three Rs.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Preserved Victorian schoolroom showing wooden chalkboard dated 10th April 1895, British Isles map, and paper Dunce caps (CC BY-SA).",
+        "image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg"
+      },
+      "graphics": [
+        {
+          "type": "strip3",
+          "badge": "School Laws",
+          "date": "1870 → 1880 → 1891",
+          "rows": [
+            {
+              "kicker": "1870 EDUCATION ACT",
+              "title": "Forster Built Red-Brick Board Schools",
+              "sub": "New bright schools opened in towns **where churches had no room**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "1880 COMPULSORY LAW",
+              "title": "Every Child Aged 5–10 Attended",
+              "sub": "Truancy officers stopped bosses from putting **youngsters in factories**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "1891 FREE SCHOOLING",
+              "title": "Ended Weekly Penny Fees",
+              "sub": "No poor family ever owed a penny at the **classroom gate again**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Three Rs & Tools",
+          "date": "Chant & Learn",
+          "kicker": "SIXTY CHILDREN IN ONE HALL",
+          "num": "Three Rs",
+          "sub": "**Reading, wRiting, and aRithmetic** — taught together by chanting aloud",
+          "tone": "blue",
+          "bullets": [
+            "**Welsh Slates:** dipped slate pencils scratched sums wiped **clean on sleeves**",
+            "**Copperplate Inkwells:** older pupils used steel nibs in **right-handed only** drills"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Strict Classroom Rules",
+          "date": "Separate Sides",
+          "top": {
+            "kicker": "HARSH DETERRENTS",
+            "title": "Bamboo Cane, Backboard & Dunce Cap",
+            "sub": "Talking, smudging ink, or errors brought **sharp slaps** or a pointed corner hat",
+            "tone": "red"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "BOYS & GIRLS SEPARATED",
+            "title": "Different Gates, Drill & Practical Craft",
+            "sub": "Boys practiced woodwork while girls stitched neat **needlework samplers**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "School Yard & Class",
+          "date": "c. 1890s",
+          "kicker": "STRICTLY TIMED DAYS",
+          "num": "95%+ Read",
+          "sub": "Despite strictness, **millions unlocked reading** for the very first time",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · PLAYGROUND DRILL",
+              "title": "Marching, Bells & Iron Hoops",
+              "sub": "Classes lined up briskly in yard drills and rolled **wooden hoops** at break",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · PROUD ACHIEVEMENT",
+              "title": "Whole Families Became Literate",
+              "sub": "Literacy leaped past **95% across Britain** by 1900",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 4 Verdict",
+          "cards": [
+            {
+              "kicker": "FREE SCHOOLS",
+              "title": "1870 Built • 1880 Required • 1891 Free",
+              "sub": "Parliament turned learning into **every child's legal right**",
+              "stat": "1870–1891",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DAILY LIFE",
+              "title": "Slates, Inkwells & Strict Canes",
+              "sub": "Quiet chanting and **copperplate handwriting** ruled big halls",
+              "stat": "THREE RS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CHANGE",
+              "title": "95%+ Literate by 1900",
+              "sub": "Free Board Schools turned **pit children into confident readers**",
+              "stat": "95%+ READ",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. 1895 Classroom",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
+          "caption": "Preserved Victorian schoolroom with April 1895 chalkboard, abacus, Queen's portrait, and Dunce caps.",
+          "sourceTag": "Schoolroom",
+          "sourceMeta": "Victorian Museum Schoolroom · CC BY-SA 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 13.68,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step quietly inside a red-brick Board School between 1870 and 1901. What was daily life really like inside a strict Victorian classroom?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Dunce Caps & Queen",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
+          "caption": "Zooming onto Queen Victoria's framed portrait and two white pointed 'D' Dunce caps.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Victorian Museum Schoolroom · CC BY-SA 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 13.68,
+          "durSec": 16.29,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Spot those two pointed white paper caps marked D! Following Forster's 1870 Act, 1880 made school compulsory to ten and 1891 finally made lessons free."
+        },
+        {
+          "id": "b2",
+          "label": "3. Welsh Slates & Sums",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l4_a_victorian_writing_slate_pencil.jpg",
+          "caption": "Wooden-framed Victorian pupil writing slate scored with faint grid lines and beads.",
+          "sourceTag": "Pupil Slate",
+          "sourceMeta": "Victorian Writing Slate Archive",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 29.97,
+          "durSec": 13.91,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Beginners didn't waste costly paper! Everyone practised the Three Rs — Reading, Writing, and Arithmetic — scratching sums onto reusable Welsh slates before wiping them clean."
+        },
+        {
+          "id": "b3",
+          "label": "4. Sixty Pupils Chanting",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/victorian_children_drill_playground.jpg",
+          "caption": "19th-century engraving of South London Rational School with pointing master, wall maps, and benches.",
+          "sourceTag": "School Gallery",
+          "sourceMeta": "South London Rational School Print · CC BY 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 43.88,
+          "durSec": 14.97,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Sixty pupils sat on long wooden benches chanting timetables together! Talking, ink smudges, or using a left hand risked the bamboo cane or sitting wearing that Dunce cap."
+        },
+        {
+          "id": "b4",
+          "label": "5. Real Victorian Class",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l4_b_victorian_classroom_children_photo.jpg",
+          "caption": "Victorian photograph of young Orange Street Third Class children holding their slate beside their teacher.",
+          "sourceTag": "Class Photo",
+          "sourceMeta": "Orange Street Board School Photo · CC BY 4.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 58.85,
+          "durSec": 11.34,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Look into the faces of these real Orange Street pupils holding up their class slate! Boys and girls entered separate gates for drill, woodwork, or sewing."
+        },
+        {
+          "id": "b5",
+          "label": "6. Nation of Readers",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
+          "caption": "Free compulsory schools lifted British literacy above 95 percent by 1900.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Victorian Museum Schoolroom · CC BY-SA 2.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 70.19,
+          "durSec": 14.96,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back across that polished wooden floor! Strict as Board Schools were, free compulsory education replaced pit shifts and turned Britain into a nation of readers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What final step did the 1891 Education Act add to make school fairer for poor families?",
+          "opts": [
+            "It ended weekly penny school fees completely",
+            "It replaced reading lessons with coal mining",
+            "It gave every pupil a brand-new bicycle"
+          ],
+          "ans": 0,
+          "fb": "Spot on! 1870 built Board Schools, 1880 made school compulsory to ten, and 1891 finally made schooling completely free."
+        },
+        {
+          "q": "Why did younger Victorian children practise writing and sums on Welsh slates?",
+          "opts": [
+            "Because pencils hadn't been invented yet",
+            "Because slates wiped clean and saved expensive paper",
+            "Because ink froze inside classrooms in July"
+          ],
+          "ans": 1,
+          "fb": "Right answer! Reusable stone slates let schools teach millions cheaply before older pupils moved onto inkwells and copperplate pens."
+        },
+        {
+          "q": "What happened to Britain's ability to read and write (literacy) by 1900 after Board Schools opened?",
+          "opts": [
+            "Fewer than one in ten adults could read",
+            "Only factory bosses learned the Three Rs",
+            "Over 95 percent of Britain could read and write"
+          ],
+          "ans": 2,
+          "fb": "Amazing change! Free compulsory schooling lifted literacy past 95% across Britain by the close of Victoria's reign."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l04_cinema.mp3?v=af459abb",
+      "durationSec": 85.2
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Crystal Palace & Inventions",
+      "takeaway": "Six million visitors explored Joseph Paxton's 1851 glass Crystal Palace displaying 100,000 inventions, launching modern phones, Joseph Swan's lightbulb at Cragside, Ada Lovelace's first algorithm, and Mary Seacole's frontline care.",
+      "cover": {
+        "title": "Why Did the 1851 Crystal Palace and New Inventions Amaze the World?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did the 1851 Crystal Palace and new inventions amaze the world?",
+        "hookSub": "Press Play to walk beneath Paxton's soaring 300,000-pane glass roof, glow beside Joseph Swan's lightbulb, and inspect the computing engine behind Ada Lovelace's algorithm.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "1851 lithograph of Joseph Paxton's shimmering glass-and-iron Crystal Palace in Hyde Park, London (Public Domain).",
+        "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "1851 Great Exhibition",
+          "date": "1 May 1851",
+          "kicker": "WORKSHOP OF THE WORLD",
+          "num": "6 Million",
+          "sub": "Opened by **Victoria and Albert** with 100,000 world wonders under glass",
+          "tone": "gold",
+          "bullets": [
+            "**Glass Wonder:** Joseph Paxton used **300,000 glass panes** over giant Hyde Park trees",
+            "**Lasting Gift:** ticket profits helped build London's **Science and V&A Museums**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Inside the Transept",
+          "date": "100,000 Exhibits",
+          "rows": [
+            {
+              "kicker": "LIVING TREES INDOORS",
+              "title": "Curved Glass Over Full Elms",
+              "sub": "Soared **twenty metres high** so Hyde Park trees never faced an axe",
+              "tone": "green"
+            },
+            {
+              "kicker": "RAILWAY TRIPS",
+              "title": "One-Shilling Workers' Days",
+              "sub": "Cheap steam trains brought **millions of ordinary families** to London",
+              "tone": "blue"
+            },
+            {
+              "kicker": "PUBLIC HYGIENE",
+              "title": "First Public Flushing Toilets",
+              "sub": "George Jennings charged a **penny**, sparking our phrase 'spend a penny'!",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Wired Modern Life",
+          "date": "1837–1885",
+          "kicker": "LIGHT & INSTANT MESSAGES",
+          "num": "Electric Age",
+          "sub": "Gaslight and slow ships yielded to **electric filaments and speech**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · ELECTRIC TELEGRAPH & PHONE",
+              "title": "Morse Codes & Bell (1876)",
+              "sub": "Messages raced via undersea cables; **Alexander Graham Bell** carried voices",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · JOSEPH SWAN'S BULB (1878)",
+              "title": "Lit Cragside With Hydro Power",
+              "sub": "British chemist **Joseph Swan** glowed first — powering **Cragside house**!",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Pioneering Women",
+          "date": "Code & Care",
+          "top": {
+            "kicker": "ADA LOVELACE (1843)",
+            "title": "Wrote First Computer Algorithm",
+            "sub": "Saw Babbage's brass **Analytical Engine** could compose music, not just sums",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "MARY SEACOLE (1855)",
+            "title": "Frontline Care at British Hotel",
+            "sub": "Jamaican-British nurse tended **wounded soldiers** near Crimea's battlefields",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "significance",
+          "badge": "Detective Summary",
+          "date": "Lesson 5 Verdict",
+          "cards": [
+            {
+              "kicker": "GLASS PALACE",
+              "title": "1851 Funded World Museums",
+              "sub": "Paxton's palace welcomed **six million visitors** and built Kensington museums",
+              "stat": "1851 WONDER",
+              "tone": "gold"
+            },
+            {
+              "kicker": "HOME TECH",
+              "title": "Bulbs, Telegraphs & Phones",
+              "sub": "Bell, Morse, and **Swan's electric lamp** wired modern living",
+              "stat": "WIRED BRITAIN",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CODE & CARE",
+              "title": "Ada Lovelace & Mary Seacole",
+              "sub": "Visionary women helped shape **computing and battlefield medicine**",
+              "stat": "BLUEPRINTS",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Palace of Glass",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
+          "caption": "1851 view of Joseph Paxton's huge iron-and-glass Crystal Palace in Hyde Park.",
+          "sourceTag": "1851 Exhibition",
+          "sourceMeta": "Crystal Palace Lithograph, 1851",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 15.45,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Walk across sunny Hyde Park on 1 May 1851! Why did the Crystal Palace and Victorian inventions dazzle six million visitors from around the globe?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Curved Iron Arches",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
+          "caption": "Zooming onto the glittering arched crystal transept built in just nine months.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Crystal Palace Lithograph, 1851",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 15.45,
+          "durSec": 13.16,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 62,
+          "originY": 44,
+          "subtitle": "Gaze at that soaring glass vault! Gardener Joseph Paxton built it from three hundred thousand glass panes, and Prince Albert's profits funded London's Science Museum."
+        },
+        {
+          "id": "b2",
+          "label": "3. Full Trees Inside!",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/src_l5_a_crystal_palace_transept_interior_1851.jpg",
+          "caption": "1851 print inside Crystal Palace showing giant elm trees growing safely beneath the glass roof.",
+          "sourceTag": "Interior View",
+          "sourceMeta": "Dickinson Comprehensive Pictures, 1851",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 28.61,
+          "durSec": 17.7,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 68,
+          "originY": 54,
+          "subtitle": "Look inside beside that sparkling crystal fountain! Full park trees still grew inside while families admired 100,000 wonders and tried the world's first public flushing toilets for a penny!"
+        },
+        {
+          "id": "b3",
+          "label": "4. Joseph Swan's Lightbulb",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/src_l5_b_swan_edison_incandescent_lightbulb.jpg",
+          "caption": "Illustration of early carbon-filament incandescent electric lightbulbs and screw sockets.",
+          "sourceTag": "Electric Light",
+          "sourceMeta": "Early Incandescent Lamp Archive",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 46.3,
+          "durSec": 17.45,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 28,
+          "originY": 44,
+          "subtitle": "Soon electric telegraphs and Alexander Graham Bell's 1876 telephone carried voices along wires! Two years later, Newcastle inventor Joseph Swan lit Cragside house with glowing bulbs."
+        },
+        {
+          "id": "b4",
+          "label": "5. First Computer Logic",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/babbage_analytical_engine_science_museum.jpg",
+          "caption": "Precision brass calculating gears built by Charles Babbage in London's Science Museum.",
+          "sourceTag": "Computing Gears",
+          "sourceMeta": "Science Museum, London · CC BY-SA 2.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 63.75,
+          "durSec": 16.94,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Working alongside Charles Babbage's brass gears, mathematician Ada Lovelace wrote the world's first computer algorithm in 1843! Meanwhile Mary Seacole tended wounded soldiers near Crimea."
+        },
+        {
+          "id": "b5",
+          "label": "6. Modern Blueprints",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
+          "caption": "Electric bulbs, telephones, and Ada Lovelace's algorithm built blueprints for our modern homes.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Crystal Palace Lithograph, 1851",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 80.69,
+          "durSec": 16.51,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back across Hyde Park's green lawns! From Joseph Swan's lightbulb to Bell's phone and Ada Lovelace's code, Victorians wired the modern world we use every morning."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who designed the huge 300,000-pane glass Crystal Palace built in Hyde Park for 1851?",
+          "opts": [
+            "Joseph Paxton",
+            "Charles Dickens",
+            "Sir Robert Peel"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Gardener and architect Joseph Paxton used giant prefabricated iron-and-glass panels to enclose full-grown park elm trees."
+        },
+        {
+          "q": "What world first did mathematician Ada Lovelace publish in 1843 while studying Babbage's gears?",
+          "opts": [
+            "The first steamship propeller",
+            "The world's first computer algorithm",
+            "The first red pillar postbox"
+          ],
+          "ans": 1,
+          "fb": "Clever science! Ada Lovelace imagined computers handling music, patterns, and art long before modern microchips existed."
+        },
+        {
+          "q": "Which British chemist invented a practical glowing electric lightbulb in 1878, lighting Cragside?",
+          "opts": [
+            "George Jennings",
+            "Lord Shaftesbury",
+            "Joseph Swan"
+          ],
+          "ans": 2,
+          "fb": "Yes! Joseph Swan's filament lightbulb lit Cragside in Northumberland using water-generated electricity."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l05_cinema.mp3?v=4acefe90",
+      "durationSec": 97.2
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Seaside, Leisure & 1901",
+      "takeaway": "By Queen Victoria's death in January 1901, Bank Holidays (1871), railway seaside piers, and Saturday football transformed leisure — yet rich servant-kept villas still stood beside crowded back-to-back houses sharing courtyard taps.",
+      "cover": {
+        "title": "How Much Had Daily Life Changed Across Britain by January 1901?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How much had daily life changed across Britain by January 1901?",
+        "hookSub": "Press Play to stroll crowded Blackpool North Pier, spot wooden seaside bathing machines at Margate, cheer an 1870s FA Cup side, and witness the 1897 Diamond Jubilee.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Late-1890s Photochrom print of Blackpool North Pier packed with Bank Holiday day-trippers and coastal trams (Public Domain).",
+        "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "Two Britains",
+          "date": "1850–1900",
+          "top": {
+            "kicker": "WEALTHY VILLAS",
+            "title": "Gas Fires, Indoor Baths & Servants",
+            "sub": "Large houses had **pianos in parlours** and live-in cooks and maids downstairs",
+            "tone": "gold"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "BACK-TO-BACK SLUMS",
+            "title": "Tin Baths & Shared Courtyard Taps",
+            "sub": "Packed brick rows lacked gardens and **shared outside toilets**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "New Leisure Age",
+          "date": "1871–1895",
+          "rows": [
+            {
+              "kicker": "1871 BANK HOLIDAYS",
+              "title": "Paid Days Off by Train",
+              "sub": "Workers packed **Blackpool and Margate** beaches for donkeys, ice cream, and piers",
+              "tone": "blue"
+            },
+            {
+              "kicker": "1871 FA CUP FOOTBALL",
+              "title": "Saturday Crowds & Safety Bikes",
+              "sub": "Chains and rubber tyres turned **bicycles** into cheap freedom for everyone",
+              "tone": "green"
+            },
+            {
+              "kicker": "SEASIDE MODESTY",
+              "title": "Horse-Pulled Bathing Machines",
+              "sub": "Wooden wheeled huts rolled straight into the **foam for dipping**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Saturday Sport",
+          "date": "1871–1900",
+          "kicker": "FROM WORK TO PLAY",
+          "num": "FA Cup",
+          "sub": "Factory half-days on Saturdays created **modern weekend sport**",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · WORKING-TOWN CLUBS",
+              "title": "Thousands Cheered Every Saturday",
+              "sub": "Trams and trains packed **wooden football terraces** across Midlands and North",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · 1885 SAFETY BICYCLE",
+              "title": "Two Equal Wheels & Pneumatic Tyres",
+              "sub": "Replaced tall risky **penny-farthings** for women and men alike",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "63-Year Reign",
+          "date": "1837 → Jan 1901",
+          "kicker": "DIAMOND JUBILEE & END OF AN ERA",
+          "num": "63 Years",
+          "sub": "Population **more than doubled** while Britain grew global cities and factories",
+          "tone": "gold",
+          "bullets": [
+            "**1897 Diamond Jubilee:** celebrated across Britain and **vast British Empire**",
+            "**January 1901:** Victoria passed peacefully at **Osborne House** aged eighty-one"
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Balanced Verdict",
+          "date": "1837–1901 Review",
+          "cards": [
+            {
+              "kicker": "WINNERS",
+              "title": "Free Schools & Safer Childhoods",
+              "sub": "Laws pulled children from mines into **free compulsory classrooms**",
+              "stat": "NO PITS",
+              "tone": "green"
+            },
+            {
+              "kicker": "CONNECTED",
+              "title": "Railways, Electric Light & Piers",
+              "sub": "Fast steam travel, **lightbulbs, and seaside holidays** transformed daily life",
+              "stat": "MODERN AGE",
+              "tone": "blue"
+            },
+            {
+              "kicker": "UNFINISHED",
+              "title": "Crowded Slum Poverty Remained",
+              "sub": "Fair housing and **equal pay** remained huge battles for the 1900s",
+              "stat": "KEEP FIXING",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Blackpool North Pier",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
+          "caption": "1890s Blackpool North Pier bustling with seaside holidaymakers, coastal trams, and bandstands.",
+          "sourceTag": "Seaside Print",
+          "sourceMeta": "Blackpool North Pier Photochrom, 1890s",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.07,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stroll onto sunny Blackpool Pier as Queen Victoria's sixty-three-year reign ends in 1901. How much had ordinary life really changed across Britain since 1837?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Pier & Trams",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
+          "caption": "Zooming onto Victorian street trams and crowds strolling out over the sea.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Blackpool North Pier Photochrom, 1890s",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.07,
+          "durSec": 15.24,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 54,
+          "originY": 64,
+          "subtitle": "Spot those clanking street trams and families streaming onto the pier! Rich villas still contrasted sharply with back-to-back slums, yet railway trips brought seaside joy to mill workers."
+        },
+        {
+          "id": "b2",
+          "label": "3. Horse Bathing Machines",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/victorian_seaside_bathing_machines_beach.jpg",
+          "caption": "Margate Beach around 1895 showing lines of horse-drawn wooden bathing machines wading into shallow surf.",
+          "sourceTag": "Beach Life",
+          "sourceMeta": "Margate Beach Photochrom, 1890s",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 31.31,
+          "durSec": 13.95,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 62,
+          "originY": 54,
+          "subtitle": "Look at these horse-drawn wooden changing huts rolling right into the Margate waves! After 1871 Bank Holidays began, factory families poured off cheap excursion trains for sea air."
+        },
+        {
+          "id": "b3",
+          "label": "4. Saturday FA Cup Fans",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
+          "caption": "1870s photograph of the Royal Engineers FA Cup football team in woolly jerseys and boots.",
+          "sourceTag": "Early Football",
+          "sourceMeta": "Royal Engineers AFC, 1870s",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 45.26,
+          "durSec": 14.92,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 14,
+          "originY": 38,
+          "subtitle": "Spot that leather football tucked under his arm! When shorter Saturday hours met the 1871 FA Cup and 1885 safety bicycles, weekend sport became part of national life."
+        },
+        {
+          "id": "b4",
+          "label": "5. 1897 Diamond Jubilee",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "image": "/units/ks2_victorian_britain/assets/queen_victoria_diamond_jubilee_1897_st_pauls.jpg",
+          "caption": "Queen Victoria's carriage greeted by cheering crowds and choir outside St Paul's Cathedral, June 1897.",
+          "sourceTag": "Jubilee Scene",
+          "sourceMeta": "St Paul's Jubilee Painting, 1897",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 60.18,
+          "durSec": 15.63,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 38,
+          "originY": 62,
+          "subtitle": "Flags lined London in 1897 as Queen Victoria celebrated sixty years on the throne! Four years later in January 1901, she died peacefully aged eighty-one at Osborne House."
+        },
+        {
+          "id": "b5",
+          "label": "6. Progress & Challenges",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
+          "caption": "Victorian Britain won free schools, mines bans, and modern railways while poverty still awaited reform.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Blackpool North Pier Photochrom, 1890s",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 75.81,
+          "durSec": 16.71,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back along Blackpool's bright shore! By 1901, children had won mine bans and free schools in an electric railway land, though fixing back-to-back poverty still lay ahead."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What new 1871 law first gave British workers guaranteed paid days off to ride trains to the seaside?",
+          "opts": [
+            "The Bank Holidays Act of 1871",
+            "The Penny Black Stamp Law",
+            "The 1834 Poor Law"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Once Bank Holidays paired up with Saturday half-days and cheap railways, Blackpool and Margate boomed!"
+        },
+        {
+          "q": "Why did Victorian seaside beaches use wooden wheeled 'bathing machines'?",
+          "opts": [
+            "To catch fresh crabs in shallow water",
+            "To wheel modestly dressed bathers discreetly down into the sea",
+            "To rescue sinking cargo steamships"
+          ],
+          "ans": 1,
+          "fb": "Right answer! Swimmers changed inside private wooden huts rolled out into the surf by horses."
+        },
+        {
+          "q": "What major unfairness STILL needed fixing when Queen Victoria died in January 1901?",
+          "opts": [
+            "Railways hadn't been invented yet",
+            "Children under ten were still banned from schools",
+            "Millions still lived in cramped back-to-back houses sharing yard taps"
+          ],
+          "ans": 2,
+          "fb": "Great balanced thinking! Victorians left railways, bulbs, and free schools — alongside unfinished slum housing poverty to solve in the 1900s."
+        }
+      ],
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l06_cinema.mp3?v=4a50eda8",
+      "durationSec": 92.5
+    }
+  ]
+}

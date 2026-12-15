@@ -1,0 +1,1598 @@
+{
+  "unitId": "ks2_crime_and_punishment",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Roman Courts & Curses",
+      "takeaway": "After AD 43, Roman Britain introduced written law codes rooted in the Twelve Tables and stone basilica magistrates, yet victims caught thieves themselves, punishments favoured Roman citizens over enslaved workers, and robbed bathers scratched Bath lead curse tablets.",
+      "cover": {
+        "title": "How Did the Romans Catch Thieves and Judge Crimes Without Police?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did the Romans catch thieves and judge crimes without police?",
+        "hookSub": "Press Play to visit towering Roman basilica law arches, check honest bronze market scales, and decode a real lead curse tablet from Bath.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Ruined vaulted brickwork of a Roman Forum Basilica law hall in Rome, model for Roman Britain's civic courts (Public Domain).",
+        "image": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Written Roman Law",
+          "date": "AD 43–410",
+          "kicker": "TWELVE TABLES TO BASILICA",
+          "num": "First Codes",
+          "sub": "Rome brought Britain's **first written rules** and town magistrates",
+          "tone": "blue",
+          "bullets": [
+            "**Twelve Tables Heritage:** everyone could read clear rules in stone town forums",
+            "**Zero Detectives:** robbed victims still had to **catch criminals themselves**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Crime Across Britain",
+          "date": "AD 43–Present Map",
+          "rows": [
+            {
+              "kicker": "AQUAE SULIS (BATH)",
+              "title": "130+ Lead Curse Tablets",
+              "sub": "Bathers begged goddess **Sulis Minerva** to punish stolen-cloak thieves",
+              "tone": "green"
+            },
+            {
+              "kicker": "LONDON & RUNNYMEDE",
+              "title": "Courts From 1215 to 1829",
+              "sub": "**Magna Carta (1215)**, Tower of London, and 1829 Peelers all grew later here",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DURHAM TO LEICESTER",
+              "title": "From Sanctuary to DNA",
+              "sub": "Two thousand years took Britain from church knockers to **1984 DNA science**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Unequal Justice",
+          "date": "Rank Decides",
+          "top": {
+            "kicker": "ROMAN CITIZENS",
+            "title": "Paid Silver Fines & Fair Trials",
+            "sub": "Wealthy citizens stood before **magistrates** and weighed witnesses inside stone basilicas",
+            "tone": "green"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "ENSLAVED WORKERS",
+            "title": "Harsh Whipping & Cruel Sentences",
+            "sub": "Enslaved people enjoyed **far fewer rights** for the very same offence",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Vigiles & Curses",
+          "date": "No Police Force",
+          "top": {
+            "kicker": "TOWN MARKETS & FIRES",
+            "title": "Bronze Scales & Vigiles Watchmen",
+            "sub": "Checked honest shop weights and tackled **night-time fires**, never detective work",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "BATH SACRED SPRING",
+            "title": "Scratched Lead Curse Tablets",
+            "sub": "Angry victims rolled up curses hoping **gods would strike unknown thieves**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 1 Verdict",
+          "cards": [
+            {
+              "kicker": "LAWS",
+              "title": "Britain's First Written Codes",
+              "sub": "Magistrates judged **witness evidence** inside stone basilicas",
+              "stat": "AD 43+",
+              "tone": "blue"
+            },
+            {
+              "kicker": "GAP",
+              "title": "No Detectives, Unequal Ranks",
+              "sub": "Citizens paid fines while **enslaved victims** faced severe whipping",
+              "stat": "UNEQUAL",
+              "tone": "red"
+            },
+            {
+              "kicker": "BELIEF",
+              "title": "Bath Curse Tablets Fought Theft",
+              "sub": "Without detectives, robbed Romans asked **Sulis Minerva** for justice",
+              "stat": "130+ CURSES",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Basilica Law Hall",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg",
+          "caption": "Vaulted brick arches of a Roman Forum Basilica law hall where magistrates heard trials.",
+          "sourceTag": "Law Hall",
+          "sourceMeta": "Roman Forum Basilica Ruins",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Start our two-thousand-year detective journey in Roman Britain between AD 43 and 410. How did Romans judge crimes without any modern police force?",
+          "ttsText": "Start our two-thousand-year detective journey in Roman Britain between 43 and 410 A D. How did Romans judge crimes without any modern police force?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Written Court Arches",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg",
+          "caption": "Zooming onto towering Roman law hall arches modelled across Roman British towns.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Roman Forum Basilica Ruins",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 18,
+          "originY": 46,
+          "text": "Look under those gigantic brick court arches! <short pause> After AD 43, Rome brought Britain's first written law codes from the Twelve Tables, heard here by town magistrates.",
+          "ttsText": "Look under those gigantic brick court arches! <short pause> After 43 A D, Rome brought Britain's first written law codes from the Twelve Tables, heard here by town magistrates."
+        },
+        {
+          "id": "b2",
+          "label": "3. Landmark Justice Sites",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/crime_punishment_britain_map_ks2.png",
+          "caption": "Map tracing British justice landmarks from Roman Bath to Runnymede, Durham, and Leicester.",
+          "sourceTag": "Studio Map",
+          "sourceMeta": "HistoryStep Justice Map",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 54,
+          "text": "Our map traces crime and punishment right across Britain! Today we start in western Bath before travelling onwards to Durham, London, and Leicester over two thousand years.",
+          "ttsText": "Our map traces crime and punishment right across Britain! Today we start in western Bath before travelling onwards to Durham, London, and Leicester over two thousand years."
+        },
+        {
+          "id": "b3",
+          "label": "4. Honest Market Scales",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/roman_bronze_steelyard_scales.jpg",
+          "caption": "Roman bronze steelyard beam scale used to catch cheating traders selling short weights.",
+          "sourceTag": "Roman Relic",
+          "sourceMeta": "Roman Bronze Steelyard Beam",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 30,
+          "originY": 50,
+          "text": "Bronzes like this checked market weights while vigiles watched for night fires! Yet with zero police, robbed citizens had to catch thieves themselves — and slaves faced harsher whipping.",
+          "ttsText": "Bronzes like this checked market weights while VEE-jih-lays watched for night fires! Yet with zero police, robbed citizens had to catch thieves themselves — and slaves faced harsher whipping."
+        },
+        {
+          "id": "b4",
+          "label": "5. Bath Lead Curse Tablet",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
+          "caption": "Actual scratched Roman lead curse tablet thrown into the sacred spring at Aquae Sulis, Bath.",
+          "sourceTag": "Bath Relic",
+          "sourceMeta": "Roman Baths Collection, Bath",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "text": "When thieves vanished unseen in steaming Aquae Sulis, angry bathers scratched names onto lead sheets like this! They tossed curses into Sulis Minerva's spring for divine revenge.",
+          "ttsText": "When thieves vanished unseen in steaming AH-kway SOO-liss, angry bathers scratched names onto lead sheets like this! They tossed curses into SOO-liss Mih-NER-vah's spring for divine revenge."
+        },
+        {
+          "id": "b5",
+          "label": "6. Written Rules, Gaps Left",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg",
+          "caption": "Roman courts planted written laws in Britain despite relying on citizens and supernatural curses.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Roman Forum Basilica Ruins",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back across that vaulted stone forum! <short pause> Rome gave Britain clear written law codes and courtrooms. Yet unequal rank and Bath's curses showed justice still had far to grow.",
+          "ttsText": "Pull back across that vaulted stone forum! <short pause> Rome gave Britain clear written law codes and courtrooms. Yet unequal rank and Bath's curses showed justice still had far to grow."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who was responsible for catching an everyday thief in Roman Britain?",
+          "opts": [
+            "The victim themselves, since Rome had no detective police force",
+            "Uniformed Bow Street detectives wearing blue hats",
+            "King Henry II's travelling circuit judges"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Vigiles tackled town fires and magistrates judged trials, yet victims had to track down everyday thieves themselves."
+        },
+        {
+          "q": "Why did robbed Roman swimmers scratch pleas onto folded lead tablets at Bath?",
+          "opts": [
+            "To buy cheap admission tickets to the swimming pool",
+            "To ask goddess Sulis Minerva to punish unknown cloak thieves",
+            "To vote for Roman mayors in London"
+          ],
+          "ans": 1,
+          "fb": "Clever detective work! Over 130 lead curse tablets have been found in the sacred hot springs at Aquae Sulis."
+        },
+        {
+          "q": "How did punishments in Roman Britain treat rich citizens compared with enslaved people?",
+          "opts": [
+            "Everyone always received the exact same penalty",
+            "Enslaved workers simply paid small coin fines",
+            "Wealthy citizens usually paid fines while enslaved people faced harsh whipping"
+          ],
+          "ans": 2,
+          "fb": "Right answer! Social rank heavily decided Roman punishments even under written law codes."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Tithings & Wergild",
+      "takeaway": "Between AD 410 and 1066, Anglo-Saxon villages kept peace through ten-person tithings and the Hue and Cry chase, stopped blood feuds via King Alfred's silver wergild person-price, and used Trial by Ordeal only when oaths deadlocked.",
+      "cover": {
+        "title": "Were Anglo-Saxon Laws Fair Community Rules or Painful Superstitions?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Were Anglo-Saxon laws fair community rules or painful superstitions?",
+        "hookSub": "Press Play to patrol a Saxon village by Hue and Cry, price silver wergild pennies to prevent feuds, and see how village courts blended teamwork with church ordeals.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Reconstructed early-medieval thatched timber village huts illustrating Anglo-Saxon farming communities (Public Domain).",
+        "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Community Policing",
+          "date": "AD 410–1066",
+          "kicker": "ZERO POLICE OR PRISONS",
+          "num": "10 Neighbours",
+          "sub": "Entire villages took **shared responsibility** to catch lawbreakers",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · AGE 12+ TITHINGS",
+              "title": "Ten-Person Peace Groups",
+              "sub": "Every boy over twelve swore to **keep his nine mates honest**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · HUE AND CRY",
+              "title": "Every Villager Chased Thieves",
+              "sub": "Shouting 'Stop thief!' forced **everyone nearby** to join the chase",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Silver Peacemaking",
+          "date": "c. AD 600–900",
+          "top": {
+            "kicker": "KING ALFRED'S WERGILD",
+            "title": "Silver 'Person-Price' Stopped Blood Feuds",
+            "sub": "Injured families got **silver compensation** instead of endless revenge killings",
+            "tone": "gold"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "UNEQUAL BY RANK",
+            "title": "1,200 Shillings vs 200 Shillings",
+            "sub": "A nobleman **Thane** cost six times more than an ordinary **Ceorl farmer**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "When Oaths Deadlocked",
+          "date": "Last Resort Only",
+          "rows": [
+            {
+              "kicker": "STAGE 1 · HUNDRED COURT",
+              "title": "Oath-Helpers Swore Character",
+              "sub": "Most arguments ended cleanly when **honest neighbours vouched for truth**",
+              "tone": "green"
+            },
+            {
+              "kicker": "STAGE 2 · HOT IRON OR WATER",
+              "title": "Three-Day Bandage Test",
+              "sub": "If witnesses deadlocked, priests asked **God to show innocence**",
+              "tone": "red"
+            },
+            {
+              "kicker": "STAGE 3 · FAITH JUSTICE",
+              "title": "Clean Healing Meant Innocent",
+              "sub": "Unhealed burns after **three days** branded the accused person guilty",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Two Sides of Justice",
+          "date": "Fair vs Superstitious",
+          "kicker": "WEIGHING BOTH EVIDENCE TYPES",
+          "num": "Mixed Verdict",
+          "sub": "Saxon law balanced **smart village peace** with **painful superstition**",
+          "tone": "blue",
+          "bullets": [
+            "**Clever & Fair:** tithings, witness oaths, and silver wergild kept **order without prisons**",
+            "**Superstitious:** red-hot iron and cold water relied on **chance rather than proof**"
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 2 Verdict",
+          "cards": [
+            {
+              "kicker": "TEAMWORK",
+              "title": "Tithings & Hue and Cry",
+              "sub": "Neighbours kept streets peaceful without **paid police forces**",
+              "stat": "GROUP ORDER",
+              "tone": "green"
+            },
+            {
+              "kicker": "WERGILD",
+              "title": "Silver Replaced Revenge",
+              "sub": "**King Alfred's laws** calmed deadly family feuds with coins",
+              "stat": "FEUDS ENDED",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ORDEALS",
+              "title": "Painful Church Tests",
+              "sub": "Deadlocked trials turned to **hot iron** until outlawed in 1215",
+              "stat": "FAITH TEST",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Saxon Village Peace",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "caption": "Thatched Anglo-Saxon timber village huts surrounded by meadow pastures.",
+          "sourceTag": "Saxon Village",
+          "sourceMeta": "Reconstructed Anglo-Saxon Village",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Walk through an Anglo-Saxon village between AD 410 and 1066. Were Saxon laws clever community rules or frightening superstitions?",
+          "ttsText": "Walk through an Anglo-Saxon village between 410 and 1066 A D. Were Saxon laws clever community rules or frightening superstitions?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Neighbours Watch Together",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "caption": "Zooming onto quiet thatched village doors where ten-person tithings lived as neighbours.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Reconstructed Anglo-Saxon Village",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 48,
+          "originY": 52,
+          "text": "Picture neighbours stepping out of these low wooden doorways! <short pause> Every boy aged twelve joined a ten-person tithing, shouting the Hue and Cry whenever thieves struck.",
+          "ttsText": "Picture neighbours stepping out of these low wooden doorways! <short pause> Every boy aged twelve joined a ten-person TYE-thing, shouting the Hue and Cry whenever thieves struck."
+        },
+        {
+          "id": "b2",
+          "label": "3. Silver Wergild Coins",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/anglo_saxon_silver_pennies_hoard.jpg",
+          "caption": "Hammered Anglo-Saxon silver pennies paid as wergild fines to stop blood feuds.",
+          "sourceTag": "Silver Pennies",
+          "sourceMeta": "Portable Antiquities Scheme Silver Coins",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "text": "To halt bloody family revenge, King Alfred's law priced every injury in silver wergild! A Thane cost twelve hundred shillings, while a Ceorl farmer cost two hundred.",
+          "ttsText": "To halt bloody family revenge, King Alfred's law priced every injury in silver WER-gild! A Thane cost twelve hundred shillings, while a Churl farmer cost two hundred."
+        },
+        {
+          "id": "b3",
+          "label": "4. Oaths & Church Ordeals",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg",
+          "caption": "Timber gable of an Anglo-Saxon village hall where elders heard Hundred Court oaths.",
+          "sourceTag": "Village Hall",
+          "sourceMeta": "West Stow Timber Reconstruction",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 84,
+          "originY": 50,
+          "text": "Village disputes went before local Hundred Courts where honest friends swore oaths. Only when witnesses deadlocked did priests use red-hot iron or cold water in Trial by Ordeal.",
+          "ttsText": "Village disputes went before local Hundred Courts where honest friends swore oaths. Only when witnesses deadlocked did priests use red-hot iron or cold water in Trial by Ordeal."
+        },
+        {
+          "id": "b4",
+          "label": "5. Balancing Early Justice",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+          "caption": "Gilded scales of Lady Justice reminding us how fairness evolved across centuries.",
+          "sourceTag": "Justice Scales",
+          "sourceMeta": "Central Criminal Court Dome, London",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 24,
+          "originY": 44,
+          "text": "Hold up modern scales of justice against Saxon villages! Paying peaceful wergild and policing together worked brilliantly — even though painful ordeals judged luck, not real evidence.",
+          "ttsText": "Hold up modern scales of justice against Saxon villages! Paying peaceful WER-gild and policing together worked brilliantly — even though painful ordeals judged luck, not real evidence."
+        },
+        {
+          "id": "b5",
+          "label": "6. Teamwork Mixed With Faith",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "caption": "Anglo-Saxon justice relied on neighbours policing daily life long before prisons existed.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Reconstructed Anglo-Saxon Village",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back above those peaceful thatched cottages! <short pause> Anglo-Saxon justice blended smart neighbour tithings and peacemaking silver wergild with superstitious last-resort church ordeals.",
+          "ttsText": "Step back above those peaceful thatched cottages! <short pause> Anglo-Saxon justice blended smart neighbour TYE-things and peacemaking silver WER-gild with superstitious last-resort church ordeals."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "In Anglo-Saxon England, what did joining a 'tithing' mean for boys aged twelve and over?",
+          "opts": [
+            "Joining ten neighbours responsible for reporting crimes and catching thieves",
+            "Paying gold taxes directly to Rome",
+            "Leaving England forever by sailing ship"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Ten-person tithings and shouting the Hue and Cry helped whole villages keep the peace without prisons or police."
+        },
+        {
+          "q": "Why did King Alfred charge silver 'wergild' fines for injuries or killings?",
+          "opts": [
+            "To buy luxury silk robes for royal courts",
+            "To end deadly family revenge feuds by paying fair silver instead",
+            "To replace silver coins with wooden shells"
+          ],
+          "ans": 1,
+          "fb": "Right answer! 'Wergild' meant person-price, calming violent feuds — though noble Thanes still cost much more than ordinary farmers."
+        },
+        {
+          "q": "When did Anglo-Saxon villages turn to 'Trial by Ordeal' in church?",
+          "opts": [
+            "Every Monday morning before breakfast",
+            "Only for tourists visiting Bath",
+            "As a last resort when human witnesses at the Hundred Court deadlocked"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! Most cases ended peacefully with sworn character oaths; painful iron or water tests happened only in deadlocked trials."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Juries & Magna Carta",
+      "takeaway": "After 1066, Norman kings kept tithings yet imposed harsh Forest Laws against deer poaching; later Henry II built Common Law with twelve-person juries, sealed by 1215 Magna Carta and Durham's Sanctuary Knocker.",
+      "cover": {
+        "title": "How Did Norman Kings and Medieval Judges Birth the English Jury Trial?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Norman kings and medieval judges birth the English jury trial?",
+        "hookSub": "Press Play to gaze up inside Westminster Hall's royal timber roof, stalk royal New Forest deer, inspect 1215 Magna Carta, and knock on Durham's bronze Sanctuary dragon.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Medieval carved oak hammerbeam angel holding England's royal coat of arms high inside Westminster Hall (CC BY-SA).",
+        "image": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "Harsh Control vs Reform",
+          "date": "1066–1215",
+          "top": {
+            "kicker": "NORMAN FOREST LAWS (1066+)",
+            "title": "Peasants Banned From Hunting Deer",
+            "sub": "William I took court fines and punished **poaching** with blinding or harsh penalties",
+            "tone": "red"
+          },
+          "pill": "→",
+          "bottom": {
+            "kicker": "HENRY II & MAGNA CARTA",
+            "title": "12-Person Juries & Common Law",
+            "sub": "Travelling royal judges replaced **hot-iron guesswork** with real witness trials",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "1066 Norman Shift",
+          "date": "William I Rules",
+          "kicker": "CROWN FORESTS & COURTS",
+          "num": "Forest Laws",
+          "sub": "Peasants saw **harsh new forest crimes**, yet King John kept tithing groups",
+          "tone": "gold",
+          "bullets": [
+            "**Poaching Crime:** hungry villagers risked mutilation even for taking **royal deer or firewood**",
+            "**Murdrum Fines:** whole English villages paid heavy silver if a **Norman fell dead**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "1154–1215 Breakthrough",
+          "date": "Fair Trials Born",
+          "rows": [
+            {
+              "kicker": "HENRY II (1154)",
+              "title": "One Common Law Everywhere",
+              "sub": "Travelling judges used the **same rules and 12-person juries** nationwide",
+              "tone": "blue"
+            },
+            {
+              "kicker": "MAGNA CARTA (JUNE 1215)",
+              "title": "Even Kings Obeyed Lawful Trial",
+              "sub": "Promised no free person could be jailed **without a lawful trial by peers**",
+              "tone": "green"
+            },
+            {
+              "kicker": "ORDEALS BANNED (1215)",
+              "title": "Pope Stopped Priests Blessing Iron",
+              "sub": "Outlawing church ordeals cemented **evidence-based juries** forever",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Church Sanctuary",
+          "date": "37–40 Days Safety",
+          "top": {
+            "kicker": "DURHAM SANCTUARY KNOCKER",
+            "title": "Fugitives Gained Church Safety",
+            "sub": "Gripping the **bronze beast ring** earned up to 40 days to confess or leave England",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "STOCKS & PILLORIES",
+            "title": "Public Shaming in Market Squares",
+            "sub": "Towns locked bakers selling **short loaves** inside wooden stocks",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 3 Verdict",
+          "cards": [
+            {
+              "kicker": "CONTROL",
+              "title": "Harsh Norman Forest Laws",
+              "sub": "Peasants resented strict rules guarding **king's deer and woods**",
+              "stat": "1066+",
+              "tone": "red"
+            },
+            {
+              "kicker": "COMMON LAW",
+              "title": "Henry II & Twelve-Person Juries",
+              "sub": "Evidence and **shared royal law** spread across every county",
+              "stat": "12 JURORS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "RIGHTS",
+              "title": "1215 Magna Carta Endures",
+              "sub": "Banned hot-iron ordeals and protected **fair jury trials** today",
+              "stat": "JUNE 1215",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Royal Angel, Westminster",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
+          "caption": "Carved medieval oak angel gripping royal arms beneath Westminster Hall's timber ceiling.",
+          "sourceTag": "Royal Court Hall",
+          "sourceMeta": "Westminster Hall, London",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look up beneath Westminster Hall's ancient oak beams between 1066 and 1485. How did harsh Norman rulers and travelling royal judges birth the English jury trial?",
+          "ttsText": "Look up beneath Westminster Hall's ancient oak beams between 1066 and 1485. How did harsh Norman rulers and travelling royal judges birth the English jury trial?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Shield of Crown Power",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
+          "caption": "Zooming onto the carved oak shield bearing lions and fleurs-de-lis inside England's oldest royal court hall.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Westminster Hall, London",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 42,
+          "originY": 62,
+          "text": "Zoom onto that royal shield carved into golden oak! <short pause> Kings kept Saxon tithings after 1066, yet pulled power — and court silver fines — straight into royal courts.",
+          "ttsText": "Zoom onto that royal shield carved into golden oak! <short pause> Kings kept Saxon TYE-things after ten sixty-six, yet pulled power — and court silver fines — straight into royal courts."
+        },
+        {
+          "id": "b2",
+          "label": "3. Norman Forest Laws",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
+          "caption": "Fallow stag standing amid oak trees inside Hampshire's royal New Forest hunting reserve.",
+          "sourceTag": "Royal Forest",
+          "sourceMeta": "New Forest Oak Woodland",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 44,
+          "text": "William the Conqueror reserved huge woodlands like the New Forest solely for royal deer! Under hated Forest Laws, even starving villagers poaching venison risked terrible penalties.",
+          "ttsText": "William the Conqueror reserved huge woodlands like the New Forest solely for royal deer! Under hated Forest Laws, even starving villagers poaching venison risked terrible penalties."
+        },
+        {
+          "id": "b3",
+          "label": "4. Henry II & 1215 Charter",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
+          "caption": "Original 1215 Latin vellum manuscript of Magna Carta sealed at Runnymede.",
+          "sourceTag": "1215 Parchment",
+          "sourceMeta": "Magna Carta, British Library",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "text": "Henry II sent circuit judges nationwide building Common Law and twelve-person juries. In 1215, Magna Carta promised fair trials just as the Pope banned painful church ordeals!",
+          "ttsText": "Henry the Second sent circuit judges nationwide building Common Law and twelve-person juries. In 1215, Magna Carta promised fair trials just as the Pope banned painful church ordeals!"
+        },
+        {
+          "id": "b4",
+          "label": "5. Durham Sanctuary Ring",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+          "caption": "Bronze lion-like Sanctuary Knocker bolted onto Durham Cathedral's heavy north oak door.",
+          "sourceTag": "Sanctuary Door",
+          "sourceMeta": "Durham Cathedral Sanctuary Knocker",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 48,
+          "text": "Notice the worn bronze ring hanging inside these fierce jaws! Any fugitive grabbing Durham's Sanctuary Knocker gained thirty-seven days of safety before choosing trial or leaving England.",
+          "ttsText": "Notice the worn bronze ring hanging inside these fierce jaws! Any fugitive grabbing Durham's Sanctuary Knocker gained thirty-seven days of safety before choosing trial or leaving England."
+        },
+        {
+          "id": "b5",
+          "label": "6. Birth of Jury Rights",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
+          "caption": "Common Law judges, twelve-person juries, and Magna Carta still protect citizens today.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Westminster Hall, London",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back across Westminster Hall's towering ceiling! <short pause> Despite harsh Forest Laws, medieval England swapped hot-iron ordeals for Common Law judges, twelve-person juries, and Magna Carta.",
+          "ttsText": "Pull back across Westminster Hall's towering ceiling! <short pause> Despite harsh Forest Laws, medieval England swapped hot-iron ordeals for Common Law judges, twelve-person juries, and Magna Carta."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did ordinary English peasants hate William the Conqueror's new 'Forest Laws'?",
+          "opts": [
+            "They banned hunting royal deer or gathering wood in reserved woods",
+            "They forced peasants to feed golden apples to horses",
+            "They opened free public parks inside every forest"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Hunting wild deer for food suddenly became 'poaching', carrying savage royal punishments."
+        },
+        {
+          "q": "Which twin events in 1215 finally cemented twelve-person juries instead of painful church ordeals?",
+          "opts": [
+            "King Henry VIII built Pentonville Prison",
+            "Magna Carta guaranteed lawful trials AND the Pope banned priests from ordeals",
+            "Sir Robert Peel armed constables with fingerprints"
+          ],
+          "ans": 1,
+          "fb": "Exactly right! Once priests stepped away from blessing hot iron in 1215, juries listening to evidence took over!"
+        },
+        {
+          "q": "What did grabbing the bronze 'Sanctuary Knocker' on Durham Cathedral's oak door give a runaway?",
+          "opts": [
+            "A bag of silver wergild pennies",
+            "A permanent wooden stock in London market",
+            "Up to 37–40 days of Church protection before trial or exile"
+          ],
+          "ans": 2,
+          "fb": "Brilliant answer! Watchmen sheltered the fugitive inside while the person decided whether to stand trial or leave Britain forever."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Treason, Vagrants & Witches",
+      "takeaway": "Without police, Tudor and Stuart rulers whipped jobless 'sturdy beggars' under the 1601 Poor Law, caught Guy Fawkes's 1605 gunpowder plot, and punished public shaming until 1660 science and strict judges ended witch trials.",
+      "cover": {
+        "title": "Why Did Tudor and Stuart Rulers Fear Vagrants, Plotters, and Accused Witches?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Tudor and Stuart rulers fear vagrants, plotters, and accused witches?",
+        "hookSub": "Press Play to fly over the White Tower fortress, hold Guy Fawkes's 1605 iron dark lantern, and examine wooden ducking stools and pillories.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Aerial view of the Tower of London fortress beside the River Thames, prison for High Treason suspects (CC BY-SA).",
+        "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Early Modern Fear",
+          "date": "1485–1736",
+          "kicker": "THREE THREATS RULERS DREADED",
+          "num": "Harsh Deterrence",
+          "sub": "Rising poverty, **religious plots**, and wartime panic sparked fierce laws",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · POOR LAW SPLIT (1601)",
+              "title": "Helped Sick vs Whipped Vagrants",
+              "sub": "Jobless wanderers risked **whipping** unless elderly or ill",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · 1605 PLOT & WITCH HUNTS",
+              "title": "High Treason & Superstition",
+              "sub": "**Guy Fawkes** faced execution; later **1660 science** ended witch trials",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "1605 & 1601 Laws",
+          "date": "Fear of Unrest",
+          "rows": [
+            {
+              "kicker": "1601 POOR LAW",
+              "title": "Impotent Poor vs Sturdy Beggars",
+              "sub": "Parishes fed sick locals yet **whipped travelling unemployed men and women**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "4–5 NOV 1605",
+              "title": "Monteagle Letter & 36 Barrels",
+              "sub": "Guards seized **Guy Fawkes** under Parliament holding his dark lantern",
+              "tone": "red"
+            },
+            {
+              "kicker": "HIGH TREASON",
+              "title": "Severest Tudor-Stuart Warning",
+              "sub": "Plotting against King James I meant **brutal public execution** as deterrence",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Public Shaming",
+          "date": "Market Squares",
+          "top": {
+            "kicker": "DUCKING STOOL & SCOLD'S BRIDLE",
+            "title": "Towns Shamed Unfair Bakers & Quarrels",
+            "sub": "Wheeled chairs like **Leominster's** dunked neighbours into ponds for minor offences",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "WOODEN PILLORY",
+            "title": "Locked Heads & Hands in Public",
+            "sub": "Usually drew jeers — yet writer **Daniel Defoe** earned cheers and flowers!",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Witch Trials Ended",
+          "date": "1645 → 1736",
+          "top": {
+            "kicker": "CIVIL WAR CHAOS (1645–1647)",
+            "title": "Matthew Hopkins's East Anglia Panic",
+            "sub": "Fear and bad harvests let a **self-styled 'Witchfinder General'** accuse women",
+            "tone": "red"
+          },
+          "pill": "→",
+          "bottom": {
+            "kicker": "ROYAL SOCIETY (1660+) & 1736 ACT",
+            "title": "Real Proof Defeated Superstition",
+            "sub": "Scientific reason and **strict courtroom judges** ended English witch hunts",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Detective Summary",
+          "date": "Lesson 4 Verdict",
+          "cards": [
+            {
+              "kicker": "POVERTY",
+              "title": "1601 Law Split the Poor",
+              "sub": "Parishes helped sick residents while **whipping homeless strangers**",
+              "stat": "1601 ACT",
+              "tone": "gold"
+            },
+            {
+              "kicker": "TREASON",
+              "title": "1605 Plot Guarded the Crown",
+              "sub": "Catching **Guy Fawkes** brought ruthless High Treason warnings",
+              "stat": "5 NOV 1605",
+              "tone": "red"
+            },
+            {
+              "kicker": "REASON",
+              "title": "Science Banished Witch Hunts",
+              "sub": "**Evidence over magic** led Britain to outlaw witch trials in 1736",
+              "stat": "1736 REPEAL",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Tower Fortress",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
+          "caption": "Tower of London fortress overlooking the River Thames, royal prison for traitors.",
+          "sourceTag": "Royal Fortress",
+          "sourceMeta": "Tower of London Aerial View",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fly above the Tower of London between 1485 and 1736. Why did Tudor and Stuart rulers react so fiercely against beggars, plotters, and accused witches?",
+          "ttsText": "Fly above the Tower of London between 1485 and 1736. Why did Tudor and Stuart rulers react so fiercely against beggars, plotters, and accused witches?"
+        },
+        {
+          "id": "b1",
+          "label": "2. White Tower Keep",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
+          "caption": "Zooming tightly onto the stone White Tower keep surrounded by fortified walls.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Tower of London Aerial View",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 52,
+          "originY": 34,
+          "text": "Look closely at that pale White Tower keep! <short pause> Still lacking any police, monarchs feared beggars, rebellions, and plots — answering with harsh 1601 Poor Laws and treason trials.",
+          "ttsText": "Look closely at that pale White Tower keep! <short pause> Still lacking any police, monarchs feared beggars, rebellions, and plots — answering with harsh 1601 Poor Laws and treason trials."
+        },
+        {
+          "id": "b2",
+          "label": "3. Fawkes's 1605 Lantern",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
+          "caption": "Actual iron dark lantern carried by Guy Fawkes under Parliament on 5 November 1605.",
+          "sourceTag": "1605 Lantern",
+          "sourceMeta": "Ashmolean Museum, Oxford",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 54,
+          "text": "On 4 November 1605, guards following the Monteagle Letter caught Guy Fawkes holding this very iron lantern! Thirty-six gunpowder barrels stood stacked beside him, bringing brutal High Treason.",
+          "ttsText": "On the fourth of November 1605, guards following the Monteagle Letter caught Guy Fawkes holding this very iron lantern! Thirty-six gunpowder barrels stood stacked beside him, bringing brutal High Treason."
+        },
+        {
+          "id": "b3",
+          "label": "4. Shaming Ducking Stool",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg",
+          "caption": "Surviving wooden wheeled ducking stool preserved inside Leominster Priory church.",
+          "sourceTag": "Wooden Stool",
+          "sourceMeta": "Leominster Priory, Herefordshire",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 32,
+          "originY": 74,
+          "text": "Outside the capital, towns used public shaming like Leominster's long wooden ducking stool! Cheating brewers and quarrelsome neighbours faced dunking while crowds watched.",
+          "ttsText": "Outside the capital, towns used public shaming like LEM-ster's long wooden ducking stool! Cheating brewers and quarrelsome neighbours faced dunking while crowds watched."
+        },
+        {
+          "id": "b4",
+          "label": "5. Pillory & Reason's Rise",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
+          "caption": "18th-century engraving of writer Daniel Defoe locked in a wooden pillory while London crowds threw flowers.",
+          "sourceTag": "Pillory Scene",
+          "sourceMeta": "Daniel Defoe in the Pillory Engraving",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 44,
+          "originY": 32,
+          "text": "Wartime panic in 1645 fuelled tragic witch hunts led by Matthew Hopkins! Thankfully, growing 1660 science and strict judges defeated superstition — outlawing witch trials forever in 1736.",
+          "ttsText": "Wartime panic in 1645 fuelled tragic witch hunts led by Matthew Hopkins! Thankfully, growing 1660 science and strict judges defeated superstition — outlawing witch trials forever in 1736."
+        },
+        {
+          "id": "b5",
+          "label": "6. Science Over Fear",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
+          "caption": "Real courtroom proof gradually defeated fear of magic and harsh early-modern panic.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Tower of London Aerial View",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back across the winding River Thames! <short pause> Early modern rulers whipped jobless vagabonds and crushed 1605 treason, yet scientific reason finally drove witchcraft trials out of court.",
+          "ttsText": "Pull back across the winding River Thames! <short pause> Early modern rulers whipped jobless vagabonds and crushed 1605 treason, yet scientific reason finally drove witchcraft trials out of court."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did Elizabeth I's 1601 Poor Law treat jobless wanderers differently from sick elderly locals?",
+          "opts": [
+            "Sick elderly locals received food, while healthy 'sturdy beggars' were whipped",
+            "Every traveller received a horse and farm",
+            "No town offered any help to elderly residents"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Rulers feared homeless wanderers without jobs might spark disorder, so parishes split poor people into two groups."
+        },
+        {
+          "q": "What alerted guards on 4 November 1605 just before they seized Guy Fawkes beside 36 gunpowder barrels?",
+          "opts": [
+            "A modern telephone call from London Bridge",
+            "The warning Monteagle Letter delivered to a Catholic lord",
+            "Footprints left on the Tower of London lawn"
+          ],
+          "ans": 1,
+          "fb": "Exactly right! Guards searched cellars beneath Parliament and captured Fawkes carrying his iron dark lantern."
+        },
+        {
+          "q": "What helped end cruel witchcraft trials in Britain between 1660 and 1736?",
+          "opts": [
+            "Matthew Hopkins opened more trials across Scotland",
+            "Parliament ordered every village to buy new ducking stools",
+            "New scientific reason from the 1660 Royal Society and stricter courtroom judges"
+          ],
+          "ans": 2,
+          "fb": "Brilliant answer! Once doctors and scientists demanded real evidence instead of superstition, witch hunts collapsed and the 1736 Act banned trials."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "The Bloody Code & Fry",
+      "takeaway": "Georgian MPs added over 220 hanging crimes to stop Cornish smugglers and highwaymen under the Bloody Code, until merciful twelve-person juries stopped convicting, Australia took 160,000+ transported convicts, and Elizabeth Fry taught Newgate prisoners.",
+      "cover": {
+        "title": "Why Did Britain Pass Over 200 Death-Penalty Laws — and Why Did Juries Rebel?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Britain pass over 200 death-penalty laws — and why did juries rebel?",
+        "hookSub": "Press Play to explore Tasmania's brick Port Arthur penal ruins, hidden Cornish smuggling coves, a highwayman's flintlock, and floating river prison hulks.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Ruined red-brick penitentiary of Port Arthur in Tasmania, Australia, destination for transported convicts (CC BY-SA).",
+        "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "The Bloody Code",
+          "date": "1688–1820",
+          "kicker": "TERROR WITHOUT POLICE",
+          "num": "220+ Crimes",
+          "sub": "Georgian MPs answered tea smugglers and **highwaymen** with gallows laws",
+          "tone": "red",
+          "bullets": [
+            "**Smuggling Boomed:** steep taxes on **tea, silk, and brandy** drew coastal gangs",
+            "**Five Shillings:** by 1810, stealing even **five shillings** legally carried hanging"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Two Iconic Crimes",
+          "date": "Coast & Turnpikes",
+          "top": {
+            "kicker": "CORNISH SMUGGLERS",
+            "title": "Silent Cove Boats Evaded Taxes",
+            "sub": "Locals quietly bought **cheap untaxed tea** and cheered smugglers against customs men",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "MOUNTED HIGHWAYMEN",
+            "title": "'Stand and Deliver!' With Flintlock Pistols",
+            "sub": "Unlit country lanes let riders like **Dick Turpin** rob slow mail coaches",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Juries Rebelled!",
+          "date": "Law Backfired",
+          "top": {
+            "kicker": "WHAT MPS EXPECTED",
+            "title": "Fear Would Stop Petty Stealing",
+            "sub": "Without police wages, Parliament counted on **harsh public hangings**",
+            "tone": "red"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "WHAT ACTUALLY HAPPENED",
+            "title": "Merciful 12-Person Juries Refused",
+            "sub": "Jurors deliberately undervalued stolen cloth below **five shillings** to save lives!",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "New Ideas Emerge",
+          "date": "1787–1868",
+          "rows": [
+            {
+              "kicker": "FLOATING PRISON HULKS",
+              "title": "Crowded Thames Warships",
+              "sub": "Rotting old ships held convicts waiting to sail **across the oceans**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "AUSTRALIA (1787–1868)",
+              "title": "160,000+ Convicts Transported",
+              "sub": "Long voyages sent offenders to **New South Wales and Tasmania**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ELIZABETH FRY (1817)",
+              "title": "Schooling & Care in Newgate",
+              "sub": "Taught reading and sewing, proving **rehabilitation beat cruelty**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Detective Summary",
+          "date": "Lesson 5 Verdict",
+          "cards": [
+            {
+              "kicker": "FAILURE",
+              "title": "220-Crime Bloody Code Collapsed",
+              "sub": "Merciful **twelve-person juries** wouldn't hang hungry people for tiny thefts",
+              "stat": "JURIES REBELLED",
+              "tone": "red"
+            },
+            {
+              "kicker": "EXILE",
+              "title": "160,000+ Sent to Australia",
+              "sub": "From cramped Thames hulks to **Tasmania's stone penitentiaries**",
+              "stat": "1787–1868",
+              "tone": "gold"
+            },
+            {
+              "kicker": "HOPE",
+              "title": "Elizabeth Fry's Rehabilitation",
+              "sub": "Education inside **Newgate Prison** prepared Britain for Peel's reforms",
+              "stat": "CARE WORKS",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Tasmania Penal Ruins",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
+          "caption": "Ruined red-brick Port Arthur penitentiary in Tasmania built for transported Georgian convicts.",
+          "sourceTag": "Australian Ruins",
+          "sourceMeta": "Port Arthur Penal Site, Tasmania",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look at these faraway red-brick prison ruins in Tasmania between 1700 and 1820. Why did Britain pass over two hundred hanging laws — and why did juries reject them?",
+          "ttsText": "Look at these faraway red-brick prison ruins in Tasmania between seventeen hundred and 1820. Why did Britain pass over two hundred hanging laws — and why did juries reject them?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Sent Halfway Round Earth",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
+          "caption": "Zooming onto empty arched brickwork inside the Port Arthur convict penitentiary.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Port Arthur Penal Site, Tasmania",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 52,
+          "originY": 48,
+          "text": "Look through those weathered brick arches half a world from London! <short pause> Still refusing to pay for police, Georgian MPs tried ruling by sheer gallows terror under the Bloody Code.",
+          "ttsText": "Look through those weathered brick arches half a world from London! <short pause> Still refusing to pay for police, Georgian M Ps tried ruling by sheer gallows terror under the Bloody Code."
+        },
+        {
+          "id": "b2",
+          "label": "3. Cornish Smuggler Coves",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
+          "caption": "Sheltered rocky Cornish harbour cove at Polperro where smugglers landed untaxed tea at night.",
+          "sourceTag": "Smugglers' Cove",
+          "sourceMeta": "Polperro Coastline, Cornwall",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 54,
+          "text": "Sky-high import taxes on tea and silk fuelled daring Cornish smugglers into hidden coves like Polperro! Meanwhile mounted highwaymen with pistols robbed carriages along dark roads.",
+          "ttsText": "Sky-high import taxes on tea and silk fuelled daring Cornish smugglers into hidden coves like Pol-PEH-roh! Meanwhile mounted highwaymen with pistols robbed carriages along dark roads."
+        },
+        {
+          "id": "b3",
+          "label": "4. Flintlocks & Merciful Juries",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
+          "caption": "Georgian silver-decorated flintlock pistol carried by travellers and highwaymen alike.",
+          "sourceTag": "18th-Century Pistol",
+          "sourceMeta": "Georgian Flintlock Pistol Collection",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 38,
+          "originY": 48,
+          "text": "MPs made over two hundred offences punishable by death — even stealing five shillings! Instead, kind English juries often declared stolen goods worth less just to save lives.",
+          "ttsText": "M Ps made over two hundred offences punishable by death — even stealing five shillings! Instead, kind English juries often declared stolen goods worth less just to save lives."
+        },
+        {
+          "id": "b4",
+          "label": "5. Hulks, Australia & Fry",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
+          "caption": "Painting of cramped floating warship prison hulks anchored on the Thames for convicts bound for Australia.",
+          "sourceTag": "Prison Hulk",
+          "sourceMeta": "Deptford Prison Hulk Painting",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 56,
+          "text": "Rotting ship hulks packed convicts before transporting over 160,000 people to Australia! At home in 1817, Elizabeth Fry started Newgate Prison schools, proving kindness reformed prisoners better.",
+          "ttsText": "Rotting ship hulks packed convicts before transporting over 160,000 people to Australia! At home in 1817, Elizabeth Fry started Newgate Prison schools, proving kindness reformed prisoners better."
+        },
+        {
+          "id": "b5",
+          "label": "6. Cruel Laws Collapsed",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
+          "caption": "Reluctant juries and Elizabeth Fry's reforms led straight to Robert Peel's 1820s changes.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Port Arthur Penal Site, Tasmania",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back above Port Arthur's quiet bay! <short pause> Merciful juries refusing the Bloody Code alongside Elizabeth Fry's Newgate classrooms finally forced Britain to build modern fair policing.",
+          "ttsText": "Pull back above Port Arthur's quiet bay! <short pause> Merciful juries refusing the Bloody Code alongside Elizabeth Fry's Newgate classrooms finally forced Britain to build modern fair policing."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Georgian juries stop convicting many thieves accused under the 220-crime 'Bloody Code'?",
+          "opts": [
+            "Ordinary jurors felt hanging someone for stealing five shillings was cruelly unfair",
+            "Juries wanted more smugglers to rob mail coaches",
+            "Nobody stole anything in the 1700s"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Kind juries purposely valued stolen bread or cloth below five shillings so poor defendants stayed off the gallows."
+        },
+        {
+          "q": "Where did Britain ship over 160,000 convicts between 1787 and 1868 instead of hanging them?",
+          "opts": [
+            "Back to Roman Bath springs",
+            "By sea voyage from Thames hulks to penal colonies in Australia",
+            "Into Manchester's cotton weaving sheds"
+          ],
+          "ans": 1,
+          "fb": "Right answer! After America became independent, convicts were transported across oceans to Australia and Tasmania."
+        },
+        {
+          "q": "What did Quaker reformer Elizabeth Fry prove inside Newgate Prison from 1817?",
+          "opts": [
+            "Solitary darkness made prisoners learn fastest",
+            "Highways needed extra highwaymen patrols",
+            "Teaching literacy, sewing, and fair rules could rehabilitate prisoners peacefully"
+          ],
+          "ans": 2,
+          "fb": "Wonderful answer! Elizabeth Fry proved education and dignity changed lives far better than neglect and chains."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Peelers, Prisons & DNA",
+      "takeaway": "In 1829 Sir Robert Peel founded London's unarmed blue-coated Metropolitan Police ('policing by consent'); later Britain ended hanging in 1965 and added 1901 fingerprints and Sir Alec Jeffreys's 1984 DNA profiling.",
+      "cover": {
+        "title": "How Have Police, Prison Reform, and Forensics Transformed Justice Since 1829?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How have police, prison reform, and forensics transformed justice since 1829?",
+        "hookSub": "Press Play to admire London's Victorian Royal Courts of Justice, handle wooden police rattles and truncheons, and step inside a modern DNA laboratory.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Victorian Gothic facade of the Royal Courts of Justice along The Strand, London, opened 1882 (CC BY-SA).",
+        "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "1829 Police Force",
+          "date": "Sir Robert Peel",
+          "kicker": "POLICING BY CONSENT",
+          "num": "1,000 Bobbies",
+          "sub": "Unarmed officers in **blue swallowtail coats** won public trust slowly",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · UNARMED BLUE COATS",
+              "title": "Different From Red Army Soldiers",
+              "sub": "Carried only a **wooden truncheon and loud wooden rattle** to prevent crime",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · BY 1856 NATIONWIDE",
+              "title": "Every County Gained Trained Police",
+              "sub": "Nicknamed **'Peelers' or 'Bobbies'** after Sir Robert Peel's first names",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Prisons Change Course",
+          "date": "1842 → 1965",
+          "top": {
+            "kicker": "VICTORIAN PENTONVILLE (1842)",
+            "title": "Solitary Cells, Masks & Treadwheels",
+            "sub": "Thought lonely silence inside separate cells would force **guilty reflection**",
+            "tone": "red"
+          },
+          "pill": "→",
+          "bottom": {
+            "kicker": "MODERN REHABILITATION",
+            "title": "1965 Ended Murder Hangings",
+            "sub": "Britain abolished death penalty in **1965** and shifted towards education and jobs",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Forensic Revolution",
+          "date": "1901 – Today",
+          "rows": [
+            {
+              "kicker": "1901 · SCOTLAND YARD",
+              "title": "Unique Loop-and-Whorl Fingerprints",
+              "sub": "Replaced clumsy guessing with **inked ridge prints** unique to every finger",
+              "tone": "blue"
+            },
+            {
+              "kicker": "1937 · 999 & RADIOS",
+              "title": "Dialled Help in Seconds",
+              "sub": "Patrol cars, CCTV, and **999 calls** connected citizens directly to aid",
+              "tone": "gold"
+            },
+            {
+              "kicker": "1984 · LEICESTER UNI",
+              "title": "Sir Alec Jeffreys's DNA Profiling",
+              "sub": "Microscopic **genetic profiles** catch guilty suspects and clear innocent ones",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "2,000-Year Journey",
+          "date": "AD 43 → Today",
+          "kicker": "NEW CRIMES, FAIRER TOOLS",
+          "num": "Rights + Science",
+          "sub": "Modern detectives also tackle **online cyber-crime** with scientific proof",
+          "tone": "gold",
+          "bullets": [
+            "**Saved From Wrongful Guilt:** DNA testing even frees **innocent people**",
+            "**1215 + 1829 + 1984:** Magna Carta juries work hand in hand with **forensic science**"
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "significance",
+          "badge": "2,000-Year Verdict",
+          "date": "Unit Summary",
+          "cards": [
+            {
+              "kicker": "1829",
+              "title": "Unarmed Policing by Consent",
+              "sub": "Peel's **blue-coated officers** prevented crime with community trust",
+              "stat": "1829 BOBBIES",
+              "tone": "blue"
+            },
+            {
+              "kicker": "1965",
+              "title": "Hangings Ended for Fairness",
+              "sub": "From harsh **Bloody Code** and treadwheels to rehabilitation",
+              "stat": "NO GALLOWS",
+              "tone": "green"
+            },
+            {
+              "kicker": "1984+",
+              "title": "Juries Paired With DNA Proof",
+              "sub": "Medieval **12-person juries** now weigh fingerprints and Leicester DNA",
+              "stat": "DNA SCIENCE",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Royal Courts Spire",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
+          "caption": "Towering Gothic stonework of London's Royal Courts of Justice on The Strand.",
+          "sourceTag": "Law Courts",
+          "sourceMeta": "Royal Courts of Justice, London",
+          "graphicIdx": 0,
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stand outside London's grand Royal Courts of Justice from 1829 right to today! How have trained police, reformed prisons, and science transformed British justice?",
+          "ttsText": "Stand outside London's grand Royal Courts of Justice from 1829 right to today! How have trained police, reformed prisons, and science transformed British justice?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Arched Court Entrance",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
+          "caption": "Zooming onto the carved stone spire and rose window above The Strand court entrance.",
+          "sourceTag": "Close Eye",
+          "sourceMeta": "Royal Courts of Justice, London",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 50,
+          "originY": 44,
+          "text": "Look up at that tall needle spire! <short pause> In 1829, Sir Robert Peel finally gave London a thousand unarmed blue-coated police — winning public trust by preventing crime peacefully.",
+          "ttsText": "Look up at that tall needle spire! <short pause> In 1829, Sir Robert Peel finally gave London a thousand unarmed blue-coated police — winning public trust by preventing crime peacefully."
+        },
+        {
+          "id": "b2",
+          "label": "3. Wooden Rattle & Staves",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+          "caption": "Victorian policeman's spinning wooden alarm rattle beside painted V.R. royal truncheons.",
+          "sourceTag": "Police Kit",
+          "sourceMeta": "Victorian Police Rattle and Truncheons",
+          "graphicIdx": 1,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 30,
+          "originY": 52,
+          "text": "Early Bobbies wore blue instead of military red and carried just a clacking wooden rattle and truncheon! Meanwhile, harsh 1842 solitary prisons later gave way to ending hanging in 1965.",
+          "ttsText": "Early Bobbies wore blue instead of military red and carried just a clacking wooden rattle and truncheon! Meanwhile, harsh 1842 solitary prisons later gave way to ending hanging in 1965."
+        },
+        {
+          "id": "b3",
+          "label": "4. Fingerprints & 1984 DNA",
+          "speaker": "Close Eye",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
+          "caption": "Modern forensic laboratory pipette and gel tank used for microscopic DNA profiling.",
+          "sourceTag": "Forensic Lab",
+          "sourceMeta": "Forensic DNA Laboratory Archive",
+          "graphicIdx": 2,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 54,
+          "text": "By 1901 Scotland Yard matched inked fingerprints instead of guessing! In 1984 at Leicester University, Sir Alec Jeffreys discovered DNA profiling — catching criminals and clearing innocent suspects.",
+          "ttsText": "By 1901 Scotland Yard matched inked fingerprints instead of guessing! In 1984 at Leicester University, Sir Alec Jeffreys discovered D N A profiling — catching criminals and clearing innocent suspects."
+        },
+        {
+          "id": "b4",
+          "label": "5. Two Millennia Joined",
+          "speaker": "Explorer",
+          "voiceKey": "ks2_storyteller_male",
+          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+          "caption": "Golden Lady Justice holding sword and scales atop London's Old Bailey courthouse.",
+          "sourceTag": "Lady Justice",
+          "sourceMeta": "Old Bailey Dome, London",
+          "graphicIdx": 3,
+          "scale": 1,
+          "driftScale": 1.13,
+          "originX": 24,
+          "originY": 44,
+          "text": "Even while modern detectives tackle online cyber-crime, Lady Justice still holds balanced scales! Today's courts join medieval twelve-person juries and unarmed policing with precise DNA forensics.",
+          "ttsText": "Even while modern detectives tackle online cyber-crime, Lady Justice still holds balanced scales! Today's courts join medieval twelve-person juries and unarmed policing with precise D N A forensics."
+        },
+        {
+          "id": "b5",
+          "label": "6. Science & Fair Rights",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
+          "caption": "From Bath curses and hot iron to 1829 Peelers, 1965 abolition, and 1984 DNA.",
+          "sourceTag": "Big Picture",
+          "sourceMeta": "Royal Courts of Justice, London",
+          "graphicIdx": 4,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back along London's busy Strand! <short pause> Two thousand years replaced Bath curses and hot-iron guesswork with unarmed Bobbies, twelve-person juries, and microscopic DNA truth.",
+          "ttsText": "Pull back along London's busy Strand! <short pause> Two thousand years replaced Bath curses and hot-iron guesswork with unarmed Bobbies, twelve-person juries, and microscopic D N A truth."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Sir Robert Peel dress his 1829 Metropolitan Police in blue coats instead of army red?",
+          "opts": [
+            "So citizens saw friendly crime preventers, not conquering soldiers",
+            "Because army red cloth had all run out in Manchester",
+            "So officers could hide inside forest trees"
+          ],
+          "ans": 0,
+          "fb": "Spot on! Peel believed in 'policing by consent', where unarmed blue-coated Bobbies earned ordinary citizens' respect."
+        },
+        {
+          "q": "Where and when did Sir Alec Jeffreys discover DNA genetic fingerprinting?",
+          "opts": [
+            "At the Tower of London in 1605",
+            "At Leicester University in 1984",
+            "At Aquae Sulis (Bath) in AD 100"
+          ],
+          "ans": 1,
+          "fb": "Right answer! Sir Alec Jeffreys's 1984 DNA breakthrough catches guilty suspects AND proves innocent people free!"
+        },
+        {
+          "q": "What harsh old punishment did Britain abolish for murder in 1965?",
+          "opts": [
+            "Twelve-person jury trials",
+            "Wooden police truncheons",
+            "The death penalty (hanging)"
+          ],
+          "ans": 2,
+          "fb": "Exactly right! In 1965 Britain ended executions for murder, focusing prisons more on education and rehabilitation."
+        }
+      ]
+    }
+  ]
+}
