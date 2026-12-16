@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Handwritten Arabic manuscript of Al-Khwarizmi's pioneering book on algebra.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Scholars like al-Khwarizmi, Ibn al-Haytham, al-Razi, and al-Zahrawi transformed world science with zero, algebra, pinhole optics, surgical tools, and free hospitals.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:43</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:47</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Arabic Maths & Coding","date":"c. AD 820","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MUHAMMAD AL-KHWARIZMI<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">0 to 9<\/div>\n          <div class=\"sg-hero-sub\">Championing <strong class=\"sg-em\">Indian digits 0–9<\/strong> made addition far simpler than clunky Roman letters<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">'Algebra' (Al-Jabr):<\/strong> clear step-by-step book showing how to balance and solve unknowns<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">'Algorithm' From His Name:<\/strong> step-by-step computer recipes today honour <strong class=\"sg-em\">Al-Khwarizmi<\/strong>!<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Stars, Clocks & Astrolabes","date":"c. AD 820–1206","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MARIAM AL-ASTURLABI &amp; STARS<\/div>\n        <div class=\"sg-title\">Precision Brass Star-Finders<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Skilled makers built handheld <strong class=\"sg-em\">astrolabes<\/strong> while giant observatories tracked eclipses<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">AL-JAZARI'S ENGINEERING<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Mechanical Elephant Water Clock<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Clever hidden floats and gears chimed hours using designs from <strong class=\"sg-em\">India, China, and Greece<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Experiments With Light","date":"c. AD 965–1040","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">IBN AL-HAYTHAM<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Camera Obscura<\/div>\n          <div class=\"sg-hero-sub\">Rather than guessing about eye beams, he tested <strong class=\"sg-em\">light through a dark pinhole room<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · SCIENTIFIC METHOD<\/div>\n                <div class=\"sg-action-title\">Test, Measure &amp; Check Evidence<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">He proved rays travel straight <strong class=\"sg-em\">INTO our eyes<\/strong>, founding modern optics and cameras<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · FREE BIMARISTANS<\/div>\n                <div class=\"sg-action-title\">Clean City Hospital Wards<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Islamic hospitals welcomed <strong class=\"sg-em\">rich and poor free of charge<\/strong>, sorted by illness type<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Surgeons & Physicians","date":"c. AD 900–1013","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CHIEF DOCTOR AL-RAZI<\/div>\n              <div class=\"sg-strip-title\">Fresh-Air Ward Tests &amp; Diagnosis<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Hung meat across Baghdad districts to build hospitals in <strong class=\"sg-em\">cleanest air<\/strong>, separating smallpox and measles<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">AL-ZAHRAWI IN SPAIN<\/div>\n              <div class=\"sg-strip-title\">200 Surgical Tools &amp; Catgut Stitches<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Designed forceps, scalpels, and <strong class=\"sg-em\">dissolving stitches<\/strong> inside his 30-volume medical encyclopedia<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LATER TRANSLATIONS<\/div>\n              <div class=\"sg-strip-title\">Guided European Universities<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Arabic hospital guides served as Europe's top <strong class=\"sg-em\">medical textbooks for five centuries<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">0–9 &amp; ALGEBRA<\/div>\n                <div class=\"sg-tri-title\">Maths Inside Every Phone<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Digits <strong class=\"sg-em\">0–9, algebra, and algorithms<\/strong> all trace back to Al-Khwarizmi's desk<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">ALGEBRA<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LIGHT &amp; LENSES<\/div>\n                <div class=\"sg-tri-title\">Pinhole Proofs Launched Cameras<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Ibn al-Haytham proved <strong class=\"sg-em\">light enters our eyes<\/strong> using repeatable dark-room experiments<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">CAMERA OBSCURA<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CARE &amp; SURGERY<\/div>\n                <div class=\"sg-tri-title\">Free Clean Bimaristans<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Free city hospitals, <strong class=\"sg-em\">clean wards, and dissolving stitches<\/strong> reshaped medicine worldwide<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">200+ TOOLS<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Scholars like al-Khwarizmi, Ibn al-Haytham, al-Razi, and al-Zahrawi transformed world science with zero, algebra, pinhole optics, surgical tools, and free hospitals.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Arabic Maths & Coding","date":"c. AD 820","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MUHAMMAD AL-KHWARIZMI<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">0 to 9<\/div>\n          <div class=\"sg-hero-sub\">Championing <strong class=\"sg-em\">Indian digits 0–9<\/strong> made addition far simpler than clunky Roman letters<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">'Algebra' (Al-Jabr):<\/strong> clear step-by-step book showing how to balance and solve unknowns<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">'Algorithm' From His Name:<\/strong> step-by-step computer recipes today honour <strong class=\"sg-em\">Al-Khwarizmi<\/strong>!<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Stars, Clocks & Astrolabes","date":"c. AD 820–1206","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MARIAM AL-ASTURLABI &amp; STARS<\/div>\n        <div class=\"sg-title\">Precision Brass Star-Finders<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Skilled makers built handheld <strong class=\"sg-em\">astrolabes<\/strong> while giant observatories tracked eclipses<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">AL-JAZARI'S ENGINEERING<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Mechanical Elephant Water Clock<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Clever hidden floats and gears chimed hours using designs from <strong class=\"sg-em\">India, China, and Greece<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Experiments With Light","date":"c. AD 965–1040","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">IBN AL-HAYTHAM<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Camera Obscura<\/div>\n          <div class=\"sg-hero-sub\">Rather than guessing about eye beams, he tested <strong class=\"sg-em\">light through a dark pinhole room<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · SCIENTIFIC METHOD<\/div>\n                <div class=\"sg-action-title\">Test, Measure &amp; Check Evidence<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">He proved rays travel straight <strong class=\"sg-em\">INTO our eyes<\/strong>, founding modern optics and cameras<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · FREE BIMARISTANS<\/div>\n                <div class=\"sg-action-title\">Clean City Hospital Wards<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Islamic hospitals welcomed <strong class=\"sg-em\">rich and poor free of charge<\/strong>, sorted by illness type<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Surgeons & Physicians","date":"c. AD 900–1013","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CHIEF DOCTOR AL-RAZI<\/div>\n              <div class=\"sg-strip-title\">Fresh-Air Ward Tests &amp; Diagnosis<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Hung meat across Baghdad districts to build hospitals in <strong class=\"sg-em\">cleanest air<\/strong>, separating smallpox and measles<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">AL-ZAHRAWI IN SPAIN<\/div>\n              <div class=\"sg-strip-title\">200 Surgical Tools &amp; Catgut Stitches<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Designed forceps, scalpels, and <strong class=\"sg-em\">dissolving stitches<\/strong> inside his 30-volume medical encyclopedia<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LATER TRANSLATIONS<\/div>\n              <div class=\"sg-strip-title\">Guided European Universities<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Arabic hospital guides served as Europe's top <strong class=\"sg-em\">medical textbooks for five centuries<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">0–9 &amp; ALGEBRA<\/div>\n                <div class=\"sg-tri-title\">Maths Inside Every Phone<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Digits <strong class=\"sg-em\">0–9, algebra, and algorithms<\/strong> all trace back to Al-Khwarizmi's desk<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">ALGEBRA<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LIGHT &amp; LENSES<\/div>\n                <div class=\"sg-tri-title\">Pinhole Proofs Launched Cameras<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Ibn al-Haytham proved <strong class=\"sg-em\">light enters our eyes<\/strong> using repeatable dark-room experiments<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">CAMERA OBSCURA<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CARE &amp; SURGERY<\/div>\n                <div class=\"sg-tri-title\">Free Clean Bimaristans<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Free city hospitals, <strong class=\"sg-em\">clean wards, and dissolving stitches<\/strong> reshaped medicine worldwide<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">200+ TOOLS<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. AD 820–1206","num":"Zero, Algebra & Star Tools","lbl":"Digits 0–9, Brass Astrolabes & Water Clocks","img":"/units/ks2_early_islamic_baghdad/assets/al_jazari_elephant_water_clock.jpg","html":"<strong>Al-Khwarizmi<\/strong> championed digits <strong>0 to 9<\/strong> and wrote the book that gave us <strong>algebra<\/strong>. Meanwhile, Mariam al-Asturlabi crafted brass astrolabes and al-Jazari built his Elephant Clock."},{"beatIdx":3,"date":"c. AD 965–1040","num":"Light Tests & Free Hospitals","lbl":"Pinhole Camera Obscura & Free Clean Wards","img":"/units/ks2_early_islamic_baghdad/assets/nuri_bimaristan_hospital_portal.jpg","html":"Using a dark pinhole <strong>camera obscura<\/strong>, <strong>Ibn al-Haytham<\/strong> proved light travels straight into our eyes. Cities also built free <strong>bimaristan hospitals<\/strong> with clean wards and pharmacies."},{"beatIdx":4,"date":"c. AD 900–1013","num":"Doctors Al-Razi & Al-Zahrawi","lbl":"200+ Surgical Tools & Dissolving Stitches","img":"/units/ks2_early_islamic_baghdad/assets/dioscorides_honey_medicine_baghdad.jpg","html":"Chief doctor <strong>al-Razi<\/strong> picked Baghdad's cleanest air and told measles apart from smallpox. In Spain, surgeon <strong>al-Zahrawi<\/strong> drew <strong>200 surgical tools<\/strong> and discovered dissolving catgut stitches."},{"beatIdx":5,"date":"Lasting Impact","num":"Foundations of Modern Science","lbl":"Maths, Cameras & Clean Hospital Care","img":"/units/ks2_early_islamic_baghdad/assets/islamic_brass_planispheric_astrolabe.jpg","html":"From <strong>algorithms and zero<\/strong> to pinhole optics and <strong>free hospital wards<\/strong>, Islamic scholars checked evidence rather than guessing. Their breakthroughs power <strong>modern computers and medicine<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_early_islamic_baghdad","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_early_islamic_baghdad/l03_cinema.mp3?v=0cbaee0d","durationSec":102.5,"beats":[{"id":"b0","label":"1. Solving Unknown Numbers","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","caption":"Handwritten Arabic manuscript of Al-Khwarizmi's pioneering book on algebra.","sourceTag":"Maths Manuscript","sourceMeta":"Al-Khwarizmi Algebra Codex","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.73,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"What amazing discoveries did Baghdad's scientists and doctors make? Open this ancient maths book by Al-Khwarizmi—whose ideas still run modern computers."},{"id":"b1","label":"2. Zero, Algebra & Algorithms","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","caption":"Zoom in on the red geometric square diagrams explaining balanced equations.","sourceTag":"Proof Focus","sourceMeta":"Al-Khwarizmi Algebra Codex","graphicIdx":0,"graphicPart":null,"startSec":14.73,"durSec":17.57,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":24,"originY":76,"subtitle":"Zoom onto those neat red geometric squares below the ink lines! Around AD 820, Al-Khwarizmi championed digits zero to nine, giving us the word algebra—and from his own name, computer algorithms!"},{"id":"b2","label":"3. Star Tracks & Water Clocks","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-world/baghdad_l3_banner_ulugh_beg_observatory.jpg","caption":"Giant underground marble meridian arc of a medieval Islamic star observatory.","sourceTag":"Star Observatory","sourceMeta":"Samarkand Ulugh Beg Observatory · CC BY-SA 2.5","graphicIdx":1,"graphicPart":null,"startSec":32.3,"durSec":17.79,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":54,"subtitle":"Walk down these deep marble star-measuring tracks! Scientists like Mariam al-Asturlabi built brass astrolabes for sailors, while engineer al-Jazari invented mechanical water clocks shaped like towering wooden elephants."},{"id":"b3","label":"4. How Light Enters Our Eyes","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg","caption":"Detailed Arabic medical manuscript diagram showing layers of the human eye and optic nerve.","sourceTag":"Optics Diagram","sourceMeta":"Islamic Medical Eye Diagram","graphicIdx":2,"graphicPart":null,"startSec":50.09,"durSec":18.27,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":28,"originY":54,"subtitle":"Inspect this detailed medical drawing of the human eye! Using a dark pinhole camera obscura, Ibn al-Haytham proved light travels straight into our eyes—while Islamic cities built free clean bimaristan hospitals."},{"id":"b4","label":"5. Surgeons & Fresh-Air Wards","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_early_islamic_baghdad/assets/al_zahrawi_surgical_tools_page.jpg","caption":"Illustrated surgical manual page by Andalusian surgeon Al-Zahrawi depicting scalpels and hooks.","sourceTag":"Surgical Tools","sourceMeta":"Museo Vivo de al-Andalus (Al-Zahrawi)","graphicIdx":3,"graphicPart":null,"startSec":68.36,"durSec":17.72,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Stare at those drawn hooks, forceps, and surgical blades! In Cordoba, Al-Zahrawi sketched two hundred tools and discovered dissolving stitches—while Baghdad doctor al-Razi built hospitals where Baghdad's air stayed freshest."},{"id":"b5","label":"6. Foundations of Modern Science","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","caption":"Testing real evidence in maths, light, and medicine powered modern science.","sourceTag":"Big Picture","sourceMeta":"Al-Khwarizmi Algebra Codex","graphicIdx":4,"graphicPart":null,"startSec":86.08,"durSec":16.45,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Digits zero to nine, camera optics, clean free hospitals, and dissolving stitches began here! Baghdad's scholars tested real experiments, shaping modern phones and medicine."}]};
+    const TOUR_DATA = {"unitId":"ks2_early_islamic_baghdad","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_early_islamic_baghdad/l03_cinema.mp3?v=96b34774","durationSec":106.9,"beats":[{"id":"b0","label":"1. Solving Unknown Numbers","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","caption":"Handwritten Arabic manuscript of Al-Khwarizmi's pioneering book on algebra.","sourceTag":"Maths Manuscript","sourceMeta":"Al-Khwarizmi Algebra Codex","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":12.35,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"What great breakthroughs did Baghdad's scientists and doctors make? Old ink pages by scholar al-Khwarizmi hold maths rules that still power modern computers."},{"id":"b1","label":"2. Zero, Algebra & Algorithms","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","caption":"Red geometric square diagrams explaining balanced equations on al-Khwarizmi's algebra page.","sourceTag":"Proof Focus","sourceMeta":"Al-Khwarizmi Algebra Codex","graphicIdx":0,"graphicPart":null,"startSec":12.35,"durSec":17.97,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":24,"originY":76,"subtitle":"Neat red square shapes sit below Arabic lines on his algebra pages. Around AD 820, al-Khwarizmi backed Indian digits 0 to 9. His book gave us algebra, and his name gave us algorithms."},{"id":"b2","label":"3. Star Tracks & Water Clocks","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-world/baghdad_l3_banner_ulugh_beg_observatory.jpg","caption":"Giant underground marble meridian arc of a medieval Islamic star observatory.","sourceTag":"Star Observatory","sourceMeta":"Samarkand Ulugh Beg Observatory · CC BY-SA 2.5","graphicIdx":1,"graphicPart":null,"startSec":30.32,"durSec":20.08,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":54,"subtitle":"Deep marble tracks inside a great observatory checked night skies with real skill. Makers like Mariam al-Asturlabi built brass astrolabes for sailors. Al-Jazari even built tall wooden elephant clocks driven by water."},{"id":"b3","label":"4. How Light Enters Our Eyes","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg","caption":"Detailed Arabic medical manuscript diagram showing layers of the human eye and optic nerve.","sourceTag":"Optics Diagram","sourceMeta":"Islamic Medical Eye Diagram","graphicIdx":2,"graphicPart":null,"startSec":50.4,"durSec":17.66,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":28,"originY":54,"subtitle":"Old books clearly mapped the soft parts inside the human eye. Using a dark pinhole camera obscura, Ibn al-Haytham proved light goes into our eyes. Meanwhile, cities built clean, free bimaristan hospitals."},{"id":"b4","label":"5. Surgeons & Fresh-Air Wards","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_early_islamic_baghdad/assets/al_zahrawi_surgical_tools_page.jpg","caption":"Illustrated surgical manual page by Andalusian surgeon Al-Zahrawi depicting scalpels and hooks.","sourceTag":"Surgical Tools","sourceMeta":"Museo Vivo de al-Andalus (Al-Zahrawi)","graphicIdx":3,"graphicPart":null,"startSec":68.06,"durSec":20.62,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Surgeon al-Zahrawi drew 200 hooks and blades in Cordoba, plus catgut stitches that melt away. In Baghdad, top doctor al-Razi hunted for the cleanest city air. Their hospital books taught doctors across Europe for five hundred years."},{"id":"b5","label":"6. Foundations of Modern Science","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg","caption":"Testing real evidence in maths, light, and medicine powered modern science.","sourceTag":"Big Picture","sourceMeta":"Al-Khwarizmi Algebra Codex","graphicIdx":4,"graphicPart":null,"startSec":88.68,"durSec":18.25,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Digits 0 to 9, eye optics, and free hospitals all grew in this Golden Age. Scholars used real tests instead of wild guesses. Their work still shapes our phones, lenses, and health care."}]};
     const QC = [{"q":"Which modern computer and maths ideas trace directly back to Muhammad al-Khwarizmi?","opts":["Digits 0–9, the word 'algebra' (al-jabr), and step-by-step 'algorithms'","Steam railways and Roman numerals","Chalk solstice calendars at Stonehenge"],"ans":0,"fb":"Spot on! Al-Khwarizmi's textbook gave us algebra, while his Latinised name gave us algorithm."},{"q":"What did Ibn al-Haytham prove using his dark pinhole 'camera obscura' experiments?","opts":["Eyes shoot invisible lightning beams out to stars","Light rays travel in straight lines and bounce into our eyes","Glass cannot bend sunlight at all"],"ans":1,"fb":"Yes! Checking repeatable experiments launched modern optics, glasses, and cameras."},{"q":"What was special about Islamic 'bimaristan' hospitals like Baghdad's?","opts":["Only wealthy Caliphs could enter for silver coins","They banned doctors from writing notes","They treated both rich and poor patients free of charge inside clean, separated wards"],"ans":2,"fb":"Exactly right! Bimaristans combined clean wards, pharmacies, medical teaching, and free public care."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

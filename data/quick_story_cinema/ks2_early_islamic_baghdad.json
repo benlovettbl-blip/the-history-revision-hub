@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_early_islamic_baghdad",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -130,13 +130,13 @@
           "sourceTag": "Abbasid Architecture",
           "sourceMeta": "Samarra Great Mosque Minaret",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why was the Round City of Baghdad built in AD 762, and how big did it grow? Gaze at this soaring brick spiral near the Abbasid heartland.",
-          "ttsText": "Why was the Round City of Baghdad built in AD seven sixty-two, and how big did it grow? Gaze at this soaring brick spiral near the Ab-ass-id heartland."
+          "text": "Why was the Round City of Baghdad built in AD 762, and how big did it grow? A soaring spiral brick tower still marks the Abbasid heartland.",
+          "ttsText": "Why was the Round City of Baghdad built in AD seven sixty-two, and how big did it grow? <short pause> A soaring spiral brick tower still marks the Ab-ass-id heartland."
         },
         {
           "id": "b1",
@@ -150,10 +150,10 @@
           "sourceMeta": "Samarra Great Mosque Minaret",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 48,
-          "originY": 42,
-          "text": "Follow that curving baked-brick ramp circling upward into the Iraqi sky! <short pause> In AD 762, Caliph al-Mansur chose the fertile River Tigris nearby, linking river boats cleanly to global overland trails.",
-          "ttsText": "Follow that curving baked-brick ramp circling upward into the Iraqi sky! <short pause> In AD seven sixty-two, Kay-lif Al-Man-soor chose the fertile River Tigris nearby, linking river boats cleanly to global overland trails."
+          "originX": 50,
+          "originY": 40,
+          "text": "A gentle ramp winds round baked mud bricks high into the warm Iraqi sky. In AD 762, Caliph al-Mansur chose rich land beside the River Tigris. Deep canals fed date palms and linked ships to Persia and India.",
+          "ttsText": "A gentle ramp winds round baked mud bricks high into the warm Iraqi sky. <short pause> In AD seven sixty-two, Kay-lif al-Man-soor chose rich land beside the River Tigris. Deep canals fed date palms and linked ships to Persia and India."
         },
         {
           "id": "b2",
@@ -168,10 +168,10 @@
           "graphicIdx": 1,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 82,
+          "originX": 84,
           "originY": 28,
-          "text": "Zoom right onto the inset plan in the top corner! Al-Mansur outlined a two-kilometre circle in burning cotton seeds—four iron gates pointing straight toward roads serving his central Green-Dome Palace.",
-          "ttsText": "Zoom right onto the inset plan in the top corner! Al-Man-soor outlined a two-kilometre circle in burning cotton seeds—four iron gates pointing straight toward roads serving his central Green-Dome Palace."
+          "text": "Al-Mansur traced a 2 km circle on the plain with burning cotton seeds. Workers built round walls with four iron gates facing Syria, Khorasan, Kufa, and Damascus. Inside stood his Green-Dome Palace and Great Mosque.",
+          "ttsText": "Al-Man-soor traced a two-kilometre circle on the plain with burning cotton seeds. <short pause> Workers built round walls with four iron gates facing Syria, Khor-ah-san, Koo-fah, and Damascus. Inside stood his Green-Dome Palace and Great Mosque."
         },
         {
           "id": "b3",
@@ -186,10 +186,10 @@
           "graphicIdx": 2,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 54,
-          "originY": 54,
-          "text": "Look at these giant round basket boats called quffas floating on the Tigris! Coated in sticky natural tar, fishermen ferried melons across deep canals feeding brickmakers, bakers, and golden coin workshops.",
-          "ttsText": "Look at these giant round basket boats called kuf-ahs floating on the Tigris! Coated in sticky natural tar, fishermen ferried melons across deep canals feeding brickmakers, bakers, and golden coin workshops."
+          "originX": 56,
+          "originY": 56,
+          "text": "Round wicker basket boats called quffas glided smoothly across the wide River Tigris. Coated in dark sticky tar, they stayed dry inside. Boatmen hauled fresh melons and reeds down canals past bakers, brick yards, and mints.",
+          "ttsText": "Round wicker basket boats called kuf-ahs glided smoothly across the wide River Tigris. <short pause> Coated in dark sticky tar, they stayed dry inside. Boatmen hauled fresh melons and reeds down canals past bakers, brick yards, and mints."
         },
         {
           "id": "b4",
@@ -206,7 +206,8 @@
           "driftScale": 1.13,
           "originX": 28,
           "originY": 50,
-          "text": "By AD 900, pure gold dinars like this buzzed across nearly one million citizens inside Baghdad! Meanwhile in Britain at the exact same time, King Alfred's timber London held barely ten thousand people."
+          "text": "By AD 900, pure gold dinars stamped with Arabic script passed through busy markets. Nearly 1,000,000 people lived in Baghdad by then. Meanwhile in Britain, King Alfred's small timber London held just 10,000 people.",
+          "ttsText": "By AD nine hundred, pure gold dee-nars stamped with Arabic script passed through busy markets. <short pause> Nearly one million people lived in Baghdad by then. Meanwhile in Britain, King Alfred's small timber London held just ten thousand people."
         },
         {
           "id": "b5",
@@ -223,7 +224,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Built on fertile canals at the Silk Road crossroads, circular Baghdad grew to nearly one million residents. It towered over tiny Saxon towns as a City of Peace."
+          "text": "Smart canals and Silk Road trade helped round Baghdad boom. Nearly 1,000,000 people filled its shops and book halls. It towered over small Saxon towns as the City of Peace.",
+          "ttsText": "Smart canals and Silk Road trade helped round Baghdad boom. <short pause> Nearly one million people filled its shops and book halls. It towered over small Saxon towns as the City of Peace."
         }
       ],
       "quickCheck": [
@@ -395,12 +397,13 @@
           "sourceTag": "Baghdad College",
           "sourceMeta": "Mustansiriya Madrasa, Baghdad",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did cheap paper and Baghdad's House of Wisdom save world knowledge? Imagine busy scholarly courtyards filled with hundreds of books while Europe scraped costly skins."
+          "text": "How did cheap paper and Baghdad's House of Wisdom save world knowledge? Calm brick courtyards and pools welcomed scholars while Europe still scraped costly animal skins.",
+          "ttsText": "How did cheap paper and Baghdad's House of Wisdom save world knowledge? <short pause> Calm brick courtyards and pools welcomed scholars while Europe still scraped costly animal skins."
         },
         {
           "id": "b1",
@@ -414,10 +417,10 @@
           "sourceMeta": "Mustansiriya Madrasa, Baghdad",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 46,
+          "originX": 48,
           "originY": 44,
-          "text": "Gaze straight into that grand arched brickwork hall! <short pause> Baghdad opened over one hundred bookshops, and Caliphs Harun al-Rashid and al-Ma'mun backed a House of Wisdom.",
-          "ttsText": "Gaze straight into that grand arched brickwork hall! <short pause> Baghdad opened over one hundred bookshops, and Kay-lifs Ha-roon al-Rah-sheed and al-Ma'mun backed a House of Wisdom."
+          "text": "Tall pointed arches shaded students reading beside cool water pools. Using rag paper learned via Samarkand, Baghdad opened over 100 bookshops. Caliphs Harun al-Rashid and al-Ma'mun funded a royal House of Wisdom.",
+          "ttsText": "Tall pointed arches shaded students reading beside cool water pools. <short pause> Using rag paper learned via Sam-ar-kand, Baghdad opened over one hundred bookshops. Kay-lifs Ha-roon al-Rah-sheed and al-Mah-moon funded a royal House of Wisdom."
         },
         {
           "id": "b2",
@@ -433,9 +436,9 @@
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
-          "originY": 44,
-          "text": "Admire those finely carved geometric stars above the doorway! Learning spread everywhere, from Queen Zubayda's pilgrim wells to Fatima al-Fihri's Fez college in AD 859.",
-          "ttsText": "Admire those finely carved geometric stars above the doorway! Learning spread everywhere, from Queen Zubayda's pilgrim wells to Fatima al-Fihri's Fez college in 859 A D."
+          "originY": 46,
+          "text": "Carved brick stars and flowing script framed grand college arches. Learning spread far beyond the palace. Queen Zubayda built desert wells, and in AD 859 Fatima al-Fihri founded a great school in Fez.",
+          "ttsText": "Carved brick stars and flowing script framed grand college arches. <short pause> Learning spread far beyond the palace. Queen Zoo-bay-dah built desert wells, and in AD eight fifty-nine Fatima al-Fih-ree founded a great school in Fez."
         },
         {
           "id": "b3",
@@ -452,8 +455,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "text": "Inside Baghdad's Translation Movement, Muslim, Christian, and Jewish scholars worked side by side! Christian physician Hunayn ibn Ishaq translated Greek medicine into Arabic, testing old ideas and fixing ancient errors.",
-          "ttsText": "Inside Baghdad's Translation Movement, Muslim, Christian, and Jewish scholars worked side by side! Christian physician Hoo-nay-un ib-un Iss-hak translated Greek medicine into Arabic, testing old ideas and fixing ancient errors."
+          "text": "Inside the House of Wisdom, Muslim, Christian, and Jewish scholars worked side by side. Christian doctor Hunayn ibn Ishaq turned Greek books into Arabic. Teams tested old claims and fixed ancient mistakes.",
+          "ttsText": "Inside the House of Wisdom, Muslim, Christian, and Jewish scholars worked side by side. <short pause> Christian doctor Hoo-nay-un ib-un Iss-hak turned Greek books into Arabic. Teams tested old claims and fixed ancient mistakes."
         },
         {
           "id": "b4",
@@ -468,10 +471,10 @@
           "graphicIdx": 3,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 48,
-          "originY": 44,
-          "text": "Look at the gleaming gold medallions and sweeping black ink strokes! Greek triangles, Persian star charts, and Indian zero numerals were all copied safely on crisp paper—waiting to spark brand-new science.",
-          "ttsText": "Look at the gleaming gold medallions and sweeping black ink strokes! Greek triangles, Persian star charts, and Indian zero numerals were all copied safely on crisp paper—waiting to spark brand-new science."
+          "originX": 50,
+          "originY": 46,
+          "text": "Scribes brushed bold black Kufic words beside bright gold seals on crisp pages. Greek triangles, Persian star charts, and Indian zero digits filled cheap books. Old wisdom stayed safe and ready to spark new science.",
+          "ttsText": "Scribes brushed bold black Koo-fik words beside bright gold seals on crisp pages. <short pause> Greek triangles, Persian star charts, and Indian zero digits filled cheap books. Old wisdom stayed safe and ready to spark new science."
         },
         {
           "id": "b5",
@@ -488,7 +491,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Cheap cotton-rag paper, House of Wisdom translators, and Fatima al-Fihri's library rescued world books. Together they launched bold breakthroughs across science and maths."
+          "text": "Cheap rag paper opened over 100 bookshops across Baghdad. House of Wisdom scholars and Fatima al-Fihri's school saved world books. They sparked bold new gains in science and maths.",
+          "ttsText": "Cheap rag paper opened over one hundred bookshops across Baghdad. <short pause> House of Wisdom scholars and Fatima al-Fih-ree's school saved world books. They sparked bold new gains in science and maths."
         }
       ],
       "quickCheck": [
@@ -660,13 +664,13 @@
           "sourceTag": "Maths Manuscript",
           "sourceMeta": "Al-Khwarizmi Algebra Codex",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "What amazing discoveries did Baghdad's scientists and doctors make? Open this ancient maths book by Al-Khwarizmi—whose ideas still run modern computers.",
-          "ttsText": "What amazing discoveries did Baghdad's scientists and doctors make? Open this ancient maths book by Al-Kwa-riz-mee—whose ideas still run modern computers."
+          "text": "What great breakthroughs did Baghdad's scientists and doctors make? Old ink pages by scholar al-Khwarizmi hold maths rules that still power modern computers.",
+          "ttsText": "What great breakthroughs did Baghdad's scientists and doctors make? <short pause> Old ink pages by scholar al-Kwa-riz-mee hold maths rules that still power modern computers."
         },
         {
           "id": "b1",
@@ -675,15 +679,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg",
-          "caption": "Zoom in on the red geometric square diagrams explaining balanced equations.",
+          "caption": "Red geometric square diagrams explaining balanced equations on al-Khwarizmi's algebra page.",
           "sourceTag": "Proof Focus",
           "sourceMeta": "Al-Khwarizmi Algebra Codex",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 24,
           "originY": 76,
-          "text": "Zoom onto those neat red geometric squares below the ink lines! <short pause> Around AD 820, Al-Khwarizmi championed digits zero to nine, giving us the word algebra—and from his own name, computer algorithms!",
-          "ttsText": "Zoom onto those neat red geometric squares below the ink lines! <short pause> Around AD eight twenty, Al-Kwa-riz-mee championed digits zero to nine, giving us the word algebra—and from his own name, computer algorithms!"
+          "text": "Neat red square shapes sit below Arabic lines on his algebra pages. Around AD 820, al-Khwarizmi backed Indian digits 0 to 9. His book gave us algebra, and his name gave us algorithms.",
+          "ttsText": "Neat red square shapes sit below Arabic lines on his algebra pages. <short pause> Around AD eight twenty, al-Kwa-riz-mee backed Indian digits zero to nine. His book gave us algebra, and his name gave us algorithms."
         },
         {
           "id": "b2",
@@ -700,7 +704,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 54,
-          "text": "Walk down these deep marble star-measuring tracks! Scientists like Mariam al-Asturlabi built brass astrolabes for sailors, while engineer al-Jazari invented mechanical water clocks shaped like towering wooden elephants."
+          "text": "Deep marble tracks inside a great observatory checked night skies with real skill. Makers like Mariam al-Asturlabi built brass astrolabes for sailors. Al-Jazari even built tall wooden elephant clocks driven by water.",
+          "ttsText": "Deep marble tracks inside a great observatory checked night skies with real skill. <short pause> Makers like Mariam al-Astor-lab-ee built brass astrolabes for sailors. Al-Jaz-ah-ree even built tall wooden elephant clocks driven by water."
         },
         {
           "id": "b3",
@@ -717,8 +722,8 @@
           "driftScale": 1.13,
           "originX": 28,
           "originY": 54,
-          "text": "Inspect this detailed medical drawing of the human eye! Using a dark pinhole camera obscura, Ibn al-Haytham proved light travels straight into our eyes—while Islamic cities built free clean bimaristan hospitals.",
-          "ttsText": "Inspect this detailed medical drawing of the human eye! Using a dark pinhole camera obscura, Ib-un al-High-tham proved light travels straight into our eyes—while Islamic cities built free clean bee-ma-ri-stan hospitals."
+          "text": "Old books clearly mapped the soft parts inside the human eye. Using a dark pinhole camera obscura, Ibn al-Haytham proved light goes into our eyes. Meanwhile, cities built clean, free bimaristan hospitals.",
+          "ttsText": "Old books clearly mapped the soft parts inside the human eye. <short pause> Using a dark pinhole camera obscura, Ib-un al-High-tham proved light goes into our eyes. Meanwhile, cities built clean, free bee-ma-ri-stan hospitals."
         },
         {
           "id": "b4",
@@ -735,8 +740,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 50,
-          "text": "Stare at those drawn hooks, forceps, and surgical blades! In Cordoba, Al-Zahrawi sketched two hundred tools and discovered dissolving stitches—while Baghdad doctor al-Razi built hospitals where Baghdad's air stayed freshest.",
-          "ttsText": "Stare at those drawn hooks, forceps, and surgical blades! In Cor-doh-bah, Al-Zah-rah-wee sketched two hundred tools and discovered dissolving stitches—while Baghdad doctor al-Razi built hospitals where Baghdad's air stayed freshest."
+          "text": "Surgeon al-Zahrawi drew 200 hooks and blades in Cordoba, plus catgut stitches that melt away. In Baghdad, top doctor al-Razi hunted for the cleanest city air. Their hospital books taught doctors across Europe for five hundred years.",
+          "ttsText": "Surgeon al-Zah-rah-wee drew two hundred hooks and blades in Cor-doh-bah, plus catgut stitches that melt away. <short pause> In Baghdad, top doctor al-Rah-zee hunted for the cleanest city air. Their hospital books taught doctors across Europe for five hundred years."
         },
         {
           "id": "b5",
@@ -753,7 +758,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Digits zero to nine, camera optics, clean free hospitals, and dissolving stitches began here! Baghdad's scholars tested real experiments, shaping modern phones and medicine."
+          "text": "Digits 0 to 9, eye optics, and free hospitals all grew in this Golden Age. Scholars used real tests instead of wild guesses. Their work still shapes our phones, lenses, and health care.",
+          "ttsText": "Digits zero to nine, eye optics, and free hospitals all grew in this Golden Age. <short pause> Scholars used real tests instead of wild guesses. Their work still shapes our phones, lenses, and health care."
         }
       ],
       "quickCheck": [
@@ -925,12 +931,13 @@
           "sourceTag": "Medieval Art",
           "sourceMeta": "BnF Paris, Maqamat al-Hariri",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did Baghdad's traders connect the world all the way to Britain? Join this bright twelfth-century camel train setting off into bustling Silk Road markets."
+          "text": "How did Baghdad's traders link the world all the way to Britain? Bright medieval art shows robed merchants leading loaded camels toward busy Silk Road markets.",
+          "ttsText": "How did Baghdad's traders link the world all the way to Britain? <short pause> Bright medieval art shows robed merchants leading loaded camels toward busy Silk Road markets."
         },
         {
           "id": "b1",
@@ -944,9 +951,10 @@
           "sourceMeta": "BnF Paris, Maqamat al-Hariri",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 46,
-          "originY": 46,
-          "text": "Spot the camels straining forward beside their robed merchant guide! <short pause> Caravans brought Chinese silk and Indian pepper straight into Baghdad bazaars while stitched wooden dhow ships rode Indian Ocean winds."
+          "originX": 52,
+          "originY": 48,
+          "text": "Tall camels stride together beside their bearded guide in blue and red robes. Caravans brought Chinese silk and Indian pepper straight to Baghdad stalls. Across sea winds, stitched wooden dhow ships linked Africa and India.",
+          "ttsText": "Tall camels stride together beside their bearded guide in blue and red robes. <short pause> Caravans brought Chinese silk and Indian pepper straight to Baghdad stalls. Across sea winds, stitched wooden dhow ships linked Africa and India."
         },
         {
           "id": "b2",
@@ -963,7 +971,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 48,
-          "text": "Stretching across burning golden dunes took months! Smart traders banked coins safely and carried signed paper sakk notes — giving us our English word 'cheque'!"
+          "text": "Crossing wide golden sand dunes in long camel trains took months. Hauling heavy bags of gold coins drew desert bandits. Smart traders banked gold safely and carried signed paper sakk notes, giving us the word cheque.",
+          "ttsText": "Crossing wide golden sand dunes in long camel trains took months. <short pause> Hauling heavy bags of gold coins drew desert bandits. Smart traders banked gold safely and carried signed paper sack notes, giving us the word cheque."
         },
         {
           "id": "b3",
@@ -978,10 +987,10 @@
           "graphicIdx": 2,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 48,
-          "originY": 60,
-          "text": "Every thirty kilometres along Silk Road highways stood walled brick caravanserais just like this! Safe gates locked shut at night while tired camels rested downstairs and distant merchants swapped stories upstairs.",
-          "ttsText": "Every thirty kilometres along Silk Road highways stood walled brick ka-ra-van-seh-ryes just like this! Safe gates locked shut at night while tired camels rested downstairs and distant merchants swapped stories upstairs."
+          "originX": 50,
+          "originY": 56,
+          "text": "Every 30 km along desert roads stood walled brick inns called caravanserais. Heavy gates locked tight at dusk against robbers. Tired camels rested in cool lower arches while traders shared news upstairs.",
+          "ttsText": "Every thirty kilometres along desert roads stood walled brick inns called ka-ra-van-seh-ryes. <short pause> Heavy gates locked tight at dusk against robbers. Tired camels rested in cool lower arches while traders shared news upstairs."
         },
         {
           "id": "b4",
@@ -997,9 +1006,9 @@
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
-          "originY": 54,
-          "text": "Every black dot marks real Islamic silver dirhams dug up across northern Europe—right to Viking York! Longships swapped Russian furs for pure Baghdad silver, while Saxon King Offa even copied Arabic gold script!",
-          "ttsText": "Every black dot marks real Islamic silver deer-hams dug up across northern Europe—right to Viking York! Longships swapped Russian furs for pure Baghdad silver, while Saxon King Offa even copied Arabic gold script!"
+          "originY": 52,
+          "text": "Hoards of Baghdad silver dirhams lie buried across eastern rivers right to Viking York. Norse longships swapped northern furs and amber for bright Arabic silver. Saxon King Offa even copied Arabic script on gold coins.",
+          "ttsText": "Hoards of Baghdad silver deer-hams lie buried across eastern rivers right to Viking York. <short pause> Norse longships swapped northern furs and amber for bright Arabic silver. Saxon King Offa even copied Arabic script on gold coins."
         },
         {
           "id": "b5",
@@ -1016,8 +1025,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Camel caravans, stitched dhows, paper sakk cheques, and trusted silver dirhams linked Asia, Africa, and Europe. Baghdad's trade even reached medieval Britain.",
-          "ttsText": "Camel caravans, stitched dhows, paper sakk cheques, and trusted silver deer-hams linked Asia, Africa, and Europe. Baghdad's trade even reached medieval Britain."
+          "text": "Camel trains, brick desert inns, and stitched dhows kept goods moving fast. Paper sakk cheques and silver dirhams linked Asia, Africa, and Europe. Baghdad trade even reached Saxon and Viking Britain.",
+          "ttsText": "Camel trains, brick desert inns, and stitched dhows kept goods moving fast. <short pause> Paper sack cheques and silver deer-hams linked Asia, Africa, and Europe. Baghdad trade even reached Saxon and Viking Britain."
         }
       ],
       "quickCheck": [
@@ -1189,12 +1198,13 @@
           "sourceTag": "Courtyard Design",
           "sourceMeta": "Pascal Coste Architectural Archive",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "What was everyday family life like in Baghdad around AD 900? Step inside breezy tiled courtyards filled with fountains, oranges, and shimmering star patterns."
+          "text": "What was daily family life like in Baghdad around AD 900? Shady courtyard pools and bright blue tiles kept homes cool, clean, and calm.",
+          "ttsText": "What was daily family life like in Baghdad around AD nine hundred? <short pause> Shady courtyard pools and bright blue tiles kept homes cool, clean, and calm."
         },
         {
           "id": "b1",
@@ -1208,10 +1218,10 @@
           "sourceMeta": "Pascal Coste Architectural Archive",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 34,
-          "originY": 44,
-          "text": "Zoom onto that gleaming blue tile arch above the quiet pool! <short pause> Neighbours escaped blazing midday heat inside shady courtyard gardens—and washed with olive-oil soap and rosewater in tiled hammam baths.",
-          "ttsText": "Zoom onto that gleaming blue tile arch above the quiet pool! <short pause> Neighbours escaped blazing midday heat inside shady courtyard gardens—and washed with olive-oil soap and rosewater in tiled hah-mam baths."
+          "originX": 36,
+          "originY": 46,
+          "text": "Deep blue plant tiles shine high above a still courtyard fountain pool. Homes blocked fierce midday heat behind thick mud-brick walls. In public hammam baths, people washed with olive soap and sweet rosewater.",
+          "ttsText": "Deep blue plant tiles shine high above a still courtyard fountain pool. <short pause> Homes blocked fierce midday heat behind thick mud-brick walls. In public ha-mam baths, people washed with olive soap and sweet rosewater."
         },
         {
           "id": "b2",
@@ -1226,9 +1236,10 @@
           "graphicIdx": 1,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 72,
-          "originY": 30,
-          "text": "Look up at that tall slotted tower above the courtyard roof! Builders scooped cool upper air straight down windcatcher shafts into living rooms—creating natural air-conditioning while families ate sweet oranges and lemon sorbets!"
+          "originX": 70,
+          "originY": 32,
+          "text": "Tall slotted towers rose above flat roofs to catch summer winds. Windcatchers sent cool breezes down past shady fruit trees, cooling whole rooms. On warm nights, families shared sweet oranges, cane sugar, and lemon sorbets.",
+          "ttsText": "Tall slotted towers rose above flat roofs to catch summer winds. <short pause> Windcatchers sent cool breezes down past shady fruit trees, cooling whole rooms. On warm nights, families shared sweet oranges, cane sugar, and lemon sorbets."
         },
         {
           "id": "b3",
@@ -1244,9 +1255,9 @@
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
-          "originY": 52,
-          "text": "Count the repeating eight-pointed stars and leafy vines below carved Arabic letters! Because sacred mosques avoided human statues, Islamic artists turned pure geometry and flowing calligraphy into dazzling architecture.",
-          "ttsText": "Count the repeating eight-pointed stars and leafy vines below carved Arabic letters! Because sacred mosques avoided human statues, Islamic artists turned pure geometry and flowing calligraphy into dazzling architecture."
+          "originY": 54,
+          "text": "Green, cream, and red tiles form crisp eight-pointed stars below bold Kufic script. Mosques did not show human statues. Instead, skilled artists turned geometry, swirling vines, and letters into dazzling wall art.",
+          "ttsText": "Green, cream, and red tiles form crisp eight-pointed stars below bold Koo-fik script. <short pause> Mosques did not show human statues. Instead, skilled artists turned geometry, swirling vines, and letters into dazzling wall art."
         },
         {
           "id": "b4",
@@ -1261,9 +1272,10 @@
           "graphicIdx": 3,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 48,
+          "originX": 50,
           "originY": 50,
-          "text": "Look at these turquoise and brown glazed ceramic pawns and kings! At dusk under glowing glass lamps, Baghdad families sipped fruit syrups and played shatranj chess—shouting 'Shah mat!', our modern word checkmate!"
+          "text": "Smooth turquoise and brown clay chess pieces lined up for evening games. Under glowing glass lamps, neighbours sipped fruit drinks and played shatranj. Winning players cried Shah mat, giving English the word checkmate.",
+          "ttsText": "Smooth turquoise and brown clay chess pieces lined up for evening games. <short pause> Under glowing glass lamps, neighbours sipped fruit drinks and played shat-ranj. Winning players cried Shah mat, giving English the word checkmate."
         },
         {
           "id": "b5",
@@ -1280,8 +1292,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Rooftop windcatchers, fragrant hammam baths, citrus sweets, eight-pointed geometric stars, and shatranj chess filled AD 900 Baghdad. Daily life sparkled with comfort, science, and creativity.",
-          "ttsText": "Rooftop windcatchers, fragrant hah-mam baths, citrus sweets, eight-pointed geometric stars, and shatranj chess filled 900 A D Baghdad. Daily life sparkled with comfort, science, and creativity."
+          "text": "Roof windcatchers, hammam baths, sweet fruit, and star tiles brightened Baghdad homes. Woven silk and shatranj chess added joy to daily life. Around AD 900, the city shone with art and clean comfort.",
+          "ttsText": "Roof windcatchers, ha-mam baths, sweet fruit, and star tiles brightened Baghdad homes. <short pause> Woven silk and shat-ranj chess added joy to daily life. Around AD nine hundred, the city shone with art and clean comfort."
         }
       ],
       "quickCheck": [
@@ -1453,13 +1465,13 @@
           "sourceTag": "Illuminated Siege",
           "sourceMeta": "BnF Paris Miniature",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why did Baghdad fall in 1258, and how did its ideas still survive? Look at this dramatic painting capturing the tragic Mongol siege.",
-          "ttsText": "Why did Baghdad fall in twelve fifty-eight, and how did its ideas still survive? Look at this dramatic painting capturing the tragic Mongol siege."
+          "text": "Why did Baghdad fall in 1258, and how did its ideas still live on? Old book art captures the fierce Mongol siege outside Baghdad's brick walls.",
+          "ttsText": "Why did Baghdad fall in twelve fifty-eight, and how did its ideas still live on? <short pause> Old book art captures the fierce Mongol siege outside Baghdad's brick walls."
         },
         {
           "id": "b1",
@@ -1473,10 +1485,10 @@
           "sourceMeta": "BnF Paris Miniature",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 58,
-          "originY": 76,
-          "text": "Zoom down onto those wooden trebuchets and armoured Mongol horsemen! <short pause> In January 1258, Hulagu Khan smashed weakened Baghdad, wrecking Tigris canals and burning priceless libraries inside the House of Wisdom.",
-          "ttsText": "Zoom down onto those wooden trebuchets and armoured Mongol horsemen! <short pause> In January twelve fifty-eight, Hoo-lah-goo Khan smashed weakened Baghdad, wrecking Tigris canals and burning priceless libraries inside the House of Wisdom."
+          "originX": 56,
+          "originY": 74,
+          "text": "Wooden trebuchets hurled rocks beside armoured Mongol riders charging the gates. In January 1258, Hulagu Khan broke weak Baghdad after a bitter siege. Fires wrecked Tigris canals and burned the House of Wisdom.",
+          "ttsText": "Wooden trebuchets hurled rocks beside armoured Mongol riders charging the gates. <short pause> In January twelve fifty-eight, Hoo-lah-goo Khan broke weak Baghdad after a bitter siege. Fires wrecked Tigris canals and burned the House of Wisdom."
         },
         {
           "id": "b2",
@@ -1493,8 +1505,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "text": "Did Baghdad's learning die in those flames? No! Because paper had created copies everywhere from Cairo to Cordoba in Islamic Spain—where seventy bright libraries shone centuries earlier.",
-          "ttsText": "Did Baghdad's learning die in those flames? No! Because paper had created copies everywhere from Cairo to Cor-doh-bah in Islamic Spain—where seventy bright libraries shone centuries earlier."
+          "text": "Bright gold glass tiles glow inside arched halls at Cordoba's Great Mosque. Baghdad's learning did not die in the 1258 flames. Paper copies stayed safe from Cairo to Spain, where 70 bright libraries held prized books.",
+          "ttsText": "Bright gold glass tiles glow inside arched halls at Cor-doh-bah's Great Mosque. <short pause> Baghdad's learning did not die in the twelve fifty-eight flames. Paper copies stayed safe from Cairo to Spain, where seventy bright libraries held prized books."
         },
         {
           "id": "b3",
@@ -1509,10 +1521,10 @@
           "graphicIdx": 2,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 52,
-          "originY": 56,
-          "text": "Across stone bridges into Spanish Toledo walked eager European scholars! Working alongside Jewish and Muslim thinkers, translators turned Arabic books on eyes, algebra, and stars into Latin—sparking Europe's Renaissance.",
-          "ttsText": "Across stone bridges into Spanish Toledo walked eager European scholars! Working alongside Jewish and Muslim thinkers, translators turned Arabic books on eyes, algebra, and stars into Latin—sparking Europe's Renaissance."
+          "originX": 54,
+          "originY": 52,
+          "text": "Strong stone arches on Toledo's old bridge led keen scholars across Spain's river. Jewish, Muslim, and Christian thinkers worked side by side in Toledo's hub. They turned Arabic books on eyes, maths, and stars into Latin.",
+          "ttsText": "Strong stone arches on Toledo's old bridge led keen scholars across Spain's river. <short pause> Jewish, Muslim, and Christian thinkers worked side by side in Toledo's hub. They turned Arabic books on eyes, maths, and stars into Latin."
         },
         {
           "id": "b4",
@@ -1527,10 +1539,10 @@
           "graphicIdx": 3,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 62,
-          "originY": 54,
-          "text": "Look at golden arches glowing above Spain's river today! Whenever we calculate with digits zero to nine, tap camera lenses, or say sugar, zero, lemon, or sofa, Baghdad's wisdom speaks again.",
-          "ttsText": "Look at golden arches glowing above Spain's river today! Whenever we calculate with digits zero to nine, tap camera lenses, or say sugar, zero, lemon, or sofa, Baghdad's wisdom speaks again."
+          "originX": 64,
+          "originY": 52,
+          "text": "Gold stone arches glow softly above the river beside Cordoba's Mezquita tonight. Baghdad's Golden Age still lives inside daily words and tools. Using digits 0 to 9, lenses, sugar, lemon, cotton, or sofa, Baghdad speaks.",
+          "ttsText": "Gold stone arches glow softly above the river beside Cor-doh-bah's Mez-kee-tah tonight. <short pause> Baghdad's Golden Age still lives inside daily words and tools. Using digits zero to nine, lenses, sugar, lemon, cotton, or sofa, Baghdad speaks."
         },
         {
           "id": "b5",
@@ -1547,8 +1559,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Hulagu Khan's siege broke Baghdad's walls in 1258! Yet libraries in Cairo, Cordoba, and Toledo carried Islamic maths and medicine straight into our world.",
-          "ttsText": "Hoo-lah-goo Khan's siege broke Baghdad's walls in twelve fifty-eight! Yet libraries in Cairo, Cor-doh-bah, and Toledo carried Islamic maths and medicine straight into our world."
+          "text": "Hulagu Khan's siege broke Baghdad's walls in 1258 and ended Abbasid rule. Yet book halls in Cairo, Cordoba, and Toledo kept Golden Age ideas alive. Maths, clean care, and daily Arabic words endure worldwide.",
+          "ttsText": "Hoo-lah-goo Khan's siege broke Baghdad's walls in twelve fifty-eight and ended Ab-ass-id rule. <short pause> Yet book halls in Cairo, Cor-doh-bah, and Toledo kept Golden Age ideas alive. Maths, clean care, and daily Arabic words endure worldwide."
         }
       ],
       "quickCheck": [

@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Al-Wasiti's 1237 painting of merchants leading loaded camels along trade trails.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Camel caravans, stitched Indian Ocean dhows, paper sakk cheques, and trusted silver dirhams connected Baghdad's markets from China all the way to Viking Britain.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:33</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:51</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Global Bazaars","date":"c. AD 762–1258","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SILK ROAD CARAVANS<\/div>\n        <div class=\"sg-title\">Chinese Silk &amp; Indian Pepper<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Robed merchants led <strong class=\"sg-em\">laden camels<\/strong> straight into <strong class=\"sg-em\">Baghdad markets<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INDIAN OCEAN WINDS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Stitched Wooden Dhow Ships<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Sailed across monsoon seas linking <strong class=\"sg-em\">Africa, India, and Iraq<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Smart Desert Banking","date":"Over Golden Dunes","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SAFE PAPER INSTEAD OF GOLD BAGS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Sakk Notes<\/div>\n          <div class=\"sg-hero-sub\">Traders banked coins safely instead of hauling <strong class=\"sg-em\">heavy gold across dunes<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Months on the Trail:<\/strong> crossing <strong class=\"sg-em\">burning golden dunes<\/strong> took calm planning<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Paper Sakk Cheques:<\/strong> signed paper <strong class=\"sg-em\">sakk<\/strong> notes gave us our English word <strong class=\"sg-em\">cheque<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Silk Road Inns","date":"Every 30 km","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">WALLED BRICK CARAVANSERAIS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Every 30 km<\/div>\n          <div class=\"sg-hero-sub\">Walled brick <strong class=\"sg-em\">caravanserais<\/strong> sheltered travellers along desert highways<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · LOCKED AT NIGHT<\/div>\n                <div class=\"sg-action-title\">Safe Brick Gates<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">High walls and <strong class=\"sg-em\">heavy doors<\/strong> kept bandits out after dark<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · TWO STOREYS<\/div>\n                <div class=\"sg-action-title\">Camels Below, Tales Above<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Tired beasts rested <strong class=\"sg-em\">downstairs<\/strong> while merchants swapped <strong class=\"sg-em\">stories upstairs<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Right to Viking Britain","date":"c. AD 774–1000","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">RUSSIAN RIVER RUSH<\/div>\n              <div class=\"sg-strip-title\">Furs &amp; Amber Swapped for Dirhams<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Norse longships rowed eastern rivers to <strong class=\"sg-em\">swap furs for Baghdad silver<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">JORVIK &amp; CURE-DALE HOARDS<\/div>\n              <div class=\"sg-strip-title\">Hundreds of Arabic Coins in Britain<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">British archaeologists dug up <strong class=\"sg-em\">Islamic dirhams<\/strong> right inside Viking Yorkshire<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">KING OFFA'S GOLD COIN<\/div>\n              <div class=\"sg-strip-title\">Mercia Copied Islamic Gold Style<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Saxon King Offa even struck a gold coin <strong class=\"sg-em\">imitating Arabic dinar script<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CARAVANS &amp; DHOWS<\/div>\n                <div class=\"sg-tri-title\">Land &amp; Ocean Network Linked<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Camels, walled caravanserai inns, and <strong class=\"sg-em\">stitched dhows<\/strong> moved spices and silk smoothly<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">30 KM INNS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BANKING CHEQUES<\/div>\n                <div class=\"sg-tri-title\">Paper Sakk Notes Kept Wealth Safe<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Signed cheques gave English <strong class=\"sg-em\">our modern word 'cheque'<\/strong> while guarding merchants<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">SAKK NOTES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">BAGHDAD TO YORK<\/div>\n                <div class=\"sg-tri-title\">Dirhams Reached Saxon &amp; Viking Britain<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Silver hoards in <strong class=\"sg-em\">Jorvik<\/strong> prove medieval Baghdad connected three whole continents<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">WORLD LINK<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Camel caravans, stitched Indian Ocean dhows, paper sakk cheques, and trusted silver dirhams connected Baghdad's markets from China all the way to Viking Britain.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Global Bazaars","date":"c. AD 762–1258","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SILK ROAD CARAVANS<\/div>\n        <div class=\"sg-title\">Chinese Silk &amp; Indian Pepper<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Robed merchants led <strong class=\"sg-em\">laden camels<\/strong> straight into <strong class=\"sg-em\">Baghdad markets<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INDIAN OCEAN WINDS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Stitched Wooden Dhow Ships<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Sailed across monsoon seas linking <strong class=\"sg-em\">Africa, India, and Iraq<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Smart Desert Banking","date":"Over Golden Dunes","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SAFE PAPER INSTEAD OF GOLD BAGS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Sakk Notes<\/div>\n          <div class=\"sg-hero-sub\">Traders banked coins safely instead of hauling <strong class=\"sg-em\">heavy gold across dunes<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Months on the Trail:<\/strong> crossing <strong class=\"sg-em\">burning golden dunes<\/strong> took calm planning<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Paper Sakk Cheques:<\/strong> signed paper <strong class=\"sg-em\">sakk<\/strong> notes gave us our English word <strong class=\"sg-em\">cheque<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Silk Road Inns","date":"Every 30 km","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">WALLED BRICK CARAVANSERAIS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Every 30 km<\/div>\n          <div class=\"sg-hero-sub\">Walled brick <strong class=\"sg-em\">caravanserais<\/strong> sheltered travellers along desert highways<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · LOCKED AT NIGHT<\/div>\n                <div class=\"sg-action-title\">Safe Brick Gates<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">High walls and <strong class=\"sg-em\">heavy doors<\/strong> kept bandits out after dark<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · TWO STOREYS<\/div>\n                <div class=\"sg-action-title\">Camels Below, Tales Above<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Tired beasts rested <strong class=\"sg-em\">downstairs<\/strong> while merchants swapped <strong class=\"sg-em\">stories upstairs<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Right to Viking Britain","date":"c. AD 774–1000","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">RUSSIAN RIVER RUSH<\/div>\n              <div class=\"sg-strip-title\">Furs &amp; Amber Swapped for Dirhams<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Norse longships rowed eastern rivers to <strong class=\"sg-em\">swap furs for Baghdad silver<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">JORVIK &amp; CURE-DALE HOARDS<\/div>\n              <div class=\"sg-strip-title\">Hundreds of Arabic Coins in Britain<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">British archaeologists dug up <strong class=\"sg-em\">Islamic dirhams<\/strong> right inside Viking Yorkshire<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">KING OFFA'S GOLD COIN<\/div>\n              <div class=\"sg-strip-title\">Mercia Copied Islamic Gold Style<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Saxon King Offa even struck a gold coin <strong class=\"sg-em\">imitating Arabic dinar script<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CARAVANS &amp; DHOWS<\/div>\n                <div class=\"sg-tri-title\">Land &amp; Ocean Network Linked<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Camels, walled caravanserai inns, and <strong class=\"sg-em\">stitched dhows<\/strong> moved spices and silk smoothly<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">30 KM INNS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BANKING CHEQUES<\/div>\n                <div class=\"sg-tri-title\">Paper Sakk Notes Kept Wealth Safe<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Signed cheques gave English <strong class=\"sg-em\">our modern word 'cheque'<\/strong> while guarding merchants<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">SAKK NOTES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">BAGHDAD TO YORK<\/div>\n                <div class=\"sg-tri-title\">Dirhams Reached Saxon &amp; Viking Britain<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Silver hoards in <strong class=\"sg-em\">Jorvik<\/strong> prove medieval Baghdad connected three whole continents<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">WORLD LINK<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. AD 850–1000","num":"Bazaars & Silk Road Caravans","lbl":"Walled Caravanserai Inns Every 30 Kilometres","img":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","html":"Shaded <strong>bazaars<\/strong> gleamed with Chinese silk, Indian spices, and blown glass carried by camel caravans. Every thirty kilometres, walled <strong>caravanserai inns<\/strong> sheltered traders safely along the <strong>Silk Road<\/strong>."},{"beatIdx":3,"date":"c. AD 850–1000","num":"Ocean Dhows & Paper Cheques","lbl":"Stitched Wooden Hulls & Signed Sakk Notes","img":"/units/ks2_early_islamic_baghdad/assets/wasiti_indian_ocean_dhow_ship.jpg","html":"Captains steered stitched wooden <strong>dhow ships<\/strong> across the Indian Ocean using brass <strong>astrolabes<\/strong>. Instead of hauling heavy coin sacks, merchants cashed signed paper <strong>sakk cheques<\/strong> afar."},{"beatIdx":4,"date":"c. AD 774–1000","num":"Silver Dirhams in Viking York","lbl":"Jorvik Silver Hoards & King Offa's Gold Coin","img":"/units/ks2_early_islamic_baghdad/assets/abbasid_silver_dirham_coin.jpg","html":"Pure silver <strong>dirhams<\/strong> travelled up Russian rivers to Vikings, who buried hoards near <strong>Jorvik (York)<\/strong>. Earlier, Mercia's <strong>King Offa<\/strong> even minted a gold coin copying Arabic script."},{"beatIdx":5,"date":"c. AD 850–1000","num":"From China Right to Britain","lbl":"Three Continents Linked by Ships & Caravans","img":"/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg","html":"Baghdad's <strong>caravans, dhow ships<\/strong>, and trusted <strong>silver dirhams<\/strong> linked Asia, Africa, and Europe. Goods, banking ideas, and coins reached all the way to <strong>medieval Britain<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_early_islamic_baghdad","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_early_islamic_baghdad/l04_cinema.mp3?v=95ea6b24","durationSec":93,"beats":[{"id":"b0","label":"1. Travelling With Caravans","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","caption":"Al-Wasiti's 1237 painting of merchants leading loaded camels along trade trails.","sourceTag":"Medieval Art","sourceMeta":"BnF Paris, Maqamat al-Hariri","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":12.97,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How did Baghdad's traders connect the world all the way to Britain? Join this bright twelfth-century camel train setting off into bustling Silk Road markets."},{"id":"b1","label":"2. Silk, Spices & Caravans","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","caption":"Close-up of camels swaying side-by-side beside their bearded merchant guide.","sourceTag":"Caravan Focus","sourceMeta":"BnF Paris, Maqamat al-Hariri","graphicIdx":0,"graphicPart":null,"startSec":12.97,"durSec":16.78,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":46,"originY":46,"subtitle":"Spot the camels straining forward beside their robed merchant guide! Caravans brought Chinese silk and Indian pepper straight into Baghdad bazaars while stitched wooden dhow ships rode Indian Ocean winds."},{"id":"b2","label":"3. Crossing Shifting Dunes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg","caption":"Camels crossing open desert dunes carrying wrapped merchant packs.","sourceTag":"Desert Trail","sourceMeta":"Silk Road Camel Caravan · CC BY-SA 4.0","graphicIdx":1,"graphicPart":null,"startSec":29.75,"durSec":13.96,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":48,"subtitle":"Stretching across burning golden dunes took months! Smart traders banked coins safely and carried signed paper sakk notes — giving us our English word 'cheque'!"},{"id":"b3","label":"4. Walled Caravanserai Inns","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/brick_silk_road_caravanserai.jpg","caption":"Brick courtyard arches of a fortified Silk Road caravanserai inn.","sourceTag":"Roadside Inn","sourceMeta":"Caravanserai Courtyard Archive","graphicIdx":2,"graphicPart":null,"startSec":43.71,"durSec":17.34,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":60,"subtitle":"Every thirty kilometres along Silk Road highways stood walled brick caravanserais just like this! Safe gates locked shut at night while tired camels rested downstairs and distant merchants swapped stories upstairs."},{"id":"b4","label":"5. Silver Coins to York","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_early_islamic_baghdad/assets/viking_europe_dirham_hoard_map.jpg","caption":"Map plotting hundreds of Islamic silver dirham coin hoards found across northern Europe and Britain.","sourceTag":"Hoard Trail Map","sourceMeta":"Viking-Baghdad Dirham Distribution","graphicIdx":3,"graphicPart":null,"startSec":61.05,"durSec":17.67,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":54,"subtitle":"Every black dot marks real Islamic silver dirhams dug up across northern Europe—right to Viking York! Longships swapped Russian furs for pure Baghdad silver, while Saxon King Offa even copied Arabic gold script!"},{"id":"b5","label":"6. Three Continents Linked","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","caption":"Caravans, ocean dhows, cheques, and dirhams linked Baghdad markets across continents.","sourceTag":"Big Picture","sourceMeta":"BnF Paris, Maqamat al-Hariri","graphicIdx":4,"graphicPart":null,"startSec":78.72,"durSec":14.3,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Camel caravans, stitched dhows, paper sakk cheques, and trusted silver dirhams linked Asia, Africa, and Europe. Baghdad's trade even reached medieval Britain."}]};
+    const TOUR_DATA = {"unitId":"ks2_early_islamic_baghdad","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_early_islamic_baghdad/l04_cinema.mp3?v=39602bc2","durationSec":110.9,"beats":[{"id":"b0","label":"1. Travelling With Caravans","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","caption":"Al-Wasiti's 1237 painting of merchants leading loaded camels along trade trails.","sourceTag":"Medieval Art","sourceMeta":"BnF Paris, Maqamat al-Hariri","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.54,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How did Baghdad's traders link the world all the way to Britain? Bright medieval art shows robed merchants leading loaded camels toward busy Silk Road markets."},{"id":"b1","label":"2. Silk, Spices & Caravans","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","caption":"Close-up of camels swaying side-by-side beside their bearded merchant guide.","sourceTag":"Caravan Focus","sourceMeta":"BnF Paris, Maqamat al-Hariri","graphicIdx":0,"graphicPart":null,"startSec":13.54,"durSec":19.32,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":48,"subtitle":"Tall camels stride together beside their bearded guide in blue and red robes. Caravans brought Chinese silk and Indian pepper straight to Baghdad stalls. Across sea winds, stitched wooden dhow ships linked Africa and India."},{"id":"b2","label":"3. Crossing Shifting Dunes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg","caption":"Camels crossing open desert dunes carrying wrapped merchant packs.","sourceTag":"Desert Trail","sourceMeta":"Silk Road Camel Caravan · CC BY-SA 4.0","graphicIdx":1,"graphicPart":null,"startSec":32.86,"durSec":21.08,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":48,"subtitle":"Crossing wide golden sand dunes in long camel trains took months. Hauling heavy bags of gold coins drew desert bandits. Smart traders banked gold safely and carried signed paper sakk notes, giving us the word cheque."},{"id":"b3","label":"4. Walled Caravanserai Inns","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/brick_silk_road_caravanserai.jpg","caption":"Brick courtyard arches of a fortified Silk Road caravanserai inn.","sourceTag":"Roadside Inn","sourceMeta":"Caravanserai Courtyard Archive","graphicIdx":2,"graphicPart":null,"startSec":53.94,"durSec":18.63,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":56,"subtitle":"Every 30 km along desert roads stood walled brick inns called caravanserais. Heavy gates locked tight at dusk against robbers. Tired camels rested in cool lower arches while traders shared news upstairs."},{"id":"b4","label":"5. Silver Coins to York","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_early_islamic_baghdad/assets/viking_europe_dirham_hoard_map.jpg","caption":"Map plotting hundreds of Islamic silver dirham coin hoards found across northern Europe and Britain.","sourceTag":"Hoard Trail Map","sourceMeta":"Viking-Baghdad Dirham Distribution","graphicIdx":3,"graphicPart":null,"startSec":72.57,"durSec":18.94,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":52,"subtitle":"Hoards of Baghdad silver dirhams lie buried across eastern rivers right to Viking York. Norse longships swapped northern furs and amber for bright Arabic silver. Saxon King Offa even copied Arabic script on gold coins."},{"id":"b5","label":"6. Three Continents Linked","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg","caption":"Caravans, ocean dhows, cheques, and dirhams linked Baghdad markets across continents.","sourceTag":"Big Picture","sourceMeta":"BnF Paris, Maqamat al-Hariri","graphicIdx":4,"graphicPart":null,"startSec":91.51,"durSec":19.36,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Camel trains, brick desert inns, and stitched dhows kept goods moving fast. Paper sakk cheques and silver dirhams linked Asia, Africa, and Europe. Baghdad trade even reached Saxon and Viking Britain."}]};
     const QC = [{"q":"Why did Silk Road kings build walled 'caravanserais' roughly every 30 kilometres?","opts":["One day's camel march apart, they offered safe stables, water, and rooms for merchants overnight","To store broken Roman chariots underground","To flood desert roads every summer"],"ans":0,"fb":"Spot on! Guarded brick inns kept valuable silk and spice caravans safe along lonely trails."},{"q":"How did signed paper 'sakk' notes make long-distance trade safer?","opts":["They replaced wooden camel saddles","Merchants avoided carrying heavy bags of gold coin and cashed safe paper cheques afar","Sailors folded them into ocean dhow oars"],"ans":1,"fb":"Yes! That Abbasid banking invention even gave English the modern word 'cheque'."},{"q":"What proves Baghdad trade actually reached Britain around AD 900?","opts":["Chinese silk banners hanging inside Stonehenge","Egyptian mummies buried at Skara Brae","Abbasid silver dirhams unearthed in Viking hoards near York and King Offa's gold copy coin"],"ans":2,"fb":"Exactly right! Hundreds of Arabic coins travelled up eastern rivers straight to Viking Britain."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
