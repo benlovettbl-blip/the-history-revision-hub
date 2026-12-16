@@ -139,13 +139,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 17.42,
+          "durSec": 14.99,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step into Queen Victoria's Britain between 1837 and 1860. How did hissing steam trains and a tiny black stamp shrink whole journeys from days to hours?"
+          "subtitle": "Between 1837 and 1860, how did steam railways and the penny post shrink Britain? A steam engine speeds through mist across the River Thames."
         },
         {
           "id": "b1",
@@ -153,19 +153,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
-          "caption": "Zooming onto the dark glowing chimney of a Great Western steam engine crossing the Thames.",
+          "caption": "Close-up of the dark glowing firebox of a Great Western steam engine crossing the Thames.",
           "sourceTag": "Close Eye",
           "sourceMeta": "National Gallery, London",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 17.42,
-          "durSec": 15.96,
+          "startSec": 14.99,
+          "durSec": 21.1,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 65,
           "originY": 58,
-          "subtitle": "Spot that glowing firebox thundering straight through rain and mist! Crowned aged eighteen in 1837, young Queen Victoria rode a train into Paddington in just twenty-five minutes in 1842."
+          "subtitle": "A glowing coal firebox drives the dark engine along high brick arches. Crowned aged eighteen in 1837, Queen Victoria rode a train into Paddington in 1842. Soon, workers laid 6,000 miles of iron track."
         },
         {
           "id": "b2",
@@ -178,14 +178,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 33.38,
-          "durSec": 14.53,
+          "startSec": 36.09,
+          "durSec": 19.1,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 54,
-          "subtitle": "Railway Mania laid over six thousand miles of gleaming iron track across Britain! Navvies blasted hillside tunnels so fresh fish, newspapers, coal, and cotton raced between cities."
+          "subtitle": "Railway Mania linked London, Bristol, Manchester, Yorkshire, and Scotland with iron tracks. Navvies blasted hillside tunnels with picks and shovels. Fast goods trains carried Welsh coal, Lancashire cloth, and fresh fish."
         },
         {
           "id": "b3",
@@ -198,14 +198,14 @@
           "sourceMeta": "Clifton Suspension Bridge, Bristol · CC BY-SA 3.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 47.92,
-          "durSec": 14.93,
+          "startSec": 55.19,
+          "durSec": 18.47,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 38,
-          "subtitle": "Engineer Isambard Kingdom Brunel built Bristol's soaring Clifton Suspension Bridge alongside the Great Western Railway. He even launched the giant iron liner SS Great Britain."
+          "subtitle": "Soaring iron chains hold the Clifton Suspension Bridge high above Bristol's River Avon. Engineer Isambard Kingdom Brunel designed that bridge and the Great Western Railway. He also built the iron steamship SS Great Britain."
         },
         {
           "id": "b4",
@@ -218,14 +218,14 @@
           "sourceMeta": "Rowland Hill's Penny Black (1840)",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 62.85,
-          "durSec": 14.55,
+          "startSec": 73.66,
+          "durSec": 18.27,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 44,
-          "subtitle": "Stations agreed on Greenwich Railway Time so trains ran safely. In May 1840, Rowland Hill's Penny Black let ordinary families send letters anywhere for just one penny!"
+          "subtitle": "Stations agreed on Greenwich Railway Time so fast trains never crashed. In May 1840, Rowland Hill launched the sticky Penny Black stamp. Now poor families could post letters anywhere for just one penny."
         },
         {
           "id": "b5",
@@ -238,14 +238,14 @@
           "sourceMeta": "National Gallery, London",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 77.4,
-          "durSec": 15.19,
+          "startSec": 91.93,
+          "durSec": 16.42,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step back from Turner's flying iron locomotive! Steam railways, Greenwich Railway Time, and the 1840 Penny Black transformed Britain into one connected nation."
+          "subtitle": "Turner's rushing steam engine shows an island changed in just twenty years. Railways, shared Greenwich clocks, and May 1840 Penny Black stamps linked Britain in hours."
         }
       ],
       "quickCheck": [
@@ -280,8 +280,8 @@
           "fb": "Brilliant work! Isambard Kingdom Brunel built famous bridges, long limestone tunnels, wide railways, and record-breaking iron steamships."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_victorian_britain/l01_cinema.mp3?v=7acb0192",
-      "durationSec": 92.6
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l01_cinema.mp3?v=8268a110",
+      "durationSec": 108.4
     },
     {
       "lessonId": "lesson_2",
@@ -413,13 +413,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 12.98,
+          "durSec": 13.87,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Look out over Victorian Manchester between 1837 and 1850. Why was factory and coal-mine work so tough and dangerous for young children?"
+          "subtitle": "Between 1837 and 1850, why was mill and mine work so harsh for children? Thick coal smoke drifts over Manchester's wide valley."
         },
         {
           "id": "b1",
@@ -427,19 +427,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
-          "caption": "Zooming onto tall brick mill chimneys billowing coal smoke across Manchester.",
+          "caption": "Close-up of tall brick mill chimneys billowing coal smoke across Manchester.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Manchester Cottonopolis Painting, 1857",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 12.98,
-          "durSec": 15.07,
+          "startSec": 13.87,
+          "durSec": 17.07,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 62,
           "originY": 50,
-          "subtitle": "Count all those smoking mill chimneys! People called Manchester Cottonopolis; by 1851, over half of Britain's population crowded into fast-growing industrial towns."
+          "subtitle": "Tall brick chimneys pump dark coal smoke above Cottonopolis. By 1851, over half of Britain lived in fast-growing towns. Low adult wages forced poor parents to send young children to work."
         },
         {
           "id": "b2",
@@ -452,14 +452,14 @@
           "sourceMeta": "Lancashire Power-Loom Shed, 1835",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.05,
-          "durSec": 16.17,
+          "startSec": 30.94,
+          "durSec": 19.67,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
           "originY": 58,
-          "subtitle": "Inside noisy cotton mills, children worked twelve-hour days to help poor families buy food. Nimble piecers tied snapped threads while barefoot scavengers ducked under clattering looms."
+          "subtitle": "Inside noisy Lancashire cotton sheds, overhead belts drive rows of heavy iron looms. Children worked tiring twelve-hour shifts in hot, dusty air. Quick piecers tied snapped threads while barefoot scavengers swept beneath moving looms."
         },
         {
           "id": "b3",
@@ -472,14 +472,14 @@
           "sourceMeta": "Royal Commission Mines Report, 1842",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 44.22,
-          "durSec": 12.3,
+          "startSec": 50.61,
+          "durSec": 20.09,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 52,
-          "subtitle": "Deeper underground in coal mines, eight-year-old trappers like Sarah Gooder pulled air doors in pitch darkness. Chained hurriers dragged heavy coal corves along low seams."
+          "subtitle": "Deep underground in dark coal seams, chained children pull and push heavy coal tubs. Eight-year-old trappers like Sarah Gooder sat alone for twelve hours pulling air doors. Older hurriers hauled coal along wet rock tunnels."
         },
         {
           "id": "b4",
@@ -492,14 +492,14 @@
           "sourceMeta": "Davy Miner's Safety Lamp Archive",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 56.52,
-          "durSec": 13.12,
+          "startSec": 70.7,
+          "durSec": 18.33,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 30,
           "originY": 52,
-          "subtitle": "Explosive firedamp gas haunted every tunnel! Fine wire mesh inside Sir Humphry Davy's safety lamp kept open flames from blowing up underground coal pits."
+          "subtitle": "Two miners' lamps stand side by side, one wrapped in fine wire gauze. Deadly firedamp gas caught fire fast around open candle flames. Sir Humphry Davy's wire mesh trapped heat so miners worked more safely."
         },
         {
           "id": "b5",
@@ -512,14 +512,14 @@
           "sourceMeta": "Manchester Cottonopolis Painting, 1857",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 69.64,
-          "durSec": 15.24,
+          "startSec": 89.03,
+          "durSec": 18.13,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back above Manchester's rooftops! When the 1842 Royal Commission printed pictures of child hurriers and mill scavengers, outraged citizens demanded laws to protect children."
+          "subtitle": "Above Manchester's smoky skyline, thousands of young children lost their health in mills and pits. When the 1842 Royal Commission printed coal-mine drawings, shocked voters demanded new laws."
         }
       ],
       "quickCheck": [
@@ -554,8 +554,8 @@
           "fb": "Right answer! Seeing real evidence and drawings from the 1842 report shocked the whole nation into passing protective laws."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_victorian_britain/l02_cinema.mp3?v=5683fb1f",
-      "durationSec": 84.9
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l02_cinema.mp3?v=a6d04e5e",
+      "durationSec": 107.2
     },
     {
       "lessonId": "lesson_3",
@@ -699,13 +699,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.57,
+          "durSec": 15.63,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Peer down into London's packed tenement alleys between 1834 and 1880. How did brave reformers rescue children from bleak workhouses, mines, and streets?"
+          "subtitle": "Between 1834 and 1880, how did reformers rescue children from workhouses, mines, and streets? Smoke drifts across packed London rows beneath a stone railway arch."
         },
         {
           "id": "b1",
@@ -713,19 +713,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
-          "caption": "Zooming into crowded laundry lines and small brick yards beneath railway arches.",
+          "caption": "Close-up of crowded laundry lines and small brick yards beneath railway arches.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Gustave Doré Engraving, 1872",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.57,
-          "durSec": 13.24,
+          "startSec": 15.63,
+          "durSec": 16.32,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 32,
           "originY": 66,
-          "subtitle": "Look down inside those narrow smoky yards beneath the railway bridge! Thousands of poor orphans slept in damp alleys because parents couldn't afford food or rent."
+          "subtitle": "Washing lines stretch across cramped brick backyards filled with barrels and crowded families. Thousands of poor children slept rough in damp alleys. Writers, MPs, and kind charities soon fought to give them shelter."
         },
         {
           "id": "b2",
@@ -738,14 +738,14 @@
           "sourceMeta": "Southwell Workhouse, Nottinghamshire · CC BY-SA 3.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 27.81,
-          "durSec": 16.65,
+          "startSec": 31.95,
+          "durSec": 19.53,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 42,
-          "subtitle": "The harsh 1834 Poor Law built grim brick workhouses like Southwell! Separated from mothers onto watery gruel and rough oakum rope, families inspired Charles Dickens's Oliver Twist."
+          "subtitle": "Southwell's three-storey red-brick workhouse stands behind high walls with separate yards. Under the harsh 1834 Poor Law, officials split mothers from children. Thin gruel and rough oakum rope inspired Charles Dickens's Oliver Twist."
         },
         {
           "id": "b3",
@@ -758,14 +758,14 @@
           "sourceMeta": "Whitechapel Ragged School Engraving · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 44.46,
-          "durSec": 15.74,
+          "startSec": 51.48,
+          "durSec": 17.73,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
           "originY": 62,
-          "subtitle": "Lord Shaftesbury passed the 1842 Mines Act banning under-tens underground and championed free Ragged Schools! Kind teachers welcomed shoeless street children with slates and hot soup."
+          "subtitle": "Inside Whitechapel's busy Ragged School, shoeless children gather round times tables and wall maps. Lord Shaftesbury backed these free schools and won the 1842 Mines Act. That law banned girls, women, and under-tens from pits."
         },
         {
           "id": "b4",
@@ -778,14 +778,14 @@
           "sourceMeta": "Dr Barnardo Stepney Homes Archive · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 60.2,
-          "durSec": 17.05,
+          "startSec": 69.21,
+          "durSec": 21.48,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 42,
-          "subtitle": "In 1870, orphan Jim Jarvis led young doctor Thomas Barnardo over freezing London roofs to find sleeping boys! Barnardo opened warm homes sheltering sixty thousand children."
+          "subtitle": "Dozens of rescued boys sit and stand outside Dr Barnardo's Stepney home. In 1870, orphan Jim Jarvis led Thomas Barnardo over cold roofs to find homeless children. Barnardo promised never to turn a needy child away."
         },
         {
           "id": "b5",
@@ -798,14 +798,14 @@
           "sourceMeta": "Gustave Doré Engraving, 1872",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 77.25,
-          "durSec": 16.54,
+          "startSec": 90.69,
+          "durSec": 20.88,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back above London's chimneypots! Together, Dickens, Lord Shaftesbury, Ragged Schools, and Dr Barnardo rescued thousands — raising one new question: where should every child learn?"
+          "subtitle": "Above London's brick rooftops, reformers turned anger into lasting rescue. Shaftesbury's 1842 Act protected young miners, while Barnardo sheltered 60,000 orphans. Soon Britain asked how every child could attend school."
         }
       ],
       "quickCheck": [
@@ -840,8 +840,8 @@
           "fb": "Exactly right! After Jim Jarvis showed him homeless boys sleeping on freezing roofs, Dr Barnardo never turned a hungry child away."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_victorian_britain/l03_cinema.mp3?v=0b636711",
-      "durationSec": 93.8
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l03_cinema.mp3?v=9bb9b174",
+      "durationSec": 111.6
     },
     {
       "lessonId": "lesson_4",
@@ -980,13 +980,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 13.68,
+          "durSec": 14.25,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step quietly inside a red-brick Board School between 1870 and 1901. What was daily life really like inside a strict Victorian classroom?"
+          "subtitle": "Between 1870 and 1901, what was daily life like inside a strict Victorian classroom? An old schoolroom holds a large chalkboard, abacus, and high teacher's desk."
         },
         {
           "id": "b1",
@@ -994,19 +994,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
-          "caption": "Zooming onto Queen Victoria's framed portrait and two white pointed 'D' Dunce caps.",
+          "caption": "Close-up of Queen Victoria's framed portrait and two white pointed 'D' Dunce caps.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Victorian Museum Schoolroom · CC BY-SA 2.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 13.68,
-          "durSec": 16.29,
+          "startSec": 14.25,
+          "durSec": 20.77,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 52,
-          "originY": 42,
-          "subtitle": "Spot those two pointed white paper caps marked D! Following Forster's 1870 Act, 1880 made school compulsory to ten and 1891 finally made lessons free."
+          "originY": 36,
+          "subtitle": "Two pointed white paper caps marked D sit beneath Queen Victoria's portrait. Forster's 1870 Act built bright Board Schools in busy towns. Then 1880 made school compulsory to ten, and 1891 made lessons free."
         },
         {
           "id": "b2",
@@ -1019,14 +1019,14 @@
           "sourceMeta": "Victorian Writing Slate Archive",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 29.97,
-          "durSec": 13.91,
+          "startSec": 35.02,
+          "durSec": 15.31,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Beginners didn't waste costly paper! Everyone practised the Three Rs — Reading, Writing, and Arithmetic — scratching sums onto reusable Welsh slates before wiping them clean."
+          "subtitle": "A wooden-framed Welsh slate shows faint grid lines and counting beads below. Clean paper cost far too much for young beginners. Pupils scratched sums and the Three Rs before wiping their slates clean."
         },
         {
           "id": "b3",
@@ -1039,14 +1039,14 @@
           "sourceMeta": "South London Rational School Print · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 43.88,
-          "durSec": 14.97,
+          "startSec": 50.33,
+          "durSec": 18.17,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 58,
-          "subtitle": "Sixty pupils sat on long wooden benches chanting timetables together! Talking, ink smudges, or using a left hand risked the bamboo cane or sitting wearing that Dunce cap."
+          "subtitle": "Sixty pupils sit along long wooden benches while a master points at wall maps. Whole classes chanted times tables together in strict silence. Talking or ink smudges brought the bamboo cane or the Dunce's cap."
         },
         {
           "id": "b4",
@@ -1059,14 +1059,14 @@
           "sourceMeta": "Orange Street Board School Photo · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 58.85,
-          "durSec": 11.34,
+          "startSec": 68.5,
+          "durSec": 17.22,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Look into the faces of these real Orange Street pupils holding up their class slate! Boys and girls entered separate gates for drill, woodwork, or sewing."
+          "subtitle": "Young Orange Street pupils sit in clean aprons holding their class slate beside their teacher. Boys and girls used separate gates for woodwork or sewing. By 1900, over 95 percent of Britain could read."
         },
         {
           "id": "b5",
@@ -1079,14 +1079,14 @@
           "sourceMeta": "Victorian Museum Schoolroom · CC BY-SA 2.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 70.19,
-          "durSec": 14.96,
+          "startSec": 85.72,
+          "durSec": 16.33,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across that polished wooden floor! Strict as Board Schools were, free compulsory education replaced pit shifts and turned Britain into a nation of readers."
+          "subtitle": "Strict as those red-brick halls were, Board Schools reshaped British childhood. Free classrooms took children out of dark coal pits and lifted reading past 95 percent by 1900."
         }
       ],
       "quickCheck": [
@@ -1121,8 +1121,8 @@
           "fb": "Amazing change! Free compulsory schooling lifted literacy past 95% across Britain by the close of Victoria's reign."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_victorian_britain/l04_cinema.mp3?v=af459abb",
-      "durationSec": 85.2
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l04_cinema.mp3?v=d4164af9",
+      "durationSec": 102
     },
     {
       "lessonId": "lesson_5",
@@ -1261,13 +1261,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.45,
+          "durSec": 13.76,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Walk across sunny Hyde Park on 1 May 1851! Why did the Crystal Palace and Victorian inventions dazzle six million visitors from around the globe?"
+          "subtitle": "Why did the 1851 Crystal Palace and new inventions amaze the world? Sunlight gleams off a huge glass hall across Hyde Park's green grass."
         },
         {
           "id": "b1",
@@ -1275,19 +1275,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
-          "caption": "Zooming onto the glittering arched crystal transept built in just nine months.",
+          "caption": "Close-up of the glittering arched crystal transept built in just nine months.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Crystal Palace Lithograph, 1851",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.45,
-          "durSec": 13.16,
+          "startSec": 13.76,
+          "durSec": 19.41,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 62,
           "originY": 44,
-          "subtitle": "Gaze at that soaring glass vault! Gardener Joseph Paxton built it from three hundred thousand glass panes, and Prince Albert's profits funded London's Science Museum."
+          "subtitle": "Curved iron ribs hold 300,000 glass panes beneath a bright red flag. On 1 May 1851, Queen Victoria and Prince Albert welcomed six million visitors. Ticket profits helped build London's Science Museum."
         },
         {
           "id": "b2",
@@ -1300,14 +1300,14 @@
           "sourceMeta": "Dickinson Comprehensive Pictures, 1851",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.61,
-          "durSec": 17.7,
+          "startSec": 33.17,
+          "durSec": 17.97,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 68,
           "originY": 54,
-          "subtitle": "Look inside beside that sparkling crystal fountain! Full park trees still grew inside while families admired 100,000 wonders and tried the world's first public flushing toilets for a penny!"
+          "subtitle": "Tall elm trees grow indoors beside a sparkling crystal fountain under the glass roof. Shilling train trips brought families to explore 100,000 wonders. Guests even used the first public flushing toilets for a penny."
         },
         {
           "id": "b3",
@@ -1320,14 +1320,14 @@
           "sourceMeta": "Early Incandescent Lamp Archive",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 46.3,
-          "durSec": 17.45,
+          "startSec": 51.14,
+          "durSec": 21.77,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 28,
           "originY": 44,
-          "subtitle": "Soon electric telegraphs and Alexander Graham Bell's 1876 telephone carried voices along wires! Two years later, Newcastle inventor Joseph Swan lit Cragside house with glowing bulbs."
+          "subtitle": "Thin carbon loops sit inside early glass bulbs with metal screw bases. Electric telegraphs sped coded news, and Alexander Graham Bell patented his phone in 1876. By 1878, Joseph Swan's bulbs lit Cragside house."
         },
         {
           "id": "b4",
@@ -1340,14 +1340,14 @@
           "sourceMeta": "Science Museum, London · CC BY-SA 2.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 63.75,
-          "durSec": 16.94,
+          "startSec": 72.91,
+          "durSec": 20.37,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Working alongside Charles Babbage's brass gears, mathematician Ada Lovelace wrote the world's first computer algorithm in 1843! Meanwhile Mary Seacole tended wounded soldiers near Crimea."
+          "subtitle": "Heavy brass gears turn together inside Charles Babbage's calculating engine. In 1843, Ada Lovelace wrote the world's first computer algorithm for it. Meanwhile in 1855, nurse Mary Seacole tended wounded troops near Crimea."
         },
         {
           "id": "b5",
@@ -1360,14 +1360,14 @@
           "sourceMeta": "Crystal Palace Lithograph, 1851",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 80.69,
-          "durSec": 16.51,
+          "startSec": 93.28,
+          "durSec": 17.9,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across Hyde Park's green lawns! From Joseph Swan's lightbulb to Bell's phone and Ada Lovelace's code, Victorians wired the modern world we use every morning."
+          "subtitle": "The 1851 Crystal Palace kicked off a bright new electric age across Hyde Park. From Swan's lightbulb to Bell's phone and Lovelace's code, Victorians built blueprints for modern life."
         }
       ],
       "quickCheck": [
@@ -1402,8 +1402,8 @@
           "fb": "Yes! Joseph Swan's filament lightbulb lit Cragside in Northumberland using water-generated electricity."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_victorian_britain/l05_cinema.mp3?v=4acefe90",
-      "durationSec": 97.2
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l05_cinema.mp3?v=a720b4be",
+      "durationSec": 111.2
     },
     {
       "lessonId": "lesson_6",
@@ -1542,13 +1542,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.07,
+          "durSec": 13.11,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Stroll onto sunny Blackpool Pier as Queen Victoria's sixty-three-year reign ends in 1901. How much had ordinary life really changed across Britain since 1837?"
+          "subtitle": "By January 1901, how much had daily life changed across Britain? Crowds stroll down sunny Blackpool Pier over bright sea waves."
         },
         {
           "id": "b1",
@@ -1556,19 +1556,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
-          "caption": "Zooming onto Victorian street trams and crowds strolling out over the sea.",
+          "caption": "Close-up of Victorian street trams and crowds strolling out over the sea.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Blackpool North Pier Photochrom, 1890s",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.07,
-          "durSec": 15.24,
+          "startSec": 13.11,
+          "durSec": 17.56,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 54,
           "originY": 64,
-          "subtitle": "Spot those clanking street trams and families streaming onto the pier! Rich villas still contrasted sharply with back-to-back slums, yet railway trips brought seaside joy to mill workers."
+          "subtitle": "Street trams clank past busy seaside booths toward the pier gates. Rich villas had indoor baths and servants, while poor slums shared outdoor taps. Yet cheap trains brought joyful sea days to mill workers."
         },
         {
           "id": "b2",
@@ -1581,14 +1581,14 @@
           "sourceMeta": "Margate Beach Photochrom, 1890s",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.31,
-          "durSec": 13.95,
+          "startSec": 30.67,
+          "durSec": 18.52,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 62,
           "originY": 54,
-          "subtitle": "Look at these horse-drawn wooden changing huts rolling right into the Margate waves! After 1871 Bank Holidays began, factory families poured off cheap excursion trains for sea air."
+          "subtitle": "Horses pull wooden changing huts on big wheels straight into Margate's foamy surf. After 1871 Bank Holidays began, workers gained paid days off. Families rode cheap excursion trains for fresh air and beach trips."
         },
         {
           "id": "b3",
@@ -1601,14 +1601,14 @@
           "sourceMeta": "Royal Engineers AFC, 1870s",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 45.26,
-          "durSec": 14.92,
+          "startSec": 49.19,
+          "durSec": 18.49,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 14,
           "originY": 38,
-          "subtitle": "Spot that leather football tucked under his arm! When shorter Saturday hours met the 1871 FA Cup and 1885 safety bicycles, weekend sport became part of national life."
+          "subtitle": "An early football player in a wool coat tucks a round leather ball under his arm. Saturday half-days filled wooden stands for the 1871 FA Cup. By 1885, safe two-wheel bikes gave everyone weekend freedom."
         },
         {
           "id": "b4",
@@ -1621,14 +1621,14 @@
           "sourceMeta": "St Paul's Jubilee Painting, 1897",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 60.18,
-          "durSec": 15.63,
+          "startSec": 67.68,
+          "durSec": 20.14,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 38,
           "originY": 62,
-          "subtitle": "Flags lined London in 1897 as Queen Victoria celebrated sixty years on the throne! Four years later in January 1901, she died peacefully aged eighty-one at Osborne House."
+          "subtitle": "Eight cream horses pull Queen Victoria's carriage past crowds and choir robes outside St Paul's. Her 1897 Diamond Jubilee celebrated sixty years on the throne. In January 1901, she died aged eighty-one after sixty-three years."
         },
         {
           "id": "b5",
@@ -1641,14 +1641,14 @@
           "sourceMeta": "Blackpool North Pier Photochrom, 1890s",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 75.81,
-          "durSec": 16.71,
+          "startSec": 87.82,
+          "durSec": 19.42,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back along Blackpool's bright shore! By 1901, children had won mine bans and free schools in an electric railway land, though fixing back-to-back poverty still lay ahead."
+          "subtitle": "Along Blackpool's bright shore, Britain entered the 1900s changed by steam, lightbulbs, and free schools. Laws had pulled young children from mines. Yet ending crowded slum poverty remained a task for the new century."
         }
       ],
       "quickCheck": [
@@ -1683,8 +1683,8 @@
           "fb": "Great balanced thinking! Victorians left railways, bulbs, and free schools — alongside unfinished slum housing poverty to solve in the 1900s."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_victorian_britain/l06_cinema.mp3?v=4a50eda8",
-      "durationSec": 92.5
+      "audio": "/audio/visual_sheets/ks2_victorian_britain/l06_cinema.mp3?v=be25ec78",
+      "durationSec": 107.2
     }
   ]
 }
