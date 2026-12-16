@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **14 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, 221 lessons) | **16 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **15 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, 233 lessons) | **15 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -41,7 +41,7 @@
 ---
 
 ## Wave 2: AQA GCSE Cinema v3 Rollout (9 Built + 2 Unbuilt = 11 Units / 146 Lessons)
-- [ ] `aqa_germany` — Germany, 1890–1945: Democracy and Dictatorship (12 lessons) — **⬜ PENDING v3**
+- [x] `aqa_germany` — Germany, 1890–1945: Democracy and Dictatorship (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.1`, maxSent `23`, RA `13.5`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://f5e7f6de-cf33-4db5-b144-96035ad33306)
 - [ ] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons) — **⬜ PENDING v3**
 - [ ] `aqa_cold_war` — Conflict and Tension Between East and West, 1945–72 (12 lessons) — **⬜ PENDING v3**
 - [ ] `aqa_america_opportunity` — America, 1920–73: Opportunity and Inequality (12 lessons) — **⬜ PENDING v3**
