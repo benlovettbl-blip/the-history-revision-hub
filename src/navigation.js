@@ -1198,7 +1198,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'mindmap') currentSectionLabel = 'Mind Map Studio';
     else if (viewName === 'booklet') currentSectionLabel = 'Printable Booklet';
     else if (viewName === 'mock-exams' || viewName === 'exam-trainer')
-      currentSectionLabel = 'Exam & Spec Hub';
+      currentSectionLabel = 'Questions & Mocks';
     else if (viewName === 'profile') currentSectionLabel = 'Student Profile';
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
     else if (viewName === 'schools') currentSectionLabel = 'For Schools & HoDs';
@@ -1758,7 +1758,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'unit-era-atlas-modal',
       'hh-vo-lightbox',
       'ehub-q-drawer-backdrop',
-      'ehub-rescue-backdrop',
     ].forEach((id) => {
       const el = document.getElementById(id);
       if (!el) return;
@@ -3267,7 +3266,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navMockExams.dataset.view = 'mock-exams';
     navMockExams.dataset.unit = unitId;
     navMockExams.innerHTML =
-      '<i class="fa-solid fa-file-signature" style="color: #6366f1;"></i><span>Exam &amp; Spec Hub</span>';
+      '<i class="fa-solid fa-file-signature" style="color: #6366f1;"></i><span>Questions &amp; Mocks</span>';
     navMockExams.onclick = (e) => {
       if (e) e.stopPropagation();
       saveUnitReturnOrigin();

@@ -1720,7 +1720,6 @@ export function closeAnyOpenMobileModalOrDrawer() {
     'unit-era-atlas-modal',
     'hh-vo-lightbox',
     'ehub-q-drawer-backdrop',
-    'ehub-rescue-backdrop',
     'reading-qr-modal-overlay',
     'task-whiteboard-modal',
     'vocab-whiteboard-modal',

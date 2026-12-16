@@ -193,7 +193,7 @@ function renderStickyDeckHTML() {
             type="search"
             id="met-search-input"
             class="met-search-input"
-            placeholder="Search topic or question (e.g. Gas, Cholera, Berlin, Munich)..."
+            placeholder="Search topics or questions..."
             value="${escapeHtml(trainerState.searchQuery)}"
             autocomplete="off"
             autocorrect="off"

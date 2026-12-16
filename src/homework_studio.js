@@ -1115,13 +1115,13 @@ export function getUnitRevisionResources(unitId, { lessonIndex = null, unitData 
       actionLabel:
         hasLessonTarget && lessonModel?.tasks?.length
           ? 'Plan or write 1 exam question and self-check against the Grade 9 Model Answer'
-          : 'Complete 1 timed question in the Exam & Spec Hub and check the Model Answer',
+          : 'Complete 1 timed question in Questions & Mocks and check the Model Answer',
       detail: 'Self-mark with a green pen: tick accurate facts and add 1 missing link or detail.',
       links: [
         ...(hasLessonTarget && lessonModel?.tasks?.length
           ? [{ label: lessonModel.tasks[0].shortLabel, url: lessonModel.tasks[0].url }]
           : []),
-        { label: 'Exam & Spec Hub', url: examUrl },
+        { label: 'Questions & Mocks', url: examUrl },
       ],
       defaultOn: true,
     });
