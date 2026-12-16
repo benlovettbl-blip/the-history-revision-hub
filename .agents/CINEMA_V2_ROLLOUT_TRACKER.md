@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **18 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, 269 lessons) | **12 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **19 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, 281 lessons) | **11 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -45,7 +45,7 @@
 - [x] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.6`, maxSent `24`, RA `13.8`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://9fbf98b4-6f81-414f-94f0-b71fae12fd9a)
 - [x] `aqa_cold_war` — Conflict and Tension Between East and West, 1945–72 (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.9`, maxSent `21`, RA `13.7`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://d81bd9e0-b064-4ca2-ab2d-8a167048ed7e)
 - [x] `aqa_america_opportunity` — America, 1920–73: Opportunity and Inequality (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.7`, maxSent `23`, RA `11.5`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://412734bf-41be-47b5-9938-d41be7a86e22)
-- [ ] `aqa_conflict_asia` — Conflict and Tension in Asia, 1950–75 (12 lessons) — **⬜ PENDING v3**
+- [x] `aqa_conflict_asia` — Conflict and Tension in Asia, 1950–75 (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `12.0`, maxSent `24`, RA `12.9`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://86fe0765-b79d-4cd6-a974-0dc1465997f4)
 - [ ] `aqa_elizabethan_england` — Elizabethan England, c.1568–1603 (13 lessons) — **⬜ PENDING v3**
 - [ ] `aqa_norman_england` — Norman England, c.1066–c.1100 (13 lessons) — **⬜ PENDING v3**
 - [ ] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split 2 × 8) — **⬜ PENDING v3**
