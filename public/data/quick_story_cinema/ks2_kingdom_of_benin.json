@@ -139,13 +139,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.6,
+          "durSec": 13.98,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step into southern Nigeria's tropical rainforest around AD 900. How did Edo communities build a mighty kingdom beneath these towering emerald trees?"
+          "subtitle": "How did Edo communities build a vast rainforest kingdom by AD 900? Mist drifts across lush emerald hills in modern southern Nigeria."
         },
         {
           "id": "b1",
@@ -158,14 +158,14 @@
           "sourceMeta": "Southern Nigerian Rainforest · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.6,
-          "durSec": 13.69,
+          "startSec": 13.98,
+          "durSec": 17.03,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 46,
-          "originY": 54,
-          "subtitle": "Look into that sea of green treetops! Thirty-one early Ogiso rulers, called Kings of the Sky, governed Edo farming towns rich in yams and palm oil."
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Tall green treetops rise above rich forest clearings. Here, 31 early Ogiso kings, meaning Kings of the Sky, ruled farming towns. Families grew white yams and harvested bright palm oil."
         },
         {
           "id": "b2",
@@ -178,14 +178,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 29.28,
-          "durSec": 14.47,
+          "startSec": 31.01,
+          "durSec": 15.51,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 44,
           "originY": 50,
-          "subtitle": "Check our detective map carefully! Historic Benin sat inside Edo State in modern Nigeria, connected by savanna trails and river ports rather than today's country of Benin."
+          "subtitle": "Historic Benin sat inside Edo State in southern Nigeria. It was not the modern country called Benin further west. Busy paths linked Edo forest towns to river ports and savanna trails."
         },
         {
           "id": "b3",
@@ -198,14 +198,14 @@
           "sourceMeta": "Benin City Iya Ramparts · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 43.75,
-          "durSec": 15.42,
+          "startSec": 46.52,
+          "durSec": 18.62,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 30,
           "originY": 48,
-          "subtitle": "Using iron hoes and reed baskets, Edo workers dug 16,000 kilometres of deep Iya moats! Sun-baked red-clay ramparts stretched four times further than China's Great Wall."
+          "subtitle": "With iron hoes and woven baskets, Edo diggers built 16,000 kilometres of deep Iya moats. Sun-baked red clay walls towered beside shaded lanes. Together, those walls stretched four times further than China's Great Wall."
         },
         {
           "id": "b4",
@@ -218,14 +218,14 @@
           "sourceMeta": "West Stow Reconstructed Village · CC BY-SA 2.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 59.17,
-          "durSec": 16.05,
+          "startSec": 65.14,
+          "durSec": 15.53,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 78,
+          "originX": 72,
           "originY": 48,
-          "subtitle": "At that exact time around AD 900, Anglo-Saxon Britain built small thatched wooden halls like these. Meanwhile Edo united over five hundred settlements behind giant red ramparts!"
+          "subtitle": "Meanwhile around AD 900, Anglo-Saxon Britain built small thatched wooden halls at places like West Stow. Across the sea, Edo united over 500 towns behind giant red-earth ramparts."
         },
         {
           "id": "b5",
@@ -238,14 +238,14 @@
           "sourceMeta": "Southern Nigerian Rainforest · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 75.22,
-          "durSec": 17.11,
+          "startSec": 80.67,
+          "durSec": 18.11,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Fly back above Nigeria's rainforest canopy! Rich yam farming, smart teamwork, and 16,000 kilometres of hand-dug Iya walls turned early Edo into an engineering wonder."
+          "subtitle": "Rich yam harvests and teamwork turned southern Nigeria's forests into a mighty kingdom. Hand-dug across 16,000 kilometres, Benin's red Iya walls stood as a wonder of the world."
         }
       ],
       "quickCheck": [
@@ -280,8 +280,8 @@
           "fb": "Brilliant comparison! Around AD 900, Edo's linked network of walled towns stood as one of the world's greatest engineering feats."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l01_cinema.mp3?v=6648f815",
-      "durationSec": 92.3
+      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l01_cinema.mp3?v=2c5c6071",
+      "durationSec": 98.8
     },
     {
       "lessonId": "lesson_2",
@@ -420,13 +420,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.05,
+          "durSec": 15.7,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Enter Benin City between AD 1180 and 1500. How did Oba Ewuare the Great turn a forest town into West Africa's shining golden capital?"
+          "subtitle": "How did Oba Ewuare turn Benin City into a golden capital? Between AD 1180 and 1500, grand walled palaces and bustling streets rose inside the forest."
         },
         {
           "id": "b1",
@@ -434,19 +434,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
-          "caption": "Zooming onto tall palace spires topped with cast-brass ibis birds.",
+          "caption": "Close view of tall palace spires topped with cast-brass ibis birds.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Olfert Dapper Panorama, 1668",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.05,
-          "durSec": 11.23,
+          "startSec": 15.7,
+          "durSec": 16.8,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 18,
-          "originY": 42,
-          "subtitle": "Zoom onto those steep pointed palace roofs! Cast-brass birds glinted on top of tall timber spires behind Benin's high red-earth walls."
+          "originX": 22,
+          "originY": 40,
+          "subtitle": "Steep wooden palace roofs rose high behind sturdy red-earth walls. Gleaming cast-brass birds perched proudly atop tall spires. Drummers and royal guards marched through wide courtyards below."
         },
         {
           "id": "b2",
@@ -459,14 +459,14 @@
           "sourceMeta": "Royal Oba and Dignitaries Group · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 25.28,
-          "durSec": 16.85,
+          "startSec": 32.5,
+          "durSec": 20.53,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 46,
-          "subtitle": "Around AD 1180, elders invited Prince Oranmiyan from sacred Ife. His son became Oba Eweka I, launching an unbroken royal Oba dynasty lasting over 800 years."
+          "subtitle": "Around AD 1180, elders asked sacred Ife for strong royal leadership. Prince Oranmiyan travelled south, and his son became Oba Eweka I. That royal family has ruled Benin for over 800 years."
         },
         {
           "id": "b3",
@@ -479,14 +479,14 @@
           "sourceMeta": "West African Oil Palm Harvest · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 42.13,
-          "durSec": 15.39,
+          "startSec": 53.03,
+          "durSec": 20.52,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
-          "originY": 42,
-          "subtitle": "From 1440, Oba Ewuare redesigned Benin with nine strong gates and rainwater street drains. Pressed palm-oil lamps lit wide avenues long before London had street lighting!"
+          "originY": 44,
+          "subtitle": "From 1440, Oba Ewuare rebuilt Benin City with nine strong gates and rainwater drains. Rich orange oil-palm fruit gave fuel for tall street lamps. Glowing torches lit wide avenues long before London had street lights."
         },
         {
           "id": "b4",
@@ -499,14 +499,14 @@
           "sourceMeta": "Benin City Architectural Sketch, 1897",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 57.52,
-          "durSec": 15.36,
+          "startSec": 73.55,
+          "durSec": 17.64,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 56,
-          "originY": 62,
-          "subtitle": "Look along those orderly fenced courtyard avenues! Ewuare wore crimson coral crowns, started annual Igue feasts, and organised forty specialist craft guilds inside neat quarters."
+          "originX": 54,
+          "originY": 60,
+          "subtitle": "Straight red-clay walls framed neat courtyard homes and shady verandahs across the capital. Ewuare wore crimson coral crowns and began annual Igue feasts. He also set up 40 craft guilds on special streets."
         },
         {
           "id": "b5",
@@ -519,14 +519,14 @@
           "sourceMeta": "Olfert Dapper Panorama, 1668",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 72.88,
-          "durSec": 17.43,
+          "startSec": 91.19,
+          "durSec": 18.12,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step back outside Benin's crowded palace courtyard! Nine gates, clean drained avenues, glowing palm-oil lamps, and forty skilled guilds forged West Africa's planned royal capital."
+          "subtitle": "Oba Eweka's lasting royal line gave Benin steady leadership for centuries. Nine gates, clean drained lanes, palm-oil lamps, and 40 skilled guilds built West Africa's shining golden capital."
         }
       ],
       "quickCheck": [
@@ -561,8 +561,8 @@
           "fb": "Brilliant answer! Forty specialist guilds — including brass-casters, ivory carvers, and leatherworkers — lived on dedicated streets serving the Oba."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l02_cinema.mp3?v=bf5870f4",
-      "durationSec": 90.3
+      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l02_cinema.mp3?v=f4211190",
+      "durationSec": 109.3
     },
     {
       "lessonId": "lesson_3",
@@ -701,13 +701,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.93,
+          "durSec": 15.38,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Walk down Igun Street in Benin City between 1400 and 1700. How did royal artists turn wax, molten brass, ivory, and coral into gleaming history books?"
+          "subtitle": "How did Igun Street artists turn metal, ivory, and coral into royal history? Between 1400 and 1700, palace craftsmen recorded Benin's great deeds in shining art."
         },
         {
           "id": "b1",
@@ -720,14 +720,14 @@
           "sourceMeta": "Benin Brass Plaque Display · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.93,
-          "durSec": 12.59,
+          "startSec": 15.38,
+          "durSec": 19.46,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 52,
+          "originX": 56,
           "originY": 52,
-          "subtitle": "Look closely at those three raised metal figures! Over nine hundred golden brass plaques once hung nailed onto wooden pillars across the Oba's palace."
+          "subtitle": "Rows of golden brass plaques once hung nailed onto tall wooden palace pillars. Over 900 plaques showed proud chiefs, warriors, and musicians in raised metal. Most Benin Bronzes are actually bright copper-and-zinc brass."
         },
         {
           "id": "b2",
@@ -740,14 +740,14 @@
           "sourceMeta": "Natural Beeswax Honeycomb",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.52,
-          "durSec": 14.33,
+          "startSec": 34.84,
+          "durSec": 17.57,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Lost-wax casting began with soft golden beeswax just like this! Artists wrapped wax carvings in damp clay, melted the wax out, and poured glowing brass inside."
+          "subtitle": "Lost-wax casting began with soft golden beeswax carved over a clay core. Next, artists coated the wax in wet clay and baked it dry. As wax melted out, glowing liquid brass poured in."
         },
         {
           "id": "b3",
@@ -760,14 +760,14 @@
           "sourceMeta": "Carved Benin Altar Ivory Tusk",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 42.85,
-          "durSec": 15.68,
+          "startSec": 52.41,
+          "durSec": 19.4,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 78,
           "originY": 56,
-          "subtitle": "Alongside brass plaques, Igbesanmwan carvers covered two-metre elephant tusks in tiny kings, leopards, and drummers! Placed atop brass heads, every spiral recorded palace memory."
+          "subtitle": "Master ivory carvers covered two-metre elephant tusks in tiny kings, leopards, and drummers. Placed atop royal brass heads, each spiral tusk told palace stories. Together, plaques and tusks worked like carved history books."
         },
         {
           "id": "b4",
@@ -780,14 +780,14 @@
           "sourceMeta": "Brass Plaque of Coral-Clad Rulers · CC BY 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 58.53,
-          "durSec": 11.66,
+          "startSec": 71.81,
+          "durSec": 17.2,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 36,
-          "subtitle": "Count the rings stacked right up to their chins! Only the Oba and trusted chiefs could wear scarlet sea coral netted into shimmering shirts and high crowns."
+          "subtitle": "Red coral bead collars stacked up to royal chins on brass plaques. Only the Oba and trusted chiefs could wear scarlet sea coral. Heavy woven bead shirts and tall crowns showed royal power."
         },
         {
           "id": "b5",
@@ -800,14 +800,14 @@
           "sourceMeta": "Benin Brass Plaque Display · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 70.19,
-          "durSec": 15.5,
+          "startSec": 89.01,
+          "durSec": 17.73,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step back along Igun Street's glowing brass wall! Cracking open each baked clay mould revealed one-of-a-kind treasures showcasing centuries of West African genius."
+          "subtitle": "Every baked clay mould had to be cracked open to free the cool brass. That meant each of Benin's 900 plaques was completely unique. Igun Street art preserved centuries of Edo genius."
         }
       ],
       "quickCheck": [
@@ -842,8 +842,8 @@
           "fb": "Spot on! Mounted on courtyard pillars, plaques worked like visual history books displaying battles, ceremonies, and royal lineage."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l03_cinema.mp3?v=ac947515",
-      "durationSec": 85.7
+      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l03_cinema.mp3?v=69684f4b",
+      "durationSec": 106.7
     },
     {
       "lessonId": "lesson_4",
@@ -982,13 +982,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 13.82,
+          "durSec": 14.32,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Explore Golden Age Benin between 1500 and 1700. What united grand royal ceremonies inside the palace with everyday life in forest villages?"
+          "subtitle": "What was life like inside the Oba's court and Edo rainforest villages? Between 1500 and 1700, sacred palace beliefs and busy village farms thrived side by side."
         },
         {
           "id": "b1",
@@ -996,19 +996,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg",
-          "caption": "Zooming onto hammered circle spots across the brass leopard's shoulder and snarling jaws.",
+          "caption": "Close view of hammered circle spots across the brass leopard's shoulder and snarling jaws.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Royal Brass Leopard Sculpture",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 13.82,
-          "durSec": 14.94,
+          "startSec": 14.32,
+          "durSec": 18.01,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 24,
-          "originY": 28,
-          "subtitle": "Zoom onto those bared bronze teeth and gleaming hammered spots! People called the king Leopard of the House, linking his strength to sea-god Olokun's coiled mudfish."
+          "originX": 28,
+          "originY": 32,
+          "subtitle": "Fierce bronze teeth and hammered circle spots marked the royal palace leopard. Edo singers called the king Leopard of the House. Coiled mudfish also linked the Oba to Olokun, god of the sea."
         },
         {
           "id": "b2",
@@ -1021,14 +1021,14 @@
           "sourceMeta": "Benin Royal Brass Leopard · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.76,
-          "durSec": 14.84,
+          "startSec": 32.33,
+          "durSec": 19.49,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 68,
-          "originY": 42,
-          "subtitle": "Strong women helped guide Golden Age Benin! Oba Esigie honoured his wise strategist mother Idia as Benin's first Iyoba, awarding her a palace at Uselu."
+          "originX": 60,
+          "originY": 44,
+          "subtitle": "Wise women shaped Benin's Golden Age alongside warrior kings. Oba Esigie honoured his brave mother Idia as Benin's first Iyoba, or Queen Mother. She received her own palace at Uselu and a carved ivory mask."
         },
         {
           "id": "b3",
@@ -1041,14 +1041,14 @@
           "sourceMeta": "Ancestral Altar, Benin City (1891)",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 43.6,
-          "durSec": 17.25,
+          "startSec": 51.82,
+          "durSec": 18.38,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 58,
-          "subtitle": "This rare 1891 photograph captures a real sacred ancestral altar! Tall carved ivory tusks rose from gleaming brass heads while square eroro bells called ancestors home."
+          "originY": 56,
+          "subtitle": "A rare photograph from May 1891 shows a sacred royal altar in Benin City. Tall carved ivory tusks rose from gleaming brass heads. Square brass eroro bells rang out to honour past kings."
         },
         {
           "id": "b4",
@@ -1061,14 +1061,14 @@
           "sourceMeta": "West African White Yam Harvest · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 60.85,
-          "durSec": 14.28,
+          "startSec": 70.2,
+          "durSec": 20.16,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Outside palace walls, village families grew huge white yams like these inside red-clay courtyard compounds. Every year everyone wove bright cotton and danced during Igue."
+          "subtitle": "Outside palace walls, village families farmed heaps of huge white yams in forest clearings. Homes had cool red-clay verandahs and open roofs catching rain. Every year everyone wove bright cotton cloth for joyful Igue feasts."
         },
         {
           "id": "b5",
@@ -1081,14 +1081,14 @@
           "sourceMeta": "Royal Brass Leopard Sculpture",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 75.13,
-          "durSec": 14.87,
+          "startSec": 90.36,
+          "durSec": 17.02,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back beside that proud golden leopard! Respect for wise Queen Mother Idia, ancestral shrines, and thriving yam farms bound court and village together."
+          "subtitle": "Sacred leopard and mudfish symbols bound court rituals to everyday village life. Wise Queen Mother Idia, ancestral shrines, and thriving yam harvests sustained Benin's Golden Age."
         }
       ],
       "quickCheck": [
@@ -1123,8 +1123,8 @@
           "fb": "Brilliant answer! Village farmers grew abundant white yams inside clean red-clay compounds and wove fine cotton fabrics."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l04_cinema.mp3?v=01118a09",
-      "durationSec": 90
+      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l04_cinema.mp3?v=d64a8ef9",
+      "durationSec": 107.4
     },
     {
       "lessonId": "lesson_5",
@@ -1263,13 +1263,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.6,
+          "durSec": 14.04,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Sail down the Atlantic coast from 1485 onwards! Why were European visitors and ambassadors amazed by Benin's global trade and wide streets?"
+          "subtitle": "Why were European visitors amazed by Benin's trade and wide streets? From 1485 onwards, ocean ships linked Edo ports with merchants across Europe."
         },
         {
           "id": "b1",
@@ -1277,19 +1277,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_kingdom_of_benin/assets/banner_l5_portuguese_caravel_ships_maritime.jpg",
-          "caption": "Zooming onto ocean caravels sailing between Lisbon and Benin's Gwato port.",
+          "caption": "Close view of ocean caravels sailing between Lisbon and Benin's Gwato port.",
           "sourceTag": "Close Eye",
           "sourceMeta": "16th-Century Lisbon Engraving",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.6,
-          "durSec": 14.68,
+          "startSec": 14.04,
+          "durSec": 20.37,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 22,
+          "originX": 26,
           "originY": 78,
-          "subtitle": "Look closely at those three-masted caravel sailing ships! After Portuguese sailors reached Gwato port in 1485, Benin sent fluent Portuguese-speaking ambassadors right back to Lisbon."
+          "subtitle": "Three-masted caravel ships sailed out from crowded Lisbon harbour toward West Africa. After Portuguese sailors reached Gwato port in 1485, Benin set strict rules. Soon Benin sent envoys who spoke Portuguese back to Lisbon."
         },
         {
           "id": "b2",
@@ -1302,14 +1302,14 @@
           "sourceMeta": "West African Brass Manillas · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 29.28,
-          "durSec": 15.15,
+          "startSec": 34.41,
+          "durSec": 18.48,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 30,
           "originY": 44,
-          "subtitle": "In exchange for spicy Benin pepper and fine cotton cloth, Europeans unloaded heavy brass rings called manillas! Igun Street casters melted them into shining palace plaques."
+          "subtitle": "Benin sold spicy pepper, fine cotton cloth, and carved ivory to European traders. In return, ships unloaded heavy brass rings called manillas. Hot furnaces on Igun Street melted manillas into shining palace plaques."
         },
         {
           "id": "b3",
@@ -1322,14 +1322,14 @@
           "sourceMeta": "Money Cowrie Shell · CC BY-SA 3.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 44.43,
-          "durSec": 12.58,
+          "startSec": 52.89,
+          "durSec": 17.87,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
           "originY": 54,
-          "subtitle": "European ships also brought thousands of glossy white cowrie shells gathered in the Indian Ocean. Tough and impossible to copy, cowries worked smoothly as pocket cash!"
+          "subtitle": "Ships also brought thousands of smooth white cowrie shells from the Indian Ocean. Tough and hard to forge, cowrie shells worked like everyday market coins. Shoppers spent strings of bright shells across busy Edo stalls."
         },
         {
           "id": "b4",
@@ -1342,14 +1342,14 @@
           "sourceMeta": "Olfert Dapper Royal Procession, 1668",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 57.01,
-          "durSec": 19.32,
+          "startSec": 70.76,
+          "durSec": 20.19,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 54,
           "originY": 44,
-          "subtitle": "In 1668, Dutch writer Olfert Dapper amazed European readers! He praised Benin's thirty straight 120-foot avenues, shining polished clay walls, and palace vast as Dutch Haarlem."
+          "subtitle": "In 1668, Dutch writer Olfert Dapper amazed readers with grand accounts of royal processions. He praised 30 straight streets over 120 feet wide and walls polished like glass. Benin's palace matched the entire Dutch town of Haarlem."
         },
         {
           "id": "b5",
@@ -1362,14 +1362,14 @@
           "sourceMeta": "16th-Century Lisbon Engraving",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 76.33,
-          "durSec": 16.05,
+          "startSec": 90.95,
+          "durSec": 18.2,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across Lisbon's busy seafront! For four centuries Benin traded as proud diplomatic equals, turning imported manillas into immortal brass art."
+          "subtitle": "For nearly four centuries, Benin traded as proud equals with Lisbon and Dutch ports. Imported brass manillas fuelled Igun Street art, while wide avenues dazzled European visitors."
         }
       ],
       "quickCheck": [
@@ -1404,8 +1404,8 @@
           "fb": "Yes! Dapper described clean, wide boulevards and shining clay walls that outshone many cramped European towns."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l05_cinema.mp3?v=5e14604a",
-      "durationSec": 92.4
+      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l05_cinema.mp3?v=83e5d02b",
+      "durationSec": 109.2
     },
     {
       "lessonId": "lesson_6",
@@ -1544,13 +1544,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.19,
+          "durSec": 13.88,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Travel from 1897 right to modern Nigeria today. Why did Britain invade Benin in 1897, and why are museums returning looted bronzes home?"
+          "subtitle": "Why did Britain invade Benin in 1897, and why are bronzes coming back today? Pride and royal life still glow inside Benin City."
         },
         {
           "id": "b1",
@@ -1563,14 +1563,14 @@
           "sourceMeta": "Royal Palace, Benin City, Nigeria · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.19,
-          "durSec": 11.8,
+          "startSec": 13.88,
+          "durSec": 19.17,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 74,
-          "originY": 58,
-          "subtitle": "Look under that white columned portico in Benin City today! Dressed in ceremonial white robes, palace officials still gather around Oba Ewuare II."
+          "originY": 56,
+          "subtitle": "Beneath tall white pillars at the palace, elders gather in crisp white robes. Here, Oba Ewuare II leads living Edo life and annual Igue feasts. Yet a fierce clash in 1897 shook the whole kingdom."
         },
         {
           "id": "b2",
@@ -1583,14 +1583,14 @@
           "sourceMeta": "British Expedition Illustration, 1897",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 25.99,
-          "durSec": 16.47,
+          "startSec": 33.05,
+          "durSec": 19.89,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 52,
-          "subtitle": "Trouble struck in 1897 over palm-oil and rubber trade! After British officials marched in during sacred Igue rituals and fighting erupted, 1,200 soldiers invaded Benin."
+          "subtitle": "By the 1890s, Britain wanted rich palm oil and rubber without royal taxes. Fighting broke out when uninvited British visitors marched in during sacred Igue rites. In February 1897, 1,200 British troops invaded Benin."
         },
         {
           "id": "b3",
@@ -1603,14 +1603,14 @@
           "sourceMeta": "Looted Palace Bronzes Photograph, 1897",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 42.46,
-          "durSec": 13.95,
+          "startSec": 52.94,
+          "durSec": 20.49,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 58,
-          "subtitle": "Troops exiled Oba Ovonramwen and stripped over four thousand sacred artworks from the burned palace! Auctioned in London, bronzes scattered across 160 world museums."
+          "subtitle": "British troops sent Oba Ovonramwen into exile and burned the grand royal palace. Soldiers stripped over 4,000 brass plaques and ivories from walls and shrines. London sales spread those works across 160 world museums."
         },
         {
           "id": "b4",
@@ -1623,14 +1623,14 @@
           "sourceMeta": "National Museum, Benin City · CC BY-SA 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 56.41,
-          "durSec": 14.35,
+          "startSec": 73.43,
+          "durSec": 20.08,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 44,
-          "subtitle": "Today museums from London's Horniman to Cambridge and Germany are returning looted bronzes home! Right outside on Igun Street, descendant families still cast glowing brass."
+          "subtitle": "Today, Benin City National Museum welcomes home returning royal treasures. Restitution brings looted bronzes back from London's Horniman, Cambridge, and Germany. Out on Igun Street, family casters still pour glowing brass."
         },
         {
           "id": "b5",
@@ -1643,14 +1643,14 @@
           "sourceMeta": "Royal Palace, Benin City, Nigeria · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 70.76,
-          "durSec": 16.54,
+          "startSec": 93.51,
+          "durSec": 16.09,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across sunlit modern Benin City! From AD 900 red-clay Iya walls to returning treasures today, Edo's proud thousand-year story beats stronger than ever."
+          "subtitle": "From AD 900 red Iya walls to returning treasures today, Benin's story lives on. Living craft and restitution link young people to a thousand years of pride."
         }
       ],
       "quickCheck": [
@@ -1685,8 +1685,8 @@
           "fb": "Wonderful! Visitors to UNESCO-listed Igun Street can still watch brass-casters carving beeswax and pouring molten brass today!"
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l06_cinema.mp3?v=316801b3",
-      "durationSec": 87.3
+      "audio": "/audio/visual_sheets/ks2_kingdom_of_benin/l06_cinema.mp3?v=7a7519c1",
+      "durationSec": 109.6
     }
   ]
 }

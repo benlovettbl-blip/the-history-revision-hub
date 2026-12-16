@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_kingdom_of_benin",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -138,13 +138,13 @@
           "sourceTag": "Rainforest Region",
           "sourceMeta": "Southern Nigerian Rainforest",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step into southern Nigeria's tropical rainforest around AD 900. How did Edo communities build a mighty kingdom beneath these towering emerald trees?",
-          "ttsText": "Step into southern Nigeria's tropical rainforest around 900 A D. How did EH-doh communities build a mighty kingdom beneath these towering emerald trees?"
+          "text": "How did Edo communities build a vast rainforest kingdom by AD 900? Mist drifts across lush emerald hills in modern southern Nigeria.",
+          "ttsText": "How did EH-doh communities build a vast rainforest kingdom by AD nine hundred? <short pause> Mist drifts across lush emerald hills in modern southern Nigeria."
         },
         {
           "id": "b1",
@@ -158,10 +158,10 @@
           "sourceMeta": "Southern Nigerian Rainforest",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 46,
-          "originY": 54,
-          "text": "Look into that sea of green treetops! <short pause> Thirty-one early Ogiso rulers, called Kings of the Sky, governed Edo farming towns rich in yams and palm oil.",
-          "ttsText": "Look into that sea of green treetops! <short pause> Thirty-one early Oh-GEE-soh rulers, called Kings of the Sky, governed EH-doh farming towns rich in yams and palm oil."
+          "originX": 50,
+          "originY": 56,
+          "text": "Tall green treetops rise above rich forest clearings. Here, 31 early Ogiso kings, meaning Kings of the Sky, ruled farming towns. Families grew white yams and harvested bright palm oil.",
+          "ttsText": "Tall green treetops rise above rich forest clearings. <short pause> Here, thirty-one early oh-ghee-soh kings, meaning Kings of the Sky, ruled farming towns. Families grew white yams and harvested bright palm oil."
         },
         {
           "id": "b2",
@@ -178,8 +178,8 @@
           "driftScale": 1.13,
           "originX": 44,
           "originY": 50,
-          "text": "Check our detective map carefully! Historic Benin sat inside Edo State in modern Nigeria, connected by savanna trails and river ports rather than today's country of Benin.",
-          "ttsText": "Check our detective map carefully! Historic Benin sat inside EH-doh State in modern Nigeria, connected by savanna trails and river ports rather than today's country of Benin."
+          "text": "Historic Benin sat inside Edo State in southern Nigeria. It was not the modern country called Benin further west. Busy paths linked Edo forest towns to river ports and savanna trails.",
+          "ttsText": "Historic Benin sat inside EH-doh State in southern Nigeria. <short pause> It was not the modern country called Benin further west. Busy paths linked EH-doh forest towns to river ports and savanna trails."
         },
         {
           "id": "b3",
@@ -196,8 +196,8 @@
           "driftScale": 1.13,
           "originX": 30,
           "originY": 48,
-          "text": "Using iron hoes and reed baskets, Edo workers dug 16,000 kilometres of deep Iya moats! Sun-baked red-clay ramparts stretched four times further than China's Great Wall.",
-          "ttsText": "Using iron hoes and reed baskets, EH-doh workers dug 16,000 kilometres of deep EE-yah moats! Sun-baked red-clay ramparts stretched four times further than China's Great Wall."
+          "text": "With iron hoes and woven baskets, Edo diggers built 16,000 kilometres of deep Iya moats. Sun-baked red clay walls towered beside shaded lanes. Together, those walls stretched four times further than China's Great Wall.",
+          "ttsText": "With iron hoes and woven baskets, EH-doh diggers built sixteen thousand kilometres of deep EE-yah moats. <short pause> Sun-baked red clay walls towered beside shaded lanes. Together, those walls stretched four times further than China's Great Wall."
         },
         {
           "id": "b4",
@@ -212,10 +212,10 @@
           "graphicIdx": 3,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 78,
+          "originX": 72,
           "originY": 48,
-          "text": "At that exact time around AD 900, Anglo-Saxon Britain built small thatched wooden halls like these. Meanwhile Edo united over five hundred settlements behind giant red ramparts!",
-          "ttsText": "At that exact time around 900 A D, Anglo-Saxon Britain built small thatched wooden halls like these. Meanwhile EH-doh united over five hundred settlements behind giant red ramparts!"
+          "text": "Meanwhile around AD 900, Anglo-Saxon Britain built small thatched wooden halls at places like West Stow. Across the sea, Edo united over 500 towns behind giant red-earth ramparts.",
+          "ttsText": "Meanwhile around AD nine hundred, Anglo-Saxon Britain built small thatched wooden halls at places like West Stow. <short pause> Across the sea, EH-doh united over five hundred towns behind giant red-earth ramparts."
         },
         {
           "id": "b5",
@@ -232,8 +232,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Fly back above Nigeria's rainforest canopy! <short pause> Rich yam farming, smart teamwork, and 16,000 kilometres of hand-dug Iya walls turned early Edo into an engineering wonder.",
-          "ttsText": "Fly back above Nigeria's rainforest canopy! <short pause> Rich yam farming, smart teamwork, and 16,000 kilometres of hand-dug EE-yah walls turned early EH-doh into an engineering wonder."
+          "text": "Rich yam harvests and teamwork turned southern Nigeria's forests into a mighty kingdom. Hand-dug across 16,000 kilometres, Benin's red Iya walls stood as a wonder of the world.",
+          "ttsText": "Rich yam harvests and teamwork turned southern Nigeria's forests into a mighty kingdom. <short pause> Hand-dug across sixteen thousand kilometres, Benin's red EE-yah walls stood as a wonder of the world."
         }
       ],
       "quickCheck": [
@@ -405,13 +405,13 @@
           "sourceTag": "Historic Print",
           "sourceMeta": "Olfert Dapper Panorama, 1668",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Enter Benin City between AD 1180 and 1500. How did Oba Ewuare the Great turn a forest town into West Africa's shining golden capital?",
-          "ttsText": "Enter Benin City between 1180 and 1500 A D. How did OH-bah Eh-WAH-ray the Great turn a forest town into West Africa's shining golden capital?"
+          "text": "How did Oba Ewuare turn Benin City into a golden capital? Between AD 1180 and 1500, grand walled palaces and bustling streets rose inside the forest.",
+          "ttsText": "How did OH-bah Eh-WAH-ray turn Benin City into a golden capital? <short pause> Between AD eleven eighty and fifteen hundred, grand walled palaces and bustling streets rose inside the forest."
         },
         {
           "id": "b1",
@@ -420,15 +420,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
-          "caption": "Zooming onto tall palace spires topped with cast-brass ibis birds.",
+          "caption": "Close view of tall palace spires topped with cast-brass ibis birds.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Olfert Dapper Panorama, 1668",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 18,
-          "originY": 42,
-          "text": "Zoom onto those steep pointed palace roofs! <short pause> Cast-brass birds glinted on top of tall timber spires behind Benin's high red-earth walls.",
-          "ttsText": "Zoom onto those steep pointed palace roofs! <short pause> Cast-brass birds glinted on top of tall timber spires behind Benin's high red-earth walls."
+          "originX": 22,
+          "originY": 40,
+          "text": "Steep wooden palace roofs rose high behind sturdy red-earth walls. Gleaming cast-brass birds perched proudly atop tall spires. Drummers and royal guards marched through wide courtyards below.",
+          "ttsText": "Steep wooden palace roofs rose high behind sturdy red-earth walls. <short pause> Gleaming cast-brass birds perched proudly atop tall spires. Drummers and royal guards marched through wide courtyards below."
         },
         {
           "id": "b2",
@@ -445,8 +445,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 46,
-          "text": "Around AD 1180, elders invited Prince Oranmiyan from sacred Ife. His son became Oba Eweka I, launching an unbroken royal Oba dynasty lasting over 800 years.",
-          "ttsText": "Around 1180 A D, elders invited Prince Oh-rahn-MEE-yahn from sacred EE-fay. His son became OH-bah Eh-WAY-kah the First, launching an unbroken royal dynasty lasting over 800 years."
+          "text": "Around AD 1180, elders asked sacred Ife for strong royal leadership. Prince Oranmiyan travelled south, and his son became Oba Eweka I. That royal family has ruled Benin for over 800 years.",
+          "ttsText": "Around AD eleven eighty, elders asked sacred EE-feh for strong royal leadership. <short pause> Prince Oh-rahn-MEE-yahn travelled south, and his son became OH-bah Eh-WAY-kah the First. That royal family has ruled Benin for over eight hundred years."
         },
         {
           "id": "b3",
@@ -462,9 +462,9 @@
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
-          "originY": 42,
-          "text": "From 1440, Oba Ewuare redesigned Benin with nine strong gates and rainwater street drains. Pressed palm-oil lamps lit wide avenues long before London had street lighting!",
-          "ttsText": "From 1440, OH-bah Eh-WAH-ray redesigned Benin with nine strong gates and rainwater street drains. Pressed palm-oil lamps lit wide avenues long before London had street lighting!"
+          "originY": 44,
+          "text": "From 1440, Oba Ewuare rebuilt Benin City with nine strong gates and rainwater drains. Rich orange oil-palm fruit gave fuel for tall street lamps. Glowing torches lit wide avenues long before London had street lights.",
+          "ttsText": "From fourteen forty, OH-bah Eh-WAH-ray rebuilt Benin City with nine strong gates and rainwater drains. <short pause> Rich orange oil-palm fruit gave fuel for tall street lamps. Glowing torches lit wide avenues long before London had street lights."
         },
         {
           "id": "b4",
@@ -479,10 +479,10 @@
           "graphicIdx": 3,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 56,
-          "originY": 62,
-          "text": "Look along those orderly fenced courtyard avenues! Ewuare wore crimson coral crowns, started annual Igue feasts, and organised forty specialist craft guilds inside neat quarters.",
-          "ttsText": "Look along those orderly fenced courtyard avenues! Eh-WAH-ray wore crimson coral crowns, started annual EE-gway feasts, and organised forty specialist craft guilds inside neat quarters."
+          "originX": 54,
+          "originY": 60,
+          "text": "Straight red-clay walls framed neat courtyard homes and shady verandahs across the capital. Ewuare wore crimson coral crowns and began annual Igue feasts. He also set up 40 craft guilds on special streets.",
+          "ttsText": "Straight red-clay walls framed neat courtyard homes and shady verandahs across the capital. <short pause> Eh-WAH-ray wore crimson coral crowns and began annual EE-gway feasts. He also set up forty craft guilds on special streets."
         },
         {
           "id": "b5",
@@ -499,8 +499,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back outside Benin's crowded palace courtyard! <short pause> Nine gates, clean drained avenues, glowing palm-oil lamps, and forty skilled guilds forged West Africa's planned royal capital.",
-          "ttsText": "Step back outside Benin's crowded palace courtyard! <short pause> Nine gates, clean drained avenues, glowing palm-oil lamps, and forty skilled guilds forged West Africa's planned royal capital."
+          "text": "Oba Eweka's lasting royal line gave Benin steady leadership for centuries. Nine gates, clean drained lanes, palm-oil lamps, and 40 skilled guilds built West Africa's shining golden capital.",
+          "ttsText": "OH-bah Eh-WAY-kah's lasting royal line gave Benin steady leadership for centuries. <short pause> Nine gates, clean drained lanes, palm-oil lamps, and forty skilled guilds built West Africa's shining golden capital."
         }
       ],
       "quickCheck": [
@@ -672,13 +672,13 @@
           "sourceTag": "Palace Plaques",
           "sourceMeta": "Benin Brass Plaque Display",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Walk down Igun Street in Benin City between 1400 and 1700. How did royal artists turn wax, molten brass, ivory, and coral into gleaming history books?",
-          "ttsText": "Walk down EE-goon Street in Benin City between fourteen hundred and seventeen hundred. How did royal artists turn wax, molten brass, ivory, and coral into gleaming history books?"
+          "text": "How did Igun Street artists turn metal, ivory, and coral into royal history? Between 1400 and 1700, palace craftsmen recorded Benin's great deeds in shining art.",
+          "ttsText": "How did Ee-GOON Street artists turn metal, ivory, and coral into royal history? <short pause> Between fourteen hundred and seventeen hundred, palace craftsmen recorded Benin's great deeds in shining art."
         },
         {
           "id": "b1",
@@ -692,10 +692,10 @@
           "sourceMeta": "Benin Brass Plaque Display",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 52,
+          "originX": 56,
           "originY": 52,
-          "text": "Look closely at those three raised metal figures! <short pause> Over nine hundred golden brass plaques once hung nailed onto wooden pillars across the Oba's palace.",
-          "ttsText": "Look closely at those three raised metal figures! <short pause> Over nine hundred golden brass plaques once hung nailed onto wooden pillars across the OH-bah's palace."
+          "text": "Rows of golden brass plaques once hung nailed onto tall wooden palace pillars. Over 900 plaques showed proud chiefs, warriors, and musicians in raised metal. Most Benin Bronzes are actually bright copper-and-zinc brass.",
+          "ttsText": "Rows of golden brass plaques once hung nailed onto tall wooden palace pillars. <short pause> Over nine hundred plaques showed proud chiefs, warriors, and musicians in raised metal. Most Benin Bronzes are actually bright copper-and-zinc brass."
         },
         {
           "id": "b2",
@@ -712,8 +712,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "text": "Lost-wax casting began with soft golden beeswax just like this! Artists wrapped wax carvings in damp clay, melted the wax out, and poured glowing brass inside.",
-          "ttsText": "Lost-wax casting began with soft golden beeswax just like this! Artists wrapped wax carvings in damp clay, melted the wax out, and poured glowing brass inside."
+          "text": "Lost-wax casting began with soft golden beeswax carved over a clay core. Next, artists coated the wax in wet clay and baked it dry. As wax melted out, glowing liquid brass poured in.",
+          "ttsText": "Lost-wax casting began with soft golden beeswax carved over a clay core. <short pause> Next, artists coated the wax in wet clay and baked it dry. As wax melted out, glowing liquid brass poured in."
         },
         {
           "id": "b3",
@@ -730,8 +730,8 @@
           "driftScale": 1.13,
           "originX": 78,
           "originY": 56,
-          "text": "Alongside brass plaques, Igbesanmwan carvers covered two-metre elephant tusks in tiny kings, leopards, and drummers! Placed atop brass heads, every spiral recorded palace memory.",
-          "ttsText": "Alongside brass plaques, master ivory carvers covered two-metre elephant tusks in tiny kings, leopards, and drummers! Placed atop brass heads, every spiral recorded palace memory."
+          "text": "Master ivory carvers covered two-metre elephant tusks in tiny kings, leopards, and drummers. Placed atop royal brass heads, each spiral tusk told palace stories. Together, plaques and tusks worked like carved history books.",
+          "ttsText": "Master ivory carvers covered two-metre elephant tusks in tiny kings, leopards, and drummers. <short pause> Placed atop royal brass heads, each spiral tusk told palace stories. Together, plaques and tusks worked like carved history books."
         },
         {
           "id": "b4",
@@ -748,8 +748,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 36,
-          "text": "Count the rings stacked right up to their chins! Only the Oba and trusted chiefs could wear scarlet sea coral netted into shimmering shirts and high crowns.",
-          "ttsText": "Count the rings stacked right up to their chins! Only the OH-bah and trusted chiefs could wear scarlet sea coral netted into shimmering shirts and high crowns."
+          "text": "Red coral bead collars stacked up to royal chins on brass plaques. Only the Oba and trusted chiefs could wear scarlet sea coral. Heavy woven bead shirts and tall crowns showed royal power.",
+          "ttsText": "Red coral bead collars stacked up to royal chins on brass plaques. <short pause> Only the OH-bah and trusted chiefs could wear scarlet sea coral. Heavy woven bead shirts and tall crowns showed royal power."
         },
         {
           "id": "b5",
@@ -766,8 +766,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back along Igun Street's glowing brass wall! <short pause> Cracking open each baked clay mould revealed one-of-a-kind treasures showcasing centuries of West African genius.",
-          "ttsText": "Step back along EE-goon Street's glowing brass wall! <short pause> Cracking open each baked clay mould revealed one-of-a-kind treasures showcasing centuries of West African genius."
+          "text": "Every baked clay mould had to be cracked open to free the cool brass. That meant each of Benin's 900 plaques was completely unique. Igun Street art preserved centuries of Edo genius.",
+          "ttsText": "Every baked clay mould had to be cracked open to free the cool brass. <short pause> That meant each of Benin's nine hundred plaques was completely unique. EE-goon Street art preserved centuries of EH-doh genius."
         }
       ],
       "quickCheck": [
@@ -939,13 +939,13 @@
           "sourceTag": "Royal Emblem",
           "sourceMeta": "Royal Brass Leopard Sculpture",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Explore Golden Age Benin between 1500 and 1700. What united grand royal ceremonies inside the palace with everyday life in forest villages?",
-          "ttsText": "Explore Golden Age Benin between fifteen hundred and seventeen hundred. What united grand royal ceremonies inside the palace with everyday life in forest villages?"
+          "text": "What was life like inside the Oba's court and Edo rainforest villages? Between 1500 and 1700, sacred palace beliefs and busy village farms thrived side by side.",
+          "ttsText": "What was life like inside the OH-bah's court and EH-doh rainforest villages? <short pause> Between fifteen hundred and seventeen hundred, sacred palace beliefs and busy village farms thrived side by side."
         },
         {
           "id": "b1",
@@ -954,15 +954,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg",
-          "caption": "Zooming onto hammered circle spots across the brass leopard's shoulder and snarling jaws.",
+          "caption": "Close view of hammered circle spots across the brass leopard's shoulder and snarling jaws.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Royal Brass Leopard Sculpture",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 24,
-          "originY": 28,
-          "text": "Zoom onto those bared bronze teeth and gleaming hammered spots! <short pause> People called the king Leopard of the House, linking his strength to sea-god Olokun's coiled mudfish.",
-          "ttsText": "Zoom onto those bared bronze teeth and gleaming hammered spots! <short pause> People called the king Leopard of the House, linking his strength to sea-god Oh-LOH-koon's coiled mudfish."
+          "originX": 28,
+          "originY": 32,
+          "text": "Fierce bronze teeth and hammered circle spots marked the royal palace leopard. Edo singers called the king Leopard of the House. Coiled mudfish also linked the Oba to Olokun, god of the sea.",
+          "ttsText": "Fierce bronze teeth and hammered circle spots marked the royal palace leopard. <short pause> EH-doh singers called the king Leopard of the House. Coiled mudfish also linked the OH-bah to Oh-LOH-koon, god of the sea."
         },
         {
           "id": "b2",
@@ -977,10 +977,10 @@
           "graphicIdx": 1,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 68,
-          "originY": 42,
-          "text": "Strong women helped guide Golden Age Benin! Oba Esigie honoured his wise strategist mother Idia as Benin's first Iyoba, awarding her a palace at Uselu.",
-          "ttsText": "Strong women helped guide Golden Age Benin! OH-bah Eh-SEE-gee-ay honoured his wise strategist mother Idia as Benin's first Ee-YOH-bah, awarding her a palace at Oo-SAY-loo."
+          "originX": 60,
+          "originY": 44,
+          "text": "Wise women shaped Benin's Golden Age alongside warrior kings. Oba Esigie honoured his brave mother Idia as Benin's first Iyoba, or Queen Mother. She received her own palace at Uselu and a carved ivory mask.",
+          "ttsText": "Wise women shaped Benin's Golden Age alongside warrior kings. <short pause> OH-bah Eh-SEE-gee-ay honoured his brave mother EE-dee-ah as Benin's first Ee-YOH-bah, or Queen Mother. She received her own palace at Oo-SAY-loo and a carved ivory mask."
         },
         {
           "id": "b3",
@@ -996,9 +996,9 @@
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 58,
-          "text": "This rare 1891 photograph captures a real sacred ancestral altar! Tall carved ivory tusks rose from gleaming brass heads while square eroro bells called ancestors home.",
-          "ttsText": "This rare 1891 photograph captures a real sacred ancestral altar! Tall carved ivory tusks rose from gleaming brass heads while square eh-ROH-roh bells called ancestors home."
+          "originY": 56,
+          "text": "A rare photograph from May 1891 shows a sacred royal altar in Benin City. Tall carved ivory tusks rose from gleaming brass heads. Square brass eroro bells rang out to honour past kings.",
+          "ttsText": "A rare photograph from May eighteen ninety-one shows a sacred royal altar in Benin City. <short pause> Tall carved ivory tusks rose from gleaming brass heads. Square, brass eh-ROH-roh bells rang out to honour past kings."
         },
         {
           "id": "b4",
@@ -1015,8 +1015,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "text": "Outside palace walls, village families grew huge white yams like these inside red-clay courtyard compounds. Every year everyone wove bright cotton and danced during Igue.",
-          "ttsText": "Outside palace walls, village families grew huge white yams like these inside red-clay courtyard compounds. Every year everyone wove bright cotton and danced during EE-gway."
+          "text": "Outside palace walls, village families farmed heaps of huge white yams in forest clearings. Homes had cool red-clay verandahs and open roofs catching rain. Every year everyone wove bright cotton cloth for joyful Igue feasts.",
+          "ttsText": "Outside palace walls, village families farmed heaps of huge white yams in forest clearings. <short pause> Homes had cool red-clay verandahs and open roofs catching rain. Every year everyone wove bright cotton cloth for joyful EE-gway feasts."
         },
         {
           "id": "b5",
@@ -1033,8 +1033,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back beside that proud golden leopard! <short pause> Respect for wise Queen Mother Idia, ancestral shrines, and thriving yam farms bound court and village together.",
-          "ttsText": "Pull back beside that proud golden leopard! <short pause> Respect for wise Queen Mother Idia, ancestral shrines, and thriving yam farms bound court and village together."
+          "text": "Sacred leopard and mudfish symbols bound court rituals to everyday village life. Wise Queen Mother Idia, ancestral shrines, and thriving yam harvests sustained Benin's Golden Age.",
+          "ttsText": "Sacred leopard and mudfish symbols bound court rituals to everyday village life. <short pause> Wise Queen Mother EE-dee-ah, ancestral shrines, and thriving yam harvests sustained Benin's Golden Age."
         }
       ],
       "quickCheck": [
@@ -1206,13 +1206,13 @@
           "sourceTag": "Ocean Harbour",
           "sourceMeta": "16th-Century Lisbon Engraving",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Sail down the Atlantic coast from 1485 onwards! Why were European visitors and ambassadors amazed by Benin's global trade and wide streets?",
-          "ttsText": "Sail down the Atlantic coast from 1485 onwards! Why were European visitors and ambassadors amazed by Benin's global trade and wide streets?"
+          "text": "Why were European visitors amazed by Benin's trade and wide streets? From 1485 onwards, ocean ships linked Edo ports with merchants across Europe.",
+          "ttsText": "Why were European visitors amazed by Benin's trade and wide streets? <short pause> From fourteen eighty-five onwards, ocean ships linked EH-doh ports with merchants across Europe."
         },
         {
           "id": "b1",
@@ -1221,15 +1221,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_kingdom_of_benin/assets/banner_l5_portuguese_caravel_ships_maritime.jpg",
-          "caption": "Zooming onto ocean caravels sailing between Lisbon and Benin's Gwato port.",
+          "caption": "Close view of ocean caravels sailing between Lisbon and Benin's Gwato port.",
           "sourceTag": "Close Eye",
           "sourceMeta": "16th-Century Lisbon Engraving",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 22,
+          "originX": 26,
           "originY": 78,
-          "text": "Look closely at those three-masted caravel sailing ships! <short pause> After Portuguese sailors reached Gwato port in 1485, Benin sent fluent Portuguese-speaking ambassadors right back to Lisbon.",
-          "ttsText": "Look closely at those three-masted caravel sailing ships! <short pause> After Portuguese sailors reached GWAH-toh port in 1485, Benin sent fluent Portuguese-speaking ambassadors right back to Lisbon."
+          "text": "Three-masted caravel ships sailed out from crowded Lisbon harbour toward West Africa. After Portuguese sailors reached Gwato port in 1485, Benin set strict rules. Soon Benin sent envoys who spoke Portuguese back to Lisbon.",
+          "ttsText": "Three-masted caravel ships sailed out from crowded Lisbon harbour toward West Africa. <short pause> After Portuguese sailors reached GWAH-toh port in fourteen eighty-five, Benin set strict rules. Soon Benin sent envoys who spoke Portuguese back to Lisbon."
         },
         {
           "id": "b2",
@@ -1246,8 +1246,8 @@
           "driftScale": 1.13,
           "originX": 30,
           "originY": 44,
-          "text": "In exchange for spicy Benin pepper and fine cotton cloth, Europeans unloaded heavy brass rings called manillas! Igun Street casters melted them into shining palace plaques.",
-          "ttsText": "In exchange for spicy Benin pepper and fine cotton cloth, Europeans unloaded heavy brass rings called mah-NIL-ahs! EE-goon Street casters melted them into shining palace plaques."
+          "text": "Benin sold spicy pepper, fine cotton cloth, and carved ivory to European traders. In return, ships unloaded heavy brass rings called manillas. Hot furnaces on Igun Street melted manillas into shining palace plaques.",
+          "ttsText": "Benin sold spicy pepper, fine cotton cloth, and carved ivory to European traders. <short pause> In return, ships unloaded heavy brass rings called mah-NIL-ahs. Hot furnaces on EE-goon Street melted mah-NIL-ahs into shining palace plaques."
         },
         {
           "id": "b3",
@@ -1264,8 +1264,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 54,
-          "text": "European ships also brought thousands of glossy white cowrie shells gathered in the Indian Ocean. Tough and impossible to copy, cowries worked smoothly as pocket cash!",
-          "ttsText": "European ships also brought thousands of glossy white KOW-ree shells gathered in the Indian Ocean. Tough and impossible to copy, KOW-rees worked smoothly as pocket cash!"
+          "text": "Ships also brought thousands of smooth white cowrie shells from the Indian Ocean. Tough and hard to forge, cowrie shells worked like everyday market coins. Shoppers spent strings of bright shells across busy Edo stalls.",
+          "ttsText": "Ships also brought thousands of smooth white KOW-ree shells from the Indian Ocean. <short pause> Tough and hard to forge, KOW-ree shells worked like everyday market coins. Shoppers spent strings of bright shells across busy EH-doh stalls."
         },
         {
           "id": "b4",
@@ -1282,8 +1282,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 44,
-          "text": "In 1668, Dutch writer Olfert Dapper amazed European readers! He praised Benin's thirty straight 120-foot avenues, shining polished clay walls, and palace vast as Dutch Haarlem.",
-          "ttsText": "In 1668, Dutch writer Olfert Dapper amazed European readers! He praised Benin's thirty straight 120-foot avenues, shining polished clay walls, and palace vast as Dutch Haarlem."
+          "text": "In 1668, Dutch writer Olfert Dapper amazed readers with grand accounts of royal processions. He praised 30 straight streets over 120 feet wide and walls polished like glass. Benin's palace matched the entire Dutch town of Haarlem.",
+          "ttsText": "In sixteen sixty-eight, Dutch writer Olfert Dapper amazed readers with grand accounts of royal processions. <short pause> He praised thirty straight streets over one hundred and twenty feet wide and walls polished like glass. Benin's palace matched the entire Dutch town of HAR-lem."
         },
         {
           "id": "b5",
@@ -1300,8 +1300,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across Lisbon's busy seafront! <short pause> For four centuries Benin traded as proud diplomatic equals, turning imported manillas into immortal brass art.",
-          "ttsText": "Pull back across Lisbon's busy seafront! <short pause> For four centuries Benin traded as proud diplomatic equals, turning imported mah-NIL-ahs into immortal brass art."
+          "text": "For nearly four centuries, Benin traded as proud equals with Lisbon and Dutch ports. Imported brass manillas fuelled Igun Street art, while wide avenues dazzled European visitors.",
+          "ttsText": "For nearly four centuries, Benin traded as proud equals with Lisbon and Dutch ports. <short pause> Imported brass mah-NIL-ahs fuelled EE-goon Street art, while wide avenues dazzled European visitors."
         }
       ],
       "quickCheck": [
@@ -1473,13 +1473,13 @@
           "sourceTag": "Living Palace",
           "sourceMeta": "Royal Palace, Benin City, Nigeria",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Travel from 1897 right to modern Nigeria today. Why did Britain invade Benin in 1897, and why are museums returning looted bronzes home?",
-          "ttsText": "Travel from 1897 right to modern Nigeria today. Why did Britain invade Benin in 1897, and why are museums returning looted bronzes home?"
+          "text": "Why did Britain invade Benin in 1897, and why are bronzes coming back today? Pride and royal life still glow inside Benin City.",
+          "ttsText": "Why did Britain invade Benin in eighteen ninety-seven, and why are bronzes coming back today? <short pause> Pride and royal life still glow inside Benin City."
         },
         {
           "id": "b1",
@@ -1494,9 +1494,9 @@
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 74,
-          "originY": 58,
-          "text": "Look under that white columned portico in Benin City today! <short pause> Dressed in ceremonial white robes, palace officials still gather around Oba Ewuare II.",
-          "ttsText": "Look under that white columned portico in Benin City today! <short pause> Dressed in ceremonial white robes, palace officials still gather around OH-bah Eh-WAH-ray the Second."
+          "originY": 56,
+          "text": "Beneath tall white pillars at the palace, elders gather in crisp white robes. Here, Oba Ewuare II leads living Edo life and annual Igue feasts. Yet a fierce clash in 1897 shook the whole kingdom.",
+          "ttsText": "Beneath tall white pillars at the palace, elders gather in crisp white robes. <short pause> Here, OH-bah Eh-WAH-ray the Second leads living EH-doh life and annual EE-gway feasts. Yet a fierce clash in eighteen ninety-seven shook the whole kingdom."
         },
         {
           "id": "b2",
@@ -1513,8 +1513,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 52,
-          "text": "Trouble struck in 1897 over palm-oil and rubber trade! After British officials marched in during sacred Igue rituals and fighting erupted, 1,200 soldiers invaded Benin.",
-          "ttsText": "Trouble struck in 1897 over palm-oil and rubber trade! After British officials marched in during sacred EE-gway rituals and fighting erupted, 1,200 soldiers invaded Benin."
+          "text": "By the 1890s, Britain wanted rich palm oil and rubber without royal taxes. Fighting broke out when uninvited British visitors marched in during sacred Igue rites. In February 1897, 1,200 British troops invaded Benin.",
+          "ttsText": "By the eighteen nineties, Britain wanted rich palm oil and rubber without royal taxes. <short pause> Fighting broke out when uninvited British visitors marched in during sacred EE-gway rites. In February eighteen ninety-seven, twelve hundred British troops invaded Benin."
         },
         {
           "id": "b3",
@@ -1531,8 +1531,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 58,
-          "text": "Troops exiled Oba Ovonramwen and stripped over four thousand sacred artworks from the burned palace! Auctioned in London, bronzes scattered across 160 world museums.",
-          "ttsText": "Troops exiled OH-bah Oh-von-RAHM-wen and stripped over four thousand sacred artworks from the burned palace! Auctioned in London, bronzes scattered across 160 world museums."
+          "text": "British troops sent Oba Ovonramwen into exile and burned the grand royal palace. Soldiers stripped over 4,000 brass plaques and ivories from walls and shrines. London sales spread those works across 160 world museums.",
+          "ttsText": "British troops sent OH-bah Oh-von-RAHM-wen into exile and burned the grand royal palace. <short pause> Soldiers stripped over four thousand brass plaques and ivories from walls and shrines. London sales spread those works across one hundred and sixty world museums."
         },
         {
           "id": "b4",
@@ -1549,8 +1549,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 44,
-          "text": "Today museums from London's Horniman to Cambridge and Germany are returning looted bronzes home! Right outside on Igun Street, descendant families still cast glowing brass.",
-          "ttsText": "Today museums from London's Horniman to Cambridge and Germany are returning looted bronzes home! Right outside on EE-goon Street, descendant families still cast glowing brass."
+          "text": "Today, Benin City National Museum welcomes home returning royal treasures. Restitution brings looted bronzes back from London's Horniman, Cambridge, and Germany. Out on Igun Street, family casters still pour glowing brass.",
+          "ttsText": "Today, Benin City National Museum welcomes home returning royal treasures. <short pause> Restitution brings looted bronzes back from London's Horniman, Cambridge, and Germany. Out on EE-goon Street, family casters still pour glowing brass."
         },
         {
           "id": "b5",
@@ -1567,8 +1567,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across sunlit modern Benin City! <short pause> From AD 900 red-clay Iya walls to returning treasures today, Edo's proud thousand-year story beats stronger than ever.",
-          "ttsText": "Pull back across sunlit modern Benin City! <short pause> From 900 A D red-clay EE-yah walls to returning treasures today, EH-doh's proud thousand-year story beats stronger than ever."
+          "text": "From AD 900 red Iya walls to returning treasures today, Benin's story lives on. Living craft and restitution link young people to a thousand years of pride.",
+          "ttsText": "From AD nine hundred red EE-yah walls to returning treasures today, Benin's story lives on. <short pause> Living craft and restitution link young people to a thousand years of pride."
         }
       ],
       "quickCheck": [

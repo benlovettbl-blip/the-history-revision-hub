@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Cast-brass royal leopard crafted as a fierce symbol of the Oba's palace authority.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Under Oba Esigie and wise Queen Mother Idia, Benin blended sacred court rituals honouring Olokun and royal ancestors with thriving villages growing yams, palm oil, and cotton cloth.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:30</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:47</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_actions","badge":"Sacred Royal Animals","date":"c. AD 1500–1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">KING OF LAND &amp; SEA<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Symbols<\/div>\n          <div class=\"sg-hero-sub\">Sacred <strong class=\"sg-em\">spotted leopards and mudfish<\/strong> showed the Oba's spiritual power<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · FOREST LEOPARD<\/div>\n                <div class=\"sg-action-title\">Swift Courage &amp; Lawful Power<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Called <strong class=\"sg-em\">'Leopard of the House'<\/strong>, rulers even kept tame leopards at court<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · COILED MUDFISH<\/div>\n                <div class=\"sg-action-title\">Linked to Sea-God Olokun<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Fish that breathe on land symbolised crossing between <strong class=\"sg-em\">earth and spirits<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"First Queen Mother","date":"c. AD 1504–1550","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">OBA ESIGIE'S MOTHER<\/div>\n        <div class=\"sg-title\">Queen Mother Idia (First Iyoba)<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Wise diplomat and healer who helped Esigie <strong class=\"sg-em\">defend Benin in war<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HONOURED AT USELU<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Own Palace &amp; Carved Ivory Mask<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Idia's serene <strong class=\"sg-em\">ivory hip mask<\/strong> became an icon of African artistry<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Ancestral Altars","date":"Sacred Shrines","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HONOURING PAST OBAS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Brass &amp; Ivory<\/div>\n          <div class=\"sg-hero-sub\">Every new king raised an <strong class=\"sg-em\">altar linking living Edo to ancestors<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Commemorative Heads:<\/strong> ivory tusks rose directly out of cast <strong class=\"sg-em\">brass Oba heads<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Ringing Bells:<\/strong> square brass <strong class=\"sg-em\">eroro bells<\/strong> called ancestor spirits during ceremonies<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Everyday Edo Villages","date":"Outside the Palace","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RAINFOREST FARMS<\/div>\n              <div class=\"sg-strip-title\">White Yams, Kola &amp; Pepper<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Families farmed fertile clearings while <strong class=\"sg-em\">protecting forest shade<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CLAY COMPOUNDS<\/div>\n              <div class=\"sg-strip-title\">Cool Red-Clay Verandahs<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Houses had <strong class=\"sg-em\">sunlit open impluvia<\/strong> catching clean monsoon rainwater<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">IGUE FESTIVAL<\/div>\n              <div class=\"sg-strip-title\">Weaving, Drums &amp; Renewal<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Edo villagers wore crisp <strong class=\"sg-em\">cotton cloth<\/strong> and danced at Igue feasts<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">BELIEFS<\/div>\n                <div class=\"sg-tri-title\">Leopards, Mudfish &amp; Altars<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Royal symbols and <strong class=\"sg-em\">ancestral shrines<\/strong> tied earthly peace to Olokun<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">SACRED RULE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LEADERSHIP<\/div>\n                <div class=\"sg-tri-title\">Idia — Wise First Iyoba<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Oba Esigie and <strong class=\"sg-em\">Queen Mother Idia<\/strong> steered Benin's sixteenth-century peak<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">QUEEN MOTHER<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">VILLAGES<\/div>\n                <div class=\"sg-tri-title\">Yams, Cloth &amp; Proud Feasts<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Hardworking rainforest farms kept the whole kingdom <strong class=\"sg-em\">fed and prosperous<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">GOLDEN AGE<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Under Oba Esigie and wise Queen Mother Idia, Benin blended sacred court rituals honouring Olokun and royal ancestors with thriving villages growing yams, palm oil, and cotton cloth.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_actions","badge":"Sacred Royal Animals","date":"c. AD 1500–1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">KING OF LAND &amp; SEA<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Symbols<\/div>\n          <div class=\"sg-hero-sub\">Sacred <strong class=\"sg-em\">spotted leopards and mudfish<\/strong> showed the Oba's spiritual power<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · FOREST LEOPARD<\/div>\n                <div class=\"sg-action-title\">Swift Courage &amp; Lawful Power<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Called <strong class=\"sg-em\">'Leopard of the House'<\/strong>, rulers even kept tame leopards at court<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · COILED MUDFISH<\/div>\n                <div class=\"sg-action-title\">Linked to Sea-God Olokun<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Fish that breathe on land symbolised crossing between <strong class=\"sg-em\">earth and spirits<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"First Queen Mother","date":"c. AD 1504–1550","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">OBA ESIGIE'S MOTHER<\/div>\n        <div class=\"sg-title\">Queen Mother Idia (First Iyoba)<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Wise diplomat and healer who helped Esigie <strong class=\"sg-em\">defend Benin in war<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HONOURED AT USELU<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Own Palace &amp; Carved Ivory Mask<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Idia's serene <strong class=\"sg-em\">ivory hip mask<\/strong> became an icon of African artistry<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Ancestral Altars","date":"Sacred Shrines","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HONOURING PAST OBAS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Brass &amp; Ivory<\/div>\n          <div class=\"sg-hero-sub\">Every new king raised an <strong class=\"sg-em\">altar linking living Edo to ancestors<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Commemorative Heads:<\/strong> ivory tusks rose directly out of cast <strong class=\"sg-em\">brass Oba heads<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Ringing Bells:<\/strong> square brass <strong class=\"sg-em\">eroro bells<\/strong> called ancestor spirits during ceremonies<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Everyday Edo Villages","date":"Outside the Palace","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RAINFOREST FARMS<\/div>\n              <div class=\"sg-strip-title\">White Yams, Kola &amp; Pepper<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Families farmed fertile clearings while <strong class=\"sg-em\">protecting forest shade<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CLAY COMPOUNDS<\/div>\n              <div class=\"sg-strip-title\">Cool Red-Clay Verandahs<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Houses had <strong class=\"sg-em\">sunlit open impluvia<\/strong> catching clean monsoon rainwater<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">IGUE FESTIVAL<\/div>\n              <div class=\"sg-strip-title\">Weaving, Drums &amp; Renewal<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Edo villagers wore crisp <strong class=\"sg-em\">cotton cloth<\/strong> and danced at Igue feasts<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">BELIEFS<\/div>\n                <div class=\"sg-tri-title\">Leopards, Mudfish &amp; Altars<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Royal symbols and <strong class=\"sg-em\">ancestral shrines<\/strong> tied earthly peace to Olokun<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">SACRED RULE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LEADERSHIP<\/div>\n                <div class=\"sg-tri-title\">Idia — Wise First Iyoba<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Oba Esigie and <strong class=\"sg-em\">Queen Mother Idia<\/strong> steered Benin's sixteenth-century peak<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">QUEEN MOTHER<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">VILLAGES<\/div>\n                <div class=\"sg-tri-title\">Yams, Cloth &amp; Proud Feasts<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Hardworking rainforest farms kept the whole kingdom <strong class=\"sg-em\">fed and prosperous<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">GOLDEN AGE<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. AD 1500–1700","num":"Leopard & Mudfish Symbols","lbl":"\"Leopard of the House\" & Olokun","img":"/units/ks2_kingdom_of_benin/assets/benin_oba_mudfish_legs_plaque.jpg","html":"Spotted leopards showed the <strong>Oba’s<\/strong> rule on land, while coiled <strong>mudfish<\/strong> linked him to sea-god <strong>Olokun<\/strong>."},{"beatIdx":3,"date":"c. AD 1504–1550","num":"Oba Esigie & Iyoba Idia","lbl":"First Queen Mother & Ivory Mask","img":"/units/ks2_kingdom_of_benin/assets/benin_ancestral_altar_shrine_1891.jpg","html":"<strong>Oba Esigie<\/strong> honoured his wise mother <strong>Idia<\/strong> as first <strong>Iyoba<\/strong> with <strong>Uselu palace<\/strong> and a <strong>carved ivory mask<\/strong>."},{"beatIdx":4,"date":"c. AD 1500–1700","num":"Edo Farms, Cloth & Igue","lbl":"White Yams, Cotton & Winter Feasts","img":"/units/ks2_kingdom_of_benin/assets/west_african_yams_harvest.jpg","html":"Families in red-clay compounds grew <strong>white yams<\/strong>, wove <strong>cotton cloth<\/strong>, and danced at the annual <strong>Igue festival<\/strong>."},{"beatIdx":5,"date":"c. AD 1500–1700","num":"Harmony Across Palace and Village","lbl":"Shared Faith + Respected Leadership + Craft","img":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","html":"Golden Age Benin united <strong>Oba Esigie<\/strong>, <strong>Queen Mother Idia<\/strong>, and thriving <strong>rainforest villages<\/strong> into one proud society."}];
-    const TOUR_DATA = {"unitId":"ks2_kingdom_of_benin","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_kingdom_of_benin/l04_cinema.mp3?v=01118a09","durationSec":90,"beats":[{"id":"b0","label":"1. Leopard of the House","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","caption":"Cast-brass royal leopard crafted as a fierce symbol of the Oba's palace authority.","sourceTag":"Royal Emblem","sourceMeta":"Royal Brass Leopard Sculpture","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.82,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Explore Golden Age Benin between 1500 and 1700. What united grand royal ceremonies inside the palace with everyday life in forest villages?"},{"id":"b1","label":"2. Every Brass Spot","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","caption":"Zooming onto hammered circle spots across the brass leopard's shoulder and snarling jaws.","sourceTag":"Close Eye","sourceMeta":"Royal Brass Leopard Sculpture","graphicIdx":0,"graphicPart":null,"startSec":13.82,"durSec":14.94,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":24,"originY":28,"subtitle":"Zoom onto those bared bronze teeth and gleaming hammered spots! People called the king Leopard of the House, linking his strength to sea-god Olokun's coiled mudfish."},{"id":"b2","label":"3. Queen Mother Idia","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_kingdom_of_benin/assets/benin_royal_brass_leopard.jpg","caption":"Bronze leopard guardian beside the royal palace of Oba Esigie and Queen Mother Idia.","sourceTag":"Court Guardian","sourceMeta":"Benin Royal Brass Leopard · CC BY-SA 4.0","graphicIdx":1,"graphicPart":null,"startSec":28.76,"durSec":14.84,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":68,"originY":42,"subtitle":"Strong women helped guide Golden Age Benin! Oba Esigie honoured his wise strategist mother Idia as Benin's first Iyoba, awarding her a palace at Uselu."},{"id":"b3","label":"4. Sacred Palace Altars","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/benin_ancestral_altar_shrine_1891.jpg","caption":"Rare May 1891 photograph showing brass heads, bells, and towering carved ivory tusks atop a royal altar.","sourceTag":"1891 Altar Photo","sourceMeta":"Ancestral Altar, Benin City (1891)","graphicIdx":2,"graphicPart":null,"startSec":43.6,"durSec":17.25,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":58,"subtitle":"This rare 1891 photograph captures a real sacred ancestral altar! Tall carved ivory tusks rose from gleaming brass heads while square eroro bells called ancestors home."},{"id":"b4","label":"5. Yams & Igue Feasts","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_kingdom_of_benin/assets/west_african_yams_harvest.jpg","caption":"Freshly harvested West African white yams stacked beside Edo village homes.","sourceTag":"Village Food","sourceMeta":"West African White Yam Harvest · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":60.85,"durSec":14.28,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Outside palace walls, village families grew huge white yams like these inside red-clay courtyard compounds. Every year everyone wove bright cotton and danced during Igue."},{"id":"b5","label":"6. Palace & Village Unity","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","caption":"Faith, strong leadership, and prosperous village harvests sustained Benin's Golden Age.","sourceTag":"Big Picture","sourceMeta":"Royal Brass Leopard Sculpture","graphicIdx":4,"graphicPart":null,"startSec":75.13,"durSec":14.87,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back beside that proud golden leopard! Respect for wise Queen Mother Idia, ancestral shrines, and thriving yam farms bound court and village together."}]};
+    const TOUR_DATA = {"unitId":"ks2_kingdom_of_benin","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_kingdom_of_benin/l04_cinema.mp3?v=d64a8ef9","durationSec":107.4,"beats":[{"id":"b0","label":"1. Leopard of the House","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","caption":"Cast-brass royal leopard crafted as a fierce symbol of the Oba's palace authority.","sourceTag":"Royal Emblem","sourceMeta":"Royal Brass Leopard Sculpture","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.32,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"What was life like inside the Oba's court and Edo rainforest villages? Between 1500 and 1700, sacred palace beliefs and busy village farms thrived side by side."},{"id":"b1","label":"2. Every Brass Spot","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","caption":"Close view of hammered circle spots across the brass leopard's shoulder and snarling jaws.","sourceTag":"Close Eye","sourceMeta":"Royal Brass Leopard Sculpture","graphicIdx":0,"graphicPart":null,"startSec":14.32,"durSec":18.01,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":28,"originY":32,"subtitle":"Fierce bronze teeth and hammered circle spots marked the royal palace leopard. Edo singers called the king Leopard of the House. Coiled mudfish also linked the Oba to Olokun, god of the sea."},{"id":"b2","label":"3. Queen Mother Idia","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_kingdom_of_benin/assets/benin_royal_brass_leopard.jpg","caption":"Bronze leopard guardian beside the royal palace of Oba Esigie and Queen Mother Idia.","sourceTag":"Court Guardian","sourceMeta":"Benin Royal Brass Leopard · CC BY-SA 4.0","graphicIdx":1,"graphicPart":null,"startSec":32.33,"durSec":19.49,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":60,"originY":44,"subtitle":"Wise women shaped Benin's Golden Age alongside warrior kings. Oba Esigie honoured his brave mother Idia as Benin's first Iyoba, or Queen Mother. She received her own palace at Uselu and a carved ivory mask."},{"id":"b3","label":"4. Sacred Palace Altars","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/benin_ancestral_altar_shrine_1891.jpg","caption":"Rare May 1891 photograph showing brass heads, bells, and towering carved ivory tusks atop a royal altar.","sourceTag":"1891 Altar Photo","sourceMeta":"Ancestral Altar, Benin City (1891)","graphicIdx":2,"graphicPart":null,"startSec":51.82,"durSec":18.38,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":56,"subtitle":"A rare photograph from May 1891 shows a sacred royal altar in Benin City. Tall carved ivory tusks rose from gleaming brass heads. Square brass eroro bells rang out to honour past kings."},{"id":"b4","label":"5. Yams & Igue Feasts","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_kingdom_of_benin/assets/west_african_yams_harvest.jpg","caption":"Freshly harvested West African white yams stacked beside Edo village homes.","sourceTag":"Village Food","sourceMeta":"West African White Yam Harvest · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":70.2,"durSec":20.16,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Outside palace walls, village families farmed heaps of huge white yams in forest clearings. Homes had cool red-clay verandahs and open roofs catching rain. Every year everyone wove bright cotton cloth for joyful Igue feasts."},{"id":"b5","label":"6. Palace & Village Unity","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg","caption":"Faith, strong leadership, and prosperous village harvests sustained Benin's Golden Age.","sourceTag":"Big Picture","sourceMeta":"Royal Brass Leopard Sculpture","graphicIdx":4,"graphicPart":null,"startSec":90.36,"durSec":17.02,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Sacred leopard and mudfish symbols bound court rituals to everyday village life. Wise Queen Mother Idia, ancestral shrines, and thriving yam harvests sustained Benin's Golden Age."}]};
     const QC = [{"q":"Which two animals symbolised the Oba's power across both forest land and sea?","opts":["Spotted leopards on land and coiled mudfish for sea-god Olokun","Flying eagles and mountain snow-bears","Wild camels and northern wolves"],"ans":0,"fb":"Spot on! Spotted leopards showed earthly strength and lawful authority, while coiled mudfish linked the Oba to Olokun, god of sea and wealth."},{"q":"Why did Oba Esigie honour his mother Idia as Benin's first Queen Mother (Iyoba)?","opts":["She led ships across the Pacific Ocean","Her wisdom, healing skill, and advice helped defend Benin during war","She built steam railways to London"],"ans":1,"fb":"Right answer! Wise Iyoba Idia guided Esigie to victory and received her own court at Uselu plus a famous carved ivory mask."},{"q":"What everyday food crop and craft supported ordinary Edo families outside the palace?","opts":["Oats and slate mining in highland quarries","Dates and wool carpets in dry desert tents","White yams farmed in forest clearings and woven cotton cloth"],"ans":2,"fb":"Brilliant answer! Village farmers grew abundant white yams inside clean red-clay compounds and wove fine cotton fabrics."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
