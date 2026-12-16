@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -278,13 +301,76 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +511,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -457,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -490,7 +584,7 @@
 
       <div class="detective-hook">
         <strong>Enquiry Hook:</strong> How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?<br/>
-        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to zoom onto Alexander Fleming’s 1928 Petri dish as two historians trace Oxford trials, D-Day mass production, and modern superbugs.</span>
+        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to explore Alexander Fleming’s 1928 Petri dish as two historians trace Oxford trials, D-Day mass production, and superbugs.</span>
       </div>
 
       <div class="cover-actions">
@@ -517,11 +611,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 13 of 16</span>
         <span class="tb-title">Penicillin, Pharmaceuticals &amp; Resistance (1928–Present)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 1. Penicillin: From Mould Dish to Global Cure</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=aqa_health_people" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -546,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Culture plate illustrating Alexander Fleming’s 1928 Penicillium notatum mould dissolving bacteria.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: Explain the significance of penicillin in the development of modern medicine.">
+                <span class="efs-badge">🎯 EXAM QUESTION • 8 MARKS</span>
+                <div class="efs-stem">Explain the significance of penicillin in the development of modern medicine.</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 8m Exam Q →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -556,46 +658,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 14</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=aqa_health_people" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:23</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 13</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 14)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 8m Exam Q</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Britain: Health and the People, c1000 to the Present Day • Part 4.1 • KT 4.1 (1928–Present)</div>
-          <h2>Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 13 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="28" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="13" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="22" y="3" width="1" height="1"/><rect x="27" y="3" width="1" height="1"/><rect x="29" y="3" width="1" height="1"/><rect x="30" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="29" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="17" y="5" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="19" y="5" width="1" height="1"/><rect x="21" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="29" y="5" width="1" height="1"/><rect x="30" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="21" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="28" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="17" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="19" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="23" y="7" width="1" height="1"/><rect x="27" y="7" width="1" height="1"/><rect x="29" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="12" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="20" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="24" y="9" width="1" height="1"/><rect x="28" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="11" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="18" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="27" y="10" width="1" height="1"/><rect x="30" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="36" y="10" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="15" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="20" y="11" width="1" height="1"/><rect x="21" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="33" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="11" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="18" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="30" y="12" width="1" height="1"/><rect x="37" y="12" width="1" height="1"/><rect x="38" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="26" y="13" width="1" height="1"/><rect x="29" y="13" width="1" height="1"/><rect x="30" y="13" width="1" height="1"/><rect x="32" y="13" width="1" height="1"/><rect x="33" y="13" width="1" height="1"/><rect x="34" y="13" width="1" height="1"/><rect x="38" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="17" y="14" width="1" height="1"/><rect x="27" y="14" width="1" height="1"/><rect x="28" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="34" y="14" width="1" height="1"/><rect x="35" y="14" width="1" height="1"/><rect x="36" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="23" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="33" y="15" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="15" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="27" y="16" width="1" height="1"/><rect x="28" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="31" y="16" width="1" height="1"/><rect x="32" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="37" y="16" width="1" height="1"/><rect x="38" y="16" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="14" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="31" y="17" width="1" height="1"/><rect x="32" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="38" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="11" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="27" y="18" width="1" height="1"/><rect x="28" y="18" width="1" height="1"/><rect x="29" y="18" width="1" height="1"/><rect x="30" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="34" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="38" y="18" width="1" height="1"/><rect x="4" y="19" width="1" height="1"/><rect x="7" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="21" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="31" y="19" width="1" height="1"/><rect x="33" y="19" width="1" height="1"/><rect x="36" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="16" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="24" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="34" y="20" width="1" height="1"/><rect x="36" y="20" width="1" height="1"/><rect x="37" y="20" width="1" height="1"/><rect x="38" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="3" y="21" width="1" height="1"/><rect x="5" y="21" width="1" height="1"/><rect x="10" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="16" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="21" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="30" y="21" width="1" height="1"/><rect x="31" y="21" width="1" height="1"/><rect x="32" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="38" y="21" width="1" height="1"/><rect x="3" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="10" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="12" y="22" width="1" height="1"/><rect x="14" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="18" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="25" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="27" y="22" width="1" height="1"/><rect x="28" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="34" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="3" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="7" y="23" width="1" height="1"/><rect x="9" y="23" width="1" height="1"/><rect x="10" y="23" width="1" height="1"/><rect x="12" y="23" width="1" height="1"/><rect x="13" y="23" width="1" height="1"/><rect x="14" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="19" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="27" y="23" width="1" height="1"/><rect x="28" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="35" y="23" width="1" height="1"/><rect x="37" y="23" width="1" height="1"/><rect x="3" y="24" width="1" height="1"/><rect x="5" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="9" y="24" width="1" height="1"/><rect x="10" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="27" y="24" width="1" height="1"/><rect x="28" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="30" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="37" y="24" width="1" height="1"/><rect x="38" y="24" width="1" height="1"/><rect x="3" y="25" width="1" height="1"/><rect x="4" y="25" width="1" height="1"/><rect x="6" y="25" width="1" height="1"/><rect x="7" y="25" width="1" height="1"/><rect x="17" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="19" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="28" y="25" width="1" height="1"/><rect x="30" y="25" width="1" height="1"/><rect x="31" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="37" y="25" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="18" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="27" y="26" width="1" height="1"/><rect x="28" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="34" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="37" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="4" y="27" width="1" height="1"/><rect x="5" y="27" width="1" height="1"/><rect x="6" y="27" width="1" height="1"/><rect x="15" y="27" width="1" height="1"/><rect x="17" y="27" width="1" height="1"/><rect x="19" y="27" width="1" height="1"/><rect x="20" y="27" width="1" height="1"/><rect x="21" y="27" width="1" height="1"/><rect x="22" y="27" width="1" height="1"/><rect x="23" y="27" width="1" height="1"/><rect x="24" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="26" y="27" width="1" height="1"/><rect x="28" y="27" width="1" height="1"/><rect x="30" y="27" width="1" height="1"/><rect x="31" y="27" width="1" height="1"/><rect x="35" y="27" width="1" height="1"/><rect x="2" y="28" width="1" height="1"/><rect x="4" y="28" width="1" height="1"/><rect x="5" y="28" width="1" height="1"/><rect x="6" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="12" y="28" width="1" height="1"/><rect x="13" y="28" width="1" height="1"/><rect x="14" y="28" width="1" height="1"/><rect x="17" y="28" width="1" height="1"/><rect x="18" y="28" width="1" height="1"/><rect x="20" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="24" y="28" width="1" height="1"/><rect x="26" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="30" y="28" width="1" height="1"/><rect x="32" y="28" width="1" height="1"/><rect x="33" y="28" width="1" height="1"/><rect x="35" y="28" width="1" height="1"/><rect x="37" y="28" width="1" height="1"/><rect x="38" y="28" width="1" height="1"/><rect x="2" y="29" width="1" height="1"/><rect x="5" y="29" width="1" height="1"/><rect x="6" y="29" width="1" height="1"/><rect x="7" y="29" width="1" height="1"/><rect x="10" y="29" width="1" height="1"/><rect x="13" y="29" width="1" height="1"/><rect x="15" y="29" width="1" height="1"/><rect x="16" y="29" width="1" height="1"/><rect x="17" y="29" width="1" height="1"/><rect x="20" y="29" width="1" height="1"/><rect x="22" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="24" y="29" width="1" height="1"/><rect x="25" y="29" width="1" height="1"/><rect x="30" y="29" width="1" height="1"/><rect x="31" y="29" width="1" height="1"/><rect x="33" y="29" width="1" height="1"/><rect x="38" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="7" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="10" y="30" width="1" height="1"/><rect x="12" y="30" width="1" height="1"/><rect x="14" y="30" width="1" height="1"/><rect x="17" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="22" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="25" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="27" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="35" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="37" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="15" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="20" y="31" width="1" height="1"/><rect x="21" y="31" width="1" height="1"/><rect x="22" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="29" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="35" y="31" width="1" height="1"/><rect x="37" y="31" width="1" height="1"/><rect x="38" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="12" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="15" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="18" y="32" width="1" height="1"/><rect x="20" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="24" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="36" y="32" width="1" height="1"/><rect x="37" y="32" width="1" height="1"/><rect x="38" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="10" y="33" width="1" height="1"/><rect x="11" y="33" width="1" height="1"/><rect x="13" y="33" width="1" height="1"/><rect x="17" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="24" y="33" width="1" height="1"/><rect x="25" y="33" width="1" height="1"/><rect x="26" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="38" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="12" y="34" width="1" height="1"/><rect x="13" y="34" width="1" height="1"/><rect x="17" y="34" width="1" height="1"/><rect x="20" y="34" width="1" height="1"/><rect x="21" y="34" width="1" height="1"/><rect x="22" y="34" width="1" height="1"/><rect x="24" y="34" width="1" height="1"/><rect x="26" y="34" width="1" height="1"/><rect x="27" y="34" width="1" height="1"/><rect x="28" y="34" width="1" height="1"/><rect x="29" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="10" y="35" width="1" height="1"/><rect x="11" y="35" width="1" height="1"/><rect x="13" y="35" width="1" height="1"/><rect x="14" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="17" y="35" width="1" height="1"/><rect x="18" y="35" width="1" height="1"/><rect x="21" y="35" width="1" height="1"/><rect x="22" y="35" width="1" height="1"/><rect x="24" y="35" width="1" height="1"/><rect x="25" y="35" width="1" height="1"/><rect x="27" y="35" width="1" height="1"/><rect x="29" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="34" y="35" width="1" height="1"/><rect x="36" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="10" y="36" width="1" height="1"/><rect x="12" y="36" width="1" height="1"/><rect x="13" y="36" width="1" height="1"/><rect x="16" y="36" width="1" height="1"/><rect x="22" y="36" width="1" height="1"/><rect x="24" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="31" y="36" width="1" height="1"/><rect x="35" y="36" width="1" height="1"/><rect x="37" y="36" width="1" height="1"/><rect x="38" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="13" y="37" width="1" height="1"/><rect x="15" y="37" width="1" height="1"/><rect x="18" y="37" width="1" height="1"/><rect x="21" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="29" y="37" width="1" height="1"/><rect x="30" y="37" width="1" height="1"/><rect x="32" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="38" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="11" y="38" width="1" height="1"/><rect x="12" y="38" width="1" height="1"/><rect x="14" y="38" width="1" height="1"/><rect x="15" y="38" width="1" height="1"/><rect x="16" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="27" y="38" width="1" height="1"/><rect x="28" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="34" y="38" width="1" height="1"/><rect x="35" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 13 of 16 • Britain: Health and the People, c1000 to the Present Day • Part 4.1 • KT 4.1</div>
+            <h2>Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 13</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: Explain the significance of penicillin in the development of modern medicine. [8 marks]</strong>
         Across 1928–Present, alexander fleming’s chance discovery (1928) connected directly to antibiotic resistance &amp; alternative treatments—proving how science, individuals, government, and belief interacted in British health.
       </div>
     </div>
@@ -620,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"September 1928","date":"1928","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CHANCE DISCOVERY<\/div>\n        <div class=\"sg-title\">Mould on an Unwashed Dish<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Penicillium notatum<\/strong> dissolved deadly <strong class=\"sg-em\">Staphylococcus<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">10-YEAR PAUSE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Fleming Could Not Purify It<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">No chemist, <strong class=\"sg-em\">no animal trials<\/strong> &amp; zero funding<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Fleming’s Limit","date":"1928–1938","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ST MARY’S HOSPITAL<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">1929 Paper<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Fleming spotted the germ-killer and named it penicillin<\/div>\n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">GATHERED DUST<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Needed Chemists &amp; Cash<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Chance alone could <strong class=\"sg-em\">not<\/strong> turn mould into a <strong class=\"sg-em\">stable drug<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Oxford Team","date":"1938–1941","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">FLOREY, CHAIN &amp; HEATLEY<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">4 of 4 Mice Lived<\/div>\n        <div class=\"sg-hero-sub\">Brewed mould in milk churns, baths, and ceramic bedpans<\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · MAY 1940<\/div>\n                <div class=\"sg-action-title\">Mice Trial Triumph<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">All <strong class=\"sg-em\">4 treated mice<\/strong> survived lethal germs<\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · FEB 1941<\/div>\n                <div class=\"sg-action-title\">Albert Alexander<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Policeman rallied — then died when <strong class=\"sg-em\">supply ran out<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"hero_bullets","badge":"War Production","date":"1941–1945","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">US GOVERNMENT &amp; DEEP TANKS<\/div>\n        <div class=\"big-num\" style=\"color:#6ee7b7;\">2.3m D-Day Doses<\/div>\n        <div class=\"sg-hero-sub\">Backed by <strong class=\"sg-em\">$80m US loans<\/strong> to Pfizer, Merck &amp; Squibb<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Peoria cantaloupe<\/strong> mould + corn-steep liquor boosted yields<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span>Saved roughly <strong class=\"sg-em\">15% of wounded Allied troops<\/strong> after June 1944<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span>Fleming, Florey &amp; Chain <strong class=\"sg-em\">refused to patent<\/strong> penicillin (1945 Nobel)<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Pharma & Safety","date":"1932–1968","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WONDER DRUGS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Prontosil → TB<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">1932 sulphonamides, 1943 streptomycin, and mass vaccines<\/div>\n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">TRAGIC WARNING<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Thalidomide → 1968 Act<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">10,000+ babies<\/strong> harmed; forced strict <strong class=\"sg-em\">clinical trials<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Modern Challenge","date":"1945–Present","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">FLEMING’S WARNING<\/div>\n        <div class=\"sg-title\">MRSA &amp; Superbugs<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Over-prescribing &amp; <strong class=\"sg-em\">unfinished courses<\/strong> bred resistance<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PATIENT CHOICES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Alternative Therapies<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Acupuncture &amp; osteopathy<\/strong> used alongside NHS care<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Antibiotic Arc","date":"1928–Present","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TEAMWORK (1938–41)<\/div>\n              <div class=\"sg-strip-title\">Oxford Purification<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Florey, Chain &amp; Heatley proved <strong class=\"sg-em\">it cured humans<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">TOTAL WAR (1941–44)<\/div>\n              <div class=\"sg-strip-title\">US Deep-Tank Factories<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Turned scarce powder into <strong class=\"sg-em\">2.3 million doses<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">NEW THREAT (NOW)<\/div>\n              <div class=\"sg-strip-title\">Antibiotic Resistance<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">MRSA superbugs demand <strong class=\"sg-em\">strict NHS stewardship<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Thematic Verdict","date":"1928–Present","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CHANCE + TEAM<\/div>\n                <div class=\"sg-tri-title\">Fleming Needed Oxford<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Without <strong class=\"sg-em\">Florey, Chain &amp; Heatley<\/strong>, mould stayed a footnote<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">TEAMWORK KEY<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WAR ACCELERATOR<\/div>\n                <div class=\"sg-tri-title\">WWII Funded Scale<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">US government loans<\/strong> built industrial deep-tank vats<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">2.3M DOSES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">ONGOING RISK<\/div>\n                <div class=\"sg-tri-title\">Resistance &amp; Safety<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">1968 Medicines Act<\/strong> &amp; superbug controls remain vital<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">NEW BATTLE<\/span>\n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"September 1928","date":"1928","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CHANCE DISCOVERY<\/div>\n        <div class=\"sg-title\">Mould on an Unwashed Dish<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Penicillium notatum<\/strong> dissolved deadly <strong class=\"sg-em\">Staphylococcus<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">10-YEAR PAUSE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Fleming Could Not Purify It<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">No chemist, <strong class=\"sg-em\">no animal trials<\/strong> &amp; zero funding<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Fleming’s Limit","date":"1928–1938","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ST MARY’S HOSPITAL<\/div>\n          <div class=\"big-num clash-num\" style=\"color:#fbbf24;\">1929 Paper<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Fleming spotted the germ-killer and named it penicillin<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">GATHERED DUST<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Needed Chemists &amp; Cash<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Chance alone could <strong class=\"sg-em\">not<\/strong> turn mould into a <strong class=\"sg-em\">stable drug<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Oxford Team","date":"1938–1941","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">FLOREY, CHAIN &amp; HEATLEY<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">4 of 4 Mice Lived<\/div>\n          <div class=\"sg-hero-sub\">Brewed mould in milk churns, baths, and ceramic bedpans<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · MAY 1940<\/div>\n                <div class=\"sg-action-title\">Mice Trial Triumph<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">All <strong class=\"sg-em\">4 treated mice<\/strong> survived lethal germs<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · FEB 1941<\/div>\n                <div class=\"sg-action-title\">Albert Alexander<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Policeman rallied — then died when <strong class=\"sg-em\">supply ran out<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"hero_bullets","badge":"War Production","date":"1941–1945","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">US GOVERNMENT &amp; DEEP TANKS<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">2.3m D-Day Doses<\/div>\n          <div class=\"sg-hero-sub\">Backed by <strong class=\"sg-em\">$80m US loans<\/strong> to Pfizer, Merck &amp; Squibb<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Peoria cantaloupe<\/strong> mould + corn-steep liquor boosted yields<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span>Saved roughly <strong class=\"sg-em\">15% of wounded Allied troops<\/strong> after June 1944<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span>Fleming, Florey &amp; Chain <strong class=\"sg-em\">refused to patent<\/strong> penicillin (1945 Nobel)<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Pharma & Safety","date":"1932–1968","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WONDER DRUGS<\/div>\n          <div class=\"big-num clash-num\" style=\"color:#7dd3fc;\">Prontosil → TB<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">1932 sulphonamides, 1943 streptomycin, and mass vaccines<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">TRAGIC WARNING<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Thalidomide → 1968 Act<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">10,000+ babies<\/strong> harmed; forced strict <strong class=\"sg-em\">clinical trials<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Modern Challenge","date":"1945–Present","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">FLEMING’S WARNING<\/div>\n        <div class=\"sg-title\">MRSA &amp; Superbugs<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Over-prescribing &amp; <strong class=\"sg-em\">unfinished courses<\/strong> bred resistance<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PATIENT CHOICES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Alternative Therapies<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Acupuncture &amp; osteopathy<\/strong> used alongside NHS care<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Antibiotic Arc","date":"1928–Present","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TEAMWORK (1938–41)<\/div>\n              <div class=\"sg-strip-title\">Oxford Purification<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Florey, Chain &amp; Heatley proved <strong class=\"sg-em\">it cured humans<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">TOTAL WAR (1941–44)<\/div>\n              <div class=\"sg-strip-title\">US Deep-Tank Factories<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Turned scarce powder into <strong class=\"sg-em\">2.3 million doses<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">NEW THREAT (NOW)<\/div>\n              <div class=\"sg-strip-title\">Antibiotic Resistance<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">MRSA superbugs demand <strong class=\"sg-em\">strict NHS stewardship<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Thematic Verdict","date":"1928–Present","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CHANCE + TEAM<\/div>\n                <div class=\"sg-tri-title\">Fleming Needed Oxford<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Without <strong class=\"sg-em\">Florey, Chain &amp; Heatley<\/strong>, mould stayed a footnote<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">TEAMWORK KEY<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WAR ACCELERATOR<\/div>\n                <div class=\"sg-tri-title\">WWII Funded Scale<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">US government loans<\/strong> built industrial deep-tank vats<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">2.3M DOSES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">ONGOING RISK<\/div>\n                <div class=\"sg-tri-title\">Resistance &amp; Safety<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">1968 Medicines Act<\/strong> &amp; superbug controls remain vital<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">NEW BATTLE<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"Sep 1928","num":"Fleming’s Chance Discovery (1928)","lbl":"1928 London • Ignored for 10 Years","img":"/images/aqa_health_people/l13_b1_fleming_lab_plates.jpg","html":"<strong>Alexander Fleming (1928)<\/strong> spotted penicillin mould killing bacteria by chance, yet lacked funds and chemistry to purify it."},{"beatIdx":3,"date":"1938–1941","num":"Florey, Chain & Oxford Trials","lbl":"1940 Mice Lived • 1941 First Human Trial","img":"/images/aqa_health_people/l13_b2_oxford_penicillin_vessel.jpg","html":"<strong>Howard Florey<\/strong> and <strong>Ernst Chain<\/strong> purified penicillin at Oxford, proving it saved mice (1940) and nearly cured Albert Alexander (1941)."},{"beatIdx":4,"date":"1941–1945","num":"US Wartime Mass Production (1941–44)","lbl":"2.3 Million Doses Ready for D-Day (1944)","img":"/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg","html":"<strong>US wartime mass production<\/strong> backed by government loans delivered 2.3 million doses of penicillin for D-Day in June 1944."},{"beatIdx":5,"date":"1932–1990","num":"Pharma Industry & Drug Safety","lbl":"1943 Streptomycin • 1968 Safety Act","img":"/images/aqa_health_people/l13_b4_prontosil_ampoules.jpg","html":"The <strong>pharmaceutical industry<\/strong> delivered antibiotics and vaccines, while the thalidomide tragedy forced strict 1968 testing laws."},{"beatIdx":6,"date":"1980–Present","num":"Antibiotic Resistance & Alternatives","lbl":"MRSA Superbugs • Holistic Choices","img":"/images/aqa_health_people/l13_b5_mrsa_superbug_sem.jpg","html":"Overuse bred <strong>antibiotic resistance<\/strong> (MRSA), while many modern patients also explore <strong>alternative treatments<\/strong> like acupuncture."},{"beatIdx":7,"date":"AQA 8145/2A/A • KT 4.1","num":"AQA Paper 2A Exam & Factor Link","lbl":"AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)","img":"/images/aqa_health_people/l13_banner_penicillin_production.jpg","html":"Link <strong>Alexander Fleming’s Chance Discovery (1928)<\/strong> through to <strong>Antibiotic Resistance & Alternative Treatments<\/strong> using AQA’s 7 factors and exact dates."}];
-    const TOUR_DATA = {"unitId":"aqa_health_people","lessonId":"lesson_13","coverImage":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/aqa_health_people/l13_cinema.mp3?v=7d68d129","durationSec":213.7,"beats":[{"id":"b0","label":"1. Penicillin: From Mould Dish to Global Cure","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Culture plate illustrating Alexander Fleming’s 1928 Penicillium notatum mould dissolving bacteria.","sourceTag":"CULTURE PLATE · 1928 DISCOVERY","sourceMeta":"Penicillium notatum colony & clear germ-free halo","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.1,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How did chance, scientific teamwork, and the Second World War turn a stray speck of mould into medicine’s greatest pharmaceutical revolution? Look into this dish."},{"id":"b1","label":"2. Close Eye on the Clear Halo","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Close detail of the fuzzy white mould colony surrounded by a clean yellow zone free of bacteria.","sourceTag":"PETRI DISH · CLOSE DETAIL","sourceMeta":"Zone of inhibition around Penicillium mould","graphicIdx":0,"graphicPart":null,"startSec":13.1,"durSec":23.79,"isPullBack":false,"scale":1.66,"driftScale":null,"originX":66,"originY":36,"subtitle":"Focus right around that fuzzy white colony — notice the clean halo where golden Staphylococcus colonies vanished completely. Returning from holiday in September 1928, Scottish bacteriologist Alexander Fleming had stumbled onto penicillin — yet ten quiet years followed."},{"id":"b2","label":"3. Why Chance Alone Was Not Enough","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l13_b1_fleming_lab_plates.jpg","caption":"Colour wartime photograph of Alexander Fleming examining an agar Petri dish at St Mary’s Hospital, London.","sourceTag":"ARCHIVAL PHOTOGRAPH · LONDON","sourceMeta":"Alexander Fleming at his St Mary’s lab bench","graphicIdx":1,"graphicPart":null,"startSec":36.89,"durSec":20.69,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":48,"originY":46,"subtitle":"Haunted by First World War wound deaths, Fleming published his 1929 paper at St Mary’s Hospital. Yet he was a bacteriologist, not a chemist: unable to purify stable penicillin, lacking funding, and skipping live animal trials, his discovery gathered dust."},{"id":"b3","label":"4. Florey, Chain & the Oxford Breakthrough","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l13_b2_oxford_penicillin_vessel.jpg","caption":"Oxford penicillin glass culture vessel showing dense mould growing over brown nutrient broth.","sourceTag":"MUSEUM ARTEFACT · OXFORD 1940","sourceMeta":"Penicillin culture vessel used by the Oxford team · Wellcome Collection · CC BY 4.0","graphicIdx":2,"graphicPart":null,"startSec":57.58,"durSec":24.05,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":52,"subtitle":"In 1938, Oxford’s Howard Florey, Ernst Chain, and Norman Heatley revived Fleming’s paper, growing mould in milk churns and bedpans. Four treated mice survived lethal bacteria in 1940, and policeman Albert Alexander rallied in 1941 — until their tiny supply ran dry.","midImage":"/images/aqa_health_people/l13_s2_florey_chain_apparatus.jpg","midAtFrac":0.56,"midCaption":"Oxford scientist inspecting towering wooden racks of handmade penicillin culture vessels.","midSourceTag":"ARCHIVAL PHOTOGRAPH · OXFORD","midSourceMeta":"Wooden racks of Oxford penicillin culture bottles"},{"id":"b4","label":"5. Second World War & US Mass Production","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg","caption":"Second World War American factory poster declaring \"Penicillin Saves Soldiers’ Lives!\"","sourceTag":"WARTIME POSTER · 1944","sourceMeta":"US War Production Board penicillin campaign","graphicIdx":3,"graphicPart":null,"startSec":81.63,"durSec":21.18,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"With British factories bombed during the Blitz, Florey flew to America in 1941. After Pearl Harbor, eighty million dollars in US loans funded deep-tank fermentation using Peoria cantaloupe mould. Two point three million doses reached D-Day beaches by June 1944."},{"id":"b5","label":"6. Pharmaceutical Boom & the 1968 Medicines Act","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l13_b4_prontosil_ampoules.jpg","caption":"Original Bayer glass ampoules and cardboard box of the 1932 sulphonamide drug Prontosil.","sourceTag":"PHARMACEUTICAL ARTEFACT · 1930s","sourceMeta":"Gerhard Domagk’s Prontosil sulphonamide ampoules · Wellcome Collection · CC BY 4.0","graphicIdx":4,"graphicPart":null,"startSec":102.81,"durSec":22.99,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":48,"originY":52,"subtitle":"Building on 1932 Prontosil, penicillin launched a booming pharmaceutical industry producing streptomycin for tuberculosis, insulin, and childhood vaccines. Yet when poorly tested thalidomide harmed over ten thousand babies, Britain’s 1968 Medicines Act forced strict safety trials."},{"id":"b6","label":"7. Antibiotic Resistance & Alternative Choices","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l13_b5_mrsa_superbug_sem.jpg","caption":"False-colour scanning electron micrograph of antibiotic-resistant MRSA Staphylococcus bacteria.","sourceTag":"ELECTRON MICROGRAPH · MRSA","sourceMeta":"Methicillin-resistant Staphylococcus aureus superbug","graphicIdx":5,"graphicPart":null,"startSec":125.8,"durSec":24.82,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":42,"originY":66,"subtitle":"In his 1945 Nobel speech, Fleming warned against antibiotic resistance. Over-prescribing pills for viral colds and unfinished courses bred hospital superbugs like MRSA. Meanwhile, worried about side-effects, millions also tried complementary therapies like acupuncture alongside proven NHS drugs."},{"id":"b7","label":"8. From Benchtop Flasks to Global Superbugs","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l13_banner_penicillin_production.jpg","caption":"1944 photograph of a wartime British laboratory chemist purifying penicillin with glass funnels.","sourceTag":"PHARMACEUTICAL COMPARISON · 1928–PRESENT","sourceMeta":"Fleming’s mould, wartime factories & superbug resistance","graphicIdx":6,"graphicPart":null,"startSec":150.62,"durSec":20.75,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":44,"originY":46,"subtitle":"Follow the full arc. Oxford teamwork purified mould into medicine, wartime industrial vats turned it into a global lifesaver, and today evolving MRSA superbugs prove Fleming’s 1945 warning still governs every hospital ward.","compareImages":[{"src":"/images/aqa_health_people/l13_b2_oxford_penicillin_vessel.jpg","label":"OXFORD (1940)","sub":"Team purification","tone":"blue"},{"src":"/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg","label":"D-DAY (1944)","sub":"2.3m wartime doses","tone":"green"},{"src":"/images/aqa_health_people/l13_b5_mrsa_superbug_sem.jpg","label":"MRSA (NOW)","sub":"Resistance warning","tone":"red"}]},{"id":"b8","label":"9. Verdict: Chance Needed Teamwork and War","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Full view of the Penicillium notatum Petri dish and clear inhibition halo.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"The penicillin revolution · 1928–Present","graphicIdx":7,"graphicPart":null,"startSec":171.37,"durSec":20.12,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step back to Fleming’s dish. Chance sparked penicillin in 1928, yet chance alone saved nobody for ten years. Only Florey, Chain, and Heatley’s chemistry — scaled up by US wartime funding — turned a lucky mould into everyday antibiotics."},{"id":"b9","label":"10. Interlocking Modern Factors","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Chance, science, war, and government regulation all shaped modern pharmaceutical medicine.","sourceTag":"FACTOR SYNTHESIS · 1928–PRESENT","sourceMeta":"Chance, war, science & government safety","graphicIdx":7,"graphicPart":null,"startSec":191.49,"durSec":22.18,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Penicillin is the textbook example of interlocking factors: chance, individuals, science, war, and government funding working in sequence. Today, strict NHS prescribing and 1968 drug-safety laws guard that life-saving inheritance."}]};
+    const TOUR_DATA = {"unitId":"aqa_health_people","lessonId":"lesson_13","stepNum":13,"stepTotal":16,"lessonIndex":12,"examQuestionId":"aqa_health_people_l13_q2","examMarks":8,"examStem":"Explain the significance of penicillin in the development of modern medicine. [8 marks]","coverImage":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/aqa_health_people/l13_cinema.mp3?v=e54128be","durationSec":142.8,"beats":[{"id":"b0","label":"1. Penicillin: From Mould Dish to Global Cure","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Culture plate illustrating Alexander Fleming’s 1928 Penicillium notatum mould dissolving bacteria.","sourceTag":"CULTURE PLATE · 1928 DISCOVERY","sourceMeta":"Penicillium notatum colony & clear germ-free halo","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":10.74,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"London, September 1928. A speck of green mould killed germs on an unwashed dish. How did chance, teamwork, and war build penicillin?"},{"id":"b1","label":"2. Close Eye on the Clear Halo","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Close detail of the fuzzy white mould colony surrounded by a clean yellow zone free of bacteria.","sourceTag":"PETRI DISH · CLOSE DETAIL","sourceMeta":"Zone of inhibition around Penicillium mould","graphicIdx":0,"graphicPart":null,"startSec":10.74,"durSec":15.36,"isPullBack":false,"scale":1.66,"driftScale":null,"originX":66,"originY":36,"subtitle":"A clear germ-free ring circles fuzzy white Penicillium mould where golden Staphylococcus germs vanished. Back from holiday at St Mary’s Hospital, Scotsman Alexander Fleming found penicillin — yet ten quiet years followed."},{"id":"b2","label":"3. Why Chance Alone Was Not Enough","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l13_b1_fleming_lab_plates.jpg","caption":"Colour wartime photograph of Alexander Fleming examining an agar Petri dish at St Mary’s Hospital, London.","sourceTag":"ARCHIVAL PHOTOGRAPH · LONDON","sourceMeta":"Alexander Fleming at his St Mary’s lab bench","graphicIdx":1,"graphicPart":null,"startSec":26.1,"durSec":12.08,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":48,"originY":46,"subtitle":"Haunted by First World War wound deaths, Fleming printed his 1929 paper at St Mary’s. Yet he was no chemist: unable to make pure stable drug, lacking funds, and skipping animal tests, it sat idle."},{"id":"b3","label":"4. Florey, Chain & the Oxford Breakthrough","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l13_b2_oxford_penicillin_vessel.jpg","caption":"Oxford penicillin glass culture vessel showing dense mould growing over brown nutrient broth.","sourceTag":"MUSEUM ARTEFACT · OXFORD 1940","sourceMeta":"Penicillin culture vessel used by the Oxford team · Wellcome Collection · CC BY 4.0","graphicIdx":2,"graphicPart":null,"startSec":38.18,"durSec":16.49,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":52,"subtitle":"In 1938, Oxford’s Howard Florey, Ernst Chain, and Norman Heatley grew mould in milk churns and bedpans. Four mice survived lethal germs in May 1940, and Albert Alexander rallied in 1941 until supply ran dry.","midImage":"/images/aqa_health_people/l13_s2_florey_chain_apparatus.jpg","midAtFrac":0.56,"midCaption":"Oxford scientist inspecting towering wooden racks of handmade penicillin culture vessels.","midSourceTag":"ARCHIVAL PHOTOGRAPH · OXFORD","midSourceMeta":"Wooden racks of Oxford penicillin culture bottles"},{"id":"b4","label":"5. Second World War & US Mass Production","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg","caption":"Second World War American factory poster declaring \"Penicillin Saves Soldiers’ Lives!\"","sourceTag":"WARTIME POSTER · 1944","sourceMeta":"US War Production Board penicillin campaign","graphicIdx":3,"graphicPart":null,"startSec":54.68,"durSec":16.12,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"With British plants bombed, Florey flew to America in 1941. After Pearl Harbor, $80 million in US loans built deep tanks using Peoria cantaloupe mould. By D-Day in June 1944, 2.3 million doses saved wounded troops."},{"id":"b5","label":"6. Pharmaceutical Boom & the 1968 Medicines Act","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l13_b4_prontosil_ampoules.jpg","caption":"Original Bayer glass ampoules and cardboard box of the 1932 sulphonamide drug Prontosil.","sourceTag":"PHARMACEUTICAL ARTEFACT · 1930s","sourceMeta":"Gerhard Domagk’s Prontosil sulphonamide ampoules · Wellcome Collection · CC BY 4.0","graphicIdx":4,"graphicPart":null,"startSec":70.8,"durSec":16.74,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":48,"originY":52,"subtitle":"Building on 1932 Prontosil, penicillin sparked a drug boom including streptomycin for TB and child shots. After untested thalidomide harmed over 10,000 babies, Britain’s 1968 Medicines Act enforced strict trials."},{"id":"b6","label":"7. Antibiotic Resistance & Alternative Choices","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l13_b5_mrsa_superbug_sem.jpg","caption":"False-colour scanning electron micrograph of antibiotic-resistant MRSA Staphylococcus bacteria.","sourceTag":"ELECTRON MICROGRAPH · MRSA","sourceMeta":"Methicillin-resistant Staphylococcus aureus superbug","graphicIdx":5,"graphicPart":null,"startSec":87.54,"durSec":11.98,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":42,"originY":66,"subtitle":"In his 1945 Nobel speech, Fleming warned of drug resistance. Overuse and half-finished pills bred MRSA superbugs. Meanwhile, millions also tried therapies like acupuncture beside proven NHS drugs."},{"id":"b7","label":"8. From Benchtop Flasks to Global Superbugs","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l13_banner_penicillin_production.jpg","caption":"1944 photograph of a wartime British laboratory chemist purifying penicillin with glass funnels.","sourceTag":"PHARMACEUTICAL COMPARISON · 1928–PRESENT","sourceMeta":"Fleming’s mould, wartime factories & superbug resistance","graphicIdx":6,"graphicPart":null,"startSec":99.52,"durSec":16.37,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":44,"originY":46,"subtitle":"Follow the full antibiotic story. Oxford teamwork turned mould into medicine, and war vats scaled 2.3 million doses for D-Day. Today, MRSA superbugs prove Fleming’s 1945 warning still rules hospital wards.","compareImages":[{"src":"/images/aqa_health_people/l13_b2_oxford_penicillin_vessel.jpg","label":"OXFORD (1940)","sub":"Team purification","tone":"blue"},{"src":"/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg","label":"D-DAY (1944)","sub":"2.3m wartime doses","tone":"green"},{"src":"/images/aqa_health_people/l13_b5_mrsa_superbug_sem.jpg","label":"MRSA (NOW)","sub":"Resistance warning","tone":"red"}]},{"id":"b8","label":"9. Verdict: Chance Needed Teamwork and War","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Full view of the Penicillium notatum Petri dish and clear inhibition halo.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"The penicillin revolution · 1928–Present","graphicIdx":7,"graphicPart":null,"startSec":115.89,"durSec":12.2,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Chance sparked penicillin in 1928, yet chance alone saved nobody for ten years. Only Florey, Chain, and Heatley’s skill — scaled by US war loans — turned mould into everyday drugs."},{"id":"b9","label":"10. Interlocking Modern Factors","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg","caption":"Chance, science, war, and government regulation all shaped modern pharmaceutical medicine.","sourceTag":"FACTOR SYNTHESIS · 1928–PRESENT","sourceMeta":"Chance, war, science & government safety","graphicIdx":7,"graphicPart":null,"startSec":128.09,"durSec":14.7,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Penicillin shows linked factors at work: chance, pioneers, science, war, and state money acting in turn. Today, strict NHS prescribing and 1968 safety laws protect that gift."}]};
     const QC = [{"q":"1. Why did Alexander Fleming’s 1928 penicillin discovery sit unused for ten years?","opts":["The mould failed to kill Staphylococcus bacteria on his dish","Fleming was not a chemist, could not extract pure stable penicillin, and lacked funding or animal trials","Britain’s 1968 Medicines Act banned penicillin trials"],"ans":1,"fb":"Fleming spotted and named penicillin, but purifying it into a stable drug required biochemists Ernst Chain, Howard Florey, and Norman Heatley at Oxford."},{"q":"2. What finally turned penicillin from a scarce handmade powder into 2.3 million doses by D-Day?","opts":["US government wartime loans ($80m) and deep-tank fermentation by giant American chemical firms","Oxford University buying extra ceramic bedpans in 1941","Alexander Fleming patenting the drug in 1945"],"ans":0,"fb":"Wartime urgency after December 1941 led the US government to back Pfizer, Merck, and Squibb with $80 million to mass-produce penicillin in deep tanks."},{"q":"3. What tragic crisis led Britain to pass the strict 1968 Medicines Act?","opts":["The outbreak of MRSA superbugs in 1945","Shortages of Prontosil sulphonamide ampoules","The thalidomide disaster (1957–61), in which a poorly tested morning-sickness pill caused severe limb defects"],"ans":2,"fb":"Public outrage after thalidomide harmed over 10,000 babies forced Parliament to pass the 1968 Medicines Act requiring rigorous clinical testing."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +774,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +787,117 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
       ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,38 +1264,190 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
-        if (isLastBeat) {
-          el.classList.add('is-lit');
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
         }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1086,6 +1456,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1096,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1110,6 +1486,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1511,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1544,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1616,102 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1721,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1758,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1794,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1829,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1839,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>

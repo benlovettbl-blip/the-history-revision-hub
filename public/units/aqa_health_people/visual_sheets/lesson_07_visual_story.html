@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -278,13 +301,76 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +511,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -457,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -517,11 +611,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 7 of 16</span>
         <span class="tb-title">John Hunter &amp; Scientific Surgery (c1745–c1800)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 1. Enlightenment Surgery &amp; John Hunter</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=aqa_health_people" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -546,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">1842 engraving of the Hunterian Museum at the Royal College of Surgeons in London.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: Explain the significance of John Hunter in the development of British surgery.">
+                <span class="efs-badge">🎯 EXAM QUESTION • 8 MARKS</span>
+                <div class="efs-stem">Explain the significance of John Hunter in the development of British surgery.</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 8m Exam Q →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -556,46 +658,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 8</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=aqa_health_people" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:10</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 7</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 8)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 8m Exam Q</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Britain: Health and the People, c1000 to the Present Day • Part 2.3 • KT 2.3 (c1745–c1800)</div>
-          <h2>Scientific Surgery &amp; Enlightenment Practice: John Hunter &amp; Changing Medical Training</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 7 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="29" y="2" width="1" height="1"/><rect x="30" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="19" y="3" width="1" height="1"/><rect x="21" y="3" width="1" height="1"/><rect x="22" y="3" width="1" height="1"/><rect x="25" y="3" width="1" height="1"/><rect x="26" y="3" width="1" height="1"/><rect x="29" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="30" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="25" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="29" y="5" width="1" height="1"/><rect x="30" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="21" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="24" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="29" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="14" y="7" width="1" height="1"/><rect x="17" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="21" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="23" y="7" width="1" height="1"/><rect x="25" y="7" width="1" height="1"/><rect x="26" y="7" width="1" height="1"/><rect x="28" y="7" width="1" height="1"/><rect x="29" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="15" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="21" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="24" y="9" width="1" height="1"/><rect x="25" y="9" width="1" height="1"/><rect x="26" y="9" width="1" height="1"/><rect x="27" y="9" width="1" height="1"/><rect x="28" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="23" y="10" width="1" height="1"/><rect x="27" y="10" width="1" height="1"/><rect x="28" y="10" width="1" height="1"/><rect x="29" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="37" y="10" width="1" height="1"/><rect x="2" y="11" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="19" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="26" y="11" width="1" height="1"/><rect x="27" y="11" width="1" height="1"/><rect x="31" y="11" width="1" height="1"/><rect x="32" y="11" width="1" height="1"/><rect x="38" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="23" y="12" width="1" height="1"/><rect x="34" y="12" width="1" height="1"/><rect x="35" y="12" width="1" height="1"/><rect x="36" y="12" width="1" height="1"/><rect x="37" y="12" width="1" height="1"/><rect x="38" y="12" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="10" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="13" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="25" y="13" width="1" height="1"/><rect x="27" y="13" width="1" height="1"/><rect x="29" y="13" width="1" height="1"/><rect x="30" y="13" width="1" height="1"/><rect x="31" y="13" width="1" height="1"/><rect x="34" y="13" width="1" height="1"/><rect x="37" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="22" y="14" width="1" height="1"/><rect x="23" y="14" width="1" height="1"/><rect x="24" y="14" width="1" height="1"/><rect x="27" y="14" width="1" height="1"/><rect x="29" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="14" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="23" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="26" y="15" width="1" height="1"/><rect x="27" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="31" y="15" width="1" height="1"/><rect x="32" y="15" width="1" height="1"/><rect x="37" y="15" width="1" height="1"/><rect x="38" y="15" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="27" y="16" width="1" height="1"/><rect x="30" y="16" width="1" height="1"/><rect x="31" y="16" width="1" height="1"/><rect x="32" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="36" y="16" width="1" height="1"/><rect x="37" y="16" width="1" height="1"/><rect x="38" y="16" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="15" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="21" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="26" y="17" width="1" height="1"/><rect x="27" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="37" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="27" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="35" y="18" width="1" height="1"/><rect x="38" y="18" width="1" height="1"/><rect x="2" y="19" width="1" height="1"/><rect x="3" y="19" width="1" height="1"/><rect x="4" y="19" width="1" height="1"/><rect x="5" y="19" width="1" height="1"/><rect x="7" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="26" y="19" width="1" height="1"/><rect x="27" y="19" width="1" height="1"/><rect x="32" y="19" width="1" height="1"/><rect x="36" y="19" width="1" height="1"/><rect x="38" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="17" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="23" y="20" width="1" height="1"/><rect x="30" y="20" width="1" height="1"/><rect x="35" y="20" width="1" height="1"/><rect x="37" y="20" width="1" height="1"/><rect x="38" y="20" width="1" height="1"/><rect x="7" y="21" width="1" height="1"/><rect x="10" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="13" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="15" y="21" width="1" height="1"/><rect x="16" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="19" y="21" width="1" height="1"/><rect x="20" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="27" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="30" y="21" width="1" height="1"/><rect x="37" y="21" width="1" height="1"/><rect x="3" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="9" y="22" width="1" height="1"/><rect x="14" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="23" y="22" width="1" height="1"/><rect x="25" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="27" y="22" width="1" height="1"/><rect x="29" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="35" y="22" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="10" y="23" width="1" height="1"/><rect x="11" y="23" width="1" height="1"/><rect x="12" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="28" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="32" y="23" width="1" height="1"/><rect x="33" y="23" width="1" height="1"/><rect x="35" y="23" width="1" height="1"/><rect x="38" y="23" width="1" height="1"/><rect x="3" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="9" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="22" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="24" y="24" width="1" height="1"/><rect x="27" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="36" y="24" width="1" height="1"/><rect x="37" y="24" width="1" height="1"/><rect x="38" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="3" y="25" width="1" height="1"/><rect x="4" y="25" width="1" height="1"/><rect x="7" y="25" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="12" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="14" y="25" width="1" height="1"/><rect x="17" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="21" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="26" y="25" width="1" height="1"/><rect x="27" y="25" width="1" height="1"/><rect x="28" y="25" width="1" height="1"/><rect x="30" y="25" width="1" height="1"/><rect x="32" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="38" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="12" y="26" width="1" height="1"/><rect x="17" y="26" width="1" height="1"/><rect x="22" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="27" y="26" width="1" height="1"/><rect x="29" y="26" width="1" height="1"/><rect x="30" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="35" y="26" width="1" height="1"/><rect x="37" y="26" width="1" height="1"/><rect x="5" y="27" width="1" height="1"/><rect x="6" y="27" width="1" height="1"/><rect x="7" y="27" width="1" height="1"/><rect x="10" y="27" width="1" height="1"/><rect x="12" y="27" width="1" height="1"/><rect x="13" y="27" width="1" height="1"/><rect x="14" y="27" width="1" height="1"/><rect x="17" y="27" width="1" height="1"/><rect x="22" y="27" width="1" height="1"/><rect x="23" y="27" width="1" height="1"/><rect x="24" y="27" width="1" height="1"/><rect x="27" y="27" width="1" height="1"/><rect x="28" y="27" width="1" height="1"/><rect x="30" y="27" width="1" height="1"/><rect x="32" y="27" width="1" height="1"/><rect x="33" y="27" width="1" height="1"/><rect x="35" y="27" width="1" height="1"/><rect x="37" y="27" width="1" height="1"/><rect x="38" y="27" width="1" height="1"/><rect x="2" y="28" width="1" height="1"/><rect x="4" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="9" y="28" width="1" height="1"/><rect x="11" y="28" width="1" height="1"/><rect x="16" y="28" width="1" height="1"/><rect x="20" y="28" width="1" height="1"/><rect x="22" y="28" width="1" height="1"/><rect x="26" y="28" width="1" height="1"/><rect x="28" y="28" width="1" height="1"/><rect x="32" y="28" width="1" height="1"/><rect x="33" y="28" width="1" height="1"/><rect x="34" y="28" width="1" height="1"/><rect x="36" y="28" width="1" height="1"/><rect x="37" y="28" width="1" height="1"/><rect x="38" y="28" width="1" height="1"/><rect x="3" y="29" width="1" height="1"/><rect x="5" y="29" width="1" height="1"/><rect x="6" y="29" width="1" height="1"/><rect x="9" y="29" width="1" height="1"/><rect x="10" y="29" width="1" height="1"/><rect x="13" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="16" y="29" width="1" height="1"/><rect x="17" y="29" width="1" height="1"/><rect x="19" y="29" width="1" height="1"/><rect x="21" y="29" width="1" height="1"/><rect x="22" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="24" y="29" width="1" height="1"/><rect x="26" y="29" width="1" height="1"/><rect x="27" y="29" width="1" height="1"/><rect x="30" y="29" width="1" height="1"/><rect x="32" y="29" width="1" height="1"/><rect x="37" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="5" y="30" width="1" height="1"/><rect x="6" y="30" width="1" height="1"/><rect x="7" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="9" y="30" width="1" height="1"/><rect x="11" y="30" width="1" height="1"/><rect x="13" y="30" width="1" height="1"/><rect x="14" y="30" width="1" height="1"/><rect x="16" y="30" width="1" height="1"/><rect x="18" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="23" y="30" width="1" height="1"/><rect x="25" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="27" y="30" width="1" height="1"/><rect x="28" y="30" width="1" height="1"/><rect x="29" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="37" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="13" y="31" width="1" height="1"/><rect x="14" y="31" width="1" height="1"/><rect x="15" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="19" y="31" width="1" height="1"/><rect x="22" y="31" width="1" height="1"/><rect x="26" y="31" width="1" height="1"/><rect x="27" y="31" width="1" height="1"/><rect x="29" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="35" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="12" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="16" y="32" width="1" height="1"/><rect x="20" y="32" width="1" height="1"/><rect x="23" y="32" width="1" height="1"/><rect x="28" y="32" width="1" height="1"/><rect x="29" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="35" y="32" width="1" height="1"/><rect x="37" y="32" width="1" height="1"/><rect x="38" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="11" y="33" width="1" height="1"/><rect x="12" y="33" width="1" height="1"/><rect x="14" y="33" width="1" height="1"/><rect x="16" y="33" width="1" height="1"/><rect x="17" y="33" width="1" height="1"/><rect x="19" y="33" width="1" height="1"/><rect x="20" y="33" width="1" height="1"/><rect x="21" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="24" y="33" width="1" height="1"/><rect x="27" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="37" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="13" y="34" width="1" height="1"/><rect x="18" y="34" width="1" height="1"/><rect x="20" y="34" width="1" height="1"/><rect x="21" y="34" width="1" height="1"/><rect x="23" y="34" width="1" height="1"/><rect x="26" y="34" width="1" height="1"/><rect x="27" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="35" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="11" y="35" width="1" height="1"/><rect x="12" y="35" width="1" height="1"/><rect x="15" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="17" y="35" width="1" height="1"/><rect x="18" y="35" width="1" height="1"/><rect x="19" y="35" width="1" height="1"/><rect x="20" y="35" width="1" height="1"/><rect x="22" y="35" width="1" height="1"/><rect x="24" y="35" width="1" height="1"/><rect x="26" y="35" width="1" height="1"/><rect x="29" y="35" width="1" height="1"/><rect x="33" y="35" width="1" height="1"/><rect x="34" y="35" width="1" height="1"/><rect x="36" y="35" width="1" height="1"/><rect x="37" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="10" y="36" width="1" height="1"/><rect x="11" y="36" width="1" height="1"/><rect x="13" y="36" width="1" height="1"/><rect x="17" y="36" width="1" height="1"/><rect x="18" y="36" width="1" height="1"/><rect x="23" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="29" y="36" width="1" height="1"/><rect x="30" y="36" width="1" height="1"/><rect x="31" y="36" width="1" height="1"/><rect x="34" y="36" width="1" height="1"/><rect x="36" y="36" width="1" height="1"/><rect x="37" y="36" width="1" height="1"/><rect x="38" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="13" y="37" width="1" height="1"/><rect x="14" y="37" width="1" height="1"/><rect x="18" y="37" width="1" height="1"/><rect x="19" y="37" width="1" height="1"/><rect x="20" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="25" y="37" width="1" height="1"/><rect x="26" y="37" width="1" height="1"/><rect x="27" y="37" width="1" height="1"/><rect x="29" y="37" width="1" height="1"/><rect x="30" y="37" width="1" height="1"/><rect x="31" y="37" width="1" height="1"/><rect x="33" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="37" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="13" y="38" width="1" height="1"/><rect x="14" y="38" width="1" height="1"/><rect x="15" y="38" width="1" height="1"/><rect x="17" y="38" width="1" height="1"/><rect x="18" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="22" y="38" width="1" height="1"/><rect x="23" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="27" y="38" width="1" height="1"/><rect x="29" y="38" width="1" height="1"/><rect x="30" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 7 of 16 • Britain: Health and the People, c1000 to the Present Day • Part 2.3 • KT 2.3</div>
+            <h2>Scientific Surgery &amp; Enlightenment Practice: John Hunter &amp; Changing Medical Training</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 7</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: Explain the significance of John Hunter in the development of British surgery. [8 marks]</strong>
         Across c1745–c1800, rising status &amp; training of surgeons connected directly to limits of 18th-century surgery &amp; exclusion—proving how science, individuals, government, and belief interacted in British health.
       </div>
     </div>
@@ -620,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Hunter’s Archive","date":"1760–1793","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">14,000 SPECIMENS<\/div>\n        <div class=\"sg-title\">Evidence in Glass Jars<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Diseased hearts, <strong class=\"sg-em\">tumours &amp; skeletons<\/strong> side by side<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">NEW PROFESSION<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Craft to Science<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Surgeons studied <strong class=\"sg-em\">real pathology<\/strong>, not just barbering<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Rising Status","date":"1745–1800","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1745 BREAKAWAY<\/div>\n        <div class=\"sg-title\">Company of Surgeons<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Split from <strong class=\"sg-em\">barbers<\/strong>; won <strong class=\"sg-em\">1800 Royal Charter<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">NEW TRAINING<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Hospital Wards &amp; Edinburgh<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Students walked wards at <strong class=\"sg-em\">Guy’s &amp; St George’s<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Scientific Surgery","date":"1748–1785","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">JOHN HUNTER AT ST GEORGE’S<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">1785 Operation<\/div>\n        <div class=\"sg-hero-sub\">Tested theories on animals before operating on humans<\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(99,102,241,0.14);border:1.5px solid #6366f1;\">\n                <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">1 · DEER ANTLERS<\/div>\n                <div class=\"sg-action-title\">Side Vessels Reroute<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#c7d2fe;\">Proved smaller arteries <strong class=\"sg-em\">take over flow<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · COACHMAN SAVED<\/div>\n                <div class=\"sg-action-title\">Tied Thigh Artery<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Cured knee aneurysm <strong class=\"sg-em\">without amputation<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Cadaver Crisis","date":"1750–1832","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LAW RESTRICTED BODIES<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Only Murderers<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Executed criminals were far too few for London schools<\/div>\n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">ILLEGAL TRADE<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Resurrection Men<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Grave-robbers dug fresh corpses until <strong class=\"sg-em\">1832 Anatomy Act<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_bullets","badge":"Training Surgeons","date":"1767–1793","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ENLIGHTENMENT MENTOR<\/div>\n        <div class=\"big-num\" style=\"color:#7dd3fc;\">Why Not Try?<\/div>\n        <div class=\"sg-hero-sub\">Royal Society Fellow &amp; <strong class=\"sg-em\">Surgeon to King George III<\/strong><\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span>Trained hundreds of <strong class=\"sg-em\">British &amp; American<\/strong> surgeons<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span>Urged pupil <strong class=\"sg-em\">Edward Jenner<\/strong>: &quot;Why think? Try the experiment!&quot;<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span>Published English books on <strong class=\"sg-em\">teeth, blood &amp; gunshot wounds<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Brutal Limits","date":"1750–1800","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">STILL UNSOLVED<\/div>\n          <div class=\"big-num\" style=\"color:#f87171;\">50% Ward Deaths<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">No anaesthetics to stop agony and no knowledge of germs<\/div>\n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">SOCIAL COST<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Women Barred &amp; Excluded<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Male <strong class=\"sg-em\">man-midwives<\/strong> &amp; formal rules pushed women out<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"18th-Century Surgery","date":"1745–1800","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INSTITUTIONS<\/div>\n              <div class=\"sg-strip-title\">1745 Split &amp; 1800 College<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Hospital ward rounds &amp; <strong class=\"sg-em\">Edinburgh training<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SCIENTIFIC METHOD<\/div>\n              <div class=\"sg-strip-title\">Hunter’s 14,000 Specimens<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Tested <strong class=\"sg-em\">arteries, wounds<\/strong> &amp; trained <strong class=\"sg-em\">Jenner<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">REMAINING BARRIERS<\/div>\n              <div class=\"sg-strip-title\">Pain, Sepsis &amp; Exclusion<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Unwashed coats, <strong class=\"sg-em\">amputation saws<\/strong> &amp; women barred<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Thematic Verdict","date":"1745–1800","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">STATUS LEAP<\/div>\n                <div class=\"sg-tri-title\">Surgery Became a Science<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Hunter<\/strong> lifted British surgeons alongside physicians<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">RESPECTED<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">HARD LIMIT<\/div>\n                <div class=\"sg-tri-title\">Operations Still Terrifying<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Safe surgery waited for <strong class=\"sg-em\">1847 chloroform &amp; 1865 carbolic<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">PAIN &amp; SEPSIS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">KEY FACTORS<\/div>\n                <div class=\"sg-tri-title\">Individual, War &amp; Science<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Seven Years’ War wounds + <strong class=\"sg-em\">Enlightenment experiments<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">FOUNDATION<\/span>\n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Hunter’s Archive","date":"1760–1793","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">14,000 SPECIMENS<\/div>\n        <div class=\"sg-title\">Evidence in Glass Jars<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Diseased hearts, <strong class=\"sg-em\">tumours &amp; skeletons<\/strong> side by side<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">NEW PROFESSION<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Craft to Science<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Surgeons studied <strong class=\"sg-em\">real pathology<\/strong>, not just barbering<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Rising Status","date":"1745–1800","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1745 BREAKAWAY<\/div>\n        <div class=\"sg-title\">Company of Surgeons<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Split from <strong class=\"sg-em\">barbers<\/strong>; won <strong class=\"sg-em\">1800 Royal Charter<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">NEW TRAINING<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Hospital Wards &amp; Edinburgh<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Students walked wards at <strong class=\"sg-em\">Guy’s &amp; St George’s<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Scientific Surgery","date":"1748–1785","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">JOHN HUNTER AT ST GEORGE’S<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">1785 Operation<\/div>\n          <div class=\"sg-hero-sub\">Tested theories on animals before operating on humans<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(99,102,241,0.14);border:1.5px solid #6366f1;\">\n                <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">1 · DEER ANTLERS<\/div>\n                <div class=\"sg-action-title\">Side Vessels Reroute<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#c7d2fe;\">Proved smaller arteries <strong class=\"sg-em\">take over flow<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · COACHMAN SAVED<\/div>\n                <div class=\"sg-action-title\">Tied Thigh Artery<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Cured knee aneurysm <strong class=\"sg-em\">without amputation<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Cadaver Crisis","date":"1750–1832","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LAW RESTRICTED BODIES<\/div>\n          <div class=\"big-num clash-num\" style=\"color:#fbbf24;\">Only Murderers<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Executed criminals were far too few for London schools<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">ILLEGAL TRADE<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Resurrection Men<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Grave-robbers dug fresh corpses until <strong class=\"sg-em\">1832 Anatomy Act<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_bullets","badge":"Training Surgeons","date":"1767–1793","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ENLIGHTENMENT MENTOR<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Why Not Try?<\/div>\n          <div class=\"sg-hero-sub\">Royal Society Fellow &amp; <strong class=\"sg-em\">Surgeon to King George III<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span>Trained hundreds of <strong class=\"sg-em\">British &amp; American<\/strong> surgeons<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span>Urged pupil <strong class=\"sg-em\">Edward Jenner<\/strong>: &quot;Why think? Try the experiment!&quot;<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span>Published English books on <strong class=\"sg-em\">teeth, blood &amp; gunshot wounds<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Brutal Limits","date":"1750–1800","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">STILL UNSOLVED<\/div>\n          <div class=\"big-num clash-num\" style=\"color:#f87171;\">50% Ward Deaths<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">No anaesthetics to stop agony and no knowledge of germs<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">SOCIAL COST<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Women Barred &amp; Excluded<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Male <strong class=\"sg-em\">man-midwives<\/strong> &amp; formal rules pushed women out<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"18th-Century Surgery","date":"1745–1800","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INSTITUTIONS<\/div>\n              <div class=\"sg-strip-title\">1745 Split &amp; 1800 College<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Hospital ward rounds &amp; <strong class=\"sg-em\">Edinburgh training<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SCIENTIFIC METHOD<\/div>\n              <div class=\"sg-strip-title\">Hunter’s 14,000 Specimens<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Tested <strong class=\"sg-em\">arteries, wounds<\/strong> &amp; trained <strong class=\"sg-em\">Jenner<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">REMAINING BARRIERS<\/div>\n              <div class=\"sg-strip-title\">Pain, Sepsis &amp; Exclusion<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Unwashed coats, <strong class=\"sg-em\">amputation saws<\/strong> &amp; women barred<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Thematic Verdict","date":"1745–1800","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">STATUS LEAP<\/div>\n                <div class=\"sg-tri-title\">Surgery Became a Science<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Hunter<\/strong> lifted British surgeons alongside physicians<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">RESPECTED<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">HARD LIMIT<\/div>\n                <div class=\"sg-tri-title\">Operations Still Terrifying<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Safe surgery waited for <strong class=\"sg-em\">1847 chloroform &amp; 1865 carbolic<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">PAIN &amp; SEPSIS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">KEY FACTORS<\/div>\n                <div class=\"sg-tri-title\">Individual, War &amp; Science<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Seven Years’ War wounds + <strong class=\"sg-em\">Enlightenment experiments<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">FOUNDATION<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1745–1800","num":"Rising Status of Surgeons (1745)","lbl":"1745 Split • 1800 Royal College","img":"/images/aqa_health_people/l07_b1_rcp_warwick_lane.jpg","html":"The <strong>training and status of surgeons and physicians<\/strong> rose after the 1745 split from barbers and hospital ward teaching."},{"beatIdx":3,"date":"1748–1785","num":"John Hunter’s Scientific Surgery","lbl":"1785 • Saved Leg Without Amputation","img":"/images/aqa_health_people/l07_b2_john_hunter_portrait.jpg","html":"<strong>John Hunter<\/strong> pioneered <strong>scientific surgery<\/strong>, saving a coachman’s leg in 1785 through anatomical experiment rather than amputation."},{"beatIdx":4,"date":"1760–1793","num":"Hunter’s 14,000-Specimen Museum","lbl":"14,000 Preserved Specimens","img":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","html":"Hunter built <strong>anatomical collections<\/strong> of 14,000 specimens to study disease, though corpse shortages fuelled grave-robbing \"resurrection men.\""},{"beatIdx":5,"date":"1768–1800","num":"Training British Surgeons","lbl":"Surgeon to King • Mentored Edward Jenner","img":"/images/aqa_health_people/l07_b4_anatomical_theatre.jpg","html":"Hunter transformed <strong>training British surgeons<\/strong> at St George’s Hospital, mentoring Edward Jenner with his motto \"Don’t think, try.\""},{"beatIdx":6,"date":"1750–1800","num":"Limits of 18th-Century Surgery","lbl":"Still No Anaesthetics or Antiseptics","img":"/images/aqa_health_people/l07_banner_barber_surgeons.jpg","html":"Despite Hunter’s science, 18th-century surgery lacked anaesthetics and germ knowledge, while male colleges shut out female healers."},{"beatIdx":7,"date":"AQA 8145/2A/A • KT 2.3","num":"AQA Paper 2A Exam & Factor Link","lbl":"AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)","img":"/images/aqa_health_people/l07_banner_barber_surgeons.jpg","html":"Link <strong>Rising Status & Training of Surgeons<\/strong> through to <strong>Limits of 18th-Century Surgery & Exclusion<\/strong> using AQA’s 7 factors and exact dates."}];
-    const TOUR_DATA = {"unitId":"aqa_health_people","lessonId":"lesson_7","coverImage":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/aqa_health_people/l07_cinema.mp3?v=27b13ac2","durationSec":199.2,"beats":[{"id":"b0","label":"1. Enlightenment Surgery & John Hunter","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"1842 engraving of the Hunterian Museum at the Royal College of Surgeons in London.","sourceTag":"ARCHIVAL ENGRAVING · 1842","sourceMeta":"T. H. Shepherd · The Hunterian Museum, London · Wellcome Collection · CC BY 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.48,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How did Scottish anatomist John Hunter turn eighteenth-century British surgery from a rough trade into a respected science? Step inside his extraordinary museum."},{"id":"b1","label":"2. Close Eye on the Specimen Galleries","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"Close detail of surgeons examining a preserved glass specimen jar beneath towering human and animal skeletons.","sourceTag":"HUNTERIAN MUSEUM · CLOSE DETAIL","sourceMeta":"Surgeons inspecting jars beneath specimen galleries · Wellcome Collection · CC BY 4.0","graphicIdx":0,"graphicPart":null,"startSec":13.48,"durSec":19.24,"isPullBack":false,"scale":1.64,"driftScale":null,"originX":50,"originY":64,"subtitle":"Zoom down the central aisle — top-hatted surgeons hold a glass specimen jar up to the light, surrounded by nearly fourteen thousand preserved hearts, diseased bones, and skeletons. Hunter built this archive to base surgery on hard physical evidence."},{"id":"b2","label":"3. Rising Status & the 1745 Split","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l07_banner_barber_surgeons.jpg","caption":"Hans Holbein’s painting of Henry VIII granting the 1540 charter to the United Barber-Surgeons.","sourceTag":"HISTORICAL PAINTING · 1540","sourceMeta":"Holbein · Henry VIII & the Barber-Surgeons","graphicIdx":1,"graphicPart":null,"startSec":32.72,"durSec":20.32,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":48,"originY":44,"subtitle":"For centuries, university physicians at the Royal College of Physicians looked down on surgeons grouped with barbers. In 1745, London surgeons broke free to form the Company of Surgeons — winning a royal charter in 1800 while students walked hospital wards.","midImage":"/images/aqa_health_people/l07_b1_rcp_warwick_lane.jpg","midAtFrac":0.56,"midCaption":"Engraving of the domed entrance to London’s Royal College of Physicians in Warwick Lane.","midSourceTag":"ENGRAVING · WARWICK LANE","midSourceMeta":"Entrance of the Royal College of Physicians · Wellcome Collection · CC BY 4.0"},{"id":"b3","label":"4. John Hunter’s Scientific Surgery","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/cinema/l07_st_georges_hospital_1700s.jpg","caption":"Eighteenth-century engraving of St George’s Hospital at Hyde Park Corner, where John Hunter operated.","sourceTag":"HOSPITAL ENGRAVING · 18C","sourceMeta":"St George’s Hospital, Hyde Park Corner · Wellcome Collection · CC BY 4.0","graphicIdx":2,"graphicPart":null,"startSec":53.04,"durSec":23.51,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":56,"originY":56,"subtitle":"Appointed surgeon at St George’s Hospital in 1768 after Seven Years’ War service, John Hunter tested every idea scientifically. Remembering deer-antler blood experiments, in 1785 he tied a coachman’s thigh artery instead of amputating — and the man walked out cured."},{"id":"b4","label":"5. Cadavers & the Resurrection Men","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l07_s3_resurrection_men.jpg","caption":"Archival engraving of two eighteenth-century resurrection men waiting in greatcoats and tricorn hats.","sourceTag":"ARCHIVAL ENGRAVING · 18C","sourceMeta":"The Resurrectionists supplying anatomy schools · Wellcome Collection · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":76.55,"durSec":19.66,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":46,"originY":42,"subtitle":"Hands-on dissection drove Hunter’s breakthroughs, yet British law only supplied executed murderers’ bodies. Desperate anatomy schools secretly paid grave-robbers nicknamed \"resurrection men\" for fresh corpses — a scandal only ended by Parliament’s 1832 Anatomy Act."},{"id":"b5","label":"6. Training a Generation of British Surgeons","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l07_b4_anatomical_theatre.jpg","caption":"Tiered wooden viewing balconies of a historic European anatomical lecture theatre.","sourceTag":"ANATOMY THEATRE · ARCHIVAL","sourceMeta":"Tiered balconies for surgical observation · Wellcome Collection · CC BY 4.0","graphicIdx":4,"graphicPart":null,"startSec":96.21,"durSec":20.01,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":50,"originY":52,"subtitle":"Elected to the Royal Society and appointed surgeon to King George the Third, Hunter lectured to hundreds of British and American pupils. His famous letter to former student Edward Jenner captured Enlightenment science: \"Why think? Why not try the experiment?\""},{"id":"b6","label":"7. Brutal Limits & Women Excluded","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg","caption":"Velvet-lined surgical amputation kit containing bone saws, scalpels, artery forceps, and tourniquets.","sourceTag":"SURGICAL ARTEFACT · AMPUTATION KIT","sourceMeta":"Bone saws, blades & tourniquets before safe anaesthesia · Wellcome Collection · CC BY 4.0","graphicIdx":5,"graphicPart":null,"startSec":116.22,"durSec":20.6,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":54,"originY":46,"subtitle":"Still, look at these bone saws and blades. Without anaesthetics, surgeons raced through amputations in seconds; without germ knowledge, blood-caked coats left up to half of patients dying from infection. Meanwhile, formal medical schools barred women and marginalised experienced midwives."},{"id":"b7","label":"8. Dissection, Status & Unsolved Dangers","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/cinema/l07_hogarth_anatomy_theatre_1751.jpg","caption":"William Hogarth’s 1751 engraving The Reward of Cruelty inside London’s Surgeons’ Hall anatomy theatre.","sourceTag":"ENLIGHTENMENT SURGERY COMPARISON · 1728–1793","sourceMeta":"Hogarth’s dissection theatre, Hunter’s specimens & hospitals","graphicIdx":6,"graphicPart":null,"startSec":136.81,"durSec":20.56,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":54,"subtitle":"Put the whole picture together. Surgeons gained independent status, ward training, and Hunter’s scientific method, yet Hogarth’s 1751 satire of Surgeons’ Hall reminds us how grim, frightening, and unhygienic Georgian dissection and surgery still felt.","compareImages":[{"src":"/images/aqa_health_people/l07_b1_rcp_warwick_lane.jpg","label":"NEW STATUS","sub":"1745 & 1800 charters","tone":"blue"},{"src":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","label":"SCIENTIFIC PROOF","sub":"14,000 specimens","tone":"green"},{"src":"/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg","label":"HARD LIMITS","sub":"Pain & ward sepsis","tone":"red"}]},{"id":"b8","label":"9. Verdict: Science Built, Safety Ahead","speaker":"Historian","voiceKey":"male_historian","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"Full engraving of John Hunter’s museum at the Royal College of Surgeons.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"Enlightenment surgery · 1745–1800 · Wellcome Collection · CC BY 4.0","graphicIdx":7,"graphicPart":null,"startSec":157.37,"durSec":20.34,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step back inside Hunter’s museum. He turned surgery into a respected science by insisting surgeons master anatomy, collect evidence, and test experiments — lifting their status alongside physicians even though pain and infection remained unconquered until the Victorian era."},{"id":"b9","label":"10. Individual Genius, War & Scientific Method","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"John Hunter’s legacy passed directly to his pupil Edward Jenner and nineteenth-century surgeons.","sourceTag":"FACTOR SYNTHESIS · 1745–1800","sourceMeta":"Individuals, war & scientific training · Wellcome Collection · CC BY 4.0","graphicIdx":7,"graphicPart":null,"startSec":177.71,"durSec":21.45,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Notice how war experience, institutional reform, and one determined individual reshaped British medicine. Hunter’s published English manuals and his experimental challenge to Edward Jenner built the direct bridge to vaccination and modern surgery."}]};
+    const TOUR_DATA = {"unitId":"aqa_health_people","lessonId":"lesson_7","stepNum":7,"stepTotal":16,"lessonIndex":6,"examQuestionId":"aqa_health_people_l7_q2","examMarks":8,"examStem":"Explain the significance of John Hunter in the development of British surgery. [8 marks]","coverImage":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/aqa_health_people/l07_cinema.mp3?v=612773c8","durationSec":129.7,"beats":[{"id":"b0","label":"1. Enlightenment Surgery & John Hunter","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"1842 engraving of the Hunterian Museum at the Royal College of Surgeons in London.","sourceTag":"ARCHIVAL ENGRAVING · 1842","sourceMeta":"T. H. Shepherd · The Hunterian Museum, London · Wellcome Collection · CC BY 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":9.93,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"London, 1785. A Scottish surgeon was turning Georgian cutting into science. How did John Hunter make British surgery respected?"},{"id":"b1","label":"2. Close Eye on the Specimen Galleries","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"Close detail of surgeons examining a preserved glass specimen jar beneath towering human and animal skeletons.","sourceTag":"HUNTERIAN MUSEUM · CLOSE DETAIL","sourceMeta":"Surgeons inspecting jars beneath specimen galleries · Wellcome Collection · CC BY 4.0","graphicIdx":0,"graphicPart":null,"startSec":9.93,"durSec":13.65,"isPullBack":false,"scale":1.64,"driftScale":null,"originX":50,"originY":64,"subtitle":"Top-hatted surgeons hold a glass specimen jar to the light in the Hunterian Museum. Surrounded by 14,000 preserved hearts, diseased bones, and skeletons, John Hunter grounded surgery in physical proof."},{"id":"b2","label":"3. Rising Status & the 1745 Split","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l07_banner_barber_surgeons.jpg","caption":"Hans Holbein’s painting of Henry VIII granting the 1540 charter to the United Barber-Surgeons.","sourceTag":"HISTORICAL PAINTING · 1540","sourceMeta":"Holbein · Henry VIII & the Barber-Surgeons","graphicIdx":1,"graphicPart":null,"startSec":23.58,"durSec":11.6,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":48,"originY":44,"subtitle":"Doctors had long looked down on surgeons grouped with barbers. In 1745, London surgeons split away as the Company of Surgeons, winning an 1800 Royal Charter while trainees walked wards.","midImage":"/images/aqa_health_people/l07_b1_rcp_warwick_lane.jpg","midAtFrac":0.56,"midCaption":"Engraving of the domed entrance to London’s Royal College of Physicians in Warwick Lane.","midSourceTag":"ENGRAVING · WARWICK LANE","midSourceMeta":"Entrance of the Royal College of Physicians · Wellcome Collection · CC BY 4.0"},{"id":"b3","label":"4. John Hunter’s Scientific Surgery","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/cinema/l07_st_georges_hospital_1700s.jpg","caption":"Eighteenth-century engraving of St George’s Hospital at Hyde Park Corner, where John Hunter operated.","sourceTag":"HOSPITAL ENGRAVING · 18C","sourceMeta":"St George’s Hospital, Hyde Park Corner · Wellcome Collection · CC BY 4.0","graphicIdx":2,"graphicPart":null,"startSec":35.18,"durSec":15.99,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":56,"originY":56,"subtitle":"After Seven Years’ War service, Hunter joined St George’s Hospital in 1768 and tested every plan first. Guided by deer-antler tests in 1785, he tied a coachman’s thigh artery instead of amputating — saving his leg."},{"id":"b4","label":"5. Cadavers & the Resurrection Men","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l07_s3_resurrection_men.jpg","caption":"Archival engraving of two eighteenth-century resurrection men waiting in greatcoats and tricorn hats.","sourceTag":"ARCHIVAL ENGRAVING · 18C","sourceMeta":"The Resurrectionists supplying anatomy schools · Wellcome Collection · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":51.17,"durSec":12.57,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":46,"originY":42,"subtitle":"Hands-on cutting drove skill, yet law only supplied executed killers’ bodies. Schools secretly paid grave-robbers nicknamed \"resurrection men\" for fresh corpses until Parliament passed the 1832 Anatomy Act."},{"id":"b5","label":"6. Training a Generation of British Surgeons","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l07_b4_anatomical_theatre.jpg","caption":"Tiered wooden viewing balconies of a historic European anatomical lecture theatre.","sourceTag":"ANATOMY THEATRE · ARCHIVAL","sourceMeta":"Tiered balconies for surgical observation · Wellcome Collection · CC BY 4.0","graphicIdx":4,"graphicPart":null,"startSec":63.74,"durSec":11.47,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":50,"originY":52,"subtitle":"Elected to the Royal Society and Surgeon to King George III, Hunter trained hundreds of pupils. He urged young Edward Jenner: \"Why think? Why not try the experiment?\""},{"id":"b6","label":"7. Brutal Limits & Women Excluded","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg","caption":"Velvet-lined surgical amputation kit containing bone saws, scalpels, artery forceps, and tourniquets.","sourceTag":"SURGICAL ARTEFACT · AMPUTATION KIT","sourceMeta":"Bone saws, blades & tourniquets before safe anaesthesia · Wellcome Collection · CC BY 4.0","graphicIdx":5,"graphicPart":null,"startSec":75.21,"durSec":12.53,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":54,"originY":46,"subtitle":"Yet Georgian cutting stayed brutal. Without sleep drugs, surgeons raced through limb cuts in seconds. Dirty coats spread sepsis killing up to 50% of ward cases. Formal schools also barred women."},{"id":"b7","label":"8. Dissection, Status & Unsolved Dangers","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/cinema/l07_hogarth_anatomy_theatre_1751.jpg","caption":"William Hogarth’s 1751 engraving The Reward of Cruelty inside London’s Surgeons’ Hall anatomy theatre.","sourceTag":"ENLIGHTENMENT SURGERY COMPARISON · 1728–1793","sourceMeta":"Hogarth’s dissection theatre, Hunter’s specimens & hospitals","graphicIdx":6,"graphicPart":null,"startSec":87.74,"durSec":14.79,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":54,"subtitle":"Three truths mark 1700s surgery. Charters raised surgeons’ rank, and Hunter’s 14,000 jars built sound science. Yet William Hogarth’s grim carving print shows how harsh and dirty operations stayed.","compareImages":[{"src":"/images/aqa_health_people/l07_b1_rcp_warwick_lane.jpg","label":"NEW STATUS","sub":"1745 & 1800 charters","tone":"blue"},{"src":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","label":"SCIENTIFIC PROOF","sub":"14,000 specimens","tone":"green"},{"src":"/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg","label":"HARD LIMITS","sub":"Pain & ward sepsis","tone":"red"}]},{"id":"b8","label":"9. Verdict: Science Built, Safety Ahead","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"Full engraving of John Hunter’s museum at the Royal College of Surgeons.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"Enlightenment surgery · 1745–1800 · Wellcome Collection · CC BY 4.0","graphicIdx":7,"graphicPart":null,"startSec":102.53,"durSec":13.1,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Measuring John Hunter’s impact, he turned surgery into a trusted science through anatomy, proof, and live tests. Surgeons stood equal to doctors at last, though pain and sepsis awaited Victorian cures."},{"id":"b9","label":"10. Individual Genius, War & Scientific Method","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_health_people/l07_b3_hunterian_museum.jpg","caption":"John Hunter’s legacy passed directly to his pupil Edward Jenner and nineteenth-century surgeons.","sourceTag":"FACTOR SYNTHESIS · 1745–1800","sourceMeta":"Individuals, war & scientific training · Wellcome Collection · CC BY 4.0","graphicIdx":7,"graphicPart":null,"startSec":115.63,"durSec":14.11,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"War service, new colleges, and one driven pioneer remade British surgery. Hunter’s English books and his challenge to Edward Jenner built the direct bridge to vaccines and modern care."}]};
     const QC = [{"q":"1. How did John Hunter save a coachman’s leg from amputation at St George’s Hospital in 1785?","opts":["He sprayed carbolic acid over the knee wound","He used chloroform to put the coachman to sleep","He tied off the main thigh artery, knowing from deer experiments that smaller side vessels would reroute blood"],"ans":2,"fb":"Drawing on deer-antler experiments, Hunter tied the main thigh artery above the popliteal aneurysm so side vessels kept the leg alive."},{"q":"2. Why did eighteenth-century London anatomy schools pay illegal \"resurrection men\"?","opts":["British law only supplied executed murderers’ bodies, far too few for dissecting classes","Parliament banned all human dissection across Britain until 1832","The Royal College of Physicians confiscated every hospital cadaver"],"ans":0,"fb":"Because legal cadavers were limited to executed murderers, anatomists bought freshly dug bodies from grave-robbers until the 1832 Anatomy Act."},{"q":"3. What remained the two deadliest medical limits of British surgery in 1800 despite John Hunter’s work?","opts":["Lack of printing presses and lack of steel instruments","No safe anaesthetics for pain and no knowledge of germs causing post-operative infection","Surgeons were still legally forced to remain inside the Barbers’ Company"],"ans":1,"fb":"Even after surgeons won their 1800 Royal Charter, pain and fatal wound infection kept surgery perilous until chloroform (1847) and carbolic acid (1865)."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +774,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +787,117 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
       ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,38 +1264,190 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
-        if (isLastBeat) {
-          el.classList.add('is-lit');
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
         }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1086,6 +1456,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1096,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1110,6 +1486,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1511,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1544,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1616,102 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1721,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1758,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1794,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1829,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1839,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>
