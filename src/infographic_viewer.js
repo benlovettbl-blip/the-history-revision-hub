@@ -27,6 +27,7 @@ let currentItem = null;
 let currentList = [];
 let currentIndex = 0;
 let currentRequestedMode = null;
+let pendingInitialCinemaView = null;
 
 let zoomLevel = 1;
 let panX = 0;
@@ -1019,6 +1020,7 @@ export async function getInfographicsManifest() {
         if (prefetched) {
           manifestCache = prefetched;
           window.__INFOGRAPHICS_MANIFEST__ = prefetched;
+          window.dispatchEvent(new CustomEvent('hh-infographics-manifest-ready', { detail: prefetched }));
           return manifestCache;
         }
       }
@@ -1027,6 +1029,7 @@ export async function getInfographicsManifest() {
         manifestCache = await res.json();
         if (typeof window !== 'undefined') {
           window.__INFOGRAPHICS_MANIFEST__ = manifestCache;
+          window.dispatchEvent(new CustomEvent('hh-infographics-manifest-ready', { detail: manifestCache }));
         }
         return manifestCache;
       }
@@ -2178,6 +2181,12 @@ function renderCurrentItem() {
       if (playlistHostState.active) {
         syncHostTimeToIframe();
       }
+      if (pendingInitialCinemaView === 'sheet') {
+        try {
+          iframe.contentWindow?.switchView?.('sheet');
+        } catch (_) {}
+        pendingInitialCinemaView = null;
+      }
     });
   }
   desktopTestMeMode = false;
@@ -2201,6 +2210,11 @@ function renderCurrentItem() {
         if (iframe.getAttribute('data-loaded-src') !== targetSrc) {
           iframe.src = targetSrc;
           iframe.setAttribute('data-loaded-src', targetSrc);
+        } else if (pendingInitialCinemaView === 'sheet') {
+          try {
+            iframe.contentWindow?.switchView?.('sheet');
+          } catch (_) {}
+          pendingInitialCinemaView = null;
         }
       }
       if (btnTestMe) {
@@ -3484,6 +3498,10 @@ export async function openInfographicModal(options) {
     options && typeof options === 'object'
       ? options.initialMode || options.mode || null
       : null;
+  pendingInitialCinemaView =
+    options && typeof options === 'object' && options.initialCinemaView
+      ? options.initialCinemaView
+      : null;
 
   if (typeof options === 'string' || (options && options.slug && !options.items)) {
     const slugStr = typeof options === 'string' ? options : options.slug;
@@ -3715,6 +3733,7 @@ export function closeInfographicModal() {
   stopHostPlaylistAudio();
   playlistHostState.active = false;
   mobileCarouselState.active = false;
+  pendingInitialCinemaView = null;
   const modal = document.getElementById('hub-infographic-modal');
   if (modal) {
     try {
@@ -3746,6 +3765,7 @@ if (typeof window !== 'undefined') {
   window.getLessonInfographics = getLessonInfographics;
   window.getLessonInfographicsSync = getLessonInfographicsSync;
   window.getLessonInfographicCount = getLessonInfographicCount;
+  window.getInfographicsManifest = getInfographicsManifest;
 
   // Pre-load manifest eagerly in background so counts are synchronous
   getInfographicsManifest().then((m) => {

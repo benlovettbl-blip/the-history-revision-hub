@@ -49,9 +49,13 @@ if (typeof window !== 'undefined') {
       if (panel) panel.style.display = k === next ? 'block' : 'none';
       if (btn) {
         if (k === next) {
-          btn.style.background = '#2563eb';
-          btn.style.borderColor = '#60a5fa';
+          btn.style.background = k === 'infographics' ? '#d97706' : '#2563eb';
+          btn.style.borderColor = k === 'infographics' ? '#fde68a' : '#60a5fa';
           btn.style.color = '#ffffff';
+        } else if (k === 'infographics') {
+          btn.style.background = 'linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(234, 88, 12, 0.18))';
+          btn.style.borderColor = 'rgba(251, 191, 36, 0.65)';
+          btn.style.color = '#fef3c7';
         } else {
           btn.style.background = '#1e293b';
           btn.style.borderColor = '#475569';
@@ -421,13 +425,15 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
   };
 
   const playlistHtml = (() => {
-    if (!storyItems.length || isKs2) return '';
+    if (!storyItems.length) return '';
     const totalSec = storyItems.reduce((s, it) => s + (Number(it.durationSec) || 165), 0);
     const totalMins = Math.max(1, Math.round(totalSec / 60));
     const watchedCount = storyItems.filter((it) => qsProgress[it.lessonId]?.watched).length;
     const pct = Math.round((watchedCount / storyItems.length) * 100);
     const firstUnwatchedIdx = Math.max(0, storyItems.findIndex((it) => !qsProgress[it.lessonId]?.watched));
     const hasProgress = watchedCount > 0 && watchedCount < storyItems.length;
+    const unitNounSingular = isKs2 ? 'Story' : 'Step';
+    const unitNounPlural = isKs2 ? 'Stories' : 'Steps';
 
     const ktSet = [];
     storyItems.forEach((it, idx) => {
@@ -448,9 +454,50 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           window.openInfographicModal({ unitId: uId, items: subset, startIndex: startIdx, initialMode: 'interactive' });
         }
       };
+      window.__hhCopyCinemaPlaylistLink = (uId, btnEl) => {
+        const shareUrl = `${window.location.origin}/?unit=${encodeURIComponent(uId)}&view=cinema`;
+        const markCopied = () => {
+          if (!btnEl) return;
+          if (!btnEl.dataset.origHtml) btnEl.dataset.origHtml = btnEl.innerHTML;
+          btnEl.innerHTML = '<i class="fa-solid fa-check" style="color:#34d399;"></i> <span>Link Copied</span>';
+          setTimeout(() => {
+            if (btnEl && btnEl.dataset.origHtml) btnEl.innerHTML = btnEl.dataset.origHtml;
+          }, 1800);
+        };
+        const fallbackCopy = () => {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = shareUrl;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            markCopied();
+          } catch (_) {}
+        };
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(shareUrl).then(markCopied).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      };
+      window.__hhOpenStepSummary = (uId, idx) => {
+        const all = (window.__hhPlaylistItems && window.__hhPlaylistItems[uId]) || [];
+        const item = all[idx];
+        if (!item || typeof window.openInfographicModal !== 'function') return;
+        window.openInfographicModal({
+          items: [item],
+          startIndex: 0,
+          initialMode: 'interactive',
+          initialCinemaView: 'sheet',
+        });
+      };
       window.__hhFilterPlaylistDrawer = (uId, ktFilter = 'ALL') => {
         const host = document.getElementById(`hh-playlist-host-${uId}`);
         if (!host) return;
+        const nounPlural = host.getAttribute('data-is-ks2') === '1' ? 'Stories' : 'Steps';
         host.setAttribute('data-kt-filter', ktFilter);
         host.querySelectorAll('.hh-pl-kt-btn').forEach((b) => {
           const active = b.getAttribute('data-kt') === ktFilter;
@@ -466,7 +513,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         const ktPlayBtn = host.querySelector('.hh-pl-play-scope-btn');
         if (ktPlayBtn) {
           ktPlayBtn.setAttribute('onclick', `window.__hhLaunchPlaylistScope('${uId}', '${ktFilter}', 0)`);
-          ktPlayBtn.innerHTML = `<i class="fa-solid fa-play"></i> <span>${ktFilter === 'ALL' ? `Play All (${visibleCount} Steps)` : `Play ${ktFilter} (${visibleCount} Steps)`}</span>`;
+          ktPlayBtn.innerHTML = `<i class="fa-solid fa-play"></i> <span>${ktFilter === 'ALL' ? `Play All (${visibleCount} ${nounPlural})` : `Play ${ktFilter} (${visibleCount} ${nounPlural})`}</span>`;
         }
       };
       if (!window.__hhPlaylistProgressListenerBound) {
@@ -476,6 +523,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           if (!uId) return;
           const host = document.getElementById(`hh-playlist-host-${uId}`);
           if (!host) return;
+          const hostIsKs2 = host.getAttribute('data-is-ks2') === '1';
           try {
             const store = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
             const pMap = store[uId] || {};
@@ -497,7 +545,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             const bar = host.querySelector('.hh-pl-prog-fill');
             const lbl = host.querySelector('.hh-pl-prog-lbl');
             if (bar) bar.style.width = `${Math.round((done / Math.max(1, rows.length)) * 100)}%`;
-            if (lbl) lbl.textContent = `${done} / ${rows.length} Steps Completed`;
+            if (lbl) lbl.textContent = `${done} / ${rows.length} ${hostIsKs2 ? 'Stories Watched' : 'Steps Completed'}`;
           } catch (_) {}
         });
       }
@@ -522,15 +570,18 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         return `
           <div class="hh-pl-row" data-kt="${kt}" data-lesson-id="${it.lessonId || ''}" onclick="window.__hhLaunchPlaylistScope('${unitId}', 'ALL', ${idx})" style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;background:#ffffff;border:1px solid #e2e8f0;border-radius:9px;cursor:pointer;transition:border-color 0.15s ease;" onmouseover="this.style.borderColor='#0284c7'" onmouseout="this.style.borderColor='#e2e8f0'">
             <div style="display:flex;align-items:center;gap:10px;min-width:0;flex:1;">
-              <span style="background:#0f172a;color:#fbbf24;font-size:0.68rem;font-weight:900;padding:3px 8px;border-radius:6px;white-space:nowrap;flex-shrink:0;">STEP ${sNum}</span>
+              <span style="background:#0f172a;color:#fbbf24;font-size:0.68rem;font-weight:900;padding:3px 8px;border-radius:6px;white-space:nowrap;flex-shrink:0;">${isKs2 ? 'STORY' : 'STEP'} ${sNum}</span>
               <div style="min-width:0;flex:1;">
                 <div style="font-size:0.84rem;font-weight:800;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${it.title}</div>
-                ${it.examStem ? `<div style="font-size:0.71rem;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">🎯 ${it.examStem}</div>` : ''}
+                ${!isKs2 && it.examStem ? `<div style="font-size:0.71rem;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">🎯 ${it.examStem}</div>` : ''}
               </div>
             </div>
             <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
               <span class="hh-pl-status">${statusHtml}</span>
               <span style="font-size:0.72rem;font-weight:700;color:#475569;font-variant-numeric:tabular-nums;">${fmtSec(it.durationSec)}</span>
+              <button type="button" onclick="event.stopPropagation(); window.__hhOpenStepSummary('${unitId}', ${idx})" title="Open 1-Page Summary &amp; Test Me" style="background:#f8fafc;color:#1e293b;border:1px solid #cbd5e1;border-radius:6px;padding:4px 8px;font-size:0.7rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:4px;">
+                <i class="fa-solid fa-table-cells-large" style="color:#0284c7;"></i> <span>Summary</span>
+              </button>
               <span style="width:26px;height:26px;border-radius:50%;background:#eff6ff;color:#0284c7;display:inline-flex;align-items:center;justify-content:center;font-size:0.7rem;"><i class="fa-solid fa-play"></i></span>
             </div>
           </div>`;
@@ -538,31 +589,34 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       .join('');
 
     return `
-      <div id="hh-playlist-host-${unitId}" data-kt-filter="ALL" style="display:flex;flex-direction:column;gap:12px;">
+      <div id="hh-playlist-host-${unitId}" data-kt-filter="ALL" data-is-ks2="${isKs2 ? '1' : '0'}" style="display:flex;flex-direction:column;gap:12px;">
         <div style="background:linear-gradient(135deg,#0f172a 0%,#172554 100%);color:#f8fafc;border-radius:12px;padding:14px 16px;border:1.5px solid #1e3a8a;display:flex;flex-direction:column;gap:10px;">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
             <div>
-              <div style="font-size:0.68rem;font-weight:900;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">HistoryStep Audio-Visual Playlist • ~${totalMins} mins total</div>
-              <div style="font-size:1.05rem;font-weight:800;color:#ffffff;margin-top:2px;">Listen Straight Through: Step 1 to Step ${storyItems.length}</div>
+              <div style="font-size:0.68rem;font-weight:900;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">${isKs2 ? 'Storytime Cinema Playlist' : 'HistoryStep Audio-Visual Playlist'} • ~${totalMins} mins total</div>
+              <div style="font-size:1.05rem;font-weight:800;color:#ffffff;margin-top:2px;">${isKs2 ? `Watch &amp; Listen Straight Through: Story 1 to Story ${storyItems.length}` : `Listen Straight Through: Step 1 to Step ${storyItems.length}`}</div>
             </div>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
               <button type="button" class="hh-pl-play-scope-btn" onclick="window.__hhLaunchPlaylistScope('${unitId}', 'ALL', 0)" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#0f172a;border:1px solid #fde68a;border-radius:8px;padding:8px 14px;font-size:0.8rem;font-weight:900;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
-                <i class="fa-solid fa-play"></i> <span>Play All (${storyItems.length} Steps)</span>
+                <i class="fa-solid fa-play"></i> <span>Play All (${storyItems.length} ${unitNounPlural})</span>
               </button>
               ${
                 hasProgress
                   ? `<button type="button" onclick="window.__hhLaunchPlaylistScope('${unitId}', 'ALL', ${firstUnwatchedIdx})" style="background:#0284c7;color:#ffffff;border:1px solid #38bdf8;border-radius:8px;padding:8px 13px;font-size:0.78rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
-                      <i class="fa-solid fa-forward"></i> <span>Continue from Step ${firstUnwatchedIdx + 1}</span>
+                      <i class="fa-solid fa-forward"></i> <span>Continue from ${unitNounSingular} ${firstUnwatchedIdx + 1}</span>
                     </button>`
                   : ''
               }
+              <button type="button" onclick="window.__hhCopyCinemaPlaylistLink('${unitId}', this)" style="background:rgba(255,255,255,0.08);color:#e2e8f0;border:1px solid rgba(148,163,184,0.38);border-radius:8px;padding:8px 12px;font-size:0.76rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;" title="Copy shareable Course Cinema link">
+                <i class="fa-solid fa-link"></i> <span>Copy Link</span>
+              </button>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:10px;">
             <div style="flex:1;height:7px;background:rgba(255,255,255,0.14);border-radius:999px;overflow:hidden;">
               <div class="hh-pl-prog-fill" style="height:100%;width:${pct}%;background:linear-gradient(90deg,#f59e0b,#34d399);border-radius:999px;"></div>
             </div>
-            <span class="hh-pl-prog-lbl" style="font-size:0.74rem;font-weight:800;color:#cbd5e1;white-space:nowrap;">${watchedCount} / ${storyItems.length} Steps Completed</span>
+            <span class="hh-pl-prog-lbl" style="font-size:0.74rem;font-weight:800;color:#cbd5e1;white-space:nowrap;">${watchedCount} / ${storyItems.length} ${isKs2 ? 'Stories Watched' : 'Steps Completed'}</span>
           </div>
         </div>
 
@@ -653,6 +707,14 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           <span>${mobileHasSavedResume ? `Resume L${mobileResumeIdx + 1}` : 'Start Lesson 1'}</span>
         </button>
         ${
+          hasInfographics
+            ? `<button type="button" class="hh-mus-pill" onclick="if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
+                <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
+                <span>${isKs2 ? 'Storytime Cinema' : 'Course Cinema'}</span>
+              </button>`
+            : ''
+        }
+        ${
           hasExamHub
             ? `<button type="button" class="hh-mus-pill hh-mus-pill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}')">
                 <i class="fa-solid fa-bolt" style="color:#fde047;"></i>
@@ -692,14 +754,6 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           <i class="fa-solid fa-diagram-project" style="color:#fbbf24;"></i>
           <span>Mind Map</span>
         </button>
-        ${
-          hasInfographics
-            ? `<button type="button" class="hh-mus-pill" onclick="if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
-                <i class="fa-solid fa-headphones" style="color:#f472b6;"></i>
-                <span>Step Playlist</span>
-              </button>`
-            : ''
-        }
       </div>
       ${
         ktPillsHtml
@@ -709,8 +763,26 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     </div>
   `;
 
+  if (typeof window !== 'undefined' && !window.__INFOGRAPHICS_MANIFEST__) {
+    window.__hhStickyManifestHook = { unitId, unitData };
+    if (!window.__hhStickyManifestListenerBound) {
+      window.__hhStickyManifestListenerBound = true;
+      window.addEventListener('hh-infographics-manifest-ready', () => {
+        const hook = window.__hhStickyManifestHook;
+        if (!hook) return;
+        const wrapper = document.getElementById('unit-sticky-bar-wrapper');
+        if (!wrapper || wrapper.getAttribute('data-unit-id') !== hook.unitId) return;
+        const openPanel = document.getElementById('unit-sticky-drawer-shell')?.getAttribute('data-open-panel') || '';
+        wrapper.outerHTML = renderStickyUnitResourceBar(hook.unitId, hook.unitData);
+        if (openPanel && typeof window.toggleUnitResourceDrawer === 'function') {
+          window.toggleUnitResourceDrawer(openPanel);
+        }
+      });
+    }
+  }
+
   return `
-    <div id="unit-sticky-bar-wrapper" class="no-print" style="position: sticky; top: 0; z-index: 45;">
+    <div id="unit-sticky-bar-wrapper" data-unit-id="${unitId}" class="no-print" style="position: sticky; top: 0; z-index: 45;">
       ${mobilePupilStripHtml}
       <div id="unit-sticky-classroom-bar" style="background: #0f172a; border-bottom: 1px solid #334155; padding: 9px 20px;">
         <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
@@ -723,6 +795,16 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
 
           <!-- Right: Single-Home On-Demand Resource Drawers (Unique Unit Actions Only) -->
           <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+            ${
+              storyItems.length > 0
+                ? `
+              <button type="button" id="unit-bar-btn-infographics" onclick="window.toggleUnitResourceDrawer('infographics')" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(234, 88, 12, 0.18)); color: #fef3c7; border: 1px solid rgba(251, 191, 36, 0.65); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-film" style="color: #fbbf24;"></i>
+                <span>${isKs2 ? 'Storytime Cinema' : 'Course Cinema'} (${storyItems.length})</span>
+                <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.8;"></i>
+              </button>`
+                : ''
+            }
             ${
               bookletCards.length > 0
                 ? `
@@ -791,7 +873,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         <div id="unit-drawer-panel-infographics" style="display: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span style="font-size: 0.78rem; font-weight: 800; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em;">
-              <i class="fa-solid fa-headphones" style="color: #0284c7; margin-right: 6px;"></i>${playlistHtml ? 'HistoryStep Quick Stories Playlist' : 'Quick Stories &amp; Visual Overviews'}
+              <i class="fa-solid fa-film" style="color: #d97706; margin-right: 6px;"></i>${playlistHtml ? (isKs2 ? 'Storytime Cinema Playlist' : 'HistoryStep Course Cinema Playlist') : 'Quick Stories &amp; Visual Overviews'}
             </span>
             <button type="button" onclick="window.toggleUnitResourceDrawer('')" style="background: transparent; border: none; color: #64748b; font-size: 0.78rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-xmark"></i> Close</button>
           </div>

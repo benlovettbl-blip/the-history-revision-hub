@@ -752,6 +752,13 @@ const bootHistoryHubApp = async () => {
     ) {
       normView = 'homework-studio';
       normUnit = null;
+    } else if (
+      normView === 'cinema' ||
+      normView === 'playlist' ||
+      normView === 'quick-stories' ||
+      normView === 'quick_stories'
+    ) {
+      normView = 'lessons';
     } else if (!normView && normUnit) {
       normView = 'lessons';
     } else if (!normView) {
@@ -762,6 +769,9 @@ const bootHistoryHubApp = async () => {
   };
 
   const initialRawView = (view || '').toLowerCase().trim();
+  const wantsCinemaDrawer =
+    ['cinema', 'playlist', 'quick-stories', 'quick_stories'].includes(initialRawView) ||
+    urlParams.get('playlist') === '1';
   const initialNorm = normalizeViewAndUnit(view, unit);
   view = initialNorm.view;
   unit = initialNorm.unit;
@@ -945,6 +955,8 @@ const bootHistoryHubApp = async () => {
     });
   } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
     await switchView(view, unit, true, { initialTab: 'review' });
+  } else if (wantsCinemaDrawer && view === 'lessons' && unit) {
+    await switchView(view, unit, true, { openCinemaDrawer: true });
   } else {
     await switchView(view, unit, true);
   }

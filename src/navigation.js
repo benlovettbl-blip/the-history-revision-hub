@@ -1520,6 +1520,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'textbooks'
   ) {
     viewName = 'booklet';
+  } else if (
+    rawView === 'cinema' ||
+    rawView === 'playlist' ||
+    rawView === 'quick-stories' ||
+    rawView === 'quick_stories'
+  ) {
+    viewName = 'lessons';
+    param = param || state.selectedUnitId || window.currentUnitId || 'great_war_part2';
+    options = { ...(options || {}), openCinemaDrawer: true };
   } else if (rawView === 'lesson' || rawView === 'lessons' || rawView === 'unit') {
     viewName = 'lessons';
     param = param || state.selectedUnitId || window.currentUnitId || 'great_war_part2';
@@ -1977,6 +1986,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     } else if (isPureUnitOverview) {
       url.pathname = cleanUnitPath;
       url.search = '';
+      if (options?.openCinemaDrawer) {
+        url.searchParams.set('view', 'cinema');
+      }
     } else if (viewName === 'lessons' && options && typeof options.lessonIndex === 'number') {
       const uData = getUnitData(param || previousUnit);
       const lList = (uData && (uData.lessons || uData.subtopics)) || [];
@@ -2394,6 +2406,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const hasBlockTarget = options && typeof options.blockIndex === 'number' && options.blockIndex >= 0;
     if (hasBlockTarget) window._suppressLessonAutoScrollTop = true;
     await loadUnit(targetUnit);
+    if (options?.openCinemaDrawer && typeof window.getInfographicsManifest === 'function') {
+      await window.getInfographicsManifest();
+    }
     await renderLessonsView();
     let targetLessonIdx =
       options && typeof options.lessonIndex === 'number' ? options.lessonIndex : null;
@@ -2417,6 +2432,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       if (hasBlockTarget) {
         highlightNarrativeBlockWhenReady(options.blockIndex);
       }
+    } else if (options?.openCinemaDrawer && typeof window.openUnitResourceDrawer === 'function') {
+      window.openUnitResourceDrawer(targetUnit, 'infographics');
     }
     if (hasBlockTarget) {
       setTimeout(() => {
@@ -3217,7 +3234,8 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   const catalogEntry = getUnitCatalogEntry(unitId);
 
-  // Unit Infographics (opens single-home Infographics drawer ONLY when unit has infographics)
+  // Unit Cinema & Visual Overviews (opens single-home Course Cinema drawer)
+  const isKs2UnitNav = isKs2UnitIdentifier(unitId, unitData);
   const manifestInfos =
     typeof window !== 'undefined' &&
     window.__INFOGRAPHICS_MANIFEST__ &&
@@ -3225,17 +3243,25 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       ? window.__INFOGRAPHICS_MANIFEST__[unitId].filter((it) => it && (it.image || it.interactiveUrl))
       : [];
   const hasCatalogInfographics = Boolean(
-    !isKs2UnitIdentifier(unitId, unitData) &&
-      ((catalogEntry &&
-        Array.isArray(catalogEntry.courseInfographics) &&
-        catalogEntry.courseInfographics.length > 0) ||
-        manifestInfos.length > 0),
+    (!isKs2UnitNav &&
+      catalogEntry &&
+      Array.isArray(catalogEntry.courseInfographics) &&
+      catalogEntry.courseInfographics.length > 0) ||
+      manifestInfos.length > 0,
   );
   if (navUnitInfographics) {
     navUnitInfographics.style.display = hasCatalogInfographics ? 'flex' : 'none';
     delete navUnitInfographics.dataset.action;
     navUnitInfographics.innerHTML =
-      '<i class="fa-solid fa-image" style="color: #34d399;"></i><span>Quick Stories</span>';
+      `<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>${isKs2UnitNav ? 'Storytime Cinema' : 'Course Cinema'}</span>`;
+    if (!hasCatalogInfographics && typeof window !== 'undefined' && !window.__INFOGRAPHICS_MANIFEST__ && typeof window.getInfographicsManifest === 'function') {
+      window.getInfographicsManifest().then((m) => {
+        const list = Array.isArray(m?.[unitId]) ? m[unitId].filter((it) => it && (it.image || it.interactiveUrl)) : [];
+        if (list.length > 0 && state.selectedUnitId === unitId) {
+          navUnitInfographics.style.display = 'flex';
+        }
+      }).catch(() => {});
+    }
     navUnitInfographics.onclick = async (e) => {
       if (e) e.stopPropagation();
       const curView = appStore.state.currentView || state.currentView;
