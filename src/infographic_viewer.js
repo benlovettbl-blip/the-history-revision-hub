@@ -54,6 +54,277 @@ const mobileCarouselState = {
 
 let desktopTestMeMode = false;
 
+const playlistHostState = {
+  active: false,
+  unitId: '',
+  autoNext: true,
+  autoplay: true,
+  audio: null,
+  upNextTimer: null,
+  upNextLeft: 0,
+  reportedWatched: false,
+  msgBound: false,
+};
+
+function getSavedQuickStorySpeed() {
+  try {
+    const v = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+    return [0.9, 1.0, 1.15, 1.25, 1.5].includes(v) ? v : 1.0;
+  } catch (_) {
+    return 1.0;
+  }
+}
+
+function saveQuickStoryProgress(unitId, lessonId, patch = {}) {
+  if (!unitId || !lessonId || typeof localStorage === 'undefined') return;
+  try {
+    const key = 'hh_quick_story_progress_v1';
+    const store = JSON.parse(localStorage.getItem(key) || '{}');
+    if (!store[unitId]) store[unitId] = {};
+    const prev = store[unitId][lessonId] || {};
+    const next = {
+      ...prev,
+      watched: Boolean(prev.watched || patch.watched || patch.watchedToEnd),
+      updatedAt: Date.now(),
+    };
+    if (typeof patch.quickCheckScore === 'number') {
+      next.quickCheckScore = Math.max(Number(prev.quickCheckScore || 0), patch.quickCheckScore);
+      next.quickCheckTotal = Number(patch.quickCheckTotal || 3);
+    }
+    store[unitId][lessonId] = next;
+    localStorage.setItem(key, JSON.stringify(store));
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('hh-quick-story-progress-updated', { detail: { unitId, lessonId } }));
+    }
+  } catch (_) {}
+}
+
+function clearPlaylistUpNext() {
+  if (playlistHostState.upNextTimer) {
+    clearInterval(playlistHostState.upNextTimer);
+    playlistHostState.upNextTimer = null;
+  }
+  playlistHostState.upNextLeft = 0;
+  postToCinemaIframe({ type: 'hh-host-show-upnext', visible: false });
+}
+
+function postToCinemaIframe(payload) {
+  try {
+    const modal = document.getElementById('hub-infographic-modal');
+    const iframe = modal?.querySelector('#infographic-frame');
+    if (iframe && iframe.contentWindow && iframe.style.display !== 'none') {
+      const origin = location.origin && location.origin !== 'null' ? location.origin : '*';
+      iframe.contentWindow.postMessage(payload, origin);
+    }
+  } catch (_) {}
+}
+
+function syncHostTimeToIframe() {
+  const a = playlistHostState.audio;
+  if (!a || !playlistHostState.active) return;
+  const dur = Number.isFinite(a.duration) && a.duration > 0 ? a.duration : Number(currentItem?.durationSec || 160);
+  if (!playlistHostState.reportedWatched && dur > 10 && a.currentTime / dur >= 0.85 && currentItem) {
+    playlistHostState.reportedWatched = true;
+    saveQuickStoryProgress(currentItem.unit || playlistHostState.unitId, currentItem.lessonId, { watched: true });
+  }
+  postToCinemaIframe({
+    type: 'hh-host-time',
+    currentTime: a.currentTime || 0,
+    duration: dur,
+    paused: a.paused,
+    ended: a.ended,
+    playbackRate: a.playbackRate || 1,
+  });
+}
+
+function ensureHostPlaylistAudio() {
+  if (playlistHostState.audio || typeof Audio === 'undefined') return playlistHostState.audio;
+  const a = new Audio();
+  a.preload = 'auto';
+  a.addEventListener('timeupdate', syncHostTimeToIframe);
+  a.addEventListener('play', () => {
+    syncHostTimeToIframe();
+    try {
+      if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+    } catch (_) {}
+  });
+  a.addEventListener('pause', () => {
+    syncHostTimeToIframe();
+    try {
+      if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
+    } catch (_) {}
+  });
+  a.addEventListener('ended', () => {
+    if (currentItem) {
+      playlistHostState.reportedWatched = true;
+      saveQuickStoryProgress(currentItem.unit || playlistHostState.unitId, currentItem.lessonId, { watched: true });
+    }
+    syncHostTimeToIframe();
+    if (playlistHostState.active && playlistHostState.autoNext && currentIndex + 1 < currentList.length) {
+      startPlaylistUpNextCountdown();
+    }
+  });
+  playlistHostState.audio = a;
+  return a;
+}
+
+function stopHostPlaylistAudio() {
+  clearPlaylistUpNext();
+  const a = playlistHostState.audio;
+  if (a) {
+    try {
+      a.pause();
+      a.currentTime = 0;
+    } catch (_) {}
+  }
+  try {
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'none';
+  } catch (_) {}
+}
+
+function loadAndPlayHostItem(item, autoplay = true) {
+  clearPlaylistUpNext();
+  playlistHostState.reportedWatched = false;
+  const a = ensureHostPlaylistAudio();
+  if (!a || !item) return;
+
+  const rawAudio =
+    item.audio ||
+    (item.unit && item.stepNum
+      ? `/audio/visual_sheets/${item.unit}/l${String(item.stepNum).padStart(2, '0')}_cinema.mp3`
+      : '');
+  if (!rawAudio) return;
+
+  const resolved = resolveAudioUrl(rawAudio);
+  if (a.src !== resolved) {
+    a.src = resolved;
+  }
+  a.currentTime = 0;
+  const spd = getSavedQuickStorySpeed();
+  a.playbackRate = spd;
+  if ('preservesPitch' in a) a.preservesPitch = true;
+
+  try {
+    if ('mediaSession' in navigator && typeof MediaMetadata === 'function') {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: item.stepNum ? `Step ${item.stepNum}: ${item.title || 'Quick Story'}` : item.title || 'HistoryStep Quick Story',
+        artist: 'HistoryStep',
+        album: item.topic || 'HistoryStep Revision Playlist',
+        artwork: [
+          { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+        ],
+      });
+      navigator.mediaSession.setActionHandler('play', () => a.play().catch(() => {}));
+      navigator.mediaSession.setActionHandler('pause', () => a.pause());
+      navigator.mediaSession.setActionHandler('previoustrack', () => {
+        if (currentIndex > 0) jumpToPlaylistStep(currentIndex - 1, true);
+      });
+      navigator.mediaSession.setActionHandler('nexttrack', () => {
+        if (currentIndex + 1 < currentList.length) jumpToPlaylistStep(currentIndex + 1, true);
+      });
+    }
+  } catch (_) {}
+
+  if (autoplay) {
+    a.play().catch(() => {});
+  }
+}
+
+function jumpToPlaylistStep(targetIdx, autoplay = true) {
+  if (targetIdx < 0 || targetIdx >= currentList.length) return;
+  clearPlaylistUpNext();
+  currentIndex = targetIdx;
+  currentItem = currentList[currentIndex];
+  currentRequestedMode = 'interactive';
+  if (playlistHostState.active) {
+    loadAndPlayHostItem(currentItem, autoplay);
+  }
+  renderCurrentItem();
+}
+
+function startPlaylistUpNextCountdown() {
+  clearPlaylistUpNext();
+  const nextItem = currentList[currentIndex + 1];
+  if (!nextItem) return;
+  playlistHostState.upNextLeft = 5;
+  const nextTitle = nextItem.stepNum ? `Step ${nextItem.stepNum}: ${nextItem.title}` : nextItem.title;
+  postToCinemaIframe({ type: 'hh-host-show-upnext', visible: true, nextTitle, secondsLeft: playlistHostState.upNextLeft });
+  playlistHostState.upNextTimer = setInterval(() => {
+    playlistHostState.upNextLeft -= 1;
+    if (playlistHostState.upNextLeft <= 0) {
+      clearPlaylistUpNext();
+      jumpToPlaylistStep(currentIndex + 1, true);
+    } else {
+      postToCinemaIframe({ type: 'hh-host-show-upnext', visible: true, nextTitle, secondsLeft: playlistHostState.upNextLeft });
+    }
+  }, 1000);
+}
+
+function ensureHostMessageBridgeBound() {
+  if (playlistHostState.msgBound || typeof window === 'undefined') return;
+  playlistHostState.msgBound = true;
+  window.addEventListener('message', (ev) => {
+    if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+    const msg = ev.data;
+    if (!msg || typeof msg !== 'object') return;
+
+    if (msg.type === 'hh-quick-story-result') {
+      saveQuickStoryProgress(msg.unitId || currentItem?.unit, msg.lessonId || currentItem?.lessonId, msg);
+    } else if (msg.type === 'hh-player-cmd' && playlistHostState.active) {
+      const a = ensureHostPlaylistAudio();
+      if (!a) return;
+      if (msg.cmd === 'play') {
+        clearPlaylistUpNext();
+        a.playbackRate = getSavedQuickStorySpeed();
+        a.play().catch(() => {});
+      } else if (msg.cmd === 'pause') {
+        clearPlaylistUpNext();
+        a.pause();
+      } else if (msg.cmd === 'toggle') {
+        clearPlaylistUpNext();
+        if (a.paused) {
+          a.playbackRate = getSavedQuickStorySpeed();
+          a.play().catch(() => {});
+        } else {
+          a.pause();
+        }
+      } else if (msg.cmd === 'seek') {
+        clearPlaylistUpNext();
+        try { a.currentTime = Math.max(0, Number(msg.value || 0)); } catch (_) {}
+        syncHostTimeToIframe();
+      } else if (msg.cmd === 'speed') {
+        const spd = Number(msg.value || 1);
+        a.playbackRate = spd;
+        if ('preservesPitch' in a) a.preservesPitch = true;
+        try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+        syncHostTimeToIframe();
+      } else if (msg.cmd === 'next') {
+        if (currentIndex + 1 < currentList.length) jumpToPlaylistStep(currentIndex + 1, true);
+      } else if (msg.cmd === 'prev') {
+        if (currentIndex > 0) jumpToPlaylistStep(currentIndex - 1, true);
+      } else if (msg.cmd === 'cancel-upnext') {
+        clearPlaylistUpNext();
+      }
+    } else if (msg.type === 'hh-cinema-next-step') {
+      if (currentIndex + 1 < currentList.length) jumpToPlaylistStep(currentIndex + 1, true);
+    } else if (msg.type === 'hh-cinema-open-exam') {
+      const targetUnit = msg.unitId || currentItem?.unit || playlistHostState.unitId;
+      const targetIdx = Number.isInteger(msg.lessonIndex) ? msg.lessonIndex : currentIndex;
+      closeInfographicModal();
+      if (typeof window.launchGcseGuidedRevision === 'function' && targetUnit) {
+        window.launchGcseGuidedRevision(targetUnit, {
+          lessonIndex: targetIdx,
+          mode: 'okay',
+          startStep: 'exam',
+          examQuestionId: msg.examQuestionId || null,
+          examStem: msg.examStem || '',
+        });
+      }
+    }
+  });
+}
+
 function makeQuickStoryCue(str) {
   const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
   const words = String(str || '').trim().split(/\s+/).filter(Boolean);
@@ -892,7 +1163,12 @@ function ensureModalElement() {
 
       <!-- Action Toolbar -->
       <div style="display: flex; align-items: center; gap: 5px; flex-shrink: 0;">
-        <!-- 1-Tap Active Recall Test Me Toggle (Quick Story interactive sheets) -->
+        <!-- Auto-Next Playlist Toggle (Playlist Mode only) -->
+        <button type="button" id="infographic-btn-autonext" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(245, 158, 11, 0.16); color: #fde68a; border: 1px solid rgba(245, 158, 11, 0.5); border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap;" title="Automatically advance to the next Step when audio finishes">
+          <i class="fa-solid fa-forward-step" style="color: #fbbf24;"></i> <span>Auto-Next: ON</span>
+        </button>
+
+        <!-- 1-Tap Active Recall Test Me Toggle (Legacy Quick Story interactive sheets) -->
         <button type="button" id="infographic-btn-test-me" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.16); color: #a7f3d0; border: 1px solid rgba(52, 211, 153, 0.5); border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Hide key dates, terms &amp; causal links — tap any blank to test your memory">
           <i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>
         </button>
@@ -1425,11 +1701,30 @@ function setupModalEvents(modal) {
     jumpSelect.addEventListener('change', (e) => {
       const idx = parseInt(e.target.value, 10);
       if (!isNaN(idx) && idx >= 0 && idx < currentList.length && idx !== currentIndex) {
+        if (playlistHostState.active) {
+          jumpToPlaylistStep(idx, true);
+          return;
+        }
         currentIndex = idx;
         currentItem = currentList[currentIndex];
         currentRequestedMode = (currentItem && currentItem.image && currentItem.image.trim().length > 0) ? 'poster' : 'interactive';
         renderCurrentItem();
       }
+    });
+  }
+
+  const btnAutoNext = modal.querySelector('#infographic-btn-autonext');
+  if (btnAutoNext) {
+    btnAutoNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      playlistHostState.autoNext = !playlistHostState.autoNext;
+      if (!playlistHostState.autoNext) clearPlaylistUpNext();
+      btnAutoNext.innerHTML = playlistHostState.autoNext
+        ? '<i class="fa-solid fa-forward-step" style="color: #fbbf24;"></i> <span>Auto-Next: ON</span>'
+        : '<i class="fa-solid fa-pause" style="color: #94a3b8;"></i> <span>Auto-Next: OFF</span>';
+      btnAutoNext.style.background = playlistHostState.autoNext ? 'rgba(245, 158, 11, 0.16)' : '#1e293b';
+      btnAutoNext.style.color = playlistHostState.autoNext ? '#fde68a' : '#94a3b8';
+      btnAutoNext.style.borderColor = playlistHostState.autoNext ? 'rgba(245, 158, 11, 0.5)' : '#334155';
     });
   }
 
@@ -1658,6 +1953,9 @@ function navigateInfographic(direction) {
   mobileCarouselState.slideIdx = 0;
   currentIndex = (currentIndex + direction + currentList.length) % currentList.length;
   currentItem = currentList[currentIndex];
+  if (playlistHostState.active) {
+    loadAndPlayHostItem(currentItem, true);
+  }
   // Default to poster view when cycling mats so new visual plate is immediately shown
   currentRequestedMode = (currentItem && currentItem.image && currentItem.image.trim().length > 0) ? 'poster' : 'interactive';
   renderCurrentItem();
@@ -1700,7 +1998,9 @@ function renderCurrentItem() {
   topicBadge.title = fullTopic;
 
   let typeLabel = 'Revision Mat';
-  if (currentItem.type === 'visual_story_sheet') typeLabel = 'Visual Story Sheet';
+  if (currentItem.type === 'visual_story_sheet') {
+    typeLabel = currentItem.cinemaMode ? 'Cinema Quick Story' : 'Visual Story Sheet';
+  }
   else if (currentItem.type === 'unit_roadmap') typeLabel = 'Roadmap';
   else if (currentItem.type === 'thematic_timeline') typeLabel = 'Timeline';
   else if (currentItem.type === 'exam_technique') typeLabel = 'Exam Guide';
@@ -1875,24 +2175,37 @@ function renderCurrentItem() {
       if (desktopTestMeMode) {
         syncIframeTestMeMode(iframe, true);
       }
+      if (playlistHostState.active) {
+        syncHostTimeToIframe();
+      }
     });
   }
   desktopTestMeMode = false;
   updateDesktopTestMeBtnUI();
+
+  const btnAutoNext = modal.querySelector('#infographic-btn-autonext');
+  if (btnAutoNext) {
+    btnAutoNext.style.display = playlistHostState.active && currentList.length > 1 ? 'inline-flex' : 'none';
+  }
 
   function setViewMode(mode) {
     if (mode === 'interactive' && currentItem.interactiveUrl) {
       img.style.display = 'none';
       if (iframe) {
         iframe.style.display = 'block';
-        if (iframe.getAttribute('data-loaded-src') !== currentItem.interactiveUrl) {
-          iframe.src = currentItem.interactiveUrl;
-          iframe.setAttribute('data-loaded-src', currentItem.interactiveUrl);
+        const baseSrc = currentItem.interactiveUrl;
+        const targetSrc =
+          playlistHostState.active && currentItem.cinemaMode
+            ? `${baseSrc}${baseSrc.includes('?') ? '&' : '?'}playlist=1&autoplay=1`
+            : baseSrc;
+        if (iframe.getAttribute('data-loaded-src') !== targetSrc) {
+          iframe.src = targetSrc;
+          iframe.setAttribute('data-loaded-src', targetSrc);
         }
       }
       if (btnTestMe) {
         btnTestMe.style.display =
-          currentItem.type === 'visual_story_sheet' ? 'inline-flex' : 'none';
+          currentItem.type === 'visual_story_sheet' && !currentItem.cinemaMode ? 'inline-flex' : 'none';
       }
       if (zoomControls) zoomControls.style.display = 'none';
       if (downloadBtn) downloadBtn.style.display = 'none';
@@ -3147,8 +3460,15 @@ function renderDrawerTools(modal, item) {
  * Open the infographic modal with a list of items or single item.
  */
 export async function openInfographicModal(options) {
+  ensureHostMessageBridgeBound();
   const modal = ensureModalElement();
   const manifest = await getInfographicsManifest();
+
+  const wantPlaylist = Boolean(options && typeof options === 'object' && options.playlistMode);
+  if (!wantPlaylist && playlistHostState.active) {
+    stopHostPlaylistAudio();
+    playlistHostState.active = false;
+  }
 
   // Auto-shut drawer & blur bar on opening so infographic is 100% full screen
   if (typeof window.__hubUpdateDrawerStateUI === 'function') {
@@ -3364,8 +3684,36 @@ export async function openLessonInfographicModalToPart(partNumber, lessonIdOrInd
 /**
  * Close modal.
  */
+export async function openHistoryStepPlaylist({ unitId, items = null, startIndex = 0, autoplay = true } = {}) {
+  ensureHostMessageBridgeBound();
+  const manifest = await getInfographicsManifest();
+  let list = Array.isArray(items) && items.length > 0 ? items : [];
+  if (!list.length && unitId && Array.isArray(manifest[unitId])) {
+    list = manifest[unitId].filter((it) => it && it.type === 'visual_story_sheet' && it.interactiveUrl);
+  }
+  if (!list.length) return;
+
+  const safeIdx = Math.max(0, Math.min(list.length - 1, Number(startIndex) || 0));
+  playlistHostState.active = true;
+  playlistHostState.unitId = unitId || list[safeIdx]?.unit || '';
+  playlistHostState.autoplay = Boolean(autoplay);
+
+  // Immediately load & play inside the user tap gesture so iOS Safari / Android Chrome stay unlocked
+  loadAndPlayHostItem(list[safeIdx], Boolean(autoplay));
+
+  await openInfographicModal({
+    items: list,
+    startIndex: safeIdx,
+    initialMode: 'interactive',
+    forceFullSheet: true,
+    playlistMode: true,
+  });
+}
+
 export function closeInfographicModal() {
   stopMobileCarouselAudio();
+  stopHostPlaylistAudio();
+  playlistHostState.active = false;
   mobileCarouselState.active = false;
   const modal = document.getElementById('hub-infographic-modal');
   if (modal) {
@@ -3389,6 +3737,7 @@ export function closeInfographicModal() {
 // Bind to window for HTML inline access
 if (typeof window !== 'undefined') {
   window.openInfographicModal = openInfographicModal;
+  window.openHistoryStepPlaylist = openHistoryStepPlaylist;
   window.openLessonInfographicModal = openLessonInfographicModal;
   window.openLessonInfographicModalToStep = openLessonInfographicModalToStep;
   window.openLessonInfographicModalToPart = openLessonInfographicModalToPart;

@@ -197,7 +197,7 @@ export function renderGuidedRevisionHeroCard(
  */
 export async function launchGuidedRevisionSession(
   rawUnitId,
-  { lessonIndex = null, mode = null, resumeCheckpoint = null, onComplete = null } = {},
+  { lessonIndex = null, mode = null, startStep = null, examQuestionId = null, examStem = '', resumeCheckpoint = null, onComplete = null } = {},
 ) {
   if (typeof document === 'undefined') return;
   stopExamTrainerAudioAndTimers();
@@ -229,9 +229,28 @@ export async function launchGuidedRevisionSession(
     prevTopicRec?.seenQuestionIds || [],
   );
 
+  if (examQuestionId || examStem) {
+    const lessonQs = directory?.lessons?.[targetLessonIndex]?.questions || [];
+    const normStem = String(examStem || '').replace(/\s*[\[(]\d+\s*marks?[\])]\s*$/i, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const matchedQ =
+      (examQuestionId && lessonQs.find((q) => q && q.id === examQuestionId)) ||
+      (normStem &&
+        lessonQs.find((q) =>
+          String(q?.question || q?.prompt || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase().includes(normStem)
+        ));
+    if (matchedQ) plan.examQuestion = matchedQ;
+  }
+
+  const requestedStep =
+    startStep === 'exam' && plan.examQuestion
+      ? 'exam'
+      : startStep === 'recall'
+        ? 'recall'
+        : null;
+
   const sessionState = {
-    step: resumeCheckpoint?.step || (plan.includeRecap ? 'recap' : 'recall'),
-    includeRecap: resumeCheckpoint?.step === 'recap' ? true : plan.includeRecap,
+    step: requestedStep || resumeCheckpoint?.step || (plan.includeRecap ? 'recap' : 'recall'),
+    includeRecap: requestedStep ? false : resumeCheckpoint?.step === 'recap' ? true : plan.includeRecap,
     recallIdx: Number(resumeCheckpoint?.recallIdx) || 0,
     recallAnswers: Array.isArray(resumeCheckpoint?.recallAnswers)
       ? resumeCheckpoint.recallAnswers

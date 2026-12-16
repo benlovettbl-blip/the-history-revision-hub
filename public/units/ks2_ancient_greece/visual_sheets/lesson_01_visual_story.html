@@ -447,26 +447,38 @@
     }
     .mat-hdr h2 { font-family: 'Lora', Georgia, serif; font-size: 17px; }
     .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
+    .mat-grid.is-4-card { grid-template-columns: repeat(2, 1fr); grid-template-rows: 1fr 1fr; gap: 14px; }
     .m-card {
       background: #ffffff; border: 1.5px solid #cbd5e1; border-top: 4px solid #0284c7; border-radius: 8px;
-      overflow: hidden; display: flex; flex-direction: column; cursor: pointer;
+      overflow: hidden; display: flex; flex-direction: column; cursor: pointer; min-height: 0;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
     }
+    body:not(.qs-blanks-active) .m-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.10);
+      border-color: #94a3b8;
+    }
+    body.qs-blanks-active .m-card { cursor: default; }
     .m-card:nth-child(2) { border-top-color: #d97706; }
     .m-card:nth-child(3) { border-top-color: #dc2626; }
     .m-card:nth-child(4) { border-top-color: #7c3aed; }
     .m-card:nth-child(5) { border-top-color: #0d9488; }
     .m-card:nth-child(6) { border-top-color: #1e3a8a; }
-    .m-vis-strip { height: 112px; display: grid; grid-template-columns: 0.92fr 1.08fr; border-bottom: 1px solid #e2e8f0; }
-    .m-stat { background: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px; text-align: center; border-right: 1px solid #e2e8f0; }
-    .m-stat .num { font-size: 13.5px; font-weight: 900; color: #0f172a; line-height: 1.15; }
-    .m-stat .lbl { font-size: 9px; font-weight: 700; color: #475569; margin-top: 4px; line-height: 1.2; }
-    .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 3px; }
+    .m-vis-strip { height: 142px; display: grid; grid-template-columns: 0.86fr 1.14fr; border-bottom: 1px solid #e2e8f0; flex-shrink: 0; }
+    .mat-grid.is-4-card .m-vis-strip { height: 170px; }
+    .m-stat { background: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 10px; text-align: center; border-right: 1px solid #e2e8f0; }
+    .m-stat .num { font-size: 14.5px; font-weight: 900; color: #0f172a; line-height: 1.18; }
+    .mat-grid.is-4-card .m-stat .num { font-size: 16.5px; }
+    .m-stat .lbl { font-size: 9.8px; font-weight: 700; color: #475569; margin-top: 5px; line-height: 1.24; }
+    .mat-grid.is-4-card .m-stat .lbl { font-size: 10.8px; }
+    .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 4px; }
     .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .m-body { padding: 8px 10px; font-size: 11.4px; line-height: 1.38; color: #1e293b; flex: 1; }
-    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0; border-radius: 2px; }
+    .m-body { padding: 11px 13px; font-size: 12.6px; line-height: 1.48; color: #1e293b; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; overflow: hidden; }
+    .mat-grid.is-4-card .m-body { padding: 13px 16px; font-size: 14.4px; line-height: 1.54; }
+    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0 2px; border-radius: 2px; }
     body.qs-blanks-active .qs-blank {
       background: #fef3c7 !important; color: #92400e !important; border: 1.5px dashed #d97706;
-      border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer;
+      border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer; display: inline-block; line-height: 1.28;
     }
     body.qs-blanks-active .qs-blank.is-rev {
       background: #dcfce7 !important; color: #166534 !important; border: 1.5px solid #16a34a;
@@ -500,7 +512,7 @@
     .qc-fb { display: none; padding: 10px 13px; border-radius: 9px; background: rgba(255,255,255,0.06); font-size: 0.83rem; line-height: 1.45; color: #fde68a; }
     .qc-fb.show { display: block; }
 
-    @media (max-width: 900px), (orientation: portrait) {
+    @media screen and (max-width: 900px), screen and (orientation: portrait) {
       .cover-screen {
         grid-template-columns: 1fr;
         align-items: start; align-content: start;
@@ -562,6 +574,14 @@
       .hrh-cbtn { padding: 5px 10px; font-size: 0.72rem; }
       .end-choice-pills { padding: 4px 7px; gap: 5px; }
       .ec-btn { padding: 4px 8px; font-size: 0.68rem; }
+      .overview-wrap { overflow-y: auto; align-items: flex-start; justify-content: center; padding: 10px 10px 28px; }
+      .mat-container { width: 100%; max-width: 680px; height: auto; transform: none !important; padding: 10px 12px 14px; gap: 10px; }
+      .mat-hdr { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 12px; }
+      .mat-hdr .no-print { flex-wrap: wrap; }
+      .mat-hdr h2 { font-size: 15px; line-height: 1.25; }
+      .mat-grid, .mat-grid.is-4-card { grid-template-columns: 1fr; grid-template-rows: auto; gap: 10px; }
+      .m-vis-strip, .mat-grid.is-4-card .m-vis-strip { height: 118px; }
+      .m-body, .mat-grid.is-4-card .m-body { font-size: 13px; line-height: 1.48; overflow: visible; }
     }
     @media print {
       .cover-screen, .story-shell, .qc-modal, .no-print { display: none !important; }
@@ -708,13 +728,15 @@
           </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
+          <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
           <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 1</button>
+          <button type="button" class="tb-btn" id="btn-sheet-test-me" style="background:rgba(16,185,129,0.2); border-color:rgba(52,211,153,0.55); color:#a7f3d0;" onclick="toggleSheetTestMe()">🧠 Test Me</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
           <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
-      <div class="mat-grid" id="mat-grid"></div>
+      <div class="mat-grid is-4-card" id="mat-grid"></div>
 
       <div class="mat-bot">
         <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway</strong>
@@ -748,13 +770,13 @@
     const QC = [{"q":"Why did Ancient Greece form separate city-states (poleis) instead of one united kingdom?","opts":["Steep mountains and over 1,000 islands made land travel between valleys difficult","Greek kings banned boats across the Aegean Sea","Sparta built a stone wall across all of Europe"],"ans":0,"fb":"Spot on! Rough rocky mountain valleys and island coastlines encouraged independent city-states like Athens and Sparta."},{"q":"What were the two main hubs inside a Greek polis like Athens?","opts":["A Roman villa and a sunken roundhouse","The high sacred Acropolis hilltop and the busy Agora marketplace below","Two pyramids built on the sea"],"ans":1,"fb":"Yes! Families sheltered or worshipped atop the Acropolis, while trading and debating down in the Agora."},{"q":"What clever improvement made the 24-letter Greek alphabet so easy to read?","opts":["It used 700 tiny animal pictures","Only temple priests were allowed to speak it","Greeks added clear written letters for vowel sounds like a, e, i, o, and u"],"ans":2,"fb":"Exactly right! Adding vowels meant ordinary traders, sailors, and poets could read and write far more easily."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
-      <article class="m-card" onclick="switchView('story', false); jumpToBeat(${c.beatIdx});">
+      <article class="m-card" onclick="handleMatCardClick(event, ${c.beatIdx})">
         <div class="m-vis-strip">
           <div class="m-stat"><div class="num">${c.num}</div><div class="lbl">${c.lbl}</div></div>
           <div class="m-photo"><img src="${c.img}" alt="Stage ${i + 1}" /></div>
         </div>
         <div class="m-body">
-          <div style="display:flex; justify-content:space-between; font-size:10px; font-weight:800; color:#64748b; margin-bottom:3px;">
+          <div style="display:flex; justify-content:space-between; font-size:10px; font-weight:800; color:#64748b;">
             <span>STAGE ${i + 1}</span><span style="color:#0369a1;">${c.date}</span>
           </div>
           <div>${c.html}</div>
@@ -762,9 +784,86 @@
       </article>
     `).join('');
 
+    let sheetTestMeOn = false;
+    function makeSheetBlankCue(str) {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+      return String(str || '').trim().split(/\s+/).filter(Boolean).map((w) => {
+        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+        if (!m) return w;
+        const [, pre, core, post] = m;
+        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
+        if (/^\d/.test(core)) {
+          const pct = core.endsWith('%') ? '%' : '';
+          if (core.length === 1) return pre + '?' + post;
+          return pre + core[0] + '•••' + pct + post;
+        }
+        return pre + core[0] + '•••' + post;
+      }).join(' ');
+    }
+
+    function toggleSheetTestMe() {
+      const btn = document.getElementById('btn-sheet-test-me');
+      const terms = document.querySelectorAll('#mat-grid .m-body strong, #mat-grid .m-body b');
+      terms.forEach((el) => {
+        if (!el.dataset.orig) {
+          el.dataset.orig = el.textContent;
+          el.classList.add('qs-blank');
+          el.setAttribute('role', 'button');
+          el.setAttribute('tabindex', '0');
+          el.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              e.stopPropagation();
+              if (!document.body.classList.contains('qs-blanks-active')) return;
+              const rev = el.classList.toggle('is-rev');
+              el.textContent = rev ? el.dataset.orig : makeSheetBlankCue(el.dataset.orig);
+            }
+          });
+        }
+      });
+      sheetTestMeOn = !sheetTestMeOn;
+      document.body.classList.toggle('qs-blanks-active', sheetTestMeOn);
+      terms.forEach((el) => {
+        el.classList.remove('is-rev');
+        el.textContent = sheetTestMeOn ? makeSheetBlankCue(el.dataset.orig) : el.dataset.orig;
+      });
+      if (btn) {
+        if (sheetTestMeOn) {
+          btn.style.background = '#059669';
+          btn.style.borderColor = '#6ee7b7';
+          btn.style.color = '#ffffff';
+          btn.textContent = '👁️ Show All';
+        } else {
+          btn.style.background = 'rgba(16,185,129,0.2)';
+          btn.style.borderColor = 'rgba(52,211,153,0.55)';
+          btn.style.color = '#a7f3d0';
+          btn.textContent = '🧠 Test Me';
+        }
+      }
+    }
+
+    function handleMatCardClick(ev, beatIdx) {
+      if (document.body.classList.contains('qs-blanks-active')) {
+        const blank = ev.target.closest('.qs-blank');
+        if (blank) {
+          ev.stopPropagation();
+          ev.preventDefault();
+          const rev = blank.classList.toggle('is-rev');
+          blank.textContent = rev ? blank.dataset.orig : makeSheetBlankCue(blank.dataset.orig);
+        }
+        return;
+      }
+      switchView('story', false);
+      jumpToBeat(beatIdx);
+    }
+
     function fitMat() {
       const mat = document.getElementById('visual-story-sheet');
       if (!mat) return;
+      if (window.innerWidth <= 900 || window.innerHeight > window.innerWidth) {
+        mat.style.transform = '';
+        return;
+      }
       const sc = Math.min((window.innerWidth - 20) / 1123, (window.innerHeight - 20) / 794, 1.15);
       mat.style.transform = `scale(${sc.toFixed(4)})`;
     }

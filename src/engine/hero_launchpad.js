@@ -380,16 +380,6 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     renderBookletCard(unitId, 'textbook', cfg.textbook, '#2563eb', 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;', staffActive),
     renderBookletCard(unitId, 'workbook', cfg.workbook, '#d97706', 'background:#fffbeb;color:#b45309;border:1px solid #fde68a;', staffActive),
     renderBookletCard(unitId, 'retrieval', cfg.retrieval, '#7c3aed', 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;', staffActive),
-    cfg.quickStoryPack
-      ? renderBookletCard(
-          unitId,
-          'quickStoryPack',
-          cfg.quickStoryPack,
-          '#059669',
-          'background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;',
-          staffActive,
-        )
-      : '',
     isKs2OrKs3
       ? renderBookletCard(
           unitId,
@@ -405,22 +395,202 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     renderBookletCard(unitId, 'schemeOfWork', cfg.schemeOfWork, '#be185d', 'background:#fdf2f8;color:#9d174d;border:1px solid #fbcfe8;', staffActive),
   ].filter(Boolean);
 
-  // 4. Build Infographics Panel (whole-course roadmaps + gallery)
+  // 4. Build HistoryStep Playlist + Infographics Panel
   const manifest = (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) || {};
   const rawManifestItems = Array.isArray(manifest[unitId])
     ? manifest[unitId].filter((it) => it && (isKs2 ? it.type === 'visual_story_sheet' : (it.image || it.interactiveUrl)))
     : [];
+  const storyItems = rawManifestItems.filter((it) => it && it.type === 'visual_story_sheet' && it.interactiveUrl);
+  const nonStoryManifestItems = rawManifestItems.filter((it) => it && it.type !== 'visual_story_sheet');
+
+  let qsProgress = {};
+  if (typeof window !== 'undefined') {
+    try {
+      const store = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
+      qsProgress = store[unitId] || {};
+    } catch (_) {}
+  }
+
+  const extractStepKt = (it, idx) => {
+    const src = `${it.ktBadge || ''} ${it.topic || ''}`;
+    const m = src.match(/\bKT\s*(\d+)/i);
+    if (m) return `KT${m[1]}`;
+    const pm = src.match(/\bPart\s*(\d+)/i);
+    if (pm) return `Part ${pm[1]}`;
+    return storyItems.length > 8 ? `Part ${Math.floor(idx / 4) + 1}` : 'All';
+  };
+
+  const playlistHtml = (() => {
+    if (!storyItems.length || isKs2) return '';
+    const totalSec = storyItems.reduce((s, it) => s + (Number(it.durationSec) || 165), 0);
+    const totalMins = Math.max(1, Math.round(totalSec / 60));
+    const watchedCount = storyItems.filter((it) => qsProgress[it.lessonId]?.watched).length;
+    const pct = Math.round((watchedCount / storyItems.length) * 100);
+    const firstUnwatchedIdx = Math.max(0, storyItems.findIndex((it) => !qsProgress[it.lessonId]?.watched));
+    const hasProgress = watchedCount > 0 && watchedCount < storyItems.length;
+
+    const ktSet = [];
+    storyItems.forEach((it, idx) => {
+      const kt = extractStepKt(it, idx);
+      if (kt !== 'All' && !ktSet.includes(kt)) ktSet.push(kt);
+    });
+
+    if (typeof window !== 'undefined') {
+      window.__hhPlaylistItems = window.__hhPlaylistItems || {};
+      window.__hhPlaylistItems[unitId] = storyItems;
+      window.__hhLaunchPlaylistScope = (uId, ktFilter = 'ALL', startIdx = 0) => {
+        const all = (window.__hhPlaylistItems && window.__hhPlaylistItems[uId]) || [];
+        const subset = ktFilter === 'ALL' ? all : all.filter((it, idx) => extractStepKt(it, idx) === ktFilter);
+        if (!subset.length) return;
+        if (typeof window.openHistoryStepPlaylist === 'function') {
+          window.openHistoryStepPlaylist({ unitId: uId, items: subset, startIndex: startIdx, autoplay: true });
+        } else if (typeof window.openInfographicModal === 'function') {
+          window.openInfographicModal({ unitId: uId, items: subset, startIndex: startIdx, initialMode: 'interactive' });
+        }
+      };
+      window.__hhFilterPlaylistDrawer = (uId, ktFilter = 'ALL') => {
+        const host = document.getElementById(`hh-playlist-host-${uId}`);
+        if (!host) return;
+        host.setAttribute('data-kt-filter', ktFilter);
+        host.querySelectorAll('.hh-pl-kt-btn').forEach((b) => {
+          const active = b.getAttribute('data-kt') === ktFilter;
+          b.style.background = active ? '#0284c7' : '#e2e8f0';
+          b.style.color = active ? '#ffffff' : '#334155';
+        });
+        let visibleCount = 0;
+        host.querySelectorAll('.hh-pl-row').forEach((row) => {
+          const match = ktFilter === 'ALL' || row.getAttribute('data-kt') === ktFilter;
+          row.style.display = match ? 'flex' : 'none';
+          if (match) visibleCount++;
+        });
+        const ktPlayBtn = host.querySelector('.hh-pl-play-scope-btn');
+        if (ktPlayBtn) {
+          ktPlayBtn.setAttribute('onclick', `window.__hhLaunchPlaylistScope('${uId}', '${ktFilter}', 0)`);
+          ktPlayBtn.innerHTML = `<i class="fa-solid fa-play"></i> <span>${ktFilter === 'ALL' ? `Play All (${visibleCount} Steps)` : `Play ${ktFilter} (${visibleCount} Steps)`}</span>`;
+        }
+      };
+      if (!window.__hhPlaylistProgressListenerBound) {
+        window.__hhPlaylistProgressListenerBound = true;
+        window.addEventListener('hh-quick-story-progress-updated', (ev) => {
+          const uId = ev?.detail?.unitId;
+          if (!uId) return;
+          const host = document.getElementById(`hh-playlist-host-${uId}`);
+          if (!host) return;
+          try {
+            const store = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
+            const pMap = store[uId] || {};
+            const rows = Array.from(host.querySelectorAll('.hh-pl-row'));
+            let done = 0;
+            rows.forEach((row) => {
+              const lid = row.getAttribute('data-lesson-id');
+              const rec = pMap[lid];
+              const badge = row.querySelector('.hh-pl-status');
+              if (rec?.watched) done++;
+              if (badge) {
+                if (typeof rec?.quickCheckScore === 'number') {
+                  badge.innerHTML = `<span style="background:#dcfce7;color:#166534;padding:2px 8px;border-radius:999px;font-size:0.68rem;font-weight:800;">✓ ${rec.quickCheckScore}/${rec.quickCheckTotal || 3}</span>`;
+                } else if (rec?.watched) {
+                  badge.innerHTML = `<span style="background:#e0f2fe;color:#0369a1;padding:2px 8px;border-radius:999px;font-size:0.68rem;font-weight:800;">✓ Watched</span>`;
+                }
+              }
+            });
+            const bar = host.querySelector('.hh-pl-prog-fill');
+            const lbl = host.querySelector('.hh-pl-prog-lbl');
+            if (bar) bar.style.width = `${Math.round((done / Math.max(1, rows.length)) * 100)}%`;
+            if (lbl) lbl.textContent = `${done} / ${rows.length} Steps Completed`;
+          } catch (_) {}
+        });
+      }
+    }
+
+    const fmtSec = (s) => {
+      const n = Math.max(30, Math.round(Number(s) || 165));
+      return `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
+    };
+
+    const rowsHtml = storyItems
+      .map((it, idx) => {
+        const sNum = it.stepNum || idx + 1;
+        const kt = extractStepKt(it, idx);
+        const rec = qsProgress[it.lessonId];
+        const statusHtml =
+          typeof rec?.quickCheckScore === 'number'
+            ? `<span style="background:#dcfce7;color:#166534;padding:2px 8px;border-radius:999px;font-size:0.68rem;font-weight:800;">✓ ${rec.quickCheckScore}/${rec.quickCheckTotal || 3}</span>`
+            : rec?.watched
+              ? `<span style="background:#e0f2fe;color:#0369a1;padding:2px 8px;border-radius:999px;font-size:0.68rem;font-weight:800;">✓ Watched</span>`
+              : `<span style="color:#94a3b8;font-size:0.68rem;font-weight:700;">Up next</span>`;
+        return `
+          <div class="hh-pl-row" data-kt="${kt}" data-lesson-id="${it.lessonId || ''}" onclick="window.__hhLaunchPlaylistScope('${unitId}', 'ALL', ${idx})" style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;background:#ffffff;border:1px solid #e2e8f0;border-radius:9px;cursor:pointer;transition:border-color 0.15s ease;" onmouseover="this.style.borderColor='#0284c7'" onmouseout="this.style.borderColor='#e2e8f0'">
+            <div style="display:flex;align-items:center;gap:10px;min-width:0;flex:1;">
+              <span style="background:#0f172a;color:#fbbf24;font-size:0.68rem;font-weight:900;padding:3px 8px;border-radius:6px;white-space:nowrap;flex-shrink:0;">STEP ${sNum}</span>
+              <div style="min-width:0;flex:1;">
+                <div style="font-size:0.84rem;font-weight:800;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${it.title}</div>
+                ${it.examStem ? `<div style="font-size:0.71rem;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">🎯 ${it.examStem}</div>` : ''}
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+              <span class="hh-pl-status">${statusHtml}</span>
+              <span style="font-size:0.72rem;font-weight:700;color:#475569;font-variant-numeric:tabular-nums;">${fmtSec(it.durationSec)}</span>
+              <span style="width:26px;height:26px;border-radius:50%;background:#eff6ff;color:#0284c7;display:inline-flex;align-items:center;justify-content:center;font-size:0.7rem;"><i class="fa-solid fa-play"></i></span>
+            </div>
+          </div>`;
+      })
+      .join('');
+
+    return `
+      <div id="hh-playlist-host-${unitId}" data-kt-filter="ALL" style="display:flex;flex-direction:column;gap:12px;">
+        <div style="background:linear-gradient(135deg,#0f172a 0%,#172554 100%);color:#f8fafc;border-radius:12px;padding:14px 16px;border:1.5px solid #1e3a8a;display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+            <div>
+              <div style="font-size:0.68rem;font-weight:900;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">HistoryStep Audio-Visual Playlist • ~${totalMins} mins total</div>
+              <div style="font-size:1.05rem;font-weight:800;color:#ffffff;margin-top:2px;">Listen Straight Through: Step 1 to Step ${storyItems.length}</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="hh-pl-play-scope-btn" onclick="window.__hhLaunchPlaylistScope('${unitId}', 'ALL', 0)" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#0f172a;border:1px solid #fde68a;border-radius:8px;padding:8px 14px;font-size:0.8rem;font-weight:900;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
+                <i class="fa-solid fa-play"></i> <span>Play All (${storyItems.length} Steps)</span>
+              </button>
+              ${
+                hasProgress
+                  ? `<button type="button" onclick="window.__hhLaunchPlaylistScope('${unitId}', 'ALL', ${firstUnwatchedIdx})" style="background:#0284c7;color:#ffffff;border:1px solid #38bdf8;border-radius:8px;padding:8px 13px;font-size:0.78rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
+                      <i class="fa-solid fa-forward"></i> <span>Continue from Step ${firstUnwatchedIdx + 1}</span>
+                    </button>`
+                  : ''
+              }
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <div style="flex:1;height:7px;background:rgba(255,255,255,0.14);border-radius:999px;overflow:hidden;">
+              <div class="hh-pl-prog-fill" style="height:100%;width:${pct}%;background:linear-gradient(90deg,#f59e0b,#34d399);border-radius:999px;"></div>
+            </div>
+            <span class="hh-pl-prog-lbl" style="font-size:0.74rem;font-weight:800;color:#cbd5e1;white-space:nowrap;">${watchedCount} / ${storyItems.length} Steps Completed</span>
+          </div>
+        </div>
+
+        ${
+          ktSet.length > 1
+            ? `<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                <span style="font-size:0.7rem;font-weight:800;text-transform:uppercase;color:#64748b;margin-right:2px;">Filter:</span>
+                <button type="button" class="hh-pl-kt-btn" data-kt="ALL" onclick="window.__hhFilterPlaylistDrawer('${unitId}', 'ALL')" style="background:#0284c7;color:#ffffff;border:none;border-radius:999px;padding:4px 11px;font-size:0.73rem;font-weight:800;cursor:pointer;">All (${storyItems.length})</button>
+                ${ktSet.map((kt) => `<button type="button" class="hh-pl-kt-btn" data-kt="${kt}" onclick="window.__hhFilterPlaylistDrawer('${unitId}', '${kt}')" style="background:#e2e8f0;color:#334155;border:none;border-radius:999px;padding:4px 11px;font-size:0.73rem;font-weight:800;cursor:pointer;">${kt}</button>`).join('')}
+              </div>`
+            : ''
+        }
+
+        <div style="display:flex;flex-direction:column;gap:7px;">
+          ${rowsHtml}
+        </div>
+      </div>`;
+  })();
+
   const courseInfos = Array.isArray(cfg.courseInfographics) && cfg.courseInfographics.length > 0
     ? cfg.courseInfographics
-    : rawManifestItems.slice(0, 4).map((it) => ({
+    : nonStoryManifestItems.slice(0, 4).map((it) => ({
         slug: it.slug,
         label: it.title,
-        desc: it.type === 'visual_story_sheet'
-          ? `1-page visual story with studio audio • ${it.topic || ''}`.replace(/\s*•\s*$/, '')
-          : (it.topic || ''),
+        desc: it.topic || '',
         thumbUrl: it.thumbUrl || it.image || '',
       }));
-  const hasInfographics = courseInfos.length > 0;
+  const hasInfographics = courseInfos.length > 0 || storyItems.length > 0;
 
   const infographicCardsHtml = courseInfos
     .map(
@@ -524,9 +694,9 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         </button>
         ${
           hasInfographics
-            ? `<button type="button" class="hh-mus-pill" onclick="if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}else if(window.openInfographicModal && window.__INFOGRAPHICS_MANIFEST__?.['${unitId}']?.[0]){window.openInfographicModal(window.__INFOGRAPHICS_MANIFEST__['${unitId}'][0].slug);}">
-                <i class="fa-solid fa-wand-magic-sparkles" style="color:#f472b6;"></i>
-                <span>Quick Stories</span>
+            ? `<button type="button" class="hh-mus-pill" onclick="if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
+                <i class="fa-solid fa-headphones" style="color:#f472b6;"></i>
+                <span>Step Playlist</span>
               </button>`
             : ''
         }
@@ -617,24 +787,22 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           </div>
         </div>
 
-        <!-- Panel 2: Infographics -->
+        <!-- Panel 2: HistoryStep Playlist & Visual Overviews -->
         <div id="unit-drawer-panel-infographics" style="display: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span style="font-size: 0.78rem; font-weight: 800; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em;">
-              <i class="fa-solid fa-image" style="color: #0284c7; margin-right: 6px;"></i>Quick Stories &amp; Visual Overviews (1-Page Pit-Stop Revision)
+              <i class="fa-solid fa-headphones" style="color: #0284c7; margin-right: 6px;"></i>${playlistHtml ? 'HistoryStep Quick Stories Playlist' : 'Quick Stories &amp; Visual Overviews'}
             </span>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              ${
-                rawManifestItems.length > courseInfos.length
-                  ? `<button type="button" onclick="if(window.openInfographicModal){window.openInfographicModal({ unitId: '${unitId}', items: window.__INFOGRAPHICS_MANIFEST__['${unitId}'], startIndex: 0 });}" style="background: #0284c7; color: #ffffff; border: none; border-radius: 6px; padding: 5px 11px; font-size: 0.75rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-images" style="margin-right: 5px;"></i>Browse All ${rawManifestItems.length} Quick Stories</button>`
-                  : ''
-              }
-              <button type="button" onclick="window.toggleUnitResourceDrawer('')" style="background: transparent; border: none; color: #64748b; font-size: 0.78rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-xmark"></i> Close</button>
-            </div>
+            <button type="button" onclick="window.toggleUnitResourceDrawer('')" style="background: transparent; border: none; color: #64748b; font-size: 0.78rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-xmark"></i> Close</button>
           </div>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
-            ${infographicCardsHtml}
-          </div>
+          ${playlistHtml}
+          ${
+            courseInfos.length > 0
+              ? `<div style="${playlistHtml ? 'margin-top:16px;padding-top:14px;border-top:1px solid #cbd5e1;' : ''}display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
+                  ${infographicCardsHtml}
+                </div>`
+              : ''
+          }
         </div>
 
         <!-- Panel 3: Games, Quiz & Timeline -->

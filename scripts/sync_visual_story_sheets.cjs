@@ -930,24 +930,8 @@ ${
       }
     }
 
-    function speakFallbackStep(idx) {
-      const step = AUDIO_STEPS[idx];
-      if (!step || !('speechSynthesis' in window) || !step.text) {
-        stopAllAudio();
-        return;
-      }
-      usingSynth = true;
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(step.text);
-      utter.lang = 'en-GB';
-      utter.rate = 0.97;
-      utter.onend = () => {
-        if (mode === 'playing' && currentStepIdx === idx) {
-          playStepAt(idx + 1, false);
-        }
-      };
-      utter.onerror = () => stopAllAudio();
-      window.speechSynthesis.speak(utter);
+    function speakFallbackStep() {
+      stopAllAudio();
     }
 
     function playStepAt(idx, jumpedDirectly) {
@@ -955,7 +939,6 @@ ${
         stopAllAudio();
         return;
       }
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       player.pause();
       currentStepIdx = idx;
       mode = 'playing';
@@ -965,7 +948,7 @@ ${
 
       const step = AUDIO_STEPS[idx];
       if (!step.src) {
-        speakFallbackStep(idx);
+        stopAllAudio();
         return;
       }
       player.onended = () => {
@@ -1261,6 +1244,80 @@ function mirrorBespokeDir(pubDir, srcDir, hasUnitsRoot, dryRun) {
   return mirrored;
 }
 
+function stripInlineTags(raw) {
+  return String(raw || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&rsquo;/gi, '’')
+    .replace(/&lsquo;/gi, '‘')
+    .replace(/&ldquo;/gi, '“')
+    .replace(/&rdquo;/gi, '”')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&mdash;/gi, '—')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function pickBestStepExamQuestion(lesson) {
+  const ep = lesson?.exam_practice;
+  const qs = Array.isArray(ep)
+    ? ep
+    : Array.isArray(ep?.questions)
+      ? ep.questions
+      : ep && (ep.question || ep.prompt)
+        ? [ep]
+        : [];
+  if (!qs.length) return null;
+
+  const extractMarks = (q) => {
+    if (Number.isFinite(Number(q.marks)) && Number(q.marks) > 0) return Number(q.marks);
+    const m = String(q.tariff || q.question || q.prompt || '').match(/(\d+)\s*marks?/i);
+    return m ? Number(m[1]) : null;
+  };
+  const cleanQuestionText = (raw) =>
+    stripInlineTags(raw)
+      .replace(/^(?:Question\s+\d+[a-z()\/]*\s*:\s*|Q\d+[a-z()\/]*\s*(?:\(\d{4}\))?\s*[.:]\s*|\d+(?:\([a-z0-9]+\)|[a-z])*(?:\/\(\d+[a-z]+\))?\s*[.:]\s*|\([a-z0-9]+\)\s*)/i, '')
+      .trim();
+
+  const sourceOrUnseenRe = /\b(?:Source\s+[A-F]|Sources\s+[A-F]|Interpretation\s+[A-B1-2]|Interpretations\s+[1-2]|Passage\s+[A-D]|infer\s+from|follow\s+up|How\s+useful|How\s+convincing|How\s+do\s+you\s+know|Which\s+interpretation)\b/i;
+  const isDebateLesson = /^(?:(?:KT\s*[\d.]+|Part\s*\d+|Enquiry\s*\d+|Lesson\s*\d+)\s*:\s*)?(?:How far|How successful|Was\b|Were\b|Did\b.*\b(?:truly|really|actually)|To what extent)/i.test(
+    String(lesson?.title || '')
+  );
+
+  const scoreQuestion = (q) => {
+    const raw = stripInlineTags(q.question || q.prompt || '');
+    const t = cleanQuestionText(raw);
+    if (!t || t.length <= 10 || sourceOrUnseenRe.test(raw) || sourceOrUnseenRe.test(t)) return -1000;
+    const m = extractMarks(q) || 0;
+    const isJudgementEssay = /(?:^|\s|[’'”"])(?:How far do you agree|Which of the following|Has .* been the main)|^(?:Explain one way in which|Compare\b)/i.test(t);
+    let s = 0;
+    if (isDebateLesson && isJudgementEssay) s += 105;
+    else if (/^Explain why\b/i.test(t)) s += 100;
+    else if (/^(?:Write an? (?:narrative )?account|Explain the (?:significance|importance)|Explain what was important|Explain two consequences|Explain one consequence|In what ways)\b/i.test(t)) s += 85;
+    else if (isJudgementEssay) s += 75;
+    else if (/^(?:Outline|Describe two features|Describe one feature|Describe two)\b/i.test(t)) s += 60;
+    else if (m >= 6) s += 55;
+    else s += 20;
+    if (m >= 8 && m <= 16) s += 15;
+    if (m >= 1 && m <= 3) s -= 25;
+    return s;
+  };
+
+  const ranked = qs
+    .map((q) => ({ q, score: scoreQuestion(q) }))
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score);
+
+  if (!ranked.length) return null;
+  const best = ranked[0].q;
+  return {
+    id: best.id || null,
+    marks: extractMarks(best),
+    question: cleanQuestionText(best.question || best.prompt || ''),
+  };
+}
+
 function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
   const unitJsonPath = path.join(DATA_DIR, `${unitId}.json`);
   if (!fs.existsSync(unitJsonPath)) {
@@ -1357,8 +1414,18 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       }
     }
 
+    const bestQ = pickBestStepExamQuestion(lesson, cinemaLesson);
+    const stepMeta = {
+      stepNum: idx + 1,
+      stepTotal: canonicalLessons.length,
+      lessonIndex: idx,
+      takeaway: sheetCopy.takeaway || '',
+      examStem: bestQ?.question || '',
+      examMarks: bestQ?.marks || null,
+      examQuestionId: bestQ?.id || null,
+    };
     const html = cinemaLesson
-      ? renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheetCopy, cinemaLesson)
+      ? renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheetCopy, cinemaLesson, stepMeta)
       : renderVisualStorySheetHtml(unitId, courseFooterTitle, sheetCopy);
     const pubChanged = writeIfChanged(pubFile, html, dryRun);
     const srcChanged = shouldMirrorSrc ? writeIfChanged(srcFile, html, dryRun) : false;
@@ -1371,7 +1438,19 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       title: `${sheetCopy.title} (${sheetCopy.datesBadge})`,
       topic: sheetCopy.topicLabel || lesson.title,
       type: 'visual_story_sheet',
-      ...(cinemaLesson ? { cinemaMode: true } : {}),
+      ...(cinemaLesson
+        ? {
+            cinemaMode: true,
+            audio: cinemaLesson.audio || `/audio/visual_sheets/${unitId}/l${sheetCopy.num}_cinema.mp3`,
+            durationSec: Number(cinemaLesson.durationSec || 160),
+          }
+        : {}),
+      stepNum: idx + 1,
+      stepTotal: canonicalLessons.length,
+      lessonIndex: idx,
+      ktBadge: sheetCopy.ktBadge || '',
+      ...(bestQ?.question ? { examStem: bestQ.question } : {}),
+      ...(bestQ?.marks ? { examMarks: bestQ.marks } : {}),
       aspect: 'landscape',
       image: '',
       thumbUrl: sheetCopy.thumbUrl || lesson.card_image,
