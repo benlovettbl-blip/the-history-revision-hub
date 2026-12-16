@@ -15,15 +15,15 @@
 ---
 
 ## Live Progress Summary
-- **Audio Compiled (Cinema JSON + Studio TTS):** **45 / 45 units**
-- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **45 / 45 units** (**0 Source/Interpretation/Passage stem leaks** across all `447` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 29 Cinema units + 1 unbuilt):** **29 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `aqa_conflict_ww1`, `aqa_power_people`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, 415 lessons) | **1 pending**
+- **Audio Compiled (Cinema JSON + Studio TTS):** **46 / 46 units**
+- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **46 / 46 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE):** **30 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `maos_china`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `aqa_conflict_ww1`, `aqa_power_people`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, **431 lessons — 100% GCSE COMPLETE**) | **0 pending**
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **4 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 26 lessons) | **0 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
 
-## Wave 1: Edexcel GCSE Cinema v3 Rollout (14 Units / 221 Lessons)
+## Wave 1: Edexcel GCSE Cinema v3 Rollout (15 Units / 237 Lessons — 100% Complete)
 - [x] `weimar_nazi_germany` — Weimar and Nazi Germany, 1918–39 (16 lessons) — **✅ v3 PILOT DONE** (Spoken-Clarity `13.3w/s` + Rotating Cast A/B + Playlist Host Audio + Exam Transfer Card, 2026-12-15)
 - [x] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **✅ v3 DONE** (Spoken-Clarity `13.0w/s` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://d6b2ce1d-1371-4a91-9863-996cde6e9d17)
 - [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ v3 DONE** (Spoken-Clarity `12.8w/s` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://4f24deea-c167-494a-85ba-39c0053d3a25)
@@ -38,6 +38,7 @@
 - [x] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split 2 × 10) — **✅ v3 DONE** (Spoken-Clarity `11.9w/s`, `maxSent` `22`, RA `12.6` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://90e188ba-e750-409d-9296-462d852b6a03)
 - [x] `warfare_british_society` — Warfare and British Society, c.1250–present (22 lessons, `1HI0/12`) — **✅ v3 DONE** (Spoken-Clarity `11.7w/s`, `maxSent` `17`, RA `12.6` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://49fbbcf4-dd0b-4bb5-9a04-ced3edae5f3e)
 - [x] `edexcel_medicine` — Medicine in Britain, c.1250–present (26 lessons / 260 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.3`, maxSent `22`, RA `13.0`, Rotating Cast A/B, 0 strict-visuals violations · [Open Chat](conversation://b5a6b00a-9f3b-48bb-bde4-00067863c23b)
+- [x] `maos_china` — Mao's China, c.1945–76 (16 lessons / 160 beats, `1HI0/32`) — **✅ v3 DONE (2026-12-16)** · authored from scratch · avgWps `11.2`, maxSent `24`, RA `13.6`, Rotating Cast A/B (KT1 & KT3 Cast A, KT2 & KT4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://cedd1a9b-57e6-442b-9091-99a44a05552b)
 
 ---
 
@@ -56,12 +57,11 @@
 
 ---
 
-## Wave 3: OCR Ancient History & Remaining GCSE (5 Units / 64 Lessons)
+## Wave 3: OCR Ancient History GCSE (4 Units / 48 Lessons — 100% Complete)
 - [x] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **✅ v3 DONE (2026-12-16)** · avgWps `11.1`, maxSent `23`, RA `12.7` (maxLessonRA `14.4`), Rotating Cast A/B (KT1 & KT3 Cast A, KT2 & KT4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://6ed9e725-d82c-4ded-b592-8c5f552b3dcc)
 - [x] `ocr_cleopatra` — Cleopatra: Rome and Egypt, 69–30 BC (12 lessons) — **✅ v3 DONE (2026-12-16)** · avgWps `11.1`, maxSent `22`, RA `13.5` (maxLessonRA `14.4`), Rotating Cast A/B (KT1 & KT3 Cast A, KT2 & KT4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://ae27eb7e-bd58-4790-8f53-02b4f4acf8d3)
 - [x] `ocr_foundations_of_rome` — Foundations of Rome, 753–440 BC (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.9`, maxSent `21`, RA `12.5` (maxLessonRA `13.1`), Rotating Cast A/B (KT1 & KT3 Cast A, KT2 & KT4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://179dfcc6-cc48-41c2-beee-eed30669ecb3)
 - [x] `ocr_persian_empire` — The Persian Empire, 559–465 BC (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.4`, maxSent `23`, RA `12.7` (maxLessonRA `14.0`), Rotating Cast A/B (KT1 & KT3 Cast A, KT2 & KT4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://e14fbd5b-4560-4161-9980-9100f512233b)
-- [ ] `maos_china` — Mao's China, c.1945–76 (16 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
 
 ---
 

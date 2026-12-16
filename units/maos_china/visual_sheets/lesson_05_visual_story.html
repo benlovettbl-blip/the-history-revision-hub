@@ -4,1021 +4,1847 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>Key Topic 2 • Lesson 5: Land Reform to Collectivisation | HistoryStep</title>
+  <title>Key Topic 2 • Lesson 5: Early Changes in Agriculture | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
   <style>
     @page { size: A4 landscape; margin: 0; }
-    :root { --paper: #fcfbf7; --ink: #0f172a; --muted: #475569; --border: #cbd5e1; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      background: #0b1120;
-      color: var(--ink);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      width: 100%; height: 100dvh;
+      background: #050811; color: #f8fafc;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow: hidden;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
-    body {
-      width: 100vw; height: 100vh; overflow: hidden;
-      display: flex; align-items: center; justify-content: center; padding: 0;
+
+    /* 1. FRONT COVER (Clean Hook • Zero Mark Tariff) */
+    .cover-screen {
+      position: fixed; inset: 0; z-index: 50;
+      background: radial-gradient(circle at 15% 20%, #172554 0%, #050811 70%);
+      display: grid; grid-template-columns: 1fr 1.05fr;
+      padding: clamp(20px, 3.6vw, 48px) clamp(24px, 4.5vw, 60px);
+      gap: clamp(24px, 3.6vw, 48px); align-items: center;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
     }
-    .mat-container {
-      width: 1123px; height: 794px; flex-shrink: 0;
-      transform-origin: center center;
-      background: var(--paper); border-radius: 10px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-      padding: 12px 18px 10px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      gap: 6px; position: relative; overflow: hidden; border: 2px solid #e2e8f0;
+    body:not([data-view="cover"]) .cover-screen { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    .cover-left { display: flex; flex-direction: column; gap: 18px; max-width: 610px; }
+    .cover-pills { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pill-gold {
+      background: #f59e0b; color: #0f172a; font-size: 11.5px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.06em; padding: 5px 12px; border-radius: 999px;
     }
-    .sheet-header {
+    .pill-blue {
+      background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid rgba(125, 211, 252, 0.35);
+      font-size: 11.5px; font-weight: 800; padding: 5px 12px; border-radius: 999px;
+    }
+    .cover-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(26px, 3.3vw, 44px); font-weight: 700; line-height: 1.14; color: #ffffff;
+    }
+    .detective-hook {
+      background: rgba(15, 23, 42, 0.78); border-left: 4px solid #f59e0b;
+      border-radius: 0 12px 12px 0; padding: 14px 18px;
+      font-size: clamp(14px, 1.22vw, 16px); line-height: 1.48; color: #e2e8f0; font-weight: 500;
+    }
+    .detective-hook strong { color: #fde68a; font-weight: 800; }
+
+    .cover-actions { display: flex; align-items: center; gap: 12px; margin-top: 2px; flex-wrap: wrap; }
+    .btn-play-hero {
+      background: linear-gradient(135deg, #f59e0b, #ea580c); color: #0f172a;
+      border: 2px solid #fde68a; border-radius: 14px; padding: 14px 28px;
+      font-family: inherit; font-size: 17px; font-weight: 900; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 10px;
+      box-shadow: 0 14px 34px rgba(245, 158, 11, 0.34); transition: transform 0.16s ease;
+    }
+    .btn-play-hero:hover { transform: translateY(-2px) scale(1.01); }
+    .btn-see-all {
+      background: transparent; color: #cbd5e1; border: 1.5px solid rgba(148, 163, 184, 0.38);
+      border-radius: 12px; padding: 13px 18px; font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer;
+    }
+    .btn-see-all:hover { background: rgba(255, 255, 255, 0.08); color: #ffffff; }
+
+    .edexcel-source-card {
+      background: #fcfbf7; color: #0f172a; border-radius: 16px; overflow: hidden;
+      border: 2.5px solid #cbd5e1; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      display: flex; flex-direction: column; max-height: 80vh;
+    }
+    .edexcel-provenance {
+      padding: 13px 18px; background: #f8fafc; border-bottom: 2px solid #0f172a;
+      font-family: 'Lora', Georgia, serif; font-size: 13.8px; line-height: 1.42; color: #0f172a;
+    }
+    .edexcel-provenance strong { font-family: 'Inter', sans-serif; font-weight: 900; }
+    .edexcel-photo-stage {
+      position: relative; height: min(54vh, 430px); background: #0b1120;
+      display: flex; align-items: center; justify-content: center; overflow: hidden;
+    }
+    .edexcel-photo-stage .bg-blur {
+      position: absolute; inset: -16px; width: calc(100% + 32px); height: calc(100% + 32px);
+      object-fit: cover; filter: blur(14px) brightness(0.38);
+    }
+    .edexcel-photo-stage img.fg {
+      position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; padding: 8px;
+    }
+
+    /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
+    .story-shell {
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto auto;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
+    }
+    body[data-view="cover"] .story-shell,
+    body[data-view="sheet"] .story-shell { display: none; }
+
+    .story-topbar {
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
+    .tb-btn {
+      background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
+      padding: 5px 13px; font-family: inherit; font-size: 12px; font-weight: 700;
+      cursor: pointer; text-decoration: none; white-space: nowrap; transition: all 0.16s ease;
+    }
+    .tb-btn:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; }
+    .tb-title {
+      font-family: 'Lora', Georgia, serif; font-size: 14.5px; font-weight: 700; color: #e2e8f0;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+
+    .vertical-split-workspace {
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      grid-template-rows: minmax(0, 1fr);
+      gap: 15px;
+    }
+
+    .top-visual-half {
+      background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
+      border: 1.5px solid #1e293b; border-radius: 16px;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
+    }
+    .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
+    .k-badge {
+      background: rgba(245, 158, 11, 0.16); border: 1.5px solid #f59e0b; color: #fde68a;
+      font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em;
+      padding: 4px 12px; border-radius: 999px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .k-date {
+      background: #1e293b; border: 1px solid #475569; color: #7dd3fc;
+      font-size: 12.5px; font-weight: 800; padding: 4px 12px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;
+    }
+    .tv-canvas {
+      flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;
+    }
+
+    .big-num {
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
+    }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
+    .k-step-reveal {
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
+
+    .sg-stack {
+      display: flex; flex-direction: column; align-items: stretch; justify-content: center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
+    }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
+    .sg-card {
+      border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
+      text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .sg-kicker { font-size: clamp(12px, 1.5vh, 13.5px); font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sg-title { font-size: clamp(20px, 2.9vh, 28px); font-weight: 900; color: #ffffff; line-height: 1.15; }
+    .sg-sub { font-size: clamp(15px, 1.95vh, 18.5px); font-weight: 500; line-height: 1.35; }
+    .sg-em { color: #ffffff; font-weight: 800; }
+    .sg-connector { text-align: center; font-size: clamp(18px, 2.5vh, 24px); font-weight: 900; line-height: 1; align-self: center; }
+    .sg-action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
+    .sg-action-tile { border-radius: 13px; padding: clamp(12px, 1.9vh, 18px) 14px; }
+    .sg-action-title { font-size: clamp(16px, 2.2vh, 21px); font-weight: 900; color: #ffffff; line-height: 1.18; margin-top: 4px; }
+    .sg-action-sub { font-size: clamp(13.5px, 1.7vh, 16px); margin-top: 4px; }
+    .sg-tri-card {
+      border-radius: 13px; padding: clamp(12px, 1.8vh, 18px) clamp(14px, 1.8vw, 22px);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      background: #0f172a; color: #ffffff; padding: 8px 15px;
-      border-radius: 8px; border-bottom: 4px solid #f59e0b; flex-shrink: 0;
     }
-    .header-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-    .eyebrow-row {
-      display: flex; align-items: center; gap: 8px;
-      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+    .sg-tri-title { font-size: clamp(17px, 2.3vh, 22px); font-weight: 900; color: #ffffff; line-height: 1.15; margin-top: 3px; }
+    .sg-tri-stat { font-size: clamp(15.5px, 2.1vh, 21px); font-weight: 900; flex-shrink: 0; letter-spacing: -0.02em; text-align: right; max-width: 155px; line-height: 1.15; }
+    .sg-hero-sub { font-size: clamp(15.5px, 2vh, 19px); font-weight: 600; color: #cbd5e1; margin-top: -2px; }
+    .sg-bullets {
+      margin-top: 8px; padding: 0; list-style: none;
+      display: flex; flex-direction: column; gap: 8px; text-align: left; width: 100%;
     }
-    .pill-kt { background: #f59e0b; color: #0f172a; padding: 2px 8px; border-radius: 4px; }
-    .pill-dates {
-      background: rgba(56, 189, 248, 0.2); color: #7dd3fc;
-      border: 1px solid rgba(125, 211, 252, 0.4); padding: 2px 8px; border-radius: 4px;
+    .sg-card .sg-bullets {
+      width: fit-content; max-width: 100%; margin: 10px auto 0;
     }
-    .eyebrow-brand { color: #cbd5e1; font-weight: 700; }
-    .sheet-title {
-      font-family: 'Lora', Georgia, serif; font-size: 19.5px; font-weight: 700;
-      line-height: 1.18; color: #ffffff;
+    .sg-bullet-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: clamp(15.5px, 2vh, 18.5px); line-height: 1.38; color: #e2e8f0; font-weight: 500;
     }
-    .header-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
-    .action-btn {
-      border: 1px solid rgba(255, 255, 255, 0.25); background: #1e293b; color: #f8fafc;
-      font-family: inherit; font-size: 11.5px; font-weight: 800; padding: 6px 12px;
-      border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
-      transition: all 0.15s ease;
+    .sg-bullet-dot {
+      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 0.44em;
     }
-    .action-btn:hover { background: #0284c7; border-color: #7dd3fc; }
-    .action-btn.primary-listen { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: #7dd3fc; }
-    .action-btn.speaking { background: #d97706; border-color: #fde68a; color: #ffffff; }
-    .action-btn.stop-btn {
-      background: rgba(239, 68, 68, 0.2); border-color: rgba(248, 113, 113, 0.5);
-      color: #fca5a5; padding: 6px 9px; display: none;
+    .sg-strip-row {
+      border-radius: 13px; padding: clamp(12px, 1.8vh, 18px) clamp(16px, 2vw, 24px);
+      text-align: left; display: flex; flex-direction: column; gap: 4px;
     }
-    .story-rows {
-      flex: 1; min-height: 0; display: flex; flex-direction: column;
-      justify-content: space-between; gap: 0;
+    .sg-strip-title { font-size: clamp(18px, 2.5vh, 24px); font-weight: 900; color: #ffffff; line-height: 1.15; }
+
+    .bottom-photo-half {
+      background: #070b14; border: 1.5px solid #334155; border-radius: 16px;
+      position: relative; overflow: hidden; min-height: 0;
+      display: flex; flex-direction: column; padding: 0;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
     }
-    .story-row {
-      flex: 1; min-height: 0; display: grid;
-      grid-template-columns: 1fr 72px 1fr 72px 1fr; align-items: stretch;
+    .photo-stage-header {
+      padding: 7px 14px; background: rgba(9, 14, 28, 0.94);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-shrink: 0; z-index: 5;
     }
-    .arrow-col {
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      gap: 4px; padding: 0 2px;
+    .ps-tag {
+      font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em;
+      color: #fbbf24; white-space: nowrap; flex-shrink: 0;
     }
-    .arrow-pill {
-      font-size: 8.3px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em;
-      color: #0f172a; background: #e2e8f0; border: 1.5px solid #94a3b8;
-      padding: 3px 5px; border-radius: 5px; text-align: center; line-height: 1.15;
-      transition: all 0.2s ease;
+    .ps-meta {
+      font-size: 11px; font-weight: 600; color: #cbd5e1;
+      display: flex; align-items: center; justify-content: flex-end; gap: 5px; min-width: 0;
     }
-    .arrow-pill.active-bridge, .row-turn-badge.active-bridge {
-      background: #f59e0b !important; color: #0f172a !important;
-      border-color: #b45309 !important; transform: scale(1.07);
-      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+    .ps-meta-txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .ps-lic {
+      flex-shrink: 0; white-space: nowrap; font-size: 10px; font-weight: 700;
+      color: #94a3b8; opacity: 0.88;
     }
-    .arrow-svg { width: 28px; height: 18px; }
-    .row-turn-connector {
-      height: 22px; flex: 0 0 22px; position: relative;
+    .photo-stage-body {
+      flex: 1; min-height: 0; position: relative; overflow: hidden;
       display: flex; align-items: center; justify-content: center;
     }
-    .row-turn-svg { width: 100%; height: 22px; display: block; }
-    .row-turn-badge {
-      position: absolute; background: #fef3c7; color: #92400e; border: 1.5px solid #d97706;
-      font-size: 8.8px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
-      padding: 1.5px 10px; border-radius: 999px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08); transition: all 0.2s ease;
+    .photo-stage-body .bg-blur {
+      position: absolute; inset: -18px; width: calc(100% + 36px); height: calc(100% + 36px);
+      object-fit: cover; filter: blur(18px) brightness(0.32); pointer-events: none;
     }
-    .story-card {
-      background: #ffffff; border: 2px solid #cbd5e1; border-top-width: 5px;
-      border-radius: 9px; display: flex; flex-direction: column; overflow: hidden;
-      cursor: pointer; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
-      transition: box-shadow 0.18s ease, outline 0.18s ease, border-color 0.18s ease;
-    }
-    .story-card:hover { border-color: #94a3b8; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1); }
-    .story-card.active-reading, .takeaway-box.active-reading {
-      outline: 3.5px solid #f59e0b; box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.25);
-    }
-    .card-c1 { border-top-color: #0284c7; --accent: #0369a1; --accent-soft: #e0f2fe; }
-    .card-c2 { border-top-color: #d97706; --accent: #b45309; --accent-soft: #fef3c7; }
-    .card-c3 { border-top-color: #dc2626; --accent: #b91c1c; --accent-soft: #fee2e2; }
-    .card-c4 { border-top-color: #7c3aed; --accent: #6d28d9; --accent-soft: #ede9fe; }
-    .card-c5 { border-top-color: #0d9488; --accent: #0f766e; --accent-soft: #ccfbf1; }
-    .card-outcome {
-      border-color: #1e3a8a; border-top-width: 5px; border-top-color: #1e3a8a;
-      background: #f8fafc; --accent: #1e3a8a; --accent-soft: #dbeafe;
-    }
-    .card-top {
-      display: flex; flex-direction: column; gap: 3px; padding: 5px 9px 5px;
-      background: #f8fafc; border-bottom: 1px solid #e2e8f0; flex-shrink: 0;
-    }
-    .card-outcome .card-top { background: #eff6ff; border-bottom-color: #bfdbfe; }
-    .card-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-    .step-badge {
-      height: 18px; padding: 0 6px; border-radius: 4px; background: var(--accent); color: #ffffff;
-      font-size: 9.2px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
-      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
-    .step-badge.outcome-badge { background: #1e3a8a; color: #fde68a; }
-    .card-top-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
-    .step-date {
-      font-size: 9.4px; font-weight: 800; background: var(--accent-soft); color: var(--accent);
-      padding: 1.5px 7px; border-radius: 999px; white-space: nowrap;
-    }
-    .card-speak-btn {
-      width: 19px; height: 19px; border-radius: 4px; border: 1px solid #cbd5e1;
-      background: #ffffff; color: #334155; font-size: 10px; cursor: pointer;
-      display: inline-flex; align-items: center; justify-content: center; transition: all 0.15s ease;
-    }
-    .card-speak-btn:hover, .card-speak-btn.playing {
-      background: #f59e0b; border-color: #d97706; color: #0f172a;
-    }
-    .step-heading {
-      font-size: 12.6px; font-weight: 900; color: #0f172a; line-height: 1.18; white-space: nowrap;
-    }
-    .card-visual {
-      height: 112px; background: #0f172a; position: relative; overflow: hidden;
-      flex-shrink: 0; display: flex; align-items: center; justify-content: center;
-    }
-    .card-visual.light-matte { background: #f8fafc; padding: 3px; }
-    .card-visual.caviglioli-visual { background: #f8fafc; padding: 0; height: 122px; border-bottom: 1px solid #e2e8f0; }
-    .caviglioli-svg { width: 100%; height: 100%; display: block; }
-    .caviglioli-svg g { opacity: 1 !important; }
-    .action-btn.focus-mode-btn {
-      background: #4f46e5; border-color: #818cf8; color: #eef2ff;
-    }
-    .action-btn.focus-mode-btn.is-active {
-      background: #f59e0b; border-color: #fde68a; color: #0f172a;
-    }
-    #focus-nav-bar {
-      display: none; align-items: center; justify-content: space-between; gap: 14px;
-      background: #0f172a; color: #f8fafc; border-radius: 10px; padding: 10px 16px;
-      margin-top: auto; flex-shrink: 0; border: 1.5px solid #334155;
-    }
-    .focus-nav-btn {
-      background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px;
-      padding: 7px 14px; font-size: 12.5px; font-weight: 800; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease;
-    }
-    .focus-nav-btn:hover:not(:disabled) { background: #334155; border-color: #94a3b8; }
-    .focus-nav-btn.primary { background: #0284c7; border-color: #38bdf8; color: #ffffff; }
-    .focus-nav-btn.primary:hover:not(:disabled) { background: #0369a1; }
-    .focus-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-    .focus-dots { display: flex; align-items: center; gap: 8px; }
-    .focus-dot {
-      height: 26px; min-width: 26px; padding: 0 8px; border-radius: 999px;
-      border: 1.5px solid #475569; background: #1e293b; color: #cbd5e1;
-      font-size: 11px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
-    }
-    .focus-dot.is-current {
-      background: #f59e0b; border-color: #fde68a; color: #0f172a; transform: scale(1.06);
-    }
-    .focus-bridge-banner {
-      display: none; align-items: center; justify-content: center; gap: 8px;
-      background: #fef3c7; border: 1.5px solid #f59e0b; color: #92400e;
-      border-radius: 999px; padding: 4px 14px; font-size: 12px; font-weight: 900;
-      text-transform: uppercase; letter-spacing: 0.05em; margin: 0 auto 8px; width: fit-content;
-    }
-    body.qs-focus-mode .story-rows {
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      flex: 1; gap: 6px;
-    }
-    body.qs-focus-mode .story-row {
-      display: contents;
-    }
-    body.qs-focus-mode .arrow-col,
-    body.qs-focus-mode .row-turn-connector,
-    body.qs-focus-mode .bottom-strip,
-    body.qs-focus-mode .story-card:not(.focus-current) {
-      display: none !important;
-    }
-    body.qs-focus-mode .story-card.focus-current {
-      width: 760px; max-width: 100%; border-width: 2.5px; border-top-width: 7px;
-      border-radius: 14px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
-      cursor: default;
-    }
-    body.qs-focus-mode .story-card.focus-current .card-top { padding: 12px 18px 10px; gap: 6px; }
-    body.qs-focus-mode .story-card.focus-current .step-badge { height: 24px; padding: 0 10px; font-size: 11.5px; }
-    body.qs-focus-mode .story-card.focus-current .step-date { font-size: 12px; padding: 3px 11px; }
-    body.qs-focus-mode .story-card.focus-current .card-speak-btn { width: 28px; height: 28px; font-size: 14px; }
-    body.qs-focus-mode .story-card.focus-current .step-heading { font-size: 21px; }
-    body.qs-focus-mode .story-card.focus-current .card-visual { height: 248px; }
-    body.qs-focus-mode .story-card.focus-current .card-visual.caviglioli-visual { height: 262px; }
-    body.qs-focus-mode .story-card.focus-current .stat-strip { font-size: 13px; padding: 6px 18px; }
-    body.qs-focus-mode .story-card.focus-current .card-body { padding: 16px 20px 18px; }
-    body.qs-focus-mode .story-card.focus-current .story-text { font-size: 17.5px; line-height: 1.5; }
-    body.qs-focus-mode #focus-nav-bar { display: flex; }
-    body.qs-focus-mode .focus-bridge-banner.is-visible { display: inline-flex; }
-    @media print {
-      #focus-nav-bar, .focus-bridge-banner { display: none !important; }
-      body.qs-focus-mode .story-rows { display: flex !important; flex-direction: column !important; align-items: stretch !important; }
-      body.qs-focus-mode .story-row { display: grid !important; }
-      body.qs-focus-mode .arrow-col,
-      body.qs-focus-mode .row-turn-connector,
-      body.qs-focus-mode .bottom-strip,
-      body.qs-focus-mode .story-card { display: flex !important; }
-      body.qs-test-me-active .qs-blank:not(.qs-revealed) {
-        background: #ffffff !important;
-        border: none !important;
-        border-bottom: 1.5px solid #0f172a !important;
-        border-radius: 0 !important;
-        color: #475569 !important;
-        padding: 0 7px !important;
-      }
-      body.qs-test-me-active .caviglioli-svg .svg-recall:not(.qs-revealed) {
-        filter: none !important;
-        opacity: 0.12 !important;
-      }
-    }
-    .action-btn.test-me-btn {
-      background: #065f46; border-color: #10b981; color: #ecfdf5;
-    }
-    .action-btn.test-me-btn.is-active {
-      background: #10b981; border-color: #6ee7b7; color: #052e16;
-    }
-    body.qs-test-me-active .qs-blank {
-      color: #92400e !important;
-      background: #fef3c7 !important;
-      border: 1.5px dashed #d97706 !important;
+    .photo-stage-body img.fg {
+      position: absolute; z-index: 1;
+      max-width: 96%; max-height: 94%; width: auto; height: auto;
+      object-fit: contain; will-change: transform, opacity;
+      transform-origin: 50% 50%;
+      opacity: 0;
+      transition: opacity 0.28s ease-out;
+      pointer-events: none;
       border-radius: 4px;
-      padding: 0 5px !important;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      cursor: pointer !important;
-      user-select: none;
-      transition: all 0.16s ease;
     }
-    body.qs-test-me-active .qs-blank.qs-revealed {
-      color: #065f46 !important;
-      background: #d1fae5 !important;
-      border: 1.5px solid #10b981 !important;
-      letter-spacing: normal;
+    .photo-stage-body img.fg.is-active { opacity: 1; z-index: 2; transition: opacity 0.55s ease-in; }
+    .photo-triptych {
+      position: absolute; inset: 0; z-index: 3;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 12px;
+      background: #070b14; opacity: 0; pointer-events: none;
+      transition: opacity 0.5s ease;
     }
-    body.qs-test-me-active .caviglioli-svg .svg-recall {
-      filter: blur(4.2px);
+    .photo-triptych.is-visible { opacity: 1; pointer-events: auto; }
+    .triptych-pane {
+      display: flex; flex-direction: column; min-width: 0; min-height: 0;
+      border-radius: 12px; overflow: hidden; background: #0b1120;
+      border: 2px solid #334155;
+    }
+    .triptych-head {
+      padding: 8px 10px; background: rgba(9, 14, 28, 0.94);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex; flex-direction: column; gap: 1px; flex-shrink: 0;
+    }
+    .triptych-label { font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; }
+    .triptych-sub { font-size: 12px; font-weight: 600; color: #e2e8f0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .triptych-img-wrap { flex: 1; min-height: 0; overflow: hidden; position: relative; }
+    .triptych-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-caption-pill {
+      position: absolute; bottom: 10px; left: 12px; right: 12px; z-index: 4;
+      width: fit-content; max-width: calc(100% - 24px); margin-left: auto;
+      background: rgba(5, 8, 17, 0.88); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 12px;
+      padding: 6px 13px;
+      pointer-events: none;
+    }
+    .photo-caption-text {
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+      font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
+    }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
       cursor: pointer;
-      transition: filter 0.18s ease;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
-      filter: none;
-      fill: #065f46 !important;
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
     }
-    .card-visual .bg-blur {
-      position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
-      object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
     }
-    .card-visual img.archival-contain {
-      position: relative; z-index: 1; max-width: 100%; max-height: 100%;
-      width: auto; height: 100%; object-fit: contain; display: block;
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
     }
-    .card-visual img.archival-landscape {
-      width: 100%; height: 100%; object-fit: cover; display: block;
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
     }
-    .stat-strip {
-      background: #f1f5f9; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0;
-      color: #0f172a; font-size: 9.6px; font-weight: 800; padding: 2.5px 9px;
-      display: flex; align-items: center; gap: 5px; flex-shrink: 0; letter-spacing: 0.01em;
-      white-space: nowrap; overflow: hidden;
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
     }
-    .stat-dot { width: 6.5px; height: 6.5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
-    .partition-visual {
-      background: #f8fafc; display: grid; grid-template-columns: 82px 1fr;
-      align-items: center; padding: 4px 8px; gap: 8px;
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
     }
-    .partition-visual img {
-      width: 78px; height: 104px; object-fit: contain; background: #ffffff;
-      border: 1px solid #cbd5e1; border-radius: 4px;
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
+
+    .hrh-cinema-matte {
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
     }
-    .partition-bars { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-    .p-bar-title { font-size: 8.8px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e; }
-    .split-track {
-      display: flex; height: 21px; border-radius: 5px; overflow: hidden;
-      border: 1.5px solid #0f172a; font-size: 9.2px; font-weight: 900; white-space: nowrap;
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
     }
-    .split-jewish {
-      background: #ea580c; color: #ffffff; display: flex; align-items: center; justify-content: center; padding: 0 3px;
+    .upnext-banner.is-visible { display: flex; }
+    .hrh-cinema-caption {
+      max-width: min(880px, 94vw);
+      font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
     }
-    .split-arab {
-      background: repeating-linear-gradient(-45deg, #fef08a, #fef08a 5px, #fde047 5px, #fde047 10px);
-      color: #0f172a; display: flex; align-items: center; justify-content: center;
-      border-left: 1.5px solid #0f172a; padding: 0 3px;
+    .hrh-speaker-tag {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.06em; margin-right: 9px; vertical-align: middle;
     }
-    .p-legend { font-size: 9.3px; line-height: 1.24; color: #1e293b; font-weight: 600; }
-    .card-body { padding: 6px 9px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
-    .story-text { font-size: 11.7px; line-height: 1.35; color: #1e293b; font-weight: 500; }
-    .story-text strong {
-      color: #0f172a; font-weight: 800; background: #fef9c3; padding: 0 1.5px; border-radius: 2px;
+    .hrh-speaker-a { color: #fbbf24; }
+    .hrh-speaker-b { color: #38bdf8; }
+
+    .hrh-cinema-bar-wrap { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .hrh-cinema-bar {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14); padding: 6px 11px; border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7); max-width: 96vw; flex-wrap: wrap; justify-content: center;
     }
-    .bottom-strip { display: grid; grid-template-columns: 1.12fr 1.38fr; gap: 12px; flex-shrink: 0; }
-    .takeaway-box {
-      background: #eff6ff; border: 2px solid #1e3a8a; border-left-width: 6px; border-radius: 8px;
-      padding: 6px 11px; display: flex; flex-direction: column; justify-content: center; gap: 2px;
-      cursor: pointer; transition: outline 0.18s ease, box-shadow 0.18s ease;
+    .hrh-cbtn {
+      background: transparent; color: #e2e8f0; border: 1px solid transparent;
+      padding: 6px 13px; border-radius: 999px; font-family: inherit; font-size: 0.78rem; font-weight: 600;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      white-space: nowrap; transition: all 0.16s ease;
     }
-    .strip-label { font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; color: #1e3a8a; }
-    .takeaway-text { font-size: 11.6px; line-height: 1.32; font-weight: 700; color: #0f172a; }
-    .vocab-box {
-      background: #ffffff; border: 2px solid #cbd5e1; border-radius: 8px; padding: 6px 10px;
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: center;
+    .hrh-cbtn:hover { background: rgba(255, 255, 255, 0.08); color: #ffffff; }
+    .hrh-cbtn-primary { background: #f8fafc; color: #050811; font-weight: 800; }
+    .hrh-cbtn-primary:hover { background: #fde68a; color: #050811; }
+    .hrh-cbtn.is-on { background: rgba(251, 191, 36, 0.2); color: #fde68a; border-color: rgba(251, 191, 36, 0.45); }
+
+    .hrh-beat-dots { display: inline-flex; align-items: center; gap: 6px; padding: 0 6px; }
+    .hrh-beat-dot {
+      width: 7px; height: 7px; border-radius: 999px; border: none; padding: 0;
+      background: rgba(255, 255, 255, 0.28); cursor: pointer; transition: all 0.2s ease;
     }
-    .vocab-item { border-left: 3px solid #f59e0b; padding-left: 7px; font-size: 10.3px; line-height: 1.24; color: #334155; }
-    .vocab-item strong { display: block; font-size: 11px; font-weight: 900; color: #0f172a; margin-bottom: 1px; }
-    .sheet-footer {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 8.6px; color: #64748b; font-weight: 600; padding: 0 2px; flex-shrink: 0;
+    .hrh-beat-dot:hover { background: rgba(255, 255, 255, 0.65); }
+    .hrh-beat-dot.is-active { width: 22px; background: #fbbf24; }
+
+    .end-choice-pills {
+      display: none; align-items: center; justify-content: center; flex-wrap: wrap; gap: 7px;
+      background: rgba(15, 23, 42, 0.92); border: 1px solid rgba(251, 191, 36, 0.45);
+      padding: 6px 10px; border-radius: 18px; max-width: 96vw;
+    }
+    .end-choice-pills.is-visible { display: inline-flex; }
+    .ec-btn {
+      border-radius: 999px; padding: 6px 13px; font-family: inherit; font-size: 0.78rem; font-weight: 800;
+      cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.06); color: #f8fafc; white-space: nowrap;
+    }
+    .ec-btn.rec { background: linear-gradient(135deg, #f59e0b, #ea580c); color: #050811; border-color: #fde68a; }
+
+    .hrh-cinema-loupe {
+      position: fixed; width: 180px; height: 180px; border-radius: 50%;
+      border: 2px solid rgba(251, 191, 36, 0.85);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), inset 0 0 18px rgba(0, 0, 0, 0.4);
+      pointer-events: none; background-repeat: no-repeat; z-index: 30; display: none;
+    }
+
+    /* 3. ALL 6 CARDS PRINT & FILL-THE-BLANKS REVISION SHEET */
+    .overview-wrap {
+      position: fixed; inset: 0; background: #050811;
+      display: none; align-items: center; justify-content: center;
+    }
+    body[data-view="sheet"] .overview-wrap { display: flex; }
+    .mat-container {
+      width: 1123px; height: 794px; flex-shrink: 0; transform-origin: center center;
+      background: #fcfbf7; color: #0f172a; border-radius: 10px;
+      padding: 12px 18px 10px; display: flex; flex-direction: column; justify-content: space-between;
+      gap: 8px; border: 2px solid #e2e8f0; box-shadow: 0 20px 50px rgba(0,0,0,0.65);
+    }
+    .mat-hdr {
+      background: #0f172a; color: #ffffff; padding: 8px 14px; border-radius: 8px;
+      border-bottom: 3.5px solid #f59e0b; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .mat-hdr h2 { font-family: 'Lora', Georgia, serif; font-size: 17px; }
+    .mat-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
+    .m-card {
+      background: #ffffff; border: 1.5px solid #cbd5e1; border-top: 4px solid #0284c7; border-radius: 8px;
+      overflow: hidden; display: flex; flex-direction: column; cursor: pointer;
+    }
+    .m-card:nth-child(2) { border-top-color: #d97706; }
+    .m-card:nth-child(3) { border-top-color: #dc2626; }
+    .m-card:nth-child(4) { border-top-color: #7c3aed; }
+    .m-card:nth-child(5) { border-top-color: #0d9488; }
+    .m-card:nth-child(6) { border-top-color: #1e3a8a; }
+    .m-vis-strip { height: 112px; display: grid; grid-template-columns: 0.92fr 1.08fr; border-bottom: 1px solid #e2e8f0; }
+    .m-stat { background: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px; text-align: center; border-right: 1px solid #e2e8f0; }
+    .m-stat .num { font-size: 13.5px; font-weight: 900; color: #0f172a; line-height: 1.15; }
+    .m-stat .lbl { font-size: 9px; font-weight: 700; color: #475569; margin-top: 4px; line-height: 1.2; }
+    .m-photo { background: #090e1c; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 3px; }
+    .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .m-body { padding: 8px 10px; font-size: 11.4px; line-height: 1.38; color: #1e293b; flex: 1; }
+    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0; border-radius: 2px; }
+    body.qs-blanks-active .qs-blank {
+      background: #fef3c7 !important; color: #92400e !important; border: 1.5px dashed #d97706;
+      border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer;
+    }
+    body.qs-blanks-active .qs-blank.is-rev {
+      background: #dcfce7 !important; color: #166534 !important; border: 1.5px solid #16a34a;
+    }
+    .mat-bot {
+      background: #eff6ff; border: 1.5px solid #1e3a8a; border-left-width: 5px; border-radius: 8px;
+      padding: 7px 12px; font-size: 11.5px; font-weight: 700; color: #0f172a;
+    }
+
+    /* Quick Check Modal */
+    .qc-modal {
+      position: fixed; inset: 0; z-index: 80; background: rgba(5, 8, 17, 0.86);
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .qc-modal.is-open { display: flex; }
+    .qc-box {
+      width: 620px; max-width: 100%; background: #0f172a; color: #f8fafc; border-radius: 16px;
+      border: 1.5px solid rgba(251, 191, 36, 0.45); overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,0.85);
+    }
+    .qc-hdr { background: #090d16; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .qc-body { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .qc-q { font-size: 1rem; font-weight: 700; line-height: 1.4; }
+    .qc-opt {
+      text-align: left; font-family: inherit; font-size: 0.86rem; font-weight: 600;
+      padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.04); color: #e2e8f0; cursor: pointer; width: 100%;
+    }
+    .qc-opt:hover:not(:disabled) { border-color: #fbbf24; background: rgba(251, 191, 36, 0.08); }
+    .qc-opt.right { background: rgba(22, 163, 74, 0.22); border-color: #22c55e; color: #dcfce7; }
+    .qc-opt.wrong { background: rgba(220, 38, 38, 0.22); border-color: #ef4444; color: #fee2e2; }
+    .qc-fb { display: none; padding: 10px 13px; border-radius: 9px; background: rgba(255,255,255,0.06); font-size: 0.83rem; line-height: 1.45; color: #fde68a; }
+    .qc-fb.show { display: block; }
+
+    @media (max-width: 900px), (orientation: portrait) {
+      .cover-screen {
+        grid-template-columns: 1fr;
+        align-items: start; align-content: start;
+        overflow-y: auto;
+        padding: 16px 16px 24px; gap: 14px;
+      }
+      .cover-left { gap: 12px; }
+      .edexcel-source-card { max-height: none; }
+      .edexcel-photo-stage { height: min(36vh, 260px); }
+      .story-shell { padding: 8px 10px 10px; gap: 7px; }
+      .tb-title, .now-chapter-pill { display: none; }
+      .vertical-split-workspace {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        gap: 8px;
+      }
+      .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
+      .k-badge { font-size: 10px; padding: 3px 9px; }
+      .k-date { font-size: 10px; padding: 3px 9px; }
+      .tv-canvas { overflow: hidden; justify-content: center; }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
+      .sg-stack { gap: 4px; }
+      .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
+      .sg-kicker { font-size: 9.5px; }
+      .sg-title { font-size: 14.5px; }
+      .sg-sub { font-size: 11.5px; line-height: 1.25; }
+      .sg-action-grid { gap: 7px; }
+      .sg-action-tile { padding: 7px 8px; border-radius: 10px; }
+      .sg-action-title { font-size: 12.5px; }
+      .sg-action-sub { font-size: 10.5px; }
+      .sg-tri-card { padding: 5px 8px; border-radius: 9px; gap: 6px; }
+      .sg-tri-card .sg-kicker { font-size: 9px; }
+      .sg-tri-title { font-size: 13px; line-height: 1.12; }
+      .sg-tri-card .sg-sub { font-size: 10.5px; line-height: 1.15; }
+      .sg-tri-stat { font-size: 11px; max-width: 110px; }
+      .sg-hero-sub { font-size: 11.5px; }
+      .sg-bullets { margin-top: 4px; gap: 3px; }
+      .sg-bullet-item { font-size: 11.5px; line-height: 1.22; gap: 5px; }
+      .sg-bullet-dot { width: 5px; height: 5px; margin-top: 0.42em; }
+      .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
+      .sg-strip-title { font-size: 13px; }
+      .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
+      .triptych-head { padding: 5px 6px; }
+      .triptych-label { font-size: 9.5px; }
+      .triptych-sub { font-size: 10px; }
+      .photo-stage-header { padding: 5px 10px; gap: 6px; }
+      .ps-tag { font-size: 9.5px; }
+      .ps-meta { font-size: 10px; }
+      .hrh-cinema-matte { height: auto; min-height: 44px; max-height: 72px; padding: 2px 10px; }
+      .hrh-cinema-caption { font-size: 0.80rem; line-height: 1.26; }
+      .hrh-cbtn { padding: 5px 10px; font-size: 0.72rem; }
+      .end-choice-pills { padding: 4px 7px; gap: 5px; }
+      .ec-btn { padding: 4px 8px; font-size: 0.68rem; }
     }
     @media print {
-      html, body { background: #ffffff; width: auto; height: auto; overflow: visible; padding: 0; display: block; }
-      .mat-container {
-        transform: none !important; box-shadow: none; border: none; border-radius: 0;
-        background: #ffffff; width: 297mm; height: 210mm;
-      }
-      .sheet-header {
-        background: #ffffff !important; color: #0f172a !important;
-        border: 2px solid #0f172a !important; border-bottom: 4px solid #0f172a !important;
-      }
-      .sheet-title { color: #0f172a !important; }
-      .pill-dates { background: #f1f5f9 !important; color: #0f172a !important; border-color: #64748b !important; }
-      .eyebrow-brand { color: #334155 !important; }
-      .card-visual { background: #f1f5f9 !important; }
-      .card-visual .bg-blur { display: none !important; }
-      .story-text strong { background: none !important; text-decoration: underline; text-decoration-thickness: 1.5px; }
-      .no-print { display: none !important; }
+      .cover-screen, .story-shell, .qc-modal, .no-print { display: none !important; }
+      html, body { background: #ffffff; overflow: visible; height: auto; }
+      .overview-wrap { display: block !important; position: static; background: #ffffff; }
+      .mat-container { transform: none !important; width: 297mm; height: 210mm; border: none; box-shadow: none; }
     }
   </style>
 </head>
-<body data-self-fit="true">
-  <main class="mat-container" id="visual-story-sheet">
-    <header class="sheet-header">
-      <div class="header-left">
-        <div class="eyebrow-row">
-          <span class="pill-kt">Key Topic 2 • Lesson 5</span>
-          <span class="pill-dates">1949–1957</span>
-          <span class="eyebrow-brand">1-Page Quick Story • Tap Any Stage to Listen</span>
-        </div>
-        <h1 class="sheet-title" style="font-size:19.5px;">Land Reform to Collectivisation</h1>
+<body data-view="cover" data-self-fit="true" class="cc-off">
+
+  <section class="cover-screen" aria-label="Quick Story Cover">
+    <div class="cover-left">
+      <div class="cover-pills">
+        <span class="pill-gold">Mao’s China, 1945–76</span>
+        <span class="pill-blue">Key Topic 2 • Lesson 5 • 1949–1957</span>
       </div>
-      <div class="header-actions no-print" style="flex-shrink:0; gap:6px;">
-        <button type="button" class="action-btn focus-mode-btn" id="btn-focus-mode" onclick="toggleFocusMode()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Zoom into one stage at a time — calm focus view for pupils or whiteboard">
-          <span id="focus-mode-icon">🎬</span> <span id="focus-mode-label">Step-by-Step</span>
+
+      <h1 class="cover-title">Why Did Land Reform Become Collectivisation?</h1>
+
+      <div class="detective-hook">
+        <strong>Enquiry Hook:</strong> Why did the CCP give peasants private fields in 1950, then take back those land deeds by 1957?<br/>
+        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Speak Bitterness trials, Mutual Aid Teams, Five-Year Plan grain quotas, and Higher-Stage collectives.</span>
+      </div>
+
+      <div class="cover-actions">
+        <button type="button" class="btn-play-hero" onclick="startStory()">
+          <span>▶</span> <span>Play Story</span>
         </button>
-        <button type="button" class="action-btn test-me-btn" id="btn-test-me" onclick="toggleQuickStoryTestMe()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Hide 2 key terms per card with first-letter cues — tap to check your memory">
-          <span id="test-me-icon">🧠</span> <span id="test-me-label">Test Me</span>
+        <button type="button" class="btn-see-all" onclick="switchView('sheet', false)">
+          See all 6 cards
         </button>
-        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
-          <span id="read-icon">🎙️</span> <span id="read-label">Listen</span>
-        </button>
-        <button type="button" class="action-btn stop-btn" id="btn-stop-aloud" onclick="stopAllAudio()" title="Stop Narration">
-          ⏹️
-        </button>
-        <button type="button" class="action-btn" onclick="window.print()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
-          🖨️ Print A4
-        </button>
+      </div>
+    </div>
+
+    <div class="edexcel-source-card">
+      <div class="edexcel-provenance">
+        <strong>Key Evidence:</strong> Copy of the June 1950 Agrarian Reform Law of the PRC · 1950
+      </div>
+      <div class="edexcel-photo-stage">
+        <img class="bg-blur" src="/images/maos_china/l05_banner_land_reform_law_1950.jpg" alt="" aria-hidden="true" />
+        <img class="fg" src="/images/maos_china/l05_banner_land_reform_law_1950.jpg" alt="Copy of the June 1950 Agrarian Reform Law of the PRC · 1950" />
+      </div>
+    </div>
+  </section>
+
+  <main class="story-shell">
+    <header class="story-topbar">
+      <div class="tb-group">
+        <span class="brand-step-pill">HistoryStep • Step 5 of 16</span>
+        <span class="tb-title">Early Changes in Agriculture (1949–1957)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 1. Orient: Promises in the Fields</span>
+      </div>
+      <div class="tb-group">
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
+        <a class="tb-btn" href="/?unit=maos_china" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
 
-    <section class="story-rows" aria-label="Five lesson stages and final outcome">
-      <div class="focus-bridge-banner no-print" id="focus-bridge-banner"></div>
-      <div class="story-row">
-        <article class="story-card card-c1" id="card-0" onclick="jumpToStage(0)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 1</span>
-              <div class="card-top-right">
-                <span class="step-date">1949–50</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(0);" title="Listen from Stage 1">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Attacking Landlordism</h2>
-          </div>
-          <div class="card-visual">
-            <img class="bg-blur" src="/images/maos_china/l05_banner_land_reform_law_1950.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/maos_china/l05_banner_land_reform_law_1950.jpg" alt="Attacking Landlordism" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>1950 Agrarian Law</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text"><strong>Reasons for</strong> the 1950 <strong>attacks on landlordism</strong> included ending crushing rents and tying villagers to Mao’s revolution.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-1">1950 Law<br/>smashed landlordism</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <section class="vertical-split-workspace">
+      <div class="top-visual-half">
+        <div class="tv-header">
+          <span class="k-badge" id="k-badge"></span>
+          <span class="k-date" id="k-date"></span>
         </div>
-        <article class="story-card card-c2" id="card-1" onclick="jumpToStage(1)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 2</span>
-              <div class="card-top-right">
-                <span class="step-date">1950–52</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(1);" title="Listen from Stage 2">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Redistribution of Land</h2>
-          </div>
-          <div class="card-visual caviglioli-visual">
-            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cause and effect diagram">
-      <rect width="320" height="112" fill="#f8fafc"/>
-      <rect x="8" y="6" width="304" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
-      <text x="160" y="17.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#92400e" letter-spacing="0.6">KT 2.1 • REDISTRIBUTION OF LAND</text>
-      <g>
-            <rect x="10" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
-            <circle cx="52" cy="44" r="9.5" fill="#0f172a"/>
-            <text x="52" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">1</text>
-            <text class="" x="52" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Land Shared</text>
-            <text class="" x="52" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">1950–1952</text>
-            <text x="52" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Speak Bitterness</text>
-          </g><path d="M 97 64 H 113 M 108 59 L 114 64 L 108 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
-            <rect x="118" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
-            <circle cx="160" cy="44" r="9.5" fill="#334155"/>
-            <text x="160" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">2</text>
-            <text class="" x="160" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Key Driver</text>
-            <text class="svg-recall" x="160" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">CCP Work Teams</text>
-            <text x="160" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">40% Land · 1–2m Dead</text>
-          </g><path d="M 205 64 H 221 M 216 59 L 222 64 L 216 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
-            <rect x="226" y="28" width="84" height="74" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
-            <circle cx="268" cy="44" r="9.5" fill="#1e3a8a"/>
-            <text x="268" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">3</text>
-            <text class="svg-recall" x="268" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Causal Shift</text>
-            <text class="" x="268" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Small plots struggled</text>
-            <text x="268" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Landlord attacks</text>
-          </g>
-    </svg>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Key <strong>features of</strong> the <strong>redistribution of land</strong> saw Speak Bitterness trials divide 40% of land as 1–2 million landlords died.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-2">Speak Bitterness shared<br/>40% land</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <article class="story-card card-c3" id="card-2" onclick="jumpToStage(2)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 3</span>
-              <div class="card-top-right">
-                <span class="step-date">1951–54</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(2);" title="Listen from Stage 3">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Agricultural Cooperation</h2>
-          </div>
-          <div class="card-visual">
-            <img class="bg-blur" src="/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg" alt="Agricultural Cooperation" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>Mutual Aid &amp; Lower APCs</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Because tiny plots lacked tools, voluntary <strong>moves towards agricultural cooperation</strong> began with Mutual Aid Teams and 1953 Lower APCs.</p>
-          </div>
-        </article>
+        <div class="tv-canvas" id="tv-canvas"></div>
       </div>
 
-      <div class="row-turn-connector" aria-hidden="true">
-        <svg class="row-turn-svg" viewBox="0 0 1087 22" preserveAspectRatio="none">
-          <path d="M 930 0 L 930 11 L 156 11 L 156 20" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4" />
-          <polygon points="156,22 150,15 162,15" fill="#d97706" />
-        </svg>
-        <span class="row-turn-badge" id="bridge-3">Mutual Aid shared tools voluntarily</span>
-      </div>
-
-      <div class="story-row">
-        <article class="story-card card-c4" id="card-3" onclick="jumpToStage(3)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 4</span>
-              <div class="card-top-right">
-                <span class="step-date">1954–55</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
+      <div class="bottom-photo-half">
+        <div class="photo-stage-header">
+          <span class="ps-tag" id="photo-source-tag">AGRARIAN LAW · JUNE 1950</span>
+          <span class="ps-meta" id="photo-source-meta">Early Rural Policy</span>
+        </div>
+        <div class="photo-stage-body" id="photo-stage">
+          <img class="bg-blur" id="photo-blur" src="/images/maos_china/l05_banner_land_reform_law_1950.jpg" alt="" aria-hidden="true" />
+          <img class="fg is-active" id="photo-fg-a" src="/images/maos_china/l05_banner_land_reform_law_1950.jpg" alt="June 1950 Agrarian Reform Law booklet redistributing landlords’ holdings to poor villagers." draggable="false" />
+          <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
+          <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
+          <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">June 1950 Agrarian Reform Law booklet redistributing landlords’ holdings to poor villagers.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.">
+                <span class="efs-badge">🎯 EXAM QUESTION • 12 MARKS</span>
+                <div class="efs-stem">Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 12m Exam Q →</button>
               </div>
-            </div>
-            <h2 class="step-heading">Enforced Collectivisation</h2>
-          </div>
-          <div class="card-visual caviglioli-visual">
-            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison diagram">
-    <rect width="320" height="112" fill="#f8fafc"/>
-    <rect x="8" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="#3b82f6" stroke-width="1.8"/>
-    <rect x="8" y="8" width="148" height="22" rx="6" fill="#1e40af"/>
-    <text x="82" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">▲ POLICY / IDEOLOGY</text>
-    
-      <text class="svg-recall" x="16" y="46" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#1e3a8a">• Mao &amp; State Planners</text>
-      <text x="27" y="58" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">July 1955 Push</text>
-      <text class="" x="16" y="76" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#1e3a8a">• Core Measure</text>
-      <text x="27" y="88" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">Under 15% joined willingly</text>
-
-    <rect x="164" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="#ef4444" stroke-width="1.8"/>
-    <rect x="164" y="8" width="148" height="22" rx="6" fill="#dc2626"/>
-    <text x="238" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">✗ IMPACT / RESISTANCE</text>
-    
-      <text class="" x="172" y="46" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">✗ Human Outcome</text>
-      <text x="183" y="58" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">1st Five-Year Plan grain</text>
-      <text class="svg-recall" x="172" y="76" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">✗ Wider Effect</text>
-      <text x="183" y="88" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">Within eighteen months</text>
-  </svg>
-          </div>
-          <div class="card-body">
-            <p class="story-text"><strong>Causes of change from voluntary to enforced collectivisation</strong> were urban grain needs and Mao overruling cautious ministers in 1955.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-4">1955 grain needs<br/>pushed Mao</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <article class="story-card card-c5" id="card-4" onclick="jumpToStage(4)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge">Stage 5</span>
-              <div class="card-top-right">
-                <span class="step-date">1955–57</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Higher-Stage Collectives</h2>
-          </div>
-          <div class="card-visual">
-            <img class="bg-blur" src="/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg" alt="Higher-Stage Collectives" />
-          </div>
-          <div class="stat-strip">
-            <span class="stat-dot"></span>
-            <span>95%+ Pooled by 1956</span>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Over 95% of farm households entered giant <strong>Higher-Stage APCs</strong> paid by work-points, ending private deeds within six years.</p>
-          </div>
-        </article>
-        <div class="arrow-col" aria-hidden="true">
-          <span class="arrow-pill" id="bridge-5">95% joined<br/>Higher-Stage collectives</span>
-          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#1e3a8a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <article class="story-card card-outcome" id="card-5" onclick="jumpToStage(5)">
-          <div class="card-top">
-            <div class="card-meta-row">
-              <span class="step-badge outcome-badge">Stage 6</span>
-              <div class="card-top-right">
-                <span class="step-date">Edexcel 1HI0/32 • KT 2.1</span>
-                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(5);" title="Listen from Stage 6">🔊</button>
-              </div>
-            </div>
-            <h2 class="step-heading">Paper 3 Option 32 Exam Link</h2>
-          </div>
-          <div class="card-visual caviglioli-visual">
-            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cause and effect diagram">
-      <rect width="320" height="112" fill="#f8fafc"/>
-      <rect x="8" y="6" width="304" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
-      <text x="160" y="17.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#92400e" letter-spacing="0.6">EDEXCEL PAPER 3 (1HI0/32) TARIFF LINK</text>
-      <g>
-            <rect x="10" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
-            <circle cx="52" cy="44" r="9.5" fill="#0f172a"/>
-            <text x="52" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">1</text>
-            <text class="" x="52" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Q1 (4m)</text>
-            <text class="" x="52" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">2 Inferences</text>
-            <text x="52" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Direct Details</text>
-          </g><path d="M 97 64 H 113 M 108 59 L 114 64 L 108 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
-            <rect x="118" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
-            <circle cx="160" cy="44" r="9.5" fill="#334155"/>
-            <text x="160" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">2</text>
-            <text class="" x="160" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Q2 (12m)</text>
-            <text class="svg-recall" x="160" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">3 PEEL Factors</text>
-            <text x="160" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Dated Evidence</text>
-          </g><path d="M 205 64 H 221 M 216 59 L 222 64 L 216 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
-            <rect x="226" y="28" width="84" height="74" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
-            <circle cx="268" cy="44" r="9.5" fill="#1e3a8a"/>
-            <text x="268" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">3</text>
-            <text class="svg-recall" x="268" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Q3a–d</text>
-            <text class="" x="268" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Utility (8m) +</text>
-            <text x="268" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Interps (16+4)</text>
-          </g>
-    </svg>
-          </div>
-          <div class="card-body">
-            <p class="story-text">Trace cause and effect from <strong>Reasons for Land Redistribu…</strong> to <strong>End of Private Land Ownersh…</strong> using precise dates and Edexcel Paper 3 evidence.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <nav id="focus-nav-bar" class="no-print" aria-label="Step-by-Step stage navigation">
-      <button type="button" class="focus-nav-btn" id="focus-btn-prev" onclick="stepFocusStage(-1)">← Previous</button>
-      <div class="focus-dots" id="focus-dots">
-        <button type="button" class="focus-dot is-current" data-focus-idx="0" onclick="setFocusStage(0)">1</button><button type="button" class="focus-dot" data-focus-idx="1" onclick="setFocusStage(1)">2</button><button type="button" class="focus-dot" data-focus-idx="2" onclick="setFocusStage(2)">3</button><button type="button" class="focus-dot" data-focus-idx="3" onclick="setFocusStage(3)">4</button><button type="button" class="focus-dot" data-focus-idx="4" onclick="setFocusStage(4)">5</button><button type="button" class="focus-dot" data-focus-idx="5" onclick="setFocusStage(5)">⚡</button>
-      </div>
-      <button type="button" class="focus-nav-btn primary" id="focus-btn-next" onclick="stepFocusStage(1)">Next Stage →</button>
-    </nav>
-
-    <section class="bottom-strip">
-      <div class="takeaway-box" id="takeaway-box" onclick="jumpToStage(6)">
-        <span class="strip-label">💡 The Big Story in One Sentence</span>
-        <p class="takeaway-text">Land redistribution won rural loyalty in 1950–52 before city grain needs drove enforced collectivisation by 1957.</p>
-      </div>
-      <div class="vocab-box" aria-label="Three key words">
-        <div class="vocab-item">
-          <strong>Agrarian Reform Law</strong>
-          June 1950 CCP statute ordering the confiscation of landlord estates and redistribution to poor rural families.
-        </div>
-        <div class="vocab-item">
-          <strong>Landlordism</strong>
-          Pre-1949 rural system where wealthy elites owned vast farmland and charged peasants punishing rents and debts.
-        </div>
-        <div class="vocab-item">
-          <strong>Speak Bitterness</strong>
-          Emotional village struggle rallies where peasants publicly denounced landlords’ past cruelty before dividing land.
-        </div>
-        <div class="vocab-item">
-          <strong>Mutual Aid Teams</strong>
-          Early 1951 voluntary groups of six to ten households sharing oxen, tools, and harvest labour.
-        </div>
-        <div class="vocab-item">
-          <strong>Agricultural Producers’ Cooperatives</strong>
-          Pooled village farms (APCs) moving from 30–50 families paying land rent to giant collectives.
-        </div>
-        <div class="vocab-item">
-          <strong>Enforced Collectivisation</strong>
-          Mao’s 1955–56 drive compelling over 95% of peasants into Higher-Stage collectives without private land deeds.
         </div>
       </div>
     </section>
 
-    <footer class="sheet-footer">
-      <span>HistoryStep • Mao’s China, 1945–76 (Key Topic 2 • Lesson 5)</span>
-      <span>Authentic Archival Sources: </span>
-    </footer>
+    <div class="hrh-cinema-matte">
+      <div class="hrh-cinema-caption" id="cinema-subtitle" aria-live="polite"></div>
+    </div>
+
+    <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
+
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 6</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
+      </div>
+
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:47</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 5</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 6)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 12m Exam Q</button>
+        </div>
+      </div>
+    </div>
   </main>
 
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
+    <div class="mat-container" id="visual-story-sheet">
+      <header class="mat-hdr">
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 5 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="28" y="2" width="1" height="1"/><rect x="30" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="21" y="3" width="1" height="1"/><rect x="27" y="3" width="1" height="1"/><rect x="29" y="3" width="1" height="1"/><rect x="30" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="21" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="25" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="29" y="4" width="1" height="1"/><rect x="30" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="17" y="5" width="1" height="1"/><rect x="19" y="5" width="1" height="1"/><rect x="21" y="5" width="1" height="1"/><rect x="25" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="30" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="21" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="28" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="17" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="29" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="15" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="22" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="28" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="27" y="10" width="1" height="1"/><rect x="28" y="10" width="1" height="1"/><rect x="30" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="36" y="10" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="18" y="11" width="1" height="1"/><rect x="19" y="11" width="1" height="1"/><rect x="24" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="28" y="11" width="1" height="1"/><rect x="31" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="26" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="37" y="12" width="1" height="1"/><rect x="38" y="12" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="13" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="16" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="30" y="13" width="1" height="1"/><rect x="32" y="13" width="1" height="1"/><rect x="38" y="13" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="7" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="27" y="14" width="1" height="1"/><rect x="28" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="34" y="14" width="1" height="1"/><rect x="36" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="33" y="15" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="19" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="28" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="31" y="16" width="1" height="1"/><rect x="32" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="37" y="16" width="1" height="1"/><rect x="38" y="16" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="5" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="28" y="17" width="1" height="1"/><rect x="31" y="17" width="1" height="1"/><rect x="32" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="38" y="17" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="27" y="18" width="1" height="1"/><rect x="28" y="18" width="1" height="1"/><rect x="29" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="33" y="18" width="1" height="1"/><rect x="34" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="37" y="18" width="1" height="1"/><rect x="3" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="30" y="19" width="1" height="1"/><rect x="35" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="17" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/><rect x="21" y="20" width="1" height="1"/><rect x="24" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="30" y="20" width="1" height="1"/><rect x="33" y="20" width="1" height="1"/><rect x="36" y="20" width="1" height="1"/><rect x="37" y="20" width="1" height="1"/><rect x="38" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="3" y="21" width="1" height="1"/><rect x="5" y="21" width="1" height="1"/><rect x="6" y="21" width="1" height="1"/><rect x="7" y="21" width="1" height="1"/><rect x="10" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="13" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="15" y="21" width="1" height="1"/><rect x="16" y="21" width="1" height="1"/><rect x="17" y="21" width="1" height="1"/><rect x="21" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="29" y="21" width="1" height="1"/><rect x="30" y="21" width="1" height="1"/><rect x="31" y="21" width="1" height="1"/><rect x="32" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="34" y="21" width="1" height="1"/><rect x="38" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="3" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="10" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="14" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="27" y="22" width="1" height="1"/><rect x="28" y="22" width="1" height="1"/><rect x="29" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="34" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="3" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="7" y="23" width="1" height="1"/><rect x="9" y="23" width="1" height="1"/><rect x="10" y="23" width="1" height="1"/><rect x="11" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="27" y="23" width="1" height="1"/><rect x="28" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="35" y="23" width="1" height="1"/><rect x="5" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="9" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="15" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="20" y="24" width="1" height="1"/><rect x="24" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="30" y="24" width="1" height="1"/><rect x="31" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="37" y="24" width="1" height="1"/><rect x="38" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="3" y="25" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="10" y="25" width="1" height="1"/><rect x="12" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="16" y="25" width="1" height="1"/><rect x="17" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="28" y="25" width="1" height="1"/><rect x="30" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="9" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="16" y="26" width="1" height="1"/><rect x="20" y="26" width="1" height="1"/><rect x="22" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="27" y="26" width="1" height="1"/><rect x="28" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="33" y="26" width="1" height="1"/><rect x="34" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="37" y="26" width="1" height="1"/><rect x="38" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="4" y="27" width="1" height="1"/><rect x="6" y="27" width="1" height="1"/><rect x="11" y="27" width="1" height="1"/><rect x="16" y="27" width="1" height="1"/><rect x="17" y="27" width="1" height="1"/><rect x="18" y="27" width="1" height="1"/><rect x="19" y="27" width="1" height="1"/><rect x="23" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="30" y="27" width="1" height="1"/><rect x="35" y="27" width="1" height="1"/><rect x="2" y="28" width="1" height="1"/><rect x="4" y="28" width="1" height="1"/><rect x="5" y="28" width="1" height="1"/><rect x="6" y="28" width="1" height="1"/><rect x="7" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="9" y="28" width="1" height="1"/><rect x="10" y="28" width="1" height="1"/><rect x="11" y="28" width="1" height="1"/><rect x="14" y="28" width="1" height="1"/><rect x="19" y="28" width="1" height="1"/><rect x="22" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="24" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="32" y="28" width="1" height="1"/><rect x="34" y="28" width="1" height="1"/><rect x="36" y="28" width="1" height="1"/><rect x="37" y="28" width="1" height="1"/><rect x="38" y="28" width="1" height="1"/><rect x="2" y="29" width="1" height="1"/><rect x="6" y="29" width="1" height="1"/><rect x="9" y="29" width="1" height="1"/><rect x="10" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="15" y="29" width="1" height="1"/><rect x="16" y="29" width="1" height="1"/><rect x="18" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="24" y="29" width="1" height="1"/><rect x="25" y="29" width="1" height="1"/><rect x="29" y="29" width="1" height="1"/><rect x="31" y="29" width="1" height="1"/><rect x="33" y="29" width="1" height="1"/><rect x="34" y="29" width="1" height="1"/><rect x="37" y="29" width="1" height="1"/><rect x="38" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="5" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="10" y="30" width="1" height="1"/><rect x="11" y="30" width="1" height="1"/><rect x="16" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="22" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="25" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="27" y="30" width="1" height="1"/><rect x="29" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="35" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="37" y="30" width="1" height="1"/><rect x="38" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="12" y="31" width="1" height="1"/><rect x="14" y="31" width="1" height="1"/><rect x="15" y="31" width="1" height="1"/><rect x="16" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="19" y="31" width="1" height="1"/><rect x="20" y="31" width="1" height="1"/><rect x="21" y="31" width="1" height="1"/><rect x="22" y="31" width="1" height="1"/><rect x="23" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="29" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="35" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="14" y="32" width="1" height="1"/><rect x="16" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="19" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="23" y="32" width="1" height="1"/><rect x="27" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="36" y="32" width="1" height="1"/><rect x="38" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="10" y="33" width="1" height="1"/><rect x="12" y="33" width="1" height="1"/><rect x="13" y="33" width="1" height="1"/><rect x="14" y="33" width="1" height="1"/><rect x="17" y="33" width="1" height="1"/><rect x="19" y="33" width="1" height="1"/><rect x="20" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="24" y="33" width="1" height="1"/><rect x="25" y="33" width="1" height="1"/><rect x="26" y="33" width="1" height="1"/><rect x="28" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="37" y="33" width="1" height="1"/><rect x="38" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="14" y="34" width="1" height="1"/><rect x="16" y="34" width="1" height="1"/><rect x="18" y="34" width="1" height="1"/><rect x="21" y="34" width="1" height="1"/><rect x="23" y="34" width="1" height="1"/><rect x="27" y="34" width="1" height="1"/><rect x="28" y="34" width="1" height="1"/><rect x="29" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="38" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="10" y="35" width="1" height="1"/><rect x="14" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="17" y="35" width="1" height="1"/><rect x="20" y="35" width="1" height="1"/><rect x="22" y="35" width="1" height="1"/><rect x="24" y="35" width="1" height="1"/><rect x="27" y="35" width="1" height="1"/><rect x="29" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="34" y="35" width="1" height="1"/><rect x="36" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="10" y="36" width="1" height="1"/><rect x="13" y="36" width="1" height="1"/><rect x="14" y="36" width="1" height="1"/><rect x="17" y="36" width="1" height="1"/><rect x="18" y="36" width="1" height="1"/><rect x="19" y="36" width="1" height="1"/><rect x="20" y="36" width="1" height="1"/><rect x="21" y="36" width="1" height="1"/><rect x="24" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="31" y="36" width="1" height="1"/><rect x="36" y="36" width="1" height="1"/><rect x="37" y="36" width="1" height="1"/><rect x="38" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="11" y="37" width="1" height="1"/><rect x="12" y="37" width="1" height="1"/><rect x="13" y="37" width="1" height="1"/><rect x="15" y="37" width="1" height="1"/><rect x="17" y="37" width="1" height="1"/><rect x="21" y="37" width="1" height="1"/><rect x="22" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="25" y="37" width="1" height="1"/><rect x="26" y="37" width="1" height="1"/><rect x="30" y="37" width="1" height="1"/><rect x="31" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="38" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="11" y="38" width="1" height="1"/><rect x="13" y="38" width="1" height="1"/><rect x="14" y="38" width="1" height="1"/><rect x="15" y="38" width="1" height="1"/><rect x="17" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="21" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="25" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="27" y="38" width="1" height="1"/><rect x="28" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="34" y="38" width="1" height="1"/><rect x="35" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 5 of 16 • Mao’s China, 1945–76 • Key Topic 2 • Lesson 5</div>
+            <h2>Land Reform to Collectivisation</h2>
+          </div>
+        </div>
+        <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 5</button>
+          <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
+        </div>
+      </header>
+
+      <div class="mat-grid" id="mat-grid"></div>
+
+      <div class="mat-bot">
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.</strong>
+        Land redistribution won rural loyalty in 1950–52 before city grain needs drove enforced collectivisation by 1957.
+      </div>
+    </div>
+  </section>
+
+  <div class="qc-modal" id="qc-modal" onclick="if(event.target===this) closeQuickCheck()">
+    <div class="qc-box" role="dialog" aria-modal="true">
+      <div class="qc-hdr">
+        <strong id="qc-hdr-title" style="color:#fde68a; font-size:0.9rem;">⚡ Question 1 of 3</strong>
+        <button type="button" class="tb-btn" onclick="closeQuickCheck()">Close ✕</button>
+      </div>
+      <div class="qc-body">
+        <p class="qc-q" id="qc-q"></p>
+        <div id="qc-opts" style="display:flex; flex-direction:column; gap:8px;"></div>
+        <div class="qc-fb" id="qc-fb"></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+          <span id="qc-score" style="font-size:0.82rem; font-weight:700; color:#94a3b8;">Score: 0 / 3</span>
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="qc-next" style="display:none;" onclick="nextQc()">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
-    function fitSheetToViewport() {
-      const sheet = document.getElementById('visual-story-sheet');
-      if (!sheet) return;
-      const pad = 16;
-      const availW = Math.max(320, window.innerWidth - pad);
-      const availH = Math.max(240, window.innerHeight - pad);
-      const scale = Math.min(availW / 1123, availH / 794, 1.18);
-      sheet.style.transform = `scale(${scale.toFixed(4)})`;
+    const TOP_GRAPHICS = [{"type":"clash","badge":"Rural Inequality","date":"June 1950","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BEFORE LAND REFORM<\/div>\n          <div class=\"big-num clash-num\" style=\"color:#7dd3fc;\">70% Landlord-Held<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Under <strong class=\"sg-em\">10%<\/strong> of families controlled most fields, rents, and debts<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">REFORM<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">AGRARIAN REFORM LAW<\/div>\n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Tied Peasants to Revolution<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Villages seized <strong class=\"sg-em\">landlord fields<\/strong> so they would never welcome <strong class=\"sg-em\">Chiang<\/strong> back<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Speak Bitterness","date":"1950–1952","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">BLOODY REDISTRIBUTION<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">300m Peasants<\/div>\n          <div class=\"sg-hero-sub\">Around <strong class=\"sg-em\">40%<\/strong> of farmland moved, yet <strong class=\"sg-em\">one to two million landlords<\/strong> died<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · SPEAK BITTERNESS<\/div>\n                <div class=\"sg-action-title\">Deeds Burnt &amp; Landlords Shot<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Work teams made villagers accuse <strong class=\"sg-em\">landlords<\/strong> face to face<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · HARVEST COMPROMISE<\/div>\n                <div class=\"sg-action-title\">Richer Peasants Spared First<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Kept productive farms intact while <strong class=\"sg-em\">recovery<\/strong> began<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Voluntary Cooperation","date":"1951–1954","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MUTUAL AID TEAMS<\/div>\n        <div class=\"sg-title\">6–10 Families Shared Oxen<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Tiny <strong class=\"sg-em\">private strips<\/strong> could not afford ploughs, so friends pooled tools<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LOWER-STAGE APCs (1953)<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">30–50 Farms Shared Dividends<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Paid members both for <strong class=\"sg-em\">daily work<\/strong> and the <strong class=\"sg-em\">land<\/strong> they contributed<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Enforced Shift","date":"July 1955","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">CITY GRAIN CRUNCH<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">Under 15%<\/div>\n          <div class=\"sg-hero-sub\">Too few joined voluntarily, so <strong class=\"sg-em\">Mao<\/strong> accused doubters of <strong class=\"sg-em\">tottering like bound feet<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Five-Year Plan cities<\/strong> needed bigger grain taxes to buy <strong class=\"sg-em\">Soviet machines<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span>Better-off farmers clung to <strong class=\"sg-em\">private plots<\/strong> and resisted quotas<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span>In <strong class=\"sg-em\">July 1955<\/strong>, Mao ordered <strong class=\"sg-em\">compulsory collectivisation<\/strong> nationwide<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Private Deeds Ended","date":"1956–1957","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(99,102,241,0.14);border:2px solid #6366f1;\">\n        <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">HIGHER-STAGE APCs<\/div>\n        <div class=\"sg-title\">200–300 Households Grouped<\/div>\n        <div class=\"sg-sub\" style=\"color:#c7d2fe;\">Abolished <strong class=\"sg-em\">private land rent<\/strong> completely by <strong class=\"sg-em\">1957<\/strong> for pure work-points<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SILENT RESENTMENT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">95%+ Collectivised Peacefully<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Far less bloody than <strong class=\"sg-em\">Stalin<\/strong>, yet farmers missed their <strong class=\"sg-em\">own deeds<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"State Squeeze","date":"1953–1957","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LOW GRAIN PRICES<\/div>\n        <div class=\"sg-title\">State Monopoly Bought Harvests<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Farmers<\/strong> had to sell fixed grain quotas to buy <strong class=\"sg-em\">urban factory gear<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">SLOW GROWTH<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">4% Harvest Gain Lagged Cities<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Convinced <strong class=\"sg-em\">Mao<\/strong> even bigger communes could unlock surplus food<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Three Farm Stages","date":"1949–1957","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · 1950–52 LAND REFORM<\/div>\n              <div class=\"sg-strip-title\">Landlords Broken, Plots Given<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">300 million peasants<\/strong> gained land while <strong class=\"sg-em\">1–2m landlords<\/strong> perished<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · 1951–54 SHARING<\/div>\n              <div class=\"sg-strip-title\">Mutual Aid &amp; Lower APCs<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Neighbours shared <strong class=\"sg-em\">oxen and tools<\/strong> while keeping <strong class=\"sg-em\">title deeds<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">3 · 1955–57 COLLECTIVES<\/div>\n              <div class=\"sg-strip-title\">Private Ownership Abolished<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">95% joined Higher-Stage APCs<\/strong> paying <strong class=\"sg-em\">work-points only<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Historical Verdict","date":"1957","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1950 POLITICS<\/div>\n                <div class=\"sg-tri-title\">Shattered Old Landlords<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">Speak Bitterness<\/strong> bloodily tied villages directly to <strong class=\"sg-em\">Mao’s revolution<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">ELITE GONE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1955 PRESSURE<\/div>\n                <div class=\"sg-tri-title\">City Factories Needed Grain<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Tiny private plots<\/strong> could not feed expanding <strong class=\"sg-em\">Five-Year Plan<\/strong> towns<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">CITY NEED<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1957 OUTCOME<\/div>\n                <div class=\"sg-tri-title\">Higher Collectives Ended Deeds<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Compulsory APCs<\/strong> swept 95% together, yet bred quiet <strong class=\"sg-em\">peasant distrust<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">DEEDS GONE<\/span>\n            <\/div>\n      <\/div>"}];
+    const MAT_CARDS = [{"beatIdx":2,"date":"1949–50","num":"Attacking Landlordism","lbl":"1950 Agrarian Law","img":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","html":"<strong>Reasons for<\/strong> the 1950 <strong>attacks on landlordism<\/strong> included ending crushing rents and tying villagers to Mao’s revolution."},{"beatIdx":3,"date":"1950–52","num":"Redistribution of Land","lbl":"40% Land • 1–2m Dead","img":"/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg","html":"Key <strong>features of<\/strong> the <strong>redistribution of land<\/strong> saw Speak Bitterness trials divide 40% of land as 1–2 million landlords died."},{"beatIdx":4,"date":"1951–54","num":"Agricultural Cooperation","lbl":"Mutual Aid & Lower APCs","img":"/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg","html":"Because tiny plots lacked tools, voluntary <strong>moves towards agricultural cooperation<\/strong> began with Mutual Aid Teams and 1953 Lower APCs."},{"beatIdx":5,"date":"1954–55","num":"Enforced Collectivisation","lbl":"July 1955 Push","img":"/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg","html":"<strong>Causes of change from voluntary to enforced collectivisation<\/strong> were urban grain needs and Mao overruling cautious ministers in 1955."},{"beatIdx":6,"date":"1955–57","num":"Higher-Stage Collectives","lbl":"95%+ Pooled by 1956","img":"/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg","html":"Over 95% of farm households entered giant <strong>Higher-Stage APCs<\/strong> paid by work-points, ending private deeds within six years."},{"beatIdx":7,"date":"Edexcel 1HI0/32 • KT 2.1","num":"Paper 3 Option 32 Exam Link","lbl":"Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)","img":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","html":"Trace cause and effect from <strong>Reasons for Land Redistribu…<\/strong> to <strong>End of Private Land Ownersh…<\/strong> using precise dates and Edexcel Paper 3 evidence."}];
+    const TOUR_DATA = {"unitId":"maos_china","lessonId":"lesson_5","stepNum":5,"stepTotal":16,"lessonIndex":4,"examQuestionId":"mc_l5_exam_q2","examMarks":12,"examStem":"Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.","coverImage":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/maos_china/l05_cinema.mp3?v=cb7d2f13","durationSec":166.7,"beats":[{"id":"b0","label":"1. Orient: Promises in the Fields","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","caption":"June 1950 Agrarian Reform Law booklet redistributing landlords’ holdings to poor villagers.","sourceTag":"AGRARIAN LAW · JUNE 1950","sourceMeta":"Early Rural Policy","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":12.7,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":54,"subtitle":"Rural China, 1949 to 1957. In 1950, the CCP gave peasants their own private fields. Yet seven years later, Beijing took those deeds away. Why?"},{"id":"b1","label":"2. Breaking the Landlord Class","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","caption":"Law dividing village farmland ended centuries of heavy rent and rural landlord rule.","sourceTag":"LANDLORDS · 1950","sourceMeta":"Before & After Land Reform","graphicIdx":0,"graphicPart":null,"startSec":12.7,"durSec":18.24,"isPullBack":false,"scale":1.5,"driftScale":null,"originX":50,"originY":54,"subtitle":"Before 1949, fewer than ten per cent of families held seventy per cent of farmland. Most peasants rented tiny strips at crushing debt. Passing June 1950’s Agrarian Reform Law aimed to boost food and tie villagers to Mao, ensuring they never welcomed Chiang back."},{"id":"b2","label":"3. Speak Bitterness Bloodshed","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/maos_china/l05_s2_land_reform_execution_nara.jpg","caption":"Contemporary depiction of an armed guard beside a kneeling landowner before a village tribunal table.","sourceTag":"VILLAGE TRIBUNAL · 1950S","sourceMeta":"US Archives Illustration","graphicIdx":1,"graphicPart":null,"startSec":30.94,"durSec":15.75,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":46,"originY":56,"subtitle":"CCP teams ran fierce Speak Bitterness meetings where peasants denounced cruel rents and burnt title deeds. Forty per cent of land passed to three hundred million farmers. Yet up to two million landlords were shot or beaten dead, while richer peasants kept farms temporarily."},{"id":"b3","label":"4. Mutual Aid & Early APCs","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/maos_china/l05_b1_land_reform_trial_nara.jpg","caption":"Foreign pamphlet broadsheet illustrating village class struggle and trials during Land Reform.","sourceTag":"PAMPHLET · EARLY 1950S","sourceMeta":"Land Reform Sequence","graphicIdx":2,"graphicPart":null,"startSec":46.69,"durSec":19.49,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":54,"originY":36,"subtitle":"Small plots thrilled peasants, yet tiny strips could not buy iron ploughs or pumps. First, six to ten neighbours formed Mutual Aid Teams sharing oxen and tools. From 1953, Lower-Stage APCs pooled thirty to fifty farms, paying rent dividends plus daily labour."},{"id":"b4","label":"5. Mao Rejects Caution in 1955","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg","caption":"Model farmer Li Shunda leading an early Mutual Aid farming group in Shanxi, 1951.","sourceTag":"MUTUAL AID · 1951","sourceMeta":"Li Shunda’s Brigade","graphicIdx":3,"graphicPart":null,"startSec":66.19,"durSec":17.03,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":54,"originY":44,"subtitle":"By 1955, fewer than fifteen per cent of peasants joined voluntarily. Meanwhile, industrial towns needed bigger grain taxes to pay for Soviet machinery. Rejecting cautious ministers, Mao accused doubters of tottering like bound-feet women in July 1955 and ordered fast collectivisation."},{"id":"b5","label":"6. Higher-Stage APCs End Deeds","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg","caption":"Model peasant Wang Guofan leading Hebei farmers around a shared village donkey in the Jianming cooperative.","sourceTag":"JIANMING CO-OP · 1953","sourceMeta":"Pooled Village Livestock","graphicIdx":4,"graphicPart":null,"startSec":83.22,"durSec":19.04,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":48,"originY":50,"subtitle":"Within eighteen months, cadres pushed villages into giant Higher-Stage APCs of two to three hundred households. Unlike earlier cooperatives, these collectives ended private land rent by 1957. By late 1956, ninety-five per cent of farms earned work-points instead of keeping title deeds."},{"id":"b6","label":"7. Grain Quotas & Quiet Anger","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/maos_china/l08_b3_anhui_commune_1965.jpg","caption":"Collectivised farmland in Anhui province where state grain quotas fed China’s industrial cities.","sourceTag":"ANHUI FIELDS · 1950S","sourceMeta":"Collective Farm Quotas","graphicIdx":5,"graphicPart":null,"startSec":102.25,"durSec":16.32,"isPullBack":false,"scale":1.12,"driftScale":1.13,"originX":50,"originY":54,"subtitle":"Compared with Joseph Stalin’s violent Soviet purge, China’s shift saw far less bloodshed. State grain monopolies bought crops cheaply to fund urban factories. Yet harvests grew barely four per cent yearly, and peasants resented losing fields won six years earlier."},{"id":"b7","label":"8. Three Shifts in Farming","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg","caption":"Economic map tracking northern grain belts and industrial hubs across Mao’s 1950s plans.","sourceTag":"SYNTHESIS · 1949–57","sourceMeta":"Three Farm Stages","graphicIdx":6,"graphicPart":null,"startSec":118.57,"durSec":18.96,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":50,"subtitle":"Watch China’s countryside turn inside seven years. First, 1950 Land Reform destroyed landlords and gave tiny strips. Next, voluntary Mutual Aid shared animals. Finally, July 1955’s push ended private deeds inside Higher-Stage collectives.","compareImages":[{"src":"/images/maos_china/l05_s2_land_reform_execution_nara.jpg","label":"1950–52 REFORM","sub":"Landlords shot, plots split","tone":"red"},{"src":"/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg","label":"1951–54 TEAMS","sub":"Mutual Aid & Lower APCs","tone":"green"},{"src":"/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg","label":"1955–57 MERGER","sub":"95% in Higher Collectives","tone":"blue"}]},{"id":"b8","label":"9. Pull Back: Peasants Without Deeds","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","caption":"Within seven years of 1950’s Land Reform Law, private farm ownership had vanished across mainland China.","sourceTag":"HISTORICAL VERDICT","sourceMeta":"End of Private Land · 1957","graphicIdx":7,"graphicPart":null,"startSec":137.53,"durSec":13.2,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":54,"subtitle":"Poor villagers had supported Mao in 1950 precisely because he promised land of their own. Stripping away title deeds just six years later weakened their eagerness to toil. Yet Mao convinced himself bigger communes would unlock miracles."},{"id":"b9","label":"10. Verdict: Politics Drove Reform","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/maos_china/l05_banner_land_reform_law_1950.jpg","caption":"Urban Five-Year Plan grain demands turned rural land reform into state-controlled collective farming.","sourceTag":"VERDICT · RURAL TURN","sourceMeta":"Collectivisation Complete · 1957","graphicIdx":7,"graphicPart":null,"startSec":150.74,"durSec":15.99,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":54,"subtitle":"Beijing shattered old landlords first, then city factories needed grain taxes, so higher collectives ended deeds by 1957. Alongside farming, China built steel mills at breakneck speed under its first Five-Year Plan."}]};
+    const QC = [{"q":"1. Beyond helping poor farmers, what political purpose did the 1950 Agrarian Reform Law serve?","opts":["It repaid 300 million dollars of Soviet technical loans immediately","Taking landlords’ land bound peasants to Mao’s revolution so villages would reject Chiang Kai-shek","It sent seventeen million city teenagers to Heilongjiang farms"],"ans":1,"fb":"By involving villagers directly in Speak Bitterness trials and land seizure, the CCP broke traditional rural elites and tied peasants’ loyalty to Beijing."},{"q":"2. How did Higher-Stage APCs (1955–57) differ from earlier Lower-Stage APCs?","opts":["Higher-Stage APCs ended private land rent completely, paying solely through daily work-points","Higher-Stage APCs let farmers sell unlimited grain privately in Hong Kong","Lower-Stage APCs banned oxen sharing between neighbouring families"],"ans":0,"fb":"Lower-Stage APCs still paid small dividends for land ownership, whereas Higher-Stage collectives abolished private deeds and paid work-points only."},{"q":"3. Why did Mao force rapid collectivisation in July 1955 despite moderate warnings?","opts":["Food surpluses were rotting in Shanghai warehouses","Urban industrialisation needed larger state grain taxes and exports to buy Soviet machinery","Peng Dehuai urged Mao to copy British farming laws"],"ans":1,"fb":"Urban industrial workers needed fed and grain exports had to pay Moscow; Mao attacked cautious leaders as \"tottering like bound-feet women.\""}];
+
+    document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
+      <article class="m-card" onclick="switchView('story', false); jumpToBeat(${c.beatIdx});">
+        <div class="m-vis-strip">
+          <div class="m-stat"><div class="num">${c.num}</div><div class="lbl">${c.lbl}</div></div>
+          <div class="m-photo"><img src="${c.img}" alt="Stage ${i + 1}" /></div>
+        </div>
+        <div class="m-body">
+          <div style="display:flex; justify-content:space-between; font-size:10px; font-weight:800; color:#64748b; margin-bottom:3px;">
+            <span>STAGE ${i + 1}</span><span style="color:#0369a1;">${c.date}</span>
+          </div>
+          <div>${c.html}</div>
+        </div>
+      </article>
+    `).join('');
+
+    function fitMat() {
+      const mat = document.getElementById('visual-story-sheet');
+      if (!mat) return;
+      const sc = Math.min((window.innerWidth - 20) / 1123, (window.innerHeight - 20) / 794, 1.15);
+      mat.style.transform = `scale(${sc.toFixed(4)})`;
     }
-    window.addEventListener('resize', fitSheetToViewport);
-    window.addEventListener('DOMContentLoaded', fitSheetToViewport);
-    fitSheetToViewport();
+    window.addEventListener('resize', fitMat);
+    fitMat();
 
-    const AUDIO_STEPS = [
-      { src: '/audio/visual_sheets/maos_china/l05_s1.mp3', text: "Reasons for the 1950 attacks on landlordism included ending high rents and winning village loyalty.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
-      { src: '/audio/visual_sheets/maos_china/l05_s2.mp3', text: "Features of land redistribution included Speak Bitterness rallies dividing 40% of farmland.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/maos_china/l05_s3.mp3', text: "Moves towards agricultural cooperation began with Mutual Aid Teams and 1953 Lower APCs.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
-      { src: '/audio/visual_sheets/maos_china/l05_s4.mp3', text: "Causes of change from voluntary to enforced collectivisation were grain needs and Mao’s 1955 speech.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
-      { src: '/audio/visual_sheets/maos_china/l05_s5.mp3', text: "Over 95% of villagers entered giant collectives paid purely by work-points.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/maos_china/l05_s6.mp3', text: "Exam Link for KT 2.1. Trace cause and consequence from Reasons for Land Redistribu… through to End of Private Land Ownersh… with precise dates.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
-      { src: '/audio/visual_sheets/maos_china/l05_takeaway.mp3', text: "Attacks on landlordism gave peasants land in 1950–52 before city grain needs drove enforced collectivisation by 1957.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
-    ];
+    const tvCanvas = document.getElementById('tv-canvas');
+    const kBadge = document.getElementById('k-badge');
+    const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
+    const photoStage = document.getElementById('photo-stage');
+    const photoFgA = document.getElementById('photo-fg-a');
+    const photoFgB = document.getElementById('photo-fg-b');
+    const photoBlur = document.getElementById('photo-blur');
+    const photoCap = document.getElementById('photo-caption');
+    const photoSourceTag = document.getElementById('photo-source-tag');
+    const photoSourceMeta = document.getElementById('photo-source-meta');
+    const subEl = document.getElementById('cinema-subtitle');
+    const playLbl = document.getElementById('play-label');
+    const dotsWrap = document.getElementById('beat-dots');
+    const endChoices = document.getElementById('end-choices');
+    const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
-    const player = new Audio();
-    player.preload = 'none';
-    let mode = 'idle';
-    let usingSynth = false;
-    let currentStepIdx = 0;
-    let bridgeTimer = null;
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
-    function clearVisualHighlights() {
-      if (bridgeTimer) {
-        clearTimeout(bridgeTimer);
-        bridgeTimer = null;
-      }
-      document.querySelectorAll('.story-card, .takeaway-box').forEach((el) => el.classList.remove('active-reading'));
-      document.querySelectorAll('.arrow-pill, .row-turn-badge').forEach((el) => el.classList.remove('active-bridge'));
-      document.querySelectorAll('.card-speak-btn').forEach((el) => el.classList.remove('playing'));
+    const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+    const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
+      ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
+      : TOUR_DATA.audio;
+
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
+
+    let currentBeatIdx = -1;
+    let currentGraphicIdx = -1;
+    let lastRenderedChunk = '';
+    let ccEnabled = false;
+    let loupeOn = false;
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
+    let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
     }
 
-    function updateHeaderButtons() {
-      const btnMain = document.getElementById('btn-read-aloud');
-      const icon = document.getElementById('read-icon');
-      const label = document.getElementById('read-label');
-      const btnStop = document.getElementById('btn-stop-aloud');
-      if (!btnMain || !icon || !label || !btnStop) return;
-
-      if (mode === 'playing') {
-        btnMain.classList.add('speaking');
-        icon.textContent = '⏸️';
-        label.textContent = 'Pause Story';
-        btnStop.style.display = 'inline-flex';
-      } else if (mode === 'paused') {
-        btnMain.classList.add('speaking');
-        icon.textContent = '▶️';
-        label.textContent = 'Resume Story';
-        btnStop.style.display = 'inline-flex';
-      } else {
-        btnMain.classList.remove('speaking');
-        icon.textContent = '🎙️';
-        label.textContent = 'Listen to Story';
-        btnStop.style.display = 'none';
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
       }
     }
 
-    function applyStepHighlight(idx, skipBridgeLead) {
-      clearVisualHighlights();
-      const step = AUDIO_STEPS[idx];
-      if (!step) return;
-      if (qsFocusMode && idx < FOCUS_COUNT) {
-        setFocusStage(idx);
-      }
-      const cardEl = document.getElementById(step.cardId);
-      const cardBtns = document.querySelectorAll('.card-speak-btn');
-      if (idx < cardBtns.length) cardBtns[idx].classList.add('playing');
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
 
-      if (!skipBridgeLead && step.bridgeId) {
-        const bEl = document.getElementById(step.bridgeId);
-        if (bEl) bEl.classList.add('active-bridge');
-        bridgeTimer = setTimeout(() => {
-          if (bEl) bEl.classList.remove('active-bridge');
-          if (cardEl) cardEl.classList.add('active-reading');
-        }, step.bridgeHoldMs);
-      } else if (cardEl) {
-        cardEl.classList.add('active-reading');
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
       }
     }
 
-    function speakFallbackStep(idx) {
-      const step = AUDIO_STEPS[idx];
-      if (!step || !('speechSynthesis' in window) || !step.text) {
-        stopAllAudio();
-        return;
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
       }
-      usingSynth = true;
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(step.text);
-      utter.lang = 'en-GB';
-      utter.rate = 0.97;
-      utter.onend = () => {
-        if (mode === 'playing' && currentStepIdx === idx) {
-          playStepAt(idx + 1, false);
+      return returnToLesson(ev);
+    }
+
+    function returnToLesson(ev) {
+      try {
+        if (window.top && window.top !== window) {
+          ev.preventDefault();
+          const closeBtn = window.top.document.getElementById('infographic-close-btn');
+          if (closeBtn) closeBtn.click();
+          return false;
+        }
+      } catch (_) {}
+      return true;
+    }
+
+    function fmtMmSs(sec) {
+      const s = Math.max(0, Math.round(Number(sec) || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${m}:${r < 10 ? '0' : ''}${r}`;
+    }
+
+    function splitBeatIntoRollingLines(text = '') {
+      const raw = String(text || '').trim();
+      if (!raw) return [''];
+      const sentences = raw.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+      const chunks = [];
+      for (const s of sentences) {
+        if (s.length > 98 && s.includes(' — ')) {
+          const parts = s.split(/\s+—\s+/);
+          parts.forEach((p, idx) => chunks.push(idx < parts.length - 1 ? `${p.trim()} —` : p.trim()));
+        } else if (s.length > 115 && s.includes(', ')) {
+          const mid = Math.floor(s.length / 2);
+          let bestIdx = -1;
+          let bestDist = Infinity;
+          let pos = s.indexOf(', ', 25);
+          while (pos !== -1 && pos < s.length - 25) {
+            const dist = Math.abs(pos - mid);
+            if (dist < bestDist) { bestDist = dist; bestIdx = pos; }
+            pos = s.indexOf(', ', pos + 2);
+          }
+          if (bestIdx > 0) {
+            chunks.push(s.slice(0, bestIdx + 1).trim());
+            chunks.push(s.slice(bestIdx + 2).trim());
+          } else {
+            chunks.push(s);
+          }
+        } else {
+          chunks.push(s);
+        }
+      }
+      return chunks.length ? chunks : [raw];
+    }
+
+    function pickRollingChunkForTime(beat, nextBeatStartSec, currentTime, totalDurSec) {
+      const chunks = beat._chunks || (beat._chunks = splitBeatIntoRollingLines(beat.subtitle));
+      if (chunks.length === 1) return chunks[0];
+      const start = Number(beat.startSec) || 0;
+      const rawSpan = (Number.isFinite(nextBeatStartSec) ? nextBeatStartSec : totalDurSec) - start;
+      const speechSpan = Math.max(1.5, beat.isPullBack ? rawSpan - 1.6 : rawSpan - 0.2);
+      const elapsed = Math.max(0, currentTime - start);
+      const totalChars = chunks.reduce((acc, c) => acc + c.length, 0) || 1;
+      let accTime = 0;
+      for (let i = 0; i < chunks.length; i++) {
+        accTime += (chunks[i].length / totalChars) * speechSpan;
+        if (elapsed <= accTime || i === chunks.length - 1) return chunks[i];
+      }
+      return chunks[chunks.length - 1];
+    }
+
+    function fmtCamTransform(cam) {
+      return `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
+    }
+
+    function createPaneCamera(targetViewport, targetImg) {
+      let currentCam = { dx: 0, dy: 0, scale: 1 };
+      let activeCamAnim = null;
+
+      const readLiveCam = () => {
+        try {
+          const raw = window.getComputedStyle(targetImg).transform;
+          if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
+            const m = new DOMMatrix(raw);
+            if (Number.isFinite(m.a) && m.a > 0) {
+              return { dx: m.e, dy: m.f, scale: m.a };
+            }
+          }
+        } catch (_) {}
+        return { ...currentCam };
+      };
+
+      const clampCamForScale = (dx, dy, scale) => {
+        const baseW = targetImg.offsetWidth || 640;
+        const baseH = targetImg.offsetHeight || 360;
+        const vpW = targetViewport.clientWidth || window.innerWidth;
+        const vpH = targetViewport.clientHeight || 400;
+        const maxDx = Math.max(0, (baseW * scale - vpW) / 2);
+        const maxDy = Math.max(0, (baseH * scale - vpH) / 2);
+        return {
+          dx: Math.max(-maxDx, Math.min(maxDx, dx)),
+          dy: Math.max(-maxDy, Math.min(maxDy, dy)),
+          scale,
+        };
+      };
+
+      const computeState = (beat, scaleOverride = null) => {
+        const scale = Math.max(1, Number(scaleOverride ?? beat?.scale) || 1);
+        if (scale <= 1.01) return { dx: 0, dy: 0, scale: 1 };
+        const ox = Math.max(0, Math.min(100, Number(beat?.originX ?? 50))) / 100;
+        const oy = Math.max(0, Math.min(100, Number(beat?.originY ?? 50))) / 100;
+        const baseW = targetImg.offsetWidth || 640;
+        const baseH = targetImg.offsetHeight || 360;
+        const idealDx = (0.5 - ox) * baseW * scale;
+        const idealDy = (0.5 - oy) * baseH * scale;
+        return clampCamForScale(idealDx, idealDy, scale);
+      };
+
+      const glideTo = (target, { instant = false, pullingBack = false, durationOverride = null, easing = 'cubic-bezier(0.45, 0.05, 0.25, 1)', fromOverride = null } = {}) => {
+        const prefersReduced =
+          typeof window.matchMedia === 'function' &&
+          window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const from = fromOverride || (activeCamAnim ? readLiveCam() : { ...currentCam });
+
+        if (activeCamAnim) {
+          try { activeCamAnim.cancel(); } catch (_) {}
+          activeCamAnim = null;
+        }
+
+        const samePos =
+          !fromOverride &&
+          Math.abs(target.dx - from.dx) < 0.8 &&
+          Math.abs(target.dy - from.dy) < 0.8 &&
+          Math.abs(target.scale - from.scale) < 0.008;
+
+        if (instant || prefersReduced || samePos || typeof targetImg.animate !== 'function') {
+          currentCam = { ...target };
+          targetImg.style.transform = fmtCamTransform(target);
+          return;
+        }
+
+        const span = Math.max(targetViewport.clientWidth || 800, targetViewport.clientHeight || 500, 500);
+        const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / span;
+        const scaleDelta = Math.abs(target.scale - from.scale);
+
+        const duration =
+          durationOverride ||
+          (pullingBack
+            ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
+            : Math.round(Math.min(3200, Math.max(1750, 1650 + panFrac * 1100 + scaleDelta * 550))));
+
+        const keyframes = [{ transform: fmtCamTransform(from) }];
+        if (!pullingBack && !durationOverride && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
+          const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
+          const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
+          keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
+        }
+        keyframes.push({ transform: fmtCamTransform(target) });
+
+        currentCam = { ...target };
+        const anim = targetImg.animate(keyframes, { duration, easing, fill: 'forwards' });
+        activeCamAnim = anim;
+        anim.onfinish = () => {
+          if (activeCamAnim !== anim) return;
+          targetImg.style.transform = fmtCamTransform(target);
+          try { anim.cancel(); } catch (_) {}
+          activeCamAnim = null;
+        };
+      };
+
+      const driftTo = (beat) => {
+        const stillEstablish = beat.id === 'b0' || (Number(beat.scale || 1) <= 1.01 && !beat.driftScale);
+        if (stillEstablish) {
+          glideTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
+          return;
+        }
+        const startCam = computeState(beat, 1.02);
+        const targetScale = Number(beat.driftScale) > 1.02 ? Number(beat.driftScale) : (Number(beat.scale) > 1.04 ? Number(beat.scale) : 1.13);
+        const endCam = computeState(beat, targetScale);
+        const durMs = Math.max(8000, Math.round((Number(beat.durSec) || 13) * 1000));
+        targetImg.style.transform = fmtCamTransform(startCam);
+        glideTo(endCam, {
+          fromOverride: startCam,
+          durationOverride: durMs,
+          easing: 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        });
+      };
+
+      const cancel = () => {
+        if (activeCamAnim) {
+          try { activeCamAnim.cancel(); } catch (_) {}
+          activeCamAnim = null;
         }
       };
-      utter.onerror = () => stopAllAudio();
-      window.speechSynthesis.speak(utter);
-    }
 
-    function playStepAt(idx, jumpedDirectly) {
-      if (idx < 0 || idx >= AUDIO_STEPS.length) {
-        stopAllAudio();
-        return;
-      }
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      player.pause();
-      currentStepIdx = idx;
-      mode = 'playing';
-      usingSynth = false;
-      updateHeaderButtons();
-      applyStepHighlight(idx, Boolean(jumpedDirectly));
+      const freezeAtLive = () => {
+        const live = readLiveCam();
+        cancel();
+        currentCam = live;
+        targetImg.style.transform = fmtCamTransform(live);
+      };
 
-      const step = AUDIO_STEPS[idx];
-      if (!step.src) {
-        speakFallbackStep(idx);
-        return;
-      }
-      player.onended = () => {
-        if (mode === 'playing') {
-          playStepAt(idx + 1, false);
+      const pause = () => {
+        if (activeCamAnim && activeCamAnim.playState === 'running') {
+          try { activeCamAnim.pause(); } catch (_) {}
         }
       };
-      player.onerror = () => speakFallbackStep(idx);
-      const isLocalHost =
-        typeof location !== 'undefined' &&
-        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
-      player.src =
-        !isLocalHost && String(step.src || '').startsWith('/audio/')
-          ? 'https://media.historystep.co.uk' + step.src
-          : step.src;
-      player.play().catch(() => speakFallbackStep(idx));
+
+      const resume = () => {
+        if (activeCamAnim && activeCamAnim.playState === 'paused') {
+          try { activeCamAnim.play(); } catch (_) {}
+        }
+      };
+
+      const isAnimating = () => Boolean(activeCamAnim);
+
+      return { computeState, glideTo, driftTo, cancel, freezeAtLive, pause, resume, isAnimating };
     }
 
-    function jumpToStage(targetIdx) {
-      if (mode === 'playing' && currentStepIdx === targetIdx) {
-        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
-        else player.pause();
-        mode = 'paused';
-        updateHeaderButtons();
-        return;
+    const camA = createPaneCamera(photoStage, photoFgA);
+    const camB = createPaneCamera(photoStage, photoFgB);
+    const photoTriptych = document.getElementById('photo-triptych');
+    const TRI_TONES = {
+      red: ['#ef4444', '#fca5a5'],
+      gold: ['#f59e0b', '#fbbf24'],
+      green: ['#10b981', '#6ee7b7'],
+      blue: ['#38bdf8', '#7dd3fc'],
+      indigo: ['#6366f1', '#a5b4fc'],
+    };
+    let activeLayer = 'a';
+    let currentImageSrc = TOUR_DATA.beats[0]?.image || '';
+    let activePhotoVariant = 'main';
+    let swapToken = 0;
+
+    function getActiveImg() { return activeLayer === 'a' ? photoFgA : photoFgB; }
+    function getActiveCam() { return activeLayer === 'a' ? camA : camB; }
+
+    function autoFitLeftPanel() {
+      const stack = tvCanvas.querySelector('.sg-stack');
+      if (!stack) return;
+      stack.style.transform = '';
+      const availH = tvCanvas.clientHeight;
+      if (!availH) return;
+      const naturalH = stack.scrollHeight;
+      if (naturalH > availH - 4) {
+        const sc = Math.max(0.76, (availH - 6) / naturalH);
+        stack.style.transform = `scale(${sc.toFixed(4)})`;
       }
-      if (mode === 'paused' && currentStepIdx === targetIdx) {
-        mode = 'playing';
-        updateHeaderButtons();
-        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
-        else player.play().catch(() => speakFallbackStep(targetIdx));
-        return;
-      }
-      playStepAt(targetIdx, true);
     }
 
-    function toggleFullStoryAudio() {
-      if (mode === 'playing') {
-        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
-        else player.pause();
-        mode = 'paused';
-        updateHeaderButtons();
-      } else if (mode === 'paused') {
-        mode = 'playing';
-        updateHeaderButtons();
-        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
-        else player.play().catch(() => speakFallbackStep(currentStepIdx));
+    function syncPhotoHeaderAndCap(beat, useMid = false) {
+      const cap = useMid ? (beat.midCaption || beat.caption || '') : (beat.caption || '');
+      const tag = useMid
+        ? (beat.midSourceTag || beat.sourceTag || 'Historical Source')
+        : (beat.sourceTag || (beat.image === TOUR_DATA.coverImage ? (TOUR_DATA.coverSourceLabel || 'Source A') : 'Historical Source'));
+      const meta = useMid ? (beat.midSourceMeta || beat.sourceMeta || beat.label || '') : (beat.sourceMeta || beat.label || '');
+      photoCap.textContent = cap;
+      if (photoSourceTag) photoSourceTag.textContent = tag;
+      if (photoSourceMeta) {
+        const licMatch = meta.match(/\s*·\s*((?:Wellcome Collection\s*·\s*)?CC\s*BY(?:-SA)?(?:\s*[\d.]+)?)$/i);
+        if (licMatch) {
+          const mainPart = meta.slice(0, licMatch.index);
+          photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span><span class="ps-lic"></span>';
+          photoSourceMeta.firstChild.textContent = mainPart;
+          photoSourceMeta.lastChild.textContent = '· ' + licMatch[1];
+        } else {
+          photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+          photoSourceMeta.firstChild.textContent = meta;
+        }
+      }
+    }
+
+    function renderTriptych(beat) {
+      if (!photoTriptych) return;
+      if (Array.isArray(beat.compareImages) && beat.compareImages.length) {
+        photoTriptych.innerHTML = beat.compareImages
+          .slice(0, 3)
+          .map((ci) => {
+            const pair = TRI_TONES[String(ci.tone || 'blue').toLowerCase()] || TRI_TONES.blue;
+            const imgStyle = [
+              ci.fit ? `object-fit:${ci.fit}` : '',
+              ci.pos ? `object-position:${ci.pos}` : '',
+            ].filter(Boolean).join(';');
+            return `<div class="triptych-pane" style="border-color:${pair[0]};">
+              <div class="triptych-head">
+                <span class="triptych-label" style="color:${pair[1]};">${ci.label || ''}</span>
+                ${ci.sub ? `<span class="triptych-sub">${ci.sub}</span>` : ''}
+              </div>
+              <div class="triptych-img-wrap">
+                <img src="${ci.src}" alt="${ci.label || ''}"${imgStyle ? ` style="${imgStyle}"` : ''} />
+              </div>
+            </div>`;
+          })
+          .join('');
+        photoTriptych.classList.add('is-visible');
+        photoTriptych.removeAttribute('aria-hidden');
+        const capPill = photoCap ? photoCap.closest('.photo-caption-pill') : null;
+        if (capPill) capPill.style.display = 'none';
+        else if (photoCap) photoCap.style.display = 'none';
       } else {
-        playStepAt(0, false);
+        photoTriptych.classList.remove('is-visible');
+        photoTriptych.setAttribute('aria-hidden', 'true');
+        const capPill = photoCap ? photoCap.closest('.photo-caption-pill') : null;
+        if (capPill) capPill.style.display = '';
+        else if (photoCap) photoCap.style.display = '';
+      }
+    }
+
+    function transitionPhotoTo(imgSrc, beat, opts = {}) {
+      const instant = Boolean(opts.instant);
+      const pullingBack = Boolean(opts.pullingBack);
+      const camCfg = opts.isMidSwap
+        ? { ...beat, id: 'mid', originX: 50, originY: 50, scale: 1.08, driftScale: 1.12, durSec: Math.max(8, (beat.durSec || 18) * (1 - Number(beat.midAtFrac ?? 0.58))) }
+        : beat;
+
+      if (currentImageSrc === imgSrc) {
+        const curCam = getActiveCam();
+        if (camCfg.driftScale && Number(camCfg.driftScale) > 1.02 && Number(camCfg.scale || 1) <= 1.15 && !pullingBack && !instant) {
+          curCam.driftTo(camCfg);
+        } else {
+          curCam.glideTo(curCam.computeState(camCfg), { instant, pullingBack });
+        }
+        return;
+      }
+
+      const myToken = ++swapToken;
+      const nextLayer = activeLayer === 'a' ? 'b' : 'a';
+      const nextImg = nextLayer === 'a' ? photoFgA : photoFgB;
+      const prevImg = nextLayer === 'a' ? photoFgB : photoFgA;
+      const nextCam = nextLayer === 'a' ? camA : camB;
+      const prevCam = nextLayer === 'a' ? camB : camA;
+
+      nextImg.src = imgSrc;
+      nextImg.alt = opts.isMidSwap ? (beat.midCaption || beat.caption || '') : (beat.caption || '');
+      photoBlur.src = imgSrc;
+
+      const commitCrossfade = () => {
+        if (swapToken !== myToken) return;
+        prevCam.freezeAtLive();
+        nextCam.cancel();
+        const startScale = camCfg.id === 'b0' || (Number(camCfg.scale || 1) <= 1.01 && !camCfg.driftScale) ? 1 : 1.02;
+        nextCam.glideTo({ dx: 0, dy: 0, scale: startScale }, { instant: true });
+
+        activeLayer = nextLayer;
+        currentImageSrc = imgSrc;
+        nextImg.classList.add('is-active');
+        nextImg.removeAttribute('aria-hidden');
+        prevImg.classList.remove('is-active');
+        prevImg.setAttribute('aria-hidden', 'true');
+
+        requestAnimationFrame(() => {
+          if (swapToken !== myToken) return;
+          if (instant) {
+            nextCam.glideTo(nextCam.computeState(camCfg), { instant: true });
+          } else {
+            nextCam.driftTo(camCfg);
+          }
+        });
+      };
+
+      if (typeof nextImg.decode === 'function') {
+        nextImg.decode().then(commitCrossfade, commitCrossfade);
+      } else if (nextImg.complete) {
+        commitCrossfade();
+      } else {
+        nextImg.onload = commitCrossfade;
+      }
+    }
+
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
+    function renderRollingCaption(beatIdx, currentTime = 0) {
+      if (!TOUR_DATA.beats[beatIdx]) return;
+      const beat = TOUR_DATA.beats[beatIdx];
+      const nextBeat = TOUR_DATA.beats[beatIdx + 1];
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
+      const sig = `${beatIdx}|${chunkText}`;
+      if (sig === lastRenderedChunk) return;
+      lastRenderedChunk = sig;
+      const isB = /male/i.test(String(beat.voiceKey || ''));
+      subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
+    function updateTopStepReveal(beatIdx, currentTime = 0) {
+      if (!TOUR_DATA.beats[beatIdx]) return;
+      const beat = TOUR_DATA.beats[beatIdx];
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
+      const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
+      tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
+        }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
+      });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
+    }
+
+    function applyBeat(idx, currentTime = 0, opts = {}) {
+      if (!TOUR_DATA.beats[idx]) return;
+      const beat = TOUR_DATA.beats[idx];
+      const instant = Boolean(opts.instant);
+      const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
+      currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
+
+      const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
+      if (graphicIdx !== currentGraphicIdx) {
+        currentGraphicIdx = graphicIdx;
+        const topCfg = TOP_GRAPHICS[graphicIdx] || TOP_GRAPHICS[0];
+        kBadge.textContent = topCfg.badge;
+        kDate.textContent = topCfg.date;
+        tvCanvas.innerHTML = topCfg.html;
+        autoFitLeftPanel();
+      }
+
+      renderTriptych(beat);
+      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
+      activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
+      syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
+      if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
+        transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
+      }
+
+      renderRollingCaption(idx, currentTime || beat.startSec);
+      Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
+      endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
+    }
+
+    if (typeof ResizeObserver === 'function' && photoStage) {
+      let lastStageW = photoStage.clientWidth;
+      let lastStageH = photoStage.clientHeight;
+      const stageResizeObserver = new ResizeObserver(() => {
+        autoFitLeftPanel();
+        const nextW = photoStage.clientWidth;
+        const nextH = photoStage.clientHeight;
+        if (Math.abs(nextW - lastStageW) < 2 && Math.abs(nextH - lastStageH) < 2) return;
+        lastStageW = nextW;
+        lastStageH = nextH;
+        const beat = TOUR_DATA.beats[currentBeatIdx];
+        const curCam = getActiveCam();
+        if (beat && !curCam.isAnimating()) {
+          curCam.glideTo(curCam.computeState(beat), { instant: true });
+        }
+      });
+      stageResizeObserver.observe(photoStage);
+    }
+
+    function syncPlayUi() {
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
+      if (playing) {
+        playLbl.textContent = `⏸ Pause`;
+      } else {
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+      }
+    }
+
+    function escAttr(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+    dotsWrap.innerHTML = TOUR_DATA.beats
+      .map((b, i) => {
+        const lbl = escAttr(b.label || `Beat ${i + 1} of ${TOUR_DATA.beats.length}`);
+        return `<button type="button" class="hrh-beat-dot ${i === 0 ? 'is-active' : ''}" title="${lbl}" aria-label="${lbl}" onclick="jumpToBeat(${i})"></button>`;
+      })
+      .join('');
+    TOUR_DATA.beats.forEach((b) => {
+      const im = new Image(); im.src = b.image;
+      if (b.midImage) { const mim = new Image(); mim.src = b.midImage; }
+      if (Array.isArray(b.compareImages)) {
+        b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
+      }
+    });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+    syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
+
+    function startStory() {
+      document.body.dataset.view = 'story';
+      currentBeatIdx = -1;
+      currentGraphicIdx = -1;
+      lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
+      applyBeat(0, 0);
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
+    }
+
+    function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
+      if (audio.paused) {
+        if (audio.ended || audio.currentTime === 0) {
+          startStory();
+          return;
+        }
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    }
+
+    function jumpToBeat(idx, opts = {}) {
+      if (!TOUR_DATA.beats[idx]) return;
+      const b = TOUR_DATA.beats[idx];
+      lastRenderedChunk = '';
+      applyBeat(idx, b.startSec, opts);
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
+      }
+      syncPlayUi();
+    }
+
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
+        }
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
+          }
+        }
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
+
+    function toggleCc() {
+      ccEnabled = !ccEnabled;
+      document.body.classList.toggle('cc-off', !ccEnabled);
+      document.getElementById('btn-cc').classList.toggle('is-on', ccEnabled);
+    }
+
+    function cycleSpeed() {
+      speedIdx = (speedIdx + 1) % SPEEDS.length;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
+    }
+
+    function toggleLoupe() {
+      loupeOn = !loupeOn;
+      document.getElementById('btn-loupe').classList.toggle('is-on', loupeOn);
+      if (!loupeOn) loupeEl.style.display = 'none';
+    }
+
+    photoStage.addEventListener('mousemove', (e) => {
+      if (!loupeOn) return;
+      const activeImg = getActiveImg();
+      const rect = activeImg.getBoundingClientRect();
+      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+        loupeEl.style.display = 'none';
+        return;
+      }
+      const zoom = 2.6;
+      const relX = (e.clientX - rect.left) / rect.width;
+      const relY = (e.clientY - rect.top) / rect.height;
+      loupeEl.style.display = 'block';
+      loupeEl.style.left = `${e.clientX - 90}px`;
+      loupeEl.style.top = `${e.clientY - 90}px`;
+      loupeEl.style.backgroundImage = `url('${activeImg.src}')`;
+      loupeEl.style.backgroundSize = `${rect.width * zoom}px ${rect.height * zoom}px`;
+      loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
+    });
+
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
+      document.body.dataset.view = view;
+      if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
+      if (view === 'sheet') {
+        fitMat();
       }
     }
 
     function stopAllAudio() {
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      player.pause();
-      player.currentTime = 0;
-      player.onended = null;
-      usingSynth = false;
-      mode = 'idle';
-      currentStepIdx = 0;
-      clearVisualHighlights();
-      updateHeaderButtons();
-    }
-
-    window.addEventListener('keydown', (e) => {
-      if (qsFocusMode) {
-        if (e.key === 'ArrowRight') {
-          e.preventDefault();
-          stepFocusStage(1);
-          return;
-        } else if (e.key === 'ArrowLeft') {
-          e.preventDefault();
-          stepFocusStage(-1);
-          return;
-        } else if (e.key === 'Escape') {
-          toggleFocusMode(false);
-          return;
-        }
-      }
-      if (mode === 'idle') return;
-      if (e.key === ' ') {
-        e.preventDefault();
-        toggleFullStoryAudio();
-      } else if (e.key === 'ArrowDown' || (e.key === 'ArrowRight' && e.altKey)) {
-        e.preventDefault();
-        playStepAt(Math.min(AUDIO_STEPS.length - 1, currentStepIdx + 1), true);
-      } else if (e.key === 'ArrowUp' || (e.key === 'ArrowLeft' && e.altKey)) {
-        e.preventDefault();
-        playStepAt(Math.max(0, currentStepIdx - 1), true);
-      }
-    });
-
-    const FOCUS_BRIDGES = ["1950 Law smashed landlordism","Speak Bitterness shared 40% land","Mutual Aid shared tools voluntarily","1955 grain needs pushed Mao","95% joined Higher-Stage collectives"];
-    const FOCUS_COUNT = 6;
-    let qsFocusMode = false;
-    let qsFocusIdx = 0;
-
-    function setFocusStage(idx) {
-      qsFocusIdx = Math.max(0, Math.min(FOCUS_COUNT - 1, idx));
-      document.querySelectorAll('.story-card').forEach((card, i) => {
-        card.classList.toggle('focus-current', i === qsFocusIdx);
-      });
-      document.querySelectorAll('.focus-dot').forEach((dot, i) => {
-        dot.classList.toggle('is-current', i === qsFocusIdx);
-      });
-      const prevBtn = document.getElementById('focus-btn-prev');
-      const nextBtn = document.getElementById('focus-btn-next');
-      if (prevBtn) prevBtn.disabled = qsFocusIdx === 0;
-      if (nextBtn) {
-        nextBtn.disabled = qsFocusIdx >= FOCUS_COUNT - 1;
-        nextBtn.textContent = qsFocusIdx >= FOCUS_COUNT - 1 ? 'Story Complete ✓' : 'Next Stage →';
-      }
-      const banner = document.getElementById('focus-bridge-banner');
-      if (banner) {
-        if (qsFocusIdx > 0 && FOCUS_BRIDGES[qsFocusIdx - 1]) {
-          banner.textContent = '↳ Because of previous stage: ' + FOCUS_BRIDGES[qsFocusIdx - 1];
-          banner.classList.add('is-visible');
-        } else {
-          banner.classList.remove('is-visible');
-        }
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
       }
     }
-
-    function stepFocusStage(delta) {
-      const next = Math.max(0, Math.min(FOCUS_COUNT - 1, qsFocusIdx + delta));
-      setFocusStage(next);
-      if (mode === 'playing') {
-        playStepAt(next, true);
-      }
+    window.stopAllAudio = stopAllAudio;
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistration().then((r) => { if (r) r.update(); }).catch(() => {});
     }
-
-    function toggleFocusMode(forceState) {
-      qsFocusMode = typeof forceState === 'boolean' ? forceState : !qsFocusMode;
-      document.body.classList.toggle('qs-focus-mode', qsFocusMode);
-      const btn = document.getElementById('btn-focus-mode');
-      const lbl = document.getElementById('focus-mode-label');
-      if (btn) btn.classList.toggle('is-active', qsFocusMode);
-      if (lbl) lbl.textContent = qsFocusMode ? 'Show All 6' : 'Step-by-Step';
-      if (qsFocusMode) {
-        setFocusStage(Math.min(currentStepIdx, FOCUS_COUNT - 1));
-      }
-    }
-    window.toggleFocusMode = toggleFocusMode;
-    window.setFocusStage = setFocusStage;
-    window.stepFocusStage = stepFocusStage;
-
-    let qsTestMeActive = false;
-    function makeFirstLetterCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
-      const words = String(str || '').trim().split(/\s+/).filter(Boolean);
-      return words
-        .map((w) => {
-          const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-          if (!m) return w;
-          const [, pre, core, post] = m;
-          if (KEEP.has(core.toLowerCase()) || core.length <= 2 && !/^\d+$/.test(core)) return w;
-          if (/^\d/.test(core)) {
-            const pct = core.endsWith('%') ? '%' : '';
-            if (core.length === 1) return pre + '?' + post;
-            return pre + core[0] + '••' + pct + post;
-          }
-          return pre + core[0] + '•••' + post;
-        })
-        .join(' ');
-    }
-    function setQuickStoryTestMe(enabled) {
-      qsTestMeActive = Boolean(enabled);
-      document.body.classList.toggle('qs-test-me-active', qsTestMeActive);
-      const btn = document.getElementById('btn-test-me');
-      const lbl = document.getElementById('test-me-label');
-      const ico = document.getElementById('test-me-icon');
-      if (btn) btn.classList.toggle('is-active', qsTestMeActive);
-      if (lbl) lbl.textContent = qsTestMeActive ? 'Show All' : 'Test Me';
-      if (ico) ico.textContent = qsTestMeActive ? '👁️' : '🧠';
-
-      document.querySelectorAll('.story-card').forEach((card) => {
-        const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
-        const maskedAnswers = [];
-        terms.forEach((el, idx) => {
-          if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
-          if (qsTestMeActive && idx < 2) {
-            el.classList.add('qs-blank');
-            el.classList.remove('qs-revealed');
-            el.textContent = makeFirstLetterCue(el.dataset.qsOrig);
-            const cleanAns = el.dataset.qsOrig.replace(/[^A-Za-z0-9\s]/g, '').trim().toLowerCase();
-            if (cleanAns.length >= 4) maskedAnswers.push(cleanAns);
-          } else {
-            el.classList.remove('qs-blank', 'qs-revealed');
-            el.textContent = el.dataset.qsOrig;
-          }
-        });
-        // Auto-prevent SVG giveaways: if any visible SVG text repeats a masked prose answer, blur it too
-        card.querySelectorAll('.caviglioli-svg text').forEach((tEl) => {
-          if (qsTestMeActive && maskedAnswers.length > 0 && !tEl.classList.contains('svg-recall')) {
-            const txt = String(tEl.textContent || '').replace(/[^A-Za-z0-9\s]/g, '').toLowerCase();
-            if (maskedAnswers.some((ans) => txt.includes(ans))) {
-              tEl.classList.add('svg-recall', 'svg-auto-recall');
-            }
-          } else if (!qsTestMeActive && tEl.classList.contains('svg-auto-recall')) {
-            tEl.classList.remove('svg-recall', 'svg-auto-recall', 'qs-revealed');
-          }
-        });
-      });
-      if (!qsTestMeActive) {
-        document.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
-      }
-    }
-    function toggleQuickStoryTestMe() {
-      setQuickStoryTestMe(!qsTestMeActive);
-    }
-    window.setQuickStoryTestMe = setQuickStoryTestMe;
-
-    document.addEventListener('click', (ev) => {
-      if (!qsTestMeActive) return;
-      const blank = ev.target.closest('.qs-blank');
-      if (blank) {
-        ev.stopPropagation();
-        ev.preventDefault();
-        const nowRevealed = blank.classList.toggle('qs-revealed');
-        blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeFirstLetterCue(blank.dataset.qsOrig);
-        return;
-      }
-      const svgRec = ev.target.closest('.svg-recall');
-      if (svgRec) {
-        ev.stopPropagation();
-        ev.preventDefault();
-        svgRec.classList.toggle('qs-revealed');
-      }
-    }, true);
 
     window.addEventListener('beforeunload', stopAllAudio);
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const qm = document.getElementById('qc-modal');
+        if (qm && qm.classList.contains('is-open')) { closeQuickCheck(); return; }
+      }
+      if (document.body.dataset.view !== 'story') return;
+      if (e.key === ' ') { e.preventDefault(); startOrToggle(); }
+      else if (e.key === 'ArrowRight') jumpToBeat(Math.min(TOUR_DATA.beats.length - 1, currentBeatIdx + 1));
+      else if (e.key === 'ArrowLeft') jumpToBeat(Math.max(0, currentBeatIdx - 1));
+      else if (e.key.toLowerCase() === 'c') toggleCc();
+    });
+
+    let qcI = 0, qcS = 0;
+    function openQuickCheck() {
+      if (!QC.length) return;
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
+      qcI = 0; qcS = 0; renderQc();
+      document.getElementById('qc-modal').classList.add('is-open');
+    }
+    function closeQuickCheck() { document.getElementById('qc-modal').classList.remove('is-open'); }
+    function renderQc() {
+      const item = QC[qcI];
+      document.getElementById('qc-hdr-title').textContent = `⚡ Question ${qcI + 1} of ${QC.length}`;
+      document.getElementById('qc-q').textContent = item.q;
+      document.getElementById('qc-score').textContent = `Score: ${qcS} / ${QC.length}`;
+      const fb = document.getElementById('qc-fb'); fb.className = 'qc-fb'; fb.textContent = '';
+      const nxt = document.getElementById('qc-next'); nxt.style.display = 'none';
+      const box = document.getElementById('qc-opts'); box.innerHTML = '';
+      item.opts.forEach((txt, i) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'qc-opt'; b.textContent = txt;
+        b.onclick = () => {
+          box.querySelectorAll('.qc-opt').forEach((ob, oi) => {
+            ob.disabled = true;
+            if (oi === item.ans) ob.classList.add('right');
+            else if (oi === i) ob.classList.add('wrong');
+          });
+          if (i === item.ans) qcS++;
+          document.getElementById('qc-score').textContent = `Score: ${qcS} / ${QC.length}`;
+          fb.textContent = item.fb; fb.className = 'qc-fb show';
+          nxt.style.display = 'inline-flex';
+          nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
+        };
+        box.appendChild(b);
+      });
+    }
+    function nextQc() {
+      if (qcI < QC.length - 1) { qcI++; renderQc(); }
+      else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
+    }
   </script>
 </body>
 </html>
