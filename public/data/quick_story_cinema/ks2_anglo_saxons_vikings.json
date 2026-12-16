@@ -139,13 +139,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.05,
+          "durSec": 14.82,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Why did Angles, Saxons, and Jutes cross the sea to Britain after AD 410? Rising North Sea floods pushed families out—and fertile valleys pulled them in."
+          "subtitle": "After AD 410, why did Angles, Saxons, and Jutes cross the sea to Britain? Rising North Sea floods pushed families out, while fertile British valleys pulled them in."
         },
         {
           "id": "b1",
@@ -158,14 +158,14 @@
           "sourceMeta": "West Stow Anglo-Saxon Village · CC BY-SA 2.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.05,
-          "durSec": 16.42,
+          "startSec": 14.82,
+          "durSec": 17.79,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 34,
           "originY": 54,
-          "subtitle": "Look closely at those rough timber planks and thick reed thatch! Unlike stone-loving Romans, free Saxon farmers called ceorls loved bright wooden halls, weaving looms, and roaring central fires."
+          "subtitle": "Steep reed thatch covers rough oak plank walls at West Stow village. Unlike stone-loving Romans, free Saxon farmers called ceorls loved wooden halls. Inside, looms wove wool beside roaring hearth fires."
         },
         {
           "id": "b2",
@@ -178,14 +178,14 @@
           "sourceMeta": "Gottorf Castle Museum (Nydam Boat) · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.47,
-          "durSec": 16.51,
+          "startSec": 32.61,
+          "durSec": 20.61,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "subtitle": "Thirty rowers drove sleek oak boats like this across choppy grey waves! Packed with iron tools, sheep, and grain, Angles, Saxons, and Jutes crossed from flooded marshes to stay forever."
+          "subtitle": "Thirty rowers drove sleek 23-metre oak boats across choppy grey North Sea waves. Families packed iron tools, sheep, and grain inside vessels like Denmark's Nydam ship. They sailed to plough new farms and stay forever."
         },
         {
           "id": "b3",
@@ -198,14 +198,14 @@
           "sourceMeta": "Portable Antiquities Scheme · CC BY-SA 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 47.98,
-          "durSec": 17.68,
+          "startSec": 53.22,
+          "durSec": 22.24,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 72,
           "originY": 42,
-          "subtitle": "Spot the intricate gold spirals swirling across this Saxon cloak brooch! Inside timber mead halls, warrior leaders known as cyning shared glittering treasures, honey mead, and hero songs with loyal companions."
+          "subtitle": "Tiny gold spirals swirl across a gilded Saxon shoulder brooch. Skilled smiths cast bright brooches and glass cups for joyful feasts. Inside timber mead halls, warrior kings called cyning shared honey mead, gold rings, and hero songs."
         },
         {
           "id": "b4",
@@ -218,14 +218,14 @@
           "sourceMeta": "Anglo-Saxon Britain Atlas",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 65.66,
-          "durSec": 18.19,
+          "startSec": 75.46,
+          "durSec": 21.85,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
-          "originY": 64,
-          "subtitle": "Follow these green arrows across into seven rival kingdoms—Northumbria, Mercia, Wessex, and East Anglia! Settlers spoke Old English, leaving -ham and -ton village names plus Wednesday and Thursday from pagan gods."
+          "originY": 56,
+          "subtitle": "Settlers crossed from Denmark and northern Germany to form seven rival kingdoms. Northumbria, Mercia, Wessex, and four neighbours grew across Angle-land. Their Old English speech left town names ending in -ham and -ton, plus Wednesday and Thursday from pagan gods."
         },
         {
           "id": "b5",
@@ -238,14 +238,14 @@
           "sourceMeta": "West Stow Anglo-Saxon Village · CC BY-SA 2.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 83.86,
-          "durSec": 16.38,
+          "startSec": 97.31,
+          "durSec": 20.56,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Floods pushed North Sea sailors west while fertile farmland pulled families home. Seven kingdoms, timber mead halls, and Old English words laid the foundations of England itself."
+          "subtitle": "Floods pushed North Sea sailors west while rich farmland pulled families home. Thatched timber halls replaced empty Roman stone towns. Seven kingdoms and Old English words laid the lasting roots of England."
         }
       ],
       "quickCheck": [
@@ -280,8 +280,8 @@
           "fb": "Exactly right! Woden's day and Thunor's day are still spoken every week."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l01_cinema.mp3?v=7982bc08",
-      "durationSec": 100.2
+      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l01_cinema.mp3?v=d995a3b1",
+      "durationSec": 117.9
     },
     {
       "lessonId": "lesson_2",
@@ -420,13 +420,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 13.23,
+          "durSec": 11.85,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "What do Sutton Hoo and monasteries tell us about Saxon Britain? Look at these blazing gold shoulder clasps—shattering myths about a crude 'Dark Age'."
+          "subtitle": "What do Sutton Hoo and monasteries tell us about Saxon Britain? Blazing gold shoulder clasps shatter old myths about a crude Dark Age."
         },
         {
           "id": "b1",
@@ -439,14 +439,14 @@
           "sourceMeta": "British Museum, Sutton Hoo Clasps · CC BY-SA 2.5",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 13.23,
-          "durSec": 13.87,
+          "startSec": 11.85,
+          "durSec": 20.16,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 72,
           "originY": 48,
-          "subtitle": "Zoom right onto that tiny red-and-blue chequered pattern! Master Saxon goldsmiths cut sparkling garnet gems shipped from India and Sri Lanka, linking Suffolk to world trade."
+          "subtitle": "Tiny red-and-blue chequered glass squares gleam inside gold frames on Sutton Hoo's royal clasps. Over 1,000 red garnets in the treasure came from India and Sri Lanka. Saxon goldsmiths linked Suffolk to vast world trade."
         },
         {
           "id": "b2",
@@ -459,14 +459,14 @@
           "sourceMeta": "Sutton Hoo Royal Cemetery · CC BY-SA 2.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 27.1,
-          "durSec": 20.76,
+          "startSec": 32.01,
+          "durSec": 22.58,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 62,
-          "subtitle": "Beneath grassy mounds like these in 1939, landowner Edith Pretty and excavator Basil Brown found rusted rivets outlining a twenty-seven-metre ghost ship! Inside lay a royal iron helmet and Byzantine silver dishes."
+          "subtitle": "Beneath grassy Suffolk mounds in 1939, Edith Pretty and Basil Brown uncovered rusted iron rivets. Those rivets traced the ghost outline of a 27-metre ship from AD 625. Inside lay an iron helmet and Byzantine silver dishes."
         },
         {
           "id": "b3",
@@ -479,14 +479,14 @@
           "sourceMeta": "St Martin's Church, Canterbury · CC BY-SA 3.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 47.86,
-          "durSec": 16.5,
+          "startSec": 54.59,
+          "durSec": 19.74,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Spot thin red Roman bricks recycled inside England's oldest church! In AD 597, missionary Augustine met King Ethelbert here. Soon monk Aidan built Lindisfarne monastery up north."
+          "originX": 35,
+          "originY": 58,
+          "subtitle": "Thin red Roman bricks line the flint walls of St Martin's in Canterbury. In AD 597, monk Augustine met King Ethelbert and Christian Queen Bertha there. Later, monk Aidan sailed north to found Lindisfarne."
         },
         {
           "id": "b4",
@@ -499,14 +499,14 @@
           "sourceMeta": "St Paul's Monastery, Jarrow · CC BY-SA 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 64.36,
-          "durSec": 18.88,
+          "startSec": 74.33,
+          "durSec": 21.43,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 54,
-          "subtitle": "Walk down the sunlit chancel where scholar-monk Bede lived at Jarrow! While Abbess Hilda led Whitby and scribes painted bright vellum Gospels at Lindisfarne, Bede wrote England's first history in AD 731."
+          "subtitle": "Sunlit stone arches rise inside Jarrow church, where scholar-monk Bede wrote books. Abbess Hilda led Whitby Abbey, while scribes painted bright Gospels at Lindisfarne. In AD 731, Bede shared England's first history."
         },
         {
           "id": "b5",
@@ -519,14 +519,14 @@
           "sourceMeta": "British Museum, Sutton Hoo Clasps · CC BY-SA 2.5",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 83.24,
-          "durSec": 15.16,
+          "startSec": 95.76,
+          "durSec": 20.6,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Sutton Hoo garnets, Abbess Hilda's scholars, and Bede's history books prove something vital. Anglo-Saxon Britain shone brightly with artistry, faith, and global learning."
+          "subtitle": "Sutton Hoo garnets proved Saxon craftwork reached Asia and Byzantium. Monasteries at Canterbury, Lindisfarne, and Jarrow spread reading and painted books. Together, royal art and Bede's AD dates made Saxon Britain shine."
         }
       ],
       "quickCheck": [
@@ -561,8 +561,8 @@
           "fb": "Exactly right! Bede's Ecclesiastical History popularised the AD calendar still used by historians today."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l02_cinema.mp3?v=51c8970b",
-      "durationSec": 98.4
+      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l02_cinema.mp3?v=483796c1",
+      "durationSec": 116.4
     },
     {
       "lessonId": "lesson_3",
@@ -701,13 +701,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.89,
+          "durSec": 13.12,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Why did Vikings raid Britain in AD 793, and how did they conquer kingdoms? This carved sandstone slab remembers the raiders who shocked Europe."
+          "subtitle": "Why did Vikings raid Britain in AD 793, and how did they conquer kingdoms? A carved sandstone slab from Holy Island remembers raiders from across the sea."
         },
         {
           "id": "b1",
@@ -720,14 +720,14 @@
           "sourceMeta": "English Heritage, Lindisfarne Priory",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.89,
-          "durSec": 16.8,
+          "startSec": 13.12,
+          "durSec": 21.93,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 50,
           "originY": 34,
-          "subtitle": "Count those battleaxes and swords carved in crisp red stone! Seeking silver far from crowded Nordic fjords, Norse crews stunned Lindisfarne monastery on 8 June AD 793."
+          "subtitle": "Seven marching warriors raise carved swords and battleaxes across the pale sandstone. Crowded Nordic farms pushed Norse crews to seek silver and land. On 8 June AD 793, Viking raiders shocked Lindisfarne monastery."
         },
         {
           "id": "b2",
@@ -740,14 +740,14 @@
           "sourceMeta": "Lindisfarne Priory, Holy Island · CC BY-SA 2.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.69,
-          "durSec": 18.38,
+          "startSec": 35.05,
+          "durSec": 18.66,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
           "originY": 44,
-          "subtitle": "Standing right by deep North Sea water, Lindisfarne looked peaceful and undefended! Without city walls or soldiers, unarmed monks couldn't stop fast raiders grabbing silver chalices, jewelled books, and captives."
+          "subtitle": "Red sandstone priory ruins at Lindisfarne stand right beside deep North Sea water. Peaceful monks had no stone walls or soldiers to guard them. Swift crews seized silver chalices and jewelled books, shocking all Europe."
         },
         {
           "id": "b3",
@@ -760,14 +760,14 @@
           "sourceMeta": "Viking Ship Museum, Oslo · CC BY-SA 3.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 50.07,
-          "durSec": 16.8,
+          "startSec": 53.71,
+          "durSec": 17.85,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 28,
           "originY": 54,
-          "subtitle": "Look at the overlapping oak planks riveted along this real ninth-century Gokstad ship! Overlapping clinker boards bent smoothly with ocean swells, making a hull light enough to row straight onto sandy beaches."
+          "subtitle": "Overlapping oak planks run along Norway's dark ninth-century Gokstad ship. Iron rivets and tarred wool let the flexible clinker hull ride wild waves. Pointed ends made the boat light enough to beach on sand."
         },
         {
           "id": "b4",
@@ -780,14 +780,14 @@
           "sourceMeta": "Viking Longship Anatomy Chart",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 66.87,
-          "durSec": 19.77,
+          "startSec": 71.56,
+          "durSec": 20.91,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Needing only one metre of water, crews dropped their wool sails and rowed up rivers into York and London! In AD 865, the Great Heathen Army landed to conquer—toppling three kingdoms until only Wessex stood."
+          "subtitle": "Needing just a one-metre draught, longships dropped wool sails and rowed up rivers. Crews reached York and London with almost no warning. In AD 865, the Great Heathen Army landed, taking three kingdoms until only Wessex stood."
         },
         {
           "id": "b5",
@@ -800,14 +800,14 @@
           "sourceMeta": "English Heritage, Lindisfarne Priory",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 86.64,
-          "durSec": 16.24,
+          "startSec": 92.47,
+          "durSec": 22.58,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Fast shallow longships let Vikings strike Lindisfarne and conquer Northumbria, East Anglia, and Mercia. Anglo-Saxon survival now depended on one kingdom: Wessex."
+          "subtitle": "Shallow clinker longships carried Vikings from coastal raids to inland river conquests. Unarmed priories like Lindisfarne gave up silver before navies existed. By AD 877, Saxon survival depended on one last kingdom: Wessex."
         }
       ],
       "quickCheck": [
@@ -842,8 +842,8 @@
           "fb": "Exactly right! Northumbria, East Anglia, and Mercia had fallen—only Wessex held out."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l03_cinema.mp3?v=fab1bf36",
-      "durationSec": 102.9
+      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l03_cinema.mp3?v=29425225",
+      "durationSec": 115
     },
     {
       "lessonId": "lesson_4",
@@ -865,15 +865,17 @@
           "badge": "Jan–May AD 878: Comeback",
           "date": "AD 878",
           "top": {
+            "kicker": "LOYAL FYRD FROM THREE SHIRES",
             "num": "EDINGTON SHIELD WALL",
-            "label": "Alfred Rallied 4,000 Loyal Fyrd Men",
-            "sub": "From misty Athelney marshes, Saxons marched and defeated Guthrum's army",
+            "sub": "From misty Athelney marshes, Saxons marched and defeated **Guthrum's army**",
             "tone": "blue"
           },
-          "bot": {
-            "num": "GUTHRUM TRAPPED",
-            "label": "Two-Week Siege Sealed Peace",
-            "sub": "Starving inside Chippenham fort, Viking leader Guthrum agreed peace and baptism",
+          "pill": "THEN",
+          "pillBg": "#d97706",
+          "bottom": {
+            "kicker": "TWO-WEEK SIEGE SEALED PEACE",
+            "title": "Guthrum Agreed Peace & Baptism",
+            "sub": "Surrounded inside Chippenham fort, **Guthrum** made peace with Alfred",
             "tone": "gold"
           }
         },
@@ -981,13 +983,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.65,
+          "durSec": 13.83,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How did King Alfred save Wessex from Viking conquest in AD 878? Locked shield walls and clever fortress planning turned near-defeat into lasting victory."
+          "subtitle": "How did King Alfred save Wessex from Viking conquest in AD 878? Locked shield walls and walled towns turned near-defeat into lasting victory."
         },
         {
           "id": "b1",
@@ -1000,14 +1002,14 @@
           "sourceMeta": "Jomsborg Wolin Living History · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.65,
-          "durSec": 15.8,
+          "startSec": 13.83,
+          "durSec": 18.42,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 38,
           "originY": 56,
-          "subtitle": "Focus on those heavy overlapping round shields! Calling loyal Saxon farmers in May AD 878, King Alfred won at Edington and defeated Guthrum's Viking army."
+          "subtitle": "Warriors lock heavy painted round shields edge to edge beside tall oak stakes. In May AD 878, King Alfred rallied loyal Saxon farmers from three shires. At Edington, their shield wall beat Guthrum's army."
         },
         {
           "id": "b2",
@@ -1020,14 +1022,14 @@
           "sourceMeta": "Athelney Monument, Somerset · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 30.45,
-          "durSec": 17.22,
+          "startSec": 32.25,
+          "durSec": 18.68,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 48,
-          "subtitle": "Just months before, Guthrum's surprise midwinter raid nearly broke Wessex! From this marsh island called Athelney in misty Somerset, Alfred quietly rallied secret messengers across three shires to launch his fightback."
+          "subtitle": "A lone stone monument marks Athelney amid the green Somerset Levels. Months before Edington, Guthrum's surprise winter attack nearly broke Wessex. From misty Athelney marshes, Alfred sent secret riders to spark his spring fightback."
         },
         {
           "id": "b3",
@@ -1040,14 +1042,14 @@
           "sourceMeta": "Wareham Burh Walls, Dorset",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 47.67,
-          "durSec": 16.43,
+          "startSec": 50.93,
+          "durSec": 18.6,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 38,
           "originY": 60,
-          "subtitle": "Climb the grassy walls of Wareham—one of thirty-three fortified burhs built across Wessex! Every farm stood within twenty miles of stone or earthen ramparts, while half the army farmed and half stood guard."
+          "subtitle": "Tall grassy earth banks still ring the old town of Wareham in Dorset. Wareham was one of 33 fortified burhs built across Wessex. Every farm lay within 20 miles of safe walls, while half the army stood guard."
         },
         {
           "id": "b4",
@@ -1060,14 +1062,14 @@
           "sourceMeta": "British Museum, Alfred Penny",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 64.1,
-          "durSec": 17.21,
+          "startSec": 69.53,
+          "durSec": 18.62,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 46,
-          "subtitle": "Read King Alfred's stamped silver penny—Aelfred Rex Saxonum! After splitting England with Guthrum's Danelaw border along Watling Street, Alfred built court schools and started the Anglo-Saxon Chronicle in everyday English."
+          "subtitle": "A stamped silver penny names Alfred in Latin as King of the Saxons. After agreeing the Danelaw border along Watling Street, Alfred built sixty-oar warships. He also opened schools and began the Anglo-Saxon Chronicle in English."
         },
         {
           "id": "b5",
@@ -1080,14 +1082,14 @@
           "sourceMeta": "Jomsborg Wolin Living History · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 81.31,
-          "durSec": 14.5,
+          "startSec": 88.15,
+          "durSec": 19.01,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Courage at Edington, walled burhs, Danelaw borders, and English books all worked together. That winning mix made Alfred the only monarch called The Great."
+          "subtitle": "Courage at Edington, 33 burhs, and Danelaw peace saved Wessex from conquest. Alfred also backed English books so people could learn. That rare mix made Alfred the only English monarch called The Great."
         }
       ],
       "quickCheck": [
@@ -1122,8 +1124,8 @@
           "fb": "Exactly right! Translating books and launching the Chronicle in English spread learning across Wessex."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l04_cinema.mp3?v=ebf99324",
-      "durationSec": 95.8
+      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l04_cinema.mp3?v=1dee0e29",
+      "durationSec": 107.2
     },
     {
       "lessonId": "lesson_5",
@@ -1262,13 +1264,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 13.53,
+          "durSec": 12.43,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Were Vikings only fierce raiders, or peaceful traders and settlers too? Step outside this woodcarver's busy stall to uncover everyday life in Jorvik."
+          "subtitle": "Were Vikings only fierce raiders, or peaceful traders and settlers too? A woodcarver's thatched stall reveals everyday craft life in Jorvik."
         },
         {
           "id": "b1",
@@ -1281,14 +1283,14 @@
           "sourceMeta": "Ribe VikingeCenter, Denmark · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 13.53,
-          "durSec": 18.08,
+          "startSec": 12.43,
+          "durSec": 19.22,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 62,
           "originY": 60,
-          "subtitle": "Zoom in on those hand-carved wooden animals and carpentry tools! Beneath Coppergate in York, wet peat saved forty thousand everyday objects—from leather shoes and bone skates to deer-antler hair combs."
+          "subtitle": "Hand-carved wooden boars and neat woodwork tools rest across a Norse bench. Beneath Coppergate in York, wet peat saved 40,000 everyday objects. Diggers found leather shoes, bone skates, board games, and antler combs."
         },
         {
           "id": "b2",
@@ -1301,14 +1303,14 @@
           "sourceMeta": "Ribe Viking Longhouse",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.61,
-          "durSec": 16.15,
+          "startSec": 31.65,
+          "durSec": 18.01,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
           "originY": 46,
-          "subtitle": "Families settled peacefully in sturdy longhouses like this across northern England! Married women wore household keys on their belts, ran farms, and owned property—very different from scary monastery raid stories."
+          "subtitle": "Families settled peacefully inside whitewashed oak-and-thatch longhouses across northern England. Married Viking women wore iron household keys, ran farms, and owned land. Busy town streets looked very different from scary raid tales."
         },
         {
           "id": "b3",
@@ -1321,14 +1323,14 @@
           "sourceMeta": "Kulturhistorisk Museum, Oslo",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 47.76,
-          "durSec": 14.19,
+          "startSec": 49.66,
+          "durSec": 19.34,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Read the crisp Arabic script stamped on this silver dirham coin! Viking cargo ships traded furs for Byzantine silk, Baghdad silver, and even reached North America."
+          "subtitle": "Crisp Arabic writing circles a pure silver dirham minted in the Islamic world. Wide cargo ships called knarrs sailed Russian rivers, trading furs for Baghdad silver. Norse sailors even reached North America around AD 1000."
         },
         {
           "id": "b4",
@@ -1341,14 +1343,14 @@
           "sourceMeta": "Viking Antler Comb (Museum Collection) · CC BY-SA 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 61.95,
-          "durSec": 15.94,
+          "startSec": 69,
+          "durSec": 20.19,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Everyday finds like this carved antler comb show Vikings as settled neighbours and craftspeople! Sharing towns and Thing assemblies, they gave English words like sky, egg, window, knife, and law."
+          "subtitle": "Fine carved teeth on a deer-antler hair comb show Norse care and skill. At open-air Thing assemblies, free farmers voted fairly on laws. Old Norse settlers gave English words like sky, egg, window, and knife."
         },
         {
           "id": "b5",
@@ -1361,14 +1363,14 @@
           "sourceMeta": "Ribe VikingeCenter, Denmark · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 77.89,
-          "durSec": 16.52,
+          "startSec": 89.19,
+          "durSec": 17.42,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Archaeology at Jorvik shows Vikings were skilled woodworkers, bold Atlantic explorers, and silver traders. Living beside Saxons, their Norse words still fill our English speech today."
+          "subtitle": "Archaeology at Jorvik shows Vikings were skilled craftworkers, explorers, and silver traders. Living beside Saxons, they built homes and shared open-air laws. Their Norse words still fill our English speech today."
         }
       ],
       "quickCheck": [
@@ -1403,8 +1405,8 @@
           "fb": "Exactly right! Hundreds of ordinary words plus -by and -thorpe village names enter English from Old Norse."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l05_cinema.mp3?v=c4050ef3",
-      "durationSec": 94.4
+      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l05_cinema.mp3?v=bf46c3b3",
+      "durationSec": 106.6
     },
     {
       "lessonId": "lesson_6",
@@ -1543,13 +1545,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.98,
+          "durSec": 14.82,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How was one united England forged, and why did 1066 change everything? This stitched scene captures King Harold's crowning—weeks before two shattering battles."
+          "subtitle": "How was one united England forged, and why did 1066 change everything? Stitched linen from Bayeux captures King Harold's crowning months before two huge battles."
         },
         {
           "id": "b1",
@@ -1562,14 +1564,14 @@
           "sourceMeta": "Bayeux Museum (Public Domain)",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.98,
-          "durSec": 16.72,
+          "startSec": 14.82,
+          "durSec": 18.13,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 52,
           "originY": 42,
-          "subtitle": "Zoom onto Harold holding England's golden orb and sceptre! Earlier, seven rival Saxon kingdoms stood divided—until King Alfred's own brilliant daughter and grandson united the entire country into one nation."
+          "subtitle": "Seated beneath stitched Latin letters, King Harold grips a tall sceptre and golden orb. Centuries earlier, seven separate Saxon kingdoms fought each other. Then King Alfred's own family united them into one Kingdom of England."
         },
         {
           "id": "b2",
@@ -1582,14 +1584,14 @@
           "sourceMeta": "Tamworth Aethelflaed Statue · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.7,
-          "durSec": 12.87,
+          "startSec": 32.95,
+          "durSec": 18.69,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
           "originY": 48,
-          "subtitle": "Meet bold Aethelflaed, Lady of the Mercians! She built ten burhs and retook Derby and Leicester, helping nephew Athelstan become First King of All England."
+          "subtitle": "A steel statue at Tamworth honours bold Aethelflaed, Lady of the Mercians. She built ten burhs and retook Derby and Leicester. Her nephew Athelstan took York in AD 927 as England's first king."
         },
         {
           "id": "b3",
@@ -1602,14 +1604,14 @@
           "sourceMeta": "Kulturhistorisk Museum, Oslo · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 44.56,
-          "durSec": 15.71,
+          "startSec": 51.64,
+          "durSec": 20.22,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Peace didn't last forever! After king Aethelred paid silver Danegeld, Danish King Cnut won England in AD 1016. Years later, Edward died without an heir."
+          "subtitle": "King Cnut's silver penny marks calm rule across England, Denmark, and Norway. Earlier, weak King Aethelred paid heavy silver Danegeld to stop raids. Later, childless King Edward died in 1066, sparking three rival claims."
         },
         {
           "id": "b4",
@@ -1622,14 +1624,14 @@
           "sourceMeta": "River Derwent, Stamford Bridge · CC BY-SA 2.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 60.27,
-          "durSec": 12.92,
+          "startSec": 71.86,
+          "durSec": 18.85,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 56,
-          "subtitle": "On this Yorkshire river in September 1066, King Harold crushed Viking Harald Hardrada! Tired from marching south, Harold then lost at Hastings to Duke William."
+          "subtitle": "A stone bridge crosses the River Derwent at Stamford Bridge in Yorkshire. There, on 25 September 1066, King Harold beat Viking Harald Hardrada. Tired after marching south, Harold fell at Hastings to Duke William."
         },
         {
           "id": "b5",
@@ -1642,14 +1644,14 @@
           "sourceMeta": "Bayeux Museum (Public Domain)",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 73.19,
-          "durSec": 16.62,
+          "startSec": 90.71,
+          "durSec": 19.19,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Aethelflaed and Athelstan forged one united England! Although 1066 ended Saxon and Viking rule at Stamford Bridge and Hastings, English laws, shires, and words endured."
+          "subtitle": "Aethelflaed and Athelstan forged one united kingdom out of Saxon and Viking lands. Though 1066 closed both eras at Stamford Bridge and Hastings, William took over one nation. English laws, shires, and words endured."
         }
       ],
       "quickCheck": [
@@ -1684,8 +1686,8 @@
           "fb": "Exactly right! William conquered a united, well-governed kingdom forged across the previous century."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l06_cinema.mp3?v=104100fe",
-      "durationSec": 89.8
+      "audio": "/audio/visual_sheets/ks2_anglo_saxons_vikings/l06_cinema.mp3?v=5a46afe3",
+      "durationSec": 109.9
     }
   ]
 }

@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Gold, garnet, and chequered glass shoulder clasps unearthed at Sutton Hoo.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Sutton Hoo's royal ship burial and Christian monasteries at Canterbury, Lindisfarne, and Jarrow reveal dazzling Anglo-Saxon craftwork, trade, and vellum scholarship.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:38</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:56</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Shattering 'Dark Ages' Myths","date":"c. AD 625","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SUTTON HOO TREASURES<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">1,000+ Garnets<\/div>\n          <div class=\"sg-hero-sub\">Far from dark or clumsy, Saxon goldsmiths crafted <strong class=\"sg-em\">tiny interlocking stone mosaics<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Sri Lankan Garnets &amp; Blue Glass:<\/strong> red gems travelled thousands of miles from South Asia<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Hinge Pin &amp; Chain:<\/strong> fastened a royal king's leather parade armour with boar crests<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Ghost Ship Dig (1939)","date":"AD 625 / 1939","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">EDITH PRETTY &amp; BASIL BROWN<\/div>\n        <div class=\"sg-title\">27-Metre Ship Imprint in Mound 1<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Though wood rotted away, rows of <strong class=\"sg-em\">iron hull rivets left a clear ghost ship<\/strong> in yellow sand<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ROYAL BURIAL CHAMBER<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Helmet, Silver Dishes &amp; Coins<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Byzantine silver spoons, Frankish gold coins, and an <strong class=\"sg-em\">iron-masked helmet<\/strong> honoured a king<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Arrival of Christianity","date":"AD 597–635","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">KENT TO NORTHUMBRIA<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Missions<\/div>\n          <div class=\"sg-hero-sub\">Missionaries brought stone churches, <strong class=\"sg-em\">reading, and Latin books<\/strong> across kingdoms<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · CANTERBURY (AD 597)<\/div>\n                <div class=\"sg-action-title\">Augustine, King Ethelbert &amp; Bertha<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Christian Queen Bertha already prayed at <strong class=\"sg-em\">tiny brick St Martin's Church<\/strong> in Kent<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · HOLY ISLAND (AD 635)<\/div>\n                <div class=\"sg-action-title\">Monk Aidan &amp; Abbess Hilda<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Aidan founded Lindisfarne monastery while <strong class=\"sg-em\">Hilda trained scholars at Whitby Abbey<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Golden Scholarship","date":"AD 664–731","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">VELLUM MANUSCRIPTS<\/div>\n              <div class=\"sg-strip-title\">Painted Calfskin Books Glowed Bright<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Monks at Lindisfarne drew dazzling <strong class=\"sg-em\">knotted borders<\/strong> using crushed minerals<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">VENERABLE BEDE AT JARROW<\/div>\n              <div class=\"sg-strip-title\">AD 731: First English History Book<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Monk Bede studied at <strong class=\"sg-em\">St Paul's Jarrow<\/strong>, popularising Anno Domini (AD) year dating<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">GLOBAL LINKS<\/div>\n              <div class=\"sg-strip-title\">Britain Connected Across Continents<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Gems from India and silver from Byzantium met <strong class=\"sg-em\">scholarship from Ireland and Rome<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WORLD-CLASS ART<\/div>\n                <div class=\"sg-tri-title\">Zero 'Dark Ages' Craftwork<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Sutton Hoo's <strong class=\"sg-em\">gold garnet clasps<\/strong> prove astonishing Saxon artistry and global trade<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">c. AD 625<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">FAITH &amp; STONE<\/div>\n                <div class=\"sg-tri-title\">Monasteries Spread Literacy<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Churches at <strong class=\"sg-em\">Canterbury, Lindisfarne, and Jarrow<\/strong> revived reading and book painting<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">AD 597–731<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WRITTEN MEMORY<\/div>\n                <div class=\"sg-tri-title\">Bede Shared England's Story<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Monastic libraries preserved <strong class=\"sg-em\">history and AD dates<\/strong> right before Viking raiders arrived<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">BEDE AD 731<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Sutton Hoo's royal ship burial and Christian monasteries at Canterbury, Lindisfarne, and Jarrow reveal dazzling Anglo-Saxon craftwork, trade, and vellum scholarship.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Shattering 'Dark Ages' Myths","date":"c. AD 625","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SUTTON HOO TREASURES<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">1,000+ Garnets<\/div>\n          <div class=\"sg-hero-sub\">Far from dark or clumsy, Saxon goldsmiths crafted <strong class=\"sg-em\">tiny interlocking stone mosaics<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Sri Lankan Garnets &amp; Blue Glass:<\/strong> red gems travelled thousands of miles from South Asia<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Hinge Pin &amp; Chain:<\/strong> fastened a royal king's leather parade armour with boar crests<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Ghost Ship Dig (1939)","date":"AD 625 / 1939","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">EDITH PRETTY &amp; BASIL BROWN<\/div>\n        <div class=\"sg-title\">27-Metre Ship Imprint in Mound 1<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Though wood rotted away, rows of <strong class=\"sg-em\">iron hull rivets left a clear ghost ship<\/strong> in yellow sand<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ROYAL BURIAL CHAMBER<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Helmet, Silver Dishes &amp; Coins<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Byzantine silver spoons, Frankish gold coins, and an <strong class=\"sg-em\">iron-masked helmet<\/strong> honoured a king<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Arrival of Christianity","date":"AD 597–635","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">KENT TO NORTHUMBRIA<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Missions<\/div>\n          <div class=\"sg-hero-sub\">Missionaries brought stone churches, <strong class=\"sg-em\">reading, and Latin books<\/strong> across kingdoms<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · CANTERBURY (AD 597)<\/div>\n                <div class=\"sg-action-title\">Augustine, King Ethelbert &amp; Bertha<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Christian Queen Bertha already prayed at <strong class=\"sg-em\">tiny brick St Martin's Church<\/strong> in Kent<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · HOLY ISLAND (AD 635)<\/div>\n                <div class=\"sg-action-title\">Monk Aidan &amp; Abbess Hilda<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Aidan founded Lindisfarne monastery while <strong class=\"sg-em\">Hilda trained scholars at Whitby Abbey<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Golden Scholarship","date":"AD 664–731","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">VELLUM MANUSCRIPTS<\/div>\n              <div class=\"sg-strip-title\">Painted Calfskin Books Glowed Bright<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Monks at Lindisfarne drew dazzling <strong class=\"sg-em\">knotted borders<\/strong> using crushed minerals<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">VENERABLE BEDE AT JARROW<\/div>\n              <div class=\"sg-strip-title\">AD 731: First English History Book<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Monk Bede studied at <strong class=\"sg-em\">St Paul's Jarrow<\/strong>, popularising Anno Domini (AD) year dating<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">GLOBAL LINKS<\/div>\n              <div class=\"sg-strip-title\">Britain Connected Across Continents<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Gems from India and silver from Byzantium met <strong class=\"sg-em\">scholarship from Ireland and Rome<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WORLD-CLASS ART<\/div>\n                <div class=\"sg-tri-title\">Zero 'Dark Ages' Craftwork<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Sutton Hoo's <strong class=\"sg-em\">gold garnet clasps<\/strong> prove astonishing Saxon artistry and global trade<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">c. AD 625<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">FAITH &amp; STONE<\/div>\n                <div class=\"sg-tri-title\">Monasteries Spread Literacy<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Churches at <strong class=\"sg-em\">Canterbury, Lindisfarne, and Jarrow<\/strong> revived reading and book painting<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">AD 597–731<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WRITTEN MEMORY<\/div>\n                <div class=\"sg-tri-title\">Bede Shared England's Story<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Monastic libraries preserved <strong class=\"sg-em\">history and AD dates<\/strong> right before Viking raiders arrived<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">BEDE AD 731<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. AD 625 / 1939","num":"Ghost Ship at Sutton Hoo","lbl":"27-Metre Ship Outline & Royal Helmet in Mound 1","img":"/images/upgraded/ks2-ancient/asv_l2_blk0_sutton_hoo_mounds.jpg","html":"In 1939, Edith Pretty and <strong>Basil Brown<\/strong> uncovered rusted rivets tracing a 27-metre ship inside <strong>Sutton Hoo<\/strong>. Dazzling <strong>grave goods<\/strong> held a warrior helmet, Indian garnets, and Byzantine spoons."},{"beatIdx":3,"date":"AD 597–635","num":"Canterbury & Holy Island","lbl":"Augustine in Kent & Monk Aidan on Lindisfarne","img":"/units/ks2_anglo_saxons_vikings/assets/st_martins_church_canterbury.jpg","html":"In AD 597, missionary <strong>Augustine<\/strong> founded England's first cathedral at <strong>Canterbury<\/strong> with King Ethelbert and Queen Bertha. In AD 635, monk <strong>Aidan<\/strong> sailed from Iona to build Lindisfarne monastery."},{"beatIdx":4,"date":"AD 664–731","num":"Painted Gospels & Monk Bede","lbl":"Lindisfarne Gospels & Bede's English History","img":"/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg","html":"Abbess Hilda led Whitby while scribes painted the <strong>Lindisfarne Gospels<\/strong> on smooth calfskin <strong>vellum<\/strong>. At Jarrow in AD 731, scholar-monk <strong>Venerable Bede<\/strong> wrote his famous English history using AD dates."},{"beatIdx":5,"date":"By AD 750","num":"Warrior Kings & Book Learning","lbl":"Dazzling Craftwork, Trade & Written History","img":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg","html":"Far from a dark age, <strong>Sutton Hoo's helmet<\/strong> and glowing <strong>monastery manuscripts<\/strong> prove Saxon skill and long trade links. Christian <strong>monks and nuns<\/strong> brought reading and written history back."}];
-    const TOUR_DATA = {"unitId":"ks2_anglo_saxons_vikings","lessonId":"lesson_2","stepNum":2,"stepTotal":6,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_anglo_saxons_vikings/l02_cinema.mp3?v=51c8970b","durationSec":98.4,"beats":[{"id":"b0","label":"1. No 'Dark Age' Craft","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","caption":"Gold, garnet, and chequered glass shoulder clasps unearthed at Sutton Hoo.","sourceTag":"Royal Treasure","sourceMeta":"British Museum, Sutton Hoo Clasps · CC BY-SA 2.5","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.23,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"What do Sutton Hoo and monasteries tell us about Saxon Britain? Look at these blazing gold shoulder clasps—shattering myths about a crude 'Dark Age'."},{"id":"b1","label":"2. Red Gems From India","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","caption":"Close-up of miniature chequered glass squares and inlaid red garnet stonework.","sourceTag":"Craft Focus","sourceMeta":"British Museum, Sutton Hoo Clasps · CC BY-SA 2.5","graphicIdx":0,"graphicPart":null,"startSec":13.23,"durSec":13.87,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":72,"originY":48,"subtitle":"Zoom right onto that tiny red-and-blue chequered pattern! Master Saxon goldsmiths cut sparkling garnet gems shipped from India and Sri Lanka, linking Suffolk to world trade."},{"id":"b2","label":"3. The Ghost Ship Mounds","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-ancient/asv_l2_blk0_sutton_hoo_mounds.jpg","caption":"Grassy royal burial mounds overlooking the River Deben at Sutton Hoo, Suffolk.","sourceTag":"Burial Mounds","sourceMeta":"Sutton Hoo Royal Cemetery · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":27.1,"durSec":20.76,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":62,"subtitle":"Beneath grassy mounds like these in 1939, landowner Edith Pretty and excavator Basil Brown found rusted rivets outlining a twenty-seven-metre ghost ship! Inside lay a royal iron helmet and Byzantine silver dishes."},{"id":"b3","label":"4. Canterbury's Oldest Church","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/st_martins_church_canterbury.jpg","caption":"Ancient walls of St Martin's Church in Canterbury incorporating reused Roman red bricks.","sourceTag":"Historic Church","sourceMeta":"St Martin's Church, Canterbury · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":47.86,"durSec":16.5,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":50,"subtitle":"Spot thin red Roman bricks recycled inside England's oldest church! In AD 597, missionary Augustine met King Ethelbert here. Soon monk Aidan built Lindisfarne monastery up north."},{"id":"b4","label":"5. Books & Bede at Jarrow","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg","caption":"Inside St Paul's Church in Jarrow where scholar-monk Bede studied and wrote.","sourceTag":"Monastery Chancel","sourceMeta":"St Paul's Monastery, Jarrow · CC BY-SA 3.0","graphicIdx":3,"graphicPart":null,"startSec":64.36,"durSec":18.88,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":54,"subtitle":"Walk down the sunlit chancel where scholar-monk Bede lived at Jarrow! While Abbess Hilda led Whitby and scribes painted bright vellum Gospels at Lindisfarne, Bede wrote England's first history in AD 731."},{"id":"b5","label":"6. Glittering Craft & Learning","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","caption":"Goldsmiths and monastery scholars made seventh-century Saxon Britain shine with skill.","sourceTag":"Big Picture","sourceMeta":"British Museum, Sutton Hoo Clasps · CC BY-SA 2.5","graphicIdx":4,"graphicPart":null,"startSec":83.24,"durSec":15.16,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Sutton Hoo garnets, Abbess Hilda's scholars, and Bede's history books prove something vital. Anglo-Saxon Britain shone brightly with artistry, faith, and global learning."}]};
+    const TOUR_DATA = {"unitId":"ks2_anglo_saxons_vikings","lessonId":"lesson_2","stepNum":2,"stepTotal":6,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_anglo_saxons_vikings/l02_cinema.mp3?v=483796c1","durationSec":116.4,"beats":[{"id":"b0","label":"1. No 'Dark Age' Craft","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","caption":"Gold, garnet, and chequered glass shoulder clasps unearthed at Sutton Hoo.","sourceTag":"Royal Treasure","sourceMeta":"British Museum, Sutton Hoo Clasps · CC BY-SA 2.5","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":11.85,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"What do Sutton Hoo and monasteries tell us about Saxon Britain? Blazing gold shoulder clasps shatter old myths about a crude Dark Age."},{"id":"b1","label":"2. Red Gems From India","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","caption":"Close-up of miniature chequered glass squares and inlaid red garnet stonework.","sourceTag":"Craft Focus","sourceMeta":"British Museum, Sutton Hoo Clasps · CC BY-SA 2.5","graphicIdx":0,"graphicPart":null,"startSec":11.85,"durSec":20.16,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":72,"originY":48,"subtitle":"Tiny red-and-blue chequered glass squares gleam inside gold frames on Sutton Hoo's royal clasps. Over 1,000 red garnets in the treasure came from India and Sri Lanka. Saxon goldsmiths linked Suffolk to vast world trade."},{"id":"b2","label":"3. The Ghost Ship Mounds","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-ancient/asv_l2_blk0_sutton_hoo_mounds.jpg","caption":"Grassy royal burial mounds overlooking the River Deben at Sutton Hoo, Suffolk.","sourceTag":"Burial Mounds","sourceMeta":"Sutton Hoo Royal Cemetery · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":32.01,"durSec":22.58,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":62,"subtitle":"Beneath grassy Suffolk mounds in 1939, Edith Pretty and Basil Brown uncovered rusted iron rivets. Those rivets traced the ghost outline of a 27-metre ship from AD 625. Inside lay an iron helmet and Byzantine silver dishes."},{"id":"b3","label":"4. Canterbury's Oldest Church","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/st_martins_church_canterbury.jpg","caption":"Ancient walls of St Martin's Church in Canterbury incorporating reused Roman red bricks.","sourceTag":"Historic Church","sourceMeta":"St Martin's Church, Canterbury · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":54.59,"durSec":19.74,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":35,"originY":58,"subtitle":"Thin red Roman bricks line the flint walls of St Martin's in Canterbury. In AD 597, monk Augustine met King Ethelbert and Christian Queen Bertha there. Later, monk Aidan sailed north to found Lindisfarne."},{"id":"b4","label":"5. Books & Bede at Jarrow","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg","caption":"Inside St Paul's Church in Jarrow where scholar-monk Bede studied and wrote.","sourceTag":"Monastery Chancel","sourceMeta":"St Paul's Monastery, Jarrow · CC BY-SA 3.0","graphicIdx":3,"graphicPart":null,"startSec":74.33,"durSec":21.43,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":54,"subtitle":"Sunlit stone arches rise inside Jarrow church, where scholar-monk Bede wrote books. Abbess Hilda led Whitby Abbey, while scribes painted bright Gospels at Lindisfarne. In AD 731, Bede shared England's first history."},{"id":"b5","label":"6. Glittering Craft & Learning","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg","caption":"Goldsmiths and monastery scholars made seventh-century Saxon Britain shine with skill.","sourceTag":"Big Picture","sourceMeta":"British Museum, Sutton Hoo Clasps · CC BY-SA 2.5","graphicIdx":4,"graphicPart":null,"startSec":95.76,"durSec":20.6,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Sutton Hoo garnets proved Saxon craftwork reached Asia and Byzantium. Monasteries at Canterbury, Lindisfarne, and Jarrow spread reading and painted books. Together, royal art and Bede's AD dates made Saxon Britain shine."}]};
     const QC = [{"q":"Who spotted the outline of a 27-metre royal burial ship in Suffolk in 1939?","opts":["Landowner Edith Pretty and local archaeologist Basil Brown","Emperor Hadrian's legionaries","Queen Boudicca's Iceni chariot drivers"],"ans":0,"fb":"Spot on! Edith Pretty hired archaeologist Basil Brown, who uncovered Sutton Hoo's remarkable ship imprint."},{"q":"What do the red garnets and Byzantine silver dishes at Sutton Hoo prove?","opts":["Anglo-Saxons lived in isolation with zero foreign contacts","Saxon Britain was linked to vast trade networks reaching Byzantium and South Asia","Only Romans ever owned silver or precious stones"],"ans":1,"fb":"Yes! Garnets came all the way from Sri Lanka and India, shattering the myth of a gloomy 'Dark Age'."},{"q":"What famous work did scholar-monk Bede write at Jarrow in AD 731?","opts":["Rules for building oak rowing boats","The first Anglo-Saxon Chronicle in Welsh","England's first major history book, spreading Anno Domini (AD) year dating"],"ans":2,"fb":"Exactly right! Bede's Ecclesiastical History popularised the AD calendar still used by historians today."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

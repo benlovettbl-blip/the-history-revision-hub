@@ -20,7 +20,7 @@
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE):** **30 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `maos_china`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `aqa_conflict_ww1`, `aqa_power_people`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, **431 lessons — 100% GCSE COMPLETE**) | **0 pending**
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **4 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 26 lessons) | **0 pending**
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4B, 12 New Builds):** **12 / 12 done** (`first_british_empire`, `second_british_empire`, `medieval_england`, `monarchy_religion_power`, `industrialisation_and_empire`, `water_and_sanitation`, `great_war`, `great_war_part2`, `the_shoah`, `cold_war`, `post_war_britain`, `australia`, 70 lessons — **16 / 16 KS3 COMPLETE**) | **0 pending**
-- **v3 Spoken-Clarity Rollout (KS2 Phase 5, Age-Calibrated Primary Tier):** **4 / 12 done** (`ks2_stone_to_iron_age`, `ks2_ancient_egypt`, `ks2_ancient_greece`, `ks2_romans`, 24 lessons) | **8 pending**
+- **v3 Spoken-Clarity Rollout (KS2 Phase 5, Age-Calibrated Primary Tier):** **5 / 12 done** (`ks2_stone_to_iron_age`, `ks2_ancient_egypt`, `ks2_ancient_greece`, `ks2_romans`, `ks2_anglo_saxons_vikings`, 30 lessons) | **7 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -91,12 +91,12 @@
 
 ---
 
-## Phase 5: Key Stage 2 (12 Units / 77 Lessons — 4 / 12 Complete — Age-Calibrated Primary Tier)
+## Phase 5: Key Stage 2 (12 Units / 77 Lessons — 5 / 12 Complete — Age-Calibrated Primary Tier)
 - [x] `ks2_stone_to_iron_age` — **✅ v3 DONE** (6 lessons / 36 beats, Lower KS2 Y3-4, 2026-12-16 · avgWps `11.1`, maxSent `16`, RA `10.4`, `ks2_storyteller_*`, 0 strict-visuals violations) · [Open Chat](conversation://1822122d-2388-463d-9124-157bfc15c840)
 - [x] `ks2_ancient_egypt` — **✅ v3 DONE** (6 lessons / 36 beats, Lower KS2 Y3-4, 2026-12-16 · avgWps `10.5`, maxSent `15`, RA `11.2`, `ks2_storyteller_*`, 0 strict-visuals violations) · [Open Chat](conversation://fbd6a0fd-0493-406d-8fb0-b16b8a3df602)
 - [x] `ks2_ancient_greece` — **✅ v3 DONE** (6 lessons / 36 beats, Upper KS2 Y4-6, 2026-12-16 · avgWps `10.6`, maxSent `15`, RA `11.6`, `ks2_storyteller_*`, 0 strict-visuals violations) · [Open Chat](conversation://0bf81e53-53cb-4164-a3df-99b4f8fadfb9)
 - [x] `ks2_romans` — **✅ v3 DONE** (6 lessons / 36 beats, Lower KS2 Y3-4, 2026-12-16 · avgWps `10.7`, maxSent `15`, RA `10.7`, `ks2_storyteller_*`, 0 strict-visuals violations) · [Open Chat](conversation://d2541b12-4e99-45c5-afac-5a5694519f89)
-- [ ] `ks2_anglo_saxons_vikings` (6 lessons) — **⬜ PENDING**
+- [x] `ks2_anglo_saxons_vikings` — **✅ v3 DONE** (6 lessons / 36 beats, Upper KS2 Y4-6, 2026-12-16 · avgWps `11.3`, maxSent `19`, RA `11.5`, `ks2_storyteller_*`, 0 strict-visuals violations) · [Open Chat](conversation://9cb830ee-3e65-4e20-b41d-2ca5354bf6d5)
 - [ ] `ks2_early_islamic_baghdad` (6 lessons) — **⬜ PENDING**
 - [ ] `ks2_maya_civilisation` (6 lessons) — **⬜ PENDING**
 - [ ] `ks2_kingdom_of_benin` (6 lessons) — **⬜ PENDING**

@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Ninth-century carved sandstone marker found at Lindisfarne depicting marching raiders.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Using fast, shallow-draught oak longships, Vikings raided Lindisfarne in AD 793 before the Great Heathen Army landed in AD 865 and conquered every Saxon kingdom except Wessex.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:43</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:55</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"8 June AD 793: Shock Raid","date":"AD 793","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SURPRISE LONGSHIP ATTACK<\/div>\n        <div class=\"sg-title\">Vikings Sailed From Scandinavia<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Crowded fjords pushed bold crews across the sea seeking <strong class=\"sg-em\">silver, land, and glory<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">UNARMED ISLAND MONASTERY<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Lindisfarne Looted for Gold &amp; Books<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Peaceful coastal priories held rich <strong class=\"sg-em\">silver chalices and bejewelled Gospels<\/strong>—yet zero soldiers<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Holy Island Alarm","date":"AD 793–850","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">UNDEFENDED COASTS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Zero Guard<\/div>\n          <div class=\"sg-hero-sub\">Monasteries became easy <strong class=\"sg-em\">coastal treasure targets<\/strong> before kingdoms built navies<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Coastal Locations:<\/strong> isolated islands like Lindisfarne and Iona sat right beside deep anchorages<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Shock Across Europe:<\/strong> scholar Alcuin cried that Britain never expected sea terror like this<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Gokstad Longship","date":"9th Century","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">CLINKER-BUILT OAK HULLS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Clinker Oak<\/div>\n          <div class=\"sg-hero-sub\">Overlapping <strong class=\"sg-em\">riveted oak planks<\/strong> flexed smoothly with ocean swells<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · FLEXIBLE HULL<\/div>\n                <div class=\"sg-action-title\">Built for Open Seas<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Overlapping <strong class=\"sg-em\">clinker boards<\/strong> rode Atlantic waves without snapping<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · BEACH LANDINGS<\/div>\n                <div class=\"sg-action-title\">Light Enough to Row Ashore<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Crews slid fast ships straight onto <strong class=\"sg-em\">sandy beaches<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Rivers to Conquest","date":"AD 865+","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1-METRE SHALLOW WATER<\/div>\n              <div class=\"sg-strip-title\">York &amp; London Reached by River<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Dropped wool sails and <strong class=\"sg-em\">rowed straight up inland rivers<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">AD 865<\/div>\n              <div class=\"sg-strip-title\">Great Heathen Army Landed<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Came to conquer and <strong class=\"sg-em\">toppled three English kingdoms<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SOUTHERN RESISTANCE<\/div>\n              <div class=\"sg-strip-title\">Only Wessex Stood<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">King Alfred’s kingdom <strong class=\"sg-em\">held out<\/strong> when other realms fell<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">FAST TECHNOLOGY<\/div>\n                <div class=\"sg-tri-title\">One-Metre Draught &amp; Flex Oak<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Clinker longships crossed open seas yet <strong class=\"sg-em\">rowed up narrow rivers<\/strong> undetected<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">LONGSHIPS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EASY TARGETS<\/div>\n                <div class=\"sg-tri-title\">Rich Unarmed Monasteries<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Lindisfarne's <strong class=\"sg-em\">8 June 793<\/strong> sack taught Vikings where coastal silver lay unguarded<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">8 JUNE 793<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CONQUEST ERA<\/div>\n                <div class=\"sg-tri-title\">Great Heathen Army Took 3/4 Lands<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Winter camps turned summer raids into permanent <strong class=\"sg-em\">Viking kingdoms<\/strong> by AD 877<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">ONLY WESSEX LEFT<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Using fast, shallow-draught oak longships, Vikings raided Lindisfarne in AD 793 before the Great Heathen Army landed in AD 865 and conquered every Saxon kingdom except Wessex.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"8 June AD 793: Shock Raid","date":"AD 793","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SURPRISE LONGSHIP ATTACK<\/div>\n        <div class=\"sg-title\">Vikings Sailed From Scandinavia<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Crowded fjords pushed bold crews across the sea seeking <strong class=\"sg-em\">silver, land, and glory<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">UNARMED ISLAND MONASTERY<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Lindisfarne Looted for Gold &amp; Books<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Peaceful coastal priories held rich <strong class=\"sg-em\">silver chalices and bejewelled Gospels<\/strong>—yet zero soldiers<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Holy Island Alarm","date":"AD 793–850","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">UNDEFENDED COASTS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Zero Guard<\/div>\n          <div class=\"sg-hero-sub\">Monasteries became easy <strong class=\"sg-em\">coastal treasure targets<\/strong> before kingdoms built navies<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Coastal Locations:<\/strong> isolated islands like Lindisfarne and Iona sat right beside deep anchorages<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Shock Across Europe:<\/strong> scholar Alcuin cried that Britain never expected sea terror like this<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Gokstad Longship","date":"9th Century","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">CLINKER-BUILT OAK HULLS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Clinker Oak<\/div>\n          <div class=\"sg-hero-sub\">Overlapping <strong class=\"sg-em\">riveted oak planks<\/strong> flexed smoothly with ocean swells<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · FLEXIBLE HULL<\/div>\n                <div class=\"sg-action-title\">Built for Open Seas<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Overlapping <strong class=\"sg-em\">clinker boards<\/strong> rode Atlantic waves without snapping<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · BEACH LANDINGS<\/div>\n                <div class=\"sg-action-title\">Light Enough to Row Ashore<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Crews slid fast ships straight onto <strong class=\"sg-em\">sandy beaches<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Rivers to Conquest","date":"AD 865+","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1-METRE SHALLOW WATER<\/div>\n              <div class=\"sg-strip-title\">York &amp; London Reached by River<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Dropped wool sails and <strong class=\"sg-em\">rowed straight up inland rivers<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">AD 865<\/div>\n              <div class=\"sg-strip-title\">Great Heathen Army Landed<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Came to conquer and <strong class=\"sg-em\">toppled three English kingdoms<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SOUTHERN RESISTANCE<\/div>\n              <div class=\"sg-strip-title\">Only Wessex Stood<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">King Alfred’s kingdom <strong class=\"sg-em\">held out<\/strong> when other realms fell<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">FAST TECHNOLOGY<\/div>\n                <div class=\"sg-tri-title\">One-Metre Draught &amp; Flex Oak<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Clinker longships crossed open seas yet <strong class=\"sg-em\">rowed up narrow rivers<\/strong> undetected<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">LONGSHIPS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EASY TARGETS<\/div>\n                <div class=\"sg-tri-title\">Rich Unarmed Monasteries<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Lindisfarne's <strong class=\"sg-em\">8 June 793<\/strong> sack taught Vikings where coastal silver lay unguarded<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">8 JUNE 793<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CONQUEST ERA<\/div>\n                <div class=\"sg-tri-title\">Great Heathen Army Took 3/4 Lands<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Winter camps turned summer raids into permanent <strong class=\"sg-em\">Viking kingdoms<\/strong> by AD 877<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">ONLY WESSEX LEFT<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"8 June AD 793","num":"Shock Raid on Lindisfarne","lbl":"Unarmed Island Monastery Looted for Silver","img":"/images/upgraded/ks2-ancient/asv_l3_blk0_lindisfarne_priory.jpg","html":"On 8 June AD 793, <strong>Viking<\/strong> warships from Scandinavia stormed the island monastery at <strong>Lindisfarne<\/strong>. Unarmed coastal churches held gleaming <strong>silver chalices<\/strong> and gold reliquaries, sending shockwaves across Europe."},{"beatIdx":3,"date":"8th–9th Century","num":"Fast Clinker-Built Longships","lbl":"1-Metre Shallow Draught Rows Up Inland Rivers","img":"/units/ks2_anglo_saxons_vikings/assets/viking_longship_anatomy_ks2.png","html":"<strong>Clinker-built longships<\/strong> used overlapping oak planks, square woollen sails, and long oars to cross stormy seas. A <strong>1-metre shallow draught<\/strong> let flat hulls beach on sand or row up <strong>inland rivers<\/strong>."},{"beatIdx":4,"date":"AD 865–877","num":"The Great Heathen Army Lands","lbl":"Jorvik, East Anglia & Mercia Seized; Wessex Left","img":"/units/ks2_anglo_saxons_vikings/assets/repton_anglo_saxon_crypt.jpg","html":"In AD 865, the <strong>Great Heathen Army<\/strong> landed under Ivar the Boneless, Halfdan, and Guthrum, wintering at camps like Repton. Vikings conquered <strong>Jorvik<\/strong>, East Anglia, and Mercia, leaving only <strong>Wessex<\/strong> free!"},{"beatIdx":5,"date":"By AD 877","num":"Raiders Become Conquerors","lbl":"Only Wessex Stands Against Viking Rule","img":"/units/ks2_anglo_saxons_vikings/assets/gokstad_viking_longship.jpg","html":"Fast <strong>oak longships<\/strong> and winter camps turned seafaring raiders into permanent rulers across northern and eastern Britain. By AD 877, <strong>Anglo-Saxon survival<\/strong> hung on one last kingdom: <strong>Wessex<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_anglo_saxons_vikings","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_anglo_saxons_vikings/l03_cinema.mp3?v=fab1bf36","durationSec":102.9,"beats":[{"id":"b0","label":"1. Raiders in Stone","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","caption":"Ninth-century carved sandstone marker found at Lindisfarne depicting marching raiders.","sourceTag":"Carved Stone","sourceMeta":"English Heritage, Lindisfarne Priory","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.89,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did Vikings raid Britain in AD 793, and how did they conquer kingdoms? This carved sandstone slab remembers the raiders who shocked Europe."},{"id":"b1","label":"2. Axes Raised on Holy Island","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","caption":"Close-up of seven carved Viking figures gripping bearded battleaxes and broadswords.","sourceTag":"Weapon Focus","sourceMeta":"English Heritage, Lindisfarne Priory","graphicIdx":0,"graphicPart":null,"startSec":14.89,"durSec":16.8,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":50,"originY":34,"subtitle":"Count those battleaxes and swords carved in crisp red stone! Seeking silver far from crowded Nordic fjords, Norse crews stunned Lindisfarne monastery on 8 June AD 793."},{"id":"b2","label":"3. Sacking Lindisfarne Priory","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-ancient/asv_l3_blk0_lindisfarne_priory.jpg","caption":"Red sandstone ruins of the monastery at Lindisfarne (Holy Island), Northumberland.","sourceTag":"Coastal Priory","sourceMeta":"Lindisfarne Priory, Holy Island · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":31.69,"durSec":18.38,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":44,"subtitle":"Standing right by deep North Sea water, Lindisfarne looked peaceful and undefended! Without city walls or soldiers, unarmed monks couldn't stop fast raiders grabbing silver chalices, jewelled books, and captives."},{"id":"b3","label":"4. Norway's Gokstad Longship","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/gokstad_viking_longship.jpg","caption":"Original ninth-century Gokstad clinker-built oak Viking ship preserved in Norway.","sourceTag":"Original Ship","sourceMeta":"Viking Ship Museum, Oslo · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":50.07,"durSec":16.8,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":28,"originY":54,"subtitle":"Look at the overlapping oak planks riveted along this real ninth-century Gokstad ship! Overlapping clinker boards bent smoothly with ocean swells, making a hull light enough to row straight onto sandy beaches."},{"id":"b4","label":"5. Secret of the 1-Metre Keel","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_anglo_saxons_vikings/assets/viking_longship_anatomy_ks2.png","caption":"Diagram showing a longship's dragon prow, wool sail, clinker hull, and 1-metre shallow keel.","sourceTag":"Ship Design","sourceMeta":"Viking Longship Anatomy Chart","graphicIdx":3,"graphicPart":null,"startSec":66.87,"durSec":19.77,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Needing only one metre of water, crews dropped their wool sails and rowed up rivers into York and London! In AD 865, the Great Heathen Army landed to conquer—toppling three kingdoms until only Wessex stood."},{"id":"b5","label":"6. Only Wessex Stood Free","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","caption":"Fast shallow-draught warships carried Vikings from quick coastal raids to full conquest.","sourceTag":"Big Picture","sourceMeta":"English Heritage, Lindisfarne Priory","graphicIdx":4,"graphicPart":null,"startSec":86.64,"durSec":16.24,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Fast shallow longships let Vikings strike Lindisfarne and conquer Northumbria, East Anglia, and Mercia. Anglo-Saxon survival now depended on one kingdom: Wessex."}]};
+    const TOUR_DATA = {"unitId":"ks2_anglo_saxons_vikings","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_anglo_saxons_vikings/l03_cinema.mp3?v=29425225","durationSec":115,"beats":[{"id":"b0","label":"1. Raiders in Stone","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","caption":"Ninth-century carved sandstone marker found at Lindisfarne depicting marching raiders.","sourceTag":"Carved Stone","sourceMeta":"English Heritage, Lindisfarne Priory","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.12,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did Vikings raid Britain in AD 793, and how did they conquer kingdoms? A carved sandstone slab from Holy Island remembers raiders from across the sea."},{"id":"b1","label":"2. Axes Raised on Holy Island","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","caption":"Close-up of seven carved Viking figures gripping bearded battleaxes and broadswords.","sourceTag":"Weapon Focus","sourceMeta":"English Heritage, Lindisfarne Priory","graphicIdx":0,"graphicPart":null,"startSec":13.12,"durSec":21.93,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":50,"originY":34,"subtitle":"Seven marching warriors raise carved swords and battleaxes across the pale sandstone. Crowded Nordic farms pushed Norse crews to seek silver and land. On 8 June AD 793, Viking raiders shocked Lindisfarne monastery."},{"id":"b2","label":"3. Sacking Lindisfarne Priory","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-ancient/asv_l3_blk0_lindisfarne_priory.jpg","caption":"Red sandstone ruins of the monastery at Lindisfarne (Holy Island), Northumberland.","sourceTag":"Coastal Priory","sourceMeta":"Lindisfarne Priory, Holy Island · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":35.05,"durSec":18.66,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":44,"subtitle":"Red sandstone priory ruins at Lindisfarne stand right beside deep North Sea water. Peaceful monks had no stone walls or soldiers to guard them. Swift crews seized silver chalices and jewelled books, shocking all Europe."},{"id":"b3","label":"4. Norway's Gokstad Longship","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_anglo_saxons_vikings/assets/gokstad_viking_longship.jpg","caption":"Original ninth-century Gokstad clinker-built oak Viking ship preserved in Norway.","sourceTag":"Original Ship","sourceMeta":"Viking Ship Museum, Oslo · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":53.71,"durSec":17.85,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":28,"originY":54,"subtitle":"Overlapping oak planks run along Norway's dark ninth-century Gokstad ship. Iron rivets and tarred wool let the flexible clinker hull ride wild waves. Pointed ends made the boat light enough to beach on sand."},{"id":"b4","label":"5. Secret of the 1-Metre Keel","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_anglo_saxons_vikings/assets/viking_longship_anatomy_ks2.png","caption":"Diagram showing a longship's dragon prow, wool sail, clinker hull, and 1-metre shallow keel.","sourceTag":"Ship Design","sourceMeta":"Viking Longship Anatomy Chart","graphicIdx":3,"graphicPart":null,"startSec":71.56,"durSec":20.91,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Needing just a one-metre draught, longships dropped wool sails and rowed up rivers. Crews reached York and London with almost no warning. In AD 865, the Great Heathen Army landed, taking three kingdoms until only Wessex stood."},{"id":"b5","label":"6. Only Wessex Stood Free","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg","caption":"Fast shallow-draught warships carried Vikings from quick coastal raids to full conquest.","sourceTag":"Big Picture","sourceMeta":"English Heritage, Lindisfarne Priory","graphicIdx":4,"graphicPart":null,"startSec":92.47,"durSec":22.58,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Shallow clinker longships carried Vikings from coastal raids to inland river conquests. Unarmed priories like Lindisfarne gave up silver before navies existed. By AD 877, Saxon survival depended on one last kingdom: Wessex."}]};
     const QC = [{"q":"Why did Viking ships raid coastal monasteries like Lindisfarne first in AD 793?","opts":["They sat right beside the sea, held gleaming silver, and had unarmed monks instead of soldiers","Monasteries paid Vikings to sail up rivers","King Alfred ordered monks to invite Scandinavia"],"ans":0,"fb":"Spot on! Isolated island monasteries held gold and silver treasures with no walls or army to guard them."},{"q":"Why was a one-metre shallow draught so useful to a Viking longship?","opts":["It could dive straight under icebergs","It let ships beach directly onto sand and row far inland up shallow English rivers","It needed five stone harbours just to turn round"],"ans":1,"fb":"Yes! Shallow keels and symmetrical ends let crews launch lightning surprise attacks inland and row straight back out."},{"q":"After the Great Heathen Army invaded in AD 865, which Saxon kingdom alone stayed free by AD 877?","opts":["Northumbria around York","East Anglia on the coast","Wessex in southern England under King Alfred"],"ans":2,"fb":"Exactly right! Northumbria, East Anglia, and Mercia had fallen—only Wessex held out."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
