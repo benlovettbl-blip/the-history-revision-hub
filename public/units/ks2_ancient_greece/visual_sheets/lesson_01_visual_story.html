@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Columns of Poseidon's marble temple perched high above the blue Aegean Sea.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Steep mountains and Aegean islands split Greece into rival city-states, yet sea trade, a 24-letter alphabet, and shared gods united all Hellenes.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:37</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:44</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Divided by Landscape","date":"c. 800–500 BC","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">80% MOUNTAINS &amp; 1,000+ ISLANDS<\/div>\n        <div class=\"sg-title\">Separate Valleys &amp; Coves<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">High rocky passes kept towns apart instead of letting <strong class=\"sg-em\">one single king rule all<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">INDEPENDENT POLEIS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Rival Greek City-States<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Cities like Athens, Sparta, and Corinth built <strong class=\"sg-em\">their own walls, laws, and armies<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Sea-Trading Geography","date":"c. 2000–500 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">POLEIS &amp; SEA ROUTES<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Polis<\/div>\n          <div class=\"sg-hero-sub\">Ships turned the <strong class=\"sg-em\">Aegean Sea<\/strong> into Greece's main highway between islands<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Minoans &amp; Mycenaeans:<\/strong> early Bronze Age palace builders sparked hero myths and sea legends<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Olive Oil for Wheat:<\/strong> thin stony soil grew grapes and olives swapped overseas for grain<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Heart of Every Polis","date":"c. 800–500 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">HIGH HILL &amp; MARKETPLACE<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Hubs<\/div>\n          <div class=\"sg-hero-sub\">Every Greek city balanced <strong class=\"sg-em\">sacred temples above<\/strong> and <strong class=\"sg-em\">bustling stalls below<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · THE ACROPOLIS<\/div>\n                <div class=\"sg-action-title\">Walled High-City Rock<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Marble temples crowned rocky citadels where families <strong class=\"sg-em\">sheltered during danger<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · THE AGORA MARKET<\/div>\n                <div class=\"sg-action-title\">Figs, Pottery &amp; Open Debate<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Citizens met in sunny squares to <strong class=\"sg-em\">buy food, hear news, and argue laws<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"United as Hellenes","date":"From c. 800 BC","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">24-LETTER ALPHABET<\/div>\n              <div class=\"sg-strip-title\">Added Five Vowels (Alpha–Beta)<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Adapted Phoenician letters so ordinary people could <strong class=\"sg-em\">read poetry, trade, and coin stamps<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ATHENA OWL COINS<\/div>\n              <div class=\"sg-strip-title\">Olive Sprigs &amp; Greek Stamps<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Silver tetradrachm coins spread Greek script and <strong class=\"sg-em\">trusted trade weights<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SHARED STORIES &amp; GODS<\/div>\n              <div class=\"sg-strip-title\">Homer's Poems &amp; Olympian Myths<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Every polis honoured the <strong class=\"sg-em\">twelve Olympian gods<\/strong> and shared Homer's epics<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 1 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WHAT SPLIT THEM<\/div>\n                <div class=\"sg-tri-title\">Mountains &amp; 1,000+ Aegean Islands<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Hard travel over steep ridges gave birth to <strong class=\"sg-em\">independent rival city-states<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">MANY POLEIS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CITY HEART<\/div>\n                <div class=\"sg-tri-title\">Acropolis Above, Agora Below<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">High temple forts and open squares anchored <strong class=\"sg-em\">daily civic life<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">ACROPOLIS &amp; AGORA<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WHAT UNITED THEM<\/div>\n                <div class=\"sg-tri-title\">Language, 24 Letters &amp; Sea Ships<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">All Greeks felt proud as <strong class=\"sg-em\">Hellenes<\/strong>, united by tongue, trade, and Olympian gods<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">ONE CULTURE<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Steep mountains and Aegean islands split Greece into rival city-states, yet sea trade, a 24-letter alphabet, and shared gods united all Hellenes.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Divided by Landscape","date":"c. 800–500 BC","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">80% MOUNTAINS &amp; 1,000+ ISLANDS<\/div>\n        <div class=\"sg-title\">Separate Valleys &amp; Coves<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">High rocky passes kept towns apart instead of letting <strong class=\"sg-em\">one single king rule all<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">INDEPENDENT POLEIS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Rival Greek City-States<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Cities like Athens, Sparta, and Corinth built <strong class=\"sg-em\">their own walls, laws, and armies<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Sea-Trading Geography","date":"c. 2000–500 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">POLEIS &amp; SEA ROUTES<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Polis<\/div>\n          <div class=\"sg-hero-sub\">Ships turned the <strong class=\"sg-em\">Aegean Sea<\/strong> into Greece's main highway between islands<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Minoans &amp; Mycenaeans:<\/strong> early Bronze Age palace builders sparked hero myths and sea legends<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Olive Oil for Wheat:<\/strong> thin stony soil grew grapes and olives swapped overseas for grain<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Heart of Every Polis","date":"c. 800–500 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">HIGH HILL &amp; MARKETPLACE<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Hubs<\/div>\n          <div class=\"sg-hero-sub\">Every Greek city balanced <strong class=\"sg-em\">sacred temples above<\/strong> and <strong class=\"sg-em\">bustling stalls below<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · THE ACROPOLIS<\/div>\n                <div class=\"sg-action-title\">Walled High-City Rock<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Marble temples crowned rocky citadels where families <strong class=\"sg-em\">sheltered during danger<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · THE AGORA MARKET<\/div>\n                <div class=\"sg-action-title\">Figs, Pottery &amp; Open Debate<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Citizens met in sunny squares to <strong class=\"sg-em\">buy food, hear news, and argue laws<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"United as Hellenes","date":"From c. 800 BC","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">24-LETTER ALPHABET<\/div>\n              <div class=\"sg-strip-title\">Added Five Vowels (Alpha–Beta)<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Adapted Phoenician letters so ordinary people could <strong class=\"sg-em\">read poetry, trade, and coin stamps<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ATHENA OWL COINS<\/div>\n              <div class=\"sg-strip-title\">Olive Sprigs &amp; Greek Stamps<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Silver tetradrachm coins spread Greek script and <strong class=\"sg-em\">trusted trade weights<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SHARED STORIES &amp; GODS<\/div>\n              <div class=\"sg-strip-title\">Homer's Poems &amp; Olympian Myths<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Every polis honoured the <strong class=\"sg-em\">twelve Olympian gods<\/strong> and shared Homer's epics<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 1 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WHAT SPLIT THEM<\/div>\n                <div class=\"sg-tri-title\">Mountains &amp; 1,000+ Aegean Islands<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Hard travel over steep ridges gave birth to <strong class=\"sg-em\">independent rival city-states<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">MANY POLEIS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CITY HEART<\/div>\n                <div class=\"sg-tri-title\">Acropolis Above, Agora Below<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">High temple forts and open squares anchored <strong class=\"sg-em\">daily civic life<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">ACROPOLIS &amp; AGORA<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WHAT UNITED THEM<\/div>\n                <div class=\"sg-tri-title\">Language, 24 Letters &amp; Sea Ships<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">All Greeks felt proud as <strong class=\"sg-em\">Hellenes<\/strong>, united by tongue, trade, and Olympian gods<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">ONE CULTURE<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. 2000–500 BC","num":"Mountains, Islands & Poleis","lbl":"1,000+ Aegean Islands & Rival City-States","img":"/units/ks2_ancient_greece/assets/ancient_greece_aegean_map_ks2.png","html":"Steep mountains and over a thousand <strong>Aegean islands<\/strong> kept Greek valleys apart. Instead of one king, towns like <strong>Athens and Sparta<\/strong> formed rival <strong>city-states<\/strong> with their own laws."},{"beatIdx":3,"date":"c. 800–500 BC","num":"High Acropolis & Busy Agora","lbl":"Fortified Hilltop Temples & Open Market","img":"/units/ks2_ancient_greece/assets/athens_acropolis_rock_panorama.jpg","html":"Families sheltered on a rocky walled hilltop called the <strong>Acropolis<\/strong>, crowned with marble temples. Below lay the sunny <strong>Agora marketplace<\/strong>, where traders sold figs and men <strong>debated city laws<\/strong>."},{"beatIdx":4,"date":"From c. 800 BC","num":"24 Letters & Sea Trade","lbl":"24-Letter Alphabet, Olive Oil & Pottery","img":"/units/ks2_ancient_greece/assets/athenian_agora_hephaestus_temple.jpg","html":"Proud Greeks called themselves <strong>Hellenes<\/strong> and adapted Phoenician signs into a <strong>24-letter alphabet<\/strong> with vowels. Merchant ships traded golden <strong>olive oil and painted pottery<\/strong> overseas for vital wheat grain."},{"beatIdx":5,"date":"By 500 BC","num":"Rival Towns, One Greek Family","lbl":"Shared Language, Gods & Alphabet Across Sea","img":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","html":"Rival <strong>poleis<\/strong> guarded their own walls, laws, and silver coins. Yet busy sea routes united Greeks through <strong>one shared language<\/strong>, one alphabet, and the <strong>Olympian gods<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ancient_greece","lessonId":"lesson_1","stepNum":1,"stepTotal":6,"lessonIndex":0,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ancient_greece/l01_cinema.mp3?v=5bda4da0","durationSec":97.1,"beats":[{"id":"b0","label":"1. Sea-Cliff Temple","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","caption":"Columns of Poseidon's marble temple perched high above the blue Aegean Sea.","sourceTag":"Greek Landmark","sourceMeta":"Temple of Poseidon, Cape Sounion","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.37,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why was Ancient Greece split into rival city-states, yet united by culture? Look out from Cape Sounion across steep mountains and glittering blue seas."},{"id":"b1","label":"2. Steep Coast & Sea","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","caption":"Close-up of weathered Doric columns rising beside coastal capes and islands.","sourceTag":"Geography Focus","sourceMeta":"Temple of Poseidon, Cape Sounion","graphicIdx":0,"graphicPart":null,"startSec":13.37,"durSec":15.34,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":74,"originY":32,"subtitle":"Gaze up at those carved marble columns against the Aegean sky. Steep ridges and islands kept towns separate, so instead of one king, communities built independent city-states called poleis."},{"id":"b2","label":"3. Islands & Sea Highways","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/ancient_greece_aegean_map_ks2.png","caption":"Map of Greece's mountain valleys, Aegean islands, Athens, Sparta, and Olympia.","sourceTag":"Reference Map","sourceMeta":"Ancient Greece Atlas","graphicIdx":1,"graphicPart":null,"startSec":28.7,"durSec":16.84,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":50,"subtitle":"Four-fifths of Greece was steep mountain rock, ringed by over a thousand islands! Instead of big roads, wooden ships sailed the Aegean Sea, trading golden olive oil and pottery for vital wheat grain."},{"id":"b3","label":"4. High Acropolis & Agora","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/athens_acropolis_rock_panorama.jpg","caption":"Athens's fortified rocky hilltop Acropolis crowned by the marble Parthenon.","sourceTag":"City Citadel","sourceMeta":"Acropolis of Athens","graphicIdx":2,"graphicPart":null,"startSec":45.54,"durSec":15.92,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":36,"subtitle":"Most cities grew beneath a fortress cliff like Athens's high Acropolis! Marble temples shone on the summit while down below in the sunny Agora market, citizens bought figs and debated city laws."},{"id":"b4","label":"5. Owl Coins & 24 Letters","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/athenian_silver_owl_coin.jpg","caption":"Athenian silver coin stamped with Athena's owl, olive leaves, and Greek letters.","sourceTag":"Silver Coin","sourceMeta":"Kunsthistorisches Museum Coin","graphicIdx":3,"graphicPart":null,"startSec":61.46,"durSec":19.48,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Look closely at this wide-eyed silver owl perched on a clay oil jar! Adapting Phoenician marks, Greeks added vowels to invent a twenty-four-letter alphabet—sharing Homer's poems, coins, and gods across rival towns."},{"id":"b5","label":"6. Rival Towns, One Family","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","caption":"Rival city-states stayed apart on land yet shared one sea-borne Greek culture.","sourceTag":"Big Picture","sourceMeta":"Temple of Poseidon, Cape Sounion","graphicIdx":4,"graphicPart":null,"startSec":80.94,"durSec":16.2,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Mountains and islands split Greeks into rival city-states with separate armies. Yet sailing boats, a smart twenty-four-letter alphabet, and Olympian myths united all Hellenes as one culture."}]};
+    const TOUR_DATA = {"unitId":"ks2_ancient_greece","lessonId":"lesson_1","stepNum":1,"stepTotal":6,"lessonIndex":0,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ancient_greece/l01_cinema.mp3?v=7af6717a","durationSec":103.5,"beats":[{"id":"b0","label":"1. Sea-Cliff Temple","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","caption":"Columns of Poseidon's marble temple perched high above the blue Aegean Sea.","sourceTag":"Greek Landmark","sourceMeta":"Temple of Poseidon, Cape Sounion","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.81,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Around 800 BC, why was Ancient Greece split into rival city-states yet united by culture? High on Cape Sounion stands Poseidon's cliff temple above the Aegean Sea."},{"id":"b1","label":"2. Steep Coast & Sea","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","caption":"Close-up of weathered Doric columns rising beside coastal capes and islands.","sourceTag":"Geography Focus","sourceMeta":"Temple of Poseidon, Cape Sounion","graphicIdx":0,"graphicPart":null,"startSec":15.81,"durSec":18.2,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":74,"originY":32,"subtitle":"Tall fluted marble columns rise against the bright sky. Steep hills and over 1,000 islands kept towns apart. Instead of one king, towns formed independent city-states called poleis."},{"id":"b2","label":"3. Islands & Sea Highways","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/ancient_greece_aegean_map_ks2.png","caption":"Map of Greece's mountain valleys, Aegean islands, Athens, Sparta, and Olympia.","sourceTag":"Reference Map","sourceMeta":"Ancient Greece Atlas","graphicIdx":1,"graphicPart":null,"startSec":34.01,"durSec":15.62,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":50,"subtitle":"Four-fifths of Greece was steep mountain rock. Earlier Minoan and Mycenaean palaces sparked hero myths. Later, wooden ships crossed the Aegean Sea, trading olive oil and pots for wheat."},{"id":"b3","label":"4. High Acropolis & Agora","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/athens_acropolis_rock_panorama.jpg","caption":"Athens's fortified rocky hilltop Acropolis crowned by the marble Parthenon.","sourceTag":"City Citadel","sourceMeta":"Acropolis of Athens","graphicIdx":2,"graphicPart":null,"startSec":49.63,"durSec":17.69,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":36,"subtitle":"Most cities grew beside a rocky hill fort, like Athens's high Acropolis. Marble temples shone on top where families sheltered in danger. Below lay the sunny Agora market for figs and law debates."},{"id":"b4","label":"5. Owl Coins & 24 Letters","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/athenian_silver_owl_coin.jpg","caption":"Athenian silver coin stamped with Athena's owl, olive leaves, and Greek letters.","sourceTag":"Silver Coin","sourceMeta":"Kunsthistorisches Museum Coin","graphicIdx":3,"graphicPart":null,"startSec":67.32,"durSec":15.31,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Athens stamped a wide-eyed owl and olive wreath onto silver coins. Greeks adapted Phoenician marks and added vowels to make 24 letters. Homer's poems and twelve gods united rival towns."},{"id":"b5","label":"6. Rival Towns, One Family","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg","caption":"Rival city-states stayed apart on land yet shared one sea-borne Greek culture.","sourceTag":"Big Picture","sourceMeta":"Temple of Poseidon, Cape Sounion","graphicIdx":4,"graphicPart":null,"startSec":82.62,"durSec":20.86,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Mountains and islands split Greeks into rival city-states with separate armies. High temples and open markets shaped daily life. Yet sea trade, 24 letters, and shared myths made all Hellenes one family."}]};
     const QC = [{"q":"Why did Ancient Greece form separate city-states (poleis) instead of one united kingdom?","opts":["Steep mountains and over 1,000 islands made land travel between valleys difficult","Greek kings banned boats across the Aegean Sea","Sparta built a stone wall across all of Europe"],"ans":0,"fb":"Spot on! Rough rocky mountain valleys and island coastlines encouraged independent city-states like Athens and Sparta."},{"q":"What were the two main hubs inside a Greek polis like Athens?","opts":["A Roman villa and a sunken roundhouse","The high sacred Acropolis hilltop and the busy Agora marketplace below","Two pyramids built on the sea"],"ans":1,"fb":"Yes! Families sheltered or worshipped atop the Acropolis, while trading and debating down in the Agora."},{"q":"What clever improvement made the 24-letter Greek alphabet so easy to read?","opts":["It used 700 tiny animal pictures","Only temple priests were allowed to speak it","Greeks added clear written letters for vowel sounds like a, e, i, o, and u"],"ans":2,"fb":"Exactly right! Adding vowels meant ordinary traders, sailors, and poets could read and write far more easily."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

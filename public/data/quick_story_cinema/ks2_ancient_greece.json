@@ -139,13 +139,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 13.37,
+          "durSec": 15.81,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Why was Ancient Greece split into rival city-states, yet united by culture? Look out from Cape Sounion across steep mountains and glittering blue seas."
+          "subtitle": "Around 800 BC, why was Ancient Greece split into rival city-states yet united by culture? High on Cape Sounion stands Poseidon's cliff temple above the Aegean Sea."
         },
         {
           "id": "b1",
@@ -158,14 +158,14 @@
           "sourceMeta": "Temple of Poseidon, Cape Sounion",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 13.37,
-          "durSec": 15.34,
+          "startSec": 15.81,
+          "durSec": 18.2,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 74,
           "originY": 32,
-          "subtitle": "Gaze up at those carved marble columns against the Aegean sky. Steep ridges and islands kept towns separate, so instead of one king, communities built independent city-states called poleis."
+          "subtitle": "Tall fluted marble columns rise against the bright sky. Steep hills and over 1,000 islands kept towns apart. Instead of one king, towns formed independent city-states called poleis."
         },
         {
           "id": "b2",
@@ -178,14 +178,14 @@
           "sourceMeta": "Ancient Greece Atlas",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.7,
-          "durSec": 16.84,
+          "startSec": 34.01,
+          "durSec": 15.62,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 54,
           "originY": 50,
-          "subtitle": "Four-fifths of Greece was steep mountain rock, ringed by over a thousand islands! Instead of big roads, wooden ships sailed the Aegean Sea, trading golden olive oil and pottery for vital wheat grain."
+          "subtitle": "Four-fifths of Greece was steep mountain rock. Earlier Minoan and Mycenaean palaces sparked hero myths. Later, wooden ships crossed the Aegean Sea, trading olive oil and pots for wheat."
         },
         {
           "id": "b3",
@@ -198,14 +198,14 @@
           "sourceMeta": "Acropolis of Athens",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 45.54,
-          "durSec": 15.92,
+          "startSec": 49.63,
+          "durSec": 17.69,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
           "originY": 36,
-          "subtitle": "Most cities grew beneath a fortress cliff like Athens's high Acropolis! Marble temples shone on the summit while down below in the sunny Agora market, citizens bought figs and debated city laws."
+          "subtitle": "Most cities grew beside a rocky hill fort, like Athens's high Acropolis. Marble temples shone on top where families sheltered in danger. Below lay the sunny Agora market for figs and law debates."
         },
         {
           "id": "b4",
@@ -218,14 +218,14 @@
           "sourceMeta": "Kunsthistorisches Museum Coin",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 61.46,
-          "durSec": 19.48,
+          "startSec": 67.32,
+          "durSec": 15.31,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Look closely at this wide-eyed silver owl perched on a clay oil jar! Adapting Phoenician marks, Greeks added vowels to invent a twenty-four-letter alphabet—sharing Homer's poems, coins, and gods across rival towns."
+          "subtitle": "Athens stamped a wide-eyed owl and olive wreath onto silver coins. Greeks adapted Phoenician marks and added vowels to make 24 letters. Homer's poems and twelve gods united rival towns."
         },
         {
           "id": "b5",
@@ -238,14 +238,14 @@
           "sourceMeta": "Temple of Poseidon, Cape Sounion",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 80.94,
-          "durSec": 16.2,
+          "startSec": 82.62,
+          "durSec": 20.86,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Mountains and islands split Greeks into rival city-states with separate armies. Yet sailing boats, a smart twenty-four-letter alphabet, and Olympian myths united all Hellenes as one culture."
+          "subtitle": "Mountains and islands split Greeks into rival city-states with separate armies. High temples and open markets shaped daily life. Yet sea trade, 24 letters, and shared myths made all Hellenes one family."
         }
       ],
       "quickCheck": [
@@ -280,8 +280,8 @@
           "fb": "Exactly right! Adding vowels meant ordinary traders, sailors, and poets could read and write far more easily."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_ancient_greece/l01_cinema.mp3?v=5bda4da0",
-      "durationSec": 97.1
+      "audio": "/audio/visual_sheets/ks2_ancient_greece/l01_cinema.mp3?v=7af6717a",
+      "durationSec": 103.5
     },
     {
       "lessonId": "lesson_2",
@@ -420,13 +420,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 17.96,
+          "durSec": 14.85,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How different was daily life in democratic Athens and warrior Sparta? Around 508 BC, Athenian citizens climbed this rocky hillside to vote directly on every law."
+          "subtitle": "Around 508 BC, how different was life in democratic Athens and warrior Sparta? Athenian citizens climbed the rocky Pnyx hill to vote directly on laws."
         },
         {
           "id": "b1",
@@ -439,14 +439,14 @@
           "sourceMeta": "The Pnyx, Athens",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 17.96,
-          "durSec": 18.3,
+          "startSec": 14.85,
+          "durSec": 18.64,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 50,
           "originY": 46,
-          "subtitle": "Imagine six thousand men gathered below those carved limestone steps! Athens invented people-power democracy, picking five hundred random jurors fairly—yet women, enslaved workers, and foreigners were completely shut out."
+          "subtitle": "Speakers stood on carved limestone steps before thousands of men. Athens invented democracy and chose 500 random citizens by fair draw. Yet women, enslaved workers, and foreign metics had no vote."
         },
         {
           "id": "b2",
@@ -459,14 +459,14 @@
           "sourceMeta": "Agora Museum, Athens",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 36.26,
-          "durSec": 15.16,
+          "startSec": 33.49,
+          "durSec": 18.75,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Look at these crisp Greek letters scratched onto a scrap of broken pot—an ostrakon! Whenever six thousand voters named a leader who felt too bossy, he had to leave Athens peacefully for ten years."
+          "subtitle": "Voters scratched risky leaders' names onto broken pot scraps called ostraka. If 6,000 ballots named one politician, he left Athens for ten peaceful years. Meanwhile, rich Athenian boys studied while girls wove at home."
         },
         {
           "id": "b3",
@@ -479,14 +479,14 @@
           "sourceMeta": "Mount Taygetos, Laconia",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 51.42,
-          "durSec": 16.66,
+          "startSec": 52.24,
+          "durSec": 17.23,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 30,
-          "subtitle": "Now cross the mountains to snowy Mount Taygetos and warrior Sparta! Ruled by two kings, Spartans forced conquered helots to farm. That left boys free to enter tough agoge barracks at age seven."
+          "subtitle": "Far inland beneath snowy Mount Taygetos lay warrior Sparta. Two kings ruled while conquered helot workers farmed the green valley. That freed Spartan boys to enter tough agoge barracks at age seven."
         },
         {
           "id": "b4",
@@ -499,14 +499,14 @@
           "sourceMeta": "Athens vs Sparta Chart",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 68.08,
-          "durSec": 17.2,
+          "startSec": 69.47,
+          "durSec": 16.81,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Compare life for children! Athenian boys learned reading and music while girls wove quietly indoors. Yet in strict Sparta, girls wrestled outdoors—and Spartan women even owned land!"
+          "subtitle": "Life for girls differed sharply too. Spartan girls raced and threw javelins outdoors, and Spartan women owned land. Athens traded silver owls and ruled the sea, while Sparta used iron bars on land."
         },
         {
           "id": "b5",
@@ -519,14 +519,14 @@
           "sourceMeta": "The Pnyx, Athens",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 85.28,
-          "durSec": 17.8,
+          "startSec": 86.28,
+          "durSec": 18.57,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Sea-trading Athens built noisy citizen democracy and glittering arts. Meanwhile, Spartan barracks forged Greece's toughest army—two rival city-states whose contrasts fascinated the ancient world."
+          "subtitle": "Athens prized citizen votes, art, and fast fleets, though many people lacked rights. Sparta built fierce soldiers with two kings and freer women. Both rival cities still relied on unfree workers."
         }
       ],
       "quickCheck": [
@@ -561,8 +561,8 @@
           "fb": "Exactly right! While men focused on military duty, strong Spartan women owned estates and managed family wealth."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_ancient_greece/l02_cinema.mp3?v=794e2f09",
-      "durationSec": 103.1
+      "audio": "/audio/visual_sheets/ks2_ancient_greece/l02_cinema.mp3?v=119c4f77",
+      "durationSec": 104.9
     },
     {
       "lessonId": "lesson_3",
@@ -701,13 +701,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 13.66,
+          "durSec": 13.87,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How did Greek gods inspire marble temples, myths, and the Olympic Games? Picture forty thousand cheering fans lining these grassy banks at ancient Olympia."
+          "subtitle": "How did Greek gods inspire marble temples, myths, and the Olympic Games? Grassy slopes at ancient Olympia once held 40,000 cheering fans."
         },
         {
           "id": "b1",
@@ -720,14 +720,14 @@
           "sourceMeta": "Ancient Olympia Stadium, Greece",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 13.66,
-          "durSec": 20.79,
+          "startSec": 13.87,
+          "durSec": 17.73,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 46,
           "originY": 52,
-          "subtitle": "Look at that long dusty rectangle framed in pale limestone blocks! Starting in 776 BC, the Olympics weren't just fun sports—every sprint, wrestle, and chariot race honoured Zeus atop snowy Mount Olympus."
+          "subtitle": "Pale stone borders frame the long dusty running track at Olympia. From 776 BC, games honoured Zeus and eleven gods on snowy Mount Olympus. Every race, wrestle, and chariot event was an act of worship."
         },
         {
           "id": "b2",
@@ -740,14 +740,14 @@
           "sourceMeta": "Sanctuary of Olympia",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 34.45,
-          "durSec": 18.01,
+          "startSec": 31.6,
+          "durSec": 16.74,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 30,
           "originY": 46,
-          "subtitle": "Right next door rose gleaming marble temples like Olympia's vast Temple of Zeus! Inside sat a giant gold-and-ivory statue of thunder-wielding Zeus, while priests roasted offerings outside to keep the twelve gods pleased."
+          "subtitle": "Beside the track stood Olympia's huge Temple of Zeus. Inside gleamed a 12-metre gold and ivory statue of the sky god. Priests burned offerings outside while pilgrims arrived from far across the sea."
         },
         {
           "id": "b3",
@@ -760,14 +760,14 @@
           "sourceMeta": "Sanctuary of Delphi, Phocis · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 52.46,
-          "durSec": 19.38,
+          "startSec": 48.34,
+          "durSec": 19.06,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 48,
-          "subtitle": "High above steep olive valleys stood mountain Delphi! City kings climbed cliffs to ask Apollo's priestess cryptic riddles. Meanwhile, Greek potters painted wild myths of Heracles and Odysseus onto clay jars."
+          "subtitle": "High in steep mountains sat the sacred shrine of Delphi. Leaders climbed cliffs to hear priestess Pythia share Apollo's tricky riddles. Back in cities, potters painted myths of Heracles and Odysseus on clay jars."
         },
         {
           "id": "b4",
@@ -780,14 +780,14 @@
           "sourceMeta": "Staatliche Antikensammlungen Munich",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 71.84,
-          "durSec": 17.77,
+          "startSec": 67.4,
+          "durSec": 18.34,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Feel the speed of these four runners leaning forward on a painted Greek amphora! Every four years a Sacred Truce paused battles so rivals could sprint barefoot—chasing glory and a simple wild-olive kotinos wreath."
+          "subtitle": "A black-figure amphora shows four barefoot runners sprinting flat out. Before every festival, a Sacred Truce paused battles so athletes travelled safely. Champions won a simple wild olive wreath called a kotinos."
         },
         {
           "id": "b5",
@@ -800,14 +800,14 @@
           "sourceMeta": "Ancient Olympia Stadium, Greece",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 89.61,
-          "durSec": 19.02,
+          "startSec": 85.74,
+          "durSec": 21.29,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Gleaming marble temples, Delphi's riddles, and painted hero vases united Greek imaginations. Every four years, the 776 BC Sacred Truce brought rival cities peacefully together at Olympia."
+          "subtitle": "Gleaming marble temples, Delphi's riddles, and painted hero vases united Greek minds. Faith inspired art and daring stories. From 776 BC, Olympia's Sacred Truce united rival cities in peace every four years."
         }
       ],
       "quickCheck": [
@@ -842,8 +842,8 @@
           "fb": "Exactly right! Greeks believed Apollo spoke through priestess Pythia at sacred mountain Delphi."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_ancient_greece/l03_cinema.mp3?v=bb316667",
-      "durationSec": 108.6
+      "audio": "/audio/visual_sheets/ks2_ancient_greece/l03_cinema.mp3?v=71830a02",
+      "durationSec": 107
     },
     {
       "lessonId": "lesson_4",
@@ -926,7 +926,7 @@
               "tone": "blue"
             },
             {
-              "kicker": "PLATEA LAND VICTORY (479 BC)",
+              "kicker": "PLATAEA LAND VICTORY (479 BC)",
               "title": "United Poleis Pushed Persia Back",
               "sub": "Athens, Sparta, and allies formed one Greek league to **liberate mainland Greece**",
               "tone": "green"
@@ -982,13 +982,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.71,
+          "durSec": 14.8,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How did tiny Greek city-states defeat the giant Persian Empire between 490 and 479 BC? Clever teamwork—and fast wooden warships like this Athenian trireme!"
+          "subtitle": "Between 490 and 479 BC, how did tiny Greek cities beat the giant Persian Empire? Teamwork and fast wooden trireme warships turned the tide."
         },
         {
           "id": "b1",
@@ -996,19 +996,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_ancient_greece/assets/olympias_wooden_greek_trireme.jpg",
-          "caption": "Zoom in on the staring painted eye and metal-plated battering ram below the bow.",
+          "caption": "Painted staring eye and metal-plated battering ram below the wooden bow.",
           "sourceTag": "Weapon Focus",
           "sourceMeta": "Hellenic Navy Trireme Olympias",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.71,
-          "durSec": 16.89,
+          "startSec": 14.8,
+          "durSec": 16.28,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 60,
           "originY": 56,
-          "subtitle": "Spot that painted staring eye and the heavy bronze ram jutting below the bow! Powered by one hundred and seventy rowers in three stacked tiers, Greek triremes acted like human-powered torpedoes."
+          "subtitle": "A painted eye stares from the wooden bow above a heavy bronze ram. Three tiers of 170 oarsmen powered each sleek trireme. Rowers surged forward to smash enemy hulls below the water."
         },
         {
           "id": "b2",
@@ -1021,14 +1021,14 @@
           "sourceMeta": "Cabinet des Médailles Vase, Paris",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 33.6,
-          "durSec": 14.85,
+          "startSec": 31.08,
+          "durSec": 20.58,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 44,
-          "subtitle": "Back on land in 490 BC, Persian King Darius invaded Marathon bay. Citizen hoplites just like these locked bronze shields in a tight phalanx, smashing Darius back to his ships!"
+          "subtitle": "At Marathon in 490 BC, Persian King Darius invaded Athens's coast. Wearing 30 kilograms of kit, Greek hoplites locked shields in a tight phalanx. Their spears won the day, and Pheidippides ran 26 miles home."
         },
         {
           "id": "b3",
@@ -1041,14 +1041,14 @@
           "sourceMeta": "1816 Thermopylae Print (Public Domain)",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 48.45,
-          "durSec": 18.56,
+          "startSec": 51.66,
+          "durSec": 19.79,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 46,
-          "subtitle": "Ten years later, Persian King Xerxes marched with a vast army! At this tight pass between cliffs and waves—Thermopylae—Spartan King Leonidas and three hundred Spartans held the gap for three heroic days."
+          "subtitle": "In 480 BC, Persian King Xerxes marched south with a huge army. At Thermopylae, cliffs squeezed the road beside the sea. Even when betrayed, Spartan King Leonidas and 300 Spartans held out for three days."
         },
         {
           "id": "b4",
@@ -1061,14 +1061,14 @@
           "sourceMeta": "Strait of Salamis 1910 Print",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 67.01,
-          "durSec": 21.94,
+          "startSec": 71.45,
+          "durSec": 20.69,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 44,
           "originY": 56,
-          "subtitle": "Clever Athenian leader Themistocles lured Persia's giant navy right into this tight Strait of Salamis! Trapped in cramped shallow lanes, huge Persian warships crashed while nimble Greek triremes rammed them clean—winning Greek freedom by 479 BC."
+          "subtitle": "Athenian leader Themistocles lured huge Persian ships into the narrow Strait of Salamis. Cramped waters caused enemy galleys to crash while fast triremes rammed them. By 479 BC at Plataea, united Greeks won freedom."
         },
         {
           "id": "b5",
@@ -1081,14 +1081,14 @@
           "sourceMeta": "Hellenic Navy Trireme Olympias",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 88.95,
-          "durSec": 18.13,
+          "startSec": 92.14,
+          "durSec": 21.12,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Locked phalanx shields at Marathon, brave delays at Thermopylae, and trireme rams at Salamis won the war. Standing together, rival poleis beat Persia and launched Greece's Golden Age."
+          "subtitle": "Phalanx shields at Marathon and brave stands at Thermopylae slowed Persia's attack. Tight passes and Salamis Strait trapped enemy numbers. Uniting from 490 to 479 BC saved Greece and launched Athens's Golden Age."
         }
       ],
       "quickCheck": [
@@ -1123,8 +1123,8 @@
           "fb": "Exactly right! Cramped shallow water trapped big Persian vessels right where agile Greek triremes excelled."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_ancient_greece/l04_cinema.mp3?v=4a8bdc83",
-      "durationSec": 107.1
+      "audio": "/audio/visual_sheets/ks2_ancient_greece/l04_cinema.mp3?v=00523108",
+      "durationSec": 113.3
     },
     {
       "lessonId": "lesson_5",
@@ -1263,13 +1263,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.47,
+          "durSec": 15.44,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How did Greek thinkers, doctors, and writers change human knowledge? Climb the sunny curved steps of Epidaurus—where fourteen thousand spectators listened without a single microphone."
+          "subtitle": "How did Greek thinkers, doctors, and writers change human knowledge? At Epidaurus, 14,000 people filled a curved hillside theatre with no microphones."
         },
         {
           "id": "b1",
@@ -1282,14 +1282,14 @@
           "sourceMeta": "Ancient Theatre of Epidaurus",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.47,
-          "durSec": 15.33,
+          "startSec": 15.44,
+          "durSec": 17.79,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 48,
           "originY": 44,
-          "subtitle": "Look up those neatly sloped limestone benches! Architects curved the stone bowl so dropping a coin rings clear up top. Poor and rich citizens watched tragedies and hilarious comedies alike."
+          "subtitle": "Fifty-five curved stone rows carried even a whispered line right to the back row. Poor and rich citizens watched sad tragedies and funny comedies. Whole towns met there to think and laugh together."
         },
         {
           "id": "b2",
@@ -1302,14 +1302,14 @@
           "sourceMeta": "Metropolitan Museum of Art (Public Domain)",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.8,
-          "durSec": 14.56,
+          "startSec": 33.23,
+          "durSec": 16.09,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Stare at the wide open mouth on this terracotta theatre mask! Even in the highest rows, bold mask swaps let two male actors play gods, queens, and monsters."
+          "subtitle": "A clay theatre mask shows huge eyeholes and a megaphone mouth. Just two or three male actors played every part, even queens and gods. Swapping painted masks made moods clear from far away."
         },
         {
           "id": "b3",
@@ -1322,14 +1322,14 @@
           "sourceMeta": "Ancient Agora, Athens",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 46.36,
-          "durSec": 14.72,
+          "startSec": 49.32,
+          "durSec": 18.72,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 60,
           "originY": 28,
-          "subtitle": "Beneath these Agora temples walked barefoot philosopher Socrates, asking citizens 'Why do you believe that?' Plato opened his Academy, while Aristotle sorted plants, sea creatures, and stars."
+          "subtitle": "Near Athens's shady Agora temples walked barefoot thinker Socrates. He asked sharp questions so citizens tested old beliefs. His pupil Plato built the first Academy, while Aristotle sorted plants and animals."
         },
         {
           "id": "b4",
@@ -1342,14 +1342,14 @@
           "sourceMeta": "Asclepieion, Island of Kos",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 61.08,
-          "durSec": 18.21,
+          "startSec": 68.04,
+          "durSec": 18.5,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 50,
-          "subtitle": "Walk up the sunlit terraces of Kos! Doctor Hippocrates watched real symptoms instead of blaming angry gods, writing the Hippocratic Oath. Nearby, Euclid proved geometry while Archimedes shouted 'Eureka!'"
+          "subtitle": "On sunny Kos, doctor Hippocrates watched real symptoms instead of blaming angry gods. His Hippocratic Oath still guides fair care today. Euclid proved triangle rules, while Archimedes shouted 'Eureka!' over floating levers."
         },
         {
           "id": "b5",
@@ -1362,14 +1362,14 @@
           "sourceMeta": "Ancient Theatre of Epidaurus",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 79.29,
-          "durSec": 16.9,
+          "startSec": 86.54,
+          "durSec": 19.95,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "From Epidaurus tragedies and Agora debates to bedside patient notes and geometry triangles—Greeks sparked inquiry. Ancient Greece taught the world to ask why and prove every idea."
+          "subtitle": "Stone theatres and clay masks let 14,000 people learn together. Agora thinkers asked why instead of guessing. Patient notes, shape proofs, and levers built lasting rules for modern science."
         }
       ],
       "quickCheck": [
@@ -1404,8 +1404,8 @@
           "fb": "Exactly right! Their love of questioning and careful evidence helped spark modern science and schooling."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_ancient_greece/l05_cinema.mp3?v=f2c109d9",
-      "durationSec": 96.2
+      "audio": "/audio/visual_sheets/ks2_ancient_greece/l05_cinema.mp3?v=b33bb7b1",
+      "durationSec": 106.5
     },
     {
       "lessonId": "lesson_6",
@@ -1544,13 +1544,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.97,
+          "durSec": 12.88,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "How did Alexander the Great spread Greek ideas that still shape our world today? Look at thousands of tiny mosaic stones capturing the unbeaten young king."
+          "subtitle": "How did Alexander spread Greek ideas that still shape our world today? Tiny mosaic stones from Pompeii show the unbeaten young king in battle."
         },
         {
           "id": "b1",
@@ -1563,14 +1563,14 @@
           "sourceMeta": "Pompeii Alexander Mosaic, Naples",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.97,
-          "durSec": 17.62,
+          "startSec": 12.88,
+          "durSec": 17.71,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 52,
           "originY": 42,
-          "subtitle": "Focus on young Alexander gripping his warhorse Bucephalus! Taught by Aristotle in Macedon, Alexander led armies across Egypt, Persia, and India. Twenty new Alexandrias blended Greek and eastern worlds."
+          "subtitle": "Young Alexander rides his wild warhorse Bucephalus straight into battle. Taught by Aristotle in Macedon, he never lost a fight in eleven years. Twenty new Alexandrias mixed Greek and eastern ways."
         },
         {
           "id": "b2",
@@ -1583,14 +1583,14 @@
           "sourceMeta": "Library of Celsus, Ephesus · CC BY-SA 3.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 33.59,
-          "durSec": 20.51,
+          "startSec": 30.59,
+          "durSec": 19.21,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 48,
-          "subtitle": "Standing under grand Greek-style marble columns, Hellenistic cities prized learning! In Egyptian Alexandria, a Great Library collected hundreds of thousands of scrolls. Even after conquering Greece in 146 BC, Romans copied Greek learning."
+          "subtitle": "Grand Greek marble columns rose above ancient city libraries. In Egypt's Alexandria, scholars filled a Great Library beside the Pharos Lighthouse. When Rome took Greece in 146 BC, Romans still copied Greek books."
         },
         {
           "id": "b3",
@@ -1603,14 +1603,14 @@
           "sourceMeta": "Oxyrhynchus Papyri, Penn Museum",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 54.1,
-          "durSec": 13.11,
+          "startSec": 49.8,
+          "durSec": 18.77,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 74,
           "originY": 64,
-          "subtitle": "Look closely at the ink squares sketched on this fragile papyrus scrap! It preserves Euclid's geometry textbook from Alexandria—a maths guide students still use today."
+          "subtitle": "Ink squares on a frail papyrus scrap preserve Euclid's maths book from Alexandria. Scholars there measured Earth's curve and taught rules used for 2,000 years. Later, Baghdad scholars saved and built on Greek scrolls."
         },
         {
           "id": "b4",
@@ -1623,14 +1623,14 @@
           "sourceMeta": "Panathenaic Stadium, Athens",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 67.21,
-          "durSec": 19.05,
+          "startSec": 68.57,
+          "durSec": 19.6,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
           "originY": 62,
-          "subtitle": "Gleaming inside modern Athens sits this horseshoe of white marble! In 1896, fourteen nations revived the Modern Olympic Games right here. Even English words like school, planet, and history hail from Greece."
+          "subtitle": "In Athens sits the gleaming white marble Panathenaic Stadium. In 1896, fourteen nations restarted the Modern Olympic Games on its track. Voting juries, stone columns, and words like school and planet also echo Greece."
         },
         {
           "id": "b5",
@@ -1643,14 +1643,14 @@
           "sourceMeta": "Pompeii Alexander Mosaic, Naples",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 86.26,
-          "durSec": 18.47,
+          "startSec": 88.17,
+          "durSec": 18.64,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Alexander carried Greek books from Egypt to India—and even after Rome conquered Greece, ideas endured. Alexandria's scrolls, democracy, triangles, and the Olympics still shape your world today."
+          "subtitle": "Alexander spread Greek books from Egypt to India, outlasting Rome's 146 BC rule. Great libraries saved timeless ideas in maths and medicine. Democracy, English words, and the Olympics keep Greece alive today."
         }
       ],
       "quickCheck": [
@@ -1685,8 +1685,8 @@
           "fb": "Exactly right! Inspired by ancient Olympia, the 1896 Athens Games launched today's global Olympic tradition."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_ancient_greece/l06_cinema.mp3?v=55e1df45",
-      "durationSec": 104.7
+      "audio": "/audio/visual_sheets/ks2_ancient_greece/l06_cinema.mp3?v=147d5773",
+      "durationSec": 106.8
     }
   ]
 }

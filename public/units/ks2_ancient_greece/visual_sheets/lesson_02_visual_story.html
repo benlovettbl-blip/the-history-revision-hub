@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Carved limestone speaker's steps on Athens's rocky Pnyx Assembly hill.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Sea-trading Athens invented citizen democracy and prized arts, while warrior Sparta trained boys in agoge barracks from age seven and gave women greater freedom.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:43</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:45</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"People-Power in Athens","date":"From c. 508 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">THE PNYX ASSEMBLY<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Democracy<\/div>\n          <div class=\"sg-hero-sub\">Adult <strong class=\"sg-em\">male citizens<\/strong> voted directly on wars, grain ships, and laws forty times a year<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">500 Random Citizens:<\/strong> chosen fairly using stone ball-drop slots in a kleroterion machine<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Strictly Limited:<\/strong> women, enslaved people, and foreign metics had zero vote<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Clay Shard Ballots","date":"5th Century BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">OSTRAKON EXILE VOTES<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">10 Years<\/div>\n          <div class=\"sg-hero-sub\">Citizens scratched a <strong class=\"sg-em\">dangerous politician's name<\/strong> onto broken pot shards<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · SCRATCHED IN CLAY<\/div>\n                <div class=\"sg-action-title\">Protect Democracy From Dictators<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">If six thousand ostraka named one leader, he left Athens <strong class=\"sg-em\">for ten peaceful years<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · SCHOOLROOMS &amp; HOME<\/div>\n                <div class=\"sg-action-title\">Poetry for Boys, Weaving for Girls<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Wealthy Athenian boys read Homer while girls mostly <strong class=\"sg-em\">stayed indoors learning crafts<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Warrior Sparta","date":"c. 600–430 BC","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MOUNT TAYGETOS VALLEY<\/div>\n        <div class=\"sg-title\">Two Kings &amp; Helot Farmworkers<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Conquered <strong class=\"sg-em\">helot workers<\/strong> farmed Sparta's valley so citizens drilled full-time<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">AGE-7 AGOGE BARRACKS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Barefoot Drills &amp; Courage<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Boys slept on river reeds, wore one thin cloak, and trained to <strong class=\"sg-em\">never retreat<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Two Very Different Worlds","date":"c. 508–430 BC","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">GIRLHOOD &amp; FREEDOM<\/div>\n              <div class=\"sg-strip-title\">Spartan Women Owned Land<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Spartan girls raced and threw javelins outdoors, whereas <strong class=\"sg-em\">Athenian women couldn't own property<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TRADE VS IRON BARS<\/div>\n              <div class=\"sg-strip-title\">Silver Owls vs Heavy Iron Spits<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Athens minted famous silver coins; Sparta banned gold luxury to stay <strong class=\"sg-em\">tough and equal<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SEA VS LAND POWER<\/div>\n              <div class=\"sg-strip-title\">300 Triremes vs Best Shield Wall<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Athens ruled the waves while Sparta fielded <strong class=\"sg-em\">Greece's fiercest land soldiers<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ATHENS STRENGTH<\/div>\n                <div class=\"sg-tri-title\">Citizen Votes, Art &amp; Fleets<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Open debate sparked <strong class=\"sg-em\">theatre and philosophy<\/strong>, though women and enslaved people were excluded<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">DEMOCRACY<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SPARTA STRENGTH<\/div>\n                <div class=\"sg-tri-title\">Army Discipline &amp; Women's Rights<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Strict agoge drills built unbeatable soldiers while <strong class=\"sg-em\">Spartan women managed estates<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">2 KINGS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">UNFAIR FOUNDATIONS<\/div>\n                <div class=\"sg-tri-title\">Both Relied on Unfree Workers<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Athens's markets and Sparta's armies both depended on <strong class=\"sg-em\">enslaved or conquered labour<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">TWO RIVAL WAYS<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Sea-trading Athens invented citizen democracy and prized arts, while warrior Sparta trained boys in agoge barracks from age seven and gave women greater freedom.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"People-Power in Athens","date":"From c. 508 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">THE PNYX ASSEMBLY<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Democracy<\/div>\n          <div class=\"sg-hero-sub\">Adult <strong class=\"sg-em\">male citizens<\/strong> voted directly on wars, grain ships, and laws forty times a year<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">500 Random Citizens:<\/strong> chosen fairly using stone ball-drop slots in a kleroterion machine<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Strictly Limited:<\/strong> women, enslaved people, and foreign metics had zero vote<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Clay Shard Ballots","date":"5th Century BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">OSTRAKON EXILE VOTES<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">10 Years<\/div>\n          <div class=\"sg-hero-sub\">Citizens scratched a <strong class=\"sg-em\">dangerous politician's name<\/strong> onto broken pot shards<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · SCRATCHED IN CLAY<\/div>\n                <div class=\"sg-action-title\">Protect Democracy From Dictators<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">If six thousand ostraka named one leader, he left Athens <strong class=\"sg-em\">for ten peaceful years<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · SCHOOLROOMS &amp; HOME<\/div>\n                <div class=\"sg-action-title\">Poetry for Boys, Weaving for Girls<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Wealthy Athenian boys read Homer while girls mostly <strong class=\"sg-em\">stayed indoors learning crafts<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Warrior Sparta","date":"c. 600–430 BC","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MOUNT TAYGETOS VALLEY<\/div>\n        <div class=\"sg-title\">Two Kings &amp; Helot Farmworkers<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Conquered <strong class=\"sg-em\">helot workers<\/strong> farmed Sparta's valley so citizens drilled full-time<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">AGE-7 AGOGE BARRACKS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Barefoot Drills &amp; Courage<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Boys slept on river reeds, wore one thin cloak, and trained to <strong class=\"sg-em\">never retreat<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Two Very Different Worlds","date":"c. 508–430 BC","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">GIRLHOOD &amp; FREEDOM<\/div>\n              <div class=\"sg-strip-title\">Spartan Women Owned Land<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Spartan girls raced and threw javelins outdoors, whereas <strong class=\"sg-em\">Athenian women couldn't own property<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TRADE VS IRON BARS<\/div>\n              <div class=\"sg-strip-title\">Silver Owls vs Heavy Iron Spits<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Athens minted famous silver coins; Sparta banned gold luxury to stay <strong class=\"sg-em\">tough and equal<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SEA VS LAND POWER<\/div>\n              <div class=\"sg-strip-title\">300 Triremes vs Best Shield Wall<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Athens ruled the waves while Sparta fielded <strong class=\"sg-em\">Greece's fiercest land soldiers<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ATHENS STRENGTH<\/div>\n                <div class=\"sg-tri-title\">Citizen Votes, Art &amp; Fleets<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Open debate sparked <strong class=\"sg-em\">theatre and philosophy<\/strong>, though women and enslaved people were excluded<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">DEMOCRACY<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SPARTA STRENGTH<\/div>\n                <div class=\"sg-tri-title\">Army Discipline &amp; Women's Rights<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Strict agoge drills built unbeatable soldiers while <strong class=\"sg-em\">Spartan women managed estates<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">2 KINGS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">UNFAIR FOUNDATIONS<\/div>\n                <div class=\"sg-tri-title\">Both Relied on Unfree Workers<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Athens's markets and Sparta's armies both depended on <strong class=\"sg-em\">enslaved or conquered labour<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">TWO RIVAL WAYS<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"From c. 508 BC","num":"People-Power on the Pnyx","lbl":"500 Random Jurors & Ostrakon Shard Votes","img":"/units/ks2_ancient_greece/assets/erechtheion_caryatid_porch.jpg","html":"Around 508 BC, male citizens in <strong>Athens<\/strong> invented <strong>direct democracy<\/strong> and voted on the rocky Pnyx hill. Yet women, enslaved people, and foreign <strong>metics<\/strong> were shut out from voting."},{"beatIdx":3,"date":"From Age 7","num":"Sparta's Tough Agoge Barracks","lbl":"2 Kings, Helot Farms & Age-7 Army Drills","img":"/units/ks2_ancient_greece/assets/sparta_valley_mount_taygetos.jpg","html":"Ruled by <strong>two kings<\/strong>, Sparta used conquered <strong>helot farmworkers<\/strong> so citizen men trained full-time for war. At age seven, barefoot boys entered harsh <strong>agoge barracks<\/strong> and slept on river reeds."},{"beatIdx":4,"date":"5th Century BC","num":"Schoolrooms vs Outdoor Sport","lbl":"Athenian Tutors vs Spartan Women Landowners","img":"/units/ks2_ancient_greece/assets/athens_vs_sparta_comparison_ks2.png","html":"Wealthy <strong>Athenian boys<\/strong> studied reading, music, and poetry while girls learned weaving indoors. Meanwhile, <strong>Spartan girls<\/strong> wrestled and threw javelins outdoors, and <strong>Spartan women<\/strong> owned land themselves."},{"beatIdx":5,"date":"c. 508–430 BC","num":"Votes & Art vs Army Order","lbl":"Sea-Trading Democracy vs Land Army Power","img":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","html":"Sea-trading Athens prized <strong>citizen debates<\/strong>, silver coins, and marble art, though women lacked rights. Landlocked Sparta rejected luxury for <strong>strict army discipline<\/strong>, yet gave women far <strong>greater freedom<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ancient_greece","lessonId":"lesson_2","stepNum":2,"stepTotal":6,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ancient_greece/l02_cinema.mp3?v=794e2f09","durationSec":103.1,"beats":[{"id":"b0","label":"1. Voting Hill in Athens","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","caption":"Carved limestone speaker's steps on Athens's rocky Pnyx Assembly hill.","sourceTag":"Democracy Site","sourceMeta":"The Pnyx, Athens","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":17.96,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How different was daily life in democratic Athens and warrior Sparta? Around 508 BC, Athenian citizens climbed this rocky hillside to vote directly on every law."},{"id":"b1","label":"2. Voices on the Pnyx","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","caption":"Close-up of the stone Bema where Athenian citizens stood to address six thousand voters.","sourceTag":"Speaker Steps","sourceMeta":"The Pnyx, Athens","graphicIdx":0,"graphicPart":null,"startSec":17.96,"durSec":18.3,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":50,"originY":46,"subtitle":"Imagine six thousand men gathered below those carved limestone steps! Athens invented people-power democracy, picking five hundred random jurors fairly—yet women, enslaved workers, and foreigners were completely shut out."},{"id":"b2","label":"3. Broken-Pot Exile Votes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/athenian_ostrakon_cimon_shard.jpg","caption":"Greek pottery shard inscribed 'Cimon, son of Miltiades' from an Athenian exile ballot.","sourceTag":"Ballot Shard","sourceMeta":"Agora Museum, Athens","graphicIdx":1,"graphicPart":null,"startSec":36.26,"durSec":15.16,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":42,"subtitle":"Look at these crisp Greek letters scratched onto a scrap of broken pot—an ostrakon! Whenever six thousand voters named a leader who felt too bossy, he had to leave Athens peacefully for ten years."},{"id":"b3","label":"4. Sparta's Mountain Barracks","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/sparta_valley_mount_taygetos.jpg","caption":"Olive groves and snow-dusted peaks of Mount Taygetos overlooking Sparta's valley.","sourceTag":"Spartan Valley","sourceMeta":"Mount Taygetos, Laconia","graphicIdx":2,"graphicPart":null,"startSec":51.42,"durSec":16.66,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":30,"subtitle":"Now cross the mountains to snowy Mount Taygetos and warrior Sparta! Ruled by two kings, Spartans forced conquered helots to farm. That left boys free to enter tough agoge barracks at age seven."},{"id":"b4","label":"5. Schools, Women & Power","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/athens_vs_sparta_comparison_ks2.png","caption":"Side-by-side comparison of daily life, schools, women, and government in Athens and Sparta.","sourceTag":"City Comparison","sourceMeta":"Athens vs Sparta Chart","graphicIdx":3,"graphicPart":null,"startSec":68.08,"durSec":17.2,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":44,"subtitle":"Compare life for children! Athenian boys learned reading and music while girls wove quietly indoors. Yet in strict Sparta, girls wrestled outdoors—and Spartan women even owned land!"},{"id":"b5","label":"6. Freedom & Strict Order","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","caption":"Athens prized citizen debate and ships; Sparta prized iron discipline and freer women.","sourceTag":"Big Picture","sourceMeta":"The Pnyx, Athens","graphicIdx":4,"graphicPart":null,"startSec":85.28,"durSec":17.8,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Sea-trading Athens built noisy citizen democracy and glittering arts. Meanwhile, Spartan barracks forged Greece's toughest army—two rival city-states whose contrasts fascinated the ancient world."}]};
+    const TOUR_DATA = {"unitId":"ks2_ancient_greece","lessonId":"lesson_2","stepNum":2,"stepTotal":6,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ancient_greece/l02_cinema.mp3?v=119c4f77","durationSec":104.9,"beats":[{"id":"b0","label":"1. Voting Hill in Athens","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","caption":"Carved limestone speaker's steps on Athens's rocky Pnyx Assembly hill.","sourceTag":"Democracy Site","sourceMeta":"The Pnyx, Athens","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.85,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Around 508 BC, how different was life in democratic Athens and warrior Sparta? Athenian citizens climbed the rocky Pnyx hill to vote directly on laws."},{"id":"b1","label":"2. Voices on the Pnyx","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","caption":"Close-up of the stone Bema where Athenian citizens stood to address six thousand voters.","sourceTag":"Speaker Steps","sourceMeta":"The Pnyx, Athens","graphicIdx":0,"graphicPart":null,"startSec":14.85,"durSec":18.64,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":50,"originY":46,"subtitle":"Speakers stood on carved limestone steps before thousands of men. Athens invented democracy and chose 500 random citizens by fair draw. Yet women, enslaved workers, and foreign metics had no vote."},{"id":"b2","label":"3. Broken-Pot Exile Votes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/athenian_ostrakon_cimon_shard.jpg","caption":"Greek pottery shard inscribed 'Cimon, son of Miltiades' from an Athenian exile ballot.","sourceTag":"Ballot Shard","sourceMeta":"Agora Museum, Athens","graphicIdx":1,"graphicPart":null,"startSec":33.49,"durSec":18.75,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":42,"subtitle":"Voters scratched risky leaders' names onto broken pot scraps called ostraka. If 6,000 ballots named one politician, he left Athens for ten peaceful years. Meanwhile, rich Athenian boys studied while girls wove at home."},{"id":"b3","label":"4. Sparta's Mountain Barracks","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/sparta_valley_mount_taygetos.jpg","caption":"Olive groves and snow-dusted peaks of Mount Taygetos overlooking Sparta's valley.","sourceTag":"Spartan Valley","sourceMeta":"Mount Taygetos, Laconia","graphicIdx":2,"graphicPart":null,"startSec":52.24,"durSec":17.23,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":30,"subtitle":"Far inland beneath snowy Mount Taygetos lay warrior Sparta. Two kings ruled while conquered helot workers farmed the green valley. That freed Spartan boys to enter tough agoge barracks at age seven."},{"id":"b4","label":"5. Schools, Women & Power","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_greece/assets/athens_vs_sparta_comparison_ks2.png","caption":"Side-by-side comparison of daily life, schools, women, and government in Athens and Sparta.","sourceTag":"City Comparison","sourceMeta":"Athens vs Sparta Chart","graphicIdx":3,"graphicPart":null,"startSec":69.47,"durSec":16.81,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":44,"subtitle":"Life for girls differed sharply too. Spartan girls raced and threw javelins outdoors, and Spartan women owned land. Athens traded silver owls and ruled the sea, while Sparta used iron bars on land."},{"id":"b5","label":"6. Freedom & Strict Order","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg","caption":"Athens prized citizen debate and ships; Sparta prized iron discipline and freer women.","sourceTag":"Big Picture","sourceMeta":"The Pnyx, Athens","graphicIdx":4,"graphicPart":null,"startSec":86.28,"durSec":18.57,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Athens prized citizen votes, art, and fast fleets, though many people lacked rights. Sparta built fierce soldiers with two kings and freer women. Both rival cities still relied on unfree workers."}]};
     const QC = [{"q":"Who was allowed to vote on laws at Athens's Pnyx hillside Assembly?","opts":["Adult male Athenian citizens only","Every man, woman, and child in the city","Foreign merchants and enslaved workers"],"ans":0,"fb":"Spot on! Direct democracy let citizen men vote on laws, though women, foreigners, and enslaved people were excluded."},{"q":"At what age did Spartan boys leave home to enter harsh military training (the agoge)?","opts":["Age eighteen","Age seven","Age thirty"],"ans":1,"fb":"Yes! At age seven, Spartan boys joined strict barracks to train barefoot in courage, endurance, and spear fighting."},{"q":"Why did Spartan women often have far more independence than women in Athens?","opts":["Athens banned women from speaking Greek","Sparta had three hundred golden navy ships","Spartan girls trained outdoors in sports, spoke in public, and could own and manage land"],"ans":2,"fb":"Exactly right! While men focused on military duty, strong Spartan women owned estates and managed family wealth."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
