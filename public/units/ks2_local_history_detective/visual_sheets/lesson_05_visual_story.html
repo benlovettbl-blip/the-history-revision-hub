@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Port Sunlight stone War Memorial cross surrounded by bronze figures honouring local service.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Local War Memorials, Sir Fabian Ware’s equal 1917 Portland stone headstones, bronze plaques, and the 1911 Census let pupils trace one carved name back to a real street.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:30</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:18</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Graves Overseas","date":"After 1918","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">FAMILIES NEEDED A PLACE TO MOURN<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">100,000+<\/div>\n          <div class=\"sg-hero-sub\">Local <strong class=\"sg-em\">War Memorials<\/strong> raised across British villages and towns<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Buried Far Away:<\/strong> soldiers were laid to rest overseas where <strong class=\"sg-em\">they fell<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Brothers Side by Side:<\/strong> matching <strong class=\"sg-em\">carved surnames<\/strong> show family losses on one street<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Reading Crosses","date":"1914–1945","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CHISELLED DETAILS<\/div>\n              <div class=\"sg-strip-title\">Ranks &amp; Regiments<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Abbreviations like <strong class=\"sg-em\">Pte<\/strong> or <strong class=\"sg-em\">Sgt<\/strong> tell each soldier's role<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TWO LISTS<\/div>\n              <div class=\"sg-strip-title\">1914–1918 &amp; 1939–1945<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Second World War names were <strong class=\"sg-em\">added carefully<\/strong> beneath Great War rolls<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">RED POPPIES<\/div>\n              <div class=\"sg-strip-title\">Every November 11th<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Fresh <strong class=\"sg-em\">poppy wreaths<\/strong> keep local names alive across generations<\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Equality Forever","date":"1917 Rule","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SIR FABIAN WARE (1917)<\/div>\n        <div class=\"sg-title\">Commonwealth War Graves Commission<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Recorded <strong class=\"sg-em\">every grave location<\/strong> with no class or wealth divide<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">IDENTICAL WHITE STONE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Equal Portland Stone Headstones<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Generals and teenage <strong class=\"sg-em\">privates<\/strong> share the <strong class=\"sg-em\">exact same stone size<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Detective Chain","date":"4 Free Clues","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">STONE SURNAME → HOME ADDRESS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">1911 Census<\/div>\n          <div class=\"sg-hero-sub\">Match <strong class=\"sg-em\">carved stone names<\/strong> back to childhood terraces<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · MEDALS &amp; PLAQUES<\/div>\n                <div class=\"sg-action-title\">Bronze Memorial Penny<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Families kept <strong class=\"sg-em\">service medals<\/strong> and circular bronze plaques<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · CWGC + 1911 CENSUS<\/div>\n                <div class=\"sg-action-title\">Find Childhood Doors<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Free archives reveal <strong class=\"sg-em\">age, parents, street<\/strong>, and regimental badge<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 5 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">MEMORIALS<\/div>\n                <div class=\"sg-tri-title\">100,000+ Stone Crosses<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Honoured local villagers whose <strong class=\"sg-em\">graves lay far overseas<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1918–1945<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DIGNITY<\/div>\n                <div class=\"sg-tri-title\">Equal White Headstones<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Fabian Ware ensured <strong class=\"sg-em\">every fallen soldier<\/strong> received equal honour<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1917 RULE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NEIGHBOURS<\/div>\n                <div class=\"sg-tri-title\">Street Back to History<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">CWGC records, <strong class=\"sg-em\">medals<\/strong>, and the <strong class=\"sg-em\">1911 Census<\/strong> turn initials into people<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">LOCAL HEROES<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Local War Memorials, Sir Fabian Ware’s equal 1917 Portland stone headstones, bronze plaques, and the 1911 Census let pupils trace one carved name back to a real street.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Graves Overseas","date":"After 1918","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">FAMILIES NEEDED A PLACE TO MOURN<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">100,000+<\/div>\n          <div class=\"sg-hero-sub\">Local <strong class=\"sg-em\">War Memorials<\/strong> raised across British villages and towns<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Buried Far Away:<\/strong> soldiers were laid to rest overseas where <strong class=\"sg-em\">they fell<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Brothers Side by Side:<\/strong> matching <strong class=\"sg-em\">carved surnames<\/strong> show family losses on one street<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Reading Crosses","date":"1914–1945","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CHISELLED DETAILS<\/div>\n              <div class=\"sg-strip-title\">Ranks &amp; Regiments<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Abbreviations like <strong class=\"sg-em\">Pte<\/strong> or <strong class=\"sg-em\">Sgt<\/strong> tell each soldier's role<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TWO LISTS<\/div>\n              <div class=\"sg-strip-title\">1914–1918 &amp; 1939–1945<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Second World War names were <strong class=\"sg-em\">added carefully<\/strong> beneath Great War rolls<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">RED POPPIES<\/div>\n              <div class=\"sg-strip-title\">Every November 11th<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Fresh <strong class=\"sg-em\">poppy wreaths<\/strong> keep local names alive across generations<\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Equality Forever","date":"1917 Rule","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SIR FABIAN WARE (1917)<\/div>\n        <div class=\"sg-title\">Commonwealth War Graves Commission<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Recorded <strong class=\"sg-em\">every grave location<\/strong> with no class or wealth divide<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">IDENTICAL WHITE STONE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Equal Portland Stone Headstones<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Generals and teenage <strong class=\"sg-em\">privates<\/strong> share the <strong class=\"sg-em\">exact same stone size<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Detective Chain","date":"4 Free Clues","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">STONE SURNAME → HOME ADDRESS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">1911 Census<\/div>\n          <div class=\"sg-hero-sub\">Match <strong class=\"sg-em\">carved stone names<\/strong> back to childhood terraces<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · MEDALS &amp; PLAQUES<\/div>\n                <div class=\"sg-action-title\">Bronze Memorial Penny<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Families kept <strong class=\"sg-em\">service medals<\/strong> and circular bronze plaques<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · CWGC + 1911 CENSUS<\/div>\n                <div class=\"sg-action-title\">Find Childhood Doors<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Free archives reveal <strong class=\"sg-em\">age, parents, street<\/strong>, and regimental badge<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 5 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">MEMORIALS<\/div>\n                <div class=\"sg-tri-title\">100,000+ Stone Crosses<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Honoured local villagers whose <strong class=\"sg-em\">graves lay far overseas<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1918–1945<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DIGNITY<\/div>\n                <div class=\"sg-tri-title\">Equal White Headstones<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Fabian Ware ensured <strong class=\"sg-em\">every fallen soldier<\/strong> received equal honour<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1917 RULE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NEIGHBOURS<\/div>\n                <div class=\"sg-tri-title\">Street Back to History<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">CWGC records, <strong class=\"sg-em\">medals<\/strong>, and the <strong class=\"sg-em\">1911 Census<\/strong> turn initials into people<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">LOCAL HEROES<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1918–1945","num":"100,000+ Local War Memorials","lbl":"1914–1918 & 1939–1945 Rolls","img":"/units/ks2_local_history_detective/assets/l5_p1_poppy_wreaths_cenotaph_remembrance.jpg","html":"Because graves lay overseas, every town and village carved local <strong>surnames<\/strong>—often <strong>brothers<\/strong> side by side—onto stone crosses honoured with <strong>poppies<\/strong>."},{"beatIdx":3,"date":"1917–1922","num":"1917 Equal White Headstones","lbl":"Sir Fabian Ware • White Portland Stone","img":"/units/ks2_local_history_detective/assets/l5_p2_cwgc_cemetery_portland_headstones.jpg","html":"Founded in <strong>1917<\/strong> by <strong>Fabian Ware<\/strong>, War Graves cemeteries gave generals and teenage privates identical white <strong>Portland stone<\/strong> headstones."},{"beatIdx":4,"date":"1919–Today","num":"From Stone Cross to Home Street","lbl":"CWGC + Plaques + Medals + 1911 Census","img":"/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg","html":"Matching free <strong>CWGC registers<\/strong>, bronze <strong>Memorial Plaques<\/strong>, medals, and the <strong>1911 Census<\/strong> traces one soldier back to a local street."},{"beatIdx":5,"date":"1914–Present","num":"World History on One Local Street","lbl":"Every Carved Name Was a Neighbour","img":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","html":"Respectful detective work turns carved stone initials back into <strong>real sons, daughters, and neighbours<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_local_history_detective","lessonId":"lesson_5","stepNum":5,"stepTotal":6,"lessonIndex":4,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_local_history_detective/l05_cinema.mp3?v=3632fc7d","durationSec":90.3,"beats":[{"id":"b0","label":"1. Village Crosses","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","caption":"Port Sunlight stone War Memorial cross surrounded by bronze figures honouring local service.","sourceTag":"War Memorial","sourceMeta":"Port Sunlight Memorial","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.57,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Nearly every British town and village square holds a stone War Memorial carved with local surnames. How can those quiet stones and Commonwealth records trace one soldier's story?"},{"id":"b1","label":"2. Carved Surnames","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","caption":"Close view of carved stone cross and bronze soldiers standing guard over local casualty rolls.","sourceTag":"Close Eye","sourceMeta":"Port Sunlight Memorial","graphicIdx":0,"graphicPart":null,"startSec":15.57,"durSec":15.73,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":46,"subtitle":"Look closely at these tall stone pillars! After 1918, communities built over 100,000 memorials because soldiers were buried overseas, often showing brothers side by side."},{"id":"b2","label":"3. Poppies & Rolls","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l5_p1_poppy_wreaths_cenotaph_remembrance.jpg","caption":"Garstang carved stone War Memorial flanked by bright red poppy wreaths for both World Wars.","sourceTag":"Remembrance","sourceMeta":"Garstang War Memorial · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":31.3,"durSec":15.28,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Red poppy wreaths gather here every November! Local detectives check carved ranks like Private alongside 1914 and 1939 dates to link neighbours to national history."},{"id":"b3","label":"4. Equal White Stones","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/l5_p2_cwgc_cemetery_portland_headstones.jpg","caption":"Rows of identical white Portland stone Commonwealth War Graves headstones marking equality in death.","sourceTag":"1917 Equality","sourceMeta":"CWGC Cemetery Record · CC BY 2.0","graphicIdx":2,"graphicPart":null,"startSec":46.58,"durSec":15.48,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":50,"subtitle":"In 1917, Fabian Ware made a bold promise: generals and teenage privates would share identical white Portland stone headstones! Every name stands equal in Commonwealth cemeteries."},{"id":"b4","label":"5. Medals & 1911 Census","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg","caption":"First World War trio of 1914–15 Star, British War Medal, and Victory Medal edged with soldier details.","sourceTag":"Service Trio","sourceMeta":"Great War Medal Archive · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":62.06,"durSec":14.77,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":46,"subtitle":"Look along a medal rim for stamped service numbers and regiments! Pairing free CWGC registers with medals and the 1911 Census locates a soldier's childhood street."},{"id":"b5","label":"6. Neighbours Remembered","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","caption":"Local stone memorial reminding communities that world events touched ordinary streets.","sourceTag":"Full Scene","sourceMeta":"Port Sunlight Memorial","graphicIdx":4,"graphicPart":null,"startSec":76.83,"durSec":13.44,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"World history never happened far away from your street! Careful detective work turns carved stone initials back into real sons, daughters, and neighbours worth remembering."}]};
+    const TOUR_DATA = {"unitId":"ks2_local_history_detective","lessonId":"lesson_5","stepNum":5,"stepTotal":6,"lessonIndex":4,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_local_history_detective/l05_cinema.mp3?v=968fff1c","durationSec":77.9,"beats":[{"id":"b0","label":"1. Village Crosses","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","caption":"Port Sunlight stone War Memorial cross surrounded by bronze figures honouring local service.","sourceTag":"War Memorial","sourceMeta":"Port Sunlight Memorial","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":10.8,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How can War Memorials and Commonwealth records trace one soldier's story? Bronze figures guard a tall stone cross in a town square."},{"id":"b1","label":"2. Carved Surnames","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","caption":"Close view of carved stone cross and bronze soldiers standing guard over local casualty rolls.","sourceTag":"Close Eye","sourceMeta":"Port Sunlight Memorial","graphicIdx":0,"graphicPart":null,"startSec":10.8,"durSec":14.52,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":46,"subtitle":"After 1918, British towns raised over 100,000 stone memorials. Fallen soldiers lay buried overseas, so families honoured local surnames carved at home."},{"id":"b2","label":"3. Poppies & Rolls","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l5_p1_poppy_wreaths_cenotaph_remembrance.jpg","caption":"Garstang carved stone War Memorial flanked by bright red poppy wreaths for both World Wars.","sourceTag":"Remembrance","sourceMeta":"Garstang War Memorial · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":25.32,"durSec":13.87,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":52,"subtitle":"Red poppy wreaths line stone panels every November. Carved ranks like Private sit beside 1914 and 1939 dates from two world wars."},{"id":"b3","label":"4. Equal White Stones","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/l5_p2_cwgc_cemetery_portland_headstones.jpg","caption":"Rows of identical white Portland stone Commonwealth War Graves headstones marking equality in death.","sourceTag":"1917 Equality","sourceMeta":"CWGC Cemetery Record · CC BY 2.0","graphicIdx":2,"graphicPart":null,"startSec":39.19,"durSec":13.55,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":50,"subtitle":"In 1917, Sir Fabian Ware made an equal promise. Generals and teenage privates share identical white Portland stone headstones across Commonwealth cemeteries."},{"id":"b4","label":"5. Medals & 1911 Census","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg","caption":"First World War service medals, including the Military Medal and 1914–15 Star, edged with soldier details.","sourceTag":"Service Trio","sourceMeta":"Great War Medal Archive · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":52.74,"durSec":11.81,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":40,"subtitle":"Service numbers and regiments sit stamped along medal rims. Pairing free CWGC records with medals and the 1911 Census finds a home street."},{"id":"b5","label":"6. Neighbours Remembered","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg","caption":"Local stone memorial reminding communities that world events touched ordinary streets.","sourceTag":"Full Scene","sourceMeta":"Port Sunlight Memorial","graphicIdx":4,"graphicPart":null,"startSec":64.55,"durSec":13.31,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"World history touched ordinary British streets. Careful detective work turns carved stone initials back into real sons, daughters, and neighbours."}]};
     const QC = [{"q":"Why did towns across Britain build over 100,000 War Memorials after 1918?","opts":["To mark county borders for steam trains","Because soldiers were buried overseas and families needed a local place to remember","To advertise bronze coin factories"],"ans":1,"fb":"Because fallen soldiers were buried abroad near battlefields, communities built local memorials for families to mourn."},{"q":"What special equality rule did Sir Fabian Ware create for Commonwealth War Graves cemeteries?","opts":["Every fallen soldier receives an identical white Portland stone headstone regardless of rank","Only generals receive names carved in stone","Headstones are painted different bright colours by trade"],"ans":0,"fb":"Wealth and military rank made no difference: generals and ordinary privates lie beneath identical white headstones."},{"q":"Which four records link a carved memorial name back to a local house?","opts":["Ghost signs, Roman milestones, Tudor beams, and Domesday oak","CWGC registers, Memorial Plaques, medals, and the 1911 Census","Turnpike tolls, Decimal shillings, and ration books"],"ans":1,"fb":"Matching CWGC entries, Memorial Plaques, medals, and the 1911 Census traces one soldier straight to their home street."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

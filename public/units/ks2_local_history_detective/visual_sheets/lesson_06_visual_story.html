@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Historic red-brick Strutt North Mill overlooking the River Derwent in Belper, protected as world heritage.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Oral history interviews, archive photos, Octavia Hill’s 1895 National Trust, Blue Plaques, and 1947 Listed Buildings empower pupils to protect and share local heritage anywhere in Britain.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:29</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:23</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Saved From Bulldozers","date":"1895–Present","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PEOPLE FOUGHT TO KEEP LOCAL STORIES<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Living Past<\/div>\n          <div class=\"sg-hero-sub\">Spoken memories and <strong class=\"sg-em\">conservation laws<\/strong> save everyday heritage<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Open Questions:<\/strong> ask *'What did the high street smell and sound like?'*—never just yes/no<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Cross-Check Clues:<\/strong> compare spoken memories with <strong class=\"sg-em\">1950s photos<\/strong> and <strong class=\"sg-em\">old shillings<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Listening Carefully","date":"Since 1945","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ORAL HISTORY INTERVIEWS<\/div>\n        <div class=\"sg-title\">Recording Real Voices<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Elders recall <strong class=\"sg-em\">corner grocers, tin baths<\/strong>, and counting <strong class=\"sg-em\">twelve pence per shilling<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1971 DECIMAL DAY CHECK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Verify Dates Gently<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Humans sometimes mix years—always check against <strong class=\"sg-em\">coins or papers<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Heritage Shields","date":"1866–1947","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BLUE PLAQUES (1866)<\/div>\n              <div class=\"sg-strip-title\">Spotting Famous Walls<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Ceramic discs honour real pioneers—like <strong class=\"sg-em\">Octavia Hill<\/strong> in London<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">NATIONAL TRUST (1895)<\/div>\n              <div class=\"sg-strip-title\">Octavia Hill's Charity<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Founded to keep <strong class=\"sg-em\">mills, hills, and gardens<\/strong> open for everyone forever<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">LISTED BUILDINGS (1947)<\/div>\n              <div class=\"sg-strip-title\">Grade I, II* &amp; Grade II Laws<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Stop historic streets and cottages from <strong class=\"sg-em\">careless demolition<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Young Historians","date":"6 Clues → 1 Trail","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">BUILD YOUR COMMUNITY HERITAGE TRAIL<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Toolkit<\/div>\n          <div class=\"sg-hero-sub\">Put all <strong class=\"sg-em\">six detective enquiries<\/strong> together on your street<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · ARCHIVE CHECK<\/div>\n                <div class=\"sg-action-title\">Pair Photos &amp; Interviews<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Compare <strong class=\"sg-em\">c. 1900 high street views<\/strong> with spoken family stories<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · MAP &amp; SHARE<\/div>\n                <div class=\"sg-action-title\">Guide Your Community<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Link <strong class=\"sg-em\">place-names, buildings<\/strong>, and memorials into one <strong class=\"sg-em\">walking map<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 6 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ORAL HISTORY<\/div>\n                <div class=\"sg-tri-title\">Voices + Cross-Checking<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Record open <strong class=\"sg-em\">human memories<\/strong> and test dates with <strong class=\"sg-em\">archive photos<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1945–TODAY<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PROTECTION<\/div>\n                <div class=\"sg-tri-title\">Trusts, Plaques &amp; Listing<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Octavia Hill (1895)<\/strong>, Blue Plaques, and <strong class=\"sg-em\">1947 law<\/strong> guard heritage<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1866–1947<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">YOUR ACTION<\/div>\n                <div class=\"sg-tri-title\">Local Heritage Guardian<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Young historians read <strong class=\"sg-em\">every street<\/strong> and help preserve <strong class=\"sg-em\">community memory<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">6 ENQUIRIES<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Oral history interviews, archive photos, Octavia Hill’s 1895 National Trust, Blue Plaques, and 1947 Listed Buildings empower pupils to protect and share local heritage anywhere in Britain.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Saved From Bulldozers","date":"1895–Present","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PEOPLE FOUGHT TO KEEP LOCAL STORIES<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Living Past<\/div>\n          <div class=\"sg-hero-sub\">Spoken memories and <strong class=\"sg-em\">conservation laws<\/strong> save everyday heritage<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Open Questions:<\/strong> ask *'What did the high street smell and sound like?'*—never just yes/no<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Cross-Check Clues:<\/strong> compare spoken memories with <strong class=\"sg-em\">1950s photos<\/strong> and <strong class=\"sg-em\">old shillings<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Listening Carefully","date":"Since 1945","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ORAL HISTORY INTERVIEWS<\/div>\n        <div class=\"sg-title\">Recording Real Voices<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Elders recall <strong class=\"sg-em\">corner grocers, tin baths<\/strong>, and counting <strong class=\"sg-em\">twelve pence per shilling<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1971 DECIMAL DAY CHECK<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Verify Dates Gently<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Humans sometimes mix years—always check against <strong class=\"sg-em\">coins or papers<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Heritage Shields","date":"1866–1947","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BLUE PLAQUES (1866)<\/div>\n              <div class=\"sg-strip-title\">Spotting Famous Walls<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Ceramic discs honour real pioneers—like <strong class=\"sg-em\">Octavia Hill<\/strong> in London<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">NATIONAL TRUST (1895)<\/div>\n              <div class=\"sg-strip-title\">Octavia Hill's Charity<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Founded to keep <strong class=\"sg-em\">mills, hills, and gardens<\/strong> open for everyone forever<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">LISTED BUILDINGS (1947)<\/div>\n              <div class=\"sg-strip-title\">Grade I, II* &amp; Grade II Laws<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Stop historic streets and cottages from <strong class=\"sg-em\">careless demolition<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Young Historians","date":"6 Clues → 1 Trail","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">BUILD YOUR COMMUNITY HERITAGE TRAIL<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Toolkit<\/div>\n          <div class=\"sg-hero-sub\">Put all <strong class=\"sg-em\">six detective enquiries<\/strong> together on your street<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · ARCHIVE CHECK<\/div>\n                <div class=\"sg-action-title\">Pair Photos &amp; Interviews<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Compare <strong class=\"sg-em\">c. 1900 high street views<\/strong> with spoken family stories<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · MAP &amp; SHARE<\/div>\n                <div class=\"sg-action-title\">Guide Your Community<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Link <strong class=\"sg-em\">place-names, buildings<\/strong>, and memorials into one <strong class=\"sg-em\">walking map<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 6 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ORAL HISTORY<\/div>\n                <div class=\"sg-tri-title\">Voices + Cross-Checking<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Record open <strong class=\"sg-em\">human memories<\/strong> and test dates with <strong class=\"sg-em\">archive photos<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1945–TODAY<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PROTECTION<\/div>\n                <div class=\"sg-tri-title\">Trusts, Plaques &amp; Listing<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Octavia Hill (1895)<\/strong>, Blue Plaques, and <strong class=\"sg-em\">1947 law<\/strong> guard heritage<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1866–1947<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">YOUR ACTION<\/div>\n                <div class=\"sg-tri-title\">Local Heritage Guardian<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Young historians read <strong class=\"sg-em\">every street<\/strong> and help preserve <strong class=\"sg-em\">community memory<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">6 ENQUIRIES<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1945–Present","num":"Oral History & 1971 Shillings","lbl":"Living Memory Since 1945","img":"/units/ks2_local_history_detective/assets/l6_p1_british_pre_decimal_coins_shilling.jpg","html":"Open-ended <strong>oral history interviews<\/strong> capture memories of corner grocers and pre-1971 <strong>shillings<\/strong>, cross-checked with <strong>archive photos<\/strong>."},{"beatIdx":3,"date":"1866–1947","num":"Octavia Hill, Plaques & Listing","lbl":"1866 Plaques • 1895 Trust • 1947 Listing","img":"/units/ks2_local_history_detective/assets/l6_p2_traditional_british_high_street_shops.jpg","html":"<strong>Octavia Hill’s National Trust (1895)<\/strong>, ceramic <strong>Blue Plaques<\/strong>, and <strong>1947 Listed Building<\/strong> laws safeguard UK heritage."},{"beatIdx":4,"date":"Today","num":"Your Doorstep Heritage Trail","lbl":"6 Enquiries → 1 Community Trail","img":"/units/ks2_local_history_detective/assets/l6_p3_local_heritage_trail_information_board.jpg","html":"Combine <strong>place-names<\/strong>, <strong>1880s maps<\/strong>, <strong>architecture<\/strong>, <strong>censuses<\/strong>, <strong>War Memorials<\/strong>, and <strong>oral history<\/strong> into a local trail!"},{"beatIdx":5,"date":"AD 43–Future","num":"Guardians of Our Community Story","lbl":"Every UK Doorstep Holds Deep History","img":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","html":"With your <strong>Local History Detective Toolkit<\/strong>, every walk in Britain reveals centuries of <strong>real human lives<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_local_history_detective","lessonId":"lesson_6","stepNum":6,"stepTotal":6,"lessonIndex":5,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_local_history_detective/l06_cinema.mp3?v=f9b79954","durationSec":88.7,"beats":[{"id":"b0","label":"1. Saved From Wreckers","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","caption":"Historic red-brick Strutt North Mill overlooking the River Derwent in Belper, protected as world heritage.","sourceTag":"Historic Mill","sourceMeta":"Derwent Valley Heritage · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.1,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Beside the tumbling River Derwent stands a red-brick mill saved for future generations! How do oral history, Blue Plaques, and local trails protect heritage today?"},{"id":"b1","label":"2. Keeping Real Stories","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","caption":"Close view of arched brick mill windows and weir water powering Derbyshire's preserved mill.","sourceTag":"Close Eye","sourceMeta":"Derwent Valley Heritage · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":15.1,"durSec":13.01,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":56,"originY":48,"subtitle":"Notice every brick arch reflected in the water! Without people campaigning to protect old mills, voices, and streets, priceless local stories would vanish under bulldozers."},{"id":"b2","label":"3. Tape & Memories","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg","caption":"Vintage portable reel-to-reel audio recorder used for twentieth-century oral history interviews.","sourceTag":"Oral History","sourceMeta":"Sound Archive Equipment · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":28.11,"durSec":14.51,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":56,"originY":60,"subtitle":"Press record on oral history! Open questions invite older neighbours to describe pre-1971 shillings and corner shops, while detectives gently cross-check dates using real artefacts."},{"id":"b3","label":"4. Octavia Hill's Plaque","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg","caption":"Blue Plaque in Marylebone remembering Octavia Hill (1838–1912), co-founder of The National Trust.","sourceTag":"Blue Plaque","sourceMeta":"English Heritage Plaque · CC BY 2.0","graphicIdx":2,"graphicPart":null,"startSec":42.62,"durSec":14.52,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Look at Octavia Hill's ceramic Blue Plaque! In 1895 she co-founded the National Trust, followed by 1947 Listed Building laws shielding historic places forever."},{"id":"b4","label":"5. Old High Streets","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg","caption":"Sepia photograph around 1900 of Curzon Street in Calne, Wiltshire, showing a pony cart and clocktower.","sourceTag":"Archive Photo","sourceMeta":"Wiltshire Street Archive","graphicIdx":3,"graphicPart":null,"startSec":57.14,"durSec":17.11,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":56,"subtitle":"Compare this 1900 pony-cart street photo with voices and buildings today! Combine place-names, 1880s maps, architecture, censuses, memorials, and interviews into your own heritage trail."},{"id":"b5","label":"6. Guardians Now","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","caption":"Saved river mill proving young historians can understand and protect community heritage.","sourceTag":"Full Scene","sourceMeta":"Derwent Valley Heritage · CC BY-SA 4.0","graphicIdx":4,"graphicPart":null,"startSec":74.25,"durSec":14.44,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Young historians do not only read history books—they protect their own community story! Armed with six detective tools, every British walk reveals real human lives."}]};
+    const TOUR_DATA = {"unitId":"ks2_local_history_detective","lessonId":"lesson_6","stepNum":6,"stepTotal":6,"lessonIndex":5,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_local_history_detective/l06_cinema.mp3?v=054dbafa","durationSec":82.5,"beats":[{"id":"b0","label":"1. Saved From Wreckers","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","caption":"Historic red-brick Strutt North Mill overlooking the River Derwent in Belper, protected as world heritage.","sourceTag":"Historic Mill","sourceMeta":"Derwent Valley Heritage · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":12.03,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How do oral history, Blue Plaques, and trails protect local heritage today? A red-brick mill stands saved beside a green Derbyshire meadow."},{"id":"b1","label":"2. Keeping Real Stories","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","caption":"Close view of arched brick mill windows, tall chimney, and stone river arches at Belper's preserved mill.","sourceTag":"Close Eye","sourceMeta":"Derwent Valley Heritage · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":12.03,"durSec":13.21,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":56,"originY":48,"subtitle":"Rows of mill windows and a tall brick chimney survive because people cared. Without local campaigns, old buildings and stories would vanish under bulldozers."},{"id":"b2","label":"3. Tape & Memories","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg","caption":"Vintage portable reel-to-reel audio recorder used for twentieth-century oral history interviews.","sourceTag":"Oral History","sourceMeta":"Sound Archive Equipment · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":25.24,"durSec":16.71,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":54,"subtitle":"A vintage tape recorder captures spoken oral history. Open questions invite elders to recall corner shops and pre-1971 shillings. Detectives check dates gently against old coins."},{"id":"b3","label":"4. Octavia Hill's Plaque","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg","caption":"Blue Plaque in Marylebone remembering Octavia Hill (1838–1912), co-founder of The National Trust.","sourceTag":"Blue Plaque","sourceMeta":"English Heritage Plaque · CC BY 2.0","graphicIdx":2,"graphicPart":null,"startSec":41.95,"durSec":15.98,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"Blue Plaques honour pioneers on real brick walls. Octavia Hill co-founded the National Trust in 1895. Later, 1947 Listed Building laws shielded historic places."},{"id":"b4","label":"5. Old High Streets","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg","caption":"Sepia photograph around 1900 of Curzon Street in Calne, Wiltshire, showing a pony cart and clocktower.","sourceTag":"Archive Photo","sourceMeta":"Wiltshire Street Archive","graphicIdx":3,"graphicPart":null,"startSec":57.93,"durSec":12.43,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":56,"subtitle":"A 1900 sepia street scene shows two women in a pony cart beside a clocktower. Pair maps, buildings, and memorials with interviews for a trail."},{"id":"b5","label":"6. Guardians Now","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg","caption":"Saved river mill proving young historians can understand and protect community heritage.","sourceTag":"Full Scene","sourceMeta":"Derwent Valley Heritage · CC BY-SA 4.0","graphicIdx":4,"graphicPart":null,"startSec":70.36,"durSec":12.17,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Young historians do not only read history books. Armed with six detective tools, you can read any street and protect local memories today."}]};
     const QC = [{"q":"What makes a good 'oral history' interview question?","opts":["Open questions inviting detailed memories, not quick yes/no answers","Only asking people what bus number stops outside today","Refusing to compare spoken stories with photos"],"ans":0,"fb":"Open-ended prompts encourage rich memories, which historians then cross-check carefully with photos or coins."},{"q":"Who co-founded the National Trust in 1895 to protect open spaces and historic places for everyone?","opts":["Sir Fabian Ware","Octavia Hill","Thomas Telford"],"ans":1,"fb":"Octavia Hill co-founded the National Trust in 1895 to keep green spaces and heritage buildings open to all."},{"q":"What happened on Decimal Day (15 February 1971) in Britain?","opts":["Old shillings and 12-pence systems changed to 100 new pence per pound","Every Blue Plaque was painted red","The first UK Census counted households"],"ans":0,"fb":"Britain switched from shillings and old pennies to 100 decimal pence per pound in February 1971."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

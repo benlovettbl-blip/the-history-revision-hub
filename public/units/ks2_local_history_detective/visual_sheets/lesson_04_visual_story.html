@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Thomas Telford's Pontcysyllte Aqueduct carrying canal boats high across a Welsh valley.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Market halls, turnpike milestones, canal locks, watermills, steam stations, and street names like Mill Lane or Station Road reveal how any UK town earned its living.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:26</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:20</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Transport Revolution","date":"1760–1840","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HORSEPOWER TO IRON TROUGHS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">30 Tonnes<\/div>\n          <div class=\"sg-hero-sub\">One gentle <strong class=\"sg-em\">canal horse<\/strong> pulled thirty times its cart load<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Waterwheels &amp; Mills:<\/strong> fast rivers powered <strong class=\"sg-em\">cotton, wool, and corn wheels<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Telford's Aqueduct (1805):<\/strong> carried <strong class=\"sg-em\">narrowboats in iron troughs<\/strong> across valleys<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Old Market Hub","date":"1600–1830","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TOWN CENTRE STALLS<\/div>\n        <div class=\"sg-title\">1618 Market Crosses<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Roofed oak <strong class=\"sg-em\">market halls<\/strong> kept butter, wool, and corn dry<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">TOLL ROADS (1700s)<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Turnpikes &amp; Stone Milestones<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Carved <strong class=\"sg-em\">miles stones<\/strong> guided stagecoaches and farm wagons<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Climbing Hills","date":"Canal Locks","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">WATER STAIRCASES FOR CARGO<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Locks<\/div>\n          <div class=\"sg-hero-sub\">Wooden <strong class=\"sg-em\">balance gates<\/strong> lifted 30-tonne boats over hills<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · HEAVY CARGO<\/div>\n                <div class=\"sg-action-title\">Coal, Clay &amp; Bricks<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Potteries and <strong class=\"sg-em\">iron foundries<\/strong> needed smooth water travel<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · TOWPATH HORSES<\/div>\n                <div class=\"sg-action-title\">Steady Walking Pace<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Families lived aboard bright <strong class=\"sg-em\">painted narrowboats<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Steam & Today","date":"1830–Present","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1830s RAIL BOOM<\/div>\n              <div class=\"sg-strip-title\">Steam Stations Arrive<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Fast locomotives sped <strong class=\"sg-em\">fresh milk, fish, and workers<\/strong> nationwide<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1960s CLOSURES<\/div>\n              <div class=\"sg-strip-title\">Branch Lines Closed<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Quiet country <strong class=\"sg-em\">embankments<\/strong> became tree-lined cycle tracks<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STREET CLUES<\/div>\n              <div class=\"sg-strip-title\">Mill Lane &amp; Wharf Road<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Today's <strong class=\"sg-em\">street nameplates<\/strong> remember factories long knocked down<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MARKETS<\/div>\n                <div class=\"sg-tri-title\">Crosses &amp; Milestones<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Farm markets and <strong class=\"sg-em\">turnpike roads<\/strong> connected 17th-century parishes<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1600–1830<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INDUSTRY<\/div>\n                <div class=\"sg-tri-title\">Waterwheels &amp; Locks<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Canals moved <strong class=\"sg-em\">30-tonne loads<\/strong> between coalfields and mills<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">30 TONNES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">RAILWAYS<\/div>\n                <div class=\"sg-tri-title\">Stations &amp; Road Names<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">Station Road<\/strong>, cycle paths, and <strong class=\"sg-em\">Mill Lane<\/strong> preserve working roots<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1830s–1965<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Market halls, turnpike milestones, canal locks, watermills, steam stations, and street names like Mill Lane or Station Road reveal how any UK town earned its living.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Transport Revolution","date":"1760–1840","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HORSEPOWER TO IRON TROUGHS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">30 Tonnes<\/div>\n          <div class=\"sg-hero-sub\">One gentle <strong class=\"sg-em\">canal horse<\/strong> pulled thirty times its cart load<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Waterwheels &amp; Mills:<\/strong> fast rivers powered <strong class=\"sg-em\">cotton, wool, and corn wheels<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Telford's Aqueduct (1805):<\/strong> carried <strong class=\"sg-em\">narrowboats in iron troughs<\/strong> across valleys<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Old Market Hub","date":"1600–1830","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TOWN CENTRE STALLS<\/div>\n        <div class=\"sg-title\">1618 Market Crosses<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Roofed oak <strong class=\"sg-em\">market halls<\/strong> kept butter, wool, and corn dry<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">TOLL ROADS (1700s)<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Turnpikes &amp; Stone Milestones<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Carved <strong class=\"sg-em\">miles stones<\/strong> guided stagecoaches and farm wagons<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Climbing Hills","date":"Canal Locks","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">WATER STAIRCASES FOR CARGO<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Locks<\/div>\n          <div class=\"sg-hero-sub\">Wooden <strong class=\"sg-em\">balance gates<\/strong> lifted 30-tonne boats over hills<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · HEAVY CARGO<\/div>\n                <div class=\"sg-action-title\">Coal, Clay &amp; Bricks<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Potteries and <strong class=\"sg-em\">iron foundries<\/strong> needed smooth water travel<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · TOWPATH HORSES<\/div>\n                <div class=\"sg-action-title\">Steady Walking Pace<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Families lived aboard bright <strong class=\"sg-em\">painted narrowboats<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Steam & Today","date":"1830–Present","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1830s RAIL BOOM<\/div>\n              <div class=\"sg-strip-title\">Steam Stations Arrive<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Fast locomotives sped <strong class=\"sg-em\">fresh milk, fish, and workers<\/strong> nationwide<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1960s CLOSURES<\/div>\n              <div class=\"sg-strip-title\">Branch Lines Closed<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Quiet country <strong class=\"sg-em\">embankments<\/strong> became tree-lined cycle tracks<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STREET CLUES<\/div>\n              <div class=\"sg-strip-title\">Mill Lane &amp; Wharf Road<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Today's <strong class=\"sg-em\">street nameplates<\/strong> remember factories long knocked down<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MARKETS<\/div>\n                <div class=\"sg-tri-title\">Crosses &amp; Milestones<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Farm markets and <strong class=\"sg-em\">turnpike roads<\/strong> connected 17th-century parishes<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1600–1830<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INDUSTRY<\/div>\n                <div class=\"sg-tri-title\">Waterwheels &amp; Locks<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Canals moved <strong class=\"sg-em\">30-tonne loads<\/strong> between coalfields and mills<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">30 TONNES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">RAILWAYS<\/div>\n                <div class=\"sg-tri-title\">Stations &amp; Road Names<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\"><strong class=\"sg-em\">Station Road<\/strong>, cycle paths, and <strong class=\"sg-em\">Mill Lane<\/strong> preserve working roots<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1830s–1965<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1600–1830","num":"Market Crosses & Milestones","lbl":"1618 Market Halls • 1700s Turnpikes","img":"/units/ks2_local_history_detective/assets/l4_p1_historic_market_cross_hall.jpg","html":"Roofed <strong>market crosses<\/strong> sheltered farm stalls, while <strong>turnpike roads<\/strong> placed carved stone <strong>milestones<\/strong> and horse troughs along coach routes."},{"beatIdx":3,"date":"1760–1840","num":"Waterwheels, Canals & Locks","lbl":"30-Tonne Narrowboats & Waterwheels","img":"/units/ks2_local_history_detective/assets/l4_p2_textile_watermill_wheel_britain.jpg","html":"Streams turned mill <strong>waterwheels<\/strong>, and towpath horses pulled <strong>narrowboats<\/strong> of coal and china through wooden <strong>canal locks<\/strong>."},{"beatIdx":4,"date":"1830–1965","num":"Steam Stations & Street Clues","lbl":"1830s Steam Boom • 1960s Closures","img":"/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg","html":"Victorian <strong>steam railways<\/strong> sped milk and coal into red-brick stations, echoed today in cycle paths, <strong>Station Road<\/strong>, and <strong>Mill Lane<\/strong> signs."},{"beatIdx":5,"date":"1600–Present","num":"Landscape Clues to Everyday Work","lbl":"Markets + Canals + Rails + Road Names","img":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","html":"Tracing <strong>milestones<\/strong>, <strong>locks<\/strong>, <strong>mills<\/strong>, and <strong>street names<\/strong> reveals how communities across Britain earned their living."}];
-    const TOUR_DATA = {"unitId":"ks2_local_history_detective","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_local_history_detective/l04_cinema.mp3?v=4f5ae3bd","durationSec":85.5,"beats":[{"id":"b0","label":"1. Sky Canal","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","caption":"Thomas Telford's Pontcysyllte Aqueduct carrying canal boats high across a Welsh valley.","sourceTag":"Pontcysyllte","sourceMeta":"Canal Heritage Archive · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.2,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Imagine floating a wooden boat across a valley inside an iron river in the sky! How do street names, canals, mills, and stations reveal past local work?"},{"id":"b1","label":"2. Cast-Iron Trough","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","caption":"Close detail of a narrowboat gliding along the top iron water trough high above the valley.","sourceTag":"Close Eye","sourceMeta":"Canal Heritage Archive · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":15.2,"durSec":12.77,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":54,"originY":34,"subtitle":"Follow that narrowboat on top! One towpath horse pulling on smooth canal water could haul thirty tonnes of coal, thirty times more than bumpy mud tracks."},{"id":"b2","label":"3. Market Cross","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l4_p1_historic_market_cross_hall.jpg","caption":"1618 octagonal timber-framed Wymondham Market Cross hall where local farmers sold butter and wool.","sourceTag":"Market Hall","sourceMeta":"Norfolk Heritage Landmark · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":27.97,"durSec":16.07,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":36,"originY":38,"subtitle":"Before canals and rails, towns traded under roofed oak market crosses like this 1618 hall! Outside town, carved turnpike milestones counted exact coach miles."},{"id":"b3","label":"4. Canal Locks","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/l4_src_b_british_canal_lock_narrowboat.jpg","caption":"Narrowboat emerging beside heavy wooden lock balance beams at Cowley Lock, Grand Union Canal.","sourceTag":"Canal Lock","sourceMeta":"Grand Union Canal · CC BY-SA 2.0","graphicIdx":2,"graphicPart":null,"startSec":44.04,"durSec":12.7,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":58,"originY":52,"subtitle":"See these sturdy timber balance beams? Workers swung lock gates open to fill water chambers, lifting heavy coal and china narrowboats step by step over hills."},{"id":"b4","label":"5. Steam & Rails","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg","caption":"Steam locomotive puffing beside Victorian railway goods wagons at a British heritage station.","sourceTag":"Steam Era","sourceMeta":"British Heritage Railway · CC BY-SA 2.0","graphicIdx":3,"graphicPart":null,"startSec":56.74,"durSec":14.18,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":34,"originY":62,"subtitle":"From the 1830s, steam trains sped fresh milk and goods into red-brick stations! Even when 1960s branch lines closed, old embankments often became leafy cycle paths."},{"id":"b5","label":"6. Street Name Clues","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","caption":"Historic British canal viaduct reminding travellers how bridges, locks, and mills built local towns.","sourceTag":"Full Scene","sourceMeta":"Canal Heritage Archive · CC BY-SA 3.0","graphicIdx":4,"graphicPart":null,"startSec":70.92,"durSec":14.59,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Every town street sign remembers how neighbours worked! From Market Square and Wharf Road to Mill Lane and Station Road, Britain's working landscape still speaks today."}]};
+    const TOUR_DATA = {"unitId":"ks2_local_history_detective","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_local_history_detective/l04_cinema.mp3?v=3ee78b36","durationSec":80,"beats":[{"id":"b0","label":"1. Sky Canal","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","caption":"Thomas Telford's Pontcysyllte Aqueduct carrying canal boats high across a Welsh valley.","sourceTag":"Pontcysyllte","sourceMeta":"Canal Heritage Archive · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":12.66,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How do street names, canals, mills, and stations show past local work? A narrowboat glides inside an iron water trough high above a valley."},{"id":"b1","label":"2. Cast-Iron Trough","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","caption":"Close detail of a narrowboat gliding along the top iron water trough high above the valley.","sourceTag":"Close Eye","sourceMeta":"Canal Heritage Archive · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":12.66,"durSec":14.29,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":34,"subtitle":"Thomas Telford opened his cast-iron aqueduct in 1805. One towpath horse pulling on smooth canal water could haul thirty tonnes of heavy coal."},{"id":"b2","label":"3. Market Cross","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l4_p1_historic_market_cross_hall.jpg","caption":"1618 octagonal timber-framed Wymondham Market Cross hall where local farmers sold butter and wool.","sourceTag":"Market Hall","sourceMeta":"Norfolk Heritage Landmark · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":26.95,"durSec":13.33,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":38,"originY":40,"subtitle":"Earlier towns traded butter and wool beneath roofed oak market halls from 1618. Beyond town gates, stone turnpike milestones counted coach miles."},{"id":"b3","label":"4. Canal Locks","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/l4_src_b_british_canal_lock_narrowboat.jpg","caption":"Narrowboat emerging beside heavy wooden lock balance beams at Cowley Lock, Grand Union Canal.","sourceTag":"Canal Lock","sourceMeta":"Grand Union Canal · CC BY-SA 2.0","graphicIdx":2,"graphicPart":null,"startSec":40.28,"durSec":13.15,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":58,"originY":52,"subtitle":"Sturdy wooden balance beams swing heavy canal lock gates shut. Filled chambers work like water stairs, lifting coal and china boats over hills."},{"id":"b4","label":"5. Steam & Rails","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg","caption":"Steam locomotive puffing beside Victorian railway goods wagons at a British heritage station.","sourceTag":"Steam Era","sourceMeta":"British Heritage Railway · CC BY-SA 2.0","graphicIdx":3,"graphicPart":null,"startSec":53.43,"durSec":12.67,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":36,"originY":60,"subtitle":"From the 1830s, steam trains sped fresh milk and coal to brick stations. When 1960s branch lines closed, old tracks became cycle paths."},{"id":"b5","label":"6. Street Name Clues","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg","caption":"Historic British canal viaduct reminding travellers how bridges, locks, and mills built local towns.","sourceTag":"Full Scene","sourceMeta":"Canal Heritage Archive · CC BY-SA 3.0","graphicIdx":4,"graphicPart":null,"startSec":66.1,"durSec":13.85,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Everyday street names keep old trades alive. Market Square, Wharf Road, Mill Lane, and Station Road still tell how a town earned its living."}]};
     const QC = [{"q":"Why could one horse haul about 30 tonnes by canal narrowboat?","opts":["Narrowboats used coal jet engines inside","Smooth water removed wheel friction compared with muddy roads","Horses wore steel ice-skates on towpaths"],"ans":1,"fb":"Floating boats experienced tiny friction, so a single horse pulled thirty times what a wagon carried."},{"q":"How do canal locks help narrowboats travel over hilly countryside?","opts":["Water fills enclosed chambers to raise or lower boats smoothly","Cranes lift every boat onto steam flatbeds","Sailors dig tunnels completely dry"],"ans":0,"fb":"Opening lock sluices fills or drains water chambers between heavy gates, acting like water stairs."},{"q":"If your neighbourhood has a street called 'Tannery Lane' or 'Wharf Road', what does it prove?","opts":["Only postboxes ever stood along that path","Local trades or canal docks once operated right there","Roman legions banned houses on that hill"],"ans":1,"fb":"Old British street names frequently preserve the vanished factories, mills, wharves, or stations on that spot."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

@@ -139,13 +139,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.06,
+          "durSec": 11.95,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Look up at Chester's sparkling Eastgate Clock standing atop ancient red sandstone walls. How can a street name or an old map unlock secret history on your doorstep?"
+          "subtitle": "How do place-names and old maps unlock secret history on your doorstep? Chester's Eastgate Clock sits high above red sandstone walls."
         },
         {
           "id": "b1",
@@ -158,14 +158,14 @@
           "sourceMeta": "Chester Eastgate Wall · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.06,
-          "durSec": 11.53,
+          "startSec": 11.95,
+          "durSec": 12.11,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 48,
           "originY": 40,
-          "subtitle": "Zoom onto that stone gateway! Chester comes from Roman castra, meaning fort, showing how Victorian ironwork still sits right on ancient walls."
+          "subtitle": "Victorian ironwork dated 1897 crowns a gateway built over a Roman camp. That Latin word castra gave Chester its name."
         },
         {
           "id": "b2",
@@ -178,14 +178,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 26.59,
-          "durSec": 12.18,
+          "startSec": 24.06,
+          "durSec": 15.11,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 52,
-          "subtitle": "Check this map key! Towns ending in ton or ham began as Anglo-Saxon farms, while Viking settlers left by and thorpe across the north."
+          "subtitle": "Settler endings hide inside everyday British town names. Words ending in ton or ham began as Anglo-Saxon farms. Viking towns left by and thorpe, heard in Whitby."
         },
         {
           "id": "b3",
@@ -198,14 +198,14 @@
           "sourceMeta": "The National Archives, Kew",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 38.77,
-          "durSec": 13.72,
+          "startSec": 39.17,
+          "durSec": 15.99,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 44,
-          "subtitle": "In 1086, Norman scribes filled these heavy Domesday volumes with over 13,000 English places. Amazingly, most local village names barely changed!"
+          "subtitle": "In 1086, Norman clerks filled two heavy Domesday volumes with over 13,000 English places. Almost all of those village names survived for nine hundred years."
         },
         {
           "id": "b4",
@@ -218,14 +218,14 @@
           "sourceMeta": "Ordnance Survey Benchmark · CC BY-SA 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 52.49,
-          "durSec": 13.14,
+          "startSec": 55.16,
+          "durSec": 14.18,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 48,
-          "originY": 52,
-          "subtitle": "Ordnance Survey teams also carved half a million broad arrows like this onto stone walls! Comparing their 1880s maps today reveals vanished mills and railways."
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Ordnance Survey teams carved over 500,000 broad arrows deep into stone walls. Comparing their 1880s street plans with modern maps reveals lost mills and rail lines."
         },
         {
           "id": "b5",
@@ -238,14 +238,14 @@
           "sourceMeta": "Chester Eastgate Wall · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 65.63,
-          "durSec": 14.86,
+          "startSec": 69.34,
+          "durSec": 17.16,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Every town holds clues hiding in plain sight! By pairing settler place-names with 1880s Ordnance Survey maps and wall benchmarks, you can read any neighbourhood."
+          "subtitle": "Every town holds clues hiding in plain sight. Pair place-names and 13,000 Domesday entries with 1880s maps. Spot 500,000 wall marks outdoors too."
         }
       ],
       "quickCheck": [
@@ -280,8 +280,8 @@
           "fb": "Surveyors rested measuring staffs inside the horizontal cut to calculate exact heights above sea level."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_local_history_detective/l01_cinema.mp3?v=1510681d",
-      "durationSec": 80.5
+      "audio": "/audio/visual_sheets/ks2_local_history_detective/l01_cinema.mp3?v=a7af8b79",
+      "durationSec": 86.5
     },
     {
       "lessonId": "lesson_2",
@@ -415,13 +415,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 11.91,
+          "durSec": 11.83,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Walk down any British high street and stop outside the shops! How can timber frames, brickwork, and postboxes date the buildings towering above your head?"
+          "subtitle": "How can oak beams, brickwork, and postboxes date a British street? Black-and-white gables tower beside neat red-brick sash windows."
         },
         {
           "id": "b1",
@@ -434,14 +434,14 @@
           "sourceMeta": "English High Street · CC BY-SA 3.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 11.91,
-          "durSec": 14.19,
+          "startSec": 11.83,
+          "durSec": 11.9,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 48,
-          "originY": 42,
-          "subtitle": "Always look above shopfronts! Notice pointed Tudor gables pressing right beside neat brick sash windows, proving one street links two separate centuries."
+          "originX": 45,
+          "originY": 44,
+          "subtitle": "Modern ground-floor shops change fast, while upper storeys keep old clues. Pointed Tudor timber sits flush against brick walls from later centuries."
         },
         {
           "id": "b2",
@@ -454,14 +454,14 @@
           "sourceMeta": "Historic Timber Hall",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 26.1,
-          "durSec": 13.08,
+          "startSec": 23.73,
+          "durSec": 11.84,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 38,
-          "subtitle": "Spot those dark oak beams and creamy plaster panels! Tudor carpenters built overhanging upper floors called jetties, giving families extra room above narrow medieval lanes."
+          "subtitle": "Tudor builders framed black oak beams around pale wattle-and-daub plaster. Upper rooms jutted over narrow lanes as jetties to gain space."
         },
         {
           "id": "b3",
@@ -474,14 +474,14 @@
           "sourceMeta": "Bath Architecture · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 39.18,
-          "durSec": 14.56,
+          "startSec": 35.57,
+          "durSec": 13.25,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 56,
-          "subtitle": "By Georgian times, architects traded crooked wood for symmetrical rows of stone and smooth sash windows. Later, Victorian steam trains delivered factory-made red brick everywhere."
+          "subtitle": "Georgian builders prized calm stone curves and even rows of sash windows. Later, Victorian steam trains carried bright red brick across Britain."
         },
         {
           "id": "b4",
@@ -494,14 +494,14 @@
           "sourceMeta": "Historic British Gable",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 53.74,
-          "durSec": 13.25,
+          "startSec": 48.82,
+          "durSec": 13.08,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 56,
-          "originY": 52,
-          "subtitle": "Check brick side walls for faded ghost signs like Consumers Teas! Pair them with carved doorway datestones and V R postboxes to date buildings to the year."
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Faded painted adverts on brick side walls are called ghost signs. Pair them with doorway datestones and V.R. postboxes to date buildings to the year."
         },
         {
           "id": "b5",
@@ -514,14 +514,14 @@
           "sourceMeta": "English High Street · CC BY-SA 3.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 66.99,
-          "durSec": 15.26,
+          "startSec": 61.9,
+          "durSec": 14.06,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Five hundred years stand side by side on one British pavement! Looking up at oak beams, sash windows, and royal postboxes turns every walk into time travel."
+          "subtitle": "Five hundred years stand side by side along one pavement. Oak beams, sash windows, and royal postboxes turn any walk into time travel."
         }
       ],
       "quickCheck": [
@@ -556,8 +556,8 @@
           "fb": "Ghost signs are weathered hand-painted advertisements surviving on historic brick gable walls."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_local_history_detective/l02_cinema.mp3?v=97886e76",
-      "durationSec": 82.2
+      "audio": "/audio/visual_sheets/ks2_local_history_detective/l02_cinema.mp3?v=caf4dad1",
+      "durationSec": 76
     },
     {
       "lessonId": "lesson_3",
@@ -696,13 +696,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.16,
+          "durSec": 13.18,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Stand quietly beside an old parish churchyard where grass grows around weathered stones. What can censuses, parish books, and school logbooks reveal about past local families?"
+          "subtitle": "What can censuses, parish books, and school logbooks reveal about past families? A flint parish church stands quietly amid weathered gravestones."
         },
         {
           "id": "b1",
@@ -710,19 +710,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
-          "caption": "Close view of the parish flint tower overlooking stone gravestones from the 1700s and 1800s.",
+          "caption": "Close view of the parish church nave and red-brick tower overlooking weathered stone gravestones.",
           "sourceTag": "Close Eye",
           "sourceMeta": "English Parish Churchyard · CC BY-SA 3.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.16,
-          "durSec": 13.2,
+          "startSec": 13.18,
+          "durSec": 13.96,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 48,
-          "originY": 52,
-          "subtitle": "Look closely past the tower! Since 1538, vicars wrote every local christening, wedding, and funeral into church books, long before cameras existed."
+          "originX": 52,
+          "originY": 50,
+          "subtitle": "Long before cameras existed, churches recorded local lives for five hundred years. Since 1538, vicars wrote every baptism, wedding, and burial into books."
         },
         {
           "id": "b2",
@@ -735,14 +735,14 @@
           "sourceMeta": "The National Archives RG11",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 29.36,
-          "durSec": 14.83,
+          "startSec": 27.14,
+          "durSec": 13.13,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 44,
           "originY": 42,
-          "subtitle": "Read this 1881 Census page! Every ten years, door-to-door enumerators listed each address's names, ages, and vanished Victorian trades like ostlers and lamplighters."
+          "subtitle": "Every ten years, clerks collected Census sheets like an 1881 Chelsea roll. Pages list ages, homes, and old jobs like ostlers and lamplighters."
         },
         {
           "id": "b3",
@@ -755,14 +755,14 @@
           "sourceMeta": "Parish Churchyard Memorial · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 44.19,
-          "durSec": 14.92,
+          "startSec": 40.27,
+          "durSec": 16.16,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 52,
-          "subtitle": "Before censuses began in 1801, detectives check churchyard stones! Notice that carved J shaped like an I, dating Robert May's burial to January 1728."
+          "subtitle": "Before censuses began in 1801, detectives check carved churchyard headstones. Deep letters mark Robert May's burial in January 1728, spelling January with an I."
         },
         {
           "id": "b4",
@@ -775,14 +775,14 @@
           "sourceMeta": "Victorian Schoolroom Archive · CC BY-SA 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 59.11,
-          "durSec": 13.93,
+          "startSec": 56.43,
+          "durSec": 13.73,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 44,
-          "originY": 52,
-          "subtitle": "Step through those boys and girls doors! Victorian School Logbooks begun in 1862 explain why half a class missed school during harvest or deep winter snow."
+          "originY": 50,
+          "subtitle": "Oak desks and grey slates wait behind separate BOYS and GIRLS doors. From 1862, School Logbooks recorded why pupils missed class for harvests or snow."
         },
         {
           "id": "b5",
@@ -795,14 +795,14 @@
           "sourceMeta": "English Parish Churchyard · CC BY-SA 3.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 73.04,
-          "durSec": 15.41,
+          "startSec": 70.16,
+          "durSec": 16.64,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Working families never stayed invisible in local records! Linking censuses, 1538 parish books, and School Logbooks brings real children from Number 12 vividly back to life."
+          "subtitle": "Working families never stayed hidden in local archives. Linking censuses, 1538 church registers, and 1862 School Logbooks brings real neighbours back to life."
         }
       ],
       "quickCheck": [
@@ -837,8 +837,8 @@
           "fb": "Headteachers wrote weekly logbook entries noting weather, boots, harvests, and classroom work."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_local_history_detective/l03_cinema.mp3?v=ef2b1ea1",
-      "durationSec": 88.5
+      "audio": "/audio/visual_sheets/ks2_local_history_detective/l03_cinema.mp3?v=d936805c",
+      "durationSec": 86.8
     },
     {
       "lessonId": "lesson_4",
@@ -977,13 +977,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.2,
+          "durSec": 12.66,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Imagine floating a wooden boat across a valley inside an iron river in the sky! How do street names, canals, mills, and stations reveal past local work?"
+          "subtitle": "How do street names, canals, mills, and stations show past local work? A narrowboat glides inside an iron water trough high above a valley."
         },
         {
           "id": "b1",
@@ -996,14 +996,14 @@
           "sourceMeta": "Canal Heritage Archive · CC BY-SA 3.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.2,
-          "durSec": 12.77,
+          "startSec": 12.66,
+          "durSec": 14.29,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
-          "originX": 54,
+          "originX": 52,
           "originY": 34,
-          "subtitle": "Follow that narrowboat on top! One towpath horse pulling on smooth canal water could haul thirty tonnes of coal, thirty times more than bumpy mud tracks."
+          "subtitle": "Thomas Telford opened his cast-iron aqueduct in 1805. One towpath horse pulling on smooth canal water could haul thirty tonnes of heavy coal."
         },
         {
           "id": "b2",
@@ -1016,14 +1016,14 @@
           "sourceMeta": "Norfolk Heritage Landmark · CC BY-SA 2.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 27.97,
-          "durSec": 16.07,
+          "startSec": 26.95,
+          "durSec": 13.33,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 36,
-          "originY": 38,
-          "subtitle": "Before canals and rails, towns traded under roofed oak market crosses like this 1618 hall! Outside town, carved turnpike milestones counted exact coach miles."
+          "originX": 38,
+          "originY": 40,
+          "subtitle": "Earlier towns traded butter and wool beneath roofed oak market halls from 1618. Beyond town gates, stone turnpike milestones counted coach miles."
         },
         {
           "id": "b3",
@@ -1036,14 +1036,14 @@
           "sourceMeta": "Grand Union Canal · CC BY-SA 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 44.04,
-          "durSec": 12.7,
+          "startSec": 40.28,
+          "durSec": 13.15,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 58,
           "originY": 52,
-          "subtitle": "See these sturdy timber balance beams? Workers swung lock gates open to fill water chambers, lifting heavy coal and china narrowboats step by step over hills."
+          "subtitle": "Sturdy wooden balance beams swing heavy canal lock gates shut. Filled chambers work like water stairs, lifting coal and china boats over hills."
         },
         {
           "id": "b4",
@@ -1056,14 +1056,14 @@
           "sourceMeta": "British Heritage Railway · CC BY-SA 2.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 56.74,
-          "durSec": 14.18,
+          "startSec": 53.43,
+          "durSec": 12.67,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 34,
-          "originY": 62,
-          "subtitle": "From the 1830s, steam trains sped fresh milk and goods into red-brick stations! Even when 1960s branch lines closed, old embankments often became leafy cycle paths."
+          "originX": 36,
+          "originY": 60,
+          "subtitle": "From the 1830s, steam trains sped fresh milk and coal to brick stations. When 1960s branch lines closed, old tracks became cycle paths."
         },
         {
           "id": "b5",
@@ -1076,14 +1076,14 @@
           "sourceMeta": "Canal Heritage Archive · CC BY-SA 3.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 70.92,
-          "durSec": 14.59,
+          "startSec": 66.1,
+          "durSec": 13.85,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Every town street sign remembers how neighbours worked! From Market Square and Wharf Road to Mill Lane and Station Road, Britain's working landscape still speaks today."
+          "subtitle": "Everyday street names keep old trades alive. Market Square, Wharf Road, Mill Lane, and Station Road still tell how a town earned its living."
         }
       ],
       "quickCheck": [
@@ -1118,8 +1118,8 @@
           "fb": "Old British street names frequently preserve the vanished factories, mills, wharves, or stations on that spot."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_local_history_detective/l04_cinema.mp3?v=4f5ae3bd",
-      "durationSec": 85.5
+      "audio": "/audio/visual_sheets/ks2_local_history_detective/l04_cinema.mp3?v=3ee78b36",
+      "durationSec": 80
     },
     {
       "lessonId": "lesson_5",
@@ -1258,13 +1258,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.57,
+          "durSec": 10.8,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Nearly every British town and village square holds a stone War Memorial carved with local surnames. How can those quiet stones and Commonwealth records trace one soldier's story?"
+          "subtitle": "How can War Memorials and Commonwealth records trace one soldier's story? Bronze figures guard a tall stone cross in a town square."
         },
         {
           "id": "b1",
@@ -1277,14 +1277,14 @@
           "sourceMeta": "Port Sunlight Memorial",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.57,
-          "durSec": 15.73,
+          "startSec": 10.8,
+          "durSec": 14.52,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 52,
           "originY": 46,
-          "subtitle": "Look closely at these tall stone pillars! After 1918, communities built over 100,000 memorials because soldiers were buried overseas, often showing brothers side by side."
+          "subtitle": "After 1918, British towns raised over 100,000 stone memorials. Fallen soldiers lay buried overseas, so families honoured local surnames carved at home."
         },
         {
           "id": "b2",
@@ -1297,14 +1297,14 @@
           "sourceMeta": "Garstang War Memorial · CC BY-SA 3.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 31.3,
-          "durSec": 15.28,
+          "startSec": 25.32,
+          "durSec": 13.87,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 48,
-          "originY": 44,
-          "subtitle": "Red poppy wreaths gather here every November! Local detectives check carved ranks like Private alongside 1914 and 1939 dates to link neighbours to national history."
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Red poppy wreaths line stone panels every November. Carved ranks like Private sit beside 1914 and 1939 dates from two world wars."
         },
         {
           "id": "b3",
@@ -1317,14 +1317,14 @@
           "sourceMeta": "CWGC Cemetery Record · CC BY 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 46.58,
-          "durSec": 15.48,
+          "startSec": 39.19,
+          "durSec": 13.55,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 50,
-          "subtitle": "In 1917, Fabian Ware made a bold promise: generals and teenage privates would share identical white Portland stone headstones! Every name stands equal in Commonwealth cemeteries."
+          "subtitle": "In 1917, Sir Fabian Ware made an equal promise. Generals and teenage privates share identical white Portland stone headstones across Commonwealth cemeteries."
         },
         {
           "id": "b4",
@@ -1332,19 +1332,19 @@
           "speaker": "Explorer",
           "voiceKey": "ks2_storyteller_male",
           "image": "/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg",
-          "caption": "First World War trio of 1914–15 Star, British War Medal, and Victory Medal edged with soldier details.",
+          "caption": "First World War service medals, including the Military Medal and 1914–15 Star, edged with soldier details.",
           "sourceTag": "Service Trio",
           "sourceMeta": "Great War Medal Archive · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 62.06,
-          "durSec": 14.77,
+          "startSec": 52.74,
+          "durSec": 11.81,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
-          "originY": 46,
-          "subtitle": "Look along a medal rim for stamped service numbers and regiments! Pairing free CWGC registers with medals and the 1911 Census locates a soldier's childhood street."
+          "originY": 40,
+          "subtitle": "Service numbers and regiments sit stamped along medal rims. Pairing free CWGC records with medals and the 1911 Census finds a home street."
         },
         {
           "id": "b5",
@@ -1357,14 +1357,14 @@
           "sourceMeta": "Port Sunlight Memorial",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 76.83,
-          "durSec": 13.44,
+          "startSec": 64.55,
+          "durSec": 13.31,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "World history never happened far away from your street! Careful detective work turns carved stone initials back into real sons, daughters, and neighbours worth remembering."
+          "subtitle": "World history touched ordinary British streets. Careful detective work turns carved stone initials back into real sons, daughters, and neighbours."
         }
       ],
       "quickCheck": [
@@ -1399,8 +1399,8 @@
           "fb": "Matching CWGC entries, Memorial Plaques, medals, and the 1911 Census traces one soldier straight to their home street."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_local_history_detective/l05_cinema.mp3?v=3632fc7d",
-      "durationSec": 90.3
+      "audio": "/audio/visual_sheets/ks2_local_history_detective/l05_cinema.mp3?v=968fff1c",
+      "durationSec": 77.9
     },
     {
       "lessonId": "lesson_6",
@@ -1539,13 +1539,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.1,
+          "durSec": 12.03,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Beside the tumbling River Derwent stands a red-brick mill saved for future generations! How do oral history, Blue Plaques, and local trails protect heritage today?"
+          "subtitle": "How do oral history, Blue Plaques, and trails protect local heritage today? A red-brick mill stands saved beside a green Derbyshire meadow."
         },
         {
           "id": "b1",
@@ -1553,19 +1553,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
-          "caption": "Close view of arched brick mill windows and weir water powering Derbyshire's preserved mill.",
+          "caption": "Close view of arched brick mill windows, tall chimney, and stone river arches at Belper's preserved mill.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Derwent Valley Heritage · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.1,
-          "durSec": 13.01,
+          "startSec": 12.03,
+          "durSec": 13.21,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 56,
           "originY": 48,
-          "subtitle": "Notice every brick arch reflected in the water! Without people campaigning to protect old mills, voices, and streets, priceless local stories would vanish under bulldozers."
+          "subtitle": "Rows of mill windows and a tall brick chimney survive because people cared. Without local campaigns, old buildings and stories would vanish under bulldozers."
         },
         {
           "id": "b2",
@@ -1578,14 +1578,14 @@
           "sourceMeta": "Sound Archive Equipment · CC BY-SA 3.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.11,
-          "durSec": 14.51,
+          "startSec": 25.24,
+          "durSec": 16.71,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 56,
-          "originY": 60,
-          "subtitle": "Press record on oral history! Open questions invite older neighbours to describe pre-1971 shillings and corner shops, while detectives gently cross-check dates using real artefacts."
+          "originX": 54,
+          "originY": 54,
+          "subtitle": "A vintage tape recorder captures spoken oral history. Open questions invite elders to recall corner shops and pre-1971 shillings. Detectives check dates gently against old coins."
         },
         {
           "id": "b3",
@@ -1598,14 +1598,14 @@
           "sourceMeta": "English Heritage Plaque · CC BY 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 42.62,
-          "durSec": 14.52,
+          "startSec": 41.95,
+          "durSec": 15.98,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
-          "originY": 50,
-          "subtitle": "Look at Octavia Hill's ceramic Blue Plaque! In 1895 she co-founded the National Trust, followed by 1947 Listed Building laws shielding historic places forever."
+          "originY": 48,
+          "subtitle": "Blue Plaques honour pioneers on real brick walls. Octavia Hill co-founded the National Trust in 1895. Later, 1947 Listed Building laws shielded historic places."
         },
         {
           "id": "b4",
@@ -1618,14 +1618,14 @@
           "sourceMeta": "Wiltshire Street Archive",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 57.14,
-          "durSec": 17.11,
+          "startSec": 57.93,
+          "durSec": 12.43,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 42,
           "originY": 56,
-          "subtitle": "Compare this 1900 pony-cart street photo with voices and buildings today! Combine place-names, 1880s maps, architecture, censuses, memorials, and interviews into your own heritage trail."
+          "subtitle": "A 1900 sepia street scene shows two women in a pony cart beside a clocktower. Pair maps, buildings, and memorials with interviews for a trail."
         },
         {
           "id": "b5",
@@ -1638,14 +1638,14 @@
           "sourceMeta": "Derwent Valley Heritage · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 74.25,
-          "durSec": 14.44,
+          "startSec": 70.36,
+          "durSec": 12.17,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Young historians do not only read history books—they protect their own community story! Armed with six detective tools, every British walk reveals real human lives."
+          "subtitle": "Young historians do not only read history books. Armed with six detective tools, you can read any street and protect local memories today."
         }
       ],
       "quickCheck": [
@@ -1680,8 +1680,8 @@
           "fb": "Britain switched from shillings and old pennies to 100 decimal pence per pound in February 1971."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_local_history_detective/l06_cinema.mp3?v=f9b79954",
-      "durationSec": 88.7
+      "audio": "/audio/visual_sheets/ks2_local_history_detective/l06_cinema.mp3?v=054dbafa",
+      "durationSec": 82.5
     }
   ]
 }
