@@ -1,0 +1,157 @@
+#!/usr/bin/env node
+/**
+ * scripts/audit_cinema_v3_clarity.cjs <unit_id> [--strict-numbers]
+ *
+ * Pre-TTS Quality Gate for HistoryStep Cinema v3 Spoken-Clarity Rollout:
+ *   1. Readability & spoken cadence:
+ *      - GCSE/KS3: avgWps <= 14.5, maxSentWords <= 24, readingAge <= 14.5
+ *      - KS2 Upper: avgWps <= 13.0, maxSentWords <= 20, readingAge <= 12.5
+ *      - KS2 Lower (stone_to_iron_age, ancient_egypt, romans): avgWps <= 12.5, maxSentWords <= 18, readingAge <= 11.8
+ *   2. Phone-in-pocket purity: 0 camera-only deictics, 0 spoken "Source A-F", 0 banned strings
+ *   3. Cast voice check (rev_* Cast A/B for GCSE/KS3; ks2_storyteller_* for KS2)
+ *   4. Graphic-to-audio number sync warning (compares headline stats on graphics vs spoken beats)
+ *   5. Non-source GCSE Exam Stem leak check in infographics_manifest.json
+ */
+
+const fs = require('node:fs');
+const path = require('node:path');
+
+const ROOT = path.resolve(__dirname, '..');
+const unitId = process.argv[2];
+const strictNumbers = process.argv.includes('--strict-numbers');
+
+if (!unitId) {
+  console.error('Usage: node scripts/audit_cinema_v3_clarity.cjs <unit_id> [--strict-numbers]');
+  process.exit(1);
+}
+
+const cinemaPath = path.join(ROOT, 'data', 'quick_story_cinema', `${unitId}.json`);
+if (!fs.existsSync(cinemaPath)) {
+  console.error(`Missing Cinema JSON: ${cinemaPath}`);
+  process.exit(1);
+}
+
+const spec = JSON.parse(fs.readFileSync(cinemaPath, 'utf8'));
+const lessons = Array.isArray(spec.lessons) ? spec.lessons : [];
+const isKs2 = String(unitId || '').startsWith('ks2_');
+const isLowerKs2 = new Set(['ks2_stone_to_iron_age', 'ks2_ancient_egypt', 'ks2_romans']).has(unitId);
+const maxAvgWps = isKs2 ? (isLowerKs2 ? 12.5 : 13.0) : 14.5;
+const maxSentLimit = isKs2 ? (isLowerKs2 ? 18 : 20) : 24;
+const maxReadingAge = isKs2 ? (isLowerKs2 ? 11.8 : 12.5) : 14.5;
+
+function countSyllables(word) {
+  const w = String(word || '').toLowerCase().replace(/[^a-z]/g, '');
+  if (!w) return 0;
+  if (w.length <= 3) return 1;
+  const cleaned = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, '').replace(/^y/, '');
+  const m = cleaned.match(/[aeiouy]{1,2}/g);
+  return Math.max(1, m ? m.length : 1);
+}
+
+function measureReadability(text) {
+  const clean = String(text || '').replace(/<[^>]+>/g, ' ').replace(/[—–]/g, ' ').replace(/\s+/g, ' ').trim();
+  const sentenceWords = (s) => (s.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || []);
+  const sents = clean.split(/[.!?]+/).map((s) => s.trim()).filter((s) => sentenceWords(s).length >= 2);
+  const words = clean.match(/[A-Za-z][A-Za-z'’-]*/g) || [];
+  let syls = 0;
+  for (const w of words) syls += countSyllables(w);
+  const wps = words.length / Math.max(1, sents.length);
+  const spw = syls / Math.max(1, words.length);
+  const fkGrade = 0.39 * wps + 11.8 * spw - 15.59;
+  const maxSentWords = sents.reduce((mx, s) => Math.max(mx, sentenceWords(s).length), 0);
+  return {
+    words: words.length,
+    sents: sents.length,
+    avgWps: Number(wps.toFixed(1)),
+    maxSentWords,
+    readingAge: Number((fkGrade + 5).toFixed(1)),
+  };
+}
+
+const deicticRe = /\b(zoom\s+(?:in|onto|down|right)|move\s+close|look\s+closely|standing\s+here|pull\s+back\s+to|step\s+back\s+to|shown\s+here|this\s+poster|this\s+photo)\b/i;
+const ks2DeicticRe = /\b(look\s+at\s+(?:this|that|these|those)|notice\s+(?:the|how|this|that)|in\s+(?:this|the)\s+(?:picture|photo|drawing|illustration|map))\b/i;
+const legacySchoolToken = ['meon', 'cross'].join('');
+const bannedRe = new RegExp(`\\b(${legacySchoolToken}|gcse\\s*pod|gcsepod)\\b`, 'i');
+const sourceSpokenRe = /\bSource\s+[A-F]\b/i;
+const revVoices = new Set(['rev_female_modern_gb', 'rev_male_northern_gb', 'rev_female_scottish_gb', 'rev_male_modern_gb']);
+const ks2Voices = new Set(['ks2_storyteller_female', 'ks2_storyteller_male']);
+const allowedVoices = isKs2 ? ks2Voices : revVoices;
+const expectedVoiceLabel = isKs2 ? 'ks2_storyteller_*' : 'rev_* Cast A/B';
+
+const errors = [];
+const warnings = [];
+const allTexts = [];
+
+lessons.forEach((lesson, lIdx) => {
+  const beats = Array.isArray(lesson.beats) ? lesson.beats : [];
+  const graphics = Array.isArray(lesson.graphics) ? lesson.graphics : [];
+  const lTexts = [];
+  const graphicNumsMap = new Map();
+
+  beats.forEach((b, bIdx) => {
+    const t = String(b.text || '');
+    const tts = String(b.ttsText || t);
+    lTexts.push(t);
+    allTexts.push(t);
+
+    if (deicticRe.test(t) || (isKs2 && ks2DeicticRe.test(t))) errors.push(`${lesson.lessonId}/b${bIdx}: camera deictic -> "${t}"`);
+    if (sourceSpokenRe.test(t) || sourceSpokenRe.test(tts)) errors.push(`${lesson.lessonId}/b${bIdx}: spoken Source label`);
+    if (bannedRe.test(t) || bannedRe.test(tts)) errors.push(`${lesson.lessonId}/b${bIdx}: banned brand/school token`);
+    if (!allowedVoices.has(String(b.voiceKey || ''))) {
+      errors.push(`${lesson.lessonId}/b${bIdx}: invalid voiceKey "${b.voiceKey}" (expected ${expectedVoiceLabel})`);
+    }
+
+    const gIdx = Number(b.graphicIdx);
+    if (Number.isInteger(gIdx) && graphics[gIdx]) {
+      if (!graphicNumsMap.has(gIdx)) graphicNumsMap.set(gIdx, { beatTexts: [], g: graphics[gIdx] });
+      graphicNumsMap.get(gIdx).beatTexts.push(t.toLowerCase());
+    }
+  });
+
+  // Check big numeric figures in graphic.num or graphic.top.num against beat spoken text
+  for (const [gIdx, entry] of graphicNumsMap.entries()) {
+    const spokenJoined = entry.beatTexts.join(' ');
+    const gStr = [entry.g.num, entry.g.top?.num, ...(entry.g.cards || []).map((c) => c.stat || '')].filter(Boolean).join(' ');
+    const nums = gStr.match(/\b\d{1,3}(?:,\d{3})+\b/g) || [];
+    for (const n of nums) {
+      const bare = n.replace(/,/g, '');
+      if (!spokenJoined.includes(n.toLowerCase()) && !spokenJoined.includes(bare)) {
+        warnings.push(`${lesson.lessonId}/g${gIdx}: visual figure "${n}" not found verbatim in spoken beat text`);
+      }
+    }
+  }
+
+  const ls = measureReadability(lTexts.join(' '));
+  if (ls.maxSentWords > maxSentLimit) {
+    errors.push(`${lesson.lessonId}: maxSentWords=${ls.maxSentWords} (>${maxSentLimit})`);
+  }
+});
+
+const unitStats = measureReadability(allTexts.join(' '));
+if (unitStats.avgWps > maxAvgWps) errors.push(`Unit avgWps=${unitStats.avgWps} (>${maxAvgWps})`);
+if (unitStats.readingAge > maxReadingAge) errors.push(`Unit readingAge=${unitStats.readingAge} (>${maxReadingAge})`);
+
+// Check manifest for source stem leaks if unit exists in infographics_manifest.json
+const manifestPath = path.join(ROOT, 'public', 'data', 'infographics_manifest.json');
+if (fs.existsSync(manifestPath)) {
+  const man = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  const items = (man[unitId] || []).filter((x) => x.type === 'visual_story_sheet');
+  const leakRe = /\b(?:Source\s+[A-F]|Sources\s+[A-F]|Interpretation\s+[A-B1-2]|Interpretations\s+[1-2]|Passage\s+[A-D]|infer\s+from|follow\s+up|How\s+useful|How\s+convincing|How\s+do\s+you\s+know)\b/i;
+  for (const it of items) {
+    if (it.examStem && leakRe.test(it.examStem)) {
+      errors.push(`Manifest ${unitId}/${it.lessonId}: Source/Interpretation stem leak -> "${it.examStem}"`);
+    }
+  }
+}
+
+console.log(`🎯 Cinema v3 Clarity Audit [${unitId}] (${lessons.length} lessons)`);
+console.log('   Stats:', unitStats);
+if (warnings.length) {
+  console.log(`⚠️  ${warnings.length} figure sync note(s):`);
+  warnings.forEach((w) => console.log('   -', w));
+}
+if (errors.length || (strictNumbers && warnings.length)) {
+  console.error(`\n❌ FAILED (${errors.length} error(s)):\n - ${errors.join('\n - ')}`);
+  process.exit(1);
+}
+console.log('✅ PASSED Cinema v3 Clarity Gate (0 errors).');
