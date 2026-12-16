@@ -670,15 +670,15 @@
     { "num": 14, "term": "Windermere Children", "letter": "N", "def": "Free National Health Service opened in July 1948 as Britain rebuilt after the war." }
   ],
   "chronologyReview": [
-    { "bold": "VE Day", "detail": "celebrates peace in Europe (8 May 1945)" },
-    { "bold": "Nuremberg Laws", "detail": "strip German citizenship (Sept 1935)" },
-    { "bold": "Operation Pied Piper", "detail": "&amp; Britain declares war (Sept 1939)" },
-    { "bold": "Food rationing finally ends", "detail": "across Britain (July 1954)" },
-    { "bold": "Hitler takes power", "detail": "in Germany (January 1933)" },
-    { "bold": "Windermere Children", "detail": "fly to Carlisle in RAF bombers (Aug 1945)" },
-    { "bold": "The Blitz", "detail": "begins 57 nights of London raids (7 Sept 1940)" },
-    { "bold": "Kindertransport", "detail": "rescues begin after Kristallnacht (Dec 1938)" },
-    { "bold": "Food ration books", "detail": "introduced in Britain (January 1940)" },
-    { "bold": "National Health Service (NHS)", "detail": "opens for free care (July 1948)" }
+    { "bold": "VE Day", "detail": "celebrates victory and peace in Europe" },
+    { "bold": "Nuremberg Laws", "detail": "strip Jewish people of German citizenship" },
+    { "bold": "Operation Pied Piper", "detail": "evacuates children as Britain declares war" },
+    { "bold": "Food rationing finally ends", "detail": "across Britain after fourteen years" },
+    { "bold": "Hitler takes power", "detail": "as Chancellor of Germany" },
+    { "bold": "Windermere Children", "detail": "fly to Carlisle in RAF bombers for recovery" },
+    { "bold": "The Blitz", "detail": "begins 57 consecutive nights of London raids" },
+    { "bold": "Kindertransport", "detail": "rescues begin after Kristallnacht" },
+    { "bold": "Food ration books", "detail": "are first introduced across Britain" },
+    { "bold": "National Health Service (NHS)", "detail": "opens to provide free healthcare for all" }
   ]
 }

@@ -2358,7 +2358,7 @@ ${stageCardsHtml}
           <span class="task-num-title">Part B: Big World War II Timeline Challenge (1933–1954)</span>
           <span class="task-tag">Order 1 (Earliest) → 10 (Latest)</span>
         </div>
-        <p class="p27-inst">Number these ten key turning points in chronological order from <strong>1 (January 1933)</strong> to <strong>10 (July 1954)</strong>.</p>
+        <p class="p27-inst">Number these ten key turning points in chronological order from <strong>1 (Earliest: Hitler takes power, 1933)</strong> to <strong>10 (Latest: Rationing ends, 1954)</strong>.</p>
         <div class="chrono-review-grid">
           ${chronoItemsHtml}
         </div>
@@ -2401,43 +2401,86 @@ ${stageCardsHtml}
         </p>
       </div>
 
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:4mm; flex:1; min-height:0;">
-        <div style="border:1.4px solid #334155; border-radius:7px; padding:3mm 3.6mm; background:#ffffff; display:flex; flex-direction:column; justify-content:space-between;">
-          <div>
-            <div style="font-size:8.4pt; font-weight:800; color:#1e3a5f; text-transform:uppercase; margin-bottom:2mm;">My History Reflection</div>
-            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1.2mm;">My favourite discovery in this topic:</div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm; margin-bottom:2.5mm;"></div>
-            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1.4mm;">3 Big History Words I can explain:</div>
-            <div style="display:flex; flex-direction:column; gap:1.8mm;">
-              <div style="border:1px solid #94a3b8; border-radius:4px; height:7.2mm;"></div>
-              <div style="border:1px solid #94a3b8; border-radius:4px; height:7.2mm;"></div>
-              <div style="border:1px solid #94a3b8; border-radius:4px; height:7.2mm;"></div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:4.5mm; flex:1; min-height:0;">
+        <div style="border:1.4px solid #334155; border-radius:7px; padding:3.5mm 4mm; background:#ffffff; display:flex; flex-direction:column; justify-content:space-between; gap:3mm;">
+          <div style="display:flex; flex-direction:column; gap:3.2mm;">
+            <div style="font-size:8.6pt; font-weight:800; color:#1e3a5f; text-transform:uppercase; letter-spacing:0.04em; border-bottom:1.2px solid #cbd5e1; padding-bottom:1.4mm;">My History Reflection</div>
+            <div>
+              <div style="font-size:8.1pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">My favourite discovery in this topic:</div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.2mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.2mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.2mm;"></div>
+            </div>
+            <div>
+              <div style="font-size:8.1pt; font-weight:700; color:#0f172a; margin-bottom:1.6mm;">3 Big History Words I can explain:</div>
+              <div style="display:flex; flex-direction:column; gap:2.4mm;">
+                ${[1, 2, 3].map((n) => `
+                <div style="border:1px solid #94a3b8; border-radius:5px; padding:1.6mm 2.4mm 2mm; background:#f8fafc;">
+                  <div style="display:flex; align-items:flex-end; gap:2mm; font-size:7.6pt; font-weight:700; color:#1e3a5f; margin-bottom:1.2mm;">
+                    <span>${n}. Word:</span>
+                    <span style="flex:1; border-bottom:1px solid #475569; height:4.8mm;"></span>
+                  </div>
+                  <div style="display:flex; align-items:flex-end; gap:2mm; font-size:7.4pt; font-weight:600; color:#475569;">
+                    <span>Means:</span>
+                    <span style="flex:1; border-bottom:1px solid #94a3b8; height:5.4mm;"></span>
+                  </div>
+                  <div style="border-bottom:1px solid #94a3b8; height:6.2mm;"></div>
+                </div>`).join('')}
+              </div>
+            </div>
+            <div>
+              <div style="font-size:8.1pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">One question I still wonder about:</div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.2mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.2mm;"></div>
             </div>
           </div>
-          <div style="font-size:8.4pt; font-weight:800; color:#0f172a; border-top:1px solid #e2e8f0; padding-top:2mm; text-align:center;">
-            My Effort (Colour Stars): &nbsp;&#9734; &#9734; &#9734; &#9734; &#9734;
+          <div style="border-top:1.2px solid #cbd5e1; padding-top:2.4mm; text-align:center;">
+            <div style="font-size:8pt; font-weight:800; color:#0f172a; margin-bottom:1.6mm; letter-spacing:0.02em;">My Effort — Colour Your Stars!</div>
+            <div style="display:flex; justify-content:center; gap:3.5mm; align-items:center;">
+              ${[1, 2, 3, 4, 5].map(() => `<svg viewBox="0 0 28 28" width="24" height="24" xmlns="http://www.w3.org/2000/svg"><polygon points="14,2.2 17.5,9.6 25.6,10.6 19.6,16.2 21.2,24.2 14,20.2 6.8,24.2 8.4,16.2 2.4,10.6 10.5,9.6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/></svg>`).join('')}
+            </div>
           </div>
         </div>
 
-        <div style="border:1.4px solid #334155; border-radius:7px; padding:3mm 3.6mm; background:#f8fafc; display:flex; flex-direction:column; justify-content:space-between;">
-          <div>
-            <div style="font-size:8.4pt; font-weight:800; color:#0f294a; text-transform:uppercase; margin-bottom:2mm;">Teacher Feedback</div>
-            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">&#9733; Star Strength:</div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm; margin-bottom:2.5mm;"></div>
-            <div style="font-size:8pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">&rarr; Next Step Target:</div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
-            <div style="border-bottom:1.2px solid #64748b; height:8.5mm;"></div>
-          </div>
-          <div style="display:grid; grid-template-columns:1.2fr 0.8fr; gap:4mm; font-size:7.6pt; font-weight:700; color:#334155; border-top:1px solid #cbd5e1; padding-top:2mm;">
+        <div style="border:1.4px solid #334155; border-radius:7px; padding:3.5mm 4mm; background:#f8fafc; display:flex; flex-direction:column; justify-content:space-between; gap:3mm;">
+          <div style="display:flex; flex-direction:column; gap:3.4mm;">
+            <div style="font-size:8.6pt; font-weight:800; color:#0f294a; text-transform:uppercase; letter-spacing:0.04em; border-bottom:1.2px solid #cbd5e1; padding-bottom:1.4mm;">Teacher Feedback</div>
             <div>
-              <div style="border-bottom:1.2px solid #475569; height:7mm; margin-bottom:1mm;"></div>
+              <div style="font-size:8.1pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">&#9733; Star Strength:</div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+            </div>
+            <div>
+              <div style="font-size:8.1pt; font-weight:700; color:#0f172a; margin-bottom:1mm;">&rarr; Next Step Target:</div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+              <div style="border-bottom:1.1px solid #64748b; height:9.4mm;"></div>
+            </div>
+            <div style="border:1px solid #cbd5e1; border-radius:5px; padding:2.6mm 3mm; background:#ffffff;">
+              <div style="font-size:7.8pt; font-weight:800; color:#1e3a5f; text-transform:uppercase; letter-spacing:0.03em; margin-bottom:2mm;">Junior Historian Skills Checked</div>
+              <div style="display:flex; flex-direction:column; gap:2.2mm; font-size:7.6pt; font-weight:600; color:#1e293b; line-height:1.28;">
+                ${[
+                  'Put key WWII events into chronological order',
+                  'Used real historical sources as evidence',
+                  'Explained causes, changes &amp; impact on people',
+                  'Used accurate historical vocabulary in answers',
+                ].map((skill) => `
+                <div style="display:flex; align-items:center; gap:2.4mm;">
+                  <span style="display:inline-block; width:4.2mm; height:4.2mm; border:1.3px solid #334155; border-radius:2px; flex-shrink:0; background:#ffffff;"></span>
+                  <span>${skill}</span>
+                </div>`).join('')}
+              </div>
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:1.25fr 0.75fr; gap:4.5mm; font-size:7.8pt; font-weight:700; color:#334155; padding-top:2mm;">
+            <div>
+              <div style="border-bottom:1.3px solid #334155; height:9mm; margin-bottom:1.2mm;"></div>
               <div>Teacher Signature</div>
             </div>
             <div>
-              <div style="border-bottom:1.2px solid #475569; height:7mm; margin-bottom:1mm;"></div>
+              <div style="border-bottom:1.3px solid #334155; height:9mm; margin-bottom:1.2mm;"></div>
               <div>Date</div>
             </div>
           </div>
