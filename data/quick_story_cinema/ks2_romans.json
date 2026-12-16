@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_romans",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -138,13 +138,13 @@
           "sourceTag": "Hillfort View",
           "sourceMeta": "Maiden Castle, Dorset",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did Iron Age Celts live before the Roman army arrived? Before AD 43, separate Celtic tribes defended giant earthen hillforts like Maiden Castle.",
-          "ttsText": "How did Iron Age Celts live before the Roman army arrived? Before AD forty-three, separate Celtic tribes defended giant earthen hillforts like Maiden Castle."
+          "text": "How did Iron Age Celts live before the Roman army arrived? Before AD 43, separate Celtic tribes guarded steep hillforts like Maiden Castle.",
+          "ttsText": "How did Iron Age Celts live before the Roman army arrived? <short pause> Before AD forty-three, separate Celtic tribes guarded steep hillforts like Maiden Castle."
         },
         {
           "id": "b1",
@@ -153,15 +153,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/images/upgraded/ks2-ancient/romans_l1_src0_maiden_castle_ramparts.jpg",
-          "caption": "Zoom in on the towering grassy slopes built to tire out raiding warriors.",
+          "caption": "Steep grassy slopes and deep ditches built to tire out raiding warriors.",
           "sourceTag": "Defence Detail",
           "sourceMeta": "Maiden Castle, Dorset",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 48,
           "originY": 48,
-          "text": "Look right down that steep grassy trench! <short pause> Tribes like the Iceni and Brigantes battled in war chariots. Their fierce resistance forced mighty Julius Caesar to sail back home in 55 and 54 BC.",
-          "ttsText": "Look right down that steep grassy trench! <short pause> Tribes like the Eye-see-nye and Brig-ann-teez battled in war chariots. Their fierce resistance forced mighty Julius Caesar to sail back home in fifty-five and fifty-four BC."
+          "text": "Deep ditches and tall grass banks wrapped round Maiden Castle's hilltop. Tribes like the Iceni and Brigantes fought from fast war chariots. In 55 and 54 BC, fierce fighters forced Julius Caesar to sail home.",
+          "ttsText": "Deep ditches and tall grass banks wrapped round Maiden Castle's hilltop. <short pause> Tribes like the Eye-see-nye and Brig-ann-teez fought from fast war chariots. In fifty-five and fifty-four BC, fierce fighters forced Julius Caesar to sail home."
         },
         {
           "id": "b2",
@@ -178,7 +178,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 54,
-          "text": "Not every hour was spent fighting! Inside painted wattle-and-daub roundhouses like this, central wood fires warmed the room. Smoke drifted gently up through the thatch, curing bacon in the rafters."
+          "text": "Not every hour was spent fighting! Families lived inside cosy circular roundhouses with painted white clay walls. A central wood fire warmed the room. Smoke drifted gently through the straw thatch, curing meat in the rafters.",
+          "ttsText": "Not every hour was spent fighting! <short pause> Families lived inside cosy circular roundhouses with painted white clay walls. A central wood fire warmed the room. Smoke drifted gently through the straw thatch, curing meat in the rafters."
         },
         {
           "id": "b3",
@@ -193,9 +194,10 @@
           "graphicIdx": 2,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 38,
+          "originX": 50,
           "originY": 48,
-          "text": "Step outside into this village of cosy pointed roofs! Iron ploughs harvested rich wheat crops and wooden looms wove bright cloaks. Meanwhile, wise Druids memorised sacred laws without ever needing books."
+          "text": "Clustered behind low banks, village roundhouses wore tall pointed thatch roofs. Iron ploughs grew thick wheat crops while looms wove bright wool cloaks. Wise Druids learned laws and songs by heart without needing books.",
+          "ttsText": "Clustered behind low banks, village roundhouses wore tall pointed thatch roofs. <short pause> Iron ploughs grew thick wheat crops while looms wove bright wool cloaks. Wise Druids learned laws and songs by heart without needing books."
         },
         {
           "id": "b4",
@@ -212,8 +214,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 62,
-          "text": "Master Celtic metalworkers twisted glittering gold into heavy neck torcs like this! Britain's boats traded Cornish tin, hunting dogs, and gold staters across the Channel—quietly showing Rome just how rich this island was.",
-          "ttsText": "Master Celtic metalworkers twisted glittering gold into heavy neck torks like this! Britain's boats traded Cornish tin, hunting dogs, and gold staters across the Channel—quietly showing Rome just how rich this island was."
+          "text": "Skilled Celtic smiths twisted ropes of gold into heavy neck rings called torcs. Wooden boats traded Cornish tin, hunting dogs, and wheat across the Channel. Gold stater coins quietly showed Rome how rich Britain was.",
+          "ttsText": "Skilled Celtic smiths twisted ropes of gold into heavy neck rings called torks. <short pause> Wooden boats traded Cornish tin, hunting dogs, and wheat across the Channel. Gold stater coins quietly showed Rome how rich Britain was."
         },
         {
           "id": "b5",
@@ -230,8 +232,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Warm painted roundhouses, fine gold torcs, and busy farms proved Celtic skill. Yet rival tribes fighting alone left Britain vulnerable when Rome sailed back in AD 43.",
-          "ttsText": "Warm painted roundhouses, fine gold torks, and busy farms proved Celtic skill. Yet rival tribes fighting alone left Britain vulnerable when Rome sailed back in AD forty-three."
+          "text": "Warm roundhouses, gold torcs, and busy farms proved Celtic skill. Yet rival tribes often fought each other instead of uniting. Divided chiefs left Britain open to attack when Rome returned in AD 43.",
+          "ttsText": "Warm roundhouses, gold torks, and busy farms proved Celtic skill. <short pause> Yet rival tribes often fought each other instead of uniting. Divided chiefs left Britain open to attack when Rome returned in AD forty-three."
         }
       ],
       "quickCheck": [
@@ -330,7 +332,7 @@
           },
           "connector": "→",
           "bottom": {
-            "kicker": "TRIUMPHAL ARCH COIN",
+            "kicker": "ROMAN VICTORY COIN",
             "title": "Elephants Entered Colchester",
             "sub": "Claudius brought **towering war elephants**, received 11 kings, and minted victory coins",
             "tone": "gold"
@@ -403,13 +405,13 @@
           "sourceTag": "Battle Formation",
           "sourceMeta": "Roman Re-enactment Archive",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why and how did Emperor Claudius invade Britain in AD 43? With forty thousand full-time legionaries, Rome launched its disciplined war machine across the Channel.",
-          "ttsText": "Why and how did Emperor Claudius invade Britain in AD forty-three? With forty thousand full-time legionaries, Rome launched its disciplined war machine across the Channel."
+          "text": "Why and how did Emperor Claudius invade Britain in AD 43? In summer, 40,000 trained Roman soldiers sailed across the Channel.",
+          "ttsText": "Why and how did Emperor Claudius invade Britain in AD forty-three? <short pause> In summer, forty thousand trained Roman soldiers sailed across the Channel."
         },
         {
           "id": "b1",
@@ -418,15 +420,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_romans/assets/roman_testudo_formation.jpg",
-          "caption": "Zoom in on the interlocked wooden shields protecting soldiers from overhead missiles.",
+          "caption": "Interlocked red-and-gold curved shields protecting Roman soldiers from overhead missiles.",
           "sourceTag": "Tactics Focus",
           "sourceMeta": "Roman Re-enactment Archive",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 46,
           "originY": 48,
-          "text": "Look closely at those curved red shields clamped tightly overhead like a tortoise shell! <short pause> Historians call this the testudo—blocking hailstorms of Celtic slingshot stones while legionaries marched right up to fort gates.",
-          "ttsText": "Look closely at those curved red shields clamped tightly overhead like a tortoise shell! <short pause> Historians call this the tess-too-doh—blocking hailstorms of Celtic slingshot stones while legionaries marched right up to fort gates."
+          "text": "Roman soldiers locked curved red shields in front and overhead like a shell. This tortoise wall, called a testudo, blocked Celtic slingshot stones. Safe inside, troops marched straight up to hillfort gates.",
+          "ttsText": "Roman soldiers locked curved red shields in front and overhead like a shell. <short pause> This tortoise wall, called a tess-too-doh, blocked Celtic slingshot stones. Safe inside, troops marched straight up to hillfort gates."
         },
         {
           "id": "b2",
@@ -443,8 +445,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 74,
-          "text": "Why sail toward those gleaming chalk cliffs in AD 43? Mocked by Roman senators, new Emperor Claudius craved heroic battlefield glory—plus rich mines of British silver, Mendip lead, tin, and wheat.",
-          "ttsText": "Why sail toward those gleaming chalk cliffs in AD forty-three? Mocked by Roman senators, new Emperor Claudius craved heroic battlefield glory—plus rich mines of British silver, Mendip lead, tin, and wheat."
+          "text": "Why sail toward Dover's bright white chalk cliffs in AD 43? Doubted by Roman senators, new Emperor Claudius badly needed a great victory. Britain also offered rich silver, lead, Cornish tin, and wheat.",
+          "ttsText": "Why sail toward Dover's bright white chalk cliffs in AD forty-three? <short pause> Doubted by Roman senators, new Emperor Claudius badly needed a great victory. Britain also offered rich silver, lead, Cornish tin, and wheat."
         },
         {
           "id": "b3",
@@ -453,16 +455,16 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_romans/assets/claudius_de_britann_coin.jpg",
-          "caption": "Roman bronze coin celebrating Emperor Claudius's triumphal arch after conquering Britain.",
+          "caption": "Roman bronze coin of Emperor Claudius celebrating his imperial triumph and authority.",
           "sourceTag": "Victory Coin",
           "sourceMeta": "Portable Antiquities Scheme",
           "graphicIdx": 2,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 74,
+          "originX": 50,
           "originY": 50,
-          "text": "After landing at Richborough and beating fierce king Caratacus at the River Medway, Claudius rode in with terrifying war elephants! This green coin boasts of his grand triumphal arch in Colchester.",
-          "ttsText": "After landing at Richborough and beating fierce king Ca-rat-ah-kuss at the River Medway, Claudius rode in with terrifying war elephants! This green coin boasts of his grand triumphal arch in Colchester."
+          "text": "General Plautius landed in Kent and beat fierce king Caratacus by the Medway. Claudius soon arrived with tall war elephants and marched into Colchester. Roman coins proudly celebrated his great British victory.",
+          "ttsText": "General Plaw-tee-uss landed in Kent and beat fierce king Ca-rat-ah-kuss by the Medway. <short pause> Claudius soon arrived with tall war elephants and marched into Colchester. Roman coins proudly celebrated his great British victory."
         },
         {
           "id": "b4",
@@ -477,10 +479,10 @@
           "graphicIdx": 3,
           "scale": 1,
           "driftScale": 1.13,
-          "originX": 44,
+          "originX": 50,
           "originY": 50,
-          "text": "How did Rome win so quickly? Full-time soldiers trained twenty-five years in flexible iron armour strips. They tossed bending pilum spears before stabbing forward with short swords—overwhelming part-time Celtic farmers.",
-          "ttsText": "How did Rome win so quickly? Full-time soldiers trained twenty-five years in flexible iron armour strips. They tossed bending pie-lum spears before stabbing forward with short swords—overwhelming part-time Celtic farmers."
+          "text": "How did Rome win so fast? Full-time troops trained twenty-five years in flexible iron strip armour. They threw bending pilum spears, then stabbed with short swords. Part-time Celtic farmers lacked that tight order.",
+          "ttsText": "How did Rome win so fast? <short pause> Full-time troops trained twenty-five years in flexible iron strip armour. They threw bending pee-lum spears, then stabbed with short swords. Part-time Celtic farmers lacked that tight order."
         },
         {
           "id": "b5",
@@ -497,8 +499,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Driven by Claudius's hunger for glory and Britain's silver mines, Rome's disciplined legions won. Eleven kings surrendered, turning southern Britain into the new Roman province of Britannia.",
-          "ttsText": "Driven by Claudius's hunger for glory and Britain's silver mines, Rome's disciplined legions won. Eleven kings surrendered, turning southern Britain into the new Roman province of Britannia."
+          "text": "Claudius wanted fame, while Rome eyed Britain's silver mines and wheat. Tightly trained legions beat brave but divided Celtic tribes. Eleven kings surrendered, turning southern Britain into the new Roman province of Britannia.",
+          "ttsText": "Claudius wanted fame, while Rome eyed Britain's silver mines and wheat. <short pause> Tightly trained legions beat brave but divided Celtic tribes. Eleven kings surrendered, turning southern Britain into the new Roman province of Britannia."
         }
       ],
       "quickCheck": [
@@ -664,13 +666,13 @@
           "sourceTag": "Historic Monument",
           "sourceMeta": "Westminster Embankment, London",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why did Queen Boudicca rebel against Rome in AD 60, and why did she lose? This towering bronze statue remembers the Iceni queen who nearly drove Rome out.",
-          "ttsText": "Why did Queen Boo-dik-ah rebel against Rome in AD sixty, and why did she lose? This towering bronze statue remembers the Eye-see-nye queen who nearly drove Rome out."
+          "text": "Why did Queen Boudicca rebel against Rome in AD 60, and why did she lose? A proud bronze statue in London recalls the Iceni queen.",
+          "ttsText": "Why did Queen Boo-dik-ah rebel against Rome in AD sixty, and why did she lose? <short pause> A proud bronze statue in London recalls the Eye-see-nye queen."
         },
         {
           "id": "b1",
@@ -679,15 +681,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_romans/assets/boudicca_chariot_westminster.jpg",
-          "caption": "Close-up of Boudicca raising her spear beside her loyal daughters.",
+          "caption": "Boudicca raising her spear beside her loyal daughter.",
           "sourceTag": "Portrait Focus",
           "sourceMeta": "Westminster Embankment, London",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 54,
           "originY": 32,
-          "text": "Look up at Queen Boudicca raising her tall spear! <short pause> When her husband King Prasutagus died, greedy Roman officers seized her land. Whipping the queen and harming her daughters sparked a furious revolt.",
-          "ttsText": "Look up at Queen Boo-dik-ah raising her tall spear! <short pause> When her husband King Prass-oo-tah-guss died, greedy Roman officers seized her land. Whipping the queen and harming her daughters sparked a furious revolt."
+          "text": "High on her war chariot, Queen Boudicca raises a tall spear behind two leaping horses. When her husband King Prasutagus died, greedy officers seized Iceni land. Whipping Boudicca and hurting her daughters sparked revolt.",
+          "ttsText": "High on her war chariot, Queen Boo-dik-ah raises a tall spear behind two leaping horses. <short pause> When her husband King Prass-oo-tah-guss died, greedy officers seized Eye-see-nye land. Whipping Boo-dik-ah and hurting her daughters sparked revolt."
         },
         {
           "id": "b2",
@@ -704,8 +706,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 50,
-          "text": "Beneath this Norman castle hide the charred stone vaults of Rome's Temple of Claudius! Rebels destroyed Camulodunum first, then burned busy Londinium and Verulamium—leaving a thick red layer of baked clay underground.",
-          "ttsText": "Beneath this Norman castle hide the charred stone vaults of Rome's Temple of Claudius! Rebels destroyed Cam-yoo-low-doo-num first, then burned busy Londinium and Veh-roo-lay-mee-um—leaving a thick red layer of baked clay underground."
+          "text": "Beneath Colchester Castle still hide the charred stone vaults of Rome's temple. Iceni rebels burned Camulodunum first in AD 60. Next they torched busy Londinium and Verulamium, baking clay walls bright red.",
+          "ttsText": "Beneath Colchester Castle still hide the charred stone vaults of Rome's temple. <short pause> Eye-see-nye rebels burned Cam-yoo-low-doo-num first in AD sixty. Next they torched busy Londinium and Veh-roo-lay-mee-um, baking clay walls bright red."
         },
         {
           "id": "b3",
@@ -722,8 +724,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 52,
-          "text": "Why did Boudicca lose at Watling Street in AD 61? Clever General Suetonius picked a tight wooded valley. Ten thousand legionaries threw javelins and trapped rebel fighters against their own wagons behind!",
-          "ttsText": "Why did Boo-dik-ah lose at Watling Street in AD sixty-one? Clever General Swee-toe-nee-uss picked a tight wooded valley. Ten thousand legionaries threw javelins and trapped rebel fighters against their own wagons behind!"
+          "text": "Why did Boudicca lose at Watling Street in AD 61? General Suetonius chose a tight wooded valley. His 10,000 troops threw javelins and trapped rebel crowds against their own wagons.",
+          "ttsText": "Why did Boo-dik-ah lose at Watling Street in AD sixty-one? <short pause> General Swee-toe-nee-uss chose a tight wooded valley. His ten thousand troops threw javelins and trapped rebel crowds against their own wagons."
         },
         {
           "id": "b4",
@@ -740,8 +742,8 @@
           "driftScale": 1.13,
           "originX": 56,
           "originY": 64,
-          "text": "Spot those neat lines of orange Roman tiles baked into London's stone wall! Shaken by Boudicca's fire, Rome fortified Londinium tightly and appointed fairer governors so peace could hold across Britannia.",
-          "ttsText": "Spot those neat lines of orange Roman tiles baked into London's stone wall! Shaken by Boo-dik-ah's fire, Rome fortified Londinium tightly and appointed fairer governors so peace could hold across Britannia."
+          "text": "Flat orange Roman tiles still run in neat bands through London's grey stone wall. Shaken by Boudicca's fire, Rome built stout walls around Londinium. Fairer governors then kept calmer peace across Britain.",
+          "ttsText": "Flat orange Roman tiles still run in neat bands through London's grey stone wall. <short pause> Shaken by Boo-dik-ah's fire, Rome built stout walls around Londinium. Fairer governors then kept calmer peace across Britain."
         },
         {
           "id": "b5",
@@ -758,8 +760,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Broken Roman promises sparked Boudicca's blazing revolt across three cities. Yet smart Roman terrain won AD 61, reshaping rebuilt Londinium behind thick stone walls.",
-          "ttsText": "Broken Roman promises sparked Boo-dik-ah's blazing revolt across three cities. Yet smart Roman terrain won AD sixty-one, reshaping rebuilt Londinium behind thick stone walls."
+          "text": "Broken promises sparked Boudicca's blazing revolt across three Roman towns. Yet smart terrain and strict training won AD 61 for Rome. Rebuilt Londinium rose safely behind thick stone walls.",
+          "ttsText": "Broken promises sparked Boo-dik-ah's blazing revolt across three Roman towns. <short pause> Yet smart terrain and strict training won AD sixty-one for Rome. Rebuilt Londinium rose safely behind thick stone walls."
         }
       ],
       "quickCheck": [
@@ -931,13 +933,13 @@
           "sourceTag": "Frontier Landmark",
           "sourceMeta": "Hadrian's Wall, Steel Rigg",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why did Emperor Hadrian build a seventy-three-mile stone wall in AD 122, and who guarded it? Look at this mighty border snaking across northern crags.",
-          "ttsText": "Why did Emperor Hadrian build a seventy-three-mile stone wall in AD one-twenty-two, and who guarded it? Look at this mighty border snaking across northern crags."
+          "text": "Why did Hadrian build a 73-mile stone wall in AD 122, and who guarded it? Across northern Britain, a vast border wall climbed steep rocky crags.",
+          "ttsText": "Why did Hadrian build a seventy-three-mile stone wall in AD one-twenty-two, and who guarded it? <short pause> Across northern Britain, a vast border wall climbed steep rocky crags."
         },
         {
           "id": "b1",
@@ -946,14 +948,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
-          "caption": "Zoom along the stone wall cresting steep rocky slopes toward northern Caledonia.",
+          "caption": "Grey stone wall cresting steep rocky slopes toward northern Caledonia.",
           "sourceTag": "Crag Focus",
           "sourceMeta": "Hadrian's Wall, Steel Rigg",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 26,
-          "originY": 38,
-          "text": "Follow that ribbon of grey limestone climbing high across the cliff edge! <short pause> Hadrian raised milecastles and sixteen stone forts from coast to coast to show Rome's might, control trade taxes, and stop raids."
+          "originX": 32,
+          "originY": 36,
+          "text": "A grey ribbon of stone wall ran from sea to sea along high cliffs. Sixteen stone forts and guarded milecastles watched every gate. Hadrian built it to show Rome's might, tax trade, and stop raids.",
+          "ttsText": "A grey ribbon of stone wall ran from sea to sea along high cliffs. <short pause> Sixteen stone forts and guarded milecastles watched every gate. Hadrian built it to show Rome's might, tax trade, and stop raids."
         },
         {
           "id": "b2",
@@ -970,8 +973,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 48,
-          "text": "Just south at Vindolanda Fort around AD 100, wet mud saved thin birchwood postcards! Look at the looping Latin ink: Claudia Severa inviting a friend to her birthday—while another soldier was mailed warm woollen socks!",
-          "ttsText": "Just south at Vin-doh-lan-dah Fort around AD one hundred, wet mud saved thin birchwood postcards! Look at the looping Latin ink: Claudia Severa inviting a friend to her birthday—while another soldier was mailed warm woollen socks!"
+          "text": "Earlier at Vindolanda Fort around AD 100, wet mud saved thin wooden letters. Looping black ink preserves Claudia Severa's birthday party invite to her friend. Another note listed warm wool socks!",
+          "ttsText": "Earlier at Vin-doh-lan-dah Fort around AD one hundred, wet mud saved thin wooden letters. <short pause> Looping black ink preserves Claudia Severa's birthday party invite to her friend. Another note listed warm wool socks!"
         },
         {
           "id": "b3",
@@ -988,7 +991,8 @@
           "driftScale": 1.13,
           "originX": 70,
           "originY": 44,
-          "text": "Imagine three thousand soldiers and busy shopkeepers huddled around hill forts like Housesteads! Outside fort gates grew warm civilian villages with shoemakers, bakers, and stone-flushed communal toilets."
+          "text": "Three thousand soldiers guarded windy hills around forts like Housesteads. Outside fort gates grew warm towns with bakers, shoemakers, and family homes. Even rain channels flushed out the fort's stone toilets!",
+          "ttsText": "Three thousand soldiers guarded windy hills around forts like Housesteads. <short pause> Outside fort gates grew warm towns with bakers, shoemakers, and family homes. Even rain channels flushed out the fort's stone toilets!"
         },
         {
           "id": "b4",
@@ -1005,8 +1009,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 52,
-          "text": "Step through the reconstructed twin gate towers of Arbeia Fort! Who guarded this northern border? Auxiliary soldiers from Europe, Syrian archers, and North African Moors lived here alongside families like Barates, British Regina, and Victor.",
-          "ttsText": "Step through the reconstructed twin gate towers of Are-bee-ah Fort! Who guarded this northern border? Auxiliary soldiers from Europe, Syrian archers, and North African Moors lived here alongside families like Barates, British Regina, and Victor."
+          "text": "Twin stone gate towers guard the entrance of Arbeia Fort at South Shields. Soldiers came from three continents across Rome's empire. European riders, Syrian archers like Barates, and North African troops lived beside British Regina.",
+          "ttsText": "Twin stone gate towers guard the entrance of Ar-bay-uh Fort at South Shields. <short pause> Soldiers came from three continents across Rome's empire. European riders, Syrian archers like Ba-rah-teez, and North African troops lived beside British Regina."
         },
         {
           "id": "b5",
@@ -1023,7 +1027,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "From birthday letters in the mud to forts guarded by troops from Europe, Syria, and Africa—Hadrian's wall stood strong. This seventy-three-mile frontier blended soldiers and families across one vast empire."
+          "text": "Wooden notes at Vindolanda show real fort friendships and warm socks. Hadrian's 73-mile wall later marked Rome's clear northern edge. Guards from Europe, Syria, and Africa shared life along the wall.",
+          "ttsText": "Wooden notes at Vin-doh-lan-dah show real fort friendships and warm socks. <short pause> Hadrian's seventy-three-mile wall later marked Rome's clear northern edge. Guards from Europe, Syria, and Africa shared life along the wall."
         }
       ],
       "quickCheck": [
@@ -1195,13 +1200,13 @@
           "sourceTag": "Roman Baths",
           "sourceMeta": "Aquae Sulis, Bath",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did Roman roads, baths, and towns change life in Britain? Welcome to Aquae Sulis, where steaming mineral springs filled giant stone pools for Roman townspeople.",
-          "ttsText": "How did Roman roads, baths, and towns change life in Britain? Welcome to Ak-way Soo-liss, where steaming mineral springs filled giant stone pools for Roman townspeople."
+          "text": "How did Roman roads, baths, and towns change life in Britain? At Aquae Sulis, hot natural springs filled huge stone pools for bathers.",
+          "ttsText": "How did Roman roads, baths, and towns change life in Britain? <short pause> At Ak-way Soo-liss, hot natural springs filled huge stone pools for bathers."
         },
         {
           "id": "b1",
@@ -1217,8 +1222,8 @@
           "scale": 1.56,
           "originX": 50,
           "originY": 72,
-          "text": "Look down at that mineral-green water framed by ancient stone steps! <short pause> Those upper railings were added centuries later. Down below, townspeople rubbed on olive oil and scraped clean with bronze strigils.",
-          "ttsText": "Look down at that mineral-green water framed by ancient stone steps! <short pause> Those upper railings were added centuries later. Down below, townspeople rubbed on olive oil and scraped clean with bronze strid-jills."
+          "text": "Steaming green spring water fills the deep Roman pool lined with broad stone steps. Above the old walls stand stone columns built centuries later. Down beside the pool, bathers rubbed on olive oil and scraped clean with bronze strigils.",
+          "ttsText": "Steaming green spring water fills the deep Roman pool lined with broad stone steps. <short pause> Above the old walls stand stone columns built centuries later. Down beside the pool, bathers rubbed on olive oil and scraped clean with bronze strid-jills."
         },
         {
           "id": "b2",
@@ -1235,7 +1240,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 64,
-          "text": "Sighting with wooden crosses called gromas, Roman engineers built ten thousand miles of straight stone roads just like this! Highways linked bustling grid towns with market forums and amphitheatres faster than ever before."
+          "text": "Using wooden crosses called gromas, Romans laid 10,000 miles of straight stone roads. Curved surfaces drained rain into side ditches across wild moors. Stone roads linked new grid towns, busy market forums, and arenas.",
+          "ttsText": "Using wooden crosses called grow-mahs, Romans laid ten thousand miles of straight stone roads. <short pause> Curved surfaces drained rain into side ditches across wild moors. Stone roads linked new grid towns, busy market forums, and arenas."
         },
         {
           "id": "b3",
@@ -1252,8 +1258,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 66,
-          "text": "How did rich villas beat chilly British winters? Look at those neat stone columns! They held up the tiled floor of a hypocaust, letting hot air from a wood furnace circulate right underneath people's sandals.",
-          "ttsText": "How did rich villas beat chilly British winters? Look at those neat stone columns! They held up the tiled floor of a high-poh-corst, letting hot air from a wood furnace circulate right underneath people's sandals."
+          "text": "How did rich villas keep warm in cold British winters? Rows of low stone columns held up tiled floors in a hypocaust. Hot air from an outdoor furnace blew underneath floors and up hollow walls.",
+          "ttsText": "How did rich villas keep warm in cold British winters? <short pause> Rows of low stone columns held up tiled floors in a high-puh-kawst. Hot air from an outdoor furnace blew underneath floors and up hollow walls."
         },
         {
           "id": "b4",
@@ -1270,7 +1276,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "text": "Inside luxury palaces like Fishbourne, craftworkers laid thousands of tiny coloured stone cubes into sea-creatures like this golden Cupid on a dolphin! Yet nine in ten country Britons still farmed outside in thatched roundhouses."
+          "text": "At palaces like Fishbourne, craftworkers pressed tiny coloured stones into mosaic floors. One floor shows golden winged Cupid riding a dolphin past sea beasts. Yet nine in ten country Britons still farmed in thatched roundhouses.",
+          "ttsText": "At palaces like Fishbourne, craftworkers pressed tiny coloured stones into mosaic floors. <short pause> One floor shows golden winged Cupid riding a dolphin past sea beasts. Yet nine in ten country Britons still farmed in thatched roundhouses."
         },
         {
           "id": "b5",
@@ -1287,8 +1294,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Ten thousand miles of straight stone roads, heated villas, and steaming baths transformed Roman towns. Out in the countryside, though, most British farmers still lived in thatched roundhouses.",
-          "ttsText": "Ten thousand miles of straight stone roads, heated villas, and steaming baths transformed Roman towns. Out in the countryside, though, most British farmers still lived in thatched roundhouses."
+          "text": "Rome's 10,000 miles of straight roads, heated villas, and baths remade British towns. Still, nine in ten country farmers lived much as before. Warm Celtic roundhouses endured beside new Roman taxes and coins.",
+          "ttsText": "Rome's ten thousand miles of straight roads, heated villas, and baths remade British towns. <short pause> Still, nine in ten country farmers lived much as before. Warm Celtic roundhouses endured beside new Roman taxes and coins."
         }
       ],
       "quickCheck": [
@@ -1460,13 +1467,13 @@
           "sourceTag": "Coastal Fort",
           "sourceMeta": "Pevensey Castle, Sussex",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why did the Romans leave Britain in AD 410, and what did they leave behind? Giant stone forts like Pevensey couldn't hold off raiders as Italy itself faced danger.",
-          "ttsText": "Why did the Romans leave Britain in AD four-ten, and what did they leave behind? Giant stone forts like Pevensey couldn't hold off raiders as Italy itself faced danger."
+          "text": "Why did the Romans leave Britain in AD 410, and what did they leave behind? Giant oval stone forts like Pevensey guarded Britain's coast against raiders.",
+          "ttsText": "Why did the Romans leave Britain in AD four-ten, and what did they leave behind? <short pause> Giant oval stone forts like Pev-en-zee guarded Britain's coast against raiders."
         },
         {
           "id": "b1",
@@ -1482,8 +1489,8 @@
           "scale": 1.56,
           "originX": 52,
           "originY": 72,
-          "text": "Trace that mighty curved Roman wall bordering the grass! <short pause> Picts, Scotti, and Saxons raided coasts while legions marched home to Rome. In AD 410, Emperor Honorius told British towns to defend themselves.",
-          "ttsText": "Trace that mighty curved Roman wall bordering the grass! <short pause> Picts, Scotti, and Saxons raided coasts while legions marched home to Rome. In AD four-ten, Emperor Honorius told British towns to defend themselves."
+          "text": "Picts, Scotti, and Saxon raiders hit coasts while enemies threatened Italy itself. Roman legions sailed home to defend Rome's heart. In AD 410, Emperor Honorius wrote telling British towns to guard themselves.",
+          "ttsText": "Picts, Scotti, and Saxon raiders hit coasts while enemies threatened Italy itself. <short pause> Roman legions sailed home to defend Rome's heart. In AD four-ten, Emperor Honorius wrote telling British towns to guard themselves."
         },
         {
           "id": "b2",
@@ -1500,7 +1507,8 @@
           "driftScale": 1.13,
           "originX": 44,
           "originY": 56,
-          "text": "Look at the thin strip of red brick built into York's sturdy Roman tower! Once legions departed and coin pay dried up, noisy markets emptied and fine heated villas slowly fell quiet."
+          "text": "Grey stone and red Roman brick still stand in York's Multangular Tower. Yet once soldiers sailed away, fresh Roman coin pay dried up. Busy markets shrank, stone baths cooled, and heated villas fell quiet.",
+          "ttsText": "Grey stone and red Roman brick still stand in York's Multangular Tower. <short pause> Yet once soldiers sailed away, fresh Roman coin pay dried up. Busy markets shrank, stone baths cooled, and heated villas fell quiet."
         },
         {
           "id": "b3",
@@ -1517,8 +1525,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "text": "Why leave breathtaking silver like this buried underground? Fearing coastal raids, wealthy families hid treasures like the Mildenhall Dish and Hoxne Hoard. Sadly, many owners never came back to dig them up.",
-          "ttsText": "Why leave breathtaking silver like this buried underground? Fearing coastal raids, wealthy families hid treasures like the Mildenhall Dish and Hox-en Hoard. Sadly, many owners never came back to dig them up."
+          "text": "Fearing coastal raids, rich families hid silver dishes and coins deep underground. Farmers later found the gleaming Mildenhall Dish and Hoxne Hoard's 15,000 coins. Sadly, many owners never came back.",
+          "ttsText": "Fearing coastal raids, rich families hid silver dishes and coins deep underground. <short pause> Farmers later found the gleaming Mildenhall Dish and Hok-sun Hoard's fifteen thousand coins. Sadly, many owners never came back."
         },
         {
           "id": "b4",
@@ -1535,7 +1543,8 @@
           "driftScale": 1.13,
           "originX": 56,
           "originY": 54,
-          "text": "Yet Rome never vanished completely! Follow straight highways linking Londinium—today's London—with towns ending in -chester. Rome also left our Latin alphabet, July and August, apples, and rabbits!"
+          "text": "Yet Rome never vanished completely! Straight modern roads still follow Roman routes linking London with towns ending in -chester. Rome also left our ABC alphabet, July, August, apples, and rabbits.",
+          "ttsText": "Yet Rome never vanished completely! <short pause> Straight modern roads still follow Roman routes linking London with towns ending in chester. Rome also left our ABC alphabet, July, August, apples, and rabbits."
         },
         {
           "id": "b5",
@@ -1552,8 +1561,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Raids and crises pulled the legions home in AD 410, yet Rome stayed in Britain. Straight A-roads, great cities like London, our calendar, and printed words all carry Roman history.",
-          "ttsText": "Raids and crises pulled the legions home in AD four-ten, yet Rome stayed in Britain. Straight A-roads, great cities like London, our calendar, and printed words all carry Roman history."
+          "text": "Raids and crises pulled the legions home in AD 410, yet Rome stayed. Straight A-roads, London, and towns like Chester mark their paths. Even our alphabet and calendar carry Roman history today.",
+          "ttsText": "Raids and crises pulled the legions home in AD four-ten, yet Rome stayed. <short pause> Straight A roads, London, and towns like Chester mark their paths. Even our alphabet and calendar carry Roman history today."
         }
       ],
       "quickCheck": [

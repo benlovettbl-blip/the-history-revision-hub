@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Hadrian's Wall snaking along Steel Rigg volcanic crags across northern England.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Dated around AD 100, Vindolanda wooden letters reveal chilly northern fort life before Hadrian built his 73-mile stone wall in AD 122, guarded by troops from three continents.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:45</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:46</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Border Across Britain","date":"AD 122–400","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">THE NORTHERN FRONTIER<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">73 Miles<\/div>\n          <div class=\"sg-hero-sub\">Emperor Hadrian built <strong class=\"sg-em\">eighty Roman miles<\/strong> of wall from sea to sea<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Customs &amp; Border Control:<\/strong> guarded gates stopped cattle raids and taxed traders entering Britannia<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">16 Stone Forts &amp; Milecastles:<\/strong> a fort every few miles plus lookout turrets every 500 metres<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Postcards in the Mud","date":"c. AD 100","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">THE VINDOLANDA TABLETS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Warm Socks<\/div>\n          <div class=\"sg-hero-sub\">Wet mud near Vindolanda Fort preserved <strong class=\"sg-em\">thin wooden ink letters<\/strong> for 1,900 years<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · BIRTHDAY INVITATION<\/div>\n                <div class=\"sg-action-title\">Claudia Severa Writes to a Friend<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">One of Britain's earliest surviving <strong class=\"sg-em\">women's handwriting samples<\/strong> invites a fort sister<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · CHILLY BORDER PARCEL<\/div>\n                <div class=\"sg-action-title\">Woollen Socks &amp; Underpants!<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">A soldier's family mailed <strong class=\"sg-em\">warm socks and two pairs of sandals<\/strong> against cold winds<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Life Along the Crags","date":"AD 122 Onwards","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SIX YEARS TO BUILD<\/div>\n        <div class=\"sg-title\">Legionaries Quarried Limestone Blocks<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Skilled soldiers dug deep northern ditches and raised <strong class=\"sg-em\">three-metre stone ramparts<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">BUSY VICI VILLAGES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Traders, Families &amp; Stone Latrines<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Outside Housesteads gates grew <strong class=\"sg-em\">bakeries, shoe workshops, and cosy family homes<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Soldiers From Three Continents","date":"2nd–4th Century","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">EUROPE, SYRIA &amp; AFRICA<\/div>\n              <div class=\"sg-strip-title\">Diverse Auxiliary Regiments<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Syrian archers, Dutch horsemen, and <strong class=\"sg-em\">North African Aurelian Moors<\/strong> guarded the northern frontier<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ARBEIA FORT TOMBSTONES<\/div>\n              <div class=\"sg-strip-title\">Barates, Regina &amp; Victor<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Carved stones honour Syrian trader Barates, British wife <strong class=\"sg-em\">Regina<\/strong>, and African-born Victor<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LIVING BORDER<\/div>\n              <div class=\"sg-strip-title\">Empire Families Met in the North<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Roman northern forts connected <strong class=\"sg-em\">people, languages, and crafts<\/strong> from three continents<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WHY BUILD IT?<\/div>\n                <div class=\"sg-tri-title\">Show Might, Control Trade &amp; Raids<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Hadrian marked Rome's <strong class=\"sg-em\">clear northern border<\/strong>, taxed crossings, and deterred raids<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">73 MILES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HUMAN CLUES<\/div>\n                <div class=\"sg-tri-title\">Socks &amp; Birthday Parties at Fort<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Vindolanda tablets prove Roman frontiers were full of <strong class=\"sg-em\">ordinary families and letters<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">c. AD 100<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WORLDWIDE GARRISON<\/div>\n                <div class=\"sg-tri-title\">Three Continents Guarded Britain<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Troops from Europe, <strong class=\"sg-em\">Syria, and North Africa<\/strong> lived side by side along the Wall<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">3 CONTINENTS<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Dated around AD 100, Vindolanda wooden letters reveal chilly northern fort life before Hadrian built his 73-mile stone wall in AD 122, guarded by troops from three continents.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Border Across Britain","date":"AD 122–400","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">THE NORTHERN FRONTIER<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">73 Miles<\/div>\n          <div class=\"sg-hero-sub\">Emperor Hadrian built <strong class=\"sg-em\">eighty Roman miles<\/strong> of wall from sea to sea<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Customs &amp; Border Control:<\/strong> guarded gates stopped cattle raids and taxed traders entering Britannia<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">16 Stone Forts &amp; Milecastles:<\/strong> a fort every few miles plus lookout turrets every 500 metres<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Postcards in the Mud","date":"c. AD 100","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">THE VINDOLANDA TABLETS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Warm Socks<\/div>\n          <div class=\"sg-hero-sub\">Wet mud near Vindolanda Fort preserved <strong class=\"sg-em\">thin wooden ink letters<\/strong> for 1,900 years<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · BIRTHDAY INVITATION<\/div>\n                <div class=\"sg-action-title\">Claudia Severa Writes to a Friend<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">One of Britain's earliest surviving <strong class=\"sg-em\">women's handwriting samples<\/strong> invites a fort sister<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · CHILLY BORDER PARCEL<\/div>\n                <div class=\"sg-action-title\">Woollen Socks &amp; Underpants!<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">A soldier's family mailed <strong class=\"sg-em\">warm socks and two pairs of sandals<\/strong> against cold winds<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Life Along the Crags","date":"AD 122 Onwards","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SIX YEARS TO BUILD<\/div>\n        <div class=\"sg-title\">Legionaries Quarried Limestone Blocks<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Skilled soldiers dug deep northern ditches and raised <strong class=\"sg-em\">three-metre stone ramparts<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">BUSY VICI VILLAGES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Traders, Families &amp; Stone Latrines<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Outside Housesteads gates grew <strong class=\"sg-em\">bakeries, shoe workshops, and cosy family homes<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Soldiers From Three Continents","date":"2nd–4th Century","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">EUROPE, SYRIA &amp; AFRICA<\/div>\n              <div class=\"sg-strip-title\">Diverse Auxiliary Regiments<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Syrian archers, Dutch horsemen, and <strong class=\"sg-em\">North African Aurelian Moors<\/strong> guarded the northern frontier<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ARBEIA FORT TOMBSTONES<\/div>\n              <div class=\"sg-strip-title\">Barates, Regina &amp; Victor<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Carved stones honour Syrian trader Barates, British wife <strong class=\"sg-em\">Regina<\/strong>, and African-born Victor<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LIVING BORDER<\/div>\n              <div class=\"sg-strip-title\">Empire Families Met in the North<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Roman northern forts connected <strong class=\"sg-em\">people, languages, and crafts<\/strong> from three continents<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WHY BUILD IT?<\/div>\n                <div class=\"sg-tri-title\">Show Might, Control Trade &amp; Raids<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Hadrian marked Rome's <strong class=\"sg-em\">clear northern border<\/strong>, taxed crossings, and deterred raids<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">73 MILES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HUMAN CLUES<\/div>\n                <div class=\"sg-tri-title\">Socks &amp; Birthday Parties at Fort<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Vindolanda tablets prove Roman frontiers were full of <strong class=\"sg-em\">ordinary families and letters<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">c. AD 100<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">WORLDWIDE GARRISON<\/div>\n                <div class=\"sg-tri-title\">Three Continents Guarded Britain<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Troops from Europe, <strong class=\"sg-em\">Syria, and North Africa<\/strong> lived side by side along the Wall<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">3 CONTINENTS<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. AD 100","num":"Vindolanda's Wooden Letters","lbl":"Birthday Invite & Warm Socks Saved in Wet Mud","img":"/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg","html":"Before the stone wall was built, thin wooden ink tablets preserved at <strong>Vindolanda Fort<\/strong> hold <strong>Claudia Severa's<\/strong> birthday invitation. Another soldier's parcel listed <strong>woollen socks<\/strong>, sandals, and warm underpants for chilly frontier duty!"},{"beatIdx":3,"date":"From AD 122","num":"73 Miles of Stone Frontier","lbl":"80 Roman Miles, Milecastles & 16 Stone Forts","img":"/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg","html":"In AD 122, <strong>Emperor Hadrian<\/strong> ordered a <strong>73-mile stone wall<\/strong> from Wallsend to the Solway coast. Guarded <strong>milecastles<\/strong> and forts like Housesteads stopped raids from Caledonia and collected border taxes."},{"beatIdx":4,"date":"2nd–4th Century","num":"Troops from Three Continents","lbl":"Europe, Syria & North Africa Guard the North","img":"/units/ks2_romans/assets/regina_tombstone_south_shields.jpg","html":"<strong>Auxiliary<\/strong> troops from Europe, <strong>Syrian archers<\/strong>, and North African <strong>Aurelian Moors<\/strong> all guarded Hadrian's Wall. Tombstones at Arbeia Fort honour Syrian trader Barates, British wife Regina, and African-born Victor."},{"beatIdx":5,"date":"AD 122–400","num":"Empire Border & Busy Towns","lbl":"Rome's Most Famous Frontier Monument in Britain","img":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","html":"Bustling civilian towns called <strong>vici<\/strong> grew outside fort gates where diverse families traded daily. Today, <strong>Hadrian's Wall<\/strong> still stands across craggy hills as Rome's greatest <strong>frontier landmark<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_romans","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_romans/l04_cinema.mp3?v=f43df429","durationSec":105.1,"beats":[{"id":"b0","label":"1. The 73-Mile Border","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","caption":"Hadrian's Wall snaking along Steel Rigg volcanic crags across northern England.","sourceTag":"Frontier Landmark","sourceMeta":"Hadrian's Wall, Steel Rigg · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did Emperor Hadrian build a seventy-three-mile stone wall in AD 122, and who guarded it? Look at this mighty border snaking across northern crags."},{"id":"b1","label":"2. Climbing Steel Rigg","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","caption":"Zoom along the stone wall cresting steep rocky slopes toward northern Caledonia.","sourceTag":"Crag Focus","sourceMeta":"Hadrian's Wall, Steel Rigg · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":16,"durSec":17.04,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":26,"originY":38,"subtitle":"Follow that ribbon of grey limestone climbing high across the cliff edge! Hadrian raised milecastles and sixteen stone forts from coast to coast to show Rome's might, control trade taxes, and stop raids."},{"id":"b2","label":"3. Postcard From Vindolanda","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg","caption":"Original wooden ink letter from Vindolanda inviting Claudia Severa's friend to a birthday party.","sourceTag":"Ink Tablet","sourceMeta":"British Museum, Vindolanda Tablets · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":33.04,"durSec":17.82,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"Just south at Vindolanda Fort around AD 100, wet mud saved thin birchwood postcards! Look at the looping Latin ink: Claudia Severa inviting a friend to her birthday—while another soldier was mailed warm woollen socks!"},{"id":"b3","label":"4. Housesteads Fort & Villages","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg","caption":"Hadrian's Wall curving high along dramatic ridges near Housesteads Roman Fort.","sourceTag":"Fort Ridge","sourceMeta":"Housesteads, Hadrian's Wall · CC BY-SA 4.0","graphicIdx":2,"graphicPart":null,"startSec":50.86,"durSec":16.45,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":70,"originY":44,"subtitle":"Imagine three thousand soldiers and busy shopkeepers huddled around hill forts like Housesteads! Outside fort gates grew warm civilian villages with shoemakers, bakers, and stone-flushed communal toilets."},{"id":"b4","label":"5. Guards From Three Continents","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg","caption":"Full-scale reconstruction of the stone west gatehouse at Arbeia Roman Fort, South Shields.","sourceTag":"Supply Fort","sourceMeta":"Arbeia Roman Fort, South Shields · CC BY-SA 4.0","graphicIdx":3,"graphicPart":null,"startSec":67.31,"durSec":19.39,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":52,"subtitle":"Step through the reconstructed twin gate towers of Arbeia Fort! Who guarded this northern border? Auxiliary soldiers from Europe, Syrian archers, and North African Moors lived here alongside families like Barates, British Regina, and Victor."},{"id":"b5","label":"6. Frontier of Three Continents","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","caption":"Hadrian's Wall stands across northern hills as a monument to an international frontier.","sourceTag":"Big Picture","sourceMeta":"Hadrian's Wall, Steel Rigg · CC BY-SA 2.0","graphicIdx":4,"graphicPart":null,"startSec":86.7,"durSec":18.38,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"From birthday letters in the mud to forts guarded by troops from Europe, Syria, and Africa—Hadrian's wall stood strong. This seventy-three-mile frontier blended soldiers and families across one vast empire."}]};
+    const TOUR_DATA = {"unitId":"ks2_romans","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_romans/l04_cinema.mp3?v=69685894","durationSec":105.9,"beats":[{"id":"b0","label":"1. The 73-Mile Border","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","caption":"Hadrian's Wall snaking along Steel Rigg volcanic crags across northern England.","sourceTag":"Frontier Landmark","sourceMeta":"Hadrian's Wall, Steel Rigg · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.39,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did Hadrian build a 73-mile stone wall in AD 122, and who guarded it? Across northern Britain, a vast border wall climbed steep rocky crags."},{"id":"b1","label":"2. Climbing Steel Rigg","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","caption":"Grey stone wall cresting steep rocky slopes toward northern Caledonia.","sourceTag":"Crag Focus","sourceMeta":"Hadrian's Wall, Steel Rigg · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":15.39,"durSec":17.11,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":32,"originY":36,"subtitle":"A grey ribbon of stone wall ran from sea to sea along high cliffs. Sixteen stone forts and guarded milecastles watched every gate. Hadrian built it to show Rome's might, tax trade, and stop raids."},{"id":"b2","label":"3. Postcard From Vindolanda","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg","caption":"Original wooden ink letter from Vindolanda inviting Claudia Severa's friend to a birthday party.","sourceTag":"Ink Tablet","sourceMeta":"British Museum, Vindolanda Tablets · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":32.5,"durSec":17.68,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"Earlier at Vindolanda Fort around AD 100, wet mud saved thin wooden letters. Looping black ink preserves Claudia Severa's birthday party invite to her friend. Another note listed warm wool socks!"},{"id":"b3","label":"4. Housesteads Fort & Villages","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg","caption":"Hadrian's Wall curving high along dramatic ridges near Housesteads Roman Fort.","sourceTag":"Fort Ridge","sourceMeta":"Housesteads, Hadrian's Wall · CC BY-SA 4.0","graphicIdx":2,"graphicPart":null,"startSec":50.18,"durSec":16.65,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":70,"originY":44,"subtitle":"Three thousand soldiers guarded windy hills around forts like Housesteads. Outside fort gates grew warm towns with bakers, shoemakers, and family homes. Even rain channels flushed out the fort's stone toilets!"},{"id":"b4","label":"5. Guards From Three Continents","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg","caption":"Full-scale reconstruction of the stone west gatehouse at Arbeia Roman Fort, South Shields.","sourceTag":"Supply Fort","sourceMeta":"Arbeia Roman Fort, South Shields · CC BY-SA 4.0","graphicIdx":3,"graphicPart":null,"startSec":66.83,"durSec":19.97,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":52,"subtitle":"Twin stone gate towers guard the entrance of Arbeia Fort at South Shields. Soldiers came from three continents across Rome's empire. European riders, Syrian archers like Barates, and North African troops lived beside British Regina."},{"id":"b5","label":"6. Frontier of Three Continents","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg","caption":"Hadrian's Wall stands across northern hills as a monument to an international frontier.","sourceTag":"Big Picture","sourceMeta":"Hadrian's Wall, Steel Rigg · CC BY-SA 2.0","graphicIdx":4,"graphicPart":null,"startSec":86.8,"durSec":19.11,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Wooden notes at Vindolanda show real fort friendships and warm socks. Hadrian's 73-mile wall later marked Rome's clear northern edge. Guards from Europe, Syria, and Africa shared life along the wall."}]};
     const QC = [{"q":"Why did Emperor Hadrian order the 73-mile wall built in AD 122?","opts":["To mark the Empire's border, stop raids, and control people and goods crossing for taxes","To help Greek triremes sail from Dover to York","To keep wild woolly mammoths out of London"],"ans":0,"fb":"Spot on! Forts, milecastles, and gates acted like a guarded customs frontier across northern Britain."},{"q":"What makes the wooden Vindolanda tablets so special to historians?","opts":["They contain Julius Caesar's secret chariot recipes","They preserve everyday voices, like a woman's birthday invitation and a parcel of warm socks","They are carved out of giant sarsen blocks from Stonehenge"],"ans":1,"fb":"Yes! Preserved in wet oxygen-free earth, Vindolanda letters bring ordinary fort families to life."},{"q":"Who lived and served at northern Roman forts like Arbeia and Housesteads?","opts":["Only soldiers born inside the city of Rome","Only captured Celtic Druids","Diverse soldiers and families from Europe, Syria, North Africa, and Britain"],"ans":2,"fb":"Exactly right! Auxiliary regiments and traders from three continents lived side by side on Hadrian's Wall."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

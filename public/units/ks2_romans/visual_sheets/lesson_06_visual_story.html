@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Huge oval Roman stone wall of Pevensey Saxon Shore fort guarding the Sussex coast.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Roman legions left Britain in AD 410 as raiders attacked the Empire, leaving buried silver hoards alongside lasting roads, cities, calendar months, and our ABC alphabet.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:42</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:46</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Why Rome Left Britain","date":"AD 400–410","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">RAIDERS ON EVERY COAST<\/div>\n        <div class=\"sg-title\">Picts, Scotti &amp; Saxons Attacked<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Britain built giant <strong class=\"sg-em\">Saxon Shore forts<\/strong> like Pevensey while Visigoths threatened Italy<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">AD 410 LETTER FROM HONORIUS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Legions Pulled Out for Home<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Emperor Honorius told British towns <strong class=\"sg-em\">'defend yourselves'<\/strong>—ending 367 years of rule<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Uncertain Times","date":"After AD 410","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CITIES &amp; HOARDS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Buried Silver<\/div>\n          <div class=\"sg-hero-sub\">Without Roman taxes or coin pay, <strong class=\"sg-em\">stone towns and baths quietly crumbled<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Multangular Tower (York):<\/strong> northern fortress walls still stood tall as market life shrank<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Uncertain Future:<\/strong> families hid precious coins and bowls underground hoping to return<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Hidden Hoards","date":"4th–5th Century","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">FEAR OF RAIDERS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">15,000+ Coins<\/div>\n          <div class=\"sg-hero-sub\">Wealthy households buried glittering treasures they <strong class=\"sg-em\">never came back to dig up<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · MILDENHALL SILVER<\/div>\n                <div class=\"sg-action-title\">Great Banquet Platter of Oceanus<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Suffolk farmers later ploughed up <strong class=\"sg-em\">thirty-four Roman silver dining pieces<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · HOXNE CHEST HOARD<\/div>\n                <div class=\"sg-action-title\">Gold Bracelets, Spoons &amp; Coins<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Found in a wooden box with a <strong class=\"sg-em\">tiny silver pepper pot<\/strong> and solid gold jewellery<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Roman Clues Today","date":"AD 410 – Today","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ROADS &amp; -CHESTER TOWNS<\/div>\n              <div class=\"sg-strip-title\">Londinium Became London<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Modern A-roads follow Roman lanes, and <strong class=\"sg-em\">-chester/-caster<\/strong> names mark old forts (castra)<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">LATIN ABC &amp; NUMBERS<\/div>\n              <div class=\"sg-strip-title\">Calendar Months &amp; Everyday Words<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Our <strong class=\"sg-em\">ABC alphabet<\/strong>, Roman numerals, July/August, apples, and roads stem from Rome<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LASTING FOUNDATION<\/div>\n              <div class=\"sg-strip-title\">Four Centuries Never Erased<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Even after Anglo-Saxon settlement, Rome's <strong class=\"sg-em\">town sites and language<\/strong> stayed alive<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Unit Verdict","date":"Roman Britain","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">EXIT IN AD 410<\/div>\n                <div class=\"sg-tri-title\">Overstretched Empire Pulled Back<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Attacks on Italy and <strong class=\"sg-em\">Britain's coasts<\/strong> forced Honorius to withdraw Rome's legions<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">AD 410<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">BURIED WEALTH<\/div>\n                <div class=\"sg-tri-title\">Hoards Captured Sudden Fear<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Unrecovered treasures like <strong class=\"sg-em\">Mildenhall and Hoxne<\/strong> reveal unsafe post-Roman decades<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">SILVER HOARDS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">LIVING LEGACY<\/div>\n                <div class=\"sg-tri-title\">Roads, Cities, Months &amp; Words<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">London, Chester, straight A-roads, and our <strong class=\"sg-em\">ABC alphabet<\/strong> still carry Roman Britain today<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">367 YEARS<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Roman legions left Britain in AD 410 as raiders attacked the Empire, leaving buried silver hoards alongside lasting roads, cities, calendar months, and our ABC alphabet.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Why Rome Left Britain","date":"AD 400–410","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">RAIDERS ON EVERY COAST<\/div>\n        <div class=\"sg-title\">Picts, Scotti &amp; Saxons Attacked<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Britain built giant <strong class=\"sg-em\">Saxon Shore forts<\/strong> like Pevensey while Visigoths threatened Italy<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">AD 410 LETTER FROM HONORIUS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Legions Pulled Out for Home<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Emperor Honorius told British towns <strong class=\"sg-em\">'defend yourselves'<\/strong>—ending 367 years of rule<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Uncertain Times","date":"After AD 410","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CITIES &amp; HOARDS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Buried Silver<\/div>\n          <div class=\"sg-hero-sub\">Without Roman taxes or coin pay, <strong class=\"sg-em\">stone towns and baths quietly crumbled<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Multangular Tower (York):<\/strong> northern fortress walls still stood tall as market life shrank<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Uncertain Future:<\/strong> families hid precious coins and bowls underground hoping to return<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Hidden Hoards","date":"4th–5th Century","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">FEAR OF RAIDERS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">15,000+ Coins<\/div>\n          <div class=\"sg-hero-sub\">Wealthy households buried glittering treasures they <strong class=\"sg-em\">never came back to dig up<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · MILDENHALL SILVER<\/div>\n                <div class=\"sg-action-title\">Great Banquet Platter of Oceanus<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Suffolk farmers later ploughed up <strong class=\"sg-em\">thirty-four Roman silver dining pieces<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · HOXNE CHEST HOARD<\/div>\n                <div class=\"sg-action-title\">Gold Bracelets, Spoons &amp; Coins<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Found in a wooden box with a <strong class=\"sg-em\">tiny silver pepper pot<\/strong> and solid gold jewellery<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Roman Clues Today","date":"AD 410 – Today","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ROADS &amp; -CHESTER TOWNS<\/div>\n              <div class=\"sg-strip-title\">Londinium Became London<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Modern A-roads follow Roman lanes, and <strong class=\"sg-em\">-chester/-caster<\/strong> names mark old forts (castra)<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">LATIN ABC &amp; NUMBERS<\/div>\n              <div class=\"sg-strip-title\">Calendar Months &amp; Everyday Words<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Our <strong class=\"sg-em\">ABC alphabet<\/strong>, Roman numerals, July/August, apples, and roads stem from Rome<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LASTING FOUNDATION<\/div>\n              <div class=\"sg-strip-title\">Four Centuries Never Erased<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Even after Anglo-Saxon settlement, Rome's <strong class=\"sg-em\">town sites and language<\/strong> stayed alive<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Unit Verdict","date":"Roman Britain","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">EXIT IN AD 410<\/div>\n                <div class=\"sg-tri-title\">Overstretched Empire Pulled Back<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Attacks on Italy and <strong class=\"sg-em\">Britain's coasts<\/strong> forced Honorius to withdraw Rome's legions<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">AD 410<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">BURIED WEALTH<\/div>\n                <div class=\"sg-tri-title\">Hoards Captured Sudden Fear<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Unrecovered treasures like <strong class=\"sg-em\">Mildenhall and Hoxne<\/strong> reveal unsafe post-Roman decades<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">SILVER HOARDS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">LIVING LEGACY<\/div>\n                <div class=\"sg-tri-title\">Roads, Cities, Months &amp; Words<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">London, Chester, straight A-roads, and our <strong class=\"sg-em\">ABC alphabet<\/strong> still carry Roman Britain today<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">367 YEARS<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"AD 400–410","num":"Raiders Strike & AD 410 Reply","lbl":"Emperor Honorius Tells Towns to Guard Themselves","img":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","html":"Around AD 400, Picts, Scotti, and <strong>Saxons<\/strong> raided Britain while Visigoths threatened Italy itself. Legions sailed away, and in <strong>AD 410<\/strong> <strong>Emperor Honorius<\/strong> told British towns to defend themselves."},{"beatIdx":3,"date":"After AD 410","num":"Crumbling Baths & Silver Hoards","lbl":"Hoxne & Mildenhall Silver Buried for Safety","img":"/units/ks2_romans/assets/mildenhall_great_silver_dish.jpg","html":"Unrepaired stone <strong>bathhouses<\/strong> and aqueducts slowly crumbled as town markets closed. Fearing coastal raiders, wealthy families buried silver chests like the <strong>Hoxne Hoard<\/strong> and <strong>Mildenhall Treasure<\/strong> underground."},{"beatIdx":4,"date":"AD 410–Today","num":"Roman Clues All Around Today","lbl":"London, Straight A-Roads, Latin ABC & Calendar","img":"/units/ks2_romans/assets/roman_britain_map_ks2.png","html":"<strong>Londinium<\/strong> became London, modern A-roads follow Roman highways, and <strong>-chester<\/strong> towns mark old forts. Rome also left our <strong>Latin ABC alphabet<\/strong>, Roman numerals, calendar months, apples, and rabbits!"},{"beatIdx":5,"date":"Lasting Legacy","num":"Four Centuries That Shaped Us","lbl":"Roads, Cities, Language & Laws Still Used Today","img":"/units/ks2_romans/assets/york_roman_multangular_tower.jpg","html":"Though legions departed in <strong>AD 410<\/strong>, Rome's <strong>legacy<\/strong> never disappeared from island Britain. Every straight highway, <strong>-chester city<\/strong>, and printed page still carries Roman history today."}];
-    const TOUR_DATA = {"unitId":"ks2_romans","lessonId":"lesson_6","stepNum":6,"stepTotal":6,"lessonIndex":5,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_romans/l06_cinema.mp3?v=d0f0c96c","durationSec":102.3,"beats":[{"id":"b0","label":"1. Guardians of the Coast","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","caption":"Huge oval Roman stone wall of Pevensey Saxon Shore fort guarding the Sussex coast.","sourceTag":"Coastal Fort","sourceMeta":"Pevensey Castle, Sussex · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.57,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did the Romans leave Britain in AD 410, and what did they leave behind? Giant stone forts like Pevensey couldn't hold off raiders as Italy itself faced danger."},{"id":"b1","label":"2. Farewell in AD 410","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","caption":"Close-up of the curved Roman outer wall—later reused inside a medieval castle.","sourceTag":"Wall Focus","sourceMeta":"Pevensey Castle, Sussex · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":15.57,"durSec":18.15,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":72,"subtitle":"Trace that mighty curved Roman wall bordering the grass! Picts, Scotti, and Saxons raided coasts while legions marched home to Rome. In AD 410, Emperor Honorius told British towns to defend themselves."},{"id":"b2","label":"3. York's Towering Fortress","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_romans/assets/york_roman_multangular_tower.jpg","caption":"The Roman Multangular Tower built to guard the legionary fortress at Eboracum (York).","sourceTag":"Fortress Wall","sourceMeta":"Eboracum Fortress, York · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":33.72,"durSec":16.42,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":44,"originY":56,"subtitle":"Look at the thin strip of red brick built into York's sturdy Roman tower! Once legions departed and coin pay dried up, noisy markets emptied and fine heated villas slowly fell quiet."},{"id":"b3","label":"4. Buried Silver Hoards","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/mildenhall_great_silver_dish.jpg","caption":"The gleaming Great Dish from the Mildenhall Roman silver hoard found in Suffolk.","sourceTag":"Buried Hoard","sourceMeta":"British Museum, Mildenhall Treasure · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":50.14,"durSec":17.26,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":50,"subtitle":"Why leave breathtaking silver like this buried underground? Fearing coastal raids, wealthy families hid treasures like the Mildenhall Dish and Hoxne Hoard. Sadly, many owners never came back to dig them up."},{"id":"b4","label":"5. Roman Clues on Our Map","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_romans/assets/roman_britain_map_ks2.png","caption":"Map of Roman Britain showing straight highways, Londinium, and future -chester towns.","sourceTag":"Reference Map","sourceMeta":"Roman Britain Atlas","graphicIdx":3,"graphicPart":null,"startSec":67.4,"durSec":16.19,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":56,"originY":54,"subtitle":"Yet Rome never vanished completely! Follow straight highways linking Londinium—today's London—with towns ending in -chester. Rome also left our Latin alphabet, July and August, apples, and rabbits!"},{"id":"b5","label":"6. Four Centuries That Lasted","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","caption":"Though legions left in AD 410, Roman towns, highways, and language shaped Britain forever.","sourceTag":"Big Picture","sourceMeta":"Pevensey Castle, Sussex · CC BY-SA 3.0","graphicIdx":4,"graphicPart":null,"startSec":83.59,"durSec":18.69,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Raids and crises pulled the legions home in AD 410, yet Rome stayed in Britain. Straight A-roads, great cities like London, our calendar, and printed words all carry Roman history."}]};
+    const TOUR_DATA = {"unitId":"ks2_romans","lessonId":"lesson_6","stepNum":6,"stepTotal":6,"lessonIndex":5,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_romans/l06_cinema.mp3?v=672b4a46","durationSec":106,"beats":[{"id":"b0","label":"1. Guardians of the Coast","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","caption":"Huge oval Roman stone wall of Pevensey Saxon Shore fort guarding the Sussex coast.","sourceTag":"Coastal Fort","sourceMeta":"Pevensey Castle, Sussex · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.73,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did the Romans leave Britain in AD 410, and what did they leave behind? Giant oval stone forts like Pevensey guarded Britain's coast against raiders."},{"id":"b1","label":"2. Farewell in AD 410","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","caption":"Close-up of the curved Roman outer wall—later reused inside a medieval castle.","sourceTag":"Wall Focus","sourceMeta":"Pevensey Castle, Sussex · CC BY-SA 3.0","graphicIdx":0,"graphicPart":null,"startSec":14.73,"durSec":17.71,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":72,"subtitle":"Picts, Scotti, and Saxon raiders hit coasts while enemies threatened Italy itself. Roman legions sailed home to defend Rome's heart. In AD 410, Emperor Honorius wrote telling British towns to guard themselves."},{"id":"b2","label":"3. York's Towering Fortress","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_romans/assets/york_roman_multangular_tower.jpg","caption":"The Roman Multangular Tower built to guard the legionary fortress at Eboracum (York).","sourceTag":"Fortress Wall","sourceMeta":"Eboracum Fortress, York · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":32.44,"durSec":18.47,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":44,"originY":56,"subtitle":"Grey stone and red Roman brick still stand in York's Multangular Tower. Yet once soldiers sailed away, fresh Roman coin pay dried up. Busy markets shrank, stone baths cooled, and heated villas fell quiet."},{"id":"b3","label":"4. Buried Silver Hoards","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/mildenhall_great_silver_dish.jpg","caption":"The gleaming Great Dish from the Mildenhall Roman silver hoard found in Suffolk.","sourceTag":"Buried Hoard","sourceMeta":"British Museum, Mildenhall Treasure · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":50.91,"durSec":17.85,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":50,"subtitle":"Fearing coastal raids, rich families hid silver dishes and coins deep underground. Farmers later found the gleaming Mildenhall Dish and Hoxne Hoard's 15,000 coins. Sadly, many owners never came back."},{"id":"b4","label":"5. Roman Clues on Our Map","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_romans/assets/roman_britain_map_ks2.png","caption":"Map of Roman Britain showing straight highways, Londinium, and future -chester towns.","sourceTag":"Reference Map","sourceMeta":"Roman Britain Atlas","graphicIdx":3,"graphicPart":null,"startSec":68.76,"durSec":18.36,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":56,"originY":54,"subtitle":"Yet Rome never vanished completely! Straight modern roads still follow Roman routes linking London with towns ending in -chester. Rome also left our ABC alphabet, July, August, apples, and rabbits."},{"id":"b5","label":"6. Four Centuries That Lasted","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_romans/assets/pevensey_roman_saxon_shore_fort.jpg","caption":"Though legions left in AD 410, Roman towns, highways, and language shaped Britain forever.","sourceTag":"Big Picture","sourceMeta":"Pevensey Castle, Sussex · CC BY-SA 3.0","graphicIdx":4,"graphicPart":null,"startSec":87.12,"durSec":18.87,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Raids and crises pulled the legions home in AD 410, yet Rome stayed. Straight A-roads, London, and towns like Chester mark their paths. Even our alphabet and calendar carry Roman history today."}]};
     const QC = [{"q":"Why did Roman legions leave Britain around AD 410?","opts":["Troops were needed closer to Rome as the Empire fought invaders on multiple borders","Emperor Honorius flooded the English Channel","Every British town had already joined Greece"],"ans":0,"fb":"Spot on! Rome's overstretched armies pulled back to defend Italy, telling British towns to guard themselves."},{"q":"What do the Mildenhall Treasure and Hoxne Hoard tell us about Britain around AD 410?","opts":["Miners forgot where the Cornish tin caves were","Wealthy families buried treasures safely from raiders and never came back for them","Legionaries used silver bowls as shields at Watling Street"],"ans":1,"fb":"Yes! Buried coin chests and luxury silver dishes show how uncertain and dangerous the times had become."},{"q":"Which everyday clue shows the Romans left a lasting legacy in Britain?","opts":["Giant woolly mammoths living on Salisbury Plain","Stone box beds inside every London apartment","Modern A-roads following Roman routes, -chester city names, and our Latin ABC alphabet"],"ans":2,"fb":"Exactly right! Roads, major cities like London, calendar months, and Latin letters still shape Britain today."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
