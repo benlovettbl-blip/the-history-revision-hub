@@ -1163,8 +1163,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         ${
           showExamQuickChip
             ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escapeHtml(bestGcseUnit)}')">
-                <i class="fa-solid fa-bolt" style="color:#2563eb;"></i>
-                <span>10-Min Revision</span>
+                <i class="fa-solid fa-stopwatch" style="color:#2563eb;"></i>
+                <span>10-Min Quiz &amp; Exam Q</span>
               </button>`
             : ''
         }

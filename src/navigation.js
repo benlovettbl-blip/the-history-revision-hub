@@ -2812,7 +2812,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     if (isGcseUnitNav) {
       gcseReviseCta.style.display = 'flex';
       refreshSidebarGcseRevisePill();
-      gcseReviseCta.onclick = (e) => {
+      const triggerGuided = (e) => {
         if (e) e.preventDefault();
         const curV = appStore.state.currentView || state.currentView;
         const activeLessonIdx =
@@ -2823,9 +2823,14 @@ function updateSidebarForUnit(unitId, unitData = {}) {
             : null;
         openGcseGuidedRevision(unitId, { lessonIndex: activeLessonIdx });
       };
+      gcseReviseCta.onclick = triggerGuided;
+      gcseReviseCta.onkeydown = (e) => {
+        if (e.key === 'Enter' || e.key === ' ') triggerGuided(e);
+      };
     } else {
       gcseReviseCta.style.display = 'none';
       gcseReviseCta.onclick = null;
+      gcseReviseCta.onkeydown = null;
     }
   }
 
