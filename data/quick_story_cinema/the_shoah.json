@@ -1,0 +1,3149 @@
+{
+  "unitId": "the_shoah",
+  "version": 3,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Pre-War Diversity & Antisemitism",
+      "label": "Pre-War Diversity & Antisemitism",
+      "takeaway": "Before 1939, 9.5 million Jewish people lived varied lives across Europe until Nazi racial antisemitism targeted ancestry rather than faith.",
+      "cover": {
+        "title": "Who Were Europe’s Jews Before the Second World War?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How varied was European Jewish life before 1933, and why did racial hatred become far deadlier than old prejudice?",
+        "hookSub": "Yiddishland in Poland, proud German veterans, Sephardic Thessaloniki, and Wilhelm Marr’s racial myth.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Nalewki Street in Warsaw’s bustling Jewish quarter with tramways and Yiddish shopfronts · 1934",
+        "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Pre-War Europe",
+          "date": "c. 1930s",
+          "kicker": "VARIED COMMUNITIES",
+          "num": "9.5 Million",
+          "sub": "Under **2%** of Europe’s population across dozens of nations",
+          "tone": "blue",
+          "bullets": [
+            "Over **60%** lived in Eastern Europe, led by Poland and the USSR",
+            "Languages ranged from **Yiddish** and **German** to **Ladino**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Eastern Heartland",
+          "date": "1920s–1930s",
+          "top": {
+            "kicker": "YIDDISHLAND",
+            "title": "Poland, Baltics & USSR",
+            "sub": "Over **3.3 million** Jews lived in Polish towns and shtetls",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SHARED HERITAGE",
+            "title": "Vilna & Warsaw Press",
+            "sub": "Over **20 Yiddish papers**, Tarbut schools, and theatres",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Central & Western Europe",
+          "date": "1871–1933",
+          "kicker": "GERMAN JEWISH CITIZENS",
+          "num": "100,000",
+          "sub": "German Jews fought for Germany in the **First World War**",
+          "actions": [
+            {
+              "label": "1 · PATRIOTIC SERVICE",
+              "title": "18,000 Iron Crosses",
+              "sub": "**12,000** fell at the front; veterans trusted their homeland",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · CIVIC LIFE",
+              "title": "Under 1% of Germany",
+              "sub": "Worked as **doctors**, **judges**, teachers, and musicians",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Sephardic South",
+          "date": "1492–1930s",
+          "top": {
+            "kicker": "EXILES FROM SPAIN",
+            "title": "Sephardic Mediterranean",
+            "sub": "Families kept **Ladino** speech alive for four hundred years",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "THESSALONIKI PORT",
+            "title": "Sabbath on the Docks",
+            "sub": "Over **half** the city was Jewish; docks paused every Saturday",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Deadly Ideological Shift",
+          "date": "1879 Onwards",
+          "top": {
+            "kicker": "OLD ANTI-JUDAISM",
+            "num": "Religion",
+            "sub": "Medieval prejudice attacked **faith**; baptism offered escape",
+            "tone": "blue"
+          },
+          "pill": "SHIFT TO",
+          "bottom": {
+            "kicker": "RACIAL ANTISEMITISM",
+            "title": "False “Blood” Theory",
+            "sub": "**Wilhelm Marr** claimed Jewishness was fixed in **blood**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Before 1933",
+          "date": "1,000 Years",
+          "top": {
+            "kicker": "NAZI MYTH",
+            "num": "One Stereotype",
+            "sub": "Propaganda painted all Jews as one **alien threat**",
+            "tone": "red"
+          },
+          "pill": "REALITY",
+          "bottom": {
+            "kicker": "LIVING HISTORY",
+            "title": "Diverse Lives & Neighbours",
+            "sub": "Rich **varied worlds** built over a thousand European years",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three European Worlds",
+          "date": "Pre-1933",
+          "rows": [
+            {
+              "kicker": "1 · EASTERN EUROPE",
+              "title": "Yiddishland Shtetls & Cities",
+              "sub": "**Tarbut** schools, **Warsaw** bookshops, and **Vilna** halls",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · CENTRAL EUROPE",
+              "title": "Integrated German Citizens",
+              "sub": "Emancipation in **1871** and **100,000** WWI soldiers",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · SOUTHERN EUROPE",
+              "title": "Ladino Port of Thessaloniki",
+              "sub": "**Sephardic** guilds and weekly **Sabbath** port rest",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "By 1933",
+          "cards": [
+            {
+              "kicker": "RICH DIVERSITY",
+              "title": "9.5 Million Varied Lives",
+              "sub": "Eastern **shtetls**, German cities, and **Sephardic** ports",
+              "stat": "9.5M LIVES",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LETHAL SHIFT",
+              "title": "Faith Became “Blood”",
+              "sub": "**Wilhelm Marr** and Nazi leaders made hatred **inescapable**",
+              "stat": "NO ESCAPE",
+              "tone": "red"
+            },
+            {
+              "kicker": "HISTORICAL DUTY",
+              "title": "Study Life Before Loss",
+              "sub": "Understanding **pre-war culture** shows what the **Shoah** stole",
+              "stat": "1,000 YEARS",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Pre-War Warsaw, 1934",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
+          "caption": "Nalewki Street in Warsaw’s Jewish quarter with trams and Yiddish shop signs, 1934.",
+          "sourceTag": "WARSAW · 1934",
+          "sourceMeta": "Nationaal Archief CC0",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 54,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Europe, the early 1930s. Over nine million Jewish people lived from Lisbon to Warsaw. Who were they, and why did racial hatred turn so deadly?",
+          "ttsText": "Europe, the early nineteen thirties. Over nine million Jewish people lived from Lisbon to War-saw. Who were they, and why did racial hatred turn so deadly?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Nalewki Street & 9.5 Million Lives",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
+          "caption": "Trams and shoppers along Nalewki Street at the heart of Warsaw’s Jewish quarter.",
+          "sourceTag": "NALEWKI STREET · 1934",
+          "sourceMeta": "Daily Urban Life",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 60,
+          "originY": 36,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Trams clattered past tailors and bookshops on Warsaw streets. <short pause> Around 9.5 million Jewish people lived across Europe, under two percent of its population. Over sixty percent lived in Central and Eastern Europe, from country villages to grand capitals.",
+          "ttsText": "Trams clattered past tailors and bookshops on War-saw streets. <short pause> Around nine point five million Jewish people lived across Europe, under two percent of its population. Over sixty percent lived in Central and Eastern Europe, from country villages to grand capitals."
+        },
+        {
+          "id": "b2",
+          "label": "3. The European Mosaic Map",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/maps/shoah_map_l1_prewar_jewish_life_europe_1933.svg",
+          "caption": "Map of pre-war Jewish populations across Europe, c. 1933.",
+          "sourceTag": "EUROPEAN MAP · C. 1933",
+          "sourceMeta": "Population Distribution",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 56,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Poland held Europe’s largest Jewish population, over 3.3 million people. <short pause> Historians call Eastern Europe’s Jewish heartland Yiddishland. Millions spoke Yiddish in market towns called shtetls, while Vilna earned fame for its schools and theatres.",
+          "ttsText": "Poland held Europe’s largest Jewish population, over three point three million people. <short pause> Historians call Eastern Europe’s Jewish heartland Yid-ish-land. Millions spoke Yid-ish in market towns called sh-teh-tuls, while Vil-nah earned fame for its schools and theatres."
+        },
+        {
+          "id": "b3",
+          "label": "4. Schools & Books in Yiddishland",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l1_block1_tarbut_school_poland_1933.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/warsaw_nalewki_street_bookstore_1930s.jpg",
+          "midSourceTag": "WARSAW · 1930s",
+          "midSourceMeta": "E. Gitlin’s Bookstore",
+          "midCaption": "Esther Gitlin holding an illustrated book inside E. Gitlin’s bookshop on Nalewki Street, Warsaw.",
+          "caption": "Pupils and teachers outside the Hebrew Tarbut school in Kostopol, Poland, 1933.",
+          "sourceTag": "KOSTOPOL · 1933",
+          "sourceMeta": "Tarbut School Archive",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Students at Poland’s Tarbut schools learned Hebrew beside modern science. <short pause> In Warsaw, bookshops like Gitlin’s sold over twenty Yiddish newspapers daily. Memoir writer Pauline Wengeroff recalled festival nights with open windows and glowing candles.",
+          "ttsText": "Students at Poland’s Tar-boot schools learned Hebrew beside modern science. <short pause> In War-saw, bookshops like Gitlin’s sold over twenty Yid-ish newspapers daily. Memoir writer Pow-lee-neh Ven-ger-off recalled festival nights with open windows and glowing candles."
+        },
+        {
+          "id": "b4",
+          "label": "5. German Integration & WWI Loyalty",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l1_b2_berlin_neue_synagoge_interior.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/german_jewish_soldiers_hanukkah_1916.jpg",
+          "midSourceTag": "DECEMBER 1916",
+          "midSourceMeta": "German Jewish Soldiers",
+          "midCaption": "German Jewish soldiers celebrating Hanukkah together in the snow, December 1916.",
+          "caption": "Interior engraving of Berlin’s Neue Synagoge opened for integrated German citizens.",
+          "sourceTag": "BERLIN · SYNAGOGUE",
+          "sourceMeta": "Civic Architecture",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In Germany, Jews were under one percent of the nation and deeply integrated after 1871. <short pause> Over 100,000 German Jews fought in the First World War, earning 18,000 Iron Crosses. Shopkeeper Richard Stern trusted his homeland completely.",
+          "ttsText": "In Germany, Jews were under one percent of the nation and deeply integrated after eighteen seventy-one. <short pause> Over one hundred thousand German Jews fought in the First World War, earning eighteen thousand Iron Crosses. Shopkeeper Richard Stern trusted his homeland completely."
+        },
+        {
+          "id": "b5",
+          "label": "6. Sephardic Port of Thessaloniki",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/the_shoah/shoah_l1_b3_salonica_port_prewar.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/thessaloniki_jewish_heritage.jpg",
+          "midSourceTag": "SALONICA GUILD · c. 1910",
+          "midSourceMeta": "Sephardic Shoemakers",
+          "midCaption": "Jewish shoemakers’ guild marching in Salonica with a French and Hebrew-Ladino banner, c. 1910.",
+          "caption": "Harbour and hillside of Thessaloniki (Salonica) seen from across the bay, 1916.",
+          "sourceTag": "THESSALONIKI · PORT",
+          "sourceMeta": "BnF Gallica Archive",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 60,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Down in Greece, Thessaloniki’s busy docks fell silent every Saturday for the Sabbath. <short pause> Over half the city was Sephardic Jewish, descended from exiles expelled from Spain in 1492. Neighbours traded beside Ladino songs.",
+          "ttsText": "Down in Greece, Thess-ah-lo-nee-kee’s busy docks fell silent every Saturday for the Sabbath. <short pause> Over half the city was Sephardic Jewish, descended from exiles expelled from Spain in fourteen ninety-two. Neighbours traded beside Lah-dee-no songs."
+        },
+        {
+          "id": "b6",
+          "label": "7. Old Prejudice vs Racial Myth",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/upgraded/ks3-modern/shoah_l1_src_e_wilhelm_marr_1879.jpg",
+          "caption": "Cover of Wilhelm Marr’s 1879 anti-Jewish pamphlet printed in Bern, Switzerland.",
+          "sourceTag": "BERN · 1879",
+          "sourceMeta": "Racial Pamphlet Cover",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 34,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Older Christian prejudice attacked Jewish religious belief, meaning baptism could end exclusion. <short pause> Yet in 1879, German writer Wilhelm Marr pushed a deadlier lie. Racial antisemitism claimed Jewishness sat inside blood forever, leaving nobody any escape.",
+          "ttsText": "Older Christian prejudice attacked Jewish religious belief, meaning baptism could end exclusion. <short pause> Yet in eighteen seventy-nine, German writer Vil-helm Mar pushed a deadlier lie. Racial antisemitism claimed Jewishness sat inside blood forever, leaving nobody any escape."
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Three Jewish Worlds",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/shoah_cover.jpg",
+          "caption": "Three generations of the Kracowski family gathered outdoors in Białystok, Poland, 1935.",
+          "sourceTag": "BIAŁYSTOK · 1935",
+          "sourceMeta": "Three Communities",
+          "compareImages": [
+            {
+              "src": "/images/upgraded/ks3-modern/shoah_l1_block1_tarbut_school_poland_1933.jpg",
+              "label": "EASTERN EUROPE",
+              "sub": "Yiddishland & Tarbut schools",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/german_jewish_soldiers_hanukkah_1916.jpg",
+              "label": "CENTRAL EUROPE",
+              "sub": "100,000 German WWI soldiers",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/thessaloniki_jewish_heritage.jpg",
+              "label": "SOUTHERN EUROPE",
+              "sub": "Sephardic Thessaloniki",
+              "tone": "green"
+            }
+          ],
+          "graphicIdx": 6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Pre-war Jewish communities were never one single group. <short pause> Eastern Europe pulsed with Yiddish papers and shtetls. German Jews served proudly as citizens, while Thessaloniki preserved Ladino craft. Yet Nazi propaganda ignored every difference.",
+          "ttsText": "Pre-war Jewish communities were never one single group. <short pause> Eastern Europe pulsed with Yid-ish papers and sh-teh-tuls. German Jews served proudly as citizens, while Thess-ah-lo-nee-kee preserved Lah-dee-no craft. Yet Nazi propaganda ignored every difference."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: A Thousand Years of Life",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
+          "caption": "Busy pre-war pavements on Nalewki Street in Warsaw, 1934.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Before Persecution · 1933",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 54,
+          "originY": 46,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Starting the Shoah in 1939 erases 1,000 years of living culture. <short pause> Across Europe, 9.5 million Jews enriched schools, docks, science, and family life.",
+          "ttsText": "Starting the Show-ah in nineteen thirty-nine erases one thousand years of living culture. <short pause> Across Europe, nine point five million Jews enriched schools, docks, science, and family life."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: When Hatred Entered Law",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
+          "caption": "Pre-war Warsaw stands at the threshold of Nazi persecution.",
+          "sourceTag": "VERDICT · INTO 1933",
+          "sourceMeta": "What Was at Risk",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 54,
+          "originY": 46,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "Adolf Hitler turned false racial blood theory into state power. Soon neither war medals nor baptism could shield anyone. <short pause> Next, Nazi laws strip German Jews of every right.",
+          "ttsText": "Adolf Hitler turned false racial blood theory into state power. Soon neither war medals nor baptism could shield anyone. <short pause> Next, Nazi laws strip German Jews of every right."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Where did over 60% of Europe’s 9.5 million Jewish people live in the early 1930s?",
+          "opts": [
+            "In Central and Eastern Europe, especially Poland, Hungary, Romania, and the USSR",
+            "In Britain and Ireland around London and Dublin docks",
+            "Across Spain and Portugal after returning from the Mediterranean"
+          ],
+          "ans": 0,
+          "fb": "Poland alone held over 3.3 million Jews alongside millions more in the Soviet Union, Hungary, and Romania."
+        },
+        {
+          "q": "What did the First World War service of 100,000 German Jews show about their identity?",
+          "opts": [
+            "They lived completely apart from German cities and spoke only Ladino",
+            "They saw themselves as loyal German citizens deeply woven into national life",
+            "They refused to serve alongside non-Jewish neighbours until 1918"
+          ],
+          "ans": 1,
+          "fb": "German Jews won 18,000 Iron Crosses and lost 12,000 soldiers fighting for Germany, trusting their homeland to protect them."
+        },
+        {
+          "q": "Why was modern racial antisemitism deadlier than medieval religious anti-Judaism?",
+          "opts": [
+            "Racial laws applied only to people living inside rural Polish shtetls",
+            "Racial theorists allowed anyone to escape persecution through church baptism",
+            "It falsely claimed Jewishness lay fixed in blood, leaving conversion or loyalty powerless"
+          ],
+          "ans": 2,
+          "fb": "Under old religious hatred, conversion offered an escape in theory, whereas pseudo-scientific racism trapped victims by ancestry."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Stripping Rights & Kristallnacht",
+      "label": "Stripping Rights & Kristallnacht (1933–1939)",
+      "takeaway": "Between 1933 and 1939, boycotts, the Nuremberg Laws, and Kristallnacht stripped German Jews of citizenship and safety while world borders stayed shut.",
+      "cover": {
+        "title": "How Did Nazi Laws Strip German Jews of All Rights?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did step-by-step laws turn German citizens into stateless outcasts between 1933 and 1939?",
+        "hookSub": "The April 1933 boycott, the 1935 Nuremberg Laws, Victor Klemperer’s “social death”, Kristallnacht, and the Kindertransport.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "SA stormtroopers pasting anti-Jewish boycott posters onto shop windows in Germany · April 1933",
+        "image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "First State Blows",
+          "date": "April 1933",
+          "top": {
+            "kicker": "1 APRIL 1933",
+            "title": "SA Shop Boycott",
+            "sub": "Stormtroopers smeared **“Jude”** across Jewish shop windows",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "7 APRIL 1933",
+            "title": "Civil Service Purge",
+            "sub": "Law sacked Jewish **judges**, **teachers**, and civil servants",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Legal Exclusion",
+          "date": "15 Sept 1935",
+          "kicker": "THE NUREMBERG LAWS",
+          "num": "2 Laws",
+          "sub": "Stripped Jews of **citizenship** based on grandparent ancestry",
+          "actions": [
+            {
+              "label": "1 · REICH CITIZENSHIP",
+              "title": "Vote & Rights Lost",
+              "sub": "Turned German Jews into **second-class subjects** overnight",
+              "tone": "red"
+            },
+            {
+              "label": "2 · BLOOD & HONOUR",
+              "title": "Marriage Banned",
+              "sub": "Anyone with **3+ Jewish grandparents** counted as Jewish",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Social Death",
+          "date": "1935–1938",
+          "kicker": "DAILY EXCLUSION",
+          "num": "400+ Decrees",
+          "sub": "Professor **Victor Klemperer** recorded quiet daily ruin",
+          "tone": "blue",
+          "bullets": [
+            "**Aryanisation** forced owners to sell shops for tiny sums",
+            "Bans barred Jews from **parks**, **cinemas**, and state schools",
+            "**“J” passport stamps** and marked yellow park benches isolated families"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Nationwide Pogrom",
+          "date": "9–10 Nov 1938",
+          "kicker": "KRISTALLNACHT TERROR",
+          "num": "30,000 Arrested",
+          "sub": "Shattered glass carpeted **German and Austrian streets**",
+          "tone": "red",
+          "bullets": [
+            "Over **1,400 synagogues** burned and **7,500 shops** smashed",
+            "At least **91 Jews murdered** across two nights of violence",
+            "Regime forced victims to pay a **one-billion-mark fine**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "World Borders",
+          "date": "1938–1939",
+          "top": {
+            "kicker": "ÉVIAN CONFERENCE",
+            "num": "32 Nations",
+            "sub": "Met in **July 1938** yet kept refugee borders firmly shut",
+            "tone": "red"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "BRITISH RESCUE",
+            "title": "10,000 Kindertransport Children",
+            "sub": "Trains brought lone children like **Lore Segal**, without parents",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "On the Brink",
+          "date": "By Sept 1939",
+          "top": {
+            "kicker": "SIX YEARS OF LAWS",
+            "title": "Rights & Wealth Gone",
+            "sub": "Half of German Jews had fled; **200,000** remained trapped",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "WORLD AT WAR",
+            "title": "No Safe Escape Left",
+            "sub": "German borders closed when war began in **September 1939**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Escalating Persecution",
+          "date": "1933–1939",
+          "rows": [
+            {
+              "kicker": "1935 · CITIZENSHIP",
+              "title": "Nuremberg Racial Laws",
+              "sub": "Revoked **voting rights** and banned **mixed marriages**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "NOV 1938 · VIOLENCE",
+              "title": "Kristallnacht Pogrom",
+              "sub": "**1,400** synagogues burned and **30,000** men sent to camps",
+              "tone": "red"
+            },
+            {
+              "kicker": "1938–1939 · REFUGE",
+              "title": "Shut Doors & Child Rescue",
+              "sub": "Nations refused visas while Britain took **10,000** children",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1933–1939",
+          "cards": [
+            {
+              "kicker": "LEGAL TRAP",
+              "title": "Step-by-Step Exclusion",
+              "sub": "Over **400 laws** stripped jobs, citizenship, and belonging",
+              "stat": "400+ LAWS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "STATE TERROR",
+              "title": "Kristallnacht Shattered Illusion",
+              "sub": "**30,000** men jailed, proving staying in Germany meant ruin",
+              "stat": "30,000 JAILED",
+              "tone": "red"
+            },
+            {
+              "kicker": "CLOSED BORDERS",
+              "title": "Kindertransport Saved Youths",
+              "sub": "Borders shut after Évian, though **10,000** children escaped",
+              "stat": "10,000 SAVED",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Boycott Outside Berlin Shops",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg",
+          "caption": "SA stormtroopers pasting anti-Jewish boycott posters on German shop windows, April 1933.",
+          "sourceTag": "GERMANY · APRIL 1933",
+          "sourceMeta": "NARA Unrestricted Record",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 52,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Germany, 1933 to 1939. Two months after Adolf Hitler became Chancellor, SA stormtroopers picketed Jewish shops. How did Nazi laws turn citizens into outcasts?",
+          "ttsText": "Germany, nineteen thirty-three to nineteen thirty-nine. Two months after Adolf Hitler became Chancellor, S A stormtroopers picketed Jewish shops. How did Nazi laws turn citizens into outcasts?"
+        },
+        {
+          "id": "b1",
+          "label": "2. 1 April Boycott & Civil Service Purge",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg",
+          "caption": "Uniformed SA men pasting boycott placards to warn shoppers away from Jewish businesses.",
+          "sourceTag": "BOYCOTT · 1 APRIL 1933",
+          "sourceMeta": "First State Campaign",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 54,
+          "originY": 36,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Stormtroopers smeared “Jude” across glass on 1 April 1933. <short pause> Outside his Cologne shop, veteran Richard Stern pinned on his Iron Cross in quiet defiance. Six days later, a new law sacked Jewish judges, teachers, and civil servants.",
+          "ttsText": "Stormtroopers smeared “Yoo-deh” across glass on the first of April nineteen thirty-three. <short pause> Outside his Cologne shop, veteran Richard Stern pinned on his Iron Cross in quiet defiance. Six days later, a new law sacked Jewish judges, teachers, and civil servants."
+        },
+        {
+          "id": "b2",
+          "label": "3. Boycott Placards & Nuremberg Laws",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l2_s0_sa_boycott_placard_1933_nara.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_l2_b1_nuremberg_laws_rgbl_1146.jpg",
+          "midSourceTag": "NUREMBERG LAWS · 1935",
+          "midSourceMeta": "Reichsgesetzblatt Statute",
+          "midCaption": "Official 1935 Reichsgesetzblatt law sheet printing the Reich Citizenship and Blood Protection Laws.",
+          "caption": "Armed SA guard beside a Star of David and boycott placard in Berlin, 1 April 1933.",
+          "sourceTag": "BERLIN · 1 APRIL 1933",
+          "sourceMeta": "NARA RG 208",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Nazi posters told Germans never to buy from Jews. <short pause> Then in September 1935, Hitler announced the Nuremberg Laws. German Jews lost full citizenship and voting rights, while marriage between Jews and non-Jewish Germans became illegal.",
+          "ttsText": "Nazi posters told Germans never to buy from Jews. <short pause> Then in September nineteen thirty-five, Hitler announced the Nyoor-em-berg Laws. German Jews lost full citizenship and voting rights, while marriage between Jews and non-Jewish Germans became illegal."
+        },
+        {
+          "id": "b3",
+          "label": "4. Ancestral Charts & Daily Exclusion",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/nuremberg_laws_chart_1935.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/units/ks2_ww2/assets/anti_jewish_sign_germany_1935.jpg",
+          "midSourceTag": "DAILY EXCLUSION · 1935",
+          "midSourceMeta": "Enamel Shop Sign",
+          "midCaption": "German enamel sign reading “Juden werden hier nicht bedient” (Jews are not served here).",
+          "caption": "Official 1935 Nuremberg Laws racial chart sorting citizens by grandparent ancestry.",
+          "sourceTag": "RACIAL CHART · 1935",
+          "sourceMeta": "State Law Diagram",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 38,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Anyone with three or four Jewish grandparents counted legally as Jewish, whatever their faith. <short pause> Over 400 decrees banned Jews from parks, cinemas, and state schools. Forced Aryanisation stole shops, and Dresden scholar Victor Klemperer called it social death.",
+          "ttsText": "Anyone with three or four Jewish grandparents counted legally as Jewish, whatever their faith. <short pause> Over four hundred decrees banned Jews from parks, cinemas, and state schools. Forced Air-ee-an-eye-zay-shun stole shops, and Dresden scholar Victor Klem-per-er called it social death."
+        },
+        {
+          "id": "b4",
+          "label": "5. J Passports & Kristallnacht Fire",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/units/ks2_ww2/assets/reisepass_leo_ermann_j_stamp_1938.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/boerneplatz_synagogue_burning_1938.png",
+          "midSourceTag": "FRANKFURT · 10 NOV 1938",
+          "midSourceMeta": "Kristallnacht Pogrom",
+          "midCaption": "Crowds watching the Boerneplatz Synagogue burn in Frankfurt am Main, 10 November 1938.",
+          "caption": "German passport of Leo Ermann stamped with a red J and forced middle name Israel.",
+          "sourceTag": "J STAMP · 1938",
+          "sourceMeta": "German Reisepass",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 64,
+          "originY": 40,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "From autumn 1938, German passports carried a red J stamp. <short pause> On 9–10 November 1938 came Kristallnacht, the Night of Broken Glass. Joseph Goebbels unleashed mobs who burned 1,400 synagogues, killed 91 Jews, and arrested 30,000 men.",
+          "ttsText": "From autumn nineteen thirty-eight, German passports carried a red J stamp. <short pause> On the ninth and tenth of November nineteen thirty-eight came Kri-stahl-nahkt, the Night of Broken Glass. Joseph Guh-bels unleashed mobs who burned one thousand, four hundred synagogues, killed ninety-one Jews, and arrested thirty thousand men."
+        },
+        {
+          "id": "b5",
+          "label": "6. Évian’s Closed Doors & Kindertransport",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/kristallnacht_berlin_aftermath_1938.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/evian_myron_taylor_1938.jpg",
+          "midSourceTag": "ÉVIAN · JULY 1938",
+          "midSourceMeta": "32-Nation Conference",
+          "midCaption": "Myron Taylor addressing delegates from 32 nations at the July 1938 Évian Refugee Conference.",
+          "caption": "Passers-by walking past a smashed Jewish shopfront in Berlin after Kristallnacht, November 1938.",
+          "sourceTag": "BERLIN · NOV 1938",
+          "sourceMeta": "NARA Unrestricted Record",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 42,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Victims even faced a one-billion-mark fine for their wrecked homes. <short pause> Earlier in July 1938, 32 nations met at Évian in France, offering sympathy yet keeping borders shut. One rare lifeline was Britain’s Kindertransport.",
+          "ttsText": "Victims even faced a one-billion-mark fine for their wrecked homes. <short pause> Earlier in July nineteen thirty-eight, thirty-two nations met at Eh-vyahn in France, offering sympathy yet keeping borders shut. One rare lifeline was Britain’s Kin-der-trans-port."
+        },
+        {
+          "id": "b6",
+          "label": "7. Child Refugees Reaching Harwich",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l2_b4_kindertransport_arrival_harwich_1938.jpg",
+          "caption": "Kindertransport girls arriving at Harwich wearing numbered baggage tags, December 1938.",
+          "sourceTag": "HARWICH · DEC 1938",
+          "sourceMeta": "Kindertransport Arrival",
+          "graphicIdx": 5,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 42,
+          "originY": 40,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "From December 1938 to August 1939, trains and ferries carried nearly 10,000 lone refugee children to Britain. <short pause> Ten-year-old Lore Segal recalled her suitcase standing ready by the door. Rules barred parents from joining them.",
+          "ttsText": "From December nineteen thirty-eight to August nineteen thirty-nine, trains and ferries carried nearly ten thousand lone refugee children to Britain. <short pause> Ten-year-old Lore Segal recalled her suitcase standing ready by the door. Rules barred parents from joining them."
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Three Turning Points",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l2_banner_aachen_synagogue_kristallnacht_1938.jpg",
+          "caption": "Charred roof beams inside the burned Aachen Synagogue after Kristallnacht, 1938.",
+          "sourceTag": "THREE STAGES · 1935–39",
+          "sourceMeta": "Legal Ruin to Terror",
+          "compareImages": [
+            {
+              "src": "/images/nuremberg_laws_chart_1935.jpg",
+              "label": "1935 · NUREMBERG",
+              "sub": "Citizenship revoked",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/kristallnacht_berlin_aftermath_1938.jpg",
+              "label": "NOV 1938 · POGROM",
+              "sub": "30,000 men arrested",
+              "tone": "red"
+            },
+            {
+              "src": "/images/the_shoah/shoah_l2_b4_kindertransport_arrival_harwich_1938.jpg",
+              "label": "1938–39 · RESCUE",
+              "sub": "10,000 children saved",
+              "tone": "blue"
+            }
+          ],
+          "graphicIdx": 6,
+          "scale": 1.12,
+          "originX": 54,
+          "originY": 38,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Persecution moved in sharp stages. <short pause> First, Nuremberg laws erased voting rights. Second, Kristallnacht burned synagogues and imprisoned 30,000 men. Third, closed borders trapped families while Britain’s Kindertransport saved 10,000 lone children.",
+          "ttsText": "Persecution moved in sharp stages. <short pause> First, Nyoor-em-berg laws erased voting rights. Second, Kri-stahl-nahkt burned synagogues and imprisoned thirty thousand men. Third, closed borders trapped families while Britain’s Kin-der-trans-port saved ten thousand lone children."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Cumulative Social Death",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg",
+          "caption": "SA boycott outside a German shop in April 1933, opening six years of legal exclusion.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Escalation · 1933–39",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 52,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Mass murder did not begin in 1933, yet over 400 laws stripped German Jews of jobs, rights, and neighbours. <short pause> After Kristallnacht saw 30,000 men jailed, escape became desperate.",
+          "ttsText": "Mass murder did not begin in nineteen thirty-three, yet over four hundred laws stripped German Jews of jobs, rights, and neighbours. <short pause> After Kri-stahl-nahkt saw thirty thousand men jailed, escape became desperate."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Trapped Before War",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg",
+          "caption": "By September 1939, remaining German Jews were trapped inside a militarised dictatorship.",
+          "sourceTag": "VERDICT · SEPT 1939",
+          "sourceMeta": "Escalation to Invasion",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 52,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "While Britain’s Kindertransport saved 10,000 lone youths, closed foreign visas trapped around 200,000 German Jews by September 1939. <short pause> Next, war in Poland multiplies Nazi power across millions.",
+          "ttsText": "While Britain’s Kin-der-trans-port saved ten thousand lone youths, closed foreign visas trapped around two hundred thousand German Jews by September nineteen thirty-nine. <short pause> Next, war in Poland multiplies Nazi power across millions."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did the 1935 Nuremberg Laws legally define who counted as Jewish in Germany?",
+          "opts": [
+            "By whether a person attended synagogue services each Friday",
+            "By grandparent ancestry, stripping citizenship from anyone with three or four Jewish grandparents",
+            "Only by whether a family owned a business in Berlin or Cologne"
+          ],
+          "ans": 1,
+          "fb": "The Nuremberg Laws ignored religious faith and defined Jewishness strictly through grandparent ancestry."
+        },
+        {
+          "q": "What marked the sharp turning point of Kristallnacht on 9–10 November 1938?",
+          "opts": [
+            "Thirty-two foreign nations agreed to lift all visa limits for German refugees",
+            "Nazi officials quietly ended Aryanisation and reopened Jewish state schools",
+            "State-backed mobs burned 1,400 synagogues, smashed 7,500 shops, and jailed 30,000 men"
+          ],
+          "ans": 2,
+          "fb": "Kristallnacht marked open, nationwide state-organised terror, proving legal exclusion had escalated to mass violence."
+        },
+        {
+          "q": "What vital limit affected nearly 10,000 children rescued by the Kindertransport in 1938–1939?",
+          "opts": [
+            "Visa rules barred their parents from travelling with them to safety in Britain",
+            "Children were required to settle inside rural France after the Évian Conference",
+            "Only university students over eighteen were permitted on the rescue trains"
+          ],
+          "ans": 0,
+          "fb": "British foster homes saved nearly 10,000 lone youths, yet strict visa rules left most parents trapped behind."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "WWII Outbreak & Ghettoisation",
+      "label": "WWII Outbreak & Ghettoisation (1939–1941)",
+      "takeaway": "After invading Poland in 1939, Nazi rulers sealed millions into starving ghettos, yet child smugglers, schools, and buried archives preserved truth.",
+      "cover": {
+        "title": "How Did War Trap Polish Jews Inside Walled Ghettos?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Germany’s 1939 invasion of Poland lead to sealed ghettos, and how did trapped people keep their dignity alive?",
+        "hookSub": "Heydrich’s Schnellbrief, Star of David armbands, the Warsaw Ghetto wall, child smugglers, and Ringelblum’s milk cans.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Wooden footbridge spanning Chłodna Street above the sealed Warsaw Ghetto boundary · 1942",
+        "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Poland Invaded",
+          "date": "Sept 1939",
+          "top": {
+            "kicker": "1 SEPT 1939",
+            "title": "2 Million Polish Jews",
+            "sub": "Invasion placed **ten times** Germany’s Jews under Nazi rule",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "21 SEPT SCHNELLBRIEF",
+            "title": "Concentrate Near Railways",
+            "sub": "**Heydrich** ordered rural families forced into urban **rail hubs**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Plunder & Marking",
+          "date": "Nov 1939–1940",
+          "kicker": "CONTROL BEFORE WALLS",
+          "num": "Age 10+",
+          "sub": "Every Polish Jew aged ten or over wore a **Star of David** armband",
+          "actions": [
+            {
+              "label": "1 · PLUNDER & LABOUR",
+              "title": "Frozen Banks & Raids",
+              "sub": "Troops seized shops and forced men to **clear war rubble**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · JUDENRÄTE",
+              "title": "Forced Councils",
+              "sub": "Jewish councils made to carry out **harsh Nazi demands**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Warsaw Sealed",
+          "date": "Nov 1940",
+          "kicker": "THE LARGEST GHETTO",
+          "num": "450,000",
+          "sub": "Packed into **1.3 square miles** behind a three-metre wall",
+          "tone": "red",
+          "bullets": [
+            "**7 to 9 people** crowded into a single apartment room",
+            "Broken glass and **barbed wire** topped brick enclosures",
+            "Sentries shot anyone attempting to **cross the gates**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Weaponised Hunger",
+          "date": "1940–1942",
+          "top": {
+            "kicker": "OFFICIAL RATION",
+            "num": "180 Calories",
+            "sub": "About **8%** of adult food needs; **80,000** died in Warsaw",
+            "tone": "red"
+          },
+          "pill": "SURVIVAL",
+          "bottom": {
+            "kicker": "BRAVE CHILDREN",
+            "title": "Secret Wall Smugglers",
+            "sub": "Children aged **six** crept through drains carrying flour and potatoes",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Spiritual Resistance",
+          "date": "1940–1943",
+          "kicker": "OYNEG SHABES ARCHIVE",
+          "num": "35,000 Pages",
+          "sub": "**Emanuel Ringelblum** buried ghetto truth in **milk cans**",
+          "tone": "blue",
+          "bullets": [
+            "Secret **soup kitchens**, schools, and concerts defied despair",
+            "**David Graber** buried tin boxes and aluminium milk cans in cellars",
+            "Dug from ruins after war, they preserved the **ghetto’s voice**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "From Prison to Trap",
+          "date": "1941",
+          "top": {
+            "kicker": "WARSAW & ŁÓDŹ",
+            "title": "Starvation & Typhus",
+            "sub": "In Łódź, teenager **Dawid Sierakowiak** recorded winter hunger",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DANGER AHEAD",
+            "title": "Built Next to Rail Lines",
+            "sub": "Sealed ghettos later fed directly onto **deportation trains**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Life Inside Ghettos",
+          "date": "1939–1942",
+          "rows": [
+            {
+              "kicker": "1 · MARKED & PLUNDERED",
+              "title": "Armbands & Forced Labour",
+              "sub": "**Star armbands** from age ten and **Judenräte** councils",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · SEALED WALLS",
+              "title": "Warsaw & Łódź Enclosure",
+              "sub": "**450,000** packed inside **1.3 square miles** on 180 calories",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · HIDDEN ARCHIVE",
+              "title": "Ringelblum’s Milk Cans",
+              "sub": "**Oyneg Shabes** saved **35,000** pages for history",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1939–1942",
+          "cards": [
+            {
+              "kicker": "WAR TURNING POINT",
+              "title": "Invasion Changed Policy",
+              "sub": "Rule over **2 million** Polish Jews ended plans for simple exile",
+              "stat": "2M POLISH JEWS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CALCULATED STARVATION",
+              "title": "80,000 Died in Warsaw",
+              "sub": "Hunger and typhus devastated **450,000** trapped civilians",
+              "stat": "80,000 DIED",
+              "tone": "red"
+            },
+            {
+              "kicker": "SPIRITUAL RESISTANCE",
+              "title": "Truth Buried in Milk Cans",
+              "sub": "**Oyneg Shabes** proved terror could not break human dignity",
+              "stat": "35,000 PAGES",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Footbridge Over Chłodna Street",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
+          "caption": "Wooden footbridge linking two parts of the Warsaw Ghetto above Chłodna Street, 1942.",
+          "sourceTag": "WARSAW GHETTO · 1942",
+          "sourceMeta": "Archive Street Record",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Occupied Poland, 1939 to 1941. War placed over two million Polish Jews under Nazi control. How did ghettos trap families, and how did people keep dignity alive?",
+          "ttsText": "Occupied Poland, nineteen thirty-nine to nineteen forty-one. War placed over two million Polish Jews under Nazi control. How did ghettos trap families, and how did people keep dignity alive?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Gates, Bridges & Invasion of Poland",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
+          "caption": "Jews crossing the high wooden bridge while Polish trams pass beneath barbed-wire gates.",
+          "sourceTag": "WARSAW · SEPT 1939",
+          "sourceMeta": "Ghetto Boundary Bridge",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 34,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "On 1 September 1939, German troops invaded western Poland. <short pause> Soon over two million Polish Jews fell under Nazi rule, ten times Germany’s Jewish population. On 21 September, security chief Reinhard Heydrich issued the Schnellbrief, forcing rural Jews near big rail hubs.",
+          "ttsText": "On the first of September nineteen thirty-nine, German troops invaded western Poland. <short pause> Soon over two million Polish Jews fell under Nazi rule, ten times Germany’s Jewish population. On the twenty-first of September, security chief Rine-hart Hy-drik issued the Shnel-breef, forcing rural Jews near big rail hubs."
+        },
+        {
+          "id": "b2",
+          "label": "3. Occupation Soldiers in Polish Towns",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l3_b0_german_soldiers_jews_sanok_1939.jpg",
+          "caption": "German soldiers standing before a crowd of Jewish civilians in Sanok, Poland, September 1939.",
+          "sourceTag": "SANOK · SEPT 1939",
+          "sourceMeta": "Wartime Occupation Photo",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 52,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Before bricks rose, Nazi rulers stripped daily freedom. <short pause> Shops and bank accounts were seized. In towns like Sanok, soldiers rounded up civilians and forced leaders onto Judenräte councils.",
+          "ttsText": "Before bricks rose, Nazi rulers stripped daily freedom. <short pause> Shops and bank accounts were seized. In towns like Sanok, soldiers rounded up civilians and forced leaders onto Yoo-den-ray-teh councils."
+        },
+        {
+          "id": "b3",
+          "label": "4. Mandatory Star Armbands & Forced Labour",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/yellow_badge_armband_poland_1939.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_l3_b1_forced_labour_warsaw_1939.jpg",
+          "midSourceTag": "WARSAW · AUTUMN 1939",
+          "midSourceMeta": "Forced Labour Gang",
+          "midCaption": "Jewish men seized for forced street labour clearing bombed rubble in Warsaw, 1939.",
+          "caption": "White linen armband stamped with a blue Star of David mandated across occupied Poland.",
+          "sourceTag": "STAR ARMBAND · NOV 1939",
+          "sourceMeta": "Occupation Artefact",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "From late 1939, Polish Jews aged ten and over wore a Star of David armband. <short pause> Armed troops seized Jewish men off streets to clear bombed rubble under guard.",
+          "ttsText": "From late nineteen thirty-nine, Polish Jews aged ten and over wore a Star of David armband. <short pause> Armed troops seized Jewish men off streets to clear bombed rubble under guard."
+        },
+        {
+          "id": "b4",
+          "label": "5. Brick Walls & 450,000 Trapped in Warsaw",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l3_b2_warsaw_ghetto_wall_zelaznej_bramy.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/warsaw_ghetto_plan_1940_map.png",
+          "midSourceTag": "OCT 1940 · OFFICIAL PLAN",
+          "midSourceMeta": "Warsaw Ghetto Map",
+          "midCaption": "Official German administrative street plan marking the sealed Warsaw Ghetto perimeter, October 1940.",
+          "caption": "Residents walking beside the tall brick wall sealing the Warsaw Ghetto near Żelaznej Bramy.",
+          "sourceTag": "WARSAW WALL · NOV 1940",
+          "sourceMeta": "Ghetto Enclosure",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In November 1940, guards sealed the Warsaw Ghetto behind a 3-metre brick wall. <short pause> Over 450,000 people lived packed into 1.3 square miles, seven to nine to a room. Sentries guarded every gate.",
+          "ttsText": "In November nineteen forty, guards sealed the War-saw Ghetto behind a three-metre brick wall. <short pause> Over four hundred and fifty thousand people lived packed into one point three square miles, seven to nine to a room. Sentries guarded every gate."
+        },
+        {
+          "id": "b5",
+          "label": "6. 180 Calories, Child Smugglers & Łódź",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/the_shoah/shoah_l3_b3_krochmalna_street_warsaw_ghetto.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/warsaw_ghetto_workshop_1941_ba.jpg",
+          "midSourceTag": "GHETTO WORKSHOPS · 1941",
+          "midSourceMeta": "Forced Tailor Shop",
+          "midCaption": "Jewish workers sewing garments inside a forced-labour workshop in the Warsaw Ghetto, 1941.",
+          "caption": "Barbed-wire street barrier along Krochmalna Street inside the Warsaw Ghetto, 1941.",
+          "sourceTag": "KROCHMALNA ST · 1941",
+          "sourceMeta": "Ghetto Wire Barrier",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 56,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Rations gave just 180 to 220 calories a day. In Łódź, teenage scholar Dawid Sierakowiak recorded freezing hunger. <short pause> Starvation and typhus killed over 80,000 in Warsaw. Brave children crept through drains for flour.",
+          "ttsText": "Rations gave just one hundred and eighty to two hundred and twenty calories a day. In Wooj, teenage scholar Dah-veed Sheh-rah-ko-vyak recorded freezing hunger. <short pause> Starvation and typhus killed over eighty thousand in War-saw. Brave children crept through drains for flour."
+        },
+        {
+          "id": "b6",
+          "label": "7. Ringelblum’s Milk Cans & Hidden Pages",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/oneg_shabbat_milk_can_1942.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_gr2_ringelblum_chronicle_manuscript.jpg",
+          "midSourceTag": "RINGELBLUM · YIDDISH MS",
+          "midSourceMeta": "Chronicle Manuscript",
+          "midCaption": "Handwritten Yiddish chronicle manuscript preserved by Emanuel Ringelblum’s underground archive.",
+          "caption": "Rusted tin boxes and aluminium milk cans of the Oyneg Shabes archive dug from Warsaw’s ruins.",
+          "sourceTag": "OYNEG SHABES · 1942",
+          "sourceMeta": "NARA RG 242 / USHMM",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 56,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Even hunger never broke Warsaw’s spirit. <short pause> Residents ran secret schools and soup kitchens. Historian Emanuel Ringelblum gathered 35,000 pages for Oyneg Shabes. Teenager David Graber buried those pages in milk cans under cellars.",
+          "ttsText": "Even hunger never broke War-saw’s spirit. <short pause> Residents ran secret schools and soup kitchens. Historian Emanuel Ring-el-bloom gathered thirty-five thousand pages for Oy-neg Shah-bess. Teenager David Graber buried those pages in milk cans under cellars."
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Exclusion, Enclosure & Truth",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/warsaw_ghetto_wall_1941.jpg",
+          "caption": "Looking down the long brick wall dividing the Warsaw Ghetto from trams outside, 1941.",
+          "sourceTag": "GHETTO STAGES · 1939–42",
+          "sourceMeta": "Control & Defiance",
+          "compareImages": [
+            {
+              "src": "/images/yellow_badge_armband_poland_1939.jpg",
+              "label": "MARKING · AGE 10+",
+              "sub": "Star armbands & plunder",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/the_shoah/shoah_l3_b2_warsaw_ghetto_wall_zelaznej_bramy.jpg",
+              "label": "ENCLOSURE · WARSAW",
+              "sub": "450,000 in 1.3 sq miles",
+              "tone": "red"
+            },
+            {
+              "src": "/images/oneg_shabbat_milk_can_1942.jpg",
+              "label": "ARCHIVE · MILK CANS",
+              "sub": "35,000 pages saved",
+              "tone": "blue"
+            }
+          ],
+          "graphicIdx": 6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Nazi ghetto policy moved from armbands to brick walls and calculated hunger. <short pause> In Warsaw, 80,000 died from starvation and typhus. Yet Ringelblum’s Oyneg Shabes archive proved trapped civilians refused to let their truth disappear.",
+          "ttsText": "Nazi ghetto policy moved from armbands to brick walls and calculated hunger. <short pause> In War-saw, eighty thousand died from starvation and typhus. Yet Ring-el-bloom’s Oy-neg Shah-bess archive proved trapped civilians refused to let their truth disappear."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Weaponised Ghettos",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
+          "caption": "Overhead footbridge connecting the sealed districts of the Warsaw Ghetto, 1942.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Ghettoisation · 1939–41",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Invading Poland placed 2 million Jews under Nazi control, ending talk of exile. <short pause> Sealing 450,000 inside Warsaw starved 80,000 people and concentrated families beside main rail junctions.",
+          "ttsText": "Invading Poland placed two million Jews under Nazi control, ending talk of exile. <short pause> Sealing four hundred and fifty thousand inside War-saw starved eighty thousand people and concentrated families beside main rail junctions."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Truth Outlived the Ruins",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
+          "caption": "Buried milk cans later carried the Warsaw Ghetto’s testimony out of the ruins.",
+          "sourceTag": "VERDICT · JUNE 1941",
+          "sourceMeta": "Spiritual Resistance",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "Dug up after the war, Oyneg Shabes’s 35,000 pages spoke for those who were silenced. <short pause> Next, Hitler’s 1941 invasion of the Soviet Union turns conquest into open-air mass murder.",
+          "ttsText": "Dug up after the war, Oy-neg Shah-bess’s thirty-five thousand pages spoke for those who were silenced. <short pause> Next, Hitler’s nineteen forty-one invasion of the Soviet Union turns conquest into open-air mass murder."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did Reinhard Heydrich order in his secret Schnellbrief of 21 September 1939?",
+          "opts": [
+            "Concentrating rural Polish Jews into big cities near railway junctions",
+            "Releasing all German Jewish prisoners detained during Kristallnacht",
+            "Sending Polish Jewish children by ferry across the Baltic Sea to Sweden"
+          ],
+          "ans": 0,
+          "fb": "Heydrich ordered rural communities moved into dense urban centres beside railway hubs, setting up later ghettoisation and deportation."
+        },
+        {
+          "q": "How did the official German food ration of 180–220 calories a day affect the Warsaw Ghetto?",
+          "opts": [
+            "Over 80,000 residents died of starvation and typhus between 1940 and 1942",
+            "Everyone inside received daily bread equal to German army rations",
+            "Brick walls were demolished in 1941 so workers could farm open fields"
+          ],
+          "ans": 0,
+          "fb": "Official rations supplied roughly 8% of adult needs, killing over 80,000 people despite heroic smuggling by ghetto children."
+        },
+        {
+          "q": "Why did Emanuel Ringelblum and David Graber bury tin boxes and milk cans under Warsaw cellars?",
+          "opts": [
+            "To hide German army uniforms needed by the Wehrmacht",
+            "To preserve 35,000 pages of ghetto diaries, reports, and children’s voices for history",
+            "To store spare radio valves sent from London during 1941"
+          ],
+          "ans": 1,
+          "fb": "The secret Oyneg Shabes archive preserved eyewitness testimony of daily life, hunger, and Nazi crimes in Warsaw."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Barbarossa & Holocaust by Bullets",
+      "label": "Barbarossa & The Holocaust by Bullets (1941–1942)",
+      "takeaway": "Hitler’s 1941 invasion of the USSR unleashed mobile Einsatzgruppen shootings killing 1.5 million Jews before Himmler shifted to Chełmno gas vans.",
+      "cover": {
+        "title": "How Did Nazi Policy Turn Into Mass Murder in 1941?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How and why did persecution escalate into systematic mass murder during the 1941 invasion of the Soviet Union?",
+        "hookSub": "The Commissar Order, SS Einsatzgruppen squads, Babyn Yar, Ponary Forest, and Chełmno mobile gas vans.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "German troops passing a Soviet tank during Operation Barbarossa in Eastern Europe · Summer 1941",
+        "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "War of Extinction",
+          "date": "22 June 1941",
+          "top": {
+            "kicker": "OPERATION BARBAROSSA",
+            "title": "3 Million Troops Invade",
+            "sub": "Hitler planned a **racial war** against Soviet Jews and officers",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "COMMISSAR ORDER",
+            "title": "Wehrmacht Complicity",
+            "sub": "Regular army told to shoot captured **political officers** on sight",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Mobile Death Squads",
+          "date": "Summer 1941",
+          "kicker": "THE EINSATZGRUPPEN",
+          "num": "1.5 Million",
+          "sub": "Murdered in the **“Holocaust by Bullets”** across the east",
+          "tone": "red",
+          "bullets": [
+            "**4 SS squads** (3,000 men) worked with Order Police units",
+            "From **August 1941**, orders targeted women and young children too",
+            "Victims marched to forest ravines and **anti-tank ditches**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Massacre Outside Kyiv",
+          "date": "29–30 Sept 1941",
+          "kicker": "BABYN YAR RAVINE",
+          "num": "33,771",
+          "sub": "Kyiv Jews murdered across **36 hours** of shooting",
+          "actions": [
+            {
+              "label": "1 · DECEPTION",
+              "title": "Posters Near Rail Yards",
+              "sub": "Families packed warm clothes believing they would **relocate**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · EYEWITNESS",
+              "title": "Dina Pronicheva Survived",
+              "sub": "Her **1946 trial account** gave forensic proof of the crime",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Local Collaboration",
+          "date": "Autumn 1941",
+          "top": {
+            "kicker": "PONARY FOREST · VILNA",
+            "title": "70,000 Shot in Pits",
+            "sub": "**Einsatzgruppe A** murdered nearly **250,000** Baltic Jews",
+            "tone": "red"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "AUXILIARY UNITS",
+            "title": "Local Helpers Joined",
+            "sub": "Lithuanian and Latvian **police units** hunted and guarded victims",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Shift in Method",
+          "date": "Late 1941",
+          "top": {
+            "kicker": "HIMMLER AT MINSK",
+            "num": "500,000+ Shot",
+            "sub": "SS chief saw **shooter strain** and drinking in firing squads",
+            "tone": "gold"
+          },
+          "pill": "LEAP TO",
+          "bottom": {
+            "kicker": "CHEŁMNO · DEC 1941",
+            "title": "Mobile Exhaust Gas Vans",
+            "sub": "Engine fumes killed victims inside **sealed vans** to spare killers",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Turning Point",
+          "date": "Winter 1941–42",
+          "top": {
+            "kicker": "GÖRING TO HEYDRICH",
+            "title": "31 July 1941 Order",
+            "sub": "Authorised a Europe-wide **“Final Solution”** plan",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "NEXT PHASE",
+            "title": "Gateway to Death Camps",
+            "sub": "Chełmno linked forest shootings to **stationary gas chambers**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Escalation in the East",
+          "date": "1941–1942",
+          "rows": [
+            {
+              "kicker": "JUNE 1941 · ORDERS",
+              "title": "Barbarossa & Wehrmacht",
+              "sub": "**Commissar Order** broke military rules from day one",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SUMMER 1941 · RAVINES",
+              "title": "1.5 Million Shot in East",
+              "sub": "**33,771** at Babyn Yar; **70,000** at Ponary with local helpers",
+              "tone": "red"
+            },
+            {
+              "kicker": "DEC 1941 · POISON GAS",
+              "title": "Chełmno Exhaust Vans",
+              "sub": "**Himmler** sought quicker, distant methods for SS killers",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1941–1942",
+          "cards": [
+            {
+              "kicker": "IDEOLOGICAL WAR",
+              "title": "Barbarossa Unlocked Genocide",
+              "sub": "Invading the USSR turned persecution into **open-air slaughter**",
+              "stat": "22 JUNE 1941",
+              "tone": "gold"
+            },
+            {
+              "kicker": "HOLOCAUST BY BULLETS",
+              "title": "1.5 Million Shot",
+              "sub": "**33,771** at Babyn Yar and **70,000** at Ponary with local units",
+              "stat": "33,771 KYIV",
+              "tone": "red"
+            },
+            {
+              "kicker": "LEAP TO GAS",
+              "title": "Chełmno Vans Protected Killers",
+              "sub": "Gas vans bridged forest pits to **permanent death camps**",
+              "stat": "CHEŁMNO VANS",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Eastern Front, June 1941",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "Wehrmacht soldiers beside a captured Soviet tank during Operation Barbarossa, summer 1941.",
+          "sourceTag": "EASTERN FRONT · 1941",
+          "sourceMeta": "Bundesarchiv CC BY-SA 3.0 DE",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Soviet border, 22 June 1941. Over three million German and allied troops invaded the USSR. How did persecution suddenly turn into systematic mass murder?",
+          "ttsText": "Soviet border, the twenty-second of June nineteen forty-one. Over three million German and allied troops invaded the U S S R. How did persecution suddenly turn into systematic mass murder?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Invasion & Criminal Orders",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "Invading German troops advancing across Soviet farmland under orders of total annihilation.",
+          "sourceTag": "BARBAROSSA · 22 JUNE 1941",
+          "sourceMeta": "War of Extinction",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 60,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Adolf Hitler planned Operation Barbarossa as a racial war of extinction. <short pause> Propaganda linked Jewish families to communism through a toxic lie. Before marching east, regular army leaders issued orders telling troops to shoot captured political officers.",
+          "ttsText": "Adolf Hitler planned Operation Barbarossa as a racial war of extinction. <short pause> Propaganda linked Jewish families to communism through a toxic lie. Before marching east, regular army leaders issued orders telling troops to shoot captured political officers."
+        },
+        {
+          "id": "b2",
+          "label": "3. Commissar Order & Einsatzgruppen Routes",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/kommissarbefehl_order_1941.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/maps/shoah_map_l4_ghettos_barbarossa_bullets_1939_42.svg",
+          "midSourceTag": "EASTERN MAP · 1939–42",
+          "midSourceMeta": "Killing Squad Routes",
+          "midCaption": "Map of occupied Poland’s ghettos and mobile Einsatzgruppen routes across the Baltic states and Ukraine.",
+          "caption": "Facsimile of the German high command Commissar Order, 6 June 1941.",
+          "sourceTag": "OKW ORDER · 6 JUNE 1941",
+          "sourceMeta": "Nuremberg Evidence",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 48,
+          "originY": 36,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Close behind advancing tanks marched four SS killing squads called the Einsatzgruppen. <short pause> Working with Order Police units, they first shot men, then targeted women and children from August. Across Eastern Europe, mass shootings murdered over 1.5 million Jews.",
+          "ttsText": "Close behind advancing tanks marched four S S killing squads called the Ine-zats-groo-pen. <short pause> Working with Order Police units, they first shot men, then targeted women and children from August. Across Eastern Europe, mass shootings murdered over one point five million Jews."
+        },
+        {
+          "id": "b3",
+          "label": "4. Belongings at Babyn Yar Ravine",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/the_shoah/shoah_l4_b2_babi_yar_clothes_haehle_1941.jpg",
+          "caption": "Belongings left behind by Kyiv’s Jewish families at Babyn Yar ravine, photographed in autumn 1941.",
+          "sourceTag": "BABYN YAR · SEPT 1941",
+          "sourceMeta": "Johannes Hähle Archive",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "On 29–30 September 1941 outside Kyiv, posters told families to pack warm clothes near rail yards. <short pause> Instead, squads marched crowds to Babyn Yar ravine and murdered 33,771 people in 36 hours. Survivor Dina Pronicheva later testified at trial.",
+          "ttsText": "On the twenty-ninth and thirtieth of September nineteen forty-one outside Kee-yiv, posters told families to pack warm clothes near rail yards. <short pause> Instead, squads marched crowds to Bah-bin Yar ravine and murdered thirty-three thousand, seven hundred and seventy-one people in thirty-six hours. Survivor Dee-nah Pro-nee-cheh-vah later testified at trial."
+        },
+        {
+          "id": "b4",
+          "label": "5. Stahlecker Map & Ponary Forest",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/the_shoah/shoah_l4_b3_heydrich_stahlecker_1941.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/stahlecker_einsatzgruppe_a_report_map_1941.jpg",
+          "midSourceTag": "STAHLECKER MAP · 1942",
+          "midSourceMeta": "Nuremberg Exhibit USA-180",
+          "midCaption": "Captured Einsatzgruppe A map recording mass murders across Estonia, Latvia, Lithuania, and Belarus.",
+          "caption": "Reinhard Heydrich conferring with Einsatzgruppe A commander Walter Stahlecker, 1941.",
+          "sourceTag": "HEYDRICH & STAHLECKER",
+          "sourceMeta": "Seized SS Photograph",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three thousand SS killers could never have murdered across vast lands alone. <short pause> Outside Vilna in Ponary Forest, German officers and local Baltic police auxiliaries shot 70,000 victims. Stahlecker’s own secret map recorded nearly 250,000 Baltic murders.",
+          "ttsText": "Three thousand S S killers could never have murdered across vast lands alone. <short pause> Outside Vil-nah in Po-nah-ree Forest, German officers and local Baltic police auxiliaries shot seventy thousand victims. Shtah-lek-er’s own secret map recorded nearly two hundred and fifty thousand Baltic murders."
+        },
+        {
+          "id": "b5",
+          "label": "6. Minsk, Göring’s Order & Chełmno Vans",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/goering_heydrich_directive_july1941.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/chelmno_gas_van_site_1942.jpg",
+          "midSourceTag": "CHEŁMNO · FORENSIC PHOTO",
+          "midSourceMeta": "Recovered Exhaust Van",
+          "midCaption": "Postwar forensic investigators inspecting a sealed Magirus-Deutz exhaust van at Chełmno, Poland.",
+          "caption": "Hermann Göring’s 31 July 1941 directive ordering Heydrich to prepare a “Final Solution”.",
+          "sourceTag": "GÖRING DIRECTIVE · 1941",
+          "sourceMeta": "Nuremberg Record",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "By late 1941, squads had shot over 500,000 people. <short pause> Watching an execution near Minsk, SS chief Heinrich Himmler grew sick and worried over heavy drinking among shooters. In December 1941 at Chełmno, vans pumped exhaust gas to shield killers.",
+          "ttsText": "By late nineteen forty-one, squads had shot over five hundred thousand people. <short pause> Watching an execution near Minsk, S S chief Hine-rikh Him-ler grew sick and worried over heavy drinking among shooters. In December nineteen forty-one at Khelm-no, vans pumped exhaust gas to shield killers."
+        },
+        {
+          "id": "b6",
+          "label": "7. Comparing Three Phases of 1941",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/ponary_forest_execution_pits_1941.png",
+          "caption": "Forensic investigators examining mass execution pits in Ponary Forest near Vilna, 1944.",
+          "sourceTag": "PONARY SITE · 1944",
+          "sourceMeta": "Three Stages of 1941",
+          "compareImages": [
+            {
+              "src": "/images/kommissarbefehl_order_1941.jpg",
+              "label": "JUNE · COMMISSAR ORDER",
+              "sub": "Army complicity in east",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/stahlecker_einsatzgruppe_a_report_map_1941.jpg",
+              "label": "SUMMER · 1.5M SHOT",
+              "sub": "Mobile squads & locals",
+              "tone": "red"
+            },
+            {
+              "src": "/images/chelmno_gas_van_site_1942.jpg",
+              "label": "DEC · CHEŁMNO VANS",
+              "sub": "First gas killing site",
+              "tone": "blue"
+            }
+          ],
+          "graphicIdx": 6,
+          "scale": 1.12,
+          "originX": 54,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three steps drove 1941’s leap to genocide. <short pause> First, Barbarossa orders erased normal rules of war. Second, SS squads and local police shot 1.5 million Jews in ravines and forests. Third, Chełmno’s gas vans opened the gate to death camps.",
+          "ttsText": "Three steps drove nineteen forty-one’s leap to genocide. <short pause> First, Barbarossa orders erased normal rules of war. Second, S S squads and local police shot one point five million Jews in ravines and forests. Third, Khelm-no’s gas vans opened the gate to death camps."
+        },
+        {
+          "id": "b7",
+          "label": "8. Pull Back: War Unlocked Annihilation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "Eastern Front invasion of 22 June 1941 that turned Nazi persecution into continental murder.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Escalation · 1941–42",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Operation Barbarossa on 22 June 1941 marked the decisive jump to systematic mass murder. <short pause> Across Soviet towns, 33,771 died at Babyn Yar and 70,000 at Ponary.",
+          "ttsText": "Operation Barbarossa on the twenty-second of June nineteen forty-one marked the decisive jump to systematic mass murder. <short pause> Across Soviet towns, thirty-three thousand, seven hundred and seventy-one died at Bah-bin Yar and seventy thousand at Po-nah-ree."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Gateway to Gas Chambers",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "From open-air shooting pits to stationary gas killing at Chełmno in December 1941.",
+          "sourceTag": "VERDICT · WINTER 1941",
+          "sourceMeta": "Towards Wannsee",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "When shooting strained his own men, Himmler turned to poison gas at Chełmno, caring nothing for victims’ pain. <short pause> Next, Nazi officials meet at Wannsee to build death camps across Europe.",
+          "ttsText": "When shooting strained his own men, Him-ler turned to poison gas at Khelm-no, caring nothing for victims’ pain. <short pause> Next, Nazi officials meet at Vahn-zay to build death camps across Europe."
+        },
+        {
+          "id": "b9",
+          "label": "10. Final Link: From Chełmno to Wannsee",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "Winter 1941–1942 marks the bridge from mobile squads to industrial extermination.",
+          "sourceTag": "BRIDGE · JAN 1942",
+          "sourceMeta": "Into the Final Solution",
+          "graphicIdx": 7,
+          "scale": 1,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "By January 1942, Göring’s directive and Chełmno’s exhaust vans had set the blueprint for factory murder. <short pause> Across Berlin’s lakes, fifteen senior officials soon gather to coordinate trains from every country.",
+          "ttsText": "By January nineteen forty-two, Guh-ring’s directive and Khelm-no’s exhaust vans had set the blueprint for factory murder. <short pause> Across Berlin’s lakes, fifteen senior officials soon gather to coordinate trains from every country."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did the German Wehrmacht’s Commissar Order show regular army complicity in June 1941?",
+          "opts": [
+            "It instructed German troops to protect Jewish villages inside eastern Poland",
+            "It ordered regular soldiers to shoot captured Soviet political officers on sight without trial",
+            "It banned mobile SS Einsatzgruppen squads from crossing the Soviet border"
+          ],
+          "ans": 1,
+          "fb": "Before Barbarossa even began, German army leaders agreed to break international war law alongside the SS."
+        },
+        {
+          "q": "What does the Stahlecker Report map prove about the “Holocaust by Bullets” in the Baltics?",
+          "opts": [
+            "Only German Waffen-SS tank crews operated across rural Ukraine",
+            "Mass shootings paused completely once winter frost began in October 1941",
+            "Around 3,000 SS killers relied heavily on local Baltic auxiliary police to murder nearly 250,000 Jews"
+          ],
+          "ans": 2,
+          "fb": "Small mobile SS detachments depended on local auxiliary police in Lithuania, Latvia, and Belarus to carry out mass shootings like Ponary."
+        },
+        {
+          "q": "Why did Heinrich Himmler order technicians to introduce mobile gas vans at Chełmno in late 1941?",
+          "opts": [
+            "To shield Nazi shooters from psychological strain and speed up killing without open-air pits",
+            "Because Adolf Hitler ordered all ghettos in Warsaw and Łódź rebuilt",
+            "To allow Allied observers from Britain to inspect Soviet prisoner camps"
+          ],
+          "ans": 0,
+          "fb": "Himmler sought a distant, industrial method to spare his own executioners rather than out of any mercy for victims."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Final Solution & Armed Resistance",
+      "label": "The \"Final Solution\" & Armed Resistance (1942–1944)",
+      "takeaway": "After Wannsee in 1942, Nazi death camps murdered millions industrially, yet Jewish fighters defied terror in Warsaw, Treblinka, Sobibór, and Auschwitz.",
+      "cover": {
+        "title": "How Did the “Final Solution” Work, and How Did Jews Resist?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Nazi death camps industrialise mass murder after 1942, and how did Jewish fighters strike back against hopeless odds?",
+        "hookSub": "The Wannsee Conference, Operation Reinhard, Auschwitz-Birkenau, the Warsaw Ghetto Uprising, and death-camp revolts.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Railway tracks entering the main gatehouse of Auschwitz II-Birkenau in southern Poland · Archival site view",
+        "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Coordinating Murder",
+          "date": "20 Jan 1942",
+          "kicker": "THE WANNSEE CONFERENCE",
+          "num": "11 Million",
+          "sub": "European Jews listed across **continent-wide death plans**",
+          "actions": [
+            {
+              "label": "1 · EDUCATED CLERKS",
+              "title": "15 Senior Officials",
+              "sub": "Over half held **doctorates**; Heydrich chaired the **90-minute** talk",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · RAILWAY LISTS",
+              "title": "Adolf Eichmann’s Role",
+              "sub": "Kept minutes and planned trains even from **neutral states**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Operation Reinhard",
+          "date": "1942–1943",
+          "kicker": "PURE DEATH CAMPS",
+          "num": "1.7 Million",
+          "sub": "Murdered at **Bełżec**, **Sobibór**, and **Treblinka**",
+          "tone": "red",
+          "bullets": [
+            "Zero slave-labour selection; victims died within **2 hours**",
+            "Fake station clocks tricked crowds off **cattle wagons**",
+            "**Höfle Telegram** intercept logged over **1.27 million** by late 1942"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Dual Complex",
+          "date": "1942–1944",
+          "top": {
+            "kicker": "AUSCHWITZ-BIRKENAU",
+            "num": "1.1 Million+",
+            "sub": "Murdered at Nazi Germany’s largest **death and labour camp**",
+            "tone": "red"
+          },
+          "pill": "SELECTION",
+          "bottom": {
+            "kicker": "RAMP & ZYKLON B",
+            "title": "Two Paths on Arrival",
+            "sub": "Fit prisoners like **Primo Levi** and **Heinz Kounio** slaved; most were gassed",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Urban Revolt",
+          "date": "April–May 1943",
+          "kicker": "WARSAW GHETTO UPRISING",
+          "num": "27 Days",
+          "sub": "**Mordechai Anielewicz** led **ŻOB** and **ŻZW** fighters",
+          "tone": "gold",
+          "bullets": [
+            "Armed with smuggled **pistols** and petrol bombs against German tanks",
+            "Chose armed **dignity** over deportation trains to Treblinka",
+            "SS General **Jürgen Stroop** burned street blocks to crush the revolt"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Camp Uprisings",
+          "date": "1943–1944",
+          "kicker": "REVOLTS INSIDE DEATH CAMPS",
+          "num": "3 Revolts",
+          "sub": "Prisoners fought back inside **heavily guarded killing centres**",
+          "actions": [
+            {
+              "label": "1 · TREBLINKA & SOBIBÓR",
+              "title": "600 Broke Free",
+              "sub": "**300 escaped** Treblinka (Aug 1943) and **300** fled Sobibór (Oct 1943)",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · BIRKENAU · OCT 1944",
+              "title": "Roza Robota’s Powder",
+              "sub": "Women smuggled **gunpowder** to blow up **Crematorium IV**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Machinery vs Courage",
+          "date": "1942–1944",
+          "rows": [
+            {
+              "kicker": "1 · OPERATION REINHARD",
+              "title": "Pure Killing Sites",
+              "sub": "**Bełżec**, **Sobibór**, and **Treblinka** murdered **1.7 million**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · AUSCHWITZ-BIRKENAU",
+              "title": "Selection & Zyklon B",
+              "sub": "At least **1.1 million** murdered, roughly one million Jewish",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · JEWISH RESISTANCE",
+              "title": "Warsaw & Camp Revolts",
+              "sub": "**27 days** in Warsaw plus revolts at Treblinka, Sobibór, and Birkenau",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1942–1944",
+          "cards": [
+            {
+              "kicker": "STATE INDUSTRIALISATION",
+              "title": "Wannsee Linked Rail to Gas",
+              "sub": "Fifteen officials aligned **trains** and ministries to kill millions",
+              "stat": "11M TARGETED",
+              "tone": "red"
+            },
+            {
+              "kicker": "TWO KILLING SYSTEMS",
+              "title": "Reinhard & Birkenau",
+              "sub": "**1.7 million** died at pure camps and **1.1 million+** at Auschwitz",
+              "stat": "INDUSTRIAL",
+              "tone": "blue"
+            },
+            {
+              "kicker": "COURAGEOUS DEFIANCE",
+              "title": "Revolts Shattered Nazi Myths",
+              "sub": "**Anielewicz** and **Roza Robota** proved terror never broke dignity",
+              "stat": "27 DAYS FOUGHT",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Tracks Into Birkenau",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
+          "caption": "Iron railway lines running straight beneath the main guardhouse tower at Auschwitz II-Birkenau.",
+          "sourceTag": "AUSCHWITZ-BIRKENAU",
+          "sourceMeta": "Site Overview · Poland",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 54,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Occupied Poland, 1942 to 1944. Cattle trains rolled through brick gatehouses toward sealed gas chambers. How did the “Final Solution” work, and how did Jewish fighters resist?",
+          "ttsText": "Occupied Poland, nineteen forty-two to nineteen forty-four. Cattle trains rolled through brick gatehouses toward sealed gas chambers. How did the “Final Solution” work, and how did Jewish fighters resist?"
+        },
+        {
+          "id": "b1",
+          "label": "2. The Gatehouse & Wannsee Planning",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
+          "caption": "Birkenau’s central brick watchtower over the railway siding where deportees arrived.",
+          "sourceTag": "WANNSEE · 20 JAN 1942",
+          "sourceMeta": "Coordinated Deportations",
+          "graphicIdx": 0,
+          "scale": 1.56,
+          "originX": 50,
+          "originY": 56,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "On 20 January 1942, fifteen Nazi leaders met for ninety minutes by Berlin’s Wannsee lake. <short pause> Over half held doctorates. Reinhard Heydrich led the talk while Adolf Eichmann kept lists targeting eleven million Jews, even in Britain.",
+          "ttsText": "On the twentieth of January nineteen forty-two, fifteen Nazi leaders met for ninety minutes by Berlin’s Vahn-zay lake. <short pause> Over half held doctorates. Rine-hart Hy-drik led the talk while Adolf Ike-man kept lists targeting eleven million Jews, even in Britain."
+        },
+        {
+          "id": "b2",
+          "label": "3. Heydrich’s Letter & Continental Rail Map",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/wannsee_heydrich_endlosung_directive_1941.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/maps/shoah_map_l5_final_solution_resistance_1942_44.svg",
+          "midSourceTag": "DEPORTATION MAP · 1942–44",
+          "midSourceMeta": "Railways & Revolts",
+          "midCaption": "Continental railway deportation routes to six extermination camps in occupied Poland, 1942–1944.",
+          "caption": "Reinhard Heydrich’s follow-up letter on the Wannsee Protocol, 26 February 1942.",
+          "sourceTag": "PROTOCOL LETTER · 1942",
+          "sourceMeta": "Nuremberg Evidence",
+          "graphicIdx": 0,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Heydrich wrote to ministries to align Europe’s rail lines behind one killing plan. <short pause> Soon trains rolled from Paris, Thessaloniki, and Warsaw toward six camps in Poland. Nobody at Wannsee asked whether to stop; they planned routes.",
+          "ttsText": "Hy-drik wrote to ministries to align Europe’s rail lines behind one killing plan. <short pause> Soon trains rolled from Paris, Thess-ah-lo-nee-kee, and War-saw toward six camps in Poland. Nobody at Vahn-zay asked whether to stop; they planned routes."
+        },
+        {
+          "id": "b3",
+          "label": "4. Operation Reinhard & Höfle Telegram",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/treblinka_railway_siding_1945.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/hofle_telegram_intercept_1943.jpg",
+          "midSourceTag": "BLETCHLEY PARK · JAN 1943",
+          "midSourceMeta": "Höfle Telegram Intercept",
+          "midCaption": "Bletchley Park 11 January 1943 intercept recording Operation Reinhard murder totals.",
+          "caption": "Forensic view of the Treblinka railway siding where Operation Reinhard trains arrived, 1945.",
+          "sourceTag": "TREBLINKA · OPERATION REINHARD",
+          "sourceMeta": "1945 Forensic Archive",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three secret camps existed solely for instant murder: Bełżec, Sobibór, and Treblinka. <short pause> Fake station signs tricked crowds off trains into gas rooms within two hours. They killed 1.7 million Jews before planting trees over ruins.",
+          "ttsText": "Three secret camps existed solely for instant murder: Bel-zhets, So-bee-boor, and Treh-blink-a. <short pause> Fake station signs tricked crowds off trains into gas rooms within two hours. They killed one point seven million Jews before planting trees over ruins."
+        },
+        {
+          "id": "b4",
+          "label": "5. Birkenau Ramp & Zyklon B Canisters",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/auschwitz_ramp_deportation_train_1944.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_l5_b2_auschwitz_zyklon_b_canisters.jpg",
+          "midSourceTag": "ZYKLON B · ARCHIVE",
+          "midSourceMeta": "CC BY 2.0 Evidence",
+          "midCaption": "Empty Zyklon B poison gas canisters recovered from Auschwitz-Birkenau.",
+          "caption": "Deportation cattle wagons and ramp selection inside Auschwitz-Birkenau, 1944.",
+          "sourceTag": "BIRKENAU RAMP · 1944",
+          "sourceMeta": "Archival Documentary Record",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Auschwitz-Birkenau ran both slave labour shops and Germany’s largest death site. <short pause> Greek youth Heinz Kounio and chemist Primo Levi survived work checks. Mothers, children, and elders went straight to Zyklon B gas. Over 1.1 million died.",
+          "ttsText": "Owsh-vitz Beer-keh-now ran both slave labour shops and Germany’s largest death site. <short pause> Greek youth Hines Koo-nyo and chemist Pree-mo Leh-vee survived work checks. Mothers, children, and elders went straight to Tsik-lon B gas. Over one point one million died."
+        },
+        {
+          "id": "b5",
+          "label": "6. The Warsaw Ghetto Uprising (1943)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/the_shoah/shoah_l5_b3_warsaw_ghetto_uprising_burning_1943.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/warsaw_ghetto_uprising_1943.jpg",
+          "midSourceTag": "WARSAW · MAY 1943",
+          "midSourceMeta": "Captured ŻOB Fighters",
+          "midCaption": "Captured Jewish resistance fighters in the Warsaw Ghetto during the May 1943 uprising.",
+          "caption": "Buildings burning in the Warsaw Ghetto during the 27-day Jewish uprising, May 1943.",
+          "sourceTag": "WARSAW UPRISING · 1943",
+          "sourceMeta": "Nuremberg Evidence",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In April 1943, troops entered Warsaw to deport its last 60,000 Jews. Young fighters struck back. <short pause> Mordechai Anielewicz led the ŻOB and ŻZW for 27 days. With pistols and petrol bombs, they held off German tanks.",
+          "ttsText": "In April nineteen forty-three, troops entered War-saw to deport its last sixty thousand Jews. Young fighters struck back. <short pause> Mor-deh-kye An-yeh-leh-vich led the Zed O Bee and Zed Zed Double-U for twenty-seven days. With pistols and petrol bombs, they held off German tanks."
+        },
+        {
+          "id": "b6",
+          "label": "7. Revolts Inside Death Camps (1943–44)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/upgraded/ks3-modern/shoah_l5_src_e_crematorium_iv_ruins.jpg",
+          "caption": "Ruins of Crematorium IV at Auschwitz-Birkenau blown up during the 7 October 1944 revolt.",
+          "sourceTag": "CREMATORIUM IV · OCT 1944",
+          "sourceMeta": "Sonderkommando Revolt",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 60,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Prisoners even rose up inside death camps. <short pause> In 1943, revolts freed 300 inmates at Treblinka and 300 at Sobibór. At Birkenau, Roza Robota’s women smuggled tiny pinches of gunpowder. Sonderkommando workers blew up Crematorium IV.",
+          "ttsText": "Prisoners even rose up inside death camps. <short pause> In nineteen forty-three, revolts freed three hundred inmates at Treh-blink-a and three hundred at So-bee-boor. At Beer-keh-now, Ro-zah Ro-bo-tah’s women smuggled tiny pinches of gunpowder. Zon-der-ko-man-do workers blew up Crematorium Four."
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Killing Centres & Defiance",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/auschwitz_crematorium_ii_blueprint_1942.jpg",
+          "caption": "Original SS architectural elevation drawing of a Birkenau crematorium, 1942.",
+          "sourceTag": "THREE TRUTHS · 1942–44",
+          "sourceMeta": "Blueprint & Resistance",
+          "compareImages": [
+            {
+              "src": "/images/hofle_telegram_intercept_1943.jpg",
+              "label": "REINHARD · 1.7M",
+              "sub": "Bełżec, Sobibór, Treblinka",
+              "tone": "red"
+            },
+            {
+              "src": "/images/the_shoah/shoah_l5_b2_auschwitz_zyklon_b_canisters.jpg",
+              "label": "AUSCHWITZ · 1.1M+",
+              "sub": "Selection & Zyklon B",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/warsaw_ghetto_uprising_1943.jpg",
+              "label": "ARMED RESISTANCE",
+              "sub": "Warsaw & camp revolts",
+              "tone": "gold"
+            }
+          ],
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 54,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three facts mark 1942 to 1944. <short pause> Operation Reinhard sites murdered 1.7 million swiftly. Auschwitz-Birkenau killed over 1.1 million alongside forced labour. Yet fighters in Warsaw and death camps proved terror never broke human courage.",
+          "ttsText": "Three facts mark nineteen forty-two to nineteen forty-four. <short pause> Operation Reinhard sites murdered one point seven million swiftly. Owsh-vitz Beer-keh-now killed over one point one million alongside forced labour. Yet fighters in War-saw and death camps proved terror never broke human courage."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Bureaucracy & Industry",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
+          "caption": "Birkenau’s gatehouse arch where European railway lines met Nazi industrial killing.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Final Solution · 1942–44",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 54,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Wannsee marked eleven million lives. Nazi offices then linked railways, Zyklon B, and slave work into factory killing. <short pause> Reinhard killed 1.7 million and Auschwitz killed over 1.1 million.",
+          "ttsText": "Vahn-zay marked eleven million lives. Nazi offices then linked railways, Tsik-lon B, and slave work into factory killing. <short pause> Reinhard killed one point seven million and Owsh-vitz killed over one point one million."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Courage Defied Annihilation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
+          "caption": "Memorial tracks at Birkenau honouring both victims and every act of resistance.",
+          "sourceTag": "VERDICT · DEFIANCE",
+          "sourceMeta": "Who Kept the Trains Rolling?",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 54,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "Even facing tanks and watchtowers, Anielewicz in Warsaw and Roza Robota at Birkenau refused quiet surrender. <short pause> Next, we ask who across occupied Europe helped the killers, stood silent, or saved lives.",
+          "ttsText": "Even facing tanks and watchtowers, An-yeh-leh-vich in War-saw and Ro-zah Ro-bo-tah at Beer-keh-now refused quiet surrender. <short pause> Next, we ask who across occupied Europe helped the killers, stood silent, or saved lives."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did Operation Reinhard camps (Bełżec, Sobibór, Treblinka) differ from Auschwitz-Birkenau?",
+          "opts": [
+            "They held no slave-labour selection; victims were murdered almost immediately on arrival",
+            "They were located inside France and held only captured Allied soldiers",
+            "They released all prisoners once British radio intercepts revealed the Höfle Telegram"
+          ],
+          "ans": 0,
+          "fb": "Operation Reinhard ran solely as instant extermination sites, whereas Auschwitz-Birkenau operated both slave-labour camps and gas chambers."
+        },
+        {
+          "q": "Why did Mordechai Anielewicz and Warsaw’s ŻOB fighters launch their April 1943 uprising?",
+          "opts": [
+            "They expected Soviet tanks to enter Warsaw within twenty-four hours",
+            "They chose to resist SS deportations with smuggled pistols rather than board trains to Treblinka",
+            "They believed SS General Stroop would negotiate free travel to Switzerland"
+          ],
+          "ans": 1,
+          "fb": "Though outnumbered and poorly armed, ŻOB and ŻZW fighters fought for 27 days to defend human honour and defy deportation."
+        },
+        {
+          "q": "How did Roza Robota and other Jewish women enable the October 1944 Birkenau revolt?",
+          "opts": [
+            "They dug a tunnel beneath the Vistula River out to Kraków",
+            "They smuggled tiny pinches of gunpowder from a munitions factory to blow up Crematorium IV",
+            "They forged Japanese transit visas inside the camp hospital office"
+          ],
+          "ans": 1,
+          "fb": "Working at the Weichsel-Union factory, Roza Robota’s network smuggled gunpowder bit by bit to the Sonderkommando."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Complicity, Bystanders & Rescue",
+      "label": "Responsibility, Complicity & Rescue across Europe",
+      "takeaway": "Desk clerks, foreign collaborators, and silent bystanders enabled the Shoah, yet brave rescuers in Denmark, Le Chambon, and Munich proved moral choice existed.",
+      "cover": {
+        "title": "Who Was Complicit, and Who Risked Everything to Save?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Who beyond Hitler and the SS helped carry out the Shoah, and how did brave individuals resist or rescue?",
+        "hookSub": "Reichsbahn clerks, Vichy and Hungarian police, bystanders, Danish fishing boats, Le Chambon, and Jan Karski.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Garden of the Righteous Among the Nations at Yad Vashem honouring non-Jewish rescuers",
+        "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Desk Murderers",
+          "date": "1941–1945",
+          "top": {
+            "kicker": "RAUL HILBERG’S PROOF",
+            "title": "Civil Clerks & Lawyers",
+            "sub": "**Schreibtischtäter** signed bans and theft without firing a shot",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DEUTSCHE REICHSBAHN",
+            "title": "Timetables Billed Per Km",
+            "sub": "State rail clerks charged **half-fare** for children under ten",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Foreign Collaboration",
+          "date": "1942–1944",
+          "kicker": "NOT GERMANY ALONE",
+          "num": "437,000",
+          "sub": "Hungarian Jews deported in **54 days** with local police help",
+          "actions": [
+            {
+              "label": "1 · PARIS · JULY 1942",
+              "title": "13,000 at Vél d’Hiv",
+              "sub": "**Vichy police** arrested **4,000** children; **Sinti** families hit too",
+              "tone": "red"
+            },
+            {
+              "label": "2 · HUNGARY · SPRING 1944",
+              "title": "Local Police Roundup",
+              "sub": "Eichmann’s tiny SS team leaned on **Hungarian** officials",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Bystanders & Dissent",
+          "date": "1940–1943",
+          "top": {
+            "kicker": "IAN KERSHAW’S VERDICT",
+            "num": "Indifference",
+            "sub": "Neighbours bid at **auctions** of stolen coats and empty flats",
+            "tone": "red"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "MUNICH · FEB 1943",
+            "title": "White Rose Leaflets",
+            "sub": "Student **Sophie Scholl** printed warnings against Nazi mass murder",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Righteous Rescue",
+          "date": "1940–1944",
+          "kicker": "COURAGE ACROSS BORDERS",
+          "num": "7,200 Saved",
+          "sub": "Danish fishing boats rescued **over 99%** of Denmark’s Jews",
+          "tone": "green",
+          "bullets": [
+            "**Le Chambon** villagers and Pastor **André Trocmé** sheltered **3,500**",
+            "Japanese diplomat **Chiune Sugihara** wrote **2,000+ transit visas**",
+            "Honoured today as **Righteous Among the Nations** at Yad Vashem"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Allied Knowledge",
+          "date": "1942–1944",
+          "top": {
+            "kicker": "JAN KARSKI’S REPORT",
+            "num": "Dec 1942",
+            "sub": "Allies condemned **cold-blooded extermination** to Eden and FDR",
+            "tone": "blue"
+          },
+          "pill": "DILEMMA",
+          "bottom": {
+            "kicker": "SUMMER 1944",
+            "title": "Zero Rail Bombings",
+            "sub": "Allies knew **Birkenau’s layout** yet ruled victory came first",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Spectrum of Choices",
+          "date": "1940–1945",
+          "rows": [
+            {
+              "kicker": "1 · COMPLICITY",
+              "title": "Clerks & Local Police",
+              "sub": "**Reichsbahn** fares, **13,000** in Paris, and **437,000** in Hungary",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · BYSTANDERS",
+              "title": "Silence vs Dissent",
+              "sub": "Quiet **auctions** contrasted with **White Rose** warnings",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · RESCUERS",
+              "title": "Denmark, Le Chambon & Visas",
+              "sub": "**7,200** Danish Jews, **3,500** in France, and **2,000+** Sugihara visas",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1940–1945",
+          "cards": [
+            {
+              "kicker": "SHARED COMPLICITY",
+              "title": "Desk Clerks & Collaborators",
+              "sub": "Rail clerks, **Vichy**, and **437,000** Hungarian deportations enabled murder",
+              "stat": "437,000 HUNGARY",
+              "tone": "red"
+            },
+            {
+              "kicker": "SILENCE & ALLIES",
+              "title": "Indifference & Hard Choices",
+              "sub": "Local **indifference** helped killers while Allies prioritized **military victory**",
+              "stat": "IAN KERSHAW",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MORAL AGENCY",
+              "title": "Ordinary Rescuers Saved Lives",
+              "sub": "**7,200** Danes, **3,500** in Le Chambon, and **Sugihara** defied terror",
+              "stat": "7,200 RESCUED",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Righteous Among the Nations",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
+          "caption": "Trees and memorial stone in the Garden of the Righteous Among the Nations at Yad Vashem.",
+          "sourceTag": "YAD VASHEM · MEMORIAL",
+          "sourceMeta": "Moral Choice Across Europe",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 56,
+          "originY": 56,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Occupied Europe, 1940 to 1945. Small SS teams could never empty whole cities alone. Who helped Nazi killers, who stood silent, and who risked death to save lives?",
+          "ttsText": "Occupied Europe, nineteen forty to nineteen forty-five. Small S S teams could never empty whole cities alone. Who helped Nazi killers, who stood silent, and who risked death to save lives?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Quiet Trees & Desk Murderers",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
+          "caption": "Memorial boulder honouring non-Jewish citizens across Europe who sheltered hunted families.",
+          "sourceTag": "HISTORIANS · HILBERG",
+          "sourceMeta": "Ordinary Perpetrators",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 64,
+          "originY": 64,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Trees at Yad Vashem honour rare rescuers, yet thousands enabled the crime. <short pause> Historian Raul Hilberg showed civil clerks worked as desk murderers without firing a shot. Germany’s state railway billed the SS per kilometre, charging half-fare for children under ten.",
+          "ttsText": "Trees at Yahd Vah-shem honour rare rescuers, yet thousands enabled the crime. <short pause> Historian Rah-ool Hil-berg showed civil clerks worked as desk murderers without firing a shot. Germany’s state railway billed the S S per kilometre, charging half-fare for children under ten."
+        },
+        {
+          "id": "b2",
+          "label": "3. Reichsbahn Trains & Desk Timetables",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/auschwitz_ramp_deportation_train_1944.jpg",
+          "caption": "Cattle wagons lined along the Birkenau unloading ramp scheduled by state rail clerks, 1944.",
+          "sourceTag": "REICHSBAHN · RAIL LOGISTICS",
+          "sourceMeta": "Deportation Timetable",
+          "graphicIdx": 0,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Rail clerks treated death trains just like holiday timetables. <short pause> Every wagon carried a ticket fare. Desk clerks typed train lists, booked cattle cars, and seized Jewish homes. Without ordinary office staff, mass murder could never have kept pace.",
+          "ttsText": "Rail clerks treated death trains just like holiday timetables. <short pause> Every wagon carried a ticket fare. Desk clerks typed train lists, booked cattle cars, and seized Jewish homes. Without ordinary office staff, mass murder could never have kept pace."
+        },
+        {
+          "id": "b3",
+          "label": "4. Vichy Police, Hungary & Sinti Victims",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/the_shoah/shoah_l6_b1_vichy_fichier_juif_paris.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
+          "midSourceTag": "PITHIVIERS · JULY 1942",
+          "midSourceMeta": "Vél d’Hiv Deportees",
+          "midCaption": "Jewish families arrested in the Paris Vél d’Hiv roundup arriving at Pithiviers transit camp, July 1942.",
+          "caption": "Glass drawers holding the French Vichy police “Fichier Juif” card index in Paris.",
+          "sourceTag": "VICHY FRANCE · 1942",
+          "sourceMeta": "Police Card Archive",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Local leaders across Europe chose to help the SS. <short pause> In July 1942, French Vichy police seized 13,000 Paris Jews, including 4,000 children, at Vél d’Hiv. In 1944, Hungary’s police sent 437,000 Jews east in 54 days. Sinti survivor Otto Rosenberg saw Roma families sent too.",
+          "ttsText": "Local leaders across Europe chose to help the S S. <short pause> In July nineteen forty-two, French Vee-shee police seized thirteen thousand Paris Jews, including four thousand children, at Vel deev. In nineteen forty-four, Hungary’s police sent four hundred and thirty-seven thousand Jews east in fifty-four days. Sinti survivor Otto Rosenberg saw Roma families sent too."
+        },
+        {
+          "id": "b4",
+          "label": "5. Silent Bystanders vs White Rose Dissent",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/white_rose_leaflet_scholl_1943.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_gr5_white_rose_memorial_munich.jpg",
+          "midSourceTag": "MUNICH · WHITE ROSE",
+          "midSourceMeta": "CC BY-SA 4.0 Memorial",
+          "midCaption": "Bronze replica leaflets embedded in Munich’s pavement honouring the White Rose student group.",
+          "caption": "Original White Rose resistance leaflet distributed by Munich students, February 1943.",
+          "sourceTag": "WHITE ROSE · FEB 1943",
+          "sourceMeta": "Student Dissent Leaflet",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Many neighbours watched in fear or cold silence, buying stolen coats and flats at sales. <short pause> Historian Ian Kershaw wrote that Auschwitz was paved with silence. Yet in Munich, student Sophie Scholl’s White Rose group printed leaflets condemning Nazi crimes.",
+          "ttsText": "Many neighbours watched in fear or cold silence, buying stolen coats and flats at sales. <short pause> Historian Ian Kershaw wrote that Owsh-vitz was paved with silence. Yet in Munich, student Sophie Sholl’s White Rose group printed leaflets condemning Nazi crimes."
+        },
+        {
+          "id": "b5",
+          "label": "6. Rescuers: Denmark, Le Chambon & Sugihara",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/the_shoah/shoah_l6_s4_danish_jews_boat_sweden_1943.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_l6_b3_andre_trocme_le_chambon_1943.jpg",
+          "midSourceTag": "LE CHAMBON · 1943",
+          "midSourceMeta": "Pastors Trocmé, Theis & Darcissac",
+          "midCaption": "Rescuer pastors André Trocmé, Édouard Theis, and Roger Darcissac in Le Chambon-sur-Lignon, 1943.",
+          "caption": "Fishing boat carrying Danish Jews across the sea to neutral Sweden, October 1943.",
+          "sourceTag": "DENMARK · OCT 1943",
+          "sourceMeta": "Nationalmuseet CC BY-SA 2.0",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Brave rescuers proved choices always existed. <short pause> In October 1943, Danes ferried 7,200 Jews to Sweden, saving over 99%. In France, Pastor André Trocmé’s village Le Chambon hid 3,500 people. Japanese diplomat Chiune Sugihara hand-wrote over 2,000 life-saving visas.",
+          "ttsText": "Brave rescuers proved choices always existed. <short pause> In October nineteen forty-three, Danes ferried seven thousand, two hundred Jews to Sweden, saving over ninety-nine per cent. In France, Pastor Ahn-dray Trok-may’s village Luh Shahm-bon hid three thousand, five hundred people. Japanese diplomat Chee-oo-neh Soo-ghee-ha-rah hand-wrote over two thousand life-saving visas."
+        },
+        {
+          "id": "b6",
+          "label": "7. Jan Karski & Allied Aerial Reconnaissance",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/the_shoah/shoah_l6_b4_auschwitz_birkenau_aerial_1944_nara.jpg",
+          "caption": "US reconnaissance photograph of the Auschwitz-Birkenau complex taken from the air, 26 June 1944.",
+          "sourceTag": "US RECON · 26 JUNE 1944",
+          "sourceMeta": "NARA Aerial Plate",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 38,
+          "originY": 26,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In 1942, Polish courier Jan Karski slipped into Warsaw and took microfilm proof to Allied leaders. <short pause> Britain and America condemned Nazi mass murder in December 1942. Yet in 1944, war planners argued beating German armies first mattered more than bombing rail tracks.",
+          "ttsText": "In nineteen forty-two, Polish courier Yahn Kar-skee slipped into War-saw and took microfilm proof to Allied leaders. <short pause> Britain and America condemned Nazi mass murder in December nineteen forty-two. Yet in nineteen forty-four, war planners argued beating German armies first mattered more than bombing rail tracks."
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Collaboration, Rescue & Allies",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/sugihara_visas_for_life_1940.jpg",
+          "caption": "Hand-written Japanese transit visa issued by Vice-Consul Chiune Sugihara in Kaunas, August 1940.",
+          "sourceTag": "MORAL CHOICES · 1940–45",
+          "sourceMeta": "Diplomatic Rescue Record",
+          "compareImages": [
+            {
+              "src": "/images/vel_d_hiv_pithiviers_camp_1942.jpg",
+              "label": "VICHY COLLABORATION",
+              "sub": "13,000 arrested in Paris",
+              "tone": "red"
+            },
+            {
+              "src": "/images/the_shoah/shoah_l6_s4_danish_jews_boat_sweden_1943.jpg",
+              "label": "DANISH SEA RESCUE",
+              "sub": "7,200 ferried to Sweden",
+              "tone": "green"
+            },
+            {
+              "src": "/images/the_shoah/shoah_l6_b4_auschwitz_birkenau_aerial_1944_nara.jpg",
+              "label": "ALLIED DILEMMA",
+              "sub": "Knew by 1942; zero rail raids",
+              "tone": "blue"
+            }
+          ],
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 38,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three truths show how guilt and courage spread across Europe. <short pause> French and Hungarian police joined roundups. Silent bystanders profited at auctions. Meanwhile, Danish sailors, Le Chambon villagers, and Chiune Sugihara risked death to save strangers.",
+          "ttsText": "Three truths show how guilt and courage spread across Europe. <short pause> French and Hungarian police joined roundups. Silent bystanders profited at auctions. Meanwhile, Danish sailors, Luh Shahm-bon villagers, and Chee-oo-neh Soo-ghee-ha-rah risked death to save strangers."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Shared European Complicity",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
+          "caption": "Yad Vashem’s Garden of the Righteous reminds visitors that ordinary people held real choices.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Agency & Complicity",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 56,
+          "originY": 56,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "The Shoah relied on Reichsbahn clerks, French police, and 437,000 Hungarian arrests. Local indifference helped killers while Allies put military victory first. <short pause> Even in December 1942, Allied governments knew.",
+          "ttsText": "The Show-ah relied on Rykes-bahn clerks, French police, and four hundred and thirty-seven thousand Hungarian arrests. Local indifference helped killers while Allies put military victory first. <short pause> Even in December nineteen forty-two, Allied governments knew."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Moral Agency Under Terror",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
+          "caption": "Ordinary citizens across Denmark, France, and Lithuania showed courage remained possible.",
+          "sourceTag": "VERDICT · MORAL CHOICE",
+          "sourceMeta": "Liberation & Aftermath",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 56,
+          "originY": 56,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "Rare rescuers proved choice still lived. Danes saved 7,200 Jews, Le Chambon sheltered 3,500, and Sugihara wrote 2,000 visas. <short pause> Next, Allied troops reach the camps in 1945 to face six million murdered lives.",
+          "ttsText": "Rare rescuers proved choice still lived. Danes saved seven thousand, two hundred Jews, Luh Shahm-bon sheltered three thousand, five hundred, and Soo-ghee-ha-rah wrote two thousand visas. <short pause> Next, Allied troops reach the camps in nineteen forty-five to face six million murdered lives."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did historian Raul Hilberg mean by describing German civil servants as “desk murderers”?",
+          "opts": [
+            "Only front-line SS guards ever knew about mass deportations in Poland",
+            "Ordinary office clerks and rail officials organised theft and deportations from quiet offices",
+            "German railway engineers refused to transport Jewish families after 1942"
+          ],
+          "ans": 1,
+          "fb": "Bureaucrats and Reichsbahn clerks enabled genocide cleanly through timetables, forms, and fares without firing a shot."
+        },
+        {
+          "q": "What do Vichy France’s 1942 roundup and Hungary’s 1944 deportations reveal about the Shoah?",
+          "opts": [
+            "Nazi murder depended heavily on foreign governments and local police who chose to collaborate",
+            "French and Hungarian police blocked all German trains from crossing their borders",
+            "Only Berlin residents were ever arrested for deportation to Auschwitz-Birkenau"
+          ],
+          "ans": 0,
+          "fb": "Small German SS teams needed local collaboration, such as French police arresting 13,000 in Paris and Hungarian police deporting 437,000."
+        },
+        {
+          "q": "Why do historians honour Denmark, Le Chambon-sur-Lignon, and Chiune Sugihara today?",
+          "opts": [
+            "They persuaded Allied bombers to destroy every rail track leading to Poland",
+            "They proved that ordinary citizens and diplomats could still risk everything to save Jewish lives",
+            "They forced the Nazi government to repeal the 1935 Nuremberg Laws in 1943"
+          ],
+          "ans": 1,
+          "fb": "Though rescuers were a rare minority, their actions proved people under terror still held real moral choices."
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_7",
+      "num": "07",
+      "shortTitle": "Liberation, Justice & Legacy",
+      "label": "Liberation, Aftermath & Legacy of Memory (1944–1948)",
+      "takeaway": "Liberation revealed six million murdered Jews and shattered survivors, inspiring the UN Genocide Convention, survivor testimony, and the duty to remember.",
+      "cover": {
+        "title": "What Was Lost, and What Does Survivor Testimony Teach Us?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was liberation in 1945 not a simple ending, and how did survivors, Nuremberg, and genocide law shape our duty to remember?",
+        "hookSub": "Winter death marches, Auschwitz and Bergen-Belsen, DP camps and Windermere Children, Nuremberg, and Primo Levi.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Memorial to the Murdered Jews of Europe in Berlin, honouring the six million victims of the Shoah",
+        "image": "/images/the_shoah/shoah_l7_b4_berlin_stelae_corridor_clean.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Winter Death Marches",
+          "date": "Winter 1944–45",
+          "kicker": "FINAL CRUELTY",
+          "num": "250,000",
+          "sub": "Up to **quarter of a million** died on forced winter marches",
+          "tone": "red",
+          "bullets": [
+            "**Himmler** emptied eastern camps to hide evidence and keep workers",
+            "Thin cotton suits and wooden clogs against **freezing snow**",
+            "**Elie Wiesel** later bore witness in his book **Night**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Allied Liberation",
+          "date": "Jan–April 1945",
+          "kicker": "NOT A HAPPY ENDING",
+          "num": "15 April 1945",
+          "sub": "British soldiers liberated **60,000** starving inmates at **Bergen-Belsen**",
+          "actions": [
+            {
+              "label": "1 · AUSCHWITZ · 27 JAN",
+              "title": "7,000 Freed by Soviets",
+              "sub": "Marked today as **Holocaust Memorial Day** across the world",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · BELSEN CRISIS",
+              "title": "Dimbleby & Lasker-Wallfisch",
+              "sub": "**BBC** reporter wept on air; typhus killed thousands even after care",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Stateless Survivors",
+          "date": "1945–1948",
+          "top": {
+            "kicker": "DISPLACED PERSONS",
+            "title": "250,000 Wait in DP Camps",
+            "sub": "Strict borders and **SS Exodus** shock fed calls for **Israel (1948)**",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "BRITAIN · AUG 1945",
+            "title": "300 Windermere Children",
+            "sub": "Orphaned youths healed beside England’s **Lake District** hills",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "International Justice",
+          "date": "1945–1948",
+          "kicker": "NUREMBERG & GENOCIDE LAW",
+          "num": "1948 Law",
+          "sub": "United Nations adopted the **Genocide Convention**",
+          "actions": [
+            {
+              "label": "1 · NUREMBERG TRIALS",
+              "title": "12 Death Sentences",
+              "sub": "Judges ruled **following orders** was no excuse for mass crimes",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · RAPHAEL LEMKIN",
+              "title": "Coined “Genocide”",
+              "sub": "Lost **49 relatives**; named the planned destruction of a people",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "What Was Lost",
+          "date": "May 1945",
+          "top": {
+            "kicker": "HUMAN & CULTURAL VOID",
+            "num": "6 Million",
+            "sub": "Including **1.5 million children**; **2 in 3** European Jews murdered",
+            "tone": "red"
+          },
+          "pill": "WITNESS",
+          "bottom": {
+            "kicker": "NEVER AGAIN",
+            "title": "Primo Levi & Duty of Memory",
+            "sub": "Yiddish towns, **Vilna**, and **Ladino** songs gone; witness guides the future",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Aftermath in Three Strands",
+          "date": "1944–1948",
+          "rows": [
+            {
+              "kicker": "1 · LIBERATION & GRIEF",
+              "title": "Death Marches & Belsen",
+              "sub": "**250,000** lost on marches; **60,000** found ill at Bergen-Belsen",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · STATELESS & REFUGE",
+              "title": "DP Camps & Windermere",
+              "sub": "**250,000** in DP camps; **300** Windermere orphans healed",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · LAW & MEMORY",
+              "title": "Nuremberg & 1948 Convention",
+              "sub": "**Lemkin’s** “genocide” law and **6 million** named lives remembered",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "thematic_change",
+          "badge": "Historical Verdict",
+          "date": "1945 – Today",
+          "cards": [
+            {
+              "kicker": "NO SIMPLE ENDING",
+              "title": "Grief Followed Liberation",
+              "sub": "**250,000** stayed in DP camps searching for lost relatives",
+              "stat": "250,000 IN DPS",
+              "tone": "red"
+            },
+            {
+              "kicker": "ACCOUNTABILITY",
+              "title": "Justice & Genocide Law",
+              "sub": "Nuremberg and **1948 UN** law outlawed genocide globally",
+              "stat": "1948 UN LAW",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SHARED DUTY",
+              "title": "Six Million Lost Lives",
+              "sub": "**60,000** freed at Belsen and **Elie Wiesel’s** voice guard “Never Again”",
+              "stat": "6M MURDERED",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Berlin’s Field of Stones",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/the_shoah/shoah_l7_b4_berlin_stelae_corridor_clean.jpg",
+          "caption": "Concrete stelae at the Memorial to the Murdered Jews of Europe in Berlin.",
+          "sourceTag": "BERLIN MEMORIAL",
+          "sourceMeta": "CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Europe, 1944 to 1948. Allied victory ended Nazi rule, yet liberation brought deep grief. What was lost, and what does survivor testimony still ask of us?",
+          "ttsText": "Europe, nineteen forty-four to nineteen forty-eight. Allied victory ended Nazi rule, yet liberation brought deep grief. What was lost, and what does survivor testimony still ask of us?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Walking Through Memory & Winter Marches",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/the_shoah/shoah_l7_b4_berlin_stelae_corridor_clean.jpg",
+          "caption": "Quiet corridors of Berlin’s Memorial to the Murdered Jews of Europe.",
+          "sourceTag": "WINTER 1944–45",
+          "sourceMeta": "Memory & Aftermath",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 58,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Behind Berlin’s stone corridor lies Europe’s darkest winter. <short pause> In late 1944, Allied armies closed in. SS chief Heinrich Himmler emptied eastern camps to hide crimes, driving starving inmates onto freezing death marches. Up to 250,000 prisoners died before surrender.",
+          "ttsText": "Behind Berlin’s stone corridor lies Europe’s darkest winter. <short pause> In late nineteen forty-four, Allied armies closed in. S S chief Hine-rikh Him-ler emptied eastern camps to hide crimes, driving starving inmates onto freezing death marches. Up to two hundred and fifty thousand prisoners died before surrender."
+        },
+        {
+          "id": "b2",
+          "label": "3. Secret Evidence of the Death Marches",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/death_march_dachau_auschwitz_1945.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_l7_b0_dachau_death_march_memorial_plaque.jpg",
+          "midSourceTag": "VOLARY · DEATH MARCH MEMORIAL",
+          "midSourceMeta": "CC BY-SA 3.0",
+          "midCaption": "Snow-covered memorial plaque marking ninety-five Jewish women murdered on a 1945 death march.",
+          "caption": "Prisoners wrapped in blankets walking along a wet road on a Dachau death march, April 1945.",
+          "sourceTag": "DACHAU MARCH · APRIL 1945",
+          "sourceMeta": "Clandestine Witness Photo",
+          "graphicIdx": 0,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 66,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Guards shot anyone who collapsed into icy roadside ditches. <short pause> Teenager Elie Wiesel, later author of Night, survived thin cotton rags against biting wind. Today, roadside memorials mark where thousands perished just days before peace arrived.",
+          "ttsText": "Guards shot anyone who collapsed into icy roadside ditches. <short pause> Teenager El-ee Vee-zel, later author of Night, survived thin cotton rags against biting wind. Today, roadside memorials mark where thousands perished just days before peace arrived."
+        },
+        {
+          "id": "b3",
+          "label": "4. Liberation at Auschwitz & Bergen-Belsen",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/bergen_belsen_liberation_british_1945.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_l7_b2_bergen_belsen_dp_camp_1946.jpg",
+          "midSourceTag": "BELSEN DP CAMP · 1946",
+          "midSourceMeta": "IWM Archive Record",
+          "midCaption": "Survivors and British troops gathered at a memorial inside Bergen-Belsen Displaced Persons camp, 1946.",
+          "caption": "British hospital ward caring for liberated survivors at Bergen-Belsen, spring 1945.",
+          "sourceTag": "BERGEN-BELSEN · APRIL 1945",
+          "sourceMeta": "IWM BU 4261",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 56,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Soviet troops freed 7,000 survivors at Auschwitz on 27 January 1945, now Holocaust Memorial Day. <short pause> On 15 April 1945, British troops entered Bergen-Belsen and found 60,000 ill inmates. Cellist Anita Lasker-Wallfisch survived while BBC reporter Richard Dimbleby wept on air.",
+          "ttsText": "Soviet troops freed seven thousand survivors at Owsh-vitz on the twenty-seventh of January nineteen forty-five, now Holocaust Memorial Day. <short pause> On the fifteenth of April nineteen forty-five, British troops entered Bair-gen Bel-zen and found sixty thousand ill inmates. Cellist Ah-nee-tah Lasker Val-fish survived while B B C reporter Richard Dimbleby wept on air."
+        },
+        {
+          "id": "b4",
+          "label": "5. DP Camps, Windermere & SS Exodus",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/units/ks2_ww2/assets/dp_family_registration_hamburg_1945_bu6634.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+          "midSourceTag": "WINDERMERE · AUG 1945",
+          "midSourceMeta": "IWM CH 15903",
+          "midCaption": "Orphaned child survivors stepping from an RAF Stirling aircraft to heal near Lake Windermere, August 1945.",
+          "caption": "Displaced families registering with British relief workers in northern Germany, 1945.",
+          "sourceTag": "DP RELIEF · 1945",
+          "sourceMeta": "IWM BU 6634",
+          "graphicIdx": 2,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Liberation brought deep sorrow, not an easy happy ending. <short pause> Over 250,000 homeless survivors lived in Displaced Persons camps as borders stayed shut. In August 1945, Britain welcomed 300 orphaned Windermere Children to heal beside English lakes.",
+          "ttsText": "Liberation brought deep sorrow, not an easy happy ending. <short pause> Over two hundred and fifty thousand homeless survivors lived in Displaced Persons camps as borders stayed shut. In August nineteen forty-five, Britain welcomed three hundred orphaned Windermere Children to heal beside English lakes."
+        },
+        {
+          "id": "b5",
+          "label": "6. Nuremberg Trials & Genocide Law",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/nuremberg_trial_defendants_dock_1945.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/upgraded/ks3-modern/shoah_l7_banner_nuremberg_courtroom_600.jpg",
+          "midSourceTag": "COURTROOM 600 · NUREMBERG",
+          "midSourceMeta": "CC BY-SA Landmark",
+          "midCaption": "Courtroom 600 in Nuremberg where the International Military Tribunal tried Nazi leaders.",
+          "caption": "Top Nazi defendants seated in the dock under US military guard at Nuremberg, 1945.",
+          "sourceTag": "NUREMBERG TRIAL · 1945",
+          "sourceMeta": "US Army Signal Corps",
+          "graphicIdx": 3,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 48,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In November 1945, four Allies opened the Nuremberg Trials. <short pause> Judges gave twelve Nazi leaders death sentences and ruled following orders was never an excuse. Lawyer Raphael Lemkin, losing 49 kin, coined “genocide”, winning the 1948 UN law.",
+          "ttsText": "In November nineteen forty-five, four Allies opened the Nyoor-em-berg Trials. <short pause> Judges gave twelve Nazi leaders death sentences and ruled following orders was never an excuse. Lawyer Raf-ay-el Lem-kin, losing forty-nine kin, coined “genocide”, winning the nineteen forty-eight U N law."
+        },
+        {
+          "id": "b6",
+          "label": "7. SS Exodus, Berlin & Six Million Lost",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/the_shoah/shoah_l7_s2_exodus_1947_ship_haifa.jpg",
+          "midAtFrac": 0.56,
+          "midImage": "/images/the_shoah/shoah_gr6_holocaust_memorial_reichstag_2005.jpg",
+          "midSourceTag": "BERLIN · 2005",
+          "midSourceMeta": "Memorial Beside Reichstag",
+          "midCaption": "Aerial view of Berlin’s Holocaust Memorial standing beside the German Reichstag.",
+          "caption": "The refugee ship SS Exodus 1947 in Haifa harbour during the postwar refugee crisis.",
+          "sourceTag": "SS EXODUS · JULY 1947",
+          "sourceMeta": "Refugee Archive",
+          "graphicIdx": 4,
+          "scale": 1.13,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "When Britain turned back refugee ship SS Exodus in 1947, shock grew before Israel’s founding in 1948. <short pause> By May 1945, six million Jews, including 1.5 million children, had been murdered. Survivors like Primo Levi wrote so truth would endure.",
+          "ttsText": "When Britain turned back refugee ship S S Exodus in nineteen forty-seven, shock grew before Israel’s founding in nineteen forty-eight. <short pause> By May nineteen forty-five, six million Jews, including one point five million children, had been murdered. Survivors like Pree-mo Leh-vee wrote so truth would endure."
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Grief, Rebuilding & Law",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/nuremberg_courtroom_session_1945_nara.jpg",
+          "caption": "Defence lawyers and Nazi defendants during the Nuremberg Tribunal session, 1945.",
+          "sourceTag": "THREE LEGACIES · 1945–48",
+          "sourceMeta": "US Army Signal Corps",
+          "compareImages": [
+            {
+              "src": "/images/bergen_belsen_liberation_british_1945.jpg",
+              "label": "1945 · BELSEN CARE",
+              "sub": "Liberation met deep grief",
+              "tone": "red"
+            },
+            {
+              "src": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+              "label": "1945–48 · REBUILDING",
+              "sub": "DP camps & Windermere",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/nuremberg_trial_defendants_dock_1945.jpg",
+              "label": "1945–48 · JUSTICE",
+              "sub": "Nuremberg & Genocide Law",
+              "tone": "blue"
+            }
+          ],
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three strands shaped postwar Europe. <short pause> Liberation at Belsen brought urgent care yet terrible loss. Stateless survivors rebuilt schools inside DP camps while 300 youths healed at Windermere. Meanwhile, Nuremberg and Raphael Lemkin built international law.",
+          "ttsText": "Three strands shaped postwar Europe. <short pause> Liberation at Bel-zen brought urgent care yet terrible loss. Stateless survivors rebuilt schools inside D P camps while three hundred youths healed at Windermere. Meanwhile, Nyoor-em-berg and Raf-ay-el Lem-kin built international law."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Liberation Was No Ending",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
+          "image": "/images/the_shoah/shoah_l7_b4_berlin_stelae_corridor_clean.jpg",
+          "caption": "Stone pillars of Berlin’s memorial recalling millions of vanished neighbours.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Aftermath · 1945–48",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Peace in 1945 could not restore six million lives or lost Yiddish and Ladino worlds. <short pause> Over 250,000 survivors waited in DP camps while Nuremberg and the 1948 UN treaty outlawed genocide.",
+          "ttsText": "Peace in nineteen forty-five could not restore six million lives or lost Yid-ish and Lah-dee-no worlds. <short pause> Over two hundred and fifty thousand survivors waited in D P camps while Nyoor-em-berg and the nineteen forty-eight U N treaty outlawed genocide."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Our Shared Duty Today",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
+          "image": "/images/the_shoah/shoah_l7_b4_berlin_stelae_corridor_clean.jpg",
+          "caption": "Honouring each named human life keeps survivor witness alive for future generations.",
+          "sourceTag": "VERDICT · NEVER AGAIN",
+          "sourceMeta": "Duty of Memory",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 1.5,
+          "text": "Survivors freed from Belsen’s 60,000 alongside Elie Wiesel and Primo Levi entrusted memory to us. <short pause> Listening carefully to each human story keeps the promise “Never Again” alive.",
+          "ttsText": "Survivors freed from Bel-zen’s sixty thousand alongside El-ee Vee-zel and Pree-mo Leh-vee entrusted memory to us. <short pause> Listening carefully to each human story keeps the promise “Never Again” alive."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why was Allied liberation in spring 1945 not a simple “happy ending” for survivors?",
+          "opts": [
+            "Thousands were too sick from typhus and starvation to survive, and 250,000 faced statelessness in DP camps",
+            "All survivors instantly returned to untouched pre-war homes across Warsaw and Vilna",
+            "European borders opened freely worldwide for every Jewish refugee in May 1945"
+          ],
+          "ans": 0,
+          "fb": "Liberation met extreme bereavement, typhus mortality at Belsen, destroyed communities, and years of waiting in Displaced Persons camps."
+        },
+        {
+          "q": "What crucial legal rule did the Nuremberg Trials establish in 1945–1946?",
+          "opts": [
+            "Only Adolf Hitler held legal guilt for wartime atrocities in Poland",
+            "Following orders from a superior officer did not excuse crimes against humanity",
+            "No wartime documents could be used as proof against civil servants"
+          ],
+          "ans": 1,
+          "fb": "Article 8 of the Nuremberg Charter ended the excuse of “just following orders”, anchoring individual accountability."
+        },
+        {
+          "q": "Who coined the term “genocide” in 1944, leading directly to the 1948 UN Convention?",
+          "opts": [
+            "BBC correspondent Richard Dimbleby after entering Bergen-Belsen",
+            "Polish-Jewish jurist Raphael Lemkin, who lost forty-nine family members in the Shoah",
+            "Japanese Vice-Consul Chiune Sugihara in Kaunas"
+          ],
+          "ans": 1,
+          "fb": "Raphael Lemkin combined Greek and Latin roots to name the deliberate destruction of a whole people and championed the 1948 UN treaty."
+        }
+      ]
+    }
+  ]
+}
