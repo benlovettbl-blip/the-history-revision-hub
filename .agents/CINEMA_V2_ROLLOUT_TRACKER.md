@@ -16,9 +16,9 @@
 
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
-- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
+- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **43 / 43 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **27 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, 387 lessons) | **3 pending**
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **3 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, 19 lessons) | **1 pending** (`us_civil_rights`, 7 lessons)
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **4 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 26 lessons) | **0 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -71,7 +71,7 @@
 - [x] `medieval_world_connected` — The Medieval World Connected, c.750–1500 (6 lessons / 60 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.1`, maxSent `21`, RA `12.6` (maxLessonRA `13.0`), Rotating Cast A/B (Part 1 `l01–l03` Cast A, Part 2 `l04–l06` Cast B), 0 strict-visuals violations · [Open Chat](conversation://46c1692e-f05a-4675-b46f-6b5278470075)
 - [x] `age_of_revolutions` — Age of Revolutions & Votes for Women, 1789–1928 (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.8`, maxSent `22`, RA `12.4` (maxLessonRA `12.9`), Rotating Cast A/B (Part 1 `l01–l04` Cast A, Part 2 `l05–l07` Cast B), 0 strict-visuals violations · [Open Chat](conversation://02b3a617-8a24-43c5-ab44-b5904631c129)
 - [x] `interwar_ww2` — Inter-War Europe & The Second World War, 1919–45 (6 lessons / 60 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.2`, maxSent `21`, RA `13.0` (maxLessonRA `13.7`), Rotating Cast A/B (Part 1 `l01–l03` Cast A, Part 2 `l04–l06` Cast B), 0 strict-visuals violations · [Open Chat](conversation://960bdf3e-e344-48f5-902d-3c6eb377af5e)
-- [ ] `us_civil_rights` — US Civil Rights (7 lessons / 70 beats) — **⬜ PENDING v3**
+- [x] `us_civil_rights` — US Civil Rights & Global Protest, 1954–70 (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.9`, maxSent `20`, RA `12.4` (maxLessonRA `12.8`), Rotating Cast A/B (Part 1 `l01–l04` Cast A, Part 2 `l05–l07` Cast B), 0 strict-visuals violations + 5-bridge schema wired · [Open Chat](conversation://2543da49-f98f-4f60-89be-e6c3ccbe30c0)
 
 ### Phase 4B: Unbuilt Key Stage 3 Units (12 Units / 68 Lessons — Cinema JSON unbuilt)
 - [ ] `first_british_empire` (7 lessons) — **⬜ PENDING**
