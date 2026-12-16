@@ -15,9 +15,9 @@
 ---
 
 ## Live Progress Summary
-- **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
-- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **43 / 43 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **27 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, 387 lessons) | **3 pending**
+- **Audio Compiled (Cinema JSON + Studio TTS):** **44 / 44 units**
+- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **44 / 44 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 28 Cinema units + 2 unbuilt):** **28 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `aqa_conflict_ww1`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, 399 lessons) | **2 pending**
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **4 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 26 lessons) | **0 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
@@ -52,7 +52,7 @@
 - [x] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons / 160 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.9`, maxSent `22`, RA `11.7` (maxLessonRA `13`), Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 & 4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://897d7370-2ba3-4793-82a7-c942fda571c9)
 - [x] `aqa_migration_empires` — Britain: Migration, Empires and the People, c.790–present (16 lessons / 160 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `12.5`, maxSent `24`, RA `12.9` (maxLessonRA `13.8`), Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 & 4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://b1aa03b2-ac33-40f3-9f39-dfed8229cc20)
 - [ ] `aqa_power_people` — Britain: Power and the People, c.1170–present (16 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
-- [ ] `aqa_conflict_ww1` — Conflict and Tension: First World War, 1894–1918 (12 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
+- [x] `aqa_conflict_ww1` — Conflict and Tension: First World War, 1894–1918 (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `12.0`, maxSent `24`, RA `13.5` (maxLessonRA `14.4`), Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://0cb2957d-87c7-43ac-98a4-e704cb5df888)
 
 ---
 
