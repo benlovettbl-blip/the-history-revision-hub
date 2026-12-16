@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **23 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, 339 lessons) | **7 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **24 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `ocr_alexander`, 351 lessons) | **6 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -56,7 +56,7 @@
 ---
 
 ## Wave 3: OCR Ancient History & Remaining GCSE (5 Units / 64 Lessons)
-- [ ] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **⬜ PENDING v3**
+- [x] `ocr_alexander` — Alexander the Great, 356–323 BC (12 lessons) — **✅ v3 DONE (2026-12-16)** · avgWps `11.1`, maxSent `23`, RA `12.7` (maxLessonRA `14.4`), Rotating Cast A/B (KT1 & KT3 Cast A, KT2 & KT4 Cast B), 0 strict-visuals violations · [Open Chat](conversation://6ed9e725-d82c-4ded-b592-8c5f552b3dcc)
 - [ ] `ocr_cleopatra` — Cleopatra: Rome and Egypt, 69–30 BC (12 lessons) — **⬜ PENDING v3**
 - [ ] `ocr_foundations_of_rome` — Foundations of Rome, 753–440 BC (12 lessons) — **⬜ PENDING v3**
 - [ ] `ocr_persian_empire` — The Persian Empire, 559–465 BC (12 lessons) — **⬜ PENDING v3**
