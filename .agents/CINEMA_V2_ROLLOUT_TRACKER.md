@@ -18,7 +18,7 @@
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **27 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, 387 lessons) | **3 pending**
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **1 / 4 done** (`medieval_world_connected`, 6 lessons) | **3 pending** (`age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 20 lessons)
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **2 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, 13 lessons) | **2 pending** (`interwar_ww2`, `us_civil_rights`, 13 lessons)
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -69,7 +69,7 @@
 
 ### Phase 4A: Built Key Stage 3 Cinema v3 Rollout (4 Units / 26 Lessons)
 - [x] `medieval_world_connected` — The Medieval World Connected, c.750–1500 (6 lessons / 60 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.1`, maxSent `21`, RA `12.6` (maxLessonRA `13.0`), Rotating Cast A/B (Part 1 `l01–l03` Cast A, Part 2 `l04–l06` Cast B), 0 strict-visuals violations · [Open Chat](conversation://46c1692e-f05a-4675-b46f-6b5278470075)
-- [ ] `age_of_revolutions` — Age of Revolutions (7 lessons / 70 beats) — **⬜ PENDING v3**
+- [x] `age_of_revolutions` — Age of Revolutions & Votes for Women, 1789–1928 (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.8`, maxSent `22`, RA `12.4` (maxLessonRA `12.9`), Rotating Cast A/B (Part 1 `l01–l04` Cast A, Part 2 `l05–l07` Cast B), 0 strict-visuals violations · [Open Chat](conversation://02b3a617-8a24-43c5-ab44-b5904631c129)
 - [ ] `interwar_ww2` — Interwar & Second World War (6 lessons / 60 beats) — **⬜ PENDING v3**
 - [ ] `us_civil_rights` — US Civil Rights (7 lessons / 70 beats) — **⬜ PENDING v3**
 
