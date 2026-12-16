@@ -19922,6 +19922,20 @@ blockquote {
   white-space: nowrap;
 }
 
+@media (max-width: 768px) {
+  .hh-ext-inline-pill {
+    width: 100%;
+    border-radius: 12px;
+    padding: 9px 12px;
+    align-items: flex-start;
+    gap: 6px 8px;
+  }
+
+  .hh-ext-inline-pill i {
+    margin-top: 2px;
+  }
+}
+
 /* Native <dialog> Magazine-Style Reading Overlay */
 dialog.hh-ext-dialog {
   width: min(880px, calc(100vw - 24px));

@@ -1563,16 +1563,19 @@ function ensureTourStyles() {
         justify-content: flex-start;
         overflow-y: auto;
         -webkit-overflow-scrolling: touch;
-        padding: 8px 12px 12px;
-        gap: 8px;
+        padding: 10px 12px 14px;
+        gap: 10px;
+      }
+      .hrh-tour-dialog.is-visual-only.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-stage {
+        padding-top: 64px;
       }
       .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-canvas {
-        flex: 0 0 auto;
-        min-height: 0;
-        max-height: 25vh;
+        flex: 0 1 auto;
+        min-height: 180px;
+        max-height: 40dvh;
       }
       .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-canvas .hrh-tour-img {
-        max-height: 25vh;
+        max-height: 40dvh;
       }
       .hrh-tour-header {
         padding: 10px 12px;

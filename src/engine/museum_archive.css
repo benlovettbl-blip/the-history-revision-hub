@@ -665,6 +665,16 @@ dialog.hh-museum-lightbox-dialog::backdrop {
   align-items: center;
   gap: 7px;
   flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hh-museum-topbar-title-pill {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+  vertical-align: middle;
 }
 
 .hh-museum-lightbox-topbar .hh-museum-action-pill {
@@ -885,9 +895,32 @@ dialog.hh-museum-lightbox-dialog::backdrop {
 }
 
 @media (max-width: 640px) {
+  .hh-museum-lightbox-topbar {
+    padding: 7px 10px;
+    gap: 5px 8px;
+  }
+
+  .hh-museum-lightbox-topbar-meta {
+    gap: 5px;
+    width: 100%;
+  }
+
+  .hh-museum-topbar-title-pill {
+    display: none;
+  }
+
+  .hh-museum-topbar-status-pill {
+    display: none;
+  }
+
+  .hh-museum-lightbox-topbar-actions {
+    gap: 5px;
+    width: 100%;
+  }
+
   .hh-museum-lightbox-topbar .hh-museum-action-pill {
-    font-size: 0.72rem;
-    padding: 5px 10px;
+    font-size: 0.7rem;
+    padding: 4px 8px;
   }
 }
 

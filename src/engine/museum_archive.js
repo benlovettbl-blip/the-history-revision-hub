@@ -1337,9 +1337,9 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
     dlg.innerHTML = `
       <div class="hh-museum-lightbox-topbar">
         <div class="hh-museum-lightbox-topbar-meta">
-          <span class="hh-museum-action-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
+          <span class="hh-museum-action-pill hh-museum-topbar-title-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
           <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">Exhibit ${ex.tier}/${totalInUnit}</span>
-          ${ex.lessonLink ? `<span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.lessonLink)}</span>` : ''}
+          ${ex.lessonLink ? `<span class="hh-museum-action-pill secondary hh-museum-topbar-status-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.lessonLink)}</span>` : ''}
         </div>
         <div class="hh-museum-lightbox-topbar-actions">
           ${navButtonsHtml}
@@ -1464,10 +1464,10 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
     dlg.innerHTML = `
       <div class="hh-museum-lightbox-topbar">
         <div class="hh-museum-lightbox-topbar-meta">
-          <span class="hh-museum-action-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
+          <span class="hh-museum-action-pill hh-museum-topbar-title-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
           <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.date)}</span>
           <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">Exhibit ${ex.tier}/${totalInUnit}</span>
-          <span class="hh-museum-action-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${isCurated ? '✓ Curated' : 'Archival Tray'}</span>
+          <span class="hh-museum-action-pill hh-museum-topbar-status-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${isCurated ? '✓ Curated' : 'Archival Tray'}</span>
         </div>
         <div class="hh-museum-lightbox-topbar-actions">
           ${navButtonsHtml}

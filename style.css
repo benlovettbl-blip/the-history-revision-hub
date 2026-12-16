@@ -3104,7 +3104,8 @@ img::after {
   .info-box {
     overflow-wrap: break-word !important;
     word-wrap: break-word !important;
-    hyphens: auto;
+    -webkit-hyphens: none;
+    hyphens: none;
   }
 
   /* Anti-hyphenation and balanced wrapping for headings */
@@ -19919,6 +19920,20 @@ blockquote {
   border-radius: 999px;
   margin-inline-start: auto;
   white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .hh-ext-inline-pill {
+    width: 100%;
+    border-radius: 12px;
+    padding: 9px 12px;
+    align-items: flex-start;
+    gap: 6px 8px;
+  }
+
+  .hh-ext-inline-pill i {
+    margin-top: 2px;
+  }
 }
 
 /* Native <dialog> Magazine-Style Reading Overlay */

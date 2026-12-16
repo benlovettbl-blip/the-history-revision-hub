@@ -759,6 +759,30 @@
     max-width: 100% !important;
     flex-wrap: wrap !important;
   }
+
+  /* Flatten nested lesson/source/map-slider padding on mobile for cleaner 7-10 w/line measure */
+  .standard-narrative-container.is-unified-stage-card > .narrative-visual-row > .narrative-chunk,
+  .standard-narrative-container.is-unified-stage-card > .stage-hook-map-row > .narrative-chunk {
+    padding: 12px 10px !important;
+  }
+
+  details.cme-source-drawer .cme-source-content {
+    padding: 10px 10px 12px 10px !important;
+  }
+
+  .photo-slider-container {
+    padding: 12px 10px !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+    margin: 10px 0 !important;
+  }
+
+  .hh-map-slider-labels {
+    font-size: 0.76rem !important;
+    line-height: 1.32 !important;
+    gap: 10px !important;
+    margin-top: 9px !important;
+  }
 }
 
 /* Compact horizontal bottom bar on short mobile landscape (< 480px tall) */

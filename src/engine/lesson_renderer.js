@@ -4356,9 +4356,9 @@ export function renderLesson(lesson) {
             </div>
 
             <!-- Labels Bar -->
-            <div style="display: flex; justify-content: space-between; max-width: 720px; margin: 12px auto 0 auto; color: #1e293b; font-size: 0.88rem; font-weight: 700;">
-              <span style="color: #1e3a8a;"><i class="fa-solid fa-arrow-left" style="margin-right: 4px;"></i> ${sliderBlock.before_label || 'Before'}</span>
-              <span id="${sliderId}-after-text" style="color: #0f172a;">${sliderBlock.after_label || 'After'} <i class="fa-solid fa-arrow-right" style="margin-left: 4px;"></i></span>
+            <div class="hh-map-slider-labels" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; max-width: 720px; margin: 12px auto 0 auto; color: #1e293b; font-size: 0.88rem; font-weight: 700;">
+              <span class="hh-map-slider-label-before" style="color: #1e3a8a; text-align: left; flex: 1 1 50%; min-width: 0;"><i class="fa-solid fa-arrow-left" style="margin-right: 4px;"></i> ${sliderBlock.before_label || 'Before'}</span>
+              <span id="${sliderId}-after-text" class="hh-map-slider-label-after" style="color: #0f172a; text-align: right; flex: 1 1 50%; min-width: 0;">${sliderBlock.after_label || 'After'} <i class="fa-solid fa-arrow-right" style="margin-left: 4px;"></i></span>
             </div>
 
             ${sliderBlock.links && sliderBlock.links.length
