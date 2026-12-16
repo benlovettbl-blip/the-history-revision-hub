@@ -15,11 +15,11 @@
 ---
 
 ## Live Progress Summary
-- **Audio Compiled (Cinema JSON + Studio TTS):** **55 / 55 units**
-- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **55 / 55 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
+- **Audio Compiled (Cinema JSON + Studio TTS):** **56 / 56 units**
+- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **56 / 56 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE):** **30 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `maos_china`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `aqa_conflict_ww1`, `aqa_power_people`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, **431 lessons — 100% GCSE COMPLETE**) | **0 pending**
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **4 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 26 lessons) | **0 pending**
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4B, 12 New Builds):** **9 / 12 done** (`first_british_empire`, `second_british_empire`, `medieval_england`, `monarchy_religion_power`, `industrialisation_and_empire`, `water_and_sanitation`, `great_war`, `great_war_part2`, `the_shoah`, 52 lessons) | **3 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4B, 12 New Builds):** **10 / 12 done** (`first_british_empire`, `second_british_empire`, `medieval_england`, `monarchy_religion_power`, `industrialisation_and_empire`, `water_and_sanitation`, `great_war`, `great_war_part2`, `the_shoah`, `cold_war`, 59 lessons) | **2 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -84,7 +84,7 @@
 - [x] `great_war` — Causes of the Great War (6 lessons / 60 beats) — **✅ v3 DONE (2026-12-16)** · authored from scratch · avgWps `10.7`, maxSent `23`, RA `12.4` (`maxLessonRA 13.3`), Rotating Cast A/B (`l01–l03` Cast A, `l04–l06` Cast B), 0 strict-visuals violations · [Open Chat](conversation://c08ca2ec-dd32-4eae-ade9-a4b2a63974c6)
 - [x] `great_war_part2` — The Great War — Apocalypse & Aftermath (1914–1919) (5 lessons / 50 beats) — **✅ v3 DONE (2026-12-16)** · authored from scratch · avgWps `10.2`, maxSent `22`, RA `12.2` (`maxLessonRA 12.9`), Rotating Cast A/B (`l01–l03` Cast A, `l04–l05` Cast B), 0 strict-visuals violations · [Open Chat](conversation://b6b9dea6-5fd1-4fad-b2ba-c7fe8ebb5319)
 - [x] `the_shoah` — The Shoah (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · authored from scratch · avgWps `9.8`, maxSent `20`, RA `12.5` (`maxLessonRA 13.3`), Rotating Cast A/B (`l01–l04` Cast A, `l05–l07` Cast B), 0 strict-visuals violations · [Open Chat](conversation://c6e411a5-b69a-4dc7-853d-9e162e119643)
-- [ ] `cold_war` (7 lessons) — **⬜ PENDING**
+- [x] `cold_war` — The Cold War & Global Flashpoints (1945–1991) (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.2`, maxSent `24`, RA `11.3` (`maxLessonRA 11.5`), Rotating Cast A/B (`l01–l04` Cast A, `l05–l07` Cast B), 0 strict-visuals violations · [Open Chat](conversation://ef619b17-de87-49db-a6db-f20a2d96f695)
 - [ ] `post_war_britain` (5 lessons) — **⬜ PENDING**
 - [ ] `australia` (5 lessons) — **⬜ PENDING**
 
