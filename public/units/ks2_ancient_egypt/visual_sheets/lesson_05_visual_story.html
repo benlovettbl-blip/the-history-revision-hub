@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Aerial view of Hatshepsut’s terraced temple beneath limestone cliffs at Deir el-Bahari.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">New Kingdom rulers made Egypt famous through Hatshepsut's trading voyage to Punt, Nefertiti and Akhenaten's sun-disc city at Amarna, and Ramesses II's Kadesh peace treaty and Abu Simbel temples.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:29</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:49</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Trade Over War","date":"c. 1500–1458 BC","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">VOYAGE TO PUNT<\/div>\n        <div class=\"sg-title\">Hatshepsut Sent 5 Red Sea Ships<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Brought back <strong class=\"sg-em\">incense trees, gold, ebony, and spices<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DEIR EL-BAHARI<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Terraced Cliffside Temple<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Carved bright <strong class=\"sg-em\">painted trade reliefs<\/strong> into desert cliffs<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Female Pharaoh","date":"c. 1470 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HOW SHE RULED<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">22 Years<\/div>\n          <div class=\"sg-hero-sub\">Hatshepsut ruled <strong class=\"sg-em\">peacefully and richly<\/strong> for over two decades<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Wore the <strong class=\"sg-em\">royal Nemes headdress<\/strong> in statues to show full pharaoh power<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Later rulers chiselled out names—yet <strong class=\"sg-em\">her monuments still stood tall<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Bold New Kingdom Rulers","date":"c. 1353–1213 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">ART, TEMPLES &amp; TREATY<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Paths<\/div>\n          <div class=\"sg-hero-sub\">Egypt’s New Kingdom mixed <strong class=\"sg-em\">creative change with giant stone power<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · AMARNA &amp; NEFERTITI<\/div>\n                <div class=\"sg-action-title\">Sun-Disc Aten &amp; Art<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Nefertiti and Akhenaten built <strong class=\"sg-em\">sunlit open-air temples<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · RAMESSES THE GREAT<\/div>\n                <div class=\"sg-action-title\">Abu Simbel &amp; Peace<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Ruled <strong class=\"sg-em\">66 years<\/strong>, carved giant cliffs, and signed <strong class=\"sg-em\">Kadesh treaty<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Three Famous Leaders","date":"c. 1500–1213 BC","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">PHARAOH HATSHEPSUT<\/div>\n              <div class=\"sg-strip-title\">Builder &amp; Sea Trader<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Proved a woman could lead <strong class=\"sg-em\">trade, wealth, and stability<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">QUEEN NEFERTITI<\/div>\n              <div class=\"sg-strip-title\">Royal Partner at Amarna<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Shown on carvings <strong class=\"sg-em\">ruling and offering beneath sunbeams<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RAMESSES II<\/div>\n              <div class=\"sg-strip-title\">Warrior &amp; Peacemaker<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Sealed the <strong class=\"sg-em\">1259 BC clay peace treaty<\/strong> after Kadesh chariots clashed<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 5 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TRADE &amp; WEALTH<\/div>\n                <div class=\"sg-tri-title\">Hatshepsut’s Peaceful Ships<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Showed power didn’t only come from <strong class=\"sg-em\">conquest and armies<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">PUNT VOYAGE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MONUMENTS<\/div>\n                <div class=\"sg-tri-title\">Giant Cliffs &amp; Amarna Art<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Abu Simbel and temple statues broadcast <strong class=\"sg-em\">pharaohs’ fame<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">66-YR REIGN<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">DIPLOMACY<\/div>\n                <div class=\"sg-tri-title\">Clay Treaty Ended Long War<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Kadesh tablet proved <strong class=\"sg-em\">written peace outlasted battle<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">c. 1259 BC<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">New Kingdom rulers made Egypt famous through Hatshepsut's trading voyage to Punt, Nefertiti and Akhenaten's sun-disc city at Amarna, and Ramesses II's Kadesh peace treaty and Abu Simbel temples.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Trade Over War","date":"c. 1500–1458 BC","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">VOYAGE TO PUNT<\/div>\n        <div class=\"sg-title\">Hatshepsut Sent 5 Red Sea Ships<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Brought back <strong class=\"sg-em\">incense trees, gold, ebony, and spices<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DEIR EL-BAHARI<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Terraced Cliffside Temple<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Carved bright <strong class=\"sg-em\">painted trade reliefs<\/strong> into desert cliffs<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Female Pharaoh","date":"c. 1470 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HOW SHE RULED<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">22 Years<\/div>\n          <div class=\"sg-hero-sub\">Hatshepsut ruled <strong class=\"sg-em\">peacefully and richly<\/strong> for over two decades<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Wore the <strong class=\"sg-em\">royal Nemes headdress<\/strong> in statues to show full pharaoh power<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Later rulers chiselled out names—yet <strong class=\"sg-em\">her monuments still stood tall<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Bold New Kingdom Rulers","date":"c. 1353–1213 BC","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">ART, TEMPLES &amp; TREATY<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">2 Paths<\/div>\n          <div class=\"sg-hero-sub\">Egypt’s New Kingdom mixed <strong class=\"sg-em\">creative change with giant stone power<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · AMARNA &amp; NEFERTITI<\/div>\n                <div class=\"sg-action-title\">Sun-Disc Aten &amp; Art<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Nefertiti and Akhenaten built <strong class=\"sg-em\">sunlit open-air temples<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · RAMESSES THE GREAT<\/div>\n                <div class=\"sg-action-title\">Abu Simbel &amp; Peace<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Ruled <strong class=\"sg-em\">66 years<\/strong>, carved giant cliffs, and signed <strong class=\"sg-em\">Kadesh treaty<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Three Famous Leaders","date":"c. 1500–1213 BC","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">PHARAOH HATSHEPSUT<\/div>\n              <div class=\"sg-strip-title\">Builder &amp; Sea Trader<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Proved a woman could lead <strong class=\"sg-em\">trade, wealth, and stability<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">QUEEN NEFERTITI<\/div>\n              <div class=\"sg-strip-title\">Royal Partner at Amarna<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Shown on carvings <strong class=\"sg-em\">ruling and offering beneath sunbeams<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RAMESSES II<\/div>\n              <div class=\"sg-strip-title\">Warrior &amp; Peacemaker<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Sealed the <strong class=\"sg-em\">1259 BC clay peace treaty<\/strong> after Kadesh chariots clashed<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 5 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TRADE &amp; WEALTH<\/div>\n                <div class=\"sg-tri-title\">Hatshepsut’s Peaceful Ships<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Showed power didn’t only come from <strong class=\"sg-em\">conquest and armies<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">PUNT VOYAGE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MONUMENTS<\/div>\n                <div class=\"sg-tri-title\">Giant Cliffs &amp; Amarna Art<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Abu Simbel and temple statues broadcast <strong class=\"sg-em\">pharaohs’ fame<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">66-YR REIGN<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">DIPLOMACY<\/div>\n                <div class=\"sg-tri-title\">Clay Treaty Ended Long War<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Kadesh tablet proved <strong class=\"sg-em\">written peace outlasted battle<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">c. 1259 BC<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. 1479–1458 BC","num":"Hatshepsut Sails to Punt","lbl":"Female Pharaoh Brings Back Frankincense Trees","img":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","html":"Crowned full pharaoh in royal false beard, <strong>Hatshepsut<\/strong> chose overseas trade during Egypt's New Kingdom. Five Red Sea ships sailed to the <strong>Land of Punt<\/strong>, returning with gold and living <strong>frankincense<\/strong> trees."},{"beatIdx":3,"date":"c. 1353–1336 BC","num":"Nefertiti & Sun-Disc Aten","lbl":"New Capital at Amarna & Thutmose's Painted Bust","img":"/units/ks2_ancient_egypt/assets/karnak_giant_hypostyle_columns.jpg","html":"Pharaoh <strong>Akhenaten<\/strong> and powerful <strong>Queen Nefertiti<\/strong> turned from old temple gods to worship one sun-disc, <strong>Aten<\/strong>, at Amarna. Sculptor Thutmose carved Nefertiti's famous blue-crowned bust before priests restored Karnak."},{"beatIdx":4,"date":"1279–1213 BC","num":"Ramesses II & Kadesh Peace","lbl":"66-Year Reign & World's Oldest Written Treaty","img":"/units/ks2_ancient_egypt/assets/luxor_avenue_of_sphinxes.jpg","html":"After clashing with Hittite chariots at <strong>Kadesh<\/strong> in 1274 BC, <strong>Ramesses II<\/strong> signed the world's oldest surviving written <strong>peace treaty<\/strong> around 1259 BC. He also carved colossal statues at Abu Simbel."},{"beatIdx":5,"date":"c. 1550–1213 BC","num":"Peak of Egypt's New Kingdom","lbl":"Trade Voyages, Bold Art & Diplomacy in Stone","img":"/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg","html":"From Deir el-Bahari and Amarna to <strong>Abu Simbel's<\/strong> 20-metre cliffs, <strong>New Kingdom rulers<\/strong> shaped history through more than war. Voyages, religious change, and <strong>peace treaties<\/strong> left lasting monuments."}];
-    const TOUR_DATA = {"unitId":"ks2_ancient_egypt","lessonId":"lesson_5","stepNum":5,"stepTotal":6,"lessonIndex":4,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ancient_egypt/l05_cinema.mp3?v=985cb219","durationSec":88.8,"beats":[{"id":"b0","label":"1. New Kingdom Fame","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","caption":"Aerial view of Hatshepsut’s terraced temple beneath limestone cliffs at Deir el-Bahari.","sourceTag":"Cliff Temple","sourceMeta":"Deir el-Bahari Temple (Public Domain)","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":19.02,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between 1500 and 1213 BC, what made Hatshepsut, Nefertiti, and Ramesses II such famous New Kingdom rulers? Look down onto Hatshepsut’s vast cliffside temple."},{"id":"b1","label":"2. Ramps of Peaceful Trade","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","caption":"Wide processional ramps linking the sunny courtyard terraces.","sourceTag":"Temple Ramps","sourceMeta":"Deir el-Bahari Temple (Public Domain)","graphicIdx":0,"graphicPart":null,"startSec":19.02,"durSec":14.88,"isPullBack":false,"scale":1.55,"driftScale":null,"originX":38,"originY":52,"subtitle":"Follow that long straight ramp climbing past sunny courtyards into the rocky cliff. Pharaoh Hatshepsut built this grand stage to show her peaceful trade voyages."},{"id":"b2","label":"3. Female Pharaoh in Stone","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg","caption":"Seated limestone statue of Hatshepsut wearing the striped Nemes royal headdress (c. 1470 BC).","sourceTag":"Royal Statue","sourceMeta":"Metropolitan Museum · Public Domain","graphicIdx":1,"graphicPart":null,"startSec":33.9,"durSec":11.83,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":55,"originY":32,"subtitle":"Hatshepsut was one of Egypt’s boldest female pharaohs. Notice how sculptors carved her wearing the striped royal headdress of a king to prove her right to rule."},{"id":"b3","label":"4. Abu Simbel Giants","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg","caption":"Four colossal 20-metre seated statues of Ramesses II carved at Abu Simbel.","sourceTag":"Abu Simbel","sourceMeta":"Great Temple of Ramesses II (Public Domain)","graphicIdx":2,"graphicPart":null,"startSec":45.73,"durSec":13.97,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":58,"originY":44,"subtitle":"Later, Ramesses the Great ruled for sixty-six years! He carved four giant twenty-metre statues of himself straight into a mountainside at Abu Simbel."},{"id":"b4","label":"5. The Kadesh Peace Treaty","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg","caption":"Baked clay cuneiform tablet recording the Kadesh Peace Treaty (c. 1259 BC).","sourceTag":"Clay Treaty","sourceMeta":"Kadesh Peace Treaty Tablet (Public Domain)","graphicIdx":3,"graphicPart":null,"startSec":59.7,"durSec":12.52,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":24,"subtitle":"Yet Ramesses wasn’t only a warrior. After fighting the Hittites at Kadesh, both sides signed this baked clay tablet—the world’s oldest surviving peace treaty!"},{"id":"b5","label":"6. Trade, Art & Peace","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","caption":"Buildings, sea voyages, and diplomacy shaped Egypt’s golden New Kingdom.","sourceTag":"Big Picture","sourceMeta":"Deir el-Bahari Temple (Public Domain)","graphicIdx":4,"graphicPart":null,"startSec":72.22,"durSec":16.61,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"From Hatshepsut’s trading ships to Nefertiti’s royal art and Ramesses’s peace treaty, New Kingdom rulers used buildings, trade, and diplomacy to make Egypt unforgettable."}]};
+    const TOUR_DATA = {"unitId":"ks2_ancient_egypt","lessonId":"lesson_5","stepNum":5,"stepTotal":6,"lessonIndex":4,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ancient_egypt/l05_cinema.mp3?v=b9620c3b","durationSec":109.2,"beats":[{"id":"b0","label":"1. New Kingdom Fame","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","caption":"Aerial view of Hatshepsut’s terraced temple beneath limestone cliffs at Deir el-Bahari.","sourceTag":"Cliff Temple","sourceMeta":"Deir el-Bahari Temple (Public Domain)","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":17.38,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between 1500 and 1213 BC, what made Hatshepsut, Nefertiti, and Ramesses II famous? Hatshepsut's vast terraced temple rises right beneath steep cliffs at Deir el-Bahari."},{"id":"b1","label":"2. Ramps of Peaceful Trade","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","caption":"Wide processional ramps linking the sunny courtyard terraces.","sourceTag":"Temple Ramps","sourceMeta":"Deir el-Bahari Temple (Public Domain)","graphicIdx":0,"graphicPart":null,"startSec":17.38,"durSec":17.47,"isPullBack":false,"scale":1.55,"driftScale":null,"originX":38,"originY":52,"subtitle":"Long stone ramps climb past sunny courtyards straight into the rocky cliff. Hatshepsut chose trade over war, sending five Red Sea ships to Punt. Crews brought back live incense trees, gold, and spices."},{"id":"b2","label":"3. Female Pharaoh in Stone","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg","caption":"Seated limestone statue of Hatshepsut wearing the striped Nemes royal headdress (c. 1470 BC).","sourceTag":"Royal Statue","sourceMeta":"Metropolitan Museum · Public Domain","graphicIdx":1,"graphicPart":null,"startSec":34.85,"durSec":18.26,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":55,"originY":32,"subtitle":"Hatshepsut ruled peacefully for twenty-two years as one of Egypt's few female pharaohs. Sculptors carved her wearing a king's striped royal headdress. Even when later rulers chiselled her name away, her stone temple stood tall."},{"id":"b3","label":"4. Abu Simbel Giants","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg","caption":"Four colossal 20-metre seated statues of Ramesses II carved at Abu Simbel.","sourceTag":"Abu Simbel","sourceMeta":"Great Temple of Ramesses II (Public Domain)","graphicIdx":2,"graphicPart":null,"startSec":53.11,"durSec":19.07,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":58,"originY":44,"subtitle":"Later, Queen Nefertiti and Akhenaten built sunlit temples to the sun-disc Aten at Amarna. Then Ramesses the Great ruled for sixty-six years. He carved four giant twenty-metre statues into a cliff at Abu Simbel."},{"id":"b4","label":"5. The Kadesh Peace Treaty","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg","caption":"Baked clay cuneiform tablet recording the Kadesh Peace Treaty (c. 1259 BC).","sourceTag":"Clay Treaty","sourceMeta":"Kadesh Peace Treaty Tablet (Public Domain)","graphicIdx":3,"graphicPart":null,"startSec":72.18,"durSec":17.51,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":24,"subtitle":"Yet Ramesses was not only a warrior. After fierce chariot battles against the Hittites at Kadesh, both sides chose written peace. Around 1259 BC, they signed a baked clay treaty that still survives today."},{"id":"b5","label":"6. Trade, Art & Peace","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg","caption":"Buildings, sea voyages, and diplomacy shaped Egypt’s golden New Kingdom.","sourceTag":"Big Picture","sourceMeta":"Deir el-Bahari Temple (Public Domain)","graphicIdx":4,"graphicPart":null,"startSec":89.69,"durSec":19.54,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Hatshepsut's trading ships brought wealth without war. Nefertiti's Amarna art and Ramesses's giant cliffs broadcast royal fame. The 1259 BC clay treaty proved written peace outlasted battle."}]};
     const QC = [{"q":"What made Pharaoh Hatshepsut’s expedition to the land of Punt special?","opts":["It brought back incense trees, gold, and spices through peaceful sea trade","It built the Great Wall of China","It replaced all stone temples with paper tents"],"ans":0,"fb":"Spot on! Five Red Sea ships sailed to Punt to trade peacefully rather than fight a war."},{"q":"Why did sculptors show Hatshepsut wearing the striped Nemes headdress of a king?","opts":["To keep desert sand out of her paintpots","To show clearly that a female ruler held full pharaoh authority","Because she forgot her crown at home"],"ans":1,"fb":"Yes! Royal Nemes regalia proved Hatshepsut was a full reigning pharaoh."},{"q":"Why is the baked clay Kadesh tablet from c. 1259 BC so famous?","opts":["It is a recipe for sweet honey cakes","It lists every star in the sky","It is the world’s oldest surviving written peace treaty"],"ans":2,"fb":"Exactly right! Ramesses II and the Hittite king agreed to keep peace in writing."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_ancient_egypt",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -138,12 +138,13 @@
           "sourceTag": "Space Photo",
           "sourceMeta": "NASA Earth Observatory",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Around 3500 BC, why did Ancient Egypt grow so strong beside the River Nile? From space, the green Nile Delta fans out into the sea."
+          "text": "Around 3500 BC, why did Ancient Egypt grow so strong beside the River Nile? From space, the green Nile Delta fans out into the sea.",
+          "ttsText": "Around thirty-five hundred BC, why did Ancient Egypt grow so strong beside the River Nile? <short pause> From space, the green Nile Delta fans out into the sea."
         },
         {
           "id": "b1",
@@ -159,7 +160,8 @@
           "scale": 1.55,
           "originX": 58,
           "originY": 58,
-          "text": "Look closely at that dark green triangle touching the bright blue water. <short pause> All around it stretches dry golden desert sand where almost nothing can grow."
+          "text": "A dark green triangle of rich soil touches the bright blue sea. All around it stretches dry golden desert sand. Almost nothing can grow there.",
+          "ttsText": "A dark green triangle of rich soil touches the bright blue sea. <short pause> All around it stretches dry golden desert sand. Almost nothing can grow there."
         },
         {
           "id": "b2",
@@ -176,7 +178,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 42,
-          "text": "Every summer, the Nile flooded and left behind rich, dark mud. Egyptians called these fertile banks the Black Land, and the fiery desert beyond the Red Land."
+          "text": "Every summer, the River Nile flooded and left behind rich, dark mud. Egyptians called those fertile banks the Black Land. The fiery desert beyond was the Red Land, forming a natural shield.",
+          "ttsText": "Every summer, the River Nile flooded and left behind rich, dark mud. <short pause> Egyptians called those fertile banks the Black Land. The fiery desert beyond was the Red Land, forming a natural shield."
         },
         {
           "id": "b3",
@@ -193,8 +196,8 @@
           "driftScale": 1.13,
           "originX": 55,
           "originY": 54,
-          "text": "To lift water up onto dry fields, farmers invented a clever wooden lever called a shaduf. Spot this barefoot gardener dipping his bucket while his dog watches.",
-          "ttsText": "To lift water up onto dry fields, farmers invented a clever wooden lever called a shah-doof. Spot this barefoot gardener dipping his bucket while his dog watches."
+          "text": "To water dry gardens, farmers swung a wooden lever called a shaduf. A heavy clay weight lifted full buckets while a dog watched. Tall papyrus marsh reeds built fast boats and writing scrolls.",
+          "ttsText": "To water dry gardens, farmers swung a wooden lever called a shah-doof. <short pause> A heavy clay weight lifted full buckets while a dog watched. Tall papyrus marsh reeds built fast boats and writing scrolls."
         },
         {
           "id": "b4",
@@ -211,7 +214,8 @@
           "driftScale": 1.13,
           "originX": 56,
           "originY": 46,
-          "text": "Around 3100 BC, King Narmer united northern and southern Egypt into one kingdom. Even this stone carving shows his royal helper carrying the king’s spare sandals."
+          "text": "Around 3100 BC, King Narmer united northern and southern Egypt. A green stone palette shows Narmer wearing both crowns, with a helper carrying spare sandals. He built Memphis where the river fanned out.",
+          "ttsText": "Around thirty-one hundred BC, King Narmer united northern and southern Egypt. <short pause> A green stone palette shows Narmer wearing both crowns, with a helper carrying spare sandals. He built Memphis where the river fanned out."
         },
         {
           "id": "b5",
@@ -228,8 +232,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Rich flood mud, clever shaduf farming, and river boats linking villages turned the Nile valley into one mighty kingdom that lasted three thousand years.",
-          "ttsText": "Rich flood mud, clever shah-doof farming, and river boats linking villages turned the Nile valley into one mighty kingdom that lasted three thousand years."
+          "text": "Rich Nile mud fed towns with plenty of grain. Shaduf levers watered gardens while sailboats carried trade north and south. Under Narmer from 3100 BC, one united kingdom lasted three thousand years.",
+          "ttsText": "Rich Nile mud fed towns with plenty of grain. Shah-doof levers watered gardens while sailboats carried trade north and south. <short pause> Under Narmer from thirty-one hundred BC, one united kingdom lasted three thousand years."
         }
       ],
       "quickCheck": [
@@ -301,7 +305,7 @@
         {
           "type": "hero_bullets",
           "badge": "First Pyramid",
-          "date": "c. 2650 BC · Saqqara",
+          "date": "c. 2670 BC · Saqqara",
           "kicker": "IMHOTEP AT SAQQARA",
           "num": "6 Steps",
           "sub": "At **Saqqara**, architect **Imhotep** built Egypt’s earliest stone pyramid",
@@ -401,12 +405,13 @@
           "sourceTag": "Giza Plateau",
           "sourceMeta": "Pyramids of Giza (Public Domain)",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Around 2560 BC, how and why did Ancient Egyptians build the giant Pyramids of Giza? These gleaming stone mountains were royal tombs for pharaohs."
+          "text": "Around 2560 BC, why did Egyptians build the giant Pyramids of Giza? These gleaming stone mountains were royal tombs for mighty pharaohs.",
+          "ttsText": "Around twenty-five sixty BC, why did Egyptians build the giant Pyramids of Giza? <short pause> These gleaming stone mountains were royal tombs for mighty pharaohs."
         },
         {
           "id": "b1",
@@ -422,7 +427,8 @@
           "scale": 1.55,
           "originX": 58,
           "originY": 44,
-          "text": "Zoom up toward the tip of the middle pyramid. <short pause> Notice that smooth, pale stone cap? Once, all three pyramids shone bright white from top to bottom!"
+          "text": "Smooth pale limestone still caps the tip of the middle pyramid. Once, all three pyramids shone bright white from top to bottom. They stood like stairways for the king's soul.",
+          "ttsText": "Smooth pale limestone still caps the tip of the middle pyramid. <short pause> Once, all three pyramids shone bright white from top to bottom. They stood like stairways for the king's soul."
         },
         {
           "id": "b2",
@@ -439,8 +445,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "text": "First came Egypt’s earliest stone pyramid at Saqqara. Clever architect Imhotep stacked six giant stone steps upward so King Djoser could climb toward the stars.",
-          "ttsText": "First came Egypt’s earliest stone pyramid at Sah-kar-ah. Clever architect Im-hoh-tep stacked six giant stone steps upward so King Joh-zer could climb toward the stars."
+          "text": "First came Egypt's oldest stone pyramid at Saqqara around 2670 BC. Clever builder Imhotep stacked six giant stone steps for King Djoser. Those tiers inspired every pyramid that followed.",
+          "ttsText": "First came Egypt's oldest stone pyramid at Sah-kar-ah around twenty-six seventy BC. <short pause> Clever builder Im-hoh-tep stacked six giant stone steps for King Joh-zer. Those tiers inspired every pyramid that followed."
         },
         {
           "id": "b3",
@@ -457,8 +463,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 46,
-          "text": "Next, Pharaoh Khufu’s workers cut over two million blocks like this smooth limestone block using copper chisels, Nile barges, and wooden sledges pulled over wet sand.",
-          "ttsText": "Next, Pharaoh Koo-foo's workers cut over two million blocks like this smooth limestone block using copper chisels, Nile barges, and wooden sledges pulled over wet sand."
+          "text": "Next, Pharaoh Khufu's teams cut over two million fine limestone blocks without iron or wheels. Masons used copper chisels and floated stone on river barges. Crews poured water on sand so wooden sledges glided smoothly.",
+          "ttsText": "Next, Pharaoh Koo-foo's teams cut over two million fine limestone blocks without iron or wheels. <short pause> Masons used copper chisels and floated stone on river barges. Crews poured water on sand so wooden sledges glided smoothly."
         },
         {
           "id": "b4",
@@ -475,7 +481,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 72,
-          "text": "Who built these royal tombs? Not slaves, say archaeologists! Excavated villages like this prove skilled workers lived in tidy stone homes and earned bread and onions."
+          "text": "Who built the pyramids? Not slaves! Ruined stone villages near Giza held bakeries, fish bones, and tidy homes. Farmers worked during floods for grain and linen pay, and doctors healed broken bones.",
+          "ttsText": "Who built the pyramids? Not slaves! <short pause> Ruined stone villages near Giza held bakeries, fish bones, and tidy homes. Farmers worked during floods for grain and linen pay, and doctors healed broken bones."
         },
         {
           "id": "b5",
@@ -492,8 +499,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "From Imhotep’s stone steps to Khufu’s Great Pyramid, teamwork, river boats, and skilled paid builders created monuments that still amaze the world.",
-          "ttsText": "From Im-hoh-tep's stone steps to Koo-foo's Great Pyramid, teamwork, river boats, and skilled paid builders created monuments that still amaze the world."
+          "text": "From Imhotep's six steps to Khufu's Great Pyramid, pyramids protected pharaohs in the afterlife. Nile barges, wet sand, and paid crews raised monuments that still amaze the world.",
+          "ttsText": "From Im-hoh-tep's six steps to Koo-foo's Great Pyramid, pyramids protected pharaohs in the afterlife. <short pause> Nile barges, wet sand, and paid crews raised monuments that still amaze the world."
         }
       ],
       "quickCheck": [
@@ -665,12 +672,13 @@
           "sourceTag": "Temple Carving",
           "sourceMeta": "Karnak Temple Relief (Public Domain)",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "What was daily life like in Ancient Egypt, and how were hieroglyphs finally cracked? Start on this sandstone temple wall packed with sacred picture-writing."
+          "text": "What was daily life like in Egypt, and how were hieroglyphs cracked? Carved sandstone temple walls still glow with over 700 sacred picture signs.",
+          "ttsText": "What was daily life like in Egypt, and how were hieroglyphs cracked? <short pause> Carved sandstone temple walls still glow with over seven hundred sacred picture signs."
         },
         {
           "id": "b1",
@@ -686,8 +694,8 @@
           "scale": 1.58,
           "originX": 50,
           "originY": 22,
-          "text": "Look straight above the pharaoh’s head at those neat oval loops. <short pause> Called cartouches, those magic rings protected a royal ruler’s name forever.",
-          "ttsText": "Look straight above the pharaoh’s head at those neat oval loops. <short pause> Called kar-too-shez, those magic rings protected a royal ruler’s name forever."
+          "text": "High above a pharaoh's crown sit neat oval rope loops called cartouches. Those magic rings guarded each ruler's name forever. Owls, reeds, and birds stood for sounds, syllables, and words.",
+          "ttsText": "High above a pharaoh's crown sit neat oval rope loops called kar-too-shez. <short pause> Those magic rings guarded each ruler's name forever. Owls, reeds, and birds stood for sounds, syllables, and words."
         },
         {
           "id": "b2",
@@ -704,7 +712,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 46,
-          "text": "Life wasn’t all hard farming! After sunset, families played board games like Senet on bright blue thirty-square boards, racing tall cone pieces and spools."
+          "text": "Whitewashed mud-brick houses kept desert heat outside. After sunset, families played board games like Senet on bright blue thirty-square boards. Children swam in canals with wooden tops and cloth dolls.",
+          "ttsText": "Whitewashed mud-brick houses kept desert heat outside. <short pause> After sunset, families played board games like Senet on bright blue thirty-square boards. Children swam in canals with wooden tops and cloth dolls."
         },
         {
           "id": "b3",
@@ -721,7 +730,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 45,
-          "text": "Only a few children trained for years at scribe school. Using reed pens on papyrus scrolls, scribes wrote black notes and bright red headings for doctors and kings."
+          "text": "Only one child in a hundred went to scribe school. Using reed pens on papyrus scrolls, scribes kept tax lists and medical books. They wrote notes in black soot ink and headings in bright red.",
+          "ttsText": "Only one child in a hundred went to scribe school. <short pause> Using reed pens on papyrus scrolls, scribes kept tax lists and medical books. They wrote notes in black soot ink and headings in bright red."
         },
         {
           "id": "b4",
@@ -738,7 +748,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 36,
-          "text": "For centuries nobody could read hieroglyphs—until soldiers found the Rosetta Stone in 1799. Because it repeated one message in Greek, scholars cracked the code!"
+          "text": "After AD 400, nobody alive could read hieroglyphs. Then soldiers found the Rosetta Stone in 1799. Its three bands used hieroglyphs, Demotic shorthand, and Ancient Greek. In 1822, Champollion matched Greek to royal cartouches!",
+          "ttsText": "After AD four hundred, nobody alive could read hieroglyphs. <short pause> Then soldiers found the Rosetta Stone in seventeen ninety-nine. Its three bands used hieroglyphs, Demotic shorthand, and Ancient Greek. In eighteen twenty-two, Shom-pol-yon matched Greek to royal kar-too-shez!"
         },
         {
           "id": "b5",
@@ -755,7 +766,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Games, scrolls, and the Rosetta Stone let historians hear real Egyptian voices again—from busy farmers and game-players to royal temple scribes."
+          "text": "Cool mud-brick homes, Senet games, and red-and-black ink scrolls show rich daily life. Because of the 1799 Rosetta Stone, historians can read Egypt's own voices again.",
+          "ttsText": "Cool mud-brick homes, Senet games, and red-and-black ink scrolls show rich daily life. <short pause> Because of the seventeen ninety-nine Rosetta Stone, historians can read Egypt's own voices again."
         }
       ],
       "quickCheck": [
@@ -927,12 +939,13 @@
           "sourceTag": "Papyrus Scroll",
           "sourceMeta": "Book of the Dead of Hunefer (Public Domain)",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why did Ancient Egyptians spend seventy days making mummies? They believed the soul faced one giant test on its journey to the peaceful afterlife."
+          "text": "Why did Ancient Egyptians spend seventy days making mummies? They believed each soul faced a big test on its journey to the afterlife.",
+          "ttsText": "Why did Ancient Egyptians spend seventy days making mummies? <short pause> They believed each soul faced a big test on its journey to the afterlife."
         },
         {
           "id": "b1",
@@ -948,7 +961,8 @@
           "scale": 1.62,
           "originX": 28,
           "originY": 66,
-          "text": "Zoom onto the golden balance scales in the middle. <short pause> Jackal-headed Anubis weighs a person’s heart against the feather of truth while a crocodile monster waits nearby!"
+          "text": "In the Hall of Truth stand golden balance scales. Jackal-headed Anubis weighs a person's heart against Ma'at's ostrich feather. Below waits Ammit, part crocodile, lion, and hippo, ready to eat unkind hearts.",
+          "ttsText": "In the Hall of Truth stand golden balance scales. <short pause> Jackal-headed Anubis weighs a person's heart against Mah-aht's ostrich feather. Below waits Am-mit, part crocodile, lion, and hippo, ready to eat unkind hearts."
         },
         {
           "id": "b2",
@@ -965,8 +979,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 38,
-          "text": "Egyptians worshipped hundreds of gods who protected nature and life. This shining gold group shows falcon-headed Horus, underworld king Osiris, and magic goddess Isis.",
-          "ttsText": "Egyptians worshipped hundreds of gods who protected nature and life. This shining gold group shows falcon-headed Horus, underworld king Oh-sigh-riss, and magic goddess Eye-siss."
+          "text": "Egyptians prayed to hundreds of gods who guarded life and nature. A shining gold pendant pairs falcon-headed Horus with underworld king Osiris. Beside them stands magic goddess Isis, protector of families.",
+          "ttsText": "Egyptians prayed to hundreds of gods who guarded life and nature. <short pause> A shining gold pendant pairs falcon-headed Horus with underworld king Oh-sigh-riss. Beside them stands magic goddess Eye-siss, protector of families."
         },
         {
           "id": "b3",
@@ -983,8 +997,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 38,
-          "text": "To keep a body safe forever, embalmers dried it with salty natron powder and stored soft organs inside special stone canopic jars topped with guardian heads.",
-          "ttsText": "To keep a body safe forever, embalmers dried it with salty natron powder and stored soft organs inside special stone kah-nop-ik jars topped with guardian heads."
+          "text": "To keep the body safe, embalmers worked for seventy days. They dried it in salty natron powder for forty days, then wrapped it in linen. Four stone canopic jars guarded inner organs, leaving the heart inside.",
+          "ttsText": "To keep the body safe, embalmers worked for seventy days. <short pause> They dried it in salty nay-tron powder for forty days, then wrapped it in linen. Four stone kah-nop-ik jars guarded inner organs, leaving the heart inside."
         },
         {
           "id": "b4",
@@ -1001,7 +1015,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 54,
-          "text": "Families also packed bright blue clay figures called shabtis inside tombs. Magic spells painted down their front promised they would help with farm chores in the afterlife!"
+          "text": "Families placed a carved stone heart scarab on the chest with a gentle spell. Bright blue clay shabtis stood ready to farm in the afterlife. Illustrated Book of the Dead scrolls taught safe passwords past underworld gates.",
+          "ttsText": "Families placed a carved stone heart scarab on the chest with a gentle spell. <short pause> Bright blue clay shab-teez stood ready to farm in the afterlife. Illustrated Book of the Dead scrolls taught safe passwords past underworld gates."
         },
         {
           "id": "b5",
@@ -1018,8 +1033,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Mummies, canopic jars, and shabti helpers were all about love and hope—helping a person pass the Weighing of the Heart into Osiris’s Field of Reeds.",
-          "ttsText": "Mummies, kah-nop-ik jars, and shabti helpers were all about love and hope—helping a person pass the Weighing of the Heart into Oh-sigh-riss-ez Field of Reeds."
+          "text": "Mummies, canopic jars, and shabti helpers were packed out of love and hope. An honest life balanced Anubis's golden scales against a feather. Only then could a soul enter Osiris's peaceful Field of Reeds.",
+          "ttsText": "Mummies, kah-nop-ik jars, and shab-tee helpers were packed out of love and hope. <short pause> An honest life balanced Anubis's golden scales against a feather. Only then could a soul enter Oh-sigh-riss-ez peaceful Field of Reeds."
         }
       ],
       "quickCheck": [
@@ -1191,13 +1206,13 @@
           "sourceTag": "Cliff Temple",
           "sourceMeta": "Deir el-Bahari Temple (Public Domain)",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Between 1500 and 1213 BC, what made Hatshepsut, Nefertiti, and Ramesses II such famous New Kingdom rulers? Look down onto Hatshepsut’s vast cliffside temple.",
-          "ttsText": "Between 1500 and 1213 BC, what made Hat-shep-soot, Nef-er-tee-tee, and Ram-eh-seez the Second such famous New Kingdom rulers? Look down onto Hat-shep-soot's vast cliffside temple."
+          "text": "Between 1500 and 1213 BC, what made Hatshepsut, Nefertiti, and Ramesses II famous? Hatshepsut's vast terraced temple rises right beneath steep cliffs at Deir el-Bahari.",
+          "ttsText": "Between fifteen hundred and twelve thirteen BC, what made Hat-shep-soot, Nef-er-tee-tee, and Ram-eh-seez the Second famous? <short pause> Hat-shep-soot's vast terraced temple rises right beneath steep cliffs at Dair el-Bah-hah-ree."
         },
         {
           "id": "b1",
@@ -1213,8 +1228,8 @@
           "scale": 1.55,
           "originX": 38,
           "originY": 52,
-          "text": "Follow that long straight ramp climbing past sunny courtyards into the rocky cliff. <short pause> Pharaoh Hatshepsut built this grand stage to show her peaceful trade voyages.",
-          "ttsText": "Follow that long straight ramp climbing past sunny courtyards into the rocky cliff. <short pause> Pharaoh Hat-shep-soot built this grand stage to show her peaceful trade voyages."
+          "text": "Long stone ramps climb past sunny courtyards straight into the rocky cliff. Hatshepsut chose trade over war, sending five Red Sea ships to Punt. Crews brought back live incense trees, gold, and spices.",
+          "ttsText": "Long stone ramps climb past sunny courtyards straight into the rocky cliff. <short pause> Hat-shep-soot chose trade over war, sending five Red Sea ships to Punt. Crews brought back live incense trees, gold, and spices."
         },
         {
           "id": "b2",
@@ -1231,8 +1246,8 @@
           "driftScale": 1.13,
           "originX": 55,
           "originY": 32,
-          "text": "Hatshepsut was one of Egypt’s boldest female pharaohs. Notice how sculptors carved her wearing the striped royal headdress of a king to prove her right to rule.",
-          "ttsText": "Hat-shep-soot was one of Egypt’s boldest female pharaohs. Notice how sculptors carved her wearing the striped royal headdress of a king to prove her right to rule."
+          "text": "Hatshepsut ruled peacefully for twenty-two years as one of Egypt's few female pharaohs. Sculptors carved her wearing a king's striped royal headdress. Even when later rulers chiselled her name away, her stone temple stood tall.",
+          "ttsText": "Hat-shep-soot ruled peacefully for twenty-two years as one of Egypt's few female pharaohs. <short pause> Sculptors carved her wearing a king's striped royal headdress. Even when later rulers chiselled her name away, her stone temple stood tall."
         },
         {
           "id": "b3",
@@ -1249,8 +1264,8 @@
           "driftScale": 1.13,
           "originX": 58,
           "originY": 44,
-          "text": "Later, Ramesses the Great ruled for sixty-six years! He carved four giant twenty-metre statues of himself straight into a mountainside at Abu Simbel.",
-          "ttsText": "Later, Ram-eh-seez the Great ruled for sixty-six years! He carved four giant twenty-metre statues of himself straight into a mountainside at Ah-boo Sim-bel."
+          "text": "Later, Queen Nefertiti and Akhenaten built sunlit temples to the sun-disc Aten at Amarna. Then Ramesses the Great ruled for sixty-six years. He carved four giant twenty-metre statues into a cliff at Abu Simbel.",
+          "ttsText": "Later, Queen Nef-er-tee-tee and Ak-en-ah-ten built sunlit temples to the sun-disc Ah-ten at Ah-mar-nah. <short pause> Then Ram-eh-seez the Great ruled for sixty-six years. He carved four giant twenty-metre statues into a cliff at Ah-boo Sim-bel."
         },
         {
           "id": "b4",
@@ -1267,8 +1282,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 24,
-          "text": "Yet Ramesses wasn’t only a warrior. After fighting the Hittites at Kadesh, both sides signed this baked clay tablet—the world’s oldest surviving peace treaty!",
-          "ttsText": "Yet Ram-eh-seez wasn’t only a warrior. After fighting the Hittites at Kah-desh, both sides signed this baked clay tablet—the world’s oldest surviving peace treaty!"
+          "text": "Yet Ramesses was not only a warrior. After fierce chariot battles against the Hittites at Kadesh, both sides chose written peace. Around 1259 BC, they signed a baked clay treaty that still survives today.",
+          "ttsText": "Yet Ram-eh-seez was not only a warrior. <short pause> After fierce chariot battles against the Hittites at Kah-desh, both sides chose written peace. Around twelve fifty-nine BC, they signed a baked clay treaty that still survives today."
         },
         {
           "id": "b5",
@@ -1285,8 +1300,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "From Hatshepsut’s trading ships to Nefertiti’s royal art and Ramesses’s peace treaty, New Kingdom rulers used buildings, trade, and diplomacy to make Egypt unforgettable.",
-          "ttsText": "From Hat-shep-soot's trading ships to Nef-er-tee-tee's royal art and Ram-eh-seez-ez peace treaty, New Kingdom rulers used buildings, trade, and diplomacy to make Egypt unforgettable."
+          "text": "Hatshepsut's trading ships brought wealth without war. Nefertiti's Amarna art and Ramesses's giant cliffs broadcast royal fame. The 1259 BC clay treaty proved written peace outlasted battle.",
+          "ttsText": "Hat-shep-soot's trading ships brought wealth without war. Nef-er-tee-tee's Ah-mar-nah art and Ram-eh-seez-ez giant cliffs broadcast royal fame. <short pause> The twelve fifty-nine BC clay treaty proved written peace outlasted battle."
         }
       ],
       "quickCheck": [
@@ -1458,13 +1473,13 @@
           "sourceTag": "Royal Valley",
           "sourceMeta": "Valley of the Kings Panorama (Public Domain)",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Why did boy-king Tutankhamun’s treasure survive for three thousand years, and how did pharaonic Egypt finally end? Look across the steep, dry Valley of the Kings.",
-          "ttsText": "Why did boy-king Too-tahn-kah-munz treasure survive for three thousand years, and how did fair-ay-on-ik Egypt finally end? Look across the steep, dry Valley of the Kings."
+          "text": "Why did Tutankhamun's treasure survive, and how did Egypt's pharaohs end? High in dry desert hills lies the hidden Valley of the Kings.",
+          "ttsText": "Why did Too-tahn-kah-munz treasure survive, and how did Egypt's pharaohs end? <short pause> High in dry desert hills lies the hidden Valley of the Kings."
         },
         {
           "id": "b1",
@@ -1480,7 +1495,8 @@
           "scale": 1.58,
           "originX": 34,
           "originY": 52,
-          "text": "Spot the dark little doorways cut straight into the pale limestone cliffs. <short pause> Pharaohs stopped building giant pyramids and hid their tombs here to fool robbers."
+          "text": "Robbers raided the giant pyramids, so pharaohs changed plans. Workers cut dark square doorways deep into pale limestone cliffs. Guards patrolled those secret tunnels round the clock.",
+          "ttsText": "Robbers raided the giant pyramids, so pharaohs changed plans. <short pause> Workers cut dark square doorways deep into pale limestone cliffs. Guards patrolled those secret tunnels round the clock."
         },
         {
           "id": "b2",
@@ -1497,8 +1513,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 42,
-          "text": "Most tombs were robbed—until November 1922! Egyptian diggers and Howard Carter uncovered Tutankhamun’s sealed steps buried safely under ancient builders’ rubble.",
-          "ttsText": "Most tombs were robbed—until November 1922! Egyptian diggers and Howard Carter uncovered Too-tahn-kah-munz sealed steps buried safely under ancient builders’ rubble."
+          "text": "Thieves still robbed most tombs, until November 1922! An Egyptian water-boy and diggers cleared buried steps under old stone huts. Working with Howard Carter for ten years, they saved over 5,000 Tutankhamun treasures.",
+          "ttsText": "Thieves still robbed most tombs, until November nineteen twenty-two! <short pause> An Egyptian water-boy and diggers cleared buried steps under old stone huts. Working with Howard Carter for ten years, they saved over five thousand Too-tahn-kah-mun treasures."
         },
         {
           "id": "b3",
@@ -1515,8 +1531,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 36,
-          "text": "Inside shone five thousand treasures—like this golden throne showing young Tutankhamun and Queen Ankhesenamun beneath warm sunbeams, giving us a vivid window on royal life.",
-          "ttsText": "Inside shone five thousand treasures—like this golden throne showing young Too-tahn-kah-mun and Queen Ank-eh-sen-ah-mun beneath warm sunbeams, giving us a vivid window on royal life."
+          "text": "Tutankhamun died around age 18, leaving vivid clues to royal life. A golden throne shows Queen Ankhesenamun touching his shoulder under sunbeams. A dried cornflower and olive collar reveals a springtime burial.",
+          "ttsText": "Too-tahn-kah-mun died around age eighteen, leaving vivid clues to royal life. <short pause> A golden throne shows Queen Ank-eh-sen-ah-mun touching his shoulder under sunbeams. A dried cornflower and olive collar reveals a springtime burial."
         },
         {
           "id": "b4",
@@ -1533,7 +1549,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "text": "Centuries later, clever Queen Cleopatra the Seventh spoke nine languages and fought to keep Egypt free—until Roman armies conquered Alexandria in 30 BC."
+          "text": "Centuries later, Greek Ptolemy rulers founded Alexandria's great lighthouse and library. Clever Queen Cleopatra the Seventh spoke nine languages, including Egyptian. Yet Roman armies defeated her in 30 BC, ending Egypt's pharaohs.",
+          "ttsText": "Centuries later, Greek Tol-eh-mee rulers founded Alexandria's great lighthouse and library. <short pause> Clever Queen Cleopatra the Seventh spoke nine languages, including Egyptian. Yet Roman armies defeated her in thirty BC, ending Egypt's pharaohs."
         },
         {
           "id": "b5",
@@ -1550,8 +1567,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Hidden rubble saved Tutankhamun’s dazzling clues, while Cleopatra’s defeat ended three thousand years of pharaohs—yet Ancient Egypt’s inventions still live on today.",
-          "ttsText": "Hidden rubble saved Too-tahn-kah-munz dazzling clues, while Cleopatra’s defeat ended three thousand years of pharaohs—yet Ancient Egypt’s inventions still live on today."
+          "text": "Forgotten rubble hid Tutankhamun's tomb from grave robbers. Rome's victory over Cleopatra in 30 BC closed three thousand years of pharaohs. Yet Egypt's solar calendars, maths, and stone wonders inspire us still.",
+          "ttsText": "Forgotten rubble hid Too-tahn-kah-munz tomb from grave robbers. Rome's victory over Cleopatra in thirty BC closed three thousand years of pharaohs. <short pause> Yet Egypt's solar calendars, maths, and stone wonders inspire us still."
         }
       ],
       "quickCheck": [
