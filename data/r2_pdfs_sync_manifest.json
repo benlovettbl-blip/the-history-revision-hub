@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-16T13:36:36.285Z",
+  "updatedAt": "2026-12-16T13:45:55.889Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -6409,11 +6409,11 @@
       "uploadedAt": "2026-12-16T13:36:34.171Z"
     },
     "pdfs/ks2_ww2_textbook.pdf": {
-      "sha256": "2902620084cd0d54471e70fab2cb2dd83ff4001e99c1e7e545690c9ce9e377f7",
-      "md5": "22f876348669133d5615f0a9cf22e0b5",
-      "bytes": 2288296,
-      "mtimeMs": 1797428124976,
-      "uploadedAt": "2026-12-16T13:36:34.028Z"
+      "sha256": "30ed04bf45dd53728dfe0d31c71ae097b0926d538a55650331796c9d1de8add3",
+      "md5": "f62ea84fc179b81836676b4ba62b0fe2",
+      "bytes": 6980705,
+      "mtimeMs": 1797428736693,
+      "uploadedAt": "2026-12-16T13:45:55.615Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_pupil_workbook_spine.pdf": {
       "sha256": "1ac374e2cc78e5d6f70b5b9d5ef2c48826a97b7a8ed638ea936a402645de35c2",
@@ -6430,11 +6430,11 @@
       "uploadedAt": "2026-12-16T10:15:55.733Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_textbook.pdf": {
-      "sha256": "2902620084cd0d54471e70fab2cb2dd83ff4001e99c1e7e545690c9ce9e377f7",
-      "md5": "22f876348669133d5615f0a9cf22e0b5",
-      "bytes": 2288296,
-      "mtimeMs": 1797428124976,
-      "uploadedAt": "2026-12-16T13:36:33.762Z"
+      "sha256": "30ed04bf45dd53728dfe0d31c71ae097b0926d538a55650331796c9d1de8add3",
+      "md5": "f62ea84fc179b81836676b4ba62b0fe2",
+      "bytes": 6980705,
+      "mtimeMs": 1797428736697,
+      "uploadedAt": "2026-12-16T13:45:55.888Z"
     },
     "pdfs/ks2_ww2/lesson_01_outbreak_gasmasks_worksheet.pdf": {
       "sha256": "122ea603c02a2562154f90adcee3ca45aca9395cf97e10aa0f1972ca5aba4574",

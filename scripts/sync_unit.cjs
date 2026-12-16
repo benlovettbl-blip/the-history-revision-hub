@@ -780,7 +780,13 @@ async function runSync(preferDataJs = false) {
       const hasRegisteredTextbook =
         Boolean(TEXTBOOK_UNIT_REGISTRY[unitId]) ||
         Object.values(TEXTBOOK_UNIT_REGISTRY).some((c) => c.unitId === unitId);
-      if (hasRegisteredTextbook) {
+      if (unitId.startsWith('ks2_')) {
+        console.log(`\n📘 Auto-compiling KS2 Illustrated Classroom Textbook v4 for [${unitId}]...`);
+        execSync(`node scripts/render_ks2_illustrated_textbook.cjs ${unitId}`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      } else if (hasRegisteredTextbook) {
         console.log(`\n📘 Auto-compiling Unified Full-Colour Textbook(s) for [${unitId}]...`);
         execSync(`node scripts/compile_master_textbook.cjs ${unitId}`, {
           stdio: 'inherit',
