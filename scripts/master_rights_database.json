@@ -34281,7 +34281,7 @@
       "key_stage": "Key Stage 3",
       "exam_board": "KS3 National Curriculum & British Social History",
       "total_lessons": 6,
-      "total_sources": 68,
+      "total_sources": 72,
       "sources": [
         {
           "lesson_num": 0,
@@ -35188,6 +35188,62 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Badge,_UK_miners%27_strike_(1984%E2%80%9385)_J1.jpg",
           "asset_path": "/images/post_war_britain/museum/pwb_museum_06_coal_not_dole_badge_1984.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+          "source_id": "Cinema Visual Plate L6-B3A",
+          "artifact_title": "Demonstration with Gay Liberation Front Banner, London (1971)",
+          "date": "1971",
+          "creator": "LSE Library Flickr Commons Collection",
+          "repository": "London School of Economics Library / Wikimedia Commons (Flickr Commons)",
+          "accession_id": "LSE-GLF-7374381322",
+          "rights_status": "No known copyright restrictions",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Demonstration,_with_Gay_Liberation_Front_Banner,_1971_(7374381322).jpg",
+          "asset_path": "/images/post_war_britain/pwb_l6_glf_trafalgar_1971.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+          "source_id": "Cinema Visual Plate L6-B3B",
+          "artifact_title": "Stop the Clause March Against Section 28, London (30 April 1988)",
+          "date": "1988",
+          "creator": "LSE Library (Flickr Commons)",
+          "repository": "London School of Economics Library / Wikimedia Commons (Flickr Commons)",
+          "accession_id": "LSE-STC-27448294947",
+          "rights_status": "No known copyright restrictions",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Stop_the_Clause,_March_on_London,_30_April_1988.jpg",
+          "asset_path": "/images/post_war_britain/pwb_l6_stop_the_clause_1988.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+          "source_id": "Cinema Visual Plate L6-B5B",
+          "artifact_title": "Mark Ashton & Lesbians and Gays Support the Miners Memorial Plaque, 66 Marchmont Street, London",
+          "date": "2018",
+          "creator": "Spudgun67",
+          "repository": "Wikimedia Commons",
+          "accession_id": "WMC-MARK-ASHTON-LGSM-66",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mark_Ashton_-_66_Marchmont_Street_London_WC1N_1AB_(Lesbians_and_Gays_Support_The_Miners).jpg",
+          "asset_path": "/images/post_war_britain/pwb_l6_mark_ashton_lgsm_plaque.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+          "source_id": "Cinema Visual Plate L6-B6",
+          "artifact_title": "Disabled Campaigners Blocking Inaccessible Buses, Wilmslow Road, Manchester (8 September 1991)",
+          "date": "1991-09-08",
+          "creator": "CityTony",
+          "repository": "Wikimedia Commons",
+          "accession_id": "WMC-MANCHESTER-BUS-1991-CT",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:8_Sept_1991_-_Inaccessible_buses_demo,_Wilmslow_Road,_Manchester_outside_Owens_Park.jpg",
+          "asset_path": "/images/post_war_britain/pwb_l6_disabled_bus_blockade_1991.jpg"
         }
       ]
     },
@@ -103726,9 +103782,9 @@
     }
   },
   "total_units": 61,
-  "total_sources": 7421,
+  "total_sources": 7425,
   "total_lessons": 523,
-  "total_registered_sources": 7421,
+  "total_registered_sources": 7425,
   "last_audit": "2026-12-13T13:09:29.279Z",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",

@@ -1,0 +1,2690 @@
+{
+  "unitId": "post_war_britain",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "label": "Votes for Women: Suffragists, Suffragettes & 1918",
+      "shortTitle": "VOTES FOR WOMEN",
+      "cover": {
+        "eyebrow": "ENQUIRY 01 • VOTES FOR WOMEN",
+        "title": "Votes for Women: Suffragists, Suffragettes & 1918",
+        "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
+        "meta": "Forty thousand marchers cross central London in June 1911 demanding the vote for women."
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "THE CORE QUESTION",
+          "date": "1897–1928",
+          "top": {
+            "kicker": "THE BARRIER",
+            "title": "Locked Out of Westminster",
+            "sub": "All British women barred from voting for MPs",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "THE BREAKTHROUGH",
+            "title": "Petitions, Protest & War Work",
+            "sub": "Three forces broke the parliamentary block by 1928",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "TWO CAMPAIGNS",
+          "date": "1897–1903",
+          "top": {
+            "kicker": "NUWSS • SUFFRAGISTS (1897)",
+            "title": "Millicent Fawcett: Lawful",
+            "sub": "50,000 members used petitions, leaflets and talks",
+            "tone": "blue"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "WSPU • SUFFRAGETTES (1903)",
+            "title": "Emmeline Pankhurst: Militant",
+            "sub": "Motto \"Deeds, not words\" led to bold disruption",
+            "tone": "indigo"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "PRISON & RESISTANCE",
+          "date": "1905–1913",
+          "kicker": "SUFFRAGETTES JAILED",
+          "num": "1,000",
+          "sub": "Over 1,000 women entered Holloway Prison and launched hunger strikes",
+          "tone": "red",
+          "cardTitle": "Expanding the Fight",
+          "bullets": [
+            "Protesters smashed windows and burned empty buildings",
+            "Princess Sophia Duleep Singh joined tax boycotts",
+            "WSPU awarded silver Hunger Strike Medals"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "STATE REPRESSION",
+          "date": "1909–1913",
+          "top": {
+            "kicker": "IN HOLLOWAY PRISON",
+            "title": "Brutal Force-Feeding",
+            "sub": "Warders pushed rubber tubes into strikers’ throats",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "THE 1913 LAW",
+            "title": "Cat and Mouse Act",
+            "sub": "Released sick women, then re-arrested them once well",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "MILITANT PEAK",
+          "date": "1913",
+          "kicker": "THE WSPU BODYGUARD",
+          "num": "30",
+          "sub": "Trained women shielded wanted leaders from police raids",
+          "tone": "indigo",
+          "actions": [
+            {
+              "label": "SELF-DEFENCE",
+              "title": "Edith Garrud’s Jujitsu Unit",
+              "sub": "Hid clubs under skirts to stop arrests at rallies",
+              "tone": "blue"
+            },
+            {
+              "label": "EPSOM DERBY",
+              "title": "Emily Wilding Davison",
+              "sub": "Stepped before King George V’s horse in June 1913",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "WAR & FRANCHISE",
+          "date": "1914–1928",
+          "kicker": "WOMEN VOTED IN 1918",
+          "num": "8.4 Million",
+          "sub": "Women aged over 30 with property won national votes in 1918",
+          "tone": "green",
+          "cardTitle": "Breaking Westminster’s Wall",
+          "bullets": [
+            "Over 1.5 million women worked wartime farms and mills",
+            "Chilwell \"Canary Girls\" packed shells despite toxic dye",
+            "Equal Franchise Act 1928 gave equal votes at age 21"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "THREE DRIVERS",
+          "date": "1897–1928",
+          "rows": [
+            {
+              "kicker": "PERSUASION",
+              "title": "NUWSS Petitions",
+              "sub": "Built wide backing among MPs and townspeople",
+              "tone": "blue"
+            },
+            {
+              "kicker": "PRESSURE",
+              "title": "WSPU Militancy",
+              "sub": "Kept women’s votes on daily front pages",
+              "tone": "indigo"
+            },
+            {
+              "kicker": "WAR WORK",
+              "title": "1914–1918 Sacrifice",
+              "sub": "Crushed old claims women stayed out of public duty",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "KEY TAKEAWAY",
+          "date": "1903–1928",
+          "cards": [
+            {
+              "kicker": "FOUNDED",
+              "title": "WSPU Launched",
+              "sub": "Pankhurst’s \"Deeds, not words\"",
+              "stat": "1903",
+              "tone": "indigo"
+            },
+            {
+              "kicker": "FIRST BREAK",
+              "title": "Votes Over 30",
+              "sub": "8.4 million women won the vote",
+              "stat": "1918",
+              "tone": "blue"
+            },
+            {
+              "kicker": "EQUALITY",
+              "title": "Equal Franchise",
+              "sub": "Full equal vote at age 21",
+              "stat": "1928",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did Millicent Fawcett’s NUWSS campaign differently from Emmeline Pankhurst’s WSPU?",
+          "opts": [
+            "The NUWSS used peaceful petitions and lobbying, while the WSPU turned to militant protest",
+            "The NUWSS burned railways, while the WSPU only wrote private letters",
+            "Both groups refused to let women speak at public meetings"
+          ],
+          "ans": 0,
+          "fb": "Fawcett’s Suffragists trusted lawful petitions and lobbying, whereas Pankhurst’s Suffragettes used direct disruption."
+        },
+        {
+          "q": "Why did Parliament pass the Cat and Mouse Act in 1913?",
+          "opts": [
+            "To grant immediate votes to all women in prison",
+            "To let hunger strikers recover outside jail, then re-arrest them without deaths inside",
+            "To ban women from working inside munitions factories"
+          ],
+          "ans": 1,
+          "fb": "Force-feeding shocked the public, so ministers released weak strikers temporarily and re-arrested them once stronger."
+        },
+        {
+          "q": "Which two laws finally granted women national votes in 1918 and equal voting age in 1928?",
+          "opts": [
+            "The Poor Law Act 1918 and National Insurance Act 1928",
+            "The Equal Pay Act 1918 and Race Relations Act 1928",
+            "The Representation of the People Act 1918 and Equal Franchise Act 1928"
+          ],
+          "ans": 2,
+          "fb": "The 1918 Act gave votes to propertied women over 30, and the 1928 Equal Franchise Act lowered the age to 21."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Forty Thousand in London",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
+          "caption": "Women’s Coronation Procession marching through central London, 17 June 1911 — Public Domain",
+          "sourceTag": "LONDON • JUNE 1911",
+          "sourceMeta": "Procession Archive • Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.22,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 60,
+          "originY": 26,
+          "subtitle": "Forty thousand women marched down Whitehall in June 1911 with banners high. No British woman could vote for an MP yet."
+        },
+        {
+          "id": "b1",
+          "label": "Breaking Parliament’s Block",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
+          "caption": "Peaceful marches, militant resistance and wartime service together forced MPs to yield",
+          "sourceTag": "SUFFRAGE • 1897–1928",
+          "sourceMeta": "Whitehall March • Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 8.22,
+          "durSec": 8.24,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": null,
+          "originX": 54,
+          "originY": 38,
+          "subtitle": "Male politicians ignored petitions for decades. How did campaigners and wartime workers finally break Westminster’s lock on the vote?"
+        },
+        {
+          "id": "b2",
+          "label": "Two Rival Campaigns",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+          "caption": "Women’s Sunday demonstration arriving in Hyde Park, 21 June 1908 — London Museum / Public Domain",
+          "sourceTag": "HYDE PARK • 1908",
+          "sourceMeta": "London Museum • Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 16.46,
+          "durSec": 13.05,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "In 1897, Millicent Fawcett’s Suffragists formed the NUWSS, trusting calm rallies and petitions. In 1903, Emmeline Pankhurst launched the militant WSPU.",
+          "midImage": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "WSPU campaigners carrying purple, white and green suffrage banners, 1910",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b3",
+          "label": "Jail & Resistance",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/post_war_britain/pankhurst_arrest_1914.jpg",
+          "caption": "Emmeline Pankhurst carried away by police outside Buckingham Palace, May 1914 — Library of Congress",
+          "sourceTag": "DIRECT ACTION • 1905–14",
+          "sourceMeta": "Library of Congress • Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 29.51,
+          "durSec": 10.05,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 62,
+          "originY": 34,
+          "subtitle": "Soon over 1,000 Suffragettes entered Holloway Prison for breaking windows or burning empty huts. Meanwhile, Princess Sophia Duleep Singh backed tax boycotts."
+        },
+        {
+          "id": "b4",
+          "label": "The Cat and Mouse Act",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/post_war_britain/pwb_l1_b2_cat_and_mouse_poster_1913.jpg",
+          "caption": "WSPU poster condemning the Cat and Mouse Act and force-feeding, 1913 — LSE Library",
+          "sourceTag": "PRISON PROTEST • 1913",
+          "sourceMeta": "LSE Library • Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 39.56,
+          "durSec": 9.85,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Guards force-fed hunger strikers through rubber throat tubes. Public anger led to the 1913 Cat and Mouse Act, freeing then re-arresting weak prisoners.",
+          "midImage": "/images/post_war_britain/wspu_hunger_strike_medal.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "WSPU silver Hunger Strike Medal awarded to imprisoned Suffragettes",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b5",
+          "label": "Bodyguards & Epsom Derby",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
+          "caption": "Punch cartoon showing suffragettes using jujitsu defence against police, July 1910 — Punch Archive",
+          "sourceTag": "JUIJITSU & SACRIFICE",
+          "sourceMeta": "Punch 1910 • Public Domain",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 49.41,
+          "durSec": 10.67,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 74,
+          "originY": 44,
+          "subtitle": "Trained in jujitsu, 30 women led by Edith Garrud guarded Emmeline Pankhurst. At the 1913 Derby, Emily Wilding Davison died under the King’s horse.",
+          "midImage": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Emily Wilding Davison’s funeral procession through London, June 1913",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b6",
+          "label": "War Work & 1918 Victory",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/post_war_britain/canary_girls_chilwell_1917.jpg",
+          "caption": "Women munitions workers painting shell cases at Chilwell factory, 1917 — Imperial War Museum",
+          "sourceTag": "CHILWELL • 1917–28",
+          "sourceMeta": "IWM Q 30012 • Public Domain",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 60.08,
+          "durSec": 10.82,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 34,
+          "originY": 36,
+          "subtitle": "In wartime, over 1.5 million women worked farms and Chilwell shell mills. The 1918 law gave votes to 8.4 million women aged over 30.",
+          "midImage": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Postcard celebrating the Equal Franchise Act granting equal votes in 1928",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b7",
+          "label": "Three Combined Forces",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/post_war_britain/museum/pwb_museum_01_wspu_rosette_1913.jpg",
+          "caption": "Original WSPU rosette in purple, white and green — Museum Heritage Collection",
+          "sourceTag": "ARTEFACT • 1913",
+          "sourceMeta": "WSPU Rosette • Public Domain",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 70.9,
+          "durSec": 11.68,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "No single tactic won alone. Peaceful lobbying, militant sacrifice, and wartime factory labour together made refusal impossible. Equal votes arrived in 1928.",
+          "compareImages": [
+            {
+              "src": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+              "label": "1908 RALLY",
+              "sub": "Peaceful mass support",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/post_war_britain/pankhurst_arrest_1914.jpg",
+              "label": "1914 MILITANCY",
+              "sub": "Relentless headlines",
+              "tone": "indigo"
+            },
+            {
+              "src": "/images/post_war_britain/canary_girls_chilwell_1917.jpg",
+              "label": "1917 WAR WORK",
+              "sub": "Canary Girls at Chilwell",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "Wait for Full Equality",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
+          "caption": "Young munition workers waited another decade until the 1928 Equal Franchise Act",
+          "sourceTag": "SYNTHESIS • 1918–28",
+          "sourceMeta": "Procession Archive • Public Domain",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 82.58,
+          "durSec": 9.31,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Even in 1918, younger working-class women stayed shut out of polling booths. Ten more years of campaigning finally won equality at 21."
+        },
+        {
+          "id": "b9",
+          "label": "Key Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
+          "caption": "1903 WSPU founded • 1918 Votes Over 30 • 1928 Equal Franchise Act",
+          "sourceTag": "TAKEAWAY • LESSON 01",
+          "sourceMeta": "Next: Welfare State & NHS",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 91.89,
+          "durSec": 11.7,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Keep these dates clear: 1903 launched the WSPU. Then 1918 brought votes over 30, and 1928 won equal votes at 21."
+        }
+      ],
+      "audio": "/audio/visual_sheets/post_war_britain/l01_cinema.mp3?v=be83f885",
+      "durationSec": 103.6
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "label": "1945: Building the Welfare State & The NHS",
+      "shortTitle": "WELFARE STATE & NHS",
+      "cover": {
+        "eyebrow": "ENQUIRY 02 • THE WELFARE STATE",
+        "title": "1945: Building the Welfare State & The NHS",
+        "image": "/images/bevan_first_day_nhs_1948.jpg",
+        "meta": "Health Minister Aneurin Bevan meets 13-year-old patient Sylvia Diggory as the NHS opens on 5 July 1948."
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "WAR TO WELFARE",
+          "date": "1939–1948",
+          "top": {
+            "kicker": "BEFORE 1948",
+            "title": "Fees & Poor Law Fear",
+            "sub": "Families paid doctor bills or faced old workhouses",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "5 JULY 1948",
+            "title": "Free Care for Everyone",
+            "sub": "National Health Service free at the point of use",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "WARTIME SHOCK",
+          "date": "1939–1945",
+          "top": {
+            "kicker": "OPERATION PIED PIPER",
+            "title": "1.5 Million Evacuated",
+            "sub": "Rural hosts saw city poverty, lice and rickets up close",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SHARED SACRIFICE",
+            "title": "Blitz & Ration Solidarity",
+            "sub": "Cross-class unity grew in air-raid shelters",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "THE BLUEPRINT",
+          "date": "DECEMBER 1942",
+          "kicker": "COPIES SOLD IN WEEKS",
+          "num": "630,000",
+          "sub": "Sir William Beveridge’s plan to slay 5 Giant Evils",
+          "tone": "blue",
+          "cardTitle": "Beveridge’s Five Giants",
+          "bullets": [
+            "Slay Want, Disease, Ignorance, Squalor and Idleness",
+            "Weekly shared insurance funded cradle-to-grave aid",
+            "Promised pensions, sick pay and family support"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "1945 LANDSLIDE",
+          "date": "JULY 1945",
+          "top": {
+            "kicker": "1930S MEMORY",
+            "title": "Dole Queues & Jarrow",
+            "sub": "Voters feared slipping back into slump and hunger",
+            "tone": "slate"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CLEMENT ATTLEE",
+            "title": "Labour’s 146-Seat Win",
+            "sub": "\"Let Us Face the Future\" pledged a Welfare State",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "NATIONAL HEALTH SERVICE",
+          "date": "5 JULY 1948",
+          "kicker": "BEVAN WINS DOCTORS ROUND",
+          "num": "1948",
+          "sub": "Aneurin Bevan opened the NHS at Park Hospital, Manchester",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "BMA DOUBTS",
+              "title": "Doctors Threatened Strike",
+              "sub": "Consultants feared losing private patient fees",
+              "tone": "red"
+            },
+            {
+              "label": "BEVAN’S DEAL",
+              "title": "Allowed Paid Private Beds",
+              "sub": "Said he \"stuffed their mouths with gold\" to launch free care",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "CRADLE TO GRAVE",
+          "date": "1946–1948",
+          "kicker": "SAFETY NET ACTS PASSED",
+          "num": "1948",
+          "sub": "Workhouses shut while Caribbean staff joined struggling NHS wards",
+          "tone": "indigo",
+          "cardTitle": "Care & Staff Shortages",
+          "bullets": [
+            "1946 & 1948 Acts ended Poor Law workhouses for good",
+            "Free glasses, teeth and hospitals saw huge demand",
+            "Midwives like Vernesta Camilla Cyril answered recruitment calls"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "BUILDING THE SAFETY NET",
+          "date": "1942–1948",
+          "rows": [
+            {
+              "kicker": "EXPOSURE",
+              "title": "Wartime Unity",
+              "sub": "Evacuation and Blitz made poverty impossible to ignore",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PLAN",
+              "title": "1942 Beveridge Report",
+              "sub": "Mapped shared social security from cradle to grave",
+              "tone": "blue"
+            },
+            {
+              "kicker": "ACTION",
+              "title": "Attlee & Bevan (1945–48)",
+              "sub": "Replaced Victorian charity with legal rights for all",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "KEY TAKEAWAY",
+          "date": "1942–1948",
+          "cards": [
+            {
+              "kicker": "THE PLAN",
+              "title": "Beveridge Report",
+              "sub": "Sold 630,000 copies against 5 Giants",
+              "stat": "1942",
+              "tone": "blue"
+            },
+            {
+              "kicker": "MANDATE",
+              "title": "Labour Landslide",
+              "sub": "Attlee beat Churchill by 146 seats",
+              "stat": "1945",
+              "tone": "red"
+            },
+            {
+              "kicker": "NHS OPENS",
+              "title": "Free Healthcare",
+              "sub": "5 July 1948 ended doctor-fee fear",
+              "stat": "1948",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which five \"Giant Evils\" did William Beveridge’s 1942 report urge Britain to defeat?",
+          "opts": [
+            "Debt, Taxation, Tariffs, Crowding and Strikes",
+            "Want, Disease, Ignorance, Squalor and Idleness",
+            "Coal, Rail, Gas, Steel and Farming shortages"
+          ],
+          "ans": 1,
+          "fb": "Beveridge targeted Want, Disease, Ignorance, Squalor and Idleness using weekly shared national insurance."
+        },
+        {
+          "q": "Why did voters give Clement Attlee’s Labour Party a 146-seat landslide in July 1945?",
+          "opts": [
+            "Voters feared returning to 1930s unemployment and backed Labour’s Welfare State plan",
+            "Britain had already created the NHS during the First World War",
+            "Winston Churchill refused to stand as an MP in 1945"
+          ],
+          "ans": 0,
+          "fb": "People admired Churchill in wartime, yet remembered 1930s dole queues and voted for Labour’s fairer post-war pledge."
+        },
+        {
+          "q": "How did Health Minister Aneurin Bevan overcome opposition from hospital doctors to launch the NHS in 1948?",
+          "opts": [
+            "He closed every hospital outside London",
+            "He allowed senior consultants to keep paid private beds alongside free NHS care",
+            "He required every patient to buy private health stamps first"
+          ],
+          "ans": 1,
+          "fb": "Allowing consultants paid private beds inside hospitals persuaded hesitant doctors to join the new free service."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Park Hospital, 5 July 1948",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/bevan_first_day_nhs_1948.jpg",
+          "caption": "Aneurin Bevan visits 13-year-old Sylvia Diggory on the first day of the NHS, 5 July 1948 — UK Parliament / Public Domain",
+          "sourceTag": "MANCHESTER • 5 JULY 1948",
+          "sourceMeta": "NHS Opening • Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.33,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 24,
+          "originY": 52,
+          "subtitle": "On 5 July 1948, 13-year-old Sylvia Diggory shook hands with Health Minister Aneurin Bevan in Manchester. Hospital beds finally cost nothing."
+        },
+        {
+          "id": "b1",
+          "label": "From Fees to Rights",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/bevan_first_day_nhs_1948.jpg",
+          "caption": "Before 1948, ordinary families feared medical bills or losing wages through sickness",
+          "sourceTag": "WELFARE • 1939–1948",
+          "sourceMeta": "Park Hospital • Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.33,
+          "durSec": 8.68,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "Before the war, families paid fees out of meagre wages whenever children fell sick. How did Britain replace private bills with free care?"
+        },
+        {
+          "id": "b2",
+          "label": "Evacuation & Rationing",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/post_war_britain/pwb_l2_b0_evacuees_devon_1941_d3106.jpg",
+          "caption": "City evacuees sharing lunch in Devon countryside, 1941 — Imperial War Museum",
+          "sourceTag": "WARTIME UNITY • 1939–45",
+          "sourceMeta": "IWM D 3106 • Crown Copyright Pre-1976",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 19.01,
+          "durSec": 10.88,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Sending 1.5 million evacuees to country villages exposed harsh city poverty and rickets. Meanwhile, shared Blitz shelters and rations built wartime solidarity.",
+          "midImage": "/images/post_war_britain/museum/pwb_museum_02_ration_clothing_books_1942.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Wartime ration books used across Britain to divide scarce food and clothes fairly",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b3",
+          "label": "The 1942 Beveridge Report",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
+          "caption": "Cover of Social Insurance and Allied Services by William Beveridge, December 1942 — Crown Copyright Pre-1976",
+          "sourceTag": "BEVERIDGE • DEC 1942",
+          "sourceMeta": "HMSO 1942 • Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 29.89,
+          "durSec": 13.8,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 48,
+          "originY": 40,
+          "subtitle": "In December 1942, Sir William Beveridge’s Welfare plan sold 630,000 copies. He urged Britain to slay 5 giants: Want, Disease, Ignorance, Squalor, Idleness."
+        },
+        {
+          "id": "b4",
+          "label": "Attlee’s 1945 Landslide",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/post_war_britain/pwb_l2_b2_jarrow_marchers_1936.jpg",
+          "caption": "Unemployed Jarrow shipbuilders marching to London against 1930s poverty, 1936 — Public Domain",
+          "sourceTag": "1936 TO 1945 ELECTION",
+          "sourceMeta": "Jarrow & Whitehall • Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 43.69,
+          "durSec": 11.86,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Voters thanked Churchill for victory, yet feared returning to 1930s dole queues. In July 1945, Clement Attlee’s Labour Party won a 146-seat landslide.",
+          "midImage": "/images/upgraded/ks3-modern/pwb_l2_banner_ve_day_whitehall_1945.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Crowds pack Whitehall on VE Day in May 1945 before Britain’s general election",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b5",
+          "label": "Shuttling Out Workhouses",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/post_war_britain/pwb_l2_b3_marylebone_workhouse_queue_wellcome.jpg",
+          "caption": "Queue of destitute families outside Marylebone workhouse before the Welfare State — Public Domain",
+          "sourceTag": "END OF WORKHOUSES • 1948",
+          "sourceMeta": "Archive Illustration • Public Domain · Wellcome Collection · CC BY 4.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 55.55,
+          "durSec": 11.08,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Attlee passed the 1946 and 1948 Welfare laws to shut grim Poor Law workhouses. Still, British Medical Association doctors fought Bevan’s 1948 health plan."
+        },
+        {
+          "id": "b6",
+          "label": "Free Spectacles & New Staff",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/aqa_health_people/l16_s1_bevan_speaking_1949.jpg",
+          "caption": "Health Minister Aneurin Bevan addressing crowds on the Welfare State, 1949 — Public Domain",
+          "sourceTag": "NHS LAUNCH • 1948–49",
+          "sourceMeta": "Archival Photograph • Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 66.63,
+          "durSec": 10.64,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 38,
+          "originY": 42,
+          "subtitle": "Bevan kept peace by letting doctors retain paid private beds. Soon patients queued for free glasses. Midwives like Vernesta Camilla Cyril answered hospital calls.",
+          "midImage": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "NHS round wire-frame spectacles issued free of charge to working families",
+          "midSourceTag": "",
+          "midSourceMeta": "Wellcome Collection · CC BY 4.0"
+        },
+        {
+          "id": "b7",
+          "label": "Leaflets to Every Door",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
+          "caption": "Official 1948 Ministry of Health leaflet posted to every British household explaining the NHS — OGL",
+          "sourceTag": "PUBLIC RIGHT • 1948",
+          "sourceMeta": "Ministry of Health • Crown Copyright",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 77.27,
+          "durSec": 8.21,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Leaflets dropped through every letterbox promising doctors and hospitals without charge. Legal security replaced charity across Britain.",
+          "compareImages": [
+            {
+              "src": "/images/post_war_britain/pwb_l2_b0_evacuees_devon_1941_d3106.jpg",
+              "label": "1941 EVACUEES",
+              "sub": "Exposed urban poverty",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
+              "label": "1942 REPORT",
+              "sub": "Beveridge’s 5 Giants",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+              "label": "1948 GLASSES",
+              "sub": "Free at point of use",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "A Commonwealth Lifeline",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/bevan_first_day_nhs_1948.jpg",
+          "caption": "Rising patient numbers pushed the young NHS to recruit nurses across the Caribbean and Commonwealth",
+          "sourceTag": "SYNTHESIS • 1948",
+          "sourceMeta": "NHS Opening • Public Domain",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 85.48,
+          "durSec": 8.46,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 30,
+          "originY": 48,
+          "subtitle": "Demand for free care grew faster than British training colleges could match. Hospitals and buses soon looked across the Commonwealth for help."
+        },
+        {
+          "id": "b9",
+          "label": "Key Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/bevan_first_day_nhs_1948.jpg",
+          "caption": "1942 Beveridge Report • 1945 Labour Win • 5 July 1948 NHS Opens",
+          "sourceTag": "TAKEAWAY • LESSON 02",
+          "sourceMeta": "Next: Empire Windrush",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 93.94,
+          "durSec": 11.3,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 30,
+          "originY": 48,
+          "subtitle": "Hold these three anchors: 1942 brought the Beveridge Report. Then 1945 gave Attlee power, and 5 July 1948 opened the NHS."
+        }
+      ],
+      "audio": "/audio/visual_sheets/post_war_britain/l02_cinema.mp3?v=a994599c",
+      "durationSec": 105.2
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "label": "The Empire Windrush & Caribbean Pioneers (1948–1959)",
+      "shortTitle": "EMPIRE WINDRUSH",
+      "cover": {
+        "eyebrow": "ENQUIRY 03 • CARIBBEAN PIONEERS",
+        "title": "The Empire Windrush & Caribbean Pioneers (1948–1959)",
+        "image": "/images/empire_windrush_1948.jpg",
+        "meta": "HMT Empire Windrush sails up the Thames toward Tilbury Docks on 22 June 1948."
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "THE CORE QUESTION",
+          "date": "1948–1959",
+          "top": {
+            "kicker": "THE ARRIVAL",
+            "title": "Invited Citizens Arrive",
+            "sub": "Caribbean workers stepped forward to rebuild Britain",
+            "tone": "blue"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "THE CHALLENGE",
+            "title": "Racism Met With Resilience",
+            "sub": "Fought housing bars and riots with mutual aid and Carnival",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "POST-WAR REBUILD",
+          "date": "1945–1955",
+          "top": {
+            "kicker": "LABOUR SHORTAGE",
+            "title": "Gaps in Buses & Wards",
+            "sub": "Blitz destruction left hospitals and rail short of workers",
+            "tone": "slate"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "COMMONWEALTH RECRUITMENT",
+            "title": "Workers Answered the Call",
+            "sub": "Caribbean nurses and mechanics sailed to help Britain",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "BRITISH CITIZENSHIP",
+          "date": "JULY 1948",
+          "kicker": "SHARED PASSPORT RIGHTS",
+          "num": "800 Million",
+          "sub": "Empire and Commonwealth citizens held CUKC rights to live and work in Britain",
+          "tone": "blue",
+          "cardTitle": "British Nationality Act 1948",
+          "bullets": [
+            "Caribbean school pupils learned British history and held British passports",
+            "CUKC law allowed arrivals to work and vote at once",
+            "Passengers stepped ashore as equal British citizens"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "THE 1948 VOYAGE",
+          "date": "MAY – JUNE 1948",
+          "top": {
+            "kicker": "8,000-MILE CROSSING",
+            "title": "1,027 Aboard Windrush",
+            "sub": "Called at Kingston, Mexico, Havana and Bermuda",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "HOUSING BARS",
+            "title": "Pardner Savings Clubs",
+            "sub": "Pooled weekly wages when banks refused Black loans",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "1958 VIOLENCE",
+          "date": "AUGUST 1958",
+          "top": {
+            "kicker": "NOTTING HILL RIOTS",
+            "title": "White Mobs Attacked Homes",
+            "sub": "Teddy Boys hurled petrol bombs across West London streets",
+            "tone": "red"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "UNFAIR POLICING",
+            "title": "Resisting Families Arrested",
+            "sub": "Britain still lacked laws banning racial attacks or bars",
+            "tone": "slate"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "PRIDE OVER FEAR",
+          "date": "1958–1959",
+          "kicker": "INDOOR CARNIVAL BORN",
+          "num": "1959",
+          "sub": "Claudia Jones turned Notting Hill fear into Caribbean pride",
+          "tone": "indigo",
+          "actions": [
+            {
+              "label": "VOICE OF PROTEST",
+              "title": "West Indian Gazette",
+              "sub": "Brixton newspaper founded by Claudia Jones in 1958",
+              "tone": "blue"
+            },
+            {
+              "label": "ST PANCRAS HALL",
+              "title": "1959 Caribbean Carnival",
+              "sub": "Planted the seed for Notting Hill Carnival’s street joy",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "CARIBBEAN PIONEERS",
+          "date": "1948–1959",
+          "rows": [
+            {
+              "kicker": "RECONSTRUCTION",
+              "title": "Kept Services Running",
+              "sub": "Nurses, drivers and builders rebuilt bombed cities",
+              "tone": "green"
+            },
+            {
+              "kicker": "MUTUAL AID",
+              "title": "Pardner Savings",
+              "sub": "Shared community pots bought family homes in cash",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CULTURE",
+              "title": "Steel Pan & Carnival",
+              "sub": "Transformed British music, food and street life",
+              "tone": "indigo"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "KEY TAKEAWAY",
+          "date": "1948–1959",
+          "cards": [
+            {
+              "kicker": "TILBURY DOCKS",
+              "title": "HMT Empire Windrush",
+              "sub": "1,027 passengers sailed to Tilbury",
+              "stat": "1,027",
+              "tone": "blue"
+            },
+            {
+              "kicker": "EQUAL STATUS",
+              "title": "Nationality Act",
+              "sub": "Citizens of the UK and Colonies",
+              "stat": "1948",
+              "tone": "green"
+            },
+            {
+              "kicker": "CARNIVAL",
+              "title": "Claudia Jones",
+              "sub": "First Caribbean Carnival in London",
+              "stat": "1959",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What legal status did the British Nationality Act 1948 give people from Jamaica, Trinidad and Barbados?",
+          "opts": [
+            "Temporary foreign guest permits valid for six months",
+            "Equal Citizen of the UK and Colonies rights to enter, live, work and vote in Britain",
+            "Permission to work on ships only without living ashore"
+          ],
+          "ans": 1,
+          "fb": "The 1948 Nationality Act created one CUKC status, giving 800 million Commonwealth people legal rights as British citizens."
+        },
+        {
+          "q": "How did Caribbean newcomers overcome high-street banks refusing them mortgages in the 1950s?",
+          "opts": [
+            "They formed community pardner savings clubs, pooling weekly wages to buy homes in cash",
+            "Landlords gave empty houses away without rent",
+            "Local councils immediately banned window-card colour bars in 1949"
+          ],
+          "ans": 0,
+          "fb": "Trusted pardner clubs let neighbours pool weekly earnings so each household could buy a home step by step."
+        },
+        {
+          "q": "How did activist Claudia Jones respond after the August 1958 Notting Hill race riots?",
+          "opts": [
+            "She ordered Caribbean residents to stop working on London buses",
+            "She launched the West Indian Gazette and staged a joyful indoor Caribbean Carnival in 1959",
+            "She wrote Britain’s first Race Relations Act in 1958"
+          ],
+          "ans": 1,
+          "fb": "Claudia Jones answered fear with pride through her Brixton newspaper and the 1959 St Pancras Town Hall carnival."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Docking at Tilbury",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/empire_windrush_1948.jpg",
+          "caption": "HMT Empire Windrush arriving at Tilbury Docks, Essex, 22 June 1948 — Imperial War Museum",
+          "sourceTag": "TILBURY • 22 JUNE 1948",
+          "sourceMeta": "IWM Archive • Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.3,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 66,
+          "originY": 62,
+          "subtitle": "On 22 June 1948, HMT Empire Windrush docked at Tilbury in Essex. Returning airman Sam King and calypso star Lord Kitchener led Caribbean newcomers ashore."
+        },
+        {
+          "id": "b1",
+          "label": "Citizens Answering a Call",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/empire_windrush_1948.jpg",
+          "caption": "Caribbean British citizens crossed the Atlantic to rebuild Britain after World War Two",
+          "sourceTag": "PIONEERS • 1948–59",
+          "sourceMeta": "Tilbury Docks • Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.3,
+          "durSec": 7.88,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Caribbean families arrived with British passports and high hopes. How did they help rebuild post-war Britain while facing sudden racism?"
+        },
+        {
+          "id": "b2",
+          "label": "Rebuilding Bombed Britain",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/post_war_britain/pwb_l3_b0_london_blitz_damage_hu36188.jpg",
+          "caption": "Blitz bomb devastation across central London streets awaiting post-war repair — IWM",
+          "sourceTag": "LABOUR CALL • 1948–56",
+          "sourceMeta": "IWM HU 36188 • Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 20.18,
+          "durSec": 9.73,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 44,
+          "originY": 52,
+          "subtitle": "Bombed cities desperately needed builders, railway staff, bus crews, and NHS nurses. Recruitment offices advertised jobs across Barbados and Jamaica.",
+          "midImage": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "London Transport bus crews including Caribbean staff at Putney Garage",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY-SA 2.0"
+        },
+        {
+          "id": "b3",
+          "label": "Passports & Equal Rights",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/post_war_britain/museum/pwb_museum_03_british_passport_1945.jpg",
+          "caption": "British Empire passport carried by citizens across the Commonwealth — Archive Object",
+          "sourceTag": "NATIONALITY ACT • 1948",
+          "sourceMeta": "Archive Passport • Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 29.91,
+          "durSec": 10.4,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "The 1948 Nationality Act made 800 million people Citizens of the UK and Colonies. Arrivals could live, work, and vote immediately as British citizens.",
+          "midImage": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Official 1948 passenger list from Tilbury recording Windrush arrivals",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b4",
+          "label": "Eight Thousand Miles & Pardner Clubs",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/post_war_britain/maps/ks3_pwb_map_l3_empire_windrush_voyage_1948.svg",
+          "caption": "Route map of HMT Empire Windrush from Trinidad and Kingston to Tilbury Docks, 1948 — Hub Cartography",
+          "sourceTag": "ATLANTIC VOYAGE • 1948",
+          "sourceMeta": "Hub Natural Earth Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 40.31,
+          "durSec": 14.47,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": 1.24,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "HMT Empire Windrush carried 1,027 passengers across the Atlantic, including 492 from the Caribbean. Facing hostile landlords and banks, neighbours built pardner savings clubs."
+        },
+        {
+          "id": "b5",
+          "label": "The 1958 Notting Hill Riots",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
+          "caption": "Colville Terrace in Notting Hill, West London, heart of early Caribbean community life — Archive",
+          "sourceTag": "NOTTING HILL • AUG 1958",
+          "sourceMeta": "West London Archive • Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 54.79,
+          "durSec": 10.68,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Door signs snarled: \"No Blacks, No Dogs, No Irish\". In August 1958, Teddy Boy mobs attacked homes in Notting Hill while police failed victims.",
+          "midImage": "/images/upgraded/ks3-modern/pwb_l3_banner_windrush_square_brixton.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Windrush Square in Brixton, named in honour of Caribbean pioneers",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b6",
+          "label": "Claudia Jones & Carnival",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
+          "caption": "Memorial plaque in Notting Hill honouring Claudia Jones, mother of Caribbean Carnival — Archive",
+          "sourceTag": "CLAUDE JONES • 1959",
+          "sourceMeta": "W11 Heritage Plaque • CC BY-SA",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 65.47,
+          "durSec": 10.43,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 38,
+          "originY": 54,
+          "subtitle": "Trinidad-born journalist Claudia Jones hit back with her Brixton paper, the West Indian Gazette. In January 1959, she staged an indoor Caribbean Carnival.",
+          "midImage": "/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Vibrant Notting Hill Carnival masqueraders celebrating Caribbean culture in West London",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY 4.0"
+        },
+        {
+          "id": "b7",
+          "label": "Steel Pan & Community Pride",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/migrants_britain/l18_b4_steel_pan_band_notting_hill.jpg",
+          "caption": "Steel pan musicians playing down the street at Notting Hill Carnival — Wikimedia Commons",
+          "sourceTag": "CULTURAL SHIFT • 1959",
+          "sourceMeta": "London Street Archive • CC BY-SA",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 75.9,
+          "durSec": 10.99,
+          "isPullBack": false,
+          "scale": 1.14,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Steel bands, shared savings, and hard hospital shifts transformed everyday British life. Yet by 1959, British law still allowed open racial bans.",
+          "compareImages": [
+            {
+              "src": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+              "label": "1948 LIST",
+              "sub": "1,027 passengers sailed",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
+              "label": "PARDNER HOMES",
+              "sub": "Community savings clubs",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg",
+              "label": "1959 CARNIVAL",
+              "sub": "Pride beat street fear",
+              "tone": "indigo"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "A Law Yet Unwritten",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/empire_windrush_1948.jpg",
+          "caption": "Without anti-racism laws, shopkeepers and employers could still turn away Black citizens",
+          "sourceTag": "SYNTHESIS • 1948–59",
+          "sourceMeta": "Tilbury Archive • Public Domain",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 86.89,
+          "durSec": 10.33,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Legal citizenship on paper could not stop racist signs in windows or depots. Soon civil rights activists in Bristol forced Westminster to change the law."
+        },
+        {
+          "id": "b9",
+          "label": "Key Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/empire_windrush_1948.jpg",
+          "caption": "1,027 Windrush Passengers • 1948 Nationality Act • 1959 Carnival Born",
+          "sourceTag": "TAKEAWAY • LESSON 03",
+          "sourceMeta": "Next: Bristol Bus Boycott",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 97.22,
+          "durSec": 12.94,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Keep these facts clear: Windrush carried 1,027 passengers in 1948. The 1948 Act gave passports, and Claudia Jones launched Carnival in 1959."
+        }
+      ],
+      "audio": "/audio/visual_sheets/post_war_britain/l03_cinema.mp3?v=5c63a6ff",
+      "durationSec": 110.2
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "label": "The 1963 Bristol Bus Boycott & Race Relations Laws",
+      "shortTitle": "BRISTOL BUS BOYCOTT",
+      "cover": {
+        "eyebrow": "ENQUIRY 04 • CIVIL RIGHTS IN BRITAIN",
+        "title": "The 1963 Bristol Bus Boycott & Race Relations Laws",
+        "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
+        "meta": "Bristol Omnibus Company buses run through the city in the 1960s when a colour bar blocked Black and Asian crews."
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "THE CORE QUESTION",
+          "date": "1963–1968",
+          "top": {
+            "kicker": "APRIL 1963 BAR",
+            "title": "Bus Crews Shut Out",
+            "sub": "Managers refused to employ Black or Asian conductors",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "THE BREAKTHROUGH",
+            "title": "Boycott Changed British Law",
+            "sub": "Four-month protest drove the 1965 Race Relations Act",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "THE COLOUR BAR",
+          "date": "EARLY 1963",
+          "top": {
+            "kicker": "200 STAFF SHORT",
+            "title": "Late Buses in the Rain",
+            "sub": "State-owned company needed drivers and conductors",
+            "tone": "slate"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "PATEY & TGWU",
+            "title": "Refused Non-White Crews",
+            "sub": "Allowed floor cleaning only while white crews threatened strikes",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "EXPOSING THE BAN",
+          "date": "APRIL 1963",
+          "kicker": "BRISTOL BOYCOTT LAUNCHED",
+          "num": "1963",
+          "sub": "Paul Stephenson and Guy Bailey proved the colour bar in print",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "THE INTERVIEW TEST",
+              "title": "Guy Bailey Rejected",
+              "sub": "Interview cancelled once boss heard Bailey was West Indian",
+              "tone": "gold"
+            },
+            {
+              "label": "30 APRIL CALL",
+              "title": "West Indian Development Council",
+              "sub": "Paul Stephenson, Roy Hackett, Owen Henry and Audley Evans led the strike",
+              "tone": "indigo"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "UNITED SOLIDARITY",
+          "date": "MAY – AUG 1963",
+          "top": {
+            "kicker": "EMPTY BUSES",
+            "title": "3,000 Boycotters Walked",
+            "sub": "Bristol’s Caribbean community and white allies stayed off",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "NATIONAL BACKING",
+            "title": "Students & Leaders Marched",
+            "sub": "Learie Constantine, Tony Benn and Harold Wilson backed protesters",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "DAY OF VICTORY",
+          "date": "28 AUGUST 1963",
+          "kicker": "BOYCOTT ENDED THE BAN",
+          "num": "4 Months",
+          "sub": "Bus crews voted to scrap the colour bar as empty routes bit hard",
+          "tone": "green",
+          "cardTitle": "New Conductors Step Aboard",
+          "bullets": [
+            "Victory fell the same day as Martin Luther King’s Washington speech",
+            "Sikh graduate Raghbir Singh became first non-white conductor",
+            "Jamaican-born Norman Samuels soon followed on Bristol routes"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "FROM BUS STOPS TO STATUTES",
+          "date": "1965–1968",
+          "rows": [
+            {
+              "kicker": "GAP EXPOSED",
+              "title": "Bias Was Still Legal",
+              "sub": "Pubs, landlords and bosses could still ban Black Britons",
+              "tone": "gold"
+            },
+            {
+              "kicker": "1965 ACT",
+              "title": "Race Relations Act 1965",
+              "sub": "Outlawed racial discrimination in British public places",
+              "tone": "blue"
+            },
+            {
+              "kicker": "1968 EXPANSION",
+              "title": "Jobs & Housing Protected",
+              "sub": "Extended legal protection to employment and homes",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "FIRST STATUTE",
+          "date": "NOVEMBER 1965",
+          "kicker": "RACE RELATIONS ACT PASSED",
+          "num": "1965",
+          "sub": "Wilson’s government made public-place racism unlawful across Britain",
+          "tone": "indigo",
+          "cardTitle": "How Local Protest Worked",
+          "bullets": [
+            "Clear test evidence proved discrimination beyond doubt",
+            "Lost fares hit company profits within weeks",
+            "Broad coalitions drew parliamentarians onto the campaign side"
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "KEY TAKEAWAY",
+          "date": "1963–1968",
+          "cards": [
+            {
+              "kicker": "THE BOYCOTT",
+              "title": "Test & Protest",
+              "sub": "30 April boycott exposed bus bar",
+              "stat": "1963",
+              "tone": "blue"
+            },
+            {
+              "kicker": "SOLIDARITY",
+              "title": "Walkers United",
+              "sub": "3,000 Black Britons & allies walked",
+              "stat": "3,000",
+              "tone": "gold"
+            },
+            {
+              "kicker": "NEW LAW",
+              "title": "Race Relations Act",
+              "sub": "Banned racism in public venues",
+              "stat": "1965",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did youth worker Paul Stephenson prove the Bristol Omnibus Company’s colour bar in April 1963?",
+          "opts": [
+            "By sending 18-year-old Guy Bailey for an interview that was cancelled once his West Indian background was mentioned",
+            "By stopping all trains between London and Bristol",
+            "By stealing private payroll lists from the Town Hall"
+          ],
+          "ans": 0,
+          "fb": "Guy Bailey won an interview by letter, then saw it cancelled immediately after Stephenson told managers Bailey was West Indian."
+        },
+        {
+          "q": "Who became Bristol’s first non-white bus conductor right after the colour bar ended on 28 August 1963?",
+          "opts": [
+            "Aldwyn Roberts",
+            "Raghbir Singh",
+            "Clement Attlee"
+          ],
+          "ans": 1,
+          "fb": "Sikh graduate Raghbir Singh became Bristol’s first non-white conductor days later, joined soon by Norman Samuels."
+        },
+        {
+          "q": "Why was the Bristol Bus Boycott a national turning point as well as a local win?",
+          "opts": [
+            "It ended all British trade unions permanently",
+            "It created Britain’s first National Health Service",
+            "It built political backing for the Race Relations Acts of 1965 and 1968"
+          ],
+          "ans": 2,
+          "fb": "National publicity persuaded Harold Wilson’s Labour government to pass Britain’s first laws against racial discrimination."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "A Cancelled Interview",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
+          "caption": "Bristol Omnibus Company double-decker buses running through central Bristol, 1960s — Archive",
+          "sourceTag": "BRISTOL • APRIL 1963",
+          "sourceMeta": "Transport Archive • Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.46,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 32,
+          "originY": 34,
+          "subtitle": "One phone call in April 1963 cancelled 18-year-old Guy Bailey’s job interview for a bus conductor post. Bristol buses barred Black and Asian crews."
+        },
+        {
+          "id": "b1",
+          "label": "How Bus Riders Changed the Law",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
+          "caption": "Peaceful action in one city soon reached Parliament in Westminster",
+          "sourceTag": "CIVIL RIGHTS • 1963–68",
+          "sourceMeta": "Bristol Street • Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.46,
+          "durSec": 8.7,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "No British law stopped employers refusing workers because of their skin colour. How did one city’s bus boycott force Parliament to act?"
+        },
+        {
+          "id": "b2",
+          "label": "Two Hundred Empty Seats",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/post_war_britain/museum/pwb_museum_04_bristol_omnibus_ticket_1960.jpg",
+          "caption": "Original Bristol Omnibus Company paper fare ticket from the early 1960s — Heritage Object",
+          "sourceTag": "COLOUR BAR • 1963",
+          "sourceMeta": "Bristol Fare Ticket • Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 19.16,
+          "durSec": 8.88,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Bristol’s bus company stood short of 200 staff, yet manager Ian Patey backed a colour bar. White union crews warned of strikes over overtime pay.",
+          "midImage": "/images/migrants_britain/l15_b1_grosvenor_road_st_pauls_bristol.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Grosvenor Road in St Pauls, Bristol, home to the city’s Caribbean community",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY-SA 2.0"
+        },
+        {
+          "id": "b3",
+          "label": "Paul Stephenson’s Test",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+          "caption": "Preserved Bristol Omnibus Company double-decker bus No. 1257 — Transport Heritage Collection",
+          "sourceTag": "APRIL 1963 TEST",
+          "sourceMeta": "Bristol Archive • CC BY-SA",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 28.04,
+          "durSec": 12.73,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 56,
+          "originY": 44,
+          "subtitle": "Youth worker Paul Stephenson exposed the lie using Guy Bailey’s rejected interview. On 30 April 1963, Stephenson, Roy Hackett, Owen Henry and Audley Evans called a boycott."
+        },
+        {
+          "id": "b4",
+          "label": "Three Thousand Walkers",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+          "caption": "Bristol University students marching through the city in support of the bus boycott, May 1963 — Archive",
+          "sourceTag": "SOLIDARITY • MAY 1963",
+          "sourceMeta": "Student March • Wikimedia Commons",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 40.77,
+          "durSec": 12.07,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Inspired by Rosa Parks, Bristol’s 3,000 Caribbean residents and white allies stopped riding red buses. University students marched while Learie Constantine, Tony Benn, and Harold Wilson backed them.",
+          "midImage": "/images/post_war_britain/pwb_l4_b3_bristol_buses_wills_memorial.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Bristol buses passing Wills Memorial Building where students launched their support march",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY-SA 4.0"
+        },
+        {
+          "id": "b5",
+          "label": "Four Months Breaks the Ban",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/bristol_bus_boycott_plaque.jpg",
+          "caption": "Memorial plaque in Bristol bus station honouring the 1963 campaigners — Archive",
+          "sourceTag": "VICTORY • 28 AUG 1963",
+          "sourceMeta": "Bristol Plaque • CC BY-SA",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 52.84,
+          "durSec": 12.83,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Empty seats drained company takings for 4 months. On 28 August 1963, crews scrapped the ban. Sikh graduate Raghbir Singh and Norman Samuels soon became conductors.",
+          "midImage": "/images/migrants_britain/l15_src_b_bristol_boycott_inscription.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Detailed inscription recording the leaders who ended the Bristol colour bar",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY-SA 4.0"
+        },
+        {
+          "id": "b6",
+          "label": "Race Relations Acts 1965–68",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/bristol_bus_boycott_mural.jpg",
+          "caption": "Community mural in Bristol celebrating the civil rights leaders who broke the 1963 colour bar — Commons",
+          "sourceTag": "WESTMINSTER LAW • 1965–68",
+          "sourceMeta": "Bristol Mural • CC BY-SA",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 65.67,
+          "durSec": 10.12,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Even after Bristol won, pubs and landlords across Britain still practised racial bans. Parliament passed the Race Relations Acts of 1965 and 1968 to outlaw bias."
+        },
+        {
+          "id": "b7",
+          "label": "From Depot to Statute Book",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/migrants_britain/l15_b2_bristol_omnibus_lodekka_mshed.jpg",
+          "caption": "Bristol Lodekka double-decker bus preserved at M Shed Museum — Museum Heritage Archive",
+          "sourceTag": "M SHED ARCHIVE",
+          "sourceMeta": "Bristol Lodekka • CC BY-SA",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 75.79,
+          "durSec": 10.55,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "In 1965, public discrimination became illegal across Britain for the first time. Peaceful boycotts and tough evidence had rewritten national law.",
+          "compareImages": [
+            {
+              "src": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+              "label": "COLOUR BAR",
+              "sub": "Staff kept off crews",
+              "tone": "red"
+            },
+            {
+              "src": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+              "label": "1963 MARCH",
+              "sub": "Students & public backed strike",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/bristol_bus_boycott_mural.jpg",
+              "label": "1965 LAW",
+              "sub": "National statute followed",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "Unfinished Equality",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
+          "caption": "Laws opened doors, yet Black and Asian Britons kept campaigning against everyday racism",
+          "sourceTag": "SYNTHESIS • 1963–68",
+          "sourceMeta": "Transport Archive • Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 86.34,
+          "durSec": 9.14,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Statutes alone did not erase workplace or policing prejudice overnight. Yet Bristol proved united communities could force reluctant institutions to reform."
+        },
+        {
+          "id": "b9",
+          "label": "Key Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
+          "caption": "1963 Bristol Boycott • 3,000 Boycotters & Allies • 1965 Race Relations Act",
+          "sourceTag": "TAKEAWAY • LESSON 04",
+          "sourceMeta": "Next: Nuclear Fear & CND · CC BY-SA 4.0",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 95.48,
+          "durSec": 12.04,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Hold these 3 numbers: 1963 sparked Bristol’s protest, and 3,000 boycotters walked. Then 1965 brought Britain’s first Race Relations Act."
+        }
+      ],
+      "audio": "/audio/visual_sheets/post_war_britain/l04_cinema.mp3?v=3f525764",
+      "durationSec": 107.5
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "label": "Nuclear Fear, CND & Cold War Culture in Britain (1952–1983)",
+      "shortTitle": "NUCLEAR FEAR & CND",
+      "cover": {
+        "eyebrow": "ENQUIRY 05 • NUCLEAR BRITAIN",
+        "title": "Nuclear Fear, CND & Cold War Culture in Britain (1952–1983)",
+        "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
+        "meta": "Ban the Bomb protesters march with peace-symbol placards along the Aldermaston road."
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "THE CORE QUESTION",
+          "date": "1952–1983",
+          "top": {
+            "kicker": "STATE DETERRENT",
+            "title": "British A-Bombs & Bunkers",
+            "sub": "Ministers built nuclear weapons despite tight budgets",
+            "tone": "slate"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "CITIZEN RESISTANCE",
+            "title": "CND & Greenham Common",
+            "sub": "Ordinary Britons refused to stay silent on fallout risk",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "BRITAIN’S NUCLEAR TESTS",
+          "date": "1952–1958",
+          "top": {
+            "kicker": "OCTOBER 1952",
+            "title": "Operation Hurricane",
+            "sub": "First British A-bomb off Western Australia made UK 3rd power",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "MAY 1957 – 1958",
+            "title": "Operation Grapple in Pacific",
+            "sub": "H-bomb tests exposed islanders like Sui Kiritome to fallout",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "BIRTH OF CND",
+          "date": "FEBRUARY 1958",
+          "kicker": "SEMAPHORE PEACE SYMBOL",
+          "num": "1958",
+          "sub": "Gerald Holtom merged flags N and D copyright-free for CND",
+          "tone": "blue",
+          "cardTitle": "Aldermaston & Youth Protest",
+          "bullets": [
+            "Bertrand Russell and Canon John Collins led CND launch",
+            "Walkers marched 52 miles from London to Aldermaston",
+            "Jazz bands and families marched every Easter weekend"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "MAP & ROUTES",
+          "date": "1958–1983",
+          "top": {
+            "kicker": "52-MILE MARCH",
+            "title": "Trafalgar Square to Aldermaston",
+            "sub": "Targetted the Berkshire factory making British warheads",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "NUCLEAR TARGETS",
+            "title": "Secret Bunkers & Cruise Bases",
+            "sub": "Hidden monitoring network stretched across the UK",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "UNDERGROUND SECRECY",
+          "date": "1961 ONWARDS",
+          "kicker": "HIDDEN ROC COMMAND POSTS",
+          "num": "29",
+          "sub": "Concrete bunkers like York Cold War Bunker shielded fallout crews",
+          "tone": "slate",
+          "cardTitle": "Inside the York Bunker",
+          "bullets": [
+            "Ordinary neighbourhoods lacked public bomb shelters",
+            "60 Royal Observer Corps volunteers could seal in for 30 days",
+            "Tracked blasts and lethal fallout on clear plotting boards"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "1980S NUCLEAR CRISIS",
+          "date": "1980–1982",
+          "top": {
+            "kicker": "THATCHER LEAFLET (1980)",
+            "title": "Protect and Survive",
+            "sub": "32-page guide told families to prop doors against H-bombs",
+            "tone": "slate"
+          },
+          "pill": "VS",
+          "bottom": {
+            "kicker": "GREENHAM COMMON (DEC 1982)",
+            "title": "30,000 Women Linked Hands",
+            "sub": "Surrounded the 9-mile fence against US cruise missiles",
+            "tone": "indigo"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "THREE ATOMIC FACES",
+          "date": "1952–1983",
+          "rows": [
+            {
+              "kicker": "PACIFIC TESTING",
+              "title": "Hidden Human Cost",
+              "sub": "Malden and Kiritimati witnesses faced blast light and dust",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CIVIL DEFENCE",
+              "title": "Bunkers & Leaflets",
+              "sub": "York ROC crews vs bleak advice in Protect and Survive",
+              "tone": "slate"
+            },
+            {
+              "kicker": "MASS PROTEST",
+              "title": "CND & Peace Camps",
+              "sub": "Holtom’s symbol and women at Greenham challenged secrecy",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "KEY TAKEAWAY",
+          "date": "1952–1983",
+          "cards": [
+            {
+              "kicker": "FIRST BLAST",
+              "title": "Operation Hurricane",
+              "sub": "UK became 3rd nuclear power",
+              "stat": "1952",
+              "tone": "red"
+            },
+            {
+              "kicker": "PEACE BADGE",
+              "title": "CND & Aldermaston",
+              "sub": "52-mile march and Holtom sign",
+              "stat": "1958",
+              "tone": "blue"
+            },
+            {
+              "kicker": "PEACE CAMP",
+              "title": "Greenham Common",
+              "sub": "Women ringed 9-mile fence in 1982",
+              "stat": "30,000",
+              "tone": "indigo"
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Prime Ministers Clement Attlee and Winston Churchill build British nuclear bombs in the 1950s?",
+          "opts": [
+            "They wanted to keep an independent deterrent and Britain’s great-power status if the USA held back",
+            "They hoped to end all civilian electricity stations across England",
+            "Pacific islands asked London to test weapons nearby"
+          ],
+          "ans": 0,
+          "fb": "Both Labour and Conservative leaders argued an independent bomb kept Britain safe and influential in the Cold War."
+        },
+        {
+          "q": "What inspired Gerald Holtom’s 1958 black-and-white CND peace symbol?",
+          "opts": [
+            "A medieval royal coat of arms",
+            "Naval semaphore flag signals for the letters N and D, standing for Nuclear Disarmament",
+            "The plan of London’s Aldermaston railway station"
+          ],
+          "ans": 1,
+          "fb": "Holtom combined semaphore shapes for N and D inside a circle and left it copyright-free for every marcher."
+        },
+        {
+          "q": "How did 30,000 women protest American cruise missiles at RAF Greenham Common in December 1982?",
+          "opts": [
+            "They locked themselves inside the York Cold War Bunker for 30 days",
+            "They printed the government’s Protect and Survive leaflet",
+            "They linked hands around the base’s 9-mile wire fence in peaceful protest"
+          ],
+          "ans": 2,
+          "fb": "Women at Greenham Common surrounded the 9-mile perimeter fence and hung family photos and ribbons on the wire."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Ban the Bomb on the Road",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
+          "caption": "CND demonstrators marching with peace placards along the Aldermaston route — Archive Photograph",
+          "sourceTag": "ALDERMASTON • 1958",
+          "sourceMeta": "CND March • Public Domain · CC BY 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.35,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 68,
+          "originY": 52,
+          "subtitle": "Students, parents, and jazz musicians packed country roads every Easter wearing black-and-white peace badges. Cold War fear had reached British family life."
+        },
+        {
+          "id": "b1",
+          "label": "Deterrent vs Protest",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
+          "caption": "Citizens challenged government secrecy from 1950s Pacific blasts to 1980s peace camps",
+          "sourceTag": "NUCLEAR BRITAIN • 1952–83",
+          "sourceMeta": "March Archive • Public Domain · CC BY 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.35,
+          "durSec": 9.17,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Ministers insisted Britain needed atomic bombs to deter Moscow. Yet citizens asked who stood safely in bunkers and who suffered deadly fallout."
+        },
+        {
+          "id": "b2",
+          "label": "Operation Hurricane & Grapple",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
+          "caption": "Operation Grapple hydrogen bomb test cloud over the Pacific, 1957 — UK Ministry of Supply",
+          "sourceTag": "PACIFIC TESTS • 1952–58",
+          "sourceMeta": "UK Official Photo • Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 19.52,
+          "durSec": 11.76,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "In October 1952, Operation Hurricane made Britain the third nuclear power off Australia. In 1957, Operation Grapple tested hydrogen bombs near islanders like Sui Kiritome."
+        },
+        {
+          "id": "b3",
+          "label": "Holtom’s Peace Sign & Aldermaston",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/cnd_symbol_design.png",
+          "caption": "Gerald Holtom’s original 1958 Nuclear Disarmament symbol merging N and D semaphore — Public Domain",
+          "sourceTag": "CND LAUNCH • FEB 1958",
+          "sourceMeta": "Aldermaston Map & Sign • PD",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 31.28,
+          "durSec": 11.64,
+          "isPullBack": false,
+          "scale": 1.14,
+          "driftScale": 1.26,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "In February 1958, Bertrand Russell helped launch CND. Gerald Holtom drew the copyright-free peace symbol, and walkers hiked 52 miles from London to Aldermaston.",
+          "midImage": "/images/post_war_britain/maps/ks3_pwb_map_l5_protest_rights_nuclear_britain_1958_83.svg",
+          "midAtFrac": 0.56,
+          "midCaption": "Key Cold War protest and weapons sites across Britain from Aldermaston to York and Greenham",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b4",
+          "label": "Bunkers Beneath Suburbs",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l5_banner_raf_vulcan_nuclear_bomber.jpg",
+          "caption": "RAF Avro Vulcan nuclear bomber designed to carry British atomic warheads — RAF Archive",
+          "sourceTag": "DETERRENT & BUNKERS • 1961",
+          "sourceMeta": "RAF & ROC Archive • Public Domain",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 42.92,
+          "durSec": 9.56,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Bombers stood on four-minute standby while ordinary towns had zero public shelters. Opened in 1961, 29 hidden Royal Observer Corps bunkers tracked nuclear fallout.",
+          "midImage": "/images/york_cold_war_bunker.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Operations room inside the York Cold War Bunker opened in 1961 for ROC crews",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b5",
+          "label": "Protect and Survive",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+          "caption": "Cover of HM Government booklet Protect and Survive, May 1980 — Crown Copyright / OGL",
+          "sourceTag": "PROTECT & SURVIVE • 1980",
+          "sourceMeta": "HMSO Booklet • OGL",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 52.48,
+          "durSec": 10.83,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "In 1980, Margaret Thatcher’s Protect and Survive leaflet told families to stack inner doors under stairs. Writer E. P. Thompson mocked it in Protest and Survive.",
+          "midImage": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Instruction diagram telling householders to prop inner doors and mattresses in a corner",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b6",
+          "label": "Greenham Common Peace Camp",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/post_war_britain/greenham_common_embracing_base_1982.jpg",
+          "caption": "Women tying personal photos and ribbons to the fence at RAF Greenham Common, December 1982 — Commons",
+          "sourceTag": "GREENHAM COMMON • DEC 1982",
+          "sourceMeta": "Berkshire Fence • CC BY-SA",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 63.31,
+          "durSec": 10.71,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "Protesting American cruise missiles in December 1982, 30,000 women linked hands around the 9-mile fence at Greenham Common. Families hung baby clothes on barbed wire.",
+          "midImage": "/images/post_war_britain/pwb_l5_b4_greenham_common_badge.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Women’s Peace Camp badge worn by campaigners protesting US cruise missiles at Greenham",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY-SA 4.0"
+        },
+        {
+          "id": "b7",
+          "label": "Testing & Tracking Fallout",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+          "caption": "Royal Observer Corps pinhole fallout gauge used inside UK monitoring bunkers — Heritage Collection",
+          "sourceTag": "COLD WAR ARTEFACT • 1960S",
+          "sourceMeta": "ROC Fallout Gauge • CC BY",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 74.02,
+          "durSec": 11.18,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Ministers kept Britain’s nuclear missiles despite decades of marches and camps. Yet CND and Greenham proved ordinary people questioned state secrecy publicly.",
+          "compareImages": [
+            {
+              "src": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
+              "label": "1957 GRAPPLE",
+              "sub": "Pacific H-bomb fallout",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/york_cold_war_bunker.jpg",
+              "label": "1961 YORK ROC",
+              "sub": "29 secret bunkers",
+              "tone": "slate"
+            },
+            {
+              "src": "/images/post_war_britain/greenham_common_embracing_base_1982.jpg",
+              "label": "1982 GREENHAM",
+              "sub": "30,000 linked hands",
+              "tone": "indigo"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "A Changed Protest Culture",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
+          "caption": "Cold War marches taught new generations how to organise visible, non-violent public dissent",
+          "sourceTag": "SYNTHESIS • 1952–83",
+          "sourceMeta": "March Archive • Public Domain · CC BY 4.0",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 85.2,
+          "durSec": 10.25,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "From Pacific beaches to Berkshire roads, atomic fear changed post-war citizenship. Protest marches and women-led camps reshaped how Britons challenged government decisions."
+        },
+        {
+          "id": "b9",
+          "label": "Key Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
+          "caption": "1952 First UK A-Bomb • 1958 CND & Aldermaston • 30,000 Women at Greenham",
+          "sourceTag": "TAKEAWAY • LESSON 05",
+          "sourceMeta": "Next: Equality Since 1967 · CC BY 4.0",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 95.45,
+          "durSec": 13.47,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Remember these 3 anchors: 1952 tested Britain’s first A-bomb, and 1958 launched CND’s march. In 1982, 30,000 women circled Greenham Common."
+        }
+      ],
+      "audio": "/audio/visual_sheets/post_war_britain/l05_cinema.mp3?v=581bd4c3",
+      "durationSec": 108.9
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "label": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+      "shortTitle": "EQUAL RIGHTS STRUGGLES",
+      "cover": {
+        "eyebrow": "ENQUIRY 06 • EXPANDING RIGHTS",
+        "title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+        "image": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
+        "meta": "The Ford Motor Works factory beside the Thames at Dagenham, where 187 sewing machinists struck in June 1968."
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "THE CORE QUESTION",
+          "date": "1967–1995",
+          "top": {
+            "kicker": "UNFINISHED DEMOCRACY",
+            "title": "Work, Love & Access Denied",
+            "sub": "Unequal pay, prison laws and steep steps shut groups out",
+            "tone": "red"
+          },
+          "connector": "↓",
+          "bottom": {
+            "kicker": "SOLIDARITY & DIRECT ACTION",
+            "title": "Workers & Activists Won Laws",
+            "sub": "Strikes, Pride and blockades forced new rights into law",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "FORD DAGENHAM",
+          "date": "JUNE 1968 – 1970",
+          "kicker": "FEMALE MACHINISTS STRUCK",
+          "num": "187",
+          "sub": "Rose Boland and Lil O’Callaghan led the walkout over 15% lower pay",
+          "tone": "blue",
+          "cardTitle": "Path to Equal Pay",
+          "bullets": [
+            "Women stitched car seats for 15% less than unskilled men",
+            "Halt at Dagenham stopped British car output in days",
+            "Barbara Castle backed the 1970 Equal Pay Act"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "LGBTQ+ RIGHTS",
+          "date": "1967–1989",
+          "top": {
+            "kicker": "1967 TO PRIDE 1972",
+            "title": "2,000 Marched at First Pride",
+            "sub": "1967 Act lifted England & Wales ban; GLF marched in 1972",
+            "tone": "indigo"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SECTION 28 (1988)",
+            "title": "Protests Launched Stonewall",
+            "sub": "1988 school ban sparked Stonewall in 1989",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "GRUNWICK STRIKE",
+          "date": "1976–1978",
+          "kicker": "SOLIDARITY PICKETS AT WILLESDEN",
+          "num": "20,000",
+          "sub": "Jayaben Desai and Asian women workers stood firm for two years",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "STRIKERS IN SARIS",
+              "title": "Challenged Sweatshop Bullying",
+              "sub": "East African Asian women walked out over low pay and forced hours",
+              "tone": "red"
+            },
+            {
+              "label": "POSTAL & UNION SUPPORT",
+              "title": "Reshaped Union Solidarity",
+              "sub": "Mass pickets proved British unions must back women and Asian staff",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "1984 MINERS’ STRIKE & LGSM",
+          "date": "1984–1985",
+          "top": {
+            "kicker": "BITTER PIT DISPUTE",
+            "title": "140,000 Miners & Orgreave",
+            "sub": "Year-long battle against 20 pit closures ended in defeat",
+            "tone": "slate"
+          },
+          "pill": "AND",
+          "bottom": {
+            "kicker": "MARK ASHTON & LGSM",
+            "title": "Queer & Mining Solidarity",
+            "sub": "Raised cash for Wales; miners led 1985 London Pride",
+            "tone": "indigo"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "DISABILITY RIGHTS",
+          "date": "1993–1995",
+          "kicker": "DISABILITY DISCRIMINATION ACT",
+          "num": "1995",
+          "sub": "DAN’s bus blockades turned physical access into a legal right",
+          "tone": "green",
+          "cardTitle": "Social Model in Action",
+          "bullets": [
+            "Steep steps and locked venues disabled people, not their bodies",
+            "From 1993, DAN chained wheelchairs to buses chanting \"Rights not charity\"",
+            "Front-page images forced Westminster to pass the 1995 Act"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "CHANGING BRITAIN TOGETHER",
+          "date": "1967–1995",
+          "rows": [
+            {
+              "kicker": "WORKPLACE",
+              "title": "Dagenham & Grunwick",
+              "sub": "Women workers pushed pay equality and union change",
+              "tone": "blue"
+            },
+            {
+              "kicker": "ALLIANCES",
+              "title": "Pride & LGSM Bonds",
+              "sub": "Crossed divides between queer campaigners and pit villages",
+              "tone": "indigo"
+            },
+            {
+              "kicker": "ACCESS",
+              "title": "DAN Bus Blockades",
+              "sub": "Won the 1995 Disability Discrimination Act",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "KEY TAKEAWAY",
+          "date": "1967–1995",
+          "cards": [
+            {
+              "kicker": "EQUAL PAY",
+              "title": "Dagenham Strike",
+              "sub": "Machinists sparked 1970 Equal Pay Act",
+              "stat": "187",
+              "tone": "blue"
+            },
+            {
+              "kicker": "GRUNWICK",
+              "title": "Strikers in Saris",
+              "sub": "Mass pickets backed Asian women staff",
+              "stat": "20,000",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ACCESS LAW",
+              "title": "1995 Disability Act",
+              "sub": "Won after DAN’s bus blockades",
+              "stat": "1995",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What landmark law followed the 1968 strike by 187 female sewing machinists at Ford Dagenham?",
+          "opts": [
+            "The Equal Pay Act 1970, backed by Employment Secretary Barbara Castle",
+            "The National Assistance Act 1970",
+            "The Disability Discrimination Act 1970"
+          ],
+          "ans": 0,
+          "fb": "Rose Boland, Lil O’Callaghan and fellow Dagenham strikers pushed Parliament to pass the Equal Pay Act 1970."
+        },
+        {
+          "q": "How did Mark Ashton’s Lesbians and Gays Support the Miners (LGSM) change British politics in 1984–1985?",
+          "opts": [
+            "They asked unions to stop supporting coal villages",
+            "They raised cash for Welsh pit families, and Welsh miners led London Pride in 1985 and backed gay rights",
+            "They repealed the 1967 Sexual Offences Act"
+          ],
+          "ans": 1,
+          "fb": "LGSM built lasting solidarity with Welsh mining communities, winning trade union support for LGBTQ+ equality."
+        },
+        {
+          "q": "What did the Disabled People’s Direct Action Network (DAN) argue during its 1990s bus blockades?",
+          "opts": [
+            "Charities alone should collect donations to replace ramps",
+            "Only private cars should be licensed for wheelchair users",
+            "Society’s inaccessible steps and barriers disabled people, making legal access rights essential"
+          ],
+          "ans": 2,
+          "fb": "Guided by the social model of disability, DAN demanded \"Rights not charity\", helping win the 1995 Disability Discrimination Act."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Sewing Room Walkout, 1968",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
+          "caption": "The Ford Motor Works complex beside the Thames at Dagenham, 1973 — Archive",
+          "sourceTag": "DAGENHAM • JUNE 1968",
+          "sourceMeta": "Ford Works Archive • Public Domain · CC BY-SA 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.01,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 38,
+          "originY": 48,
+          "subtitle": "Inside Ford’s Dagenham sewing room in June 1968, women earned 15% less than unskilled men. Led by Rose Boland and Lil O’Callaghan, machinists walked out."
+        },
+        {
+          "id": "b1",
+          "label": "Equal Pay & Expanding Rights",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
+          "caption": "From Dagenham to 1990s Whitehall, new campaigns widened what equal British citizenship meant",
+          "sourceTag": "EQUALITY • 1967–95",
+          "sourceMeta": "Dagenham Works • Public Domain · CC BY-SA 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.01,
+          "durSec": 8.74,
+          "isPullBack": false,
+          "scale": 1.5,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Unequal pay, prison laws on love, and bus steps still shut millions out. How did grassroots campaigns win wider rights?"
+        },
+        {
+          "id": "b2",
+          "label": "Victory at Ford Dagenham",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+          "caption": "Ford Motor Works complex in Dagenham, Essex, brought to a standstill in 1968 — Public Domain",
+          "sourceTag": "EQUAL PAY ACT • 1970",
+          "sourceMeta": "Ford Dagenham • Public Domain · CC BY-SA 2.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 19.75,
+          "durSec": 10.36,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "All 187 Dagenham machinists halted car output until Barbara Castle raised pay to 92%. Soon Parliament passed the Equal Pay Act 1970."
+        },
+        {
+          "id": "b3",
+          "label": "From 1967 to Stonewall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/pwb_l6_glf_trafalgar_1971.jpg",
+          "caption": "Gay Liberation Front activists rallying with banner in London, 1971 — LSE Library",
+          "sourceTag": "PRIDE & SECTION 28 • 1967–89",
+          "sourceMeta": "LSE Library • No Known Restrictions",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 30.11,
+          "durSec": 15.69,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "The Sexual Offences Act 1967 partly ended prison bans, yet police raids continued. In 1972, 2,000 joined Britain’s first Pride, before 1988 Section 28 protests launched Stonewall.",
+          "midImage": "/images/post_war_britain/pwb_l6_stop_the_clause_1988.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Marchers rallying in London against Section 28 on 30 April 1988 — LSE Library",
+          "midSourceTag": "",
+          "midSourceMeta": ""
+        },
+        {
+          "id": "b4",
+          "label": "Strikers in Saris at Grunwick",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+          "caption": "Jayaben Desai speaking through a megaphone outside the Grunwick plant in Willesden, 1977 — Archive",
+          "sourceTag": "GRUNWICK • 1976–78",
+          "sourceMeta": "Willesden Picket • Public Domain · CC BY-SA 2.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 45.8,
+          "durSec": 11.21,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.3,
+          "originX": 34,
+          "originY": 42,
+          "subtitle": "In August 1976, Jayaben Desai led East African Asian women out of Willesden’s Grunwick plant. Postal staff backed them alongside 20,000 pickets, changing union solidarity."
+        },
+        {
+          "id": "b5",
+          "label": "Miners, Orgreave & LGSM",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_power_people/l15_b4_miners_strike_1984.jpg",
+          "caption": "Striking coal miners and police during clashes in the 1984–85 dispute — Archive",
+          "sourceTag": "MINERS & LGSM • 1984–85",
+          "sourceMeta": "1984 Strike & Camden Plaque • CC BY-SA",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 57.01,
+          "durSec": 13.37,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "In 1984, over 140,000 miners fought pit closures across Orgreave and coal towns. In London, Mark Ashton’s LGSM raised money for Welsh villages, uniting Pride and unions.",
+          "midImage": "/images/post_war_britain/pwb_l6_mark_ashton_lgsm_plaque.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Memorial plaque to Mark Ashton and LGSM at 66 Marchmont Street, London",
+          "midSourceTag": "",
+          "midSourceMeta": "CC BY-SA 4.0"
+        },
+        {
+          "id": "b6",
+          "label": "Rights Not Charity: DAN",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/post_war_britain/pwb_l6_disabled_bus_blockade_1991.jpg",
+          "caption": "Disabled protesters blocking inaccessible double-decker buses in Manchester, 8 September 1991 — Commons",
+          "sourceTag": "DISABILITY RIGHTS • 1991–95",
+          "sourceMeta": "Manchester Protest • CC BY-SA 4.0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 70.38,
+          "durSec": 10.16,
+          "isPullBack": false,
+          "scale": 1.16,
+          "driftScale": 1.28,
+          "originX": 42,
+          "originY": 56,
+          "subtitle": "Steep bus steps barred wheelchair users from work and travel. From 1993, DAN handcuffed wheelchairs to buses chanting \"Rights not charity\", winning the 1995 Disability Act."
+        },
+        {
+          "id": "b7",
+          "label": "Rights Were Won, Never Gifted",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/crime_punishment/cinema/cp_westminster_palace_modern.jpg",
+          "caption": "Palace of Westminster in London, where grassroots protest forced lasting changes to British law — Commons",
+          "sourceTag": "WESTMINSTER • 1900–1995",
+          "sourceMeta": "Westminster View • CC BY-SA",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 80.54,
+          "durSec": 11.6,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 58,
+          "originY": 44,
+          "subtitle": "Parliament rarely surrendered equality without pressure outside its gates. Machinists, pickets, LGBTQ+ marchers, and disabled campaigners turned protests into British statutes.",
+          "compareImages": [
+            {
+              "src": "/images/post_war_britain/pwb_l6_glf_trafalgar_1971.jpg",
+              "label": "LGBTQ+ PRIDE",
+              "sub": "1971 GLF to 1989 Stonewall",
+              "tone": "indigo"
+            },
+            {
+              "src": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+              "label": "1976 GRUNWICK",
+              "sub": "Jayaben Desai’s solidarity",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/post_war_britain/pwb_l6_disabled_bus_blockade_1991.jpg",
+              "label": "1991–95 DAN",
+              "sub": "Buses blocked for access",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "A Century of Protest",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
+          "caption": "From 1903 banners to 1995 disability access, ordinary people reshaped rights across Britain",
+          "sourceTag": "SYNTHESIS • 1900–1995",
+          "sourceMeta": "Dagenham Works • Public Domain · CC BY-SA 2.0",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 92.14,
+          "durSec": 7.63,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "From 1900 right through to 1995, ordinary Britons expanded fairness at work, in hospitals, on buses, and under law."
+        },
+        {
+          "id": "b9",
+          "label": "Key Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
+          "caption": "187 Dagenham Strikers • 20,000 Grunwick Pickets • 1995 Disability Discrimination Act",
+          "sourceTag": "TAKEAWAY • LESSON 06",
+          "sourceMeta": "Unit Complete: 1900–1995 · CC BY-SA 2.0",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 99.77,
+          "durSec": 13.74,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "Hold these final anchors: 187 Dagenham workers sparked equal pay law. Next, 20,000 pickets backed Grunwick, and 1995 won the Disability Act."
+        }
+      ],
+      "audio": "/audio/visual_sheets/post_war_britain/l06_cinema.mp3?v=6ead61ad",
+      "durationSec": 113.5
+    }
+  ]
+}
