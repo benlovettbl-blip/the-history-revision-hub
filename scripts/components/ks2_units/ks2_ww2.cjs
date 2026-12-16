@@ -778,7 +778,9 @@ module.exports = function createKs2Ww2Bundle({
       unitHeaderTitle: 'World War II & Home Front',
       unitSubtitle: 'Home Front, Child Rescue, Codebreakers & Remembrance • 1933–1945',
       periodLabel: '1933–1945',
-      coverImagePosition: 'center 38%',
+      coverImageOverride: '/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg',
+      coverImagePosition: 'center 15%',
+      coverCaptionOverride: 'Original wartime colour photograph of St Paul’s Cathedral standing intact above cleared Blitz rubble in London, 1944 (IWM TR 1693).',
       lessonDateFallbacks: {
         1: 'Sept 1939',
         2: '1–3 Sept 1939',
@@ -971,7 +973,8 @@ module.exports = function createKs2Ww2Bundle({
     extraCss: `
       .unit-ks2_ww2 .cover-title-block h1 { font-size: 22pt; }
       .unit-ks2_ww2 .cover-subtitle { font-size: 11.4pt; }
-      .unit-ks2_ww2 .cover-hero-figure img { height: 55mm; }
+      .unit-ks2_ww2 .cover-hero-figure { overflow: hidden; }
+      .unit-ks2_ww2 .cover-hero-figure img { height: 55mm; transform: scale(1.04); transform-origin: center 55%; }
       .unit-ks2_ww2 .cover-hero-cap { padding: 1.5mm 3mm; font-size: 9pt; }
       .unit-ks2_ww2 .cover-enquiry-box { padding: 2mm 3.2mm; }
       .unit-ks2_ww2 .cover-enquiry-label { font-size: 9.2pt; }

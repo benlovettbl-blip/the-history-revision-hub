@@ -1259,6 +1259,35 @@ function buildReadingXpActionRowHtml(unitId, lessonIndex, statusOverride = null)
   `;
 }
 
+function hashStoryCheckSeed(str) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h >>> 0;
+}
+
+function shuffleStoryCheckOptions(options, correctIndex, seedStr) {
+  const items = (options || []).map((text, idx) => ({
+    text,
+    isCorrect: idx === correctIndex,
+  }));
+  let state = hashStoryCheckSeed(seedStr) || 1;
+  for (let i = items.length - 1; i > 0; i--) {
+    state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+    const j = state % (i + 1);
+    const tmp = items[i];
+    items[i] = items[j];
+    items[j] = tmp;
+  }
+  const newCorrectIndex = items.findIndex((it) => it.isCorrect);
+  return {
+    options: items.map((it) => it.text),
+    correctIndex: newCorrectIndex >= 0 ? newCorrectIndex : 0,
+  };
+}
+
 function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
   if (!Array.isArray(storyCheck) || storyCheck.length === 0) return '';
   const storageKey = `hh_lc_done_${unitId}_${lessonIndex}`;
@@ -1268,6 +1297,14 @@ function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
   } catch (_) {}
 
   const letters = ['A', 'B', 'C', 'D'];
+  const preparedQuestions = storyCheck.map((q, qIdx) => {
+    const shuffled = shuffleStoryCheckOptions(
+      q.options || [],
+      q.correctIndex,
+      `${unitId}:${lessonIndex}:${qIdx}:${q.question || ''}`
+    );
+    return { ...q, options: shuffled.options, correctIndex: shuffled.correctIndex };
+  });
 
   return `
     <div class="reading-story-check-card" data-storage-key="${storageKey}" data-unit-id="${escapeReadingHtml(unitId)}" data-lesson-index="${lessonIndex}" style="margin-top: 22px; background: #faf5ff; border: 1.5px solid #d8b4fe; border-left: 5px solid #7c3aed; border-radius: 10px; padding: 18px 20px;">
@@ -1291,7 +1328,7 @@ function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 12px;">
-        ${storyCheck
+        ${preparedQuestions
           .map(
             (q, qIdx) => `
           <div class="story-mcq-block" data-qidx="${qIdx}" data-correct="${q.correctIndex}" style="background: #ffffff; border: 1px solid #e9d5ff; border-radius: 8px; padding: 12px 14px;">

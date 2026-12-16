@@ -2258,8 +2258,8 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   const unitSubtitle = options.unitSubtitle || unitConfig.unitSubtitle;
   const periodLabel = options.periodLabel || unitConfig.periodLabel || unitData.period;
 
-  const coverUri = await resolveImageSrc(unitData.cover_image, embedAssets);
-  const coverPos = unitData.cover_image_position || unitConfig.coverImagePosition || 'center 45%';
+  const coverUri = await resolveImageSrc(unitConfig.coverImageOverride || unitData.cover_image, embedAssets);
+  const coverPos = unitConfig.coverImagePosition || unitData.cover_image_position || 'center 45%';
   const coverCaption = unitConfig.coverCaptionOverride || unitData.cover_caption || '';
 
   const lessons = unitData.lessons;
