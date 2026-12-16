@@ -615,17 +615,17 @@ function renderKs2TwoPageMissionHtml({
     <div class="task-box">
       <div class="task-title"><span class="t-badge pink">TASK 4</span> Two Points of View — Thinking Heads</div>
       <div class="heads-grid">
-        <div class="head-card">
+          <div class="head-card">
           <div class="head-name">${SVG_SPEECH} ${esc(heads.headA)}</div>
           <div class="head-prompt">${esc(heads.promptA)}</div>
           ${resolvedStarterA ? `<div class="head-starter-hint"><strong>Starter:</strong> &ldquo;${esc(resolvedStarterA)}&rdquo;</div>` : ''}
-          ${renderRuledLines(hasDualHeadStarters ? 2 : 3, 'compact-line')}
+          ${renderRuledLines(3, 'compact-line')}
         </div>
         <div class="head-card">
           <div class="head-name">${SVG_SPEECH} ${esc(heads.headB)}</div>
           <div class="head-prompt">${esc(heads.promptB)}</div>
           ${resolvedStarterB ? `<div class="head-starter-hint"><strong>Starter:</strong> &ldquo;${esc(resolvedStarterB)}&rdquo;</div>` : ''}
-          ${renderRuledLines(hasDualHeadStarters ? 2 : 3, 'compact-line')}
+          ${renderRuledLines(3, 'compact-line')}
         </div>
       </div>
     </div>

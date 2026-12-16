@@ -190,10 +190,10 @@ const TASK3_SVGS = {
       <text x="50" y="190" font-size="7.3" font-weight="600" fill="#1e293b">Stripped of German citizenship</text>
       <text x="50" y="202" font-size="7.3" font-weight="600" fill="#1e293b">and equal protection under law.</text>
       <!-- Step 4 -->
-      <rect x="54" y="224" width="152" height="56" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
-      <text x="62" y="239" font-size="8" font-weight="900" fill="#7f1d1d">NOV 1938 • KRISTALLNACHT &amp; BAN</text>
-      <text x="62" y="252" font-size="7.3" font-weight="700" fill="#1e293b">9–10 Nov: synagogues attacked;</text>
-      <text x="62" y="264" font-size="7.3" font-weight="700" fill="#7f1d1d">15 Nov: banned from state schools.</text>
+      <rect x="46" y="224" width="160" height="56" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+      <text x="53" y="239" font-size="7.1" font-weight="900" fill="#7f1d1d">NOV 1938 • KRISTALLNACHT &amp; BAN</text>
+      <text x="53" y="252" font-size="7.3" font-weight="700" fill="#1e293b">9–10 Nov: synagogues attacked;</text>
+      <text x="53" y="264" font-size="7.3" font-weight="700" fill="#7f1d1d">15 Nov: banned from state schools.</text>
       <text x="110" y="296" text-anchor="middle" font-size="7.3" font-weight="800" fill="#475569">5 peacetime years before war began (1939)</text>
     </svg>`,
 
@@ -280,13 +280,13 @@ const TASK3_SVGS = {
       <!-- Earth mound (15 inches) -->
       <path d="M36,106 Q110,36 184,106 L160,106 Q110,58 60,106 Z" fill="#a8a29e" stroke="#57534e" stroke-width="1.5"/>
       <!-- Corrugated steel arch sunk 3ft -->
-      <path d="M62,138 L62,92 Q110,54 158,92 L158,138 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="5,2"/>
+      <path d="M62,130 L62,88 Q110,52 158,88 L158,130 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="5,2"/>
       <!-- Benches inside -->
-      <rect x="68" y="122" width="24" height="5" fill="#78350f"/>
-      <rect x="128" y="122" width="24" height="5" fill="#78350f"/>
+      <rect x="68" y="114" width="24" height="5" fill="#78350f"/>
+      <rect x="128" y="114" width="24" height="5" fill="#78350f"/>
       <text x="110" y="54" text-anchor="middle" font-size="7.1" font-weight="800" fill="#0f172a">15 in. earth absorbs blast &amp; shrapnel</text>
-      <text x="110" y="114" text-anchor="middle" font-size="7.1" font-weight="800" fill="#1e3a8a">6 curved steel sheets</text>
-      <text x="110" y="136" text-anchor="middle" font-size="7" font-weight="700" fill="#475569">Sunk 3 ft into garden soil</text>
+      <text x="110" y="108" text-anchor="middle" font-size="7.1" font-weight="800" fill="#1e3a8a">6 curved steel sheets</text>
+      <text x="110" y="145" text-anchor="middle" font-size="7" font-weight="700" fill="#475569">Sunk 3 ft into garden soil</text>
       <line x1="16" y1="156" x2="204" y2="156" stroke="#cbd5e1" stroke-width="1.2"/>
       <!-- BOTTOM: INDOOR MORRISON SHELTER -->
       <text x="110" y="173" text-anchor="middle" font-size="8" font-weight="900" fill="#1e3a8a">2. INDOOR MORRISON CAGE (1941)</text>
@@ -299,7 +299,7 @@ const TASK3_SVGS = {
       <!-- Wire mesh grid -->
       <rect x="39" y="195" width="142" height="55" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.2"/>
       <path d="M59,195 V250 M79,195 V250 M99,195 V250 M119,195 V250 M139,195 V250 M159,195 V250 M39,213 H181 M39,231 H181" stroke="#64748b" stroke-width="0.9"/>
-      <rect x="82" y="212" width="56" height="18" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1"/>
+      <rect x="70" y="212" width="80" height="18" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1"/>
       <text x="110" y="224" text-anchor="middle" font-size="7" font-weight="800" fill="#0f172a">Wire-mesh cage</text>
       <text x="110" y="268" text-anchor="middle" font-size="7.1" font-weight="700" fill="#334155">Thick steel top holds falling ceiling</text>
       <rect x="16" y="276" width="188" height="22" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
@@ -317,20 +317,20 @@ const TASK3_SVGS = {
       <line x1="110" y1="46" x2="110" y2="170" stroke="#d97706" stroke-width="1.2"/>
       <line x1="48" y1="108" x2="172" y2="108" stroke="#d97706" stroke-width="1.2"/>
       <!-- Q1: 1 Egg -->
-      <ellipse cx="80" cy="76" rx="9" ry="12" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
-      <text x="80" y="99" text-anchor="middle" font-size="7.4" font-weight="900" fill="#0f172a">1 Fresh Egg</text>
+      <ellipse cx="85" cy="76" rx="9" ry="12" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+      <text x="85" y="98" text-anchor="middle" font-size="7" font-weight="900" fill="#0f172a">1 Fresh Egg</text>
       <!-- Q2: Butter & Cheese -->
-      <rect x="128" y="66" width="24" height="14" rx="2" fill="#fde047" stroke="#854d0e" stroke-width="1.3"/>
-      <text x="140" y="92" text-anchor="middle" font-size="7.1" font-weight="800" fill="#0f172a">Butter: 2 oz</text>
-      <text x="140" y="102" text-anchor="middle" font-size="7.1" font-weight="800" fill="#0f172a">Cheese: 2 oz</text>
+      <rect x="124" y="66" width="24" height="14" rx="2" fill="#fde047" stroke="#854d0e" stroke-width="1.3"/>
+      <text x="136" y="91" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">Butter: 2 oz</text>
+      <text x="136" y="100" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">Cheese: 2 oz</text>
       <!-- Q3: Bacon 4oz -->
-      <path d="M64,122 Q78,118 94,124 M64,130 Q78,126 94,132" fill="none" stroke="#b91c1c" stroke-width="2.6"/>
-      <text x="80" y="146" text-anchor="middle" font-size="7.2" font-weight="800" fill="#0f172a">Bacon: 4 oz</text>
-      <text x="80" y="156" text-anchor="middle" font-size="6.6" font-weight="700" fill="#475569">(~4 rashers)</text>
+      <path d="M70,120 Q82,116 96,122 M70,127 Q82,123 96,129" fill="none" stroke="#b91c1c" stroke-width="2.6"/>
+      <text x="86" y="141" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">Bacon: 4 oz</text>
+      <text x="86" y="150" text-anchor="middle" font-size="6.3" font-weight="700" fill="#475569">(~4 rashers)</text>
       <!-- Q4: Sugar & Tea -->
-      <rect x="130" y="118" width="20" height="16" rx="2" fill="#ffffff" stroke="#475569" stroke-width="1.3"/>
-      <text x="140" y="146" text-anchor="middle" font-size="7.1" font-weight="800" fill="#0f172a">Sugar: 8 oz</text>
-      <text x="140" y="156" text-anchor="middle" font-size="7.1" font-weight="800" fill="#0f172a">Tea: 2 oz</text>
+      <rect x="126" y="116" width="20" height="16" rx="2" fill="#ffffff" stroke="#475569" stroke-width="1.3"/>
+      <text x="136" y="141" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">Sugar: 8 oz</text>
+      <text x="136" y="150" text-anchor="middle" font-size="6.8" font-weight="800" fill="#0f172a">Tea: 2 oz</text>
       <!-- Bottom: UNRATIONED ALLOTMENT BASKET -->
       <rect x="16" y="190" width="188" height="106" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
       <text x="110" y="207" text-anchor="middle" font-size="8.2" font-weight="900" fill="#14532d">DIG FOR VICTORY • UNRATIONED!</text>
@@ -392,12 +392,12 @@ const TASK3_SVGS = {
       <circle cx="110" cy="96" r="13" fill="#1e3a8a"/>
       <text x="110" y="99" text-anchor="middle" font-size="7" font-weight="900" fill="#ffffff">-1</text>
       <!-- Sample Rotor Pairs Around Wheel (Code -> Decoded) -->
-      <text x="110" y="53" text-anchor="middle" font-size="8.2" font-weight="900" fill="#78350f">F → E</text>
-      <text x="151" y="76" text-anchor="middle" font-size="8.2" font-weight="900" fill="#78350f">I → H</text>
-      <text x="151" y="121" text-anchor="middle" font-size="8.2" font-weight="900" fill="#78350f">J → I</text>
-      <text x="110" y="144" text-anchor="middle" font-size="8.2" font-weight="900" fill="#78350f">U → T</text>
-      <text x="69" y="121" text-anchor="middle" font-size="8.2" font-weight="900" fill="#78350f">V → U</text>
-      <text x="69" y="76" text-anchor="middle" font-size="8.2" font-weight="900" fill="#78350f">H → G</text>
+      <text x="110" y="54" text-anchor="middle" font-size="7.3" font-weight="900" fill="#78350f">F → E</text>
+      <text x="146" y="78" text-anchor="middle" font-size="7.3" font-weight="900" fill="#78350f">I → H</text>
+      <text x="146" y="118" text-anchor="middle" font-size="7.3" font-weight="900" fill="#78350f">J → I</text>
+      <text x="110" y="143" text-anchor="middle" font-size="7.3" font-weight="900" fill="#78350f">U → T</text>
+      <text x="74" y="118" text-anchor="middle" font-size="7.3" font-weight="900" fill="#78350f">V → U</text>
+      <text x="74" y="78" text-anchor="middle" font-size="7.3" font-weight="900" fill="#78350f">H → G</text>
       <text x="110" y="168" text-anchor="middle" font-size="7.4" font-weight="800" fill="#1e3a8a">Step BACK 1 letter in alphabet (B=A, C=B)</text>
       <!-- Clean 3 + 5 Cipher Boxes (H U T   E I G H T) -->
       <rect x="12" y="178" width="196" height="104" rx="5" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.4"/>
@@ -1807,6 +1807,7 @@ ${stageCardsHtml}
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
+            <div class="ruled-line"></div>
           </div>
           <div class="my-check-bar">
             <span><strong>My Check:</strong></span>
@@ -2040,6 +2041,11 @@ function buildBoundWorkbookHtml(spec, unit) {
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
             </div>
           </div>`;
       })
@@ -2195,6 +2201,7 @@ ${stageCardsHtml}
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
               <div class="ruled-line"></div>
+              <div class="ruled-line"></div>
             </div>
           </div>`,
             )
@@ -2211,6 +2218,7 @@ ${stageCardsHtml}
           <p class="synthesis-header">${t5Header}</p>
           <div class="wb-scaffold-strip">${t5ScaffoldHtml}</div>
           <div class="ruled-lines-box">
+            <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
@@ -2237,7 +2245,7 @@ ${stageCardsHtml}
   const mkc = spec.masterKnowledgeCheck || [];
   let qNumCounter = 0;
   function renderMkcPage(pageNum, sliceGroups, pillText) {
-    const cardsHtml = sliceGroups
+    let cardsHtml = sliceGroups
       .map((grp) => {
         const qsHtml = grp.questions
           .map((q) => {
@@ -2256,6 +2264,28 @@ ${stageCardsHtml}
           </div>`;
       })
       .join('');
+    if (pageNum === 26) {
+      cardsHtml += `
+          <div class="kc-card" style="background:#fdfbf7; border-color:#d97706;">
+            <div class="kc-card-head" style="color:#92400e;">Unit Score Summary &amp; Self-Check</div>
+            <div class="kc-item">
+              <div class="kc-q">Total Score (Pages 25–26): __________ / 44</div>
+            </div>
+            <div class="kc-item">
+              <div class="kc-q">My Strongest Mission:</div>
+              <div class="kc-ans-line"></div>
+            </div>
+            <div class="kc-item">
+              <div class="kc-q">1 Topic I Want to Revise Again:</div>
+              <div class="kc-ans-line"></div>
+            </div>
+            <div class="kc-item" style="margin-bottom:0;">
+              <div class="kc-q">Teacher / Parent Comment:</div>
+              <div class="kc-ans-line" style="height:6mm;"></div>
+              <div class="kc-ans-line" style="height:6mm;"></div>
+            </div>
+          </div>`;
+    }
     return `
   <div class="wb-page" id="wb-page-${pageNum}">
     <div class="wb-inner-pad">
@@ -2576,9 +2606,9 @@ ${stageCardsHtml}
     }
     .task-card.p1-task1 { flex: 0 0 auto; }
     .task-card.p1-task2 { flex: 1; }
-    .task-card.p2-task3 { flex: 1.35; }
-    .task-card.p2-task4 { flex: 0.9; }
-    .task-card.p2-task5 { flex: 0.95; }
+    .task-card.p2-task3 { flex: 1.25; }
+    .task-card.p2-task4 { flex: 0.95; }
+    .task-card.p2-task5 { flex: 1.05; }
     .task-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1mm; flex-shrink: 0; gap: 6px; }
     .task-num-title { font-size: 8pt; font-weight: 800; color: var(--navy-deep); }
     .task-tag { background: #e2e8f0; color: #1e293b; font-size: 6.7pt; font-weight: 700; padding: 1px 6px; border-radius: 99px; flex-shrink: 0; }
@@ -2591,8 +2621,10 @@ ${stageCardsHtml}
     .q-block { display: flex; flex-direction: column; gap: 0.4mm; }
     .q-item { font-size: 7.6pt; font-weight: 700; line-height: 1.2; color: var(--ink); }
 
-    .ruled-lines-box { display: flex; flex-direction: column; flex: 1; justify-content: flex-end; min-height: 0; }
-    .ruled-line { border-bottom: 1px solid #64748b; width: 100%; flex: 1; min-height: 4.8mm; max-height: 7.2mm; }
+    .ruled-lines-box { display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 0.6mm; padding-top: 0.6mm; min-height: 0; }
+    .ruled-line { border-bottom: 1.1px solid #64748b; width: 100%; flex: 1; min-height: 7.4mm; max-height: 11.2mm; }
+    .p1-task1 .ruled-line { min-height: 7.2mm; max-height: 9.2mm; }
+    .p2-task3 .ruled-line { min-height: 6.8mm; max-height: 9.2mm; }
 
     .timeline-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2mm; flex: 1; min-height: 0; }
     .timeline-step-card {
@@ -2659,13 +2691,13 @@ ${stageCardsHtml}
     .kc-q { font-size: 7.1pt; font-weight: 600; line-height: 1.2; color: var(--ink); }
     .kc-ans-line { border-bottom: 1px solid #64748b; height: 4.5mm; }
 
-    .p27-inst { font-size: 7.4pt; color: var(--ink-muted); margin-bottom: 1.2mm; }
-    .vocab-match-table { width: 100%; border-collapse: collapse; font-size: 7.1pt; }
-    .vocab-match-table th { background: #eff6ff; color: var(--navy-deep); border: 1px solid #94a3b8; padding: 1.1mm 1.8mm; text-align: left; }
-    .vocab-match-table td { border: 1px solid #cbd5e1; padding: 1.05mm 1.8mm; line-height: 1.18; }
+    .p27-inst { font-size: 7.7pt; color: var(--ink-muted); margin-bottom: 1.6mm; }
+    .vocab-match-table { width: 100%; border-collapse: collapse; font-size: 7.7pt; }
+    .vocab-match-table th { background: #eff6ff; color: var(--navy-deep); border: 1px solid #94a3b8; padding: 1.5mm 2.2mm; text-align: left; }
+    .vocab-match-table td { border: 1px solid #cbd5e1; padding: 1.85mm 2.2mm; line-height: 1.24; }
     .vocab-match-table td:nth-child(2) { text-align: center; font-weight: 800; color: var(--navy-primary); }
-    .chrono-review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 3mm; margin-top: 1mm; }
-    .chrono-check-item { border: 1px solid #cbd5e1; background: #f8fafc; border-radius: 4px; padding: 1.3mm 2mm; font-size: 7.1pt; line-height: 1.2; }
+    .chrono-review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 3mm; margin-top: 1.4mm; flex: 1; align-content: space-evenly; }
+    .chrono-check-item { border: 1px solid #cbd5e1; background: #f8fafc; border-radius: 4px; padding: 2.1mm 2.4mm; font-size: 7.7pt; line-height: 1.26; }
 
     .cert-box {
       border: 2.5px solid var(--navy-primary); border-radius: 8px; padding: 5mm 6mm;
