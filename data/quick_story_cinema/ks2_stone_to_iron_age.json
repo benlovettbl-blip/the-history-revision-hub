@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_stone_to_iron_age",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -138,13 +138,13 @@
           "sourceTag": "Museum Model",
           "sourceMeta": "Royal BC Museum Reconstruction",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did Stone Age hunters survive the Ice Age and turn into islanders? Imagine Britain when shaggy woolly mammoths stomped across frozen grass.",
-          "ttsText": "How did Stone Age hunters survive the Ice Age and turn into islanders? Imagine Britain when shaggy woolly mammoths stomped across frozen grass."
+          "text": "How did Stone Age hunters survive the Ice Age and turn into islanders? Picture Britain when woolly mammoths stomped across frozen grass.",
+          "ttsText": "How did Stone Age hunters survive the Ice Age and turn into islanders? <short pause> Picture Britain when woolly mammoths stomped across frozen grass."
         },
         {
           "id": "b1",
@@ -160,8 +160,8 @@
           "scale": 1.56,
           "originX": 56,
           "originY": 34,
-          "text": "Look at those huge curving ivory tusks and shaggy winter coat. <short pause> Old Stone Age families chipped sharp flint handaxes and left ancient footprints at Happisburgh over eight hundred thousand years ago.",
-          "ttsText": "Look at those huge curving ivory tusks and shaggy winter coat. <short pause> Old Stone Age families chipped sharp flint handaxes and left ancient footprints at Haze-borough over eight hundred thousand years ago."
+          "text": "Huge curved ivory tusks framed the mammoth's shaggy winter coat. Old Stone Age families left footprints in river mud at Happisburgh around 850,000 BC. Makers chipped sharp flint handaxes to cut meat and warm hides.",
+          "ttsText": "Huge curved ivory tusks framed the mammoth's shaggy winter coat. <short pause> Old Stone Age families left footprints in river mud at Haze-borough around eight hundred and fifty thousand BC. Makers chipped sharp flint handaxes to cut meat and warm hides."
         },
         {
           "id": "b2",
@@ -178,8 +178,8 @@
           "driftScale": 1.13,
           "originX": 56,
           "originY": 44,
-          "text": "As giant glaciers melted, thick woods replaced icy plains. In cool limestone caves like Cheddar Gorge, Middle Stone Age hunter-gatherers like Cheddar Man sheltered, fished rivers, and gathered hazelnuts.",
-          "ttsText": "As giant glaciers melted, thick woods replaced icy plains. In cool limestone caves like Cheddar Gorge, Middle Stone Age hunter-gatherers like Cheddar Man sheltered, fished rivers, and gathered hazelnuts."
+          "text": "When thick ice sheets melted, green woods replaced frozen plains. Red deer and wild boar returned to leafy valleys. In Somerset, Middle Stone Age hunters like Cheddar Man sheltered in Gough's Cave and gathered hazelnuts.",
+          "ttsText": "When thick ice sheets melted, green woods replaced frozen plains. Red deer and wild boar returned to leafy valleys. <short pause> In Somerset, Middle Stone Age hunters like Cheddar Man sheltered in Goffs Cave and gathered hazelnuts."
         },
         {
           "id": "b3",
@@ -196,8 +196,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "text": "Near a Yorkshire lake called Star Carr, campers carved twenty-one masks like this red-deer antler headdress. Notice the neat eyeholes cut into real bone for stealthy hunting or special stories.",
-          "ttsText": "Near a Yorkshire lake called Star Carr, campers carved twenty-one masks like this red-deer antler headdress. Notice the neat eyeholes cut into real bone for stealthy hunting or special stories."
+          "text": "Around 9000 BC, families built wooden lake platforms at Star Carr in Yorkshire. Campers carved twenty-one antler masks from red-deer skulls with neat eyeholes. They carried tiny flint blades along seasonal trails between winter valleys and summer lakes.",
+          "ttsText": "Around nine thousand BC, families built wooden lake platforms at Star Carr in Yorkshire. <short pause> Campers carved twenty-one antler masks from red-deer skulls with neat eyeholes. They carried tiny flint blades along seasonal trails between winter valleys and summer lakes."
         },
         {
           "id": "b4",
@@ -214,8 +214,8 @@
           "driftScale": 1.13,
           "originX": 66,
           "originY": 48,
-          "text": "Before 6500 BC, families could walk right across green Doggerland to mainland Europe. Then melting ice flooded those low valleys, turning Doggerland into fishable sea floor and cutting Britain off.",
-          "ttsText": "Before sixty-five hundred BC, families could walk right across green Doggerland to mainland Europe. Then melting ice flooded those low valleys, turning Doggerland into fishable sea floor and cutting Britain off."
+          "text": "For thousands of years, hunters walked across green Doggerland to mainland Europe. Around 6500 BC, melting ice made oceans rise and flood low camps. By 4000 BC, deep water cut Britain off as an island.",
+          "ttsText": "For thousands of years, hunters walked across green Doggerland to mainland Europe. <short pause> Around sixty-five hundred BC, melting ice made oceans rise and flood low camps. By four thousand BC, deep water cut Britain off as an island."
         },
         {
           "id": "b5",
@@ -232,7 +232,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "With chipped flint tools and woodland camps, Stone Age families survived the Ice Age. Once Doggerland flooded, boats would soon bring Britain's first farms."
+          "text": "Flint handaxes and woodland camps kept Stone Age families alive. Around 6500 BC, rising waves drowned Doggerland. Soon wooden boats would carry Britain's first farmers across the sea.",
+          "ttsText": "Flint handaxes and woodland camps kept Stone Age families alive. Around sixty-five hundred BC, rising waves drowned Doggerland. <short pause> Soon wooden boats would carry Britain's first farmers across the sea."
         }
       ],
       "quickCheck": [
@@ -404,13 +405,13 @@
           "sourceTag": "Preserved Village",
           "sourceMeta": "Skara Brae, Orkney",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did farming and stone villages change Stone Age life? Around 3100 BC, villagers in Scotland even built stone furniture like this!",
-          "ttsText": "How did farming and stone villages change Stone Age life? Around thirty-one hundred BC, villagers in Scotland even built stone furniture like this!"
+          "text": "How did farming and stone villages change Stone Age life? Around 3100 BC, villagers in Scotland even built stone furniture inside sturdy coastal homes.",
+          "ttsText": "How did farming and stone villages change Stone Age life? <short pause> Around thirty-one hundred BC, villagers in Scotland even built stone furniture inside sturdy coastal homes."
         },
         {
           "id": "b1",
@@ -419,15 +420,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_dresser_hero.jpg",
-          "caption": "Zoom in on the two-tier stone dresser and central square fireplace.",
+          "caption": "The two-tier stone dresser and square central hearth inside House 1 at Skara Brae.",
           "sourceTag": "Interior Focus",
           "sourceMeta": "Skara Brae, Orkney",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 48,
           "originY": 48,
-          "text": "Focus on that neat two-tier stone dresser facing the square floor hearth. <short pause> Families here had given up roaming camps forever, displaying prized bowls and bone pins inside sturdy coastal homes.",
-          "ttsText": "Focus on that neat two-tier stone dresser facing the square floor hearth. <short pause> Families here had given up roaming camps forever, displaying prized bowls and bone pins inside sturdy coastal homes."
+          "text": "At Skara Brae, a neat two-shelf stone dresser faced a warm square hearth. Families gave up roaming camps forever. They displayed prized clay bowls and carved bone pins inside dry coastal rooms.",
+          "ttsText": "At Skara Brae, a neat two-shelf stone dresser faced a warm square hearth. <short pause> Families gave up roaming camps forever. They displayed prized clay bowls and carved bone pins inside dry coastal rooms."
         },
         {
           "id": "b2",
@@ -444,8 +445,8 @@
           "driftScale": 1.13,
           "originX": 38,
           "originY": 56,
-          "text": "How did this farming revolution start? Around 4000 BC, newcomers paddled boats across with cattle, sheep, and wheat seeds. They cleared woods with polished stone axes to build thatched farmhouses.",
-          "ttsText": "How did this farming revolution start? Around four thousand BC, newcomers paddled boats across with cattle, sheep, and wheat seeds. They cleared woods with polished stone axes to build thatched farmhouses."
+          "text": "Around 4000 BC, New Stone Age boats crossed to Britain with cattle, sheep, and wheat seeds. Farmers felled dense oak woods with polished stone axes. Soon thatched farmhouses stood beside green fields.",
+          "ttsText": "Around four thousand BC, New Stone Age boats crossed to Britain with cattle, sheep, and wheat seeds. <short pause> Farmers felled dense oak woods with polished stone axes. Soon thatched farmhouses stood beside green fields."
         },
         {
           "id": "b3",
@@ -462,8 +463,8 @@
           "driftScale": 1.13,
           "originX": 35,
           "originY": 52,
-          "text": "Look at the colossal boulders blocking this grass-topped mound in Wiltshire. Around 3650 BC, farming villages buried nearly fifty ancestors inside five dark stone chambers alongside clay bowls and shell beads.",
-          "ttsText": "Look at the colossal boulders blocking this grass-topped mound in Wiltshire. Around thirty-six fifty BC, farming villages buried nearly fifty ancestors inside five dark stone chambers alongside clay bowls and shell beads."
+          "text": "Around 3650 BC, Wiltshire communities hauled huge boulders to build West Kennet Long Barrow. Beneath a 100-metre earth mound lay five dark stone chambers. Villagers buried nearly fifty ancestors there with clay pots and beads.",
+          "ttsText": "Around thirty-six fifty BC, Wiltshire communities hauled huge boulders to build West Kennet Long Barrow. <short pause> Beneath a hundred-metre earth mound lay five dark stone chambers. Villagers buried nearly fifty ancestors there with clay pots and beads."
         },
         {
           "id": "b4",
@@ -480,8 +481,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 56,
-          "text": "Far north in windswept Orkney, an 1850 storm blew away sand dunes to uncover Skara Brae! Look closely at the stone box-bed slabs and turf insulation hugging those drystone walls.",
-          "ttsText": "Far north in windswept Orkney, an eighteen-fifty storm blew away sand dunes to uncover Skara Brae! Look closely at the stone box-bed slabs and turf insulation hugging those drystone walls."
+          "text": "In Orkney, an 1850 winter storm stripped sand dunes away to reveal Skara Brae. Without tall trees, builders slotted flat stone into box beds, shelves, and indoor drains. Eight snug stone houses faced warm peat fires.",
+          "ttsText": "In Orkney, an eighteen fifty winter storm stripped sand dunes away to reveal Skara Brae. <short pause> Without tall trees, builders slotted flat stone into box beds, shelves, and indoor drains. Eight snug stone houses faced warm peat fires."
         },
         {
           "id": "b5",
@@ -498,7 +499,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Growing wheat, crafting clay pots, and raising ancestor barrows transformed Britain. Roaming hunter bands settled into permanent farming villages with sturdy stone homes."
+          "text": "Wheat fields and herds kept families in one place from 4000 BC. Eight stone homes at Skara Brae brought real warmth. Giant ancestor tombs like West Kennet tied villagers to the land they farmed.",
+          "ttsText": "Wheat fields and herds kept families in one place from four thousand BC. Eight stone homes at Skara Brae brought real warmth. <short pause> Giant ancestor tombs like West Kennet tied villagers to the land they farmed."
         }
       ],
       "quickCheck": [
@@ -670,12 +672,13 @@
           "sourceTag": "Ancient Monument",
           "sourceMeta": "Stonehenge, Wiltshire",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How and why did Stone Age people build giant Stonehenge? Over four thousand years ago, builders raised these colossal stones without metal or wheels."
+          "text": "How and why did Stone Age people build giant Stonehenge? Over four thousand years ago, builders raised huge stone arches without metal or wheels.",
+          "ttsText": "How and why did Stone Age people build giant Stonehenge? <short pause> Over four thousand years ago, builders raised huge stone arches without metal or wheels."
         },
         {
           "id": "b1",
@@ -691,8 +694,8 @@
           "scale": 1.56,
           "originX": 62,
           "originY": 44,
-          "text": "Look up at those heavy top capstones locking onto the uprights! <short pause> Masons carved stone bumps and sockets like giant Lego bricks, hoisting twenty-five-tonne sarsens up timber ramps with twisted ropes.",
-          "ttsText": "Look up at those heavy top capstones locking onto the uprights! <short pause> Masons carved stone bumps and sockets like giant Lego bricks, hoisting twenty-five-tonne sar-sens up timber ramps with twisted ropes."
+          "text": "Heavy capstones lock neatly onto towering upright stones. Masons carved stone bumps and sockets like giant wooden joints. Without wheels or cranes, crews dragged 25-tonne sarsen blocks on log rollers, ropes, and earth ramps.",
+          "ttsText": "Heavy capstones lock neatly onto towering upright stones. <short pause> Masons carved stone bumps and sockets like giant wooden joints. Without wheels or cranes, crews dragged twenty-five-tonne sar-sen blocks on log rollers, ropes, and earth ramps."
         },
         {
           "id": "b2",
@@ -709,8 +712,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 58,
-          "text": "Step into a biplane from 1928 to see how Stonehenge began! Around 3000 BC, teams dug that white chalk ring with red-deer antlers. Later, crews dragged eighty spotted bluestones all the way from Wales.",
-          "ttsText": "Step into a biplane from nineteen twenty-eight to see how Stonehenge began! Around three thousand BC, teams dug that white chalk ring with red-deer antlers. Later, crews dragged eighty spotted bluestones all the way from Wales."
+          "text": "Air photos from 1928 reveal Stonehenge's first chalk ring from 3000 BC. Workers scraped the 100-metre ditch using red-deer antlers and cattle bones. Later, teams hauled eighty spotted bluestones 140 miles from Wales.",
+          "ttsText": "Air photos from nineteen twenty-eight reveal Stonehenge's first chalk ring from three thousand BC. <short pause> Workers scraped the hundred-metre ditch using red-deer antlers and cattle bones. Later, teams hauled eighty spotted bluestones a hundred and forty miles from Wales."
         },
         {
           "id": "b3",
@@ -727,8 +730,8 @@
           "driftScale": 1.13,
           "originX": 44,
           "originY": 62,
-          "text": "Two miles away at Durrington Walls, the builders slept beside warm clay hearths just like this one. Pig teeth found in their rubbish show families travelled from Scotland to share huge midwinter feasts.",
-          "ttsText": "Two miles away at Durrington Walls, the builders slept beside warm clay hearths just like this one. Pig teeth found in their rubbish show families travelled from Scotland to share huge midwinter feasts."
+          "text": "Two miles away at Durrington Walls, builders rested in cosy wattle huts beside clay hearths. Diggers found thousands of roast pig bones in rubbish pits. Pig teeth prove travellers came from Scotland for huge winter feasts.",
+          "ttsText": "Two miles away at Durrington Walls, builders rested in cosy wattle huts beside clay hearths. <short pause> Diggers found thousands of roast pig bones in rubbish pits. Pig teeth prove travellers came from Scotland for huge winter feasts."
         },
         {
           "id": "b4",
@@ -745,8 +748,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "text": "Why go to all that trouble? At Midsummer sunrise and Midwinter sunset, golden sunbeams shine straight through the tall stone doorways. Stonehenge served as a solar calendar guarding honoured ancestors.",
-          "ttsText": "Why go to all that trouble? At Midsummer sunrise and Midwinter sunset, golden sunbeams shine straight through the tall stone doorways. Stonehenge served as a solar calendar guarding honoured ancestors."
+          "text": "Golden beams shine through the central arches at Midsummer sunrise and Midwinter sunset. Over sixty people's ashes lay buried inside the outer ring. Generations pounded stones smooth with flint balls across a thousand years.",
+          "ttsText": "Golden beams shine through the central arches at Midsummer sunrise and Midwinter sunset. <short pause> Over sixty people's ashes lay buried inside the outer ring. Generations pounded stones smooth with flint balls across a thousand years."
         },
         {
           "id": "b5",
@@ -763,7 +766,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Antler picks, log sledges, winter feasts, and sunlight turning on the horizon told one story. Stonehenge proved how powerfully communities could unite without a single scrap of metal."
+          "text": "Teams moved huge stones with ropes, ramps, and zero cranes. Travellers journeyed over 140 miles from Wales and Scotland for winter feasts. Together they built a sun calendar to honour their ancestors.",
+          "ttsText": "Teams moved huge stones with ropes, ramps, and zero cranes. Travellers journeyed over a hundred and forty miles from Wales and Scotland for winter feasts. <short pause> Together they built a sun calendar to honour their ancestors."
         }
       ],
       "quickCheck": [
@@ -833,7 +837,7 @@
           "date": "c. 2100–1900 BC",
           "kicker": "TWO-PIECE CASTING MOULDS",
           "num": "9 + 1 Mix",
-          "sub": "Smiths poured glowing liquid bronze into **matching clay or stone moulds**",
+          "sub": "Smiths poured glowing liquid bronze into **matching two-piece moulds**",
           "tone": "blue",
           "actions": [
             {
@@ -935,12 +939,13 @@
           "sourceTag": "Museum Display",
           "sourceMeta": "Worcestershire Archaeological Collection",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did Beaker newcomers and bronze metal change life in Britain? Around 2400 BC, Europe's metalworkers arrived carrying decorated pots and shiny copper knives."
+          "text": "How did Beaker newcomers and bronze metal change life in Britain? Around 2400 BC, European metalworkers crossed the sea with patterned clay pots and copper knives.",
+          "ttsText": "How did Beaker newcomers and bronze metal change life in Britain? <short pause> Around twenty-four hundred BC, European metalworkers crossed the sea with patterned clay pots and copper knives."
         },
         {
           "id": "b1",
@@ -949,15 +954,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
-          "caption": "Close-up of a cord-impressed Beaker vessel beside an early cast blade.",
+          "caption": "Cord-impressed Bell Beaker urn alongside early cast bronze blades.",
           "sourceTag": "Ceramic & Metal",
           "sourceMeta": "Worcestershire Archaeological Collection",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 46,
           "originY": 24,
-          "text": "Zoom in on that tall dotted clay pot at the top. <short pause> Historians call these newcomers the Beaker people, like the wealthy Amesbury Archer buried near Stonehenge with teeth matching the snowy Alps!",
-          "ttsText": "Zoom in on that tall dotted clay pot at the top. <short pause> Historians call these newcomers the Beaker people, like the wealthy Aims-berry Archer buried near Stonehenge with teeth matching the snowy Alps!"
+          "text": "Beaker newcomers shaped tall bell-like pots stamped with cords and bone combs. Near Stonehenge, experts found the rich Amesbury Archer buried with gold hair rings and copper knives. Tests on his teeth proved he grew up near the Alps.",
+          "ttsText": "Beaker newcomers shaped tall bell-like pots stamped with cords and bone combs. <short pause> Near Stonehenge, experts found the rich Aims-berry Archer buried with gold hair rings and copper knives. Tests on his teeth proved he grew up near the Alps."
         },
         {
           "id": "b2",
@@ -966,7 +971,7 @@
           "voiceKey": "ks2_storyteller_male",
           "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
           "image": "/units/ks2_stone_to_iron_age/assets/bronze_age_two_piece_axe_mould.jpg",
-          "caption": "Genuine Bronze Age two-piece clay casting mould used to shape metal axeheads.",
+          "caption": "Bronze Age two-piece copper-alloy casting mould used to shape socketed axeheads.",
           "sourceTag": "Workshop Artefact",
           "sourceMeta": "Portable Antiquities Scheme",
           "graphicIdx": 1,
@@ -974,8 +979,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 48,
-          "text": "How did smiths turn rock into axes? Look at these two clay mould halves! Smiths tied them shut, poured glowing molten bronze inside, and—best of all—any broken blade could be melted down again.",
-          "ttsText": "How did smiths turn rock into axes? Look at these two clay mould halves! Smiths tied them shut, poured glowing molten bronze inside, and—best of all—any broken blade could be melted down again."
+          "text": "How did smiths cast hollow axeheads? Makers clamped two matching halves of a bronze mould shut and poured glowing liquid metal inside. Best of all, unlike snapped flint, broken bronze tools could be melted down again.",
+          "ttsText": "How did smiths cast hollow axeheads? Makers clamped two matching halves of a bronze mould shut and poured glowing liquid metal inside. <short pause> Best of all, unlike snapped flint, broken bronze tools could be melted down again."
         },
         {
           "id": "b3",
@@ -992,7 +997,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 46,
-          "text": "Pure copper was too soft, so Bronze Age smiths mixed nine parts copper from Welsh mines with one part tin from Cornwall. The alloy made tough axes for clearing woods, though scarce ores kept bronze expensive."
+          "text": "Pure copper bent too easily, so miners dug copper at Great Orme in Wales. Workers also gathered tin in Cornwall. Smiths mixed nine parts copper with one part tin to cast tough bronze axes. Scarce ores still kept bronze costly.",
+          "ttsText": "Pure copper bent too easily, so miners dug copper at Great Orme in Wales. Workers also gathered tin in Cornwall. <short pause> Smiths mixed nine parts copper with one part tin to cast tough bronze axes. Scarce ores still kept bronze costly."
         },
         {
           "id": "b4",
@@ -1009,7 +1015,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 54,
-          "text": "Control over metal mines made Bronze Age chieftains hugely rich. Hammered from one gold piece in North Wales, this shimmering Mold Gold Cape blazed at grand ceremonies."
+          "text": "Guarding metal mines made Bronze Age chieftains rich. In North Wales, smiths hammered one sheet of gold into the studded Mold Gold Cape. Other rulers lay in Bush Barrow graves with bronze daggers as Cornish tin sold overseas.",
+          "ttsText": "Guarding metal mines made Bronze Age chieftains rich. <short pause> In North Wales, smiths hammered one sheet of gold into the studded Mold Gold Cape. Other rulers lay in Bush Barrow graves with bronze daggers as Cornish tin sold overseas."
         },
         {
           "id": "b5",
@@ -1026,7 +1033,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Recyclable bronze axes, Welsh copper mines, and Cornish tin sea-routes cleared wider farms across Britain. Metal trade linked local chieftains into a thriving world."
+          "text": "Mixing nine parts copper with one part tin made tough recyclable axes. Sea trade linked mines in Wales and Cornwall to wider Europe. Wealthy chieftains showed off gold jewellery and round barrow graves.",
+          "ttsText": "Mixing nine parts copper with one part tin made tough recyclable axes. Sea trade linked mines in Wales and Cornwall to wider Europe. <short pause> Wealthy chieftains showed off gold jewellery and round barrow graves."
         }
       ],
       "quickCheck": [
@@ -1198,12 +1206,13 @@
           "sourceTag": "Excavation",
           "sourceMeta": "Must Farm, Cambridgeshire",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "What did the sunken village at Must Farm reveal about Bronze Age homes? Around 900 BC, a whole stilt village burned and plunged straight into river mud!"
+          "text": "What did Must Farm reveal about Bronze Age homes? Around 900 BC, a whole stilt village burned and crashed straight into slow river mud.",
+          "ttsText": "What did Must Farm reveal about Bronze Age homes? <short pause> Around nine hundred BC, a whole stilt village burned and crashed straight into slow river mud."
         },
         {
           "id": "b1",
@@ -1212,14 +1221,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_stone_to_iron_age/assets/must_farm_stilt_village_dig.jpg",
-          "caption": "Zoom in on the blackened oak roof beams preserved by airless Fenland silt.",
+          "caption": "Blackened oak roof timbers preserved inside airless Fenland river silt.",
           "sourceTag": "Timbers Focus",
           "sourceMeta": "Must Farm, Cambridgeshire",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 42,
           "originY": 36,
-          "text": "Peer down at those crisscrossed black oak timbers in the silt. <short pause> Because airless wet mud blocked bacteria from rotting wood, archaeologists discovered homes frozen mid-dinner like Britain's Pompeii."
+          "text": "Blackened oak roof timbers sank deep into wet Fenland silt. Airless mud blocked rot and froze meals mid-dinner like a Bronze Age Pompeii. Diggers recovered whole bowls, fine wool, and shiny tools.",
+          "ttsText": "Blackened oak roof timbers sank deep into wet Fenland silt. <short pause> Airless mud blocked rot and froze meals mid-dinner like a Bronze Age Pompeii. Diggers recovered whole bowls, fine wool, and shiny tools."
         },
         {
           "id": "b2",
@@ -1236,7 +1246,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 52,
-          "text": "In roundhouses like this, Must Farm revealed charred porridge with a wooden spoon inside. Excavators also found spools of woven linen cloth, bronze sickles, and glass beads."
+          "text": "Must Farm proved Bronze Age homes were warm and well stocked. Inside roundhouses, diggers found charred wheat porridge with a wooden spoon still resting inside. Families also spun fine linen and wool cloth.",
+          "ttsText": "Must Farm proved Bronze Age homes were warm and well stocked. <short pause> Inside roundhouses, diggers found charred wheat porridge with a wooden spoon still resting inside. Families also spun fine linen and wool cloth."
         },
         {
           "id": "b3",
@@ -1253,7 +1264,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 48,
-          "text": "Look closely through the glass at these thin twisted willow rods! It is a three-thousand-year-old wicker eel trap—and right nearby lay a one-metre ash cart wheel, Britain's oldest complete wheel."
+          "text": "Thin willow rods were woven tightly into a cone-shaped eel trap for catching pike and perch. Nearby lay Britain's oldest complete wheel. Carved from ash wood, it showed horse carts rolled along Fen tracks.",
+          "ttsText": "Thin willow rods were woven tightly into a cone-shaped eel trap for catching pike and perch. <short pause> Nearby lay Britain's oldest complete wheel. Carved from ash wood, it showed horse carts rolled along Fen tracks."
         },
         {
           "id": "b4",
@@ -1270,7 +1282,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 54,
-          "text": "Look at those massive dark oak planks preserved from Dover harbour! Skilled shipwrights actually stitched this nine-metre boat watertight with twisted yew twigs, carrying crews and glass beads right across the sea."
+          "text": "At nearby Flag Fen, families lowered bronze swords into sacred waters. Turquoise glass beads arrived all the way from the Mediterranean sea. Near Dover harbour, shipwrights stitched nine-metre oak boats watertight with twisted yew twigs.",
+          "ttsText": "At nearby Flag Fen, families lowered bronze swords into sacred waters. Turquoise glass beads arrived all the way from the Mediterranean sea. <short pause> Near Dover harbour, shipwrights stitched nine-metre oak boats watertight with twisted yew twigs."
         },
         {
           "id": "b5",
@@ -1287,7 +1300,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Warm porridge spoons, fine linen looms, wicker traps, and seagoing oak boats survived in Fenland mud. Must Farm showed just how rich Bronze Age family life was."
+          "text": "Airless river mud stopped rot and saved wood and food. Warm cloth, porridge bowls, and wicker traps show rich everyday life. Stitched oak boats linked Fenland families to traders overseas.",
+          "ttsText": "Airless river mud stopped rot and saved wood and food. Warm cloth, porridge bowls, and wicker traps show rich everyday life. <short pause> Stitched oak boats linked Fenland families to traders overseas."
         }
       ],
       "quickCheck": [
@@ -1459,12 +1473,13 @@
           "sourceTag": "Hillfort View",
           "sourceMeta": "Maiden Castle, Dorset",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "How did iron tools and giant hillforts shape Celtic Britain? Around 800 BC, local iron ploughs grew so much food that tribes built hillforts like Maiden Castle."
+          "text": "How did iron tools and giant hillforts shape Celtic Britain? Around 800 BC, iron ploughs grew huge harvests and tribes built Maiden Castle.",
+          "ttsText": "How did iron tools and giant hillforts shape Celtic Britain? <short pause> Around eight hundred BC, iron ploughs grew huge harvests and tribes built Maiden Castle."
         },
         {
           "id": "b1",
@@ -1473,14 +1488,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_stone_to_iron_age/assets/maiden_castle_earth_ramparts.jpg",
-          "caption": "Close-up of Maiden Castle's layered ditches built to slow down attackers.",
+          "caption": "Maiden Castle's layered ditches built to slow down attackers.",
           "sourceTag": "Defence Detail",
           "sourceMeta": "Maiden Castle, Dorset",
           "graphicIdx": 1,
           "scale": 1.56,
           "originX": 46,
           "originY": 38,
-          "text": "Follow those rolling ridges wrapping round the hillside. <short pause> Defenders armed with tens of thousands of slingshot pebbles guarded deep grain pits and cosy thatched roundhouses right behind these steep banks."
+          "text": "Steep grassy banks and deep ditches wrapped right around Maiden Castle in Dorset. Defenders stacked tens of thousands of slingshot pebbles along the ramparts. Inside, Celtic families kept roundhouses and deep grain pits.",
+          "ttsText": "Steep grassy banks and deep ditches wrapped right around Maiden Castle in Dorset. <short pause> Defenders stacked tens of thousands of slingshot pebbles along the ramparts. Inside, Celtic families kept roundhouses and deep grain pits."
         },
         {
           "id": "b2",
@@ -1497,7 +1513,8 @@
           "driftScale": 1.13,
           "originX": 40,
           "originY": 30,
-          "text": "Look up from the sky in Oxfordshire! You can spot a walled hillfort on the crest beside a giant white horse cut into bright chalk."
+          "text": "High on an Oxfordshire ridge sits another walled hillfort. Right below its banks, a 110-metre white horse leaps across bright chalk turf. Tribal makers even shaped stone querns to grind fresh flour.",
+          "ttsText": "High on an Oxfordshire ridge sits another walled hillfort. <short pause> Right below its banks, a hundred-and-ten-metre white horse leaps across bright chalk turf. Tribal makers even shaped stone querns to grind fresh flour."
         },
         {
           "id": "b3",
@@ -1506,7 +1523,7 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
-          "caption": "Bronze Age-style Iron Age Celtic horned helmet dredged from the River Thames at Waterloo.",
+          "caption": "Iron Age Celtic horned bronze helmet dredged from the River Thames at Waterloo.",
           "sourceTag": "Thames Treasure",
           "sourceMeta": "British Museum, Waterloo Helmet",
           "graphicIdx": 2,
@@ -1514,7 +1531,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 56,
-          "text": "Celtic metalworkers were brilliant artists as well as blacksmiths. Dredged from the River Thames, this gleaming horned bronze helmet was riveted together with swirling patterns and shiny red glass studs."
+          "text": "Celtic metalworkers were brilliant artists as well as blacksmiths. Dredged from the River Thames, a gleaming horned bronze helmet shows swirling patterns. Raised studs around its brow once held bright red glass.",
+          "ttsText": "Celtic metalworkers were brilliant artists as well as blacksmiths. <short pause> Dredged from the River Thames, a gleaming horned bronze helmet shows swirling patterns. Raised studs around its brow once held bright red glass."
         },
         {
           "id": "b4",
@@ -1531,8 +1549,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 62,
-          "text": "Count the dazzling gold ropes twisted into this Snettisham Great Torc—over a kilogram of gold! Mighty Celtic leaders wore neck torcs and minted coins until four Roman legions invaded Britain in AD 43.",
-          "ttsText": "Count the dazzling gold ropes twisted into this Snett-ish-am Great Tork—over a kilogram of gold! Mighty Celtic leaders wore neck torks and minted coins until four Roman legions invaded Britain in AD forty-three."
+          "text": "Sixty-four braided gold wires form the dazzling Snettisham Great Torc. Wise Druids memorised tribal laws while Celtic mints stamped leaping horse coins. Then in AD 43, Emperor Claudius led four Roman legions into Britain.",
+          "ttsText": "Sixty-four braided gold wires form the dazzling Snett-ish-am Great Tork. <short pause> Wise Druids memorised tribal laws while Celtic mints stamped leaping horse coins. Then in AD forty-three, Emperor Claudius led four Roman legions into Britain."
         },
         {
           "id": "b5",
@@ -1549,8 +1567,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "From flint handaxes and sunken Doggerland to tough iron ploughs, hillforts, and gold torcs—Britain's prehistory spanned eight hundred thousand years. Written history began when Romans landed in AD 43.",
-          "ttsText": "From flint handaxes and sunken Doggerland to tough iron ploughs, hillforts, and gold torks—Britain's prehistory spanned eight hundred thousand years. Written history began when Romans landed in AD forty-three."
+          "text": "From 800 BC, tough iron ploughs fed growing towns. Giant hillforts, white chalk horses, and gold torcs showed proud Celtic skill. When Romans landed in AD 43, written history began across Britain.",
+          "ttsText": "From eight hundred BC, tough iron ploughs fed growing towns. Giant hillforts, white chalk horses, and gold torks showed proud Celtic skill. <short pause> When Romans landed in AD forty-three, written history began across Britain."
         }
       ],
       "quickCheck": [
