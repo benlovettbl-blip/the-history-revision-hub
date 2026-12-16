@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Tower of London fortress overlooking the River Thames, royal prison for traitors.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Fear of poverty, religious treason, and Civil War drove harsh Tudor-Stuart vagrancy, 1605 treason, and witch laws—until peace and 1660s science ended witch trials.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:40</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:01</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_actions","badge":"Early Modern Fear","date":"1485–1736","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">THREE THREATS RULERS DREADED<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Harsh Deterrence<\/div>\n          <div class=\"sg-hero-sub\">Rising poverty, <strong class=\"sg-em\">religious plots<\/strong>, and wartime panic sparked fierce laws<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · POOR LAW SPLIT (1601)<\/div>\n                <div class=\"sg-action-title\">Helped Sick vs Whipped Vagrants<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Jobless wanderers risked <strong class=\"sg-em\">whipping<\/strong> unless elderly or ill<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · 1605 PLOT &amp; WITCH HUNTS<\/div>\n                <div class=\"sg-action-title\">High Treason &amp; Superstition<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Guy Fawkes<\/strong> faced execution; later <strong class=\"sg-em\">1660 science<\/strong> ended witch trials<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"1605 & 1601 Laws","date":"Fear of Unrest","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1601 POOR LAW<\/div>\n              <div class=\"sg-strip-title\">Impotent Poor vs Sturdy Beggars<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Parishes fed sick locals yet <strong class=\"sg-em\">whipped travelling unemployed men and women<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">4–5 NOV 1605<\/div>\n              <div class=\"sg-strip-title\">Monteagle Letter &amp; 36 Barrels<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Guards seized <strong class=\"sg-em\">Guy Fawkes<\/strong> under Parliament holding his dark lantern<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HIGH TREASON<\/div>\n              <div class=\"sg-strip-title\">Severest Tudor-Stuart Warning<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Plotting against King James I meant <strong class=\"sg-em\">brutal public execution<\/strong> as deterrence<\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Public Shaming","date":"Market Squares","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DUCKING STOOL &amp; SCOLD'S BRIDLE<\/div>\n        <div class=\"sg-title\">Towns Shamed Unfair Bakers &amp; Quarrels<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Wheeled chairs like <strong class=\"sg-em\">Leominster's<\/strong> dunked neighbours into ponds for minor offences<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WOODEN PILLORY<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Locked Heads &amp; Hands in Public<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Usually drew jeers — yet writer <strong class=\"sg-em\">Daniel Defoe<\/strong> earned cheers and flowers!<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Witch Trials Ended","date":"1645 → 1736","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">CIVIL WAR CHAOS (1645–1647)<\/div>\n          <div class=\"sg-title\">Matthew Hopkins's East Anglia Panic<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Fear and bad harvests let a <strong class=\"sg-em\">self-styled 'Witchfinder General'<\/strong> accuse women<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">→<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">ROYAL SOCIETY (1660+) &amp; 1736 ACT<\/div>\n          <div class=\"sg-title\" style=\"color:#6ee7b7;\">Real Proof Defeated Superstition<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Scientific reason and <strong class=\"sg-em\">strict courtroom judges<\/strong> ended English witch hunts<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">POVERTY<\/div>\n                <div class=\"sg-tri-title\">1601 Law Split the Poor<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Parishes helped sick residents while <strong class=\"sg-em\">whipping homeless strangers<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1601 ACT<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">TREASON<\/div>\n                <div class=\"sg-tri-title\">1605 Plot Guarded the Crown<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Catching <strong class=\"sg-em\">Guy Fawkes<\/strong> brought ruthless High Treason warnings<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">5 NOV 1605<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">REASON<\/div>\n                <div class=\"sg-tri-title\">Science Banished Witch Hunts<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Evidence over magic<\/strong> led Britain to outlaw witch trials in 1736<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1736 REPEAL<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Fear of poverty, religious treason, and Civil War drove harsh Tudor-Stuart vagrancy, 1605 treason, and witch laws—until peace and 1660s science ended witch trials.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_actions","badge":"Early Modern Fear","date":"1485–1736","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">THREE THREATS RULERS DREADED<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Harsh Deterrence<\/div>\n          <div class=\"sg-hero-sub\">Rising poverty, <strong class=\"sg-em\">religious plots<\/strong>, and wartime panic sparked fierce laws<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · POOR LAW SPLIT (1601)<\/div>\n                <div class=\"sg-action-title\">Helped Sick vs Whipped Vagrants<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Jobless wanderers risked <strong class=\"sg-em\">whipping<\/strong> unless elderly or ill<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · 1605 PLOT &amp; WITCH HUNTS<\/div>\n                <div class=\"sg-action-title\">High Treason &amp; Superstition<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Guy Fawkes<\/strong> faced execution; later <strong class=\"sg-em\">1660 science<\/strong> ended witch trials<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"1605 & 1601 Laws","date":"Fear of Unrest","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1601 POOR LAW<\/div>\n              <div class=\"sg-strip-title\">Impotent Poor vs Sturdy Beggars<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Parishes fed sick locals yet <strong class=\"sg-em\">whipped travelling unemployed men and women<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">4–5 NOV 1605<\/div>\n              <div class=\"sg-strip-title\">Monteagle Letter &amp; 36 Barrels<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Guards seized <strong class=\"sg-em\">Guy Fawkes<\/strong> under Parliament holding his dark lantern<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HIGH TREASON<\/div>\n              <div class=\"sg-strip-title\">Severest Tudor-Stuart Warning<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Plotting against King James I meant <strong class=\"sg-em\">brutal public execution<\/strong> as deterrence<\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Public Shaming","date":"Market Squares","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DUCKING STOOL &amp; SCOLD'S BRIDLE<\/div>\n        <div class=\"sg-title\">Towns Shamed Unfair Bakers &amp; Quarrels<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Wheeled chairs like <strong class=\"sg-em\">Leominster's<\/strong> dunked neighbours into ponds for minor offences<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WOODEN PILLORY<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Locked Heads &amp; Hands in Public<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Usually drew jeers — yet writer <strong class=\"sg-em\">Daniel Defoe<\/strong> earned cheers and flowers!<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Witch Trials Ended","date":"1645 → 1736","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">CIVIL WAR CHAOS (1645–1647)<\/div>\n          <div class=\"sg-title\">Matthew Hopkins's East Anglia Panic<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Fear and bad harvests let a <strong class=\"sg-em\">self-styled 'Witchfinder General'<\/strong> accuse women<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">→<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">ROYAL SOCIETY (1660+) &amp; 1736 ACT<\/div>\n          <div class=\"sg-title\" style=\"color:#6ee7b7;\">Real Proof Defeated Superstition<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Scientific reason and <strong class=\"sg-em\">strict courtroom judges<\/strong> ended English witch hunts<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">POVERTY<\/div>\n                <div class=\"sg-tri-title\">1601 Law Split the Poor<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Parishes helped sick residents while <strong class=\"sg-em\">whipping homeless strangers<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1601 ACT<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">TREASON<\/div>\n                <div class=\"sg-tri-title\">1605 Plot Guarded the Crown<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Catching <strong class=\"sg-em\">Guy Fawkes<\/strong> brought ruthless High Treason warnings<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">5 NOV 1605<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">REASON<\/div>\n                <div class=\"sg-tri-title\">Science Banished Witch Hunts<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Evidence over magic<\/strong> led Britain to outlaw witch trials in 1736<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1736 REPEAL<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1485–1603","num":"Tudor Vagrants & 1601 Poor Law","lbl":"Sick Locals Helped vs Beggars Whipped","img":"/units/ks2_crime_and_punishment/assets/tudor_timber_street_england.jpg","html":"Rising poverty put jobless <strong>vagrants<\/strong> on Tudor roads. Elizabeth I’s <strong>1601 Poor Law<\/strong> helped elderly locals yet whipped healthy <strong>\"sturdy beggars\"<\/strong> behind carts."},{"beatIdx":3,"date":"1605","num":"1605 Gunpowder High Treason","lbl":"36 Barrels & Guy Fawkes’s Dark Lantern","img":"/units/ks2_crime_and_punishment/assets/tower_of_london_traitors_gate.jpg","html":"Tipped off by the <strong>Monteagle Letter<\/strong> on 4–5 November <strong>1605<\/strong>, guards caught <strong>Guy Fawkes<\/strong> beside 36 gunpowder barrels and punished High Treason fiercely."},{"beatIdx":4,"date":"1645–1736","num":"Witch Trials Ended by Science","lbl":"Hopkins (1645–47) → 1660 Royal Society","img":"/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg","html":"Civil War chaos let <strong>Matthew Hopkins<\/strong> accuse East Anglian women, until post-<strong>1660 science<\/strong>, strict judges, and the <strong>1736 Act<\/strong> ended witch trials."},{"beatIdx":5,"date":"1485–1736","num":"From Superstition Toward Reason","lbl":"Real Courtroom Proof Defeated Magic Claims","img":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","html":"Without police, rulers whipped <strong>vagabonds<\/strong> and punished <strong>1605 treason<\/strong>, while growing <strong>scientific reason<\/strong> banished witchcraft trials forever."}];
-    const TOUR_DATA = {"unitId":"ks2_crime_and_punishment","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_crime_and_punishment/l04_cinema.mp3?v=c1191ebc","durationSec":99.6,"beats":[{"id":"b0","label":"1. Tower Fortress","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","caption":"Tower of London fortress overlooking the River Thames, royal prison for traitors.","sourceTag":"Royal Fortress","sourceMeta":"Tower of London Aerial View · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16.26,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Fly above the Tower of London between 1485 and 1736. Why did Tudor and Stuart rulers react so fiercely against beggars, plotters, and accused witches?"},{"id":"b1","label":"2. White Tower Keep","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","caption":"Zooming tightly onto the stone White Tower keep surrounded by fortified walls.","sourceTag":"Close Eye","sourceMeta":"Tower of London Aerial View · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":16.26,"durSec":16.19,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":34,"subtitle":"Look closely at that pale White Tower keep! Still lacking any police, monarchs feared beggars, rebellions, and plots — answering with harsh 1601 Poor Laws and treason trials."},{"id":"b2","label":"3. Fawkes's 1605 Lantern","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg","caption":"Actual iron dark lantern carried by Guy Fawkes under Parliament on 5 November 1605.","sourceTag":"1605 Lantern","sourceMeta":"Ashmolean Museum, Oxford","graphicIdx":1,"graphicPart":null,"startSec":32.45,"durSec":18.38,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":54,"subtitle":"On 4 November 1605, guards following the Monteagle Letter caught Guy Fawkes holding this very iron lantern! Thirty-six gunpowder barrels stood stacked beside him, bringing brutal High Treason."},{"id":"b3","label":"4. Shaming Ducking Stool","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg","caption":"Surviving wooden wheeled ducking stool preserved inside Leominster Priory church.","sourceTag":"Wooden Stool","sourceMeta":"Leominster Priory, Herefordshire · CC BY-SA 2.0","graphicIdx":2,"graphicPart":null,"startSec":50.83,"durSec":13.79,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":32,"originY":74,"subtitle":"Outside the capital, towns used public shaming like Leominster's long wooden ducking stool! Cheating brewers and quarrelsome neighbours faced dunking while crowds watched."},{"id":"b4","label":"5. Pillory & Reason's Rise","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg","caption":"18th-century engraving of writer Daniel Defoe locked in a wooden pillory while London crowds threw flowers.","sourceTag":"Pillory Scene","sourceMeta":"Daniel Defoe in the Pillory Engraving · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":64.62,"durSec":17.75,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":44,"originY":32,"subtitle":"Wartime panic in 1645 fuelled tragic witch hunts led by Matthew Hopkins! Thankfully, growing 1660 science and strict judges defeated superstition — outlawing witch trials forever in 1736."},{"id":"b5","label":"6. Science Over Fear","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","caption":"Real courtroom proof gradually defeated fear of magic and harsh early-modern panic.","sourceTag":"Big Picture","sourceMeta":"Tower of London Aerial View · CC BY-SA 4.0","graphicIdx":4,"graphicPart":null,"startSec":82.37,"durSec":17.23,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back across the winding River Thames! Early modern rulers whipped jobless vagabonds and crushed 1605 treason, yet scientific reason finally drove witchcraft trials out of court."}]};
+    const TOUR_DATA = {"unitId":"ks2_crime_and_punishment","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_crime_and_punishment/l04_cinema.mp3?v=baea65b0","durationSec":121,"beats":[{"id":"b0","label":"1. Tower Fortress","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","caption":"Tower of London fortress overlooking the River Thames, royal prison for traitors.","sourceTag":"Royal Fortress","sourceMeta":"Tower of London Aerial View · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.89,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between 1485 and 1736, why did Tudor and Stuart rulers punish suspects so fiercely? Stone walls of the Tower of London overlook the River Thames."},{"id":"b1","label":"2. White Tower Keep","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","caption":"Close-up of the stone White Tower keep surrounded by fortified walls.","sourceTag":"Close Eye","sourceMeta":"Tower of London Aerial View · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":14.89,"durSec":20.26,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":34,"subtitle":"High inside the fortress rises the pale stone White Tower keep. Still without police, monarchs feared beggars, plots, and unrest. Elizabeth I's 1601 Poor Law fed sick locals, yet whipped homeless wandering beggars."},{"id":"b2","label":"3. Fawkes's 1605 Lantern","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg","caption":"Actual iron dark lantern carried by Guy Fawkes under Parliament on 5 November 1605.","sourceTag":"1605 Lantern","sourceMeta":"Ashmolean Museum, Oxford","graphicIdx":1,"graphicPart":null,"startSec":35.15,"durSec":24.01,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":54,"subtitle":"A dark iron lantern survived the famous plot of 1605. Warned by the Monteagle Letter, guards searched cellars under Parliament on 4 November. They caught Guy Fawkes beside 36 gunpowder barrels, bringing harsh High Treason sentences."},{"id":"b3","label":"4. Shaming Ducking Stool","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg","caption":"Surviving wooden wheeled ducking stool preserved inside Leominster Priory church.","sourceTag":"Wooden Stool","sourceMeta":"Leominster Priory, Herefordshire · CC BY-SA 2.0","graphicIdx":2,"graphicPart":null,"startSec":59.16,"durSec":20.2,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":32,"originY":74,"subtitle":"In market towns, wooden shaming tools punished minor offences in public. At Leominster, a wheeled ducking stool lowered cheating brewers and noisy quarrellers toward pond water. Elsewhere, market pillories locked a prisoner's head and hands before watching crowds."},{"id":"b4","label":"5. Pillory & Reason's Rise","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg","caption":"18th-century engraving of writer Daniel Defoe locked in a wooden pillory while London crowds threw flowers.","sourceTag":"Pillory Scene","sourceMeta":"Daniel Defoe in the Pillory Engraving · CC BY 4.0","graphicIdx":3,"graphicPart":null,"startSec":79.36,"durSec":21.82,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":44,"originY":32,"subtitle":"Crowds cheered and tossed flowers at writer Daniel Defoe in a London pillory. Yet fear ruled during 1645 war panic, when Matthew Hopkins led tragic witch hunts. Soon, 1660 science demanded real proof, ending witch trials in 1736."},{"id":"b5","label":"6. Science Over Fear","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg","caption":"Real courtroom proof gradually defeated fear of magic and harsh early-modern panic.","sourceTag":"Big Picture","sourceMeta":"Tower of London Aerial View · CC BY-SA 4.0","graphicIdx":4,"graphicPart":null,"startSec":101.18,"durSec":19.79,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Beside the winding River Thames, fear shaped early modern laws. Rulers split the poor in 1601 and crushed the 1605 plot. Later, growing science finally ended witchcraft trials in 1736."}]};
     const QC = [{"q":"How did Elizabeth I's 1601 Poor Law treat jobless wanderers differently from sick elderly locals?","opts":["Sick elderly locals received food, while healthy 'sturdy beggars' were whipped","Every traveller received a horse and farm","No town offered any help to elderly residents"],"ans":0,"fb":"Spot on! Rulers feared homeless wanderers without jobs might spark disorder, so parishes split poor people into two groups."},{"q":"What alerted guards on 4 November 1605 just before they seized Guy Fawkes beside 36 gunpowder barrels?","opts":["A modern telephone call from London Bridge","The warning Monteagle Letter delivered to a Catholic lord","Footprints left on the Tower of London lawn"],"ans":1,"fb":"Exactly right! Guards searched cellars beneath Parliament and captured Fawkes carrying his iron dark lantern."},{"q":"What helped end cruel witchcraft trials in Britain between 1660 and 1736?","opts":["Matthew Hopkins opened more trials across Scotland","Parliament ordered every village to buy new ducking stools","New scientific reason from the 1660 Royal Society and stricter courtroom judges"],"ans":2,"fb":"Brilliant answer! Once doctors and scientists demanded real evidence instead of superstition, witch hunts collapsed and the 1736 Act banned trials."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

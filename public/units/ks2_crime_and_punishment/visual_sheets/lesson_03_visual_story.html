@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Carved medieval oak angel gripping royal arms beneath Westminster Hall's timber ceiling.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Norman kings introduced harsh Forest Laws, yet medieval England also created lasting justice through Henry II’s Common Law, twelve-person juries, and 1215 Magna Carta.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:30</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:55</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Norman Royal Power","date":"1066–1485","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WESTMINSTER HALL OAK<\/div>\n        <div class=\"sg-title\">Kept Saxon Tithings<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Norman rulers kept local village <strong class=\"sg-em\">tithing<\/strong> watch groups after 1066<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ROYAL COURTS GREW<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Pulled Power Into Royal Courts<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Judges collected <strong class=\"sg-em\">silver court fines<\/strong> directly for the Crown<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"1066 Norman Shift","date":"William I Rules","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CROWN FORESTS &amp; COURTS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Forest Laws<\/div>\n          <div class=\"sg-hero-sub\">Peasants saw <strong class=\"sg-em\">harsh new forest crimes<\/strong>, yet King John kept tithing groups<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Poaching Crime:<\/strong> hungry villagers risked mutilation even for taking <strong class=\"sg-em\">royal deer or firewood<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Murdrum Fines:<\/strong> whole English villages paid heavy silver if a <strong class=\"sg-em\">Norman fell dead<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"1154–1215 Breakthrough","date":"Fair Trials Born","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HENRY II (1154)<\/div>\n              <div class=\"sg-strip-title\">One Common Law Everywhere<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Travelling judges used the <strong class=\"sg-em\">same rules and 12-person juries<\/strong> nationwide<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MAGNA CARTA (JUNE 1215)<\/div>\n              <div class=\"sg-strip-title\">Even Kings Obeyed Lawful Trial<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Promised no free person could be jailed <strong class=\"sg-em\">without a lawful trial by peers<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ORDEALS BANNED (1215)<\/div>\n              <div class=\"sg-strip-title\">Pope Stopped Priests Blessing Iron<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Outlawing church ordeals cemented <strong class=\"sg-em\">evidence-based juries<\/strong> forever<\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Church Sanctuary","date":"37–40 Days Safety","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DURHAM SANCTUARY KNOCKER<\/div>\n        <div class=\"sg-title\">Fugitives Gained Church Safety<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Gripping the <strong class=\"sg-em\">bronze beast ring<\/strong> earned up to 40 days to confess or leave England<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STOCKS &amp; PILLORIES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Public Shaming in Market Squares<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Towns locked bakers selling <strong class=\"sg-em\">short loaves<\/strong> inside wooden stocks<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">CONTROL<\/div>\n                <div class=\"sg-tri-title\">Harsh Norman Forest Laws<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Peasants resented strict rules guarding <strong class=\"sg-em\">king's deer and woods<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1066+<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">COMMON LAW<\/div>\n                <div class=\"sg-tri-title\">Henry II &amp; Twelve-Person Juries<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Evidence and <strong class=\"sg-em\">shared royal law<\/strong> spread across every county<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">12 JURORS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RIGHTS<\/div>\n                <div class=\"sg-tri-title\">1215 Magna Carta Endures<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Banned hot-iron ordeals and protected <strong class=\"sg-em\">fair jury trials<\/strong> today<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">JUNE 1215<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Norman kings introduced harsh Forest Laws, yet medieval England also created lasting justice through Henry II’s Common Law, twelve-person juries, and 1215 Magna Carta.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Norman Royal Power","date":"1066–1485","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WESTMINSTER HALL OAK<\/div>\n        <div class=\"sg-title\">Kept Saxon Tithings<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Norman rulers kept local village <strong class=\"sg-em\">tithing<\/strong> watch groups after 1066<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ROYAL COURTS GREW<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Pulled Power Into Royal Courts<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Judges collected <strong class=\"sg-em\">silver court fines<\/strong> directly for the Crown<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"1066 Norman Shift","date":"William I Rules","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CROWN FORESTS &amp; COURTS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Forest Laws<\/div>\n          <div class=\"sg-hero-sub\">Peasants saw <strong class=\"sg-em\">harsh new forest crimes<\/strong>, yet kings kept tithing groups<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Poaching Crime:<\/strong> hungry villagers risked mutilation even for taking <strong class=\"sg-em\">royal deer or firewood<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Murdrum Fines:<\/strong> whole English villages paid heavy silver if a <strong class=\"sg-em\">Norman fell dead<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"1154–1215 Breakthrough","date":"Fair Trials Born","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HENRY II (1154)<\/div>\n              <div class=\"sg-strip-title\">One Common Law Everywhere<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Travelling judges used the <strong class=\"sg-em\">same rules and 12-person juries<\/strong> nationwide<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MAGNA CARTA (JUNE 1215)<\/div>\n              <div class=\"sg-strip-title\">Even Kings Obeyed Lawful Trial<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Promised no free person could be jailed <strong class=\"sg-em\">without a lawful trial by peers<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ORDEALS BANNED (1215)<\/div>\n              <div class=\"sg-strip-title\">Pope Stopped Priests Blessing Iron<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Outlawing church ordeals cemented <strong class=\"sg-em\">evidence-based juries<\/strong> forever<\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Church Sanctuary","date":"37–40 Days Safety","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DURHAM SANCTUARY KNOCKER<\/div>\n        <div class=\"sg-title\">Fugitives Gained Church Safety<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Gripping the <strong class=\"sg-em\">bronze beast ring<\/strong> earned up to 40 days to confess or leave England<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STOCKS &amp; PILLORIES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Public Shaming in Market Squares<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Towns locked bakers selling <strong class=\"sg-em\">short loaves<\/strong> inside wooden stocks<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">CONTROL<\/div>\n                <div class=\"sg-tri-title\">Harsh Norman Forest Laws<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Peasants resented strict rules guarding <strong class=\"sg-em\">king's deer and woods<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">1066+<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">COMMON LAW<\/div>\n                <div class=\"sg-tri-title\">Henry II &amp; Twelve-Person Juries<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Evidence and <strong class=\"sg-em\">shared royal law<\/strong> spread across every county<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">12 JURORS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RIGHTS<\/div>\n                <div class=\"sg-tri-title\">1215 Magna Carta Endures<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Banned hot-iron ordeals and protected <strong class=\"sg-em\">fair jury trials<\/strong> today<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">JUNE 1215<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1066–1150","num":"Norman Forest Laws","lbl":"Poaching Royal Deer Harshly Punished","img":"/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg","html":"After <strong>1066<\/strong>, William I kept tithings yet took court fines for the Crown. Strict <strong>Forest Laws<\/strong> made peasant deer hunting a crime called <strong>poaching<\/strong>."},{"beatIdx":3,"date":"1154–1215","num":"Henry II’s Juries & 1215","lbl":"12-Person Juries, Common Law & Magna Carta","img":"/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg","html":"<strong>Henry II’s<\/strong> travelling judges built one <strong>Common Law<\/strong> with <strong>twelve-person juries<\/strong>. In <strong>1215<\/strong>, Magna Carta and the Pope’s ordeal ban cemented jury trials."},{"beatIdx":4,"date":"1100–1485","num":"Sanctuary, Stocks & Pillories","lbl":"37–40 Days Sanctuary & Market Shaming","img":"/units/ks2_crime_and_punishment/assets/english_village_wooden_stocks.jpg","html":"Fugitives striking <strong>Durham’s Sanctuary Knocker<\/strong> gained temporary Church safety, while towns shamed dishonest traders in wooden <strong>stocks and pillories<\/strong>."},{"beatIdx":5,"date":"1066–1485","num":"Birth of the English Jury Trial","lbl":"Common Law & Magna Carta Endure Today","img":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","html":"Though <strong>Forest Laws<\/strong> were harsh, medieval England replaced hot-iron ordeals with <strong>Common Law judges<\/strong>, <strong>twelve-person juries<\/strong>, and <strong>Magna Carta<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_crime_and_punishment","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_crime_and_punishment/l03_cinema.mp3?v=f333569a","durationSec":90.3,"beats":[{"id":"b0","label":"1. Royal Angel, Westminster","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","caption":"Carved medieval oak angel gripping royal arms beneath Westminster Hall's timber ceiling.","sourceTag":"Royal Court Hall","sourceMeta":"Westminster Hall, London · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16.09,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Look up beneath Westminster Hall's ancient oak beams between 1066 and 1485. How did harsh Norman rulers and travelling royal judges birth the English jury trial?"},{"id":"b1","label":"2. Shield of Crown Power","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","caption":"Zooming onto the carved oak shield bearing lions and fleurs-de-lis inside England's oldest royal court hall.","sourceTag":"Close Eye","sourceMeta":"Westminster Hall, London · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":16.09,"durSec":14.02,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":42,"originY":62,"subtitle":"Zoom onto that royal shield carved into golden oak! Kings kept Saxon tithings after 1066, yet pulled power — and court silver fines — straight into royal courts."},{"id":"b2","label":"3. Norman Forest Laws","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg","caption":"Fallow stag standing amid oak trees inside Hampshire's royal New Forest hunting reserve.","sourceTag":"Royal Forest","sourceMeta":"New Forest Oak Woodland · CC BY 2.0","graphicIdx":1,"graphicPart":null,"startSec":30.11,"durSec":13.82,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"William the Conqueror reserved huge woodlands like the New Forest solely for royal deer! Under hated Forest Laws, even starving villagers poaching venison risked terrible penalties."},{"id":"b3","label":"4. Henry II & 1215 Charter","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg","caption":"Original 1215 Latin vellum manuscript of Magna Carta sealed at Runnymede.","sourceTag":"1215 Parchment","sourceMeta":"Magna Carta, British Library","graphicIdx":2,"graphicPart":null,"startSec":43.93,"durSec":15.8,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Henry II sent circuit judges nationwide building Common Law and twelve-person juries. In 1215, Magna Carta promised fair trials just as the Pope banned painful church ordeals!"},{"id":"b4","label":"5. Durham Sanctuary Ring","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg","caption":"Bronze lion-like Sanctuary Knocker bolted onto Durham Cathedral's heavy north oak door.","sourceTag":"Sanctuary Door","sourceMeta":"Durham Cathedral Sanctuary Knocker · CC BY 2.0","graphicIdx":3,"graphicPart":null,"startSec":59.73,"durSec":14.07,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"Notice the worn bronze ring hanging inside these fierce jaws! Any fugitive grabbing Durham's Sanctuary Knocker gained thirty-seven days of safety before choosing trial or leaving England."},{"id":"b5","label":"6. Birth of Jury Rights","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","caption":"Common Law judges, twelve-person juries, and Magna Carta still protect citizens today.","sourceTag":"Big Picture","sourceMeta":"Westminster Hall, London · CC BY-SA 2.0","graphicIdx":4,"graphicPart":null,"startSec":73.8,"durSec":16.53,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back across Westminster Hall's towering ceiling! Despite harsh Forest Laws, medieval England swapped hot-iron ordeals for Common Law judges, twelve-person juries, and Magna Carta."}]};
+    const TOUR_DATA = {"unitId":"ks2_crime_and_punishment","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_crime_and_punishment/l03_cinema.mp3?v=211ea558","durationSec":114.7,"beats":[{"id":"b0","label":"1. Royal Angel, Westminster","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","caption":"Carved medieval oak angel gripping royal arms beneath Westminster Hall's timber ceiling.","sourceTag":"Royal Court Hall","sourceMeta":"Westminster Hall, London · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.44,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between 1066 and 1485, how did medieval rulers birth the English jury? High in Westminster Hall, oak angels guard England's royal courts."},{"id":"b1","label":"2. Shield of Crown Power","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","caption":"Close-up of the carved oak shield bearing lions and fleurs-de-lis inside England's oldest royal court hall.","sourceTag":"Close Eye","sourceMeta":"Westminster Hall, London · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":15.44,"durSec":18.52,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":42,"originY":62,"subtitle":"Royal lions and lilies shine across a carved golden shield. After 1066, Norman kings kept village tithings to catch thieves. Yet they pulled courts under royal control and took heavy silver fines for the Crown."},{"id":"b2","label":"3. Norman Forest Laws","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg","caption":"Fallow stag standing amid oak trees inside Hampshire's royal New Forest hunting reserve.","sourceTag":"Royal Forest","sourceMeta":"New Forest Oak Woodland · CC BY 2.0","graphicIdx":1,"graphicPart":null,"startSec":33.96,"durSec":18.18,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Wild fallow deer roamed beneath ancient oak trees in the New Forest. William the Conqueror saved huge woods solely for royal hunts. Hated Forest Laws punished hungry deer poachers, while villages paid Murdrum fines."},{"id":"b3","label":"4. Henry II & 1215 Charter","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg","caption":"Original 1215 Latin vellum manuscript of Magna Carta sealed at Runnymede.","sourceTag":"1215 Parchment","sourceMeta":"Magna Carta, British Library","graphicIdx":2,"graphicPart":null,"startSec":52.15,"durSec":21.29,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Latin ink lines fill the vellum parchment of Magna Carta. Earlier in 1154, Henry II built one Common Law with twelve-person juries. In June 1215, Magna Carta promised lawful trials as the Pope banned church ordeals."},{"id":"b4","label":"5. Durham Sanctuary Ring","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg","caption":"Bronze lion-like Sanctuary Knocker bolted onto Durham Cathedral's heavy north oak door.","sourceTag":"Sanctuary Door","sourceMeta":"Durham Cathedral Sanctuary Knocker · CC BY 2.0","graphicIdx":3,"graphicPart":null,"startSec":73.44,"durSec":20.62,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"A fierce bronze lion clutches a worn metal ring on Durham Cathedral's oak door. Runaways gripping the Sanctuary Knocker gained 37 days of church safety. Meanwhile, market towns locked unfair bakers inside wooden stocks and pillories."},{"id":"b5","label":"6. Birth of Jury Rights","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg","caption":"Common Law judges, twelve-person juries, and Magna Carta still protect citizens today.","sourceTag":"Big Picture","sourceMeta":"Westminster Hall, London · CC BY-SA 2.0","graphicIdx":4,"graphicPart":null,"startSec":94.06,"durSec":20.65,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Beneath Westminster Hall's timber roof, medieval England reshaped justice. Harsh Forest Laws angered villagers, yet Common Law and twelve-person juries grew strong. June 1215 sealed fair trial rights forever."}]};
     const QC = [{"q":"Why did ordinary English peasants hate William the Conqueror's new 'Forest Laws'?","opts":["They banned hunting royal deer or gathering wood in reserved woods","They forced peasants to feed golden apples to horses","They opened free public parks inside every forest"],"ans":0,"fb":"Spot on! Hunting wild deer for food suddenly became 'poaching', carrying savage royal punishments."},{"q":"Which twin events in 1215 finally cemented twelve-person juries instead of painful church ordeals?","opts":["King Henry VIII built Pentonville Prison","Magna Carta guaranteed lawful trials AND the Pope banned priests from ordeals","Sir Robert Peel armed constables with fingerprints"],"ans":1,"fb":"Exactly right! Once priests stepped away from blessing hot iron in 1215, juries listening to evidence took over!"},{"q":"What did grabbing the bronze 'Sanctuary Knocker' on Durham Cathedral's oak door give a runaway?","opts":["A bag of silver wergild pennies","A permanent wooden stock in London market","Up to 37–40 days of Church protection before trial or exile"],"ans":2,"fb":"Brilliant answer! Watchmen sheltered the fugitive inside while the person decided whether to stand trial or leave Britain forever."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

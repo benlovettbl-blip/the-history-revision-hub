@@ -134,13 +134,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.35,
+          "durSec": 12.97,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Start our two-thousand-year detective journey in Roman Britain between AD 43 and 410. How did Romans judge crimes without any modern police force?"
+          "subtitle": "How did Romans judge crimes in Britain without police? Between AD 43 and 410, giant brick halls held busy town courts."
         },
         {
           "id": "b1",
@@ -148,19 +148,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg",
-          "caption": "Zooming onto towering Roman law hall arches modelled across Roman British towns.",
+          "caption": "Close-up of towering Roman law hall arches modelled across Roman British towns.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Roman Forum Basilica Ruins · CC BY 2.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.35,
-          "durSec": 13.74,
+          "startSec": 12.97,
+          "durSec": 17.33,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 18,
           "originY": 46,
-          "subtitle": "Look under those gigantic brick court arches! After AD 43, Rome brought Britain's first written law codes from the Twelve Tables, heard here by town magistrates."
+          "subtitle": "High brick arches soared above stone courtrooms across Roman towns. After AD 43, Rome brought Britain's first written laws from the Twelve Tables. Town magistrates listened to witnesses and settled disputes fairly."
         },
         {
           "id": "b2",
@@ -173,14 +173,14 @@
           "sourceMeta": "HistoryStep Justice Map",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 28.09,
-          "durSec": 13.68,
+          "startSec": 30.3,
+          "durSec": 15.76,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 54,
-          "subtitle": "Our map traces crime and punishment right across Britain! Today we start in western Bath before travelling onwards to Durham, London, and Leicester over two thousand years."
+          "subtitle": "Britain's crime story stretches across two thousand years. Our journey begins in Roman Bath. Later stops reach Runnymede, Durham, London, and Leicester, where DNA science changed policing forever."
         },
         {
           "id": "b3",
@@ -193,14 +193,14 @@
           "sourceMeta": "Roman Bronze Steelyard Beam · CC BY-SA 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 41.77,
-          "durSec": 15.01,
+          "startSec": 46.06,
+          "durSec": 18.75,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 30,
           "originY": 50,
-          "subtitle": "Bronzes like this checked market weights while vigiles watched for night fires! Yet with zero police, robbed citizens had to catch thieves themselves — and slaves faced harsher whipping."
+          "subtitle": "Roman bronze beam scales checked market weights, while vigiles watched for night fires. Still, no police hunted thieves, so victims caught criminals themselves. Rich citizens paid fines, yet enslaved workers faced harsh whipping."
         },
         {
           "id": "b4",
@@ -213,14 +213,14 @@
           "sourceMeta": "Roman Baths Collection, Bath · CC BY-SA 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 56.78,
-          "durSec": 16.08,
+          "startSec": 64.81,
+          "durSec": 19.97,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "subtitle": "When thieves vanished unseen in steaming Aquae Sulis, angry bathers scratched names onto lead sheets like this! They tossed curses into Sulis Minerva's spring for divine revenge."
+          "subtitle": "What happened when thieves slipped away in Aquae Sulis, today's Bath? Angry bathers scratched curses onto thin lead sheets. Over 130 tablets went into Sulis Minerva's sacred spring, begging the goddess for revenge."
         },
         {
           "id": "b5",
@@ -233,14 +233,14 @@
           "sourceMeta": "Roman Forum Basilica Ruins · CC BY 2.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 72.86,
-          "durSec": 16.78,
+          "startSec": 84.78,
+          "durSec": 16.15,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across that vaulted stone forum! Rome gave Britain clear written law codes and courtrooms. Yet unequal rank and Bath's curses showed justice still had far to grow."
+          "subtitle": "Rome planted clear written laws inside stone town courts across Britain. Yet unequal ranks and Bath's 130 curses show justice still had far to grow."
         }
       ],
       "quickCheck": [
@@ -275,8 +275,8 @@
           "fb": "Right answer! Social rank heavily decided Roman punishments even under written law codes."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l01_cinema.mp3?v=cd464cfd",
-      "durationSec": 89.6
+      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l01_cinema.mp3?v=69e3167b",
+      "durationSec": 100.9
     },
     {
       "lessonId": "lesson_2",
@@ -415,13 +415,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 12.77,
+          "durSec": 14.01,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Walk through an Anglo-Saxon village between AD 410 and 1066. Were Saxon laws clever community rules or frightening superstitions?"
+          "subtitle": "Between AD 410 and 1066, were Saxon laws fair rules or painful tests? Quiet thatched timber huts stood beside green village meadows."
         },
         {
           "id": "b1",
@@ -429,19 +429,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-          "caption": "Zooming onto quiet thatched village doors where ten-person tithings lived as neighbours.",
+          "caption": "Close-up of quiet thatched village doors where ten-person tithings lived as neighbours.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Reconstructed Anglo-Saxon Village · CC BY 3.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 12.77,
-          "durSec": 12.62,
+          "startSec": 14.01,
+          "durSec": 20.88,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 48,
           "originY": 52,
-          "subtitle": "Picture neighbours stepping out of these low wooden doorways! Every boy aged twelve joined a ten-person tithing, shouting the Hue and Cry whenever thieves struck."
+          "subtitle": "Low wooden doors opened straight onto muddy village paths. Without police or prisons, neighbours kept order together. Every boy aged twelve joined a ten-person tithing. When thieves ran, villagers shouted the Hue and Cry and gave chase."
         },
         {
           "id": "b2",
@@ -454,14 +454,14 @@
           "sourceMeta": "Portable Antiquities Scheme Silver Coins · CC BY-SA 2.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 25.39,
-          "durSec": 13.29,
+          "startSec": 34.89,
+          "durSec": 15.97,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 44,
-          "subtitle": "To halt bloody family revenge, King Alfred's law priced every injury in silver wergild! A Thane cost twelve hundred shillings, while a Ceorl farmer cost two hundred."
+          "originY": 38,
+          "subtitle": "Hammered silver pennies helped stop deadly family feuds. King Alfred's law priced every injury in silver wergild. A noble thane cost 1,200 shillings, while an ordinary ceorl farmer cost 200."
         },
         {
           "id": "b3",
@@ -474,14 +474,14 @@
           "sourceMeta": "West Stow Timber Reconstruction · CC BY-SA 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 38.68,
-          "durSec": 12.73,
+          "startSec": 50.86,
+          "durSec": 18.86,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 84,
-          "originY": 50,
-          "subtitle": "Village disputes went before local Hundred Courts where honest friends swore oaths. Only when witnesses deadlocked did priests use red-hot iron or cold water in Trial by Ordeal."
+          "originY": 46,
+          "subtitle": "Elders met at local Hundred Courts inside timber halls. Most arguments ended when honest neighbours swore oaths of truth. Only when witnesses deadlocked did priests hold Trial by Ordeal. Suspects carried hot iron or entered blessed water."
         },
         {
           "id": "b4",
@@ -494,14 +494,14 @@
           "sourceMeta": "Central Criminal Court Dome, London · CC BY-SA 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 51.41,
-          "durSec": 14.5,
+          "startSec": 69.72,
+          "durSec": 18.39,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 24,
           "originY": 44,
-          "subtitle": "Hold up modern scales of justice against Saxon villages! Paying peaceful wergild and policing together worked brilliantly — even though painful ordeals judged luck, not real evidence."
+          "subtitle": "A golden statue of Lady Justice holds balanced scales above London's Old Bailey. Weighing Saxon justice shows two sides. Tithings and peaceful wergild worked well, yet church ordeals trusted luck instead of proof."
         },
         {
           "id": "b5",
@@ -514,14 +514,14 @@
           "sourceMeta": "Reconstructed Anglo-Saxon Village · CC BY 3.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 65.91,
-          "durSec": 16.96,
+          "startSec": 88.11,
+          "durSec": 15.96,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Step back above those peaceful thatched cottages! Anglo-Saxon justice blended smart neighbour tithings and peacemaking silver wergild with superstitious last-resort church ordeals."
+          "subtitle": "Across Saxon villages, neighbours kept streets safe without paid police. Smart tithings and silver wergild stopped feuds, even though painful ordeals lingered until 1215."
         }
       ],
       "quickCheck": [
@@ -556,8 +556,8 @@
           "fb": "Exactly right! Most cases ended peacefully with sworn character oaths; painful iron or water tests happened only in deadlocked trials."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l02_cinema.mp3?v=97c24e05",
-      "durationSec": 82.9
+      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l02_cinema.mp3?v=df7ec615",
+      "durationSec": 104.1
     },
     {
       "lessonId": "lesson_3",
@@ -598,7 +598,7 @@
           "date": "William I Rules",
           "kicker": "CROWN FORESTS & COURTS",
           "num": "Forest Laws",
-          "sub": "Peasants saw **harsh new forest crimes**, yet King John kept tithing groups",
+          "sub": "Peasants saw **harsh new forest crimes**, yet kings kept tithing groups",
           "tone": "gold",
           "bullets": [
             "**Poaching Crime:** hungry villagers risked mutilation even for taking **royal deer or firewood**",
@@ -691,13 +691,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.09,
+          "durSec": 15.44,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Look up beneath Westminster Hall's ancient oak beams between 1066 and 1485. How did harsh Norman rulers and travelling royal judges birth the English jury trial?"
+          "subtitle": "Between 1066 and 1485, how did medieval rulers birth the English jury? High in Westminster Hall, oak angels guard England's royal courts."
         },
         {
           "id": "b1",
@@ -705,19 +705,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
-          "caption": "Zooming onto the carved oak shield bearing lions and fleurs-de-lis inside England's oldest royal court hall.",
+          "caption": "Close-up of the carved oak shield bearing lions and fleurs-de-lis inside England's oldest royal court hall.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Westminster Hall, London · CC BY-SA 2.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.09,
-          "durSec": 14.02,
+          "startSec": 15.44,
+          "durSec": 18.52,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 42,
           "originY": 62,
-          "subtitle": "Zoom onto that royal shield carved into golden oak! Kings kept Saxon tithings after 1066, yet pulled power — and court silver fines — straight into royal courts."
+          "subtitle": "Royal lions and lilies shine across a carved golden shield. After 1066, Norman kings kept village tithings to catch thieves. Yet they pulled courts under royal control and took heavy silver fines for the Crown."
         },
         {
           "id": "b2",
@@ -730,14 +730,14 @@
           "sourceMeta": "New Forest Oak Woodland · CC BY 2.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 30.11,
-          "durSec": 13.82,
+          "startSec": 33.96,
+          "durSec": 18.18,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 44,
-          "subtitle": "William the Conqueror reserved huge woodlands like the New Forest solely for royal deer! Under hated Forest Laws, even starving villagers poaching venison risked terrible penalties."
+          "subtitle": "Wild fallow deer roamed beneath ancient oak trees in the New Forest. William the Conqueror saved huge woods solely for royal hunts. Hated Forest Laws punished hungry deer poachers, while villages paid Murdrum fines."
         },
         {
           "id": "b3",
@@ -750,14 +750,14 @@
           "sourceMeta": "Magna Carta, British Library",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 43.93,
-          "durSec": 15.8,
+          "startSec": 52.15,
+          "durSec": 21.29,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Henry II sent circuit judges nationwide building Common Law and twelve-person juries. In 1215, Magna Carta promised fair trials just as the Pope banned painful church ordeals!"
+          "subtitle": "Latin ink lines fill the vellum parchment of Magna Carta. Earlier in 1154, Henry II built one Common Law with twelve-person juries. In June 1215, Magna Carta promised lawful trials as the Pope banned church ordeals."
         },
         {
           "id": "b4",
@@ -770,14 +770,14 @@
           "sourceMeta": "Durham Cathedral Sanctuary Knocker · CC BY 2.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 59.73,
-          "durSec": 14.07,
+          "startSec": 73.44,
+          "durSec": 20.62,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 48,
           "originY": 48,
-          "subtitle": "Notice the worn bronze ring hanging inside these fierce jaws! Any fugitive grabbing Durham's Sanctuary Knocker gained thirty-seven days of safety before choosing trial or leaving England."
+          "subtitle": "A fierce bronze lion clutches a worn metal ring on Durham Cathedral's oak door. Runaways gripping the Sanctuary Knocker gained 37 days of church safety. Meanwhile, market towns locked unfair bakers inside wooden stocks and pillories."
         },
         {
           "id": "b5",
@@ -790,14 +790,14 @@
           "sourceMeta": "Westminster Hall, London · CC BY-SA 2.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 73.8,
-          "durSec": 16.53,
+          "startSec": 94.06,
+          "durSec": 20.65,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across Westminster Hall's towering ceiling! Despite harsh Forest Laws, medieval England swapped hot-iron ordeals for Common Law judges, twelve-person juries, and Magna Carta."
+          "subtitle": "Beneath Westminster Hall's timber roof, medieval England reshaped justice. Harsh Forest Laws angered villagers, yet Common Law and twelve-person juries grew strong. June 1215 sealed fair trial rights forever."
         }
       ],
       "quickCheck": [
@@ -832,8 +832,8 @@
           "fb": "Brilliant answer! Watchmen sheltered the fugitive inside while the person decided whether to stand trial or leave Britain forever."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l03_cinema.mp3?v=f333569a",
-      "durationSec": 90.3
+      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l03_cinema.mp3?v=211ea558",
+      "durationSec": 114.7
     },
     {
       "lessonId": "lesson_4",
@@ -977,13 +977,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.26,
+          "durSec": 14.89,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Fly above the Tower of London between 1485 and 1736. Why did Tudor and Stuart rulers react so fiercely against beggars, plotters, and accused witches?"
+          "subtitle": "Between 1485 and 1736, why did Tudor and Stuart rulers punish suspects so fiercely? Stone walls of the Tower of London overlook the River Thames."
         },
         {
           "id": "b1",
@@ -991,19 +991,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
-          "caption": "Zooming tightly onto the stone White Tower keep surrounded by fortified walls.",
+          "caption": "Close-up of the stone White Tower keep surrounded by fortified walls.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Tower of London Aerial View · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.26,
-          "durSec": 16.19,
+          "startSec": 14.89,
+          "durSec": 20.26,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 52,
           "originY": 34,
-          "subtitle": "Look closely at that pale White Tower keep! Still lacking any police, monarchs feared beggars, rebellions, and plots — answering with harsh 1601 Poor Laws and treason trials."
+          "subtitle": "High inside the fortress rises the pale stone White Tower keep. Still without police, monarchs feared beggars, plots, and unrest. Elizabeth I's 1601 Poor Law fed sick locals, yet whipped homeless wandering beggars."
         },
         {
           "id": "b2",
@@ -1016,14 +1016,14 @@
           "sourceMeta": "Ashmolean Museum, Oxford",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 32.45,
-          "durSec": 18.38,
+          "startSec": 35.15,
+          "durSec": 24.01,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 50,
           "originY": 54,
-          "subtitle": "On 4 November 1605, guards following the Monteagle Letter caught Guy Fawkes holding this very iron lantern! Thirty-six gunpowder barrels stood stacked beside him, bringing brutal High Treason."
+          "subtitle": "A dark iron lantern survived the famous plot of 1605. Warned by the Monteagle Letter, guards searched cellars under Parliament on 4 November. They caught Guy Fawkes beside 36 gunpowder barrels, bringing harsh High Treason sentences."
         },
         {
           "id": "b3",
@@ -1036,14 +1036,14 @@
           "sourceMeta": "Leominster Priory, Herefordshire · CC BY-SA 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 50.83,
-          "durSec": 13.79,
+          "startSec": 59.16,
+          "durSec": 20.2,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 32,
           "originY": 74,
-          "subtitle": "Outside the capital, towns used public shaming like Leominster's long wooden ducking stool! Cheating brewers and quarrelsome neighbours faced dunking while crowds watched."
+          "subtitle": "In market towns, wooden shaming tools punished minor offences in public. At Leominster, a wheeled ducking stool lowered cheating brewers and noisy quarrellers toward pond water. Elsewhere, market pillories locked a prisoner's head and hands before watching crowds."
         },
         {
           "id": "b4",
@@ -1056,14 +1056,14 @@
           "sourceMeta": "Daniel Defoe in the Pillory Engraving · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 64.62,
-          "durSec": 17.75,
+          "startSec": 79.36,
+          "durSec": 21.82,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 44,
           "originY": 32,
-          "subtitle": "Wartime panic in 1645 fuelled tragic witch hunts led by Matthew Hopkins! Thankfully, growing 1660 science and strict judges defeated superstition — outlawing witch trials forever in 1736."
+          "subtitle": "Crowds cheered and tossed flowers at writer Daniel Defoe in a London pillory. Yet fear ruled during 1645 war panic, when Matthew Hopkins led tragic witch hunts. Soon, 1660 science demanded real proof, ending witch trials in 1736."
         },
         {
           "id": "b5",
@@ -1076,14 +1076,14 @@
           "sourceMeta": "Tower of London Aerial View · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 82.37,
-          "durSec": 17.23,
+          "startSec": 101.18,
+          "durSec": 19.79,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back across the winding River Thames! Early modern rulers whipped jobless vagabonds and crushed 1605 treason, yet scientific reason finally drove witchcraft trials out of court."
+          "subtitle": "Beside the winding River Thames, fear shaped early modern laws. Rulers split the poor in 1601 and crushed the 1605 plot. Later, growing science finally ended witchcraft trials in 1736."
         }
       ],
       "quickCheck": [
@@ -1118,8 +1118,8 @@
           "fb": "Brilliant answer! Once doctors and scientists demanded real evidence instead of superstition, witch hunts collapsed and the 1736 Act banned trials."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l04_cinema.mp3?v=c1191ebc",
-      "durationSec": 99.6
+      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l04_cinema.mp3?v=baea65b0",
+      "durationSec": 121
     },
     {
       "lessonId": "lesson_5",
@@ -1253,13 +1253,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.77,
+          "durSec": 15.63,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Look at these faraway red-brick prison ruins in Tasmania between 1700 and 1820. Why did Britain pass over two hundred hanging laws — and why did juries reject them?"
+          "subtitle": "Between 1700 and 1820, why did Britain pass over 220 hanging laws? Red-brick prison ruins at Port Arthur overlook quiet green hills in Tasmania."
         },
         {
           "id": "b1",
@@ -1267,19 +1267,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
-          "caption": "Zooming onto empty arched brickwork inside the Port Arthur convict penitentiary.",
+          "caption": "Close-up of weathered arched brickwork inside the Port Arthur convict penitentiary.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Port Arthur Penal Site, Tasmania · CC BY-SA 3.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.77,
-          "durSec": 14.34,
+          "startSec": 15.63,
+          "durSec": 15.86,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 52,
           "originY": 48,
-          "subtitle": "Look through those weathered brick arches half a world from London! Still refusing to pay for police, Georgian MPs tried ruling by sheer gallows terror under the Bloody Code."
+          "subtitle": "Empty brick arches stand halfway round the world from London. Georgian MPs still refused to pay taxes for police. Instead, they passed the Bloody Code, hoping harsh gallows laws would scare thieves away."
         },
         {
           "id": "b2",
@@ -1292,14 +1292,14 @@
           "sourceMeta": "Polperro Coastline, Cornwall · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 30.11,
-          "durSec": 15.04,
+          "startSec": 31.49,
+          "durSec": 18.64,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 54,
-          "subtitle": "Sky-high import taxes on tea and silk fuelled daring Cornish smugglers into hidden coves like Polperro! Meanwhile mounted highwaymen with pistols robbed carriages along dark roads."
+          "subtitle": "Steep rocky cliffs shelter Polperro's cove along the Cornish coast. High taxes on tea and silk pushed smuggling gangs ashore at night. Inland, mounted highwaymen robbed slow coaches along dark country roads."
         },
         {
           "id": "b3",
@@ -1312,14 +1312,14 @@
           "sourceMeta": "Georgian Flintlock Pistol Collection",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 45.15,
-          "durSec": 13.06,
+          "startSec": 50.13,
+          "durSec": 20.08,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 38,
           "originY": 48,
-          "subtitle": "MPs made over two hundred offences punishable by death — even stealing five shillings! Instead, kind English juries often declared stolen goods worth less just to save lives."
+          "subtitle": "Silver patterns gleam along a highwayman's flintlock pistol. Parliament made over 220 crimes punishable by death, even stealing five shillings. Yet merciful twelve-person juries often undervalued stolen goods to save lives."
         },
         {
           "id": "b4",
@@ -1332,14 +1332,14 @@
           "sourceMeta": "Deptford Prison Hulk Painting · CC BY-SA 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 58.21,
-          "durSec": 17.96,
+          "startSec": 70.21,
+          "durSec": 22.43,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 52,
           "originY": 56,
-          "subtitle": "Rotting ship hulks packed convicts before transporting over 160,000 people to Australia! At home in 1817, Elizabeth Fry started Newgate Prison schools, proving kindness reformed prisoners better."
+          "subtitle": "Old dismasted warships anchored on the Thames as crowded prison hulks. Between 1787 and 1868, ships carried over 160,000 convicts to Australia. Back in 1817, Elizabeth Fry opened Newgate Prison schools, showing kindness reformed prisoners."
         },
         {
           "id": "b5",
@@ -1352,14 +1352,14 @@
           "sourceMeta": "Port Arthur Penal Site, Tasmania · CC BY-SA 3.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 76.17,
-          "durSec": 16.69,
+          "startSec": 92.64,
+          "durSec": 14.55,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back above Port Arthur's quiet bay! Merciful juries refusing the Bloody Code alongside Elizabeth Fry's Newgate classrooms finally forced Britain to build modern fair policing."
+          "subtitle": "Above Port Arthur's bay, brick walls recall Britain's harsh past. Reluctant juries rejected the Bloody Code, while Elizabeth Fry proved prison schools worked better."
         }
       ],
       "quickCheck": [
@@ -1394,8 +1394,8 @@
           "fb": "Wonderful answer! Elizabeth Fry proved education and dignity changed lives far better than neglect and chains."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l05_cinema.mp3?v=0cbf69ac",
-      "durationSec": 92.9
+      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l05_cinema.mp3?v=21db2e85",
+      "durationSec": 107.2
     },
     {
       "lessonId": "lesson_6",
@@ -1534,13 +1534,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 16.05,
+          "durSec": 15.42,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Stand outside London's grand Royal Courts of Justice from 1829 right to today! How have trained police, reformed prisons, and science transformed British justice?"
+          "subtitle": "Since 1829, how have police, prisons, and science transformed British justice? Grand stone towers rise above London's Royal Courts of Justice."
         },
         {
           "id": "b1",
@@ -1548,19 +1548,19 @@
           "speaker": "Close Eye",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
-          "caption": "Zooming onto the carved stone spire and rose window above The Strand court entrance.",
+          "caption": "Close-up of the carved stone spire and rose window above The Strand court entrance.",
           "sourceTag": "Close Eye",
           "sourceMeta": "Royal Courts of Justice, London",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 16.05,
-          "durSec": 16.48,
+          "startSec": 15.42,
+          "durSec": 20.87,
           "isPullBack": false,
           "scale": 1.56,
           "driftScale": null,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Look up at that tall needle spire! In 1829, Sir Robert Peel finally gave London a thousand unarmed blue-coated police — winning public trust by preventing crime peacefully."
+          "subtitle": "A tall stone spire and rose window crown the court archway. In 1829, Sir Robert Peel gave London 1,000 unarmed blue-coated police. By 1856, Bobbies worked nationwide, preventing crime peacefully with public trust."
         },
         {
           "id": "b2",
@@ -1568,19 +1568,19 @@
           "speaker": "Explorer",
           "voiceKey": "ks2_storyteller_male",
           "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-          "caption": "Victorian policeman's spinning wooden alarm rattle beside painted V.R. royal truncheons.",
+          "caption": "Nineteenth-century painted wooden police truncheons and alarm tool from Edinburgh.",
           "sourceTag": "Police Kit",
-          "sourceMeta": "Victorian Police Rattle and Truncheons · CC BY-SA 3.0",
+          "sourceMeta": "Victorian Police Truncheons & Alarm · CC BY-SA 3.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 32.53,
-          "durSec": 16.64,
+          "startSec": 36.29,
+          "durSec": 19.95,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 30,
           "originY": 52,
-          "subtitle": "Early Bobbies wore blue instead of military red and carried just a clacking wooden rattle and truncheon! Meanwhile, harsh 1842 solitary prisons later gave way to ending hanging in 1965."
+          "subtitle": "Painted wooden truncheons and a police alarm tool show early street kit. Bobbies wore peaceful blue coats, never military red. Meanwhile, Pentonville's silent 1842 prison cells slowly gave way to ending murder hangings in 1965."
         },
         {
           "id": "b3",
@@ -1593,14 +1593,14 @@
           "sourceMeta": "Forensic DNA Laboratory Archive · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 49.17,
-          "durSec": 17.11,
+          "startSec": 56.24,
+          "durSec": 19.68,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 46,
           "originY": 54,
-          "subtitle": "By 1901 Scotland Yard matched inked fingerprints instead of guessing! In 1984 at Leicester University, Sir Alec Jeffreys discovered DNA profiling — catching criminals and clearing innocent suspects."
+          "subtitle": "Pipettes and glowing gel trays help modern forensic scientists test tiny clues. Scotland Yard matched fingerprints by 1901, and 999 calls began in 1937. In 1984 at Leicester, Sir Alec Jeffreys discovered DNA profiling."
         },
         {
           "id": "b4",
@@ -1613,14 +1613,14 @@
           "sourceMeta": "Old Bailey Dome, London · CC BY-SA 3.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 66.28,
-          "durSec": 16.01,
+          "startSec": 75.92,
+          "durSec": 21.08,
           "isPullBack": false,
           "scale": 1,
           "driftScale": 1.13,
           "originX": 24,
           "originY": 44,
-          "subtitle": "Even while modern detectives tackle online cyber-crime, Lady Justice still holds balanced scales! Today's courts join medieval twelve-person juries and unarmed policing with precise DNA forensics."
+          "subtitle": "High above the Old Bailey, Lady Justice still holds balanced golden scales. Modern detectives also tackle online cyber-crime with scientific proof. Today's courts join 1215 juries and 1829 policing with 1984 DNA."
         },
         {
           "id": "b5",
@@ -1633,14 +1633,14 @@
           "sourceMeta": "Royal Courts of Justice, London",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 82.29,
-          "durSec": 18.5,
+          "startSec": 97,
+          "durSec": 17.23,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Pull back along London's busy Strand! Two thousand years replaced Bath curses and hot-iron guesswork with unarmed Bobbies, twelve-person juries, and microscopic DNA truth."
+          "subtitle": "Outside London's Royal Courts, two thousand years of justice come together. Britain moved from Bath curses and hot iron to Bobbies, juries, and DNA truth."
         }
       ],
       "quickCheck": [
@@ -1675,8 +1675,8 @@
           "fb": "Exactly right! In 1965 Britain ended executions for murder, focusing prisons more on education and rehabilitation."
         }
       ],
-      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l06_cinema.mp3?v=79fd721f",
-      "durationSec": 100.8
+      "audio": "/audio/visual_sheets/ks2_crime_and_punishment/l06_cinema.mp3?v=15ebf983",
+      "durationSec": 114.2
     }
   ]
 }
