@@ -475,13 +475,29 @@
     .m-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
     .m-body { padding: 11px 13px; font-size: 12.6px; line-height: 1.48; color: #1e293b; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; overflow: hidden; }
     .mat-grid.is-4-card .m-body { padding: 13px 16px; font-size: 14.4px; line-height: 1.54; }
-    .m-body strong { font-weight: 800; background: #fef9c3; padding: 0 2px; border-radius: 2px; }
+    .m-body strong, .m-body b {
+      font-weight: 800; background: #fef9c3; padding: 0 3px; border-radius: 3px;
+      display: inline; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    }
     body.qs-blanks-active .qs-blank {
-      background: #fef3c7 !important; color: #92400e !important; border: 1.5px dashed #d97706;
-      border-radius: 4px; padding: 0 5px; font-weight: 800; cursor: pointer; display: inline-block; line-height: 1.28;
+      background: #fef3c7 !important; color: #92400e !important;
+      outline: 1.5px dashed #d97706; outline-offset: -0.5px;
+      border-radius: 3px; cursor: pointer; user-select: none;
+    }
+    body.qs-blanks-active .qs-blank:not(.is-rev) .qs-w-rest {
+      color: transparent !important;
+      background-image: radial-gradient(circle, #d97706 1.15px, transparent 1.3px);
+      background-size: 5px 3px;
+      background-repeat: repeat-x;
+      background-position: left calc(100% - 2px);
     }
     body.qs-blanks-active .qs-blank.is-rev {
-      background: #dcfce7 !important; color: #166534 !important; border: 1.5px solid #16a34a;
+      background: #dcfce7 !important; color: #166534 !important;
+      outline: 1.5px solid #16a34a; outline-offset: -0.5px;
+    }
+    body.qs-blanks-active .qs-blank.is-rev .qs-w-rest {
+      color: inherit !important;
+      background-image: none;
     }
     .mat-bot {
       background: #eff6ff; border: 1.5px solid #1e3a8a; border-left-width: 5px; border-radius: 8px;
@@ -730,7 +746,7 @@
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
           <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
           <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 17</button>
-          <button type="button" class="tb-btn" id="btn-sheet-test-me" style="background:rgba(16,185,129,0.2); border-color:rgba(52,211,153,0.55); color:#a7f3d0;" onclick="toggleSheetTestMe()">🧠 Test Me</button>
+          <button type="button" class="tb-btn" id="btn-sheet-test-me" style="background:rgba(16,185,129,0.2); border-color:rgba(52,211,153,0.55); color:#a7f3d0; min-width:104px; justify-content:center; text-align:center; display:inline-flex; align-items:center; gap:4px;" onclick="toggleSheetTestMe()">🧠 Test Me</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
           <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
@@ -785,47 +801,53 @@
     `).join('');
 
     let sheetTestMeOn = false;
-    function makeSheetBlankCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
-      return String(str || '').trim().split(/\s+/).filter(Boolean).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        if (/^\d/.test(core)) {
-          const pct = core.endsWith('%') ? '%' : '';
-          if (core.length === 1) return pre + '?' + post;
-          return pre + core[0] + '•••' + pct + post;
-        }
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
+    function escBlankHtml(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
+
+    function prepareSheetBlanks() {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+      const terms = document.querySelectorAll('#mat-grid .m-body strong, #mat-grid .m-body b');
+      terms.forEach((el) => {
+        if (el.dataset.blankReady) return;
+        el.dataset.blankReady = '1';
+        el.classList.add('qs-blank');
+        el.setAttribute('role', 'button');
+        el.setAttribute('tabindex', '0');
+        const parts = String(el.textContent || '').split(/(\s+)/);
+        el.innerHTML = parts.map((part) => {
+          if (!part || /^\s+$/.test(part)) return part;
+          const m = part.match(/^([^A-Za-z0-9]*)([A-Za-z0-9])([A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9]*)$/);
+          if (!m) return escBlankHtml(part);
+          const pre = m[1], first = m[2], rest = m[3], post = m[4];
+          const core = first + rest;
+          if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) {
+            return escBlankHtml(part);
+          }
+          if (!rest && /^\d$/.test(first)) {
+            return escBlankHtml(pre) + '<span class="qs-w-rest">' + escBlankHtml(first) + '</span>' + escBlankHtml(post);
+          }
+          if (!rest) return escBlankHtml(part);
+          return escBlankHtml(pre) + '<span class="qs-w-first">' + escBlankHtml(first) + '</span><span class="qs-w-rest">' + escBlankHtml(rest) + '</span>' + escBlankHtml(post);
+        }).join('');
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            e.stopPropagation();
+            if (!document.body.classList.contains('qs-blanks-active')) return;
+            el.classList.toggle('is-rev');
+          }
+        });
+      });
+    }
+    prepareSheetBlanks();
 
     function toggleSheetTestMe() {
       const btn = document.getElementById('btn-sheet-test-me');
-      const terms = document.querySelectorAll('#mat-grid .m-body strong, #mat-grid .m-body b');
-      terms.forEach((el) => {
-        if (!el.dataset.orig) {
-          el.dataset.orig = el.textContent;
-          el.classList.add('qs-blank');
-          el.setAttribute('role', 'button');
-          el.setAttribute('tabindex', '0');
-          el.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              e.stopPropagation();
-              if (!document.body.classList.contains('qs-blanks-active')) return;
-              const rev = el.classList.toggle('is-rev');
-              el.textContent = rev ? el.dataset.orig : makeSheetBlankCue(el.dataset.orig);
-            }
-          });
-        }
-      });
       sheetTestMeOn = !sheetTestMeOn;
       document.body.classList.toggle('qs-blanks-active', sheetTestMeOn);
-      terms.forEach((el) => {
+      document.querySelectorAll('#mat-grid .qs-blank').forEach((el) => {
         el.classList.remove('is-rev');
-        el.textContent = sheetTestMeOn ? makeSheetBlankCue(el.dataset.orig) : el.dataset.orig;
       });
       if (btn) {
         if (sheetTestMeOn) {
@@ -848,8 +870,7 @@
         if (blank) {
           ev.stopPropagation();
           ev.preventDefault();
-          const rev = blank.classList.toggle('is-rev');
-          blank.textContent = rev ? blank.dataset.orig : makeSheetBlankCue(blank.dataset.orig);
+          blank.classList.toggle('is-rev');
         }
         return;
       }
