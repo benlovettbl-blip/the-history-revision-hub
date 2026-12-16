@@ -1,0 +1,2615 @@
+{
+  "unitId": "second_british_empire",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Naval Supremacy & Portsmouth",
+      "label": "Engines of Empire: Mercantilism, Naval Supremacy & Portsmouth Dockyard",
+      "takeaway": "Closed mercantilist Navigation Acts, Nelson’s 1805 Trafalgar victory, Portsmouth’s automated dockyard, and ironclads like HMS Warrior secured a century of British sea control.",
+      "cover": {
+        "title": "How Did Naval Power and Portsmouth Sustain Empire?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did mercantilism, sea battles, and Portsmouth Royal Dockyard build and hold the Second British Empire?",
+        "hookSub": "Navigation Acts, Trafalgar 1805, Marc Brunel’s 1803 block mills, HMS Warrior, and the 1889 Two-Power Standard.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Royal Navy warships anchored at Portsmouth Harbour, 18th-century oil painting",
+        "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Mercantilism & Trade",
+          "date": "1783–1815",
+          "top": {
+            "kicker": "PIVOT AFTER 1783 LOSS",
+            "title": "Strict Navigation Acts",
+            "sub": "Forced colonies to ship **sugar and cotton** only on **British ships**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CLOSED EMPIRE PROFITS",
+            "title": "Locked Out Foreign Rivals",
+            "sub": "Royal Navy patrols seized **French and Dutch** vessels trading directly",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Trafalgar Turning Point",
+          "date": "21 Oct 1805",
+          "kicker": "ADMIRAL LORD NELSON",
+          "num": "27 vs 33 Ships",
+          "sub": "**HMS Victory** pierced the allied line to win a century of **Pax Britannica**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · BOLD TWO-COLUMN ATTACK",
+              "title": "19 Enemy Ships Captured",
+              "sub": "Britain lost **zero vessels** off Cape Trafalgar",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · NELSON KILLED ON DECK",
+              "title": "Unchallenged Sea Lanes",
+              "sub": "Ended **French and Spanish** ocean rivalry for 100 years",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Portsmouth Industrial Engine",
+          "date": "1800–1850",
+          "kicker": "DOCKYARD MASS OUTPUT",
+          "num": "10,000+ Workers",
+          "sub": "**Marc Brunel’s 1803 steam block mills** forged **130,000** rigging pulleys yearly",
+          "tone": "gold",
+          "bullets": [
+            "**Ten operators** matched the output of **100 hand carvers**",
+            "Copper sheathing and **iron forges** protected hulls in **tropical seas**",
+            "Sailor **William Robinson** exposed **flogging and press-gangs** in 1836"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Ironclad Revolution",
+          "date": "1860",
+          "top": {
+            "kicker": "FRENCH CHALLENGE (1859)",
+            "num": "4.5-Inch Armour",
+            "sub": "**HMS Warrior** bolted wrought iron over **18 inches of teak**",
+            "tone": "blue"
+          },
+          "pill": "SO",
+          "bottom": {
+            "kicker": "NEW NAVAL ERA",
+            "title": "Wooden Warships Obsolete",
+            "sub": "Twin **steam engines** and iron plates outran and outfought oak fleets",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Victorian Deterrence",
+          "date": "1889",
+          "top": {
+            "kicker": "GERMAN, FRENCH & RUSSIAN FLEETS",
+            "title": "£21.5m Naval Defence Act",
+            "sub": "Westminster ordered **dozens of steel battleships** to guard sea lanes",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "TWO-POWER STANDARD",
+            "title": "Match Next Two Navies Combined",
+            "sub": "Turned maritime dominance into **British law** and sparked an **arms race**",
+            "tone": "indigo"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Engines of Sea Rule",
+          "date": "1783–1889",
+          "rows": [
+            {
+              "kicker": "1 · CLOSED TRADE & TRAFALGAR",
+              "title": "Navigation Laws & 1805 Victory",
+              "sub": "Protected **colonial markets** and smashed rival European fleets",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · PORTSMOUTH BLOCK MILLS",
+              "title": "10,000+ Workers Built Fleets",
+              "sub": "**Marc Brunel’s assembly line** kept distant warships supplied",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · IRONCLADS & 1889 LAW",
+              "title": "HMS Warrior & Two-Power Act",
+              "sub": "Iron armour and **£21.5m** budgets held oceans into the 1900s",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1783–1889",
+          "cards": [
+            {
+              "kicker": "FORCE NOT FREE TRADE",
+              "title": "Laws & Gunboats Ruled Trade",
+              "sub": "**Navigation Acts** and naval patrols forced profits toward **London**",
+              "stat": "PAX BRITANNICA",
+              "tone": "gold"
+            },
+            {
+              "kicker": "INDUSTRIAL LAND BASE",
+              "title": "Portsmouth Kept Ships Sailed",
+              "sub": "**10,000+ dockyard staff** built the world’s first assembly lines",
+              "stat": "130,000 BLOCKS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "HIDDEN HUMAN COST",
+              "title": "Lower-Deck Sailors & Colonies",
+              "sub": "Naval glory masked **harsh naval discipline** and **colonial toil**",
+              "stat": "GLOBAL REACH",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Britain Pivots East",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+          "caption": "Royal Navy warships under sail and anchor off Portsmouth Harbour.",
+          "sourceTag": "PORTSMOUTH · 1783–1889",
+          "sourceMeta": "Royal Navy Maritime Base",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.38,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Britain and global seas, 1783 to 1889. After losing the Thirteen American Colonies in 1783, ministers turned east. How did naval power and Portsmouth sustain the Second British Empire?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Mercantilism & Navigation Acts",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+          "caption": "Strict Navigation Acts locked colonial trade to British vessels sailing from bases like Portsmouth.",
+          "sourceTag": "CLOSED TRADE · 1783–1815",
+          "sourceMeta": "Mercantilism & Navigation Acts",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.38,
+          "durSec": 14.81,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Strict Navigation Acts enforced a closed system called mercantilism. Colonies had to ship sugar, cotton, and timber only to British ports on British ships. Royal Navy patrols seized French or Dutch vessels, pouring gold into London."
+        },
+        {
+          "id": "b2",
+          "label": "3. Nelson Wins at Trafalgar (1805)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/first_fleet_portsmouth_1787.jpg",
+          "caption": "William Bradley’s 1787 watercolour of an imperial convoy departing past the Needles off Portsmouth.",
+          "sourceTag": "GLOBAL CONVOYS · 1787–1805",
+          "sourceMeta": "William Bradley · State Library NSW",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 29.19,
+          "durSec": 17.26,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 60,
+          "subtitle": "Imperial trade routes depended on control at sea. On 21 October 1805 off Cape Trafalgar, Admiral Lord Nelson faced thirty-three French and Spanish ships with twenty-seven. He charged straight through enemy lines, taking nineteen ships without losing one.",
+          "midImage": "/images/east_india_house.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "East India House in London, hub of corporate monopolies guarded by British fleets.",
+          "midSourceTag": "LEADENHALL STREET · 1802",
+          "midSourceMeta": "East India House in London"
+        },
+        {
+          "id": "b3",
+          "label": "4. Trafalgar & Pax Britannica",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/battle_of_trafalgar_turner.jpg",
+          "caption": "J. M. W. Turner’s painting of HMS Victory breaking the allied line off Cape Trafalgar.",
+          "sourceTag": "TRAFALGAR · 21 OCT 1805",
+          "sourceMeta": "National Maritime Museum · Greenwich",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 46.45,
+          "durSec": 14.26,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "A musket ball killed Nelson on Victory’s deck, yet European sea rivalry ended for a century. That dominance launched Pax Britannica. Yet Britain’s ships stayed afloat only because massive factories on land kept them built and supplied."
+        },
+        {
+          "id": "b4",
+          "label": "5. Portsmouth Block Mills & Sailors",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/portsmouth_map.jpg",
+          "caption": "Admiralty survey plan showing the Great Basin, dry docks, and rope house at Portsmouth Royal Dockyard.",
+          "sourceTag": "PORTSMOUTH DOCKYARD · 1803",
+          "sourceMeta": "British Library Admiralty Plan",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 60.71,
+          "durSec": 19.19,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "Over 10,000 workers laboured inside Portsmouth Royal Dockyard. In 1803, Marc Brunel’s steam mills forged 130,000 pulley blocks yearly, letting ten workers match a hundred carvers. Yet sailor William Robinson exposed harsh floggings and press-gangs in 1836.",
+          "midImage": "/images/second_british_empire/museum_01_portsmouth_pulley_blocks.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Wooden naval pulley blocks mass-produced by Marc Brunel’s steam mills at Portsmouth.",
+          "midSourceTag": "BRUNEL BLOCKS · 1803",
+          "midSourceMeta": "Mass-produced pulley rigging blocks · CC BY 2.0"
+        },
+        {
+          "id": "b5",
+          "label": "6. HMS Warrior & Iron Armour (1860)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg",
+          "caption": "Archival 1860s broadside photograph of the wrought-iron steam warship HMS Warrior at anchor.",
+          "sourceTag": "HMS WARRIOR · 1860",
+          "sourceMeta": "Victorian Ironclad Revolution",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 79.9,
+          "durSec": 17.43,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Iron changed sea warfare when France built an armoured vessel in 1859. Britain launched HMS Warrior in 1860. Combining sails, twin steam engines, and 4.5-inch iron armour over eighteen inches of teak, she made wooden ships obsolete."
+        },
+        {
+          "id": "b6",
+          "label": "7. 1889 Two-Power Standard",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_sbe/sbe_l1_b4_royal_navy_spithead_fleet.jpg",
+          "caption": "Charles de Lacy’s 1897 print of armoured British battleships HMS Thunderer, Warspite, and Galatea.",
+          "sourceTag": "NAVAL ACT · 1889",
+          "sourceMeta": "Illustrated London News · 1897",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 97.33,
+          "durSec": 17.41,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "As Germany, France, and Russia laid down modern steel fleets, MPs passed the 1889 Naval Defence Act worth £21.5 million. Its Two-Power Standard mandated matching the next two navies combined, locking Europe into a fierce arms race.",
+          "midImage": "/images/upgraded/ks3-empire-gw/ind_l5_banner_reformed_house_of_commons_1833.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "The House of Commons chamber at Westminster, where MPs voted £21.5 million for battleships in 1889.",
+          "midSourceTag": "WESTMINSTER · 1889",
+          "midSourceMeta": "Parliament passes Naval Defence Act"
+        },
+        {
+          "id": "b7",
+          "label": "8. Global Reach & Three Engines",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
+          "caption": "Walter Crane’s 1886 Imperial Federation Map placing Britain at the centre of global steam routes.",
+          "sourceTag": "IMPERIAL MAP · 1886",
+          "sourceMeta": "Walter Crane · Boston Public Library",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 114.74,
+          "durSec": 16.56,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Weigh three pillars of British sea control. Navigation laws and Nelson’s victory guarded colonial trade lanes. Portsmouth’s 10,000 dockyard staff mass-produced parts. Then HMS Warrior and the 1889 Act held back European rivals.",
+          "compareImages": [
+            {
+              "src": "/images/battle_of_trafalgar_turner.jpg",
+              "label": "1805 TRAFALGAR",
+              "sub": "Nelson won sea mastery",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/second_british_empire/museum_01_portsmouth_pulley_blocks.jpg",
+              "label": "1803 BLOCK MILLS",
+              "sub": "Portsmouth mass output",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg",
+              "label": "1860 IRONCLAD",
+              "sub": "Armour & steam engines",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Force & Sail",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+          "caption": "Armed warships and industrial dockyards underpinned Britain’s nineteenth-century maritime reach.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Naval Supremacy & Trade",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 131.3,
+          "durSec": 15.07,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Britain’s Victorian empire never grew through peaceful free-market enterprise alone. Closed Navigation Acts, pressed sailors, and 130,000 Portsmouth blocks yearly kept gunboats ready across five oceans."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: To Bengal’s Looms",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+          "caption": "Portsmouth’s fleet-building power connected Britain’s docks straight to colonial extraction in India.",
+          "sourceTag": "VERDICT · NEXT STOP INDIA",
+          "sourceMeta": "Global Maritime Engine",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 146.37,
+          "durSec": 14.21,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Portsmouth dockyards and ironclad ships let a small island command trade across a quarter of the Earth. Next, we sail east to Bengal to see how armed trade devastated India’s weavers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did Marc Brunel’s 1803 steam block mills at Portsmouth Royal Dockyard transform naval power?",
+          "opts": [
+            "They mass-produced 130,000 interchangeable wooden pulley blocks a year, letting ten workers match a hundred hand carvers",
+            "They constructed wooden sailing hulls exclusively for French and Spanish ports",
+            "They abolished press-gang recruitment across all British merchant harbours"
+          ],
+          "ans": 0,
+          "fb": "Brunel’s steam block mills formed the world’s first industrial assembly line, keeping Royal Navy fleets rigged and repaired worldwide."
+        },
+        {
+          "q": "2. How did HMS Warrior (1860) make earlier wooden battleships obsolete overnight?",
+          "opts": [
+            "It carried wooden oarsmen rather than canvas sails or coal boilers",
+            "It combined twin steam engines with 4.5-inch wrought-iron armour bolted over solid teak that deflected cannon shells",
+            "It relied solely on merchant cargo tariffs rather than naval gunfire"
+          ],
+          "ans": 1,
+          "fb": "Warrior’s iron armour belt repelled heavy cannon fire while steam screw propulsion let her outrun wooden fleets."
+        },
+        {
+          "q": "3. What did the 1889 Naval Defence Act’s Two-Power Standard require in law?",
+          "opts": [
+            "Ending all colonial tariffs under the Navigation Acts",
+            "Cutting British ship numbers below German and Russian fleets",
+            "Keeping the Royal Navy battleship fleet at least equal to the next two largest foreign navies combined"
+          ],
+          "ans": 2,
+          "fb": "Backed by £21.5 million, the 1889 Act turned maritime supremacy into statute law against German, French, and Russian expansion."
+        }
+      ],
+      "audio": "/audio/visual_sheets/second_british_empire/l01_cinema.mp3?v=e1c97aa5",
+      "durationSec": 160.6
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "India’s Handloom Crisis",
+      "label": "The De-industrialisation of India: The Company & Handloom Crisis",
+      "takeaway": "Parliament’s Calico Acts, the 1765 Bengal Diwani tax seizure, and 70% tariffs vs duty-free Lancashire mill imports crushed India’s world-leading textile industry by 1850.",
+      "cover": {
+        "title": "How Did Company Rule Ruin India’s Textile Industry?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Britain turn the world’s greatest textile workshop into a captive buyer of Lancashire mill cloth?",
+        "hookSub": "Mughal muslin looms, the 1721 Calico Act, 1765 Bengal Diwani, weavers’ petitions, 70% border tariffs, and Dhaka’s collapse.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Garden Reach on the Hooghly River at Calcutta, Thomas Daniell · c. 1792",
+        "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "World Cloth Giant",
+          "date": "1650–1750",
+          "kicker": "MUGHAL INDIA TEXTILE SHARE",
+          "num": "Over 25%",
+          "sub": "Bengal and Gujarat artisans wove **silk, calico, and muslin** like “woven air”",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · SKILLED HANDLOOMS",
+              "title": "Unmatched Village Craft",
+              "sub": "A whole **Dhaka muslin sari** could slip through one **finger ring**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · SILVER INFLOW",
+              "title": "Europe Paid in Bullion",
+              "sub": "Indian buyers shunned rough wool, drawing **gold and silver** east",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Protectionism at Home",
+          "date": "1700–1721",
+          "top": {
+            "kicker": "1719 LONDON WEAVER RIOTS",
+            "title": "English Wool Makers Panicked",
+            "sub": "Protesters marched on Westminster as **printed cottons** swept shops",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "CALICO ACTS (1700 & 1721)",
+            "title": "MPs Banned Indian Prints",
+            "sub": "Shielded **British wool** while English inventors copied Indian spinning",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Tax Reversal & Protest",
+          "date": "1765–1775",
+          "top": {
+            "kicker": "1765 DIWANI TAX GRANT",
+            "num": "20m Bengalis Taxed",
+            "sub": "Company agents bought Indian cloth using **Bengal’s own taxes**",
+            "tone": "red"
+          },
+          "pill": "RESISTED",
+          "bottom": {
+            "kicker": "1775 WEAVERS’ PETITION",
+            "title": "Dhaka & Santipore Spoke Out",
+            "sub": "Artisans condemned **forced low prices** and armed Company guards",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Unfair Tariff Wall",
+          "date": "1800–1835",
+          "top": {
+            "kicker": "ENTRY INTO BRITAIN",
+            "title": "70% Tariff on Indian Cloth",
+            "sub": "Priced skilled **Bengal and Gujarat** weavers straight out of Europe",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "ENTRY INTO INDIA",
+            "title": "Duty-Free Lancashire Mills",
+            "sub": "Steam-spun **Manchester cotton** flooded village bazaars tariff-free",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "De-industrialisation",
+          "date": "1834–1850",
+          "kicker": "DHAKA POPULATION COLLAPSE",
+          "num": "150,000 → 30,000",
+          "sub": "Ruined weavers sold looms to farm **raw cotton** for Lancashire factories",
+          "tone": "red",
+          "bullets": [
+            "**Bentinck (1834)**: “The **bones of cotton weavers** bleach Indian plains”",
+            "Former cloth exporters forced into **landless poverty** in one lifetime"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "How India’s Cloth Trade Fell",
+          "date": "1700–1850",
+          "rows": [
+            {
+              "kicker": "1 · BAN (1700–1721)",
+              "title": "Calico Acts Barred Prints",
+              "sub": "Westminster protected home wool against **popular Indian cotton**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · TAX DRAIN (1765)",
+              "title": "Diwani Ended London Silver",
+              "sub": "**Shah Alam II’s** grant funded Company trade via peasant taxes",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · TARIFF TRAP (1800–1835)",
+              "title": "70% Duties vs Steam Mills",
+              "sub": "Emptied **Dhaka (150,000 to 30,000)** into raw-cotton farming",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1650–1850",
+          "cards": [
+            {
+              "kicker": "BEFORE COLONIAL TARIFFS",
+              "title": "World’s Cloth Superpower",
+              "sub": "Mughal artisans wove **25%+ of global cloth** and drew Europe’s silver",
+              "stat": "25% WORLD SHARE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "POLITICAL POWER SHIFT",
+              "title": "Rigged Rules Beat Handlooms",
+              "sub": "**Calico bans, Diwani taxes, and 70% tariffs** dismantled local guilds",
+              "stat": "70% BORDER TAX",
+              "tone": "red"
+            },
+            {
+              "kicker": "ECONOMIC REVERSAL",
+              "title": "Captive Buyer of Lancashire",
+              "sub": "De-industrialised India exported **raw fibre** to buy British cloth",
+              "stat": "BY 1850",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Calcutta’s River Trade",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
+          "caption": "Thomas Daniell’s c. 1792 view of Calcutta’s Garden Reach along the Hooghly River.",
+          "sourceTag": "CALCUTTA · 1650–1850",
+          "sourceMeta": "British Library · Daniell Aquatint",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.83,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 56,
+          "subtitle": "India and Lancashire, 1650 to 1850. Bengali looms once dressed kings across continents. How did East India Company rule shatter India’s world-leading textile industry?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Woven Air: Mughal Craft",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
+          "caption": "Merchant vessels anchored at Calcutta waiting to load Bengal silk and hand-spun muslin.",
+          "sourceTag": "MUGHAL WORKSHOP · 1650–1750",
+          "sourceMeta": "Over 25% of world cloth",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.83,
+          "durSec": 13.46,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 30,
+          "originY": 56,
+          "subtitle": "Poets called Bengal muslin woven air because a whole sari slipped through a finger ring. Before 1750, Mughal India wove over 25% of world cloth. European buyers paid in silver and gold coins."
+        },
+        {
+          "id": "b2",
+          "label": "3. Village Artisans & Chintz",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/bengal_weaver.jpg",
+          "caption": "Indian Company School gouache painting depicting a Bengali weaver working at his wooden handloom.",
+          "sourceTag": "HANDLOOM ARTISAN · WELLCOME",
+          "sourceMeta": "Village textile craftsmanship",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 25.29,
+          "durSec": 13.49,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 38,
+          "originY": 44,
+          "subtitle": "Family workshops across Bengal and Gujarat dyed bright calicoes and silk on wooden looms. Indian shoppers wanted little rough European wool. Silver kept flowing east into busy Indian river ports.",
+          "midImage": "/images/first_british_empire/museum_01_indian_palampore_chintz_met.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Coromandel Coast hand-painted cotton chintz palampore exported to European homes.",
+          "midSourceTag": "INDIAN CHINTZ · MET MUSEUM",
+          "midSourceMeta": "Hand-painted Tree of Life cotton"
+        },
+        {
+          "id": "b3",
+          "label": "4. 1700–1721 Calico Acts",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg",
+          "caption": "Fine Dhaka muslin jamdani sari woven by hand in Bengal (Metropolitan Museum of Art).",
+          "sourceTag": "DHAKA MUSLIN · MET CC0",
+          "sourceMeta": "Banned by Calico Acts",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 38.78,
+          "durSec": 16.57,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Washable Indian cottons undercut English wool in London shops. After 1719 weaver riots, MPs abandoned free trade. Parliament’s 1700 and 1721 Calico Acts banned printed Indian cloth while English engineers copied Indian spinning.",
+          "midImage": "/images/upgraded/ks3-empire-gw/ind_l5_banner_reformed_house_of_commons_1833.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "The House of Commons chamber where MPs passed protectionist trade laws shielding domestic wool.",
+          "midSourceTag": "WESTMINSTER · 1721",
+          "midSourceMeta": "Parliament shields British wool"
+        },
+        {
+          "id": "b4",
+          "label": "5. 1765 Diwani & Weavers’ Protest",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
+          "caption": "Benjamin West’s painting of Emperor Shah Alam II granting Bengal’s Diwani tax scroll to Robert Clive.",
+          "sourceTag": "ALLAHABAD · 1765",
+          "sourceMeta": "Diwani Tax Seizure · British Library",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 55.35,
+          "durSec": 19.81,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "In 1765, Robert Clive forced Mughal Emperor Shah Alam II to yield Bengal’s Diwani taxes. Agents taxed twenty million Bengalis to buy Indian cloth without silver. In 1775, Dhaka and Santipore weavers petitioned against forced low prices and armed guards.",
+          "midImage": "/images/first_british_empire/bengal_presidency_silver_rupee.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Company silver rupee struck in Bengal bearing Shah Alam II’s Persian inscription.",
+          "midSourceTag": "BENGAL RUPEE · BRITISH MUSEUM",
+          "midSourceMeta": "Tax coin under Company rule"
+        },
+        {
+          "id": "b5",
+          "label": "6. Lancashire Steam & 70% Tariffs",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_sbe/sbe_l2_b3_lancashire_power_loom_mill_1835.jpg",
+          "caption": "Thomas Allom’s 1835 engraving of power-loom weaving inside a steam-driven Lancashire cotton mill.",
+          "sourceTag": "LANCASHIRE MILL · 1835",
+          "sourceMeta": "Edward Baines Cotton History",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 75.16,
+          "durSec": 14.84,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.14,
+          "originX": 52,
+          "originY": 52,
+          "subtitle": "After 1800, Lancashire steam mills turned out millions of yards of cheap cotton. Westminster slapped a 70% tariff on Indian cloth entering Britain. Yet British factory cloth entered Indian bazaars almost duty-free by 1835.",
+          "midImage": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Manchester’s smoking mill skyline in 1852, fed by unequal imperial tariff walls.",
+          "midSourceTag": "COTTONOPOLIS · 1852",
+          "midSourceMeta": "William Wyld view of Manchester"
+        },
+        {
+          "id": "b6",
+          "label": "7. Dhaka Empties & Bentinck’s Minute",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_sbe/sbe_l2_b4_dacca_muslin_manufacture.jpg",
+          "caption": "John Forbes Watson’s 1866 plate recording the eight delicate stages of Dhaka muslin weaving.",
+          "sourceTag": "DHAKA LOOMS · 1834–66",
+          "sourceMeta": "Forbes Watson · Textile Survey",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 90,
+          "durSec": 18.58,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "One-sided duties caused harsh de-industrialisation. Bustling Dhaka fell from 150,000 people to under 30,000 as starving families sold looms. Even Governor-General William Bentinck admitted in 1834 that cotton weavers’ bones bleached Indian plains.",
+          "midImage": "/images/ks3_sbe/sbe_l2_b2_east_offering_riches_britannia_1778.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Spiridione Roma’s 1778 London ceiling painting celebrating Asian wealth delivered to Britannia.",
+          "midSourceTag": "EAST INDIA HOUSE · 1778",
+          "midSourceMeta": "Spiridione Roma ceiling painting"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Steps Reversing Trade",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
+          "caption": "1803 East India Company copper coin bearing English arms and Urdu inscription.",
+          "sourceTag": "COMPANY COIN · 1803",
+          "sourceMeta": "Museum Material Culture · CC0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 108.58,
+          "durSec": 18.99,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Follow three steps behind Bengal’s crisis. First, the 1721 Calico Act barred Indian prints from London. Next, 1765 Diwani taxes bought cloth without silver. Then 70% tariffs and steam mills hollowed out Dhaka from 150,000 to 30,000.",
+          "compareImages": [
+            {
+              "src": "/images/bengal_weaver.jpg",
+              "label": "1650–1750 CRAFT",
+              "sub": "25%+ of world cloth",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
+              "label": "1765 DIWANI",
+              "sub": "Taxes replaced London silver",
+              "tone": "red"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l2_b3_lancashire_power_loom_mill_1835.jpg",
+              "label": "1800–35 MILLS",
+              "sub": "70% tax vs steam looms",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Captive Supplier",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
+          "caption": "Once the world’s cloth exporter, Bengal was pushed into growing raw crops for British factories.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Bengal De-industrialisation",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 127.57,
+          "durSec": 11.83,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 56,
+          "subtitle": "Indian artisans lost out not because their cloth lacked skill, but because Company soldiers and London tariffs rigged the rules. Ruined spinners turned to farming raw cotton for the Lancashire mills that broke them."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Anger Before 1857",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
+          "caption": "Economic ruin and tax pressure deepened Indian resentment across northern provinces before 1857.",
+          "sourceTag": "VERDICT · RISING ANGER",
+          "sourceMeta": "Path to 1857 Rebellion",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 139.4,
+          "durSec": 16.41,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 56,
+          "subtitle": "In one lifetime, corporate taxes and 70% border rules forced India’s proud textile heartland into poverty. Next, we see how princely annexations and greased rifle cartridges ignited the 1857 Indian Rebellion."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did European merchants have to pay Mughal India in silver and gold before 1750?",
+          "opts": [
+            "Parliament ordered British traders to hand over bullion under the 1721 Calico Act",
+            "Mughal weavers made over 25% of world cloth and Indian buyers wanted few rough European woollens",
+            "Lancashire cotton mills had not yet opened ports along the Hooghly River"
+          ],
+          "ans": 1,
+          "fb": "High-demand Bengal muslin and Gujarat calico left Europeans with little to trade except silver and gold coins."
+        },
+        {
+          "q": "2. How did the 1765 Diwani of Bengal reverse the flow of silver?",
+          "opts": [
+            "The East India Company taxed 20 million Bengalis and used Indian peasant taxes to buy Indian silk and cotton for London",
+            "Emperor Shah Alam II banned Company officers from entering Calcutta markets",
+            "Dhaka weavers won a 70% tariff against Lancashire steam looms"
+          ],
+          "ans": 0,
+          "fb": "Controlling Bengal’s land taxes meant London stopped sending silver east, funding Company exports using Bengali revenue instead."
+        },
+        {
+          "q": "3. What happened to the great weaving city of Dhaka by 1834 under unequal tariffs?",
+          "opts": [
+            "Its population tripled thanks to duty-free British silk imports",
+            "British judges banned all cotton farming across Bengal",
+            "Its population collapsed from 150,000 to under 30,000 as ruined weavers turned to farm labour"
+          ],
+          "ans": 2,
+          "fb": "Facing 70% tariffs in Britain and duty-free Lancashire imports at home, Dhaka emptied and Bentinck mourned weavers’ ruin."
+        }
+      ],
+      "audio": "/audio/visual_sheets/second_british_empire/l02_cinema.mp3?v=5ad441a9",
+      "durationSec": 155.8
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "1857 Rebellion & The Raj",
+      "label": "The 1857 Indian Rebellion: Sepoy Grievance, Rani Lakshmibai & The Raj",
+      "takeaway": "Dalhousie’s Doctrine of Lapse, the Awadh annexation, and greased Enfield cartridges sparked a Hindu-Muslim uprising led by Rani Lakshmibai, ending Company rule for the 1858 British Raj.",
+      "cover": {
+        "title": "Why Did 1857 Spark Rebellion and Create the British Raj?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Indian sepoys and dispossessed rulers rise in 1857, and how did Britain reshape India in 1858?",
+        "hookSub": "Doctrine of Lapse, Awadh’s 75,000 sepoys, Enfield cartridges, Meerut and Delhi, Rani Lakshmibai, and the 1858 Act.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Northern Indian battleground of the 1857–58 Uprising, Lucknow · Thomas Jones Barker",
+        "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Land Seizures",
+          "date": "1848–1856",
+          "top": {
+            "kicker": "DALHOUSIE’S DOCTRINE OF LAPSE",
+            "title": "Refused Adopted Indian Heirs",
+            "sub": "Seized **Jhansi, Satara, and Nagpur** against Indian royal custom",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "AWADH ANNEXED (1856)",
+            "title": "Angered 75,000 Sepoys",
+            "sub": "Soldiers feared losing **village family land** and pay under Company rule",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Enfield Cartridge Spark",
+          "date": "Early 1857",
+          "top": {
+            "kicker": "PATTERN 1853 ENFIELD RIFLE",
+            "num": "Cow & Pig Fat",
+            "sub": "Greased paper tubes had to be **bitten open** before loading gunpowder",
+            "tone": "red"
+          },
+          "pill": "OUTRAGE",
+          "bottom": {
+            "kicker": "HINDU & MUSLIM LAW",
+            "title": "Feared Forced Conversion",
+            "sub": "**Barrackpore sepoys** saw greased cartridges as a plot against faith",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Uprising Erupts",
+          "date": "10 May 1857",
+          "kicker": "MEERUT PRISON TO DELHI RED FORT",
+          "num": "85 Shackled Men",
+          "sub": "Comrades freed jailed **Meerut sepoys** and united behind **Bahadur Shah II**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · 40-MILE MARCH TO DELHI",
+              "title": "Hailed Mughal Emperor",
+              "sub": "Restored **Bahadur Shah Zafar** as India’s rightful leader",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · AZAMGARH PROCLAMATION",
+              "title": "Hindu-Muslim Unity",
+              "sub": "Rallied **princes, weavers, and clerks** against British rule",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Rani Lakshmibai of Jhansi",
+          "date": "1857–1858",
+          "kicker": "WARRIOR QUEEN AT 22",
+          "num": "Jhansi & Gwalior",
+          "sub": "**Rani Lakshmibai** defended her fort and died fighting in **June 1858**",
+          "tone": "gold",
+          "bullets": [
+            "Commanded **cannon crews** from Jhansi’s walls against British siege",
+            "Escaped at midnight with her **adopted son** strapped to her back",
+            "General **Sir Hugh Rose** praised her as rebels’ finest commander"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Reprisals & Crown Takeover",
+          "date": "1858",
+          "top": {
+            "kicker": "BRUTAL REPRESSION",
+            "title": "Delhi Gate Breached & Punished",
+            "sub": "Mass executions across northern towns left **lasting bitter distrust**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "GOVERNMENT OF INDIA ACT 1858",
+            "title": "Company Dissolved for the Raj",
+            "sub": "Britain’s Crown ruled via a **Viceroy**; **Begum Hazrat Mahal** defied terms",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Why 1857 Changed India",
+          "date": "1848–1858",
+          "rows": [
+            {
+              "kicker": "1 · POLITICAL & RELIGIOUS GRIEVANCES",
+              "title": "Lapse, Awadh & Enfield Rifles",
+              "sub": "**Dalhousie’s seizures** and greased tubes united Hindu and Muslim men",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · HEROIC ARMED RESISTANCE",
+              "title": "Meerut, Delhi & Rani Lakshmibai",
+              "sub": "**Bahadur Shah II** and Jhansi’s queen shook Company rule to its core",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · THE 1858 BRITISH RAJ",
+              "title": "Direct Crown Rule Under Viceroy",
+              "sub": "Ended **corporate rule**, yet guarded compounds kept **armed control**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1858",
+          "cards": [
+            {
+              "kicker": "DEEP-ROOTED CAUSES",
+              "title": "Land Theft Met Faith Alarm",
+              "sub": "**Enfield cartridges** sparked anger already primed by **Awadh & Jhansi**",
+              "stat": "75,000 SEPOYS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "INDIAN AGENCY",
+              "title": "Lakshmibai & Hazrat Mahal",
+              "sub": "Indian queens and soldiers forged a **shared national uprising**",
+              "stat": "10 MAY 1857",
+              "tone": "red"
+            },
+            {
+              "kicker": "IMPERIAL OUTCOME",
+              "title": "90 Years of the British Raj",
+              "sub": "Crown rule ended Company power yet relied on **nervous armed force**",
+              "stat": "1858 ACT",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: The 1857 Uprising",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
+          "caption": "Thomas Jones Barker’s painting showing the 1857 siege and conflict at Lucknow.",
+          "sourceTag": "NORTHERN INDIA · 1848–1858",
+          "sourceMeta": "1857 Indian Rebellion",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 13.55,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Northern India, 1848 to 1858. Company rule bred deep anger across kingdoms and barracks. Why did the 1857 Indian Rebellion break out, and how did it form the British Raj?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Dalhousie’s Doctrine of Lapse",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
+          "caption": "British and Indian forces amid smoke-filled streets during the 1857 struggle.",
+          "sourceTag": "ANNEXATIONS · 1848–1856",
+          "sourceMeta": "Lord Dalhousie’s Land Seizures",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 13.55,
+          "durSec": 13.25,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Indian custom let Hindu kings without sons adopt heirs. Lord Dalhousie broke that rule after 1848. His Doctrine of Lapse took states like Jhansi, Satara, and Nagpur, angering royal courts."
+        },
+        {
+          "id": "b2",
+          "label": "3. Awadh Annexed: 75,000 Sepoys",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
+          "caption": "Atlas map tracing Dalhousie’s annexations of Jhansi and Awadh alongside 1857 rebellion centres.",
+          "sourceTag": "ATLAS MAP · 1765–1858",
+          "sourceMeta": "Jhansi, Awadh & Gangetic Heartland",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 26.8,
+          "durSec": 15.61,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "In 1856, Dalhousie seized rich Awadh, claiming bad rule. That grab angered local courts and 75,000 Company soldiers, known as sepoys, drawn from Awadh’s farms. Troops feared higher taxes and lost family land."
+        },
+        {
+          "id": "b3",
+          "label": "4. Greased Enfield Cartridges",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
+          "caption": "Diagram of the 1857 Pattern 1853 Enfield greased paper rifle cartridge.",
+          "sourceTag": "ENFIELD CARTRIDGE · 1857",
+          "sourceMeta": "Hindu & Muslim Religious Alarm",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 42.41,
+          "durSec": 13.41,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Fury boiled over in early 1857 with new Enfield rifles. Troops had to bite greased paper tubes open to load powder. Talk spread that grease mixed cow and pig fat, breaking sacred Hindu and Muslim law."
+        },
+        {
+          "id": "b4",
+          "label": "5. Meerut Mutiny & Delhi Red Fort",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/sepoy_mutiny_1857.png",
+          "caption": "Contemporary depiction of Indian sepoys rising in revolt against British officers in May 1857.",
+          "sourceTag": "MEERUT & DELHI · 10 MAY 1857",
+          "sourceMeta": "Hindu-Muslim Rebel Unity",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 55.82,
+          "durSec": 17.21,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When officers chained 85 refusers at Meerut, comrades smashed open the jail on 10 May 1857. Rebels rode forty miles to Delhi. Inside the Red Fort, they hailed Emperor Bahadur Shah II and issued the Azamgarh Proclamation.",
+          "midImage": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1857–58 campaign map highlighting Meerut, Delhi, Agra, Lucknow, Cawnpore, and Jhansi.",
+          "midSourceTag": "CAMPAIGN MAP · 1857–58",
+          "midSourceMeta": "Grand Trunk Road & Rebel Cities"
+        },
+        {
+          "id": "b5",
+          "label": "6. Rani Lakshmibai of Jhansi",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_sbe/sbe_l3_b3_rani_of_jhansi_siege_1858.jpg",
+          "caption": "Indian gouache showing Rani Lakshmibai riding into combat with her adopted son and curved talwar sword.",
+          "sourceTag": "JHANSI & GWALIOR · 1857–58",
+          "sourceMeta": "Wellcome Collection · Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 73.03,
+          "durSec": 14.91,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 60,
+          "originY": 38,
+          "subtitle": "Young Queen Rani Lakshmibai fought hard after Dalhousie took Jhansi. She aimed fort cannons, then escaped at midnight with her adopted child. She died fighting on horseback at Gwalior in June 1858, praised even by British foes."
+        },
+        {
+          "id": "b6",
+          "label": "7. Brutal Reprisals & Delhi Ruins",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_sbe/sbe_l3_card_cashmere_gate_delhi_1858.jpg",
+          "caption": "Felice Beato’s 1858 photograph of Delhi’s battered Kashmere Gate after British assault.",
+          "sourceTag": "KASHMERE GATE · DELHI 1858",
+          "sourceMeta": "Felice Beato Photograph",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 87.94,
+          "durSec": 14.79,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "British troops crushed the revolt with fierce reprisals, blasting Delhi’s Kashmere Gate and hanging captives in northern towns. Yet Begum Hazrat Mahal mocked London’s terms in a bold reply, proving rebels rejected foreign control."
+        },
+        {
+          "id": "b7",
+          "label": "8. From Company to Crown Raj",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/units/ks2_victorian_britain/assets/queen_victoria_coronation_1838_hayter.jpg",
+          "caption": "George Hayter’s Westminster Abbey coronation scene symbolising British Crown sovereignty over the 1858 Raj.",
+          "sourceTag": "BRITISH RAJ · 1858 ACT",
+          "sourceMeta": "End of East India Company Rule",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 102.73,
+          "durSec": 15.59,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 60,
+          "originY": 48,
+          "subtitle": "Trace three turning points from 1856 to 1858. Land grabs and Enfield cartridges sparked revolt at Meerut and Delhi. Rani Lakshmibai led fierce defence at Jhansi. Then the 1858 Act ended Company rule for the British Raj.",
+          "compareImages": [
+            {
+              "src": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
+              "label": "SPARK · 1857",
+              "sub": "Greased Enfield cartridges",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l3_b3_rani_of_jhansi_siege_1858.jpg",
+              "label": "JHANSI · 1857–58",
+              "sub": "Rani Lakshmibai’s stand",
+              "tone": "red"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l3_card_cashmere_gate_delhi_1858.jpg",
+              "label": "CROWN RAJ · 1858",
+              "sub": "Company ended; Raj imposed",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Armed Distrust",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
+          "caption": "After 1858, British Viceroys promised religious non-interference while guarding power with armed force.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Legacy of the 1857 Uprising",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 118.32,
+          "durSec": 13.62,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Queen Victoria’s 1858 pledge promised princes no more land grabs. After 75,000 Awadh sepoys rose up, deep distrust outlived the war. British rulers governed India behind armed gates."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: To Africa’s Partition",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
+          "caption": "Crown sovereignty locked India into the Raj until 1947 while industrial empires looked toward Africa.",
+          "sourceTag": "VERDICT · NEXT STOP AFRICA",
+          "sourceMeta": "1858 Act to Scramble",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 131.94,
+          "durSec": 14.72,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "The 1857 revolt broke a 250-year firm and built ninety years of direct Crown rule. Next, we move west to see how quinine, Maxim guns, and colonial myths carved up Africa."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. How did Lord Dalhousie’s Doctrine of Lapse and 1856 annexation of Awadh fuel the 1857 Rebellion?",
+          "opts": [
+            "They dissolved the East India Company and handed power to Queen Victoria immediately",
+            "Seizing states lacking biological heirs outraged royal rulers like Jhansi and alarmed 75,000 sepoys recruited in Awadh",
+            "They gave every Bengali weaver a duty-free pass into London markets"
+          ],
+          "ans": 1,
+          "fb": "Refusing adopted heirs took states like Jhansi, while taking Awadh threatened the land and status of tens of thousands of Bengal Army sepoys."
+        },
+        {
+          "q": "2. Why did the new 1857 Enfield rifle cartridges outrage both Hindu and Muslim sepoys?",
+          "opts": [
+            "Soldiers had to bite paper tubes rumoured to be greased with cow and pig fat, violating both religions’ laws",
+            "The rifles could only fire wooden blocks rather than gunpowder",
+            "British officers handed Enfield rifles exclusively to Rani Lakshmibai’s cavalry"
+          ],
+          "ans": 0,
+          "fb": "Cow fat offended sacred Hindu law and pig fat broke Muslim law, feeding fears of forced conversion."
+        },
+        {
+          "q": "3. What major change did Parliament pass in the Government of India Act 1858?",
+          "opts": [
+            "It granted immediate independence to Delhi under Emperor Bahadur Shah II",
+            "It handed Calcutta back to French and Dutch merchant patrols",
+            "It abolished East India Company rule and placed India under direct British Crown authority through a Viceroy"
+          ],
+          "ans": 2,
+          "fb": "Shocked by the 1857–58 crisis, Britain ended corporate rule and established the Crown’s British Raj."
+        }
+      ],
+      "audio": "/audio/visual_sheets/second_british_empire/l03_cinema.mp3?v=b3c9e342",
+      "durationSec": 146.7
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Scramble for Africa",
+      "label": "The Scramble for Africa & Imperial Ideology: Maxim Guns & Plunder",
+      "takeaway": "After the 1884 Berlin Conference excluded Africans, quinine, Maxim machine guns, and racist “civilising” myths let European powers seize over 90% of Africa by 1914.",
+      "cover": {
+        "title": "How Did Europe Partition Africa and Justify Conquest?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did European empires conquer over 90% of Africa after 1884, and how did Africans resist?",
+        "hookSub": "King Cetshwayo at Isandlwana, 1884 Berlin Conference, quinine, Maxim guns at Omdurman, Kipling vs Said, and Congo terror.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Anglo-Zulu War combat at Rorke’s Drift, January 1879 · Alphonse de Neuville",
+        "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "African Military Resistance",
+          "date": "1879–1888",
+          "top": {
+            "kicker": "ZULU & MATABELE DEFIANCE",
+            "num": "Isandlwana (1879)",
+            "sub": "**King Cetshwayo’s** disciplined **impi** routed an invading British column",
+            "tone": "gold"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "COLONIAL PRESSURE",
+            "title": "Lobengula’s 1888 Protest",
+            "sub": "Matabele king warned **Queen Victoria** against **Rhodes’s** false mining claims",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Berlin Conference",
+          "date": "1884–1885",
+          "top": {
+            "kicker": "BISMARCK HOSTED 14 WESTERN POWERS",
+            "title": "Zero Africans Invited",
+            "sub": "Diplomats drew **straight borders** across African kingdoms and languages",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "EFFECTIVE OCCUPATION",
+            "title": "Race to Plant Flags Inland",
+            "sub": "Coastal posts no longer counted; rivals marched **troops and forts** inland",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Tools of Conquest",
+          "date": "1885–1898",
+          "kicker": "MEDICINE & MACHINE GUNS",
+          "num": "600 Rounds / Min",
+          "sub": "**Quinine** broke malaria’s shield while **Hiram Maxim’s gun** overwhelmed spears",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · QUININE MEDICINE",
+              "title": "Broke Malaria Barrier",
+              "sub": "Daily doses kept **European columns** alive deep inland",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · WATER-COOLED MAXIM",
+              "title": "Industrial Firepower",
+              "sub": "Belt-fed gun fired **600 bullets a minute** from one trigger",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Omdurman & Rhodes",
+          "date": "1892–1898",
+          "top": {
+            "kicker": "BATTLE OF OMDURMAN (SEPT 1898)",
+            "num": "10,000+ Dead",
+            "sub": "Maxim guns slaughtered **Sudanese Mahdists** for **48 British** deaths",
+            "tone": "red"
+          },
+          "pill": "FOR",
+          "bottom": {
+            "kicker": "DIAMONDS, GOLD & TELEGRAPH",
+            "title": "Rhodes’s Cape-to-Cairo Axis",
+            "sub": "**De Beers** mining wealth drove British expansion across southern Africa",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Myth vs Congo Terror",
+          "date": "1899–1908",
+          "kicker": "LEOPOLD II’S CONGO FREE STATE",
+          "num": "10 Million Killed",
+          "sub": "**Kipling’s racist verse** masked forced rubber terror exposed by **E. D. Morel**",
+          "tone": "red",
+          "bullets": [
+            "**Kipling (1899)**: framed violent conquest as a noble **“Burden”**",
+            "**Edward Said** exposed this **Orientalism** masking theft as charity",
+            "**Morel & Epondo (1904)**: proved **severed hands** and burned villages"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "How Africa Was Partitioned",
+          "date": "1879–1914",
+          "rows": [
+            {
+              "kicker": "1 · RESISTANCE & BERLIN (1879–85)",
+              "title": "Cetshwayo Won Before Berlin",
+              "sub": "Fourteen states drew **Effective Occupation** rules with zero Africans",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · MEDICINE & MAXIM GUNS (1885–98)",
+              "title": "600 Rounds/Min at Omdurman",
+              "sub": "**Quinine** and automatic guns smashed **10,000+ Mahdist** warriors",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · BY 1914: 90%+ SEIZED",
+              "title": "Only Ethiopia & Liberia Free",
+              "sub": "Racist **“Burden”** myths hid forced rubber and **diamond plunder**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1879–1914",
+          "cards": [
+            {
+              "kicker": "AFRICAN SOVEREIGNTY",
+              "title": "Strong Kingdoms Resisted Hard",
+              "sub": "**Isandlwana** and **Lobengula’s letters** prove Africa never yielded quietly",
+              "stat": "1879 VICTORY",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ASYMMETRIC FORCE",
+              "title": "Quinine & Maxim Gun",
+              "sub": "Medicine and industrial firepower decided **Omdurman** and inland grabs",
+              "stat": "600 RPM",
+              "tone": "red"
+            },
+            {
+              "kicker": "RACIST COVER STORY",
+              "title": "Plunder Behind Moral Words",
+              "sub": "**90% of Africa** lost freedom to rubber, gold, and **Congo terror**",
+              "stat": "90%+ COLONISED",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: The Scramble for Africa",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
+          "caption": "Alphonse de Neuville’s 1880 painting of Anglo-Zulu fighting at Rorke’s Drift in January 1879.",
+          "sourceTag": "AFRICA · 1879–1914",
+          "sourceMeta": "Anglo-Zulu War & Partition",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.9,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Africa, 1879 to 1914. Rival empires raced to carve up a whole continent. How did Europe seize Africa, and how did rulers try to excuse it?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Zulu & Matabele Resistance",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
+          "caption": "Fighting around the burning mission at Rorke’s Drift after the Zulu triumph at Isandlwana.",
+          "sourceTag": "ZULU RESISTANCE · JAN 1879",
+          "sourceMeta": "King Cetshwayo’s Impi Armies",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.9,
+          "durSec": 12.92,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "African states fought back hard from the start, as British troops saw at Rorke’s Drift in 1879. Though redcoats held that small post, Zulu armies proved African troops could smash invaders."
+        },
+        {
+          "id": "b2",
+          "label": "3. Isandlwana & Lobengula’s Letter",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_sbe/sbe_l4_card_battle_of_isandlwana_fripp.jpg",
+          "caption": "Charles Edwin Fripp’s painting of King Cetshwayo’s Zulu regiments victorious at Isandlwana, January 1879.",
+          "sourceTag": "ISANDLWANA · 1879",
+          "sourceMeta": "National Army Museum · London",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 24.82,
+          "durSec": 14.19,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 58,
+          "originY": 50,
+          "subtitle": "At Isandlwana in January 1879, King Cetshwayo’s men routed a British force with shields and spears. Later in 1888, Matabele King Lobengula wrote to Queen Victoria to fight Rhodes’s false mining claims."
+        },
+        {
+          "id": "b3",
+          "label": "4. 1884–85 Berlin Conference",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
+          "caption": "Adalbert von Rößler’s 1884 engraving showing fourteen Western powers dividing Africa beneath a wall map.",
+          "sourceTag": "BERLIN SUMMIT · 1884–85",
+          "sourceMeta": "Otto von Bismarck · Zero Africans",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 39.01,
+          "durSec": 15.47,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "In November 1884, Otto von Bismarck hosted fourteen Western states at the Berlin Conference. Envoys drew straight lines across Africa with zero African leaders invited. Their Effective Occupation rule forced rivals to march troops inland.",
+          "midImage": "/images/ks3_sbe/sbe_l4_b0_berlin_conference_cartoon_1884.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "François Maréchal’s 1884 cartoon mocking King Leopold II slicing a cake marked Congo over Africa.",
+          "midSourceTag": "SATIRICAL CARTOON · DEC 1884",
+          "midSourceMeta": "Leopold II carving Congo cake"
+        },
+        {
+          "id": "b4",
+          "label": "5. Quinine & The Maxim Gun",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/second_british_empire/museum_04_quinine_bottle_wellcome.jpg",
+          "caption": "Victorian glass bottle of Sulphate of Quinine prepared in London to protect troops against malaria.",
+          "sourceTag": "QUININE · WELLCOME CC BY 4.0",
+          "sourceMeta": "Malaria Medicine Shield · Wellcome Collection · CC BY 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 54.48,
+          "durSec": 12.34,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Two tools broke Africa’s defences. Daily quinine pills kept deadly fever off white troops. At the same time, Hiram Maxim’s machine gun fired 600 rounds a minute, giving small bands vast killing force.",
+          "midImage": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1895 photograph of inventor Hiram Maxim seated beside his water-cooled automatic machine gun.",
+          "midSourceTag": "MAXIM GUN · 1895",
+          "midSourceMeta": "Hiram Maxim at 600+ shots/min"
+        },
+        {
+          "id": "b5",
+          "label": "6. Omdurman & Rhodes’s Axis",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_sbe/sbe_l4_b2_battle_of_omdurman_1898.jpg",
+          "caption": "1898 print of the Battle of Omdurman marking General Kitchener’s Maxim gun batteries facing Sudanese charges.",
+          "sourceTag": "OMDURMAN · 2 SEPT 1898",
+          "sourceMeta": "Wellcome Collection · CC BY 4.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 66.82,
+          "durSec": 15.21,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 52,
+          "subtitle": "At Omdurman in September 1898, Kitchener’s Maxim guns killed over 10,000 Mahdist fighters for just 48 British dead. Mining boss Cecil Rhodes pushed British power north from Cape Town to seize gold and diamonds.",
+          "midImage": "/images/rhodes_colossus.png",
+          "midAtFrac": 0.56,
+          "midCaption": "1892 Punch cartoon depicting diamond magnate Cecil Rhodes straddling Africa from Cape Town to Cairo.",
+          "midSourceTag": "PUNCH · 1892",
+          "midSourceMeta": "The Rhodes Colossus cartoon"
+        },
+        {
+          "id": "b6",
+          "label": "7. Kipling’s Myth & Congo Terror",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/pears_soap_white_mans_burden.jpg",
+          "caption": "1899 Pears’ Soap advertisement quoting Rudyard Kipling’s racist slogan \"The White Man’s Burden\".",
+          "sourceTag": "PROPAGANDA · 1899",
+          "sourceMeta": "White Man’s Burden & Orientalism",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 82.03,
+          "durSec": 15.59,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Empires hid bloodshed behind soft slogans. In 1899, Rudyard Kipling urged rulers to bear the White Man’s Burden. Scholar Edward Said called this Orientalism, while E. D. Morel proved rubber terror killed 10 million in Leopold II’s Congo.",
+          "midImage": "/images/aqa_migration_empires/l11_b5_boer_war_trenches.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "British colonial troops digging trenches during South Africa’s fierce gold and diamond conflicts.",
+          "midSourceTag": "SOUTH AFRICA · 1899",
+          "midSourceMeta": "Imperial mineral wars"
+        },
+        {
+          "id": "b7",
+          "label": "8. Map of 1914 Partition",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
+          "caption": "KS3 atlas map of European partition alongside Zulu and Matabele resistance and independent Ethiopia and Liberia.",
+          "sourceTag": "ATLAS · 1879–1914",
+          "sourceMeta": "90%+ Colonised by 1914",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 97.63,
+          "durSec": 16.61,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh how 90% of Africa fell in thirty years. First, King Cetshwayo fought hard before the 1884 Berlin Summit. Next, quinine and Maxim guns broke resistance. By 1914, only Ethiopia and Liberia stayed free.",
+          "compareImages": [
+            {
+              "src": "/images/ks3_sbe/sbe_l4_card_battle_of_isandlwana_fripp.jpg",
+              "label": "1879 ZULU VICTORY",
+              "sub": "Cetshwayo routed invaders",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l4_b0_berlin_conference_cartoon_1884.jpg",
+              "label": "1884 BERLIN",
+              "sub": "Zero Africans invited",
+              "tone": "red"
+            },
+            {
+              "src": "/images/map_africa_1914.png",
+              "label": "BY 1914 · 90%+",
+              "sub": "Only Ethiopia & Liberia free",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Voices Behind Borders",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
+          "caption": "Artificial colonial borders ignored African kingdoms, languages, and trade networks across the continent.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Epondo & Lobengula Testimony",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 114.24,
+          "durSec": 12.67,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Behind talk of duty lay cut hands in Congo villages, told by young Epondo in 1904. Straight ruler lines split old kingdoms apart while rubber, copper, and diamonds sailed north to Europe."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Progress or Plunder?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
+          "caption": "The Scramble for Africa sharpened the core historical debate over empire’s true impact.",
+          "sourceTag": "VERDICT · THE BIG DEBATE",
+          "sourceMeta": "Scramble to 1914 Legacy",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 126.91,
+          "durSec": 14.54,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Quinine, Maxim guns, and racist myths put 90% of Africa under foreign flags by 1914. Next, we weigh the whole Victorian empire: global workshop or harsh wealth drain?"
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. What made the 1884–1885 Berlin Conference and its “Effective Occupation” rule so unfair to Africa?",
+          "opts": [
+            "Fourteen Western powers partitioned Africa on a wall map with zero African leaders invited, forcing rivals to send troops inland",
+            "Otto von Bismarck gave King Cetshwayo veto power over all European trade forts",
+            "European powers agreed to keep 90% of Africa independent under Ethiopia and Liberia"
+          ],
+          "ans": 0,
+          "fb": "Diplomats carved straight lines across languages and kingdoms without consulting Africans, sparking a military scramble inland."
+        },
+        {
+          "q": "2. Why were quinine medicine and Hiram Maxim’s machine gun decisive in battles like Omdurman (1898)?",
+          "opts": [
+            "Quinine powered railway locomotives while Maxim guns built undersea telegraph lines",
+            "Quinine shielded troops from malaria while the Maxim gun fired 600 rounds a minute, killing over 10,000 Mahdists for 48 British dead",
+            "They persuaded Cecil Rhodes to return Kimberley diamond mines to local rulers"
+          ],
+          "ans": 1,
+          "fb": "Medical protection against malaria and belt-fed automatic firepower gave small European-led forces lethal military asymmetry."
+        },
+        {
+          "q": "3. What did E. D. Morel discover at Antwerp docks around 1900 about King Leopold II’s Congo Free State?",
+          "opts": [
+            "Belgian ships were carrying free hospitals and schools to Congolese rubber farmers",
+            "Steamers imported Lancashire cotton in return for Ethiopian gold coins",
+            "Ships returned loaded with rubber and ivory while sailing out carrying only rifles, bullets, and chains"
+          ],
+          "ans": 2,
+          "fb": "Cargo records proved wealth flowed out under armed terror, launching Morel and Roger Casement’s Congo Reform crusade."
+        }
+      ],
+      "audio": "/audio/visual_sheets/second_british_empire/l04_cinema.mp3?v=e66ea39c",
+      "durationSec": 141.4
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Progress or Extraction?",
+      "label": "Workshop of the World or Age of Extraction (1851–1914)",
+      "takeaway": "While 25,000 miles of railways and telegraphs connected continents, Britain’s 1876–78 grain exports during mass famine, Naoroji’s Drain Theory, and 1905 Swadeshi boycotts split historians.",
+      "cover": {
+        "title": "Was the Victorian Empire Progress or Colonial Extraction?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How do historians weigh British railways and global trade against famines, Naoroji’s Drain of Wealth, and Swadeshi protest?",
+        "hookSub": "1851 Crystal Palace & Koh-i-Noor, 25,000 Indian rail miles, 1876–78 Great Famine, Naoroji’s 1892 MP win, and 1911 Durbar.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "The Crystal Palace in Hyde Park for the Grand International Exhibition · 1851",
+        "image": "/images/great_exhibition_1851.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "Crystal Palace Contrast",
+          "date": "May 1851",
+          "top": {
+            "kicker": "6 MILLION VISITORS IN HYDE PARK",
+            "num": "100,000 Exhibits",
+            "sub": "Hailed Britain as **“Workshop of the World”** with gleaming steam looms",
+            "tone": "blue"
+          },
+          "pill": "BESIDE",
+          "bottom": {
+            "kicker": "LOOTED EMPIRE TREASURE",
+            "title": "Koh-i-Noor & Home Slums",
+            "sub": "Seized from **Duleep Singh (age 12)** while **matchgirls** struck at home",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Global Networks",
+          "date": "1853–1900",
+          "kicker": "RAILWAYS, CANALS & CABLES",
+          "num": "25,000 Rail Miles",
+          "sub": "**Suez Canal (1869)** and undersea cables linked London to Bombay in **minutes**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · EXPORT TRACKS",
+              "title": "Farms Wired to Sea Ports",
+              "sub": "Rail lines carried **raw cotton and wheat** straight to British ships",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · FAST TROOP MOVES",
+              "title": "Crushed Unrest After 1857",
+              "sub": "Same trains rushed **British troops** across India and Kenya",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Laissez-Faire Famine",
+          "date": "1876–1878",
+          "top": {
+            "kicker": "VICEROY LYTTON REFUSED GRAIN BAN",
+            "title": "Wheat Trains Rolled Past Villages",
+            "sub": "Kept **shipping Indian grain** to Britain during failed monsoons",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "HARD LABOUR RELIEF CAMPS",
+            "title": "10 Million Indians Starved",
+            "sub": "Families broke stones for **tiny rations** while London stored Indian wheat",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Drain of Wealth & Swadeshi",
+          "date": "1867–1914",
+          "kicker": "DADABHAI NAOROJI (MP 1892)",
+          "num": "Drain Theory",
+          "sub": "Britain’s **first Indian MP** proved Indian taxes paid **British wars and pensions**",
+          "tone": "gold",
+          "bullets": [
+            "**1905 Bengal partition** sparked **Swadeshi** bonfires of Lancashire cloth",
+            "Indians wore homespun **khadi**; Congress demanded **Swaraj** (self-rule)",
+            "**1911 Delhi Durbar** pomp could not silence rising **freedom protests**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Two Faces of Victorian Rule",
+          "date": "1851–1914",
+          "rows": [
+            {
+              "kicker": "1 · NETWORKS BUILT",
+              "title": "25,000 Miles of Rail & Cables",
+              "sub": "Connected continents, yet prioritised **export ports and troops**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · HUMAN COST (1876–78)",
+              "title": "10 Million Lost in Famines",
+              "sub": "**Lytton’s free-market rules** exported grain past hungry towns",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · RESISTANCE & REFORM",
+              "title": "Matchgirls, Naoroji & Swadeshi",
+              "sub": "Exposed **tax drain** and boycotted British cotton by 1914",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Debate",
+          "date": "1851–Present",
+          "cards": [
+            {
+              "kicker": "NIALL FERGUSON VIEW",
+              "title": "Railways, Laws & Global Trade",
+              "sub": "Credits Britain with **25,000 rail miles**, cables, and modern links",
+              "stat": "PROGRESS VIEW",
+              "tone": "blue"
+            },
+            {
+              "kicker": "NAOROJI & THAROOR VIEW",
+              "title": "Systematic Drain & Famine",
+              "sub": "Proves **tax extraction**, ruined looms, and **10m famine deaths**",
+              "stat": "EXTRACTION VIEW",
+              "tone": "red"
+            },
+            {
+              "kicker": "HISTORICAL VERDICT",
+              "title": "Modernity Paid By Subjects",
+              "sub": "Global infrastructure existed primarily to serve **British wealth and rule**",
+              "stat": "1851–1914",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Workshop or Extraction?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/great_exhibition_1851.jpg",
+          "caption": "1851 lithograph of Hyde Park’s glass Crystal Palace built for the Great Exhibition.",
+          "sourceTag": "HYDE PARK · 1851–1914",
+          "sourceMeta": "The Great Exhibition",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.88,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "London and India, 1851 to 1914. Britain built vast factories and rail lines, yet faced harsh critics. Did the empire bring progress or drain wealth?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Crystal Palace & Koh-i-Noor",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/great_exhibition_1851.jpg",
+          "caption": "Six million visitors toured 100,000 exhibits inside Joseph Paxton’s iron-and-glass hall.",
+          "sourceTag": "CRYSTAL PALACE · MAY 1851",
+          "sourceMeta": "Workshop of the World",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.88,
+          "durSec": 17.51,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Six million visitors toured Hyde Park’s Crystal Palace in May 1851 to view 100,000 exhibits of British industry. Yet beside steam looms shone the Koh-i-Noor diamond, taken from twelve-year-old Punjabi prince Duleep Singh."
+        },
+        {
+          "id": "b2",
+          "label": "3. Empire Wealth vs Home Workers",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/second_british_empire/museum_06_great_exhibition_handkerchief_1851.jpg",
+          "caption": "1851 cotton handkerchief celebrating the Great Industrial Palace surrounded by global trade emblems.",
+          "sourceTag": "1851 SOUVENIR · SMITHSONIAN CC0",
+          "sourceMeta": "Global Empire Trade",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 29.39,
+          "durSec": 13.67,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Empire trade did not rescue Britain’s own poor workers. An 1843 Punch cartoon pitted rich owners dining above against ragged coal miners below. In 1888, London matchgirls at Bryant and May struck over low pay and toxic work.",
+          "midImage": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1843 Punch cartoon contrasting wealthy owners above with exhausted mine workers and children below.",
+          "midSourceTag": "PUNCH CARTOON · 1843",
+          "midSourceMeta": "Capital and Labour divide"
+        },
+        {
+          "id": "b3",
+          "label": "4. Railways, Suez & Telegraphs",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l5_banner_suez_canal_opening_1869.jpg",
+          "caption": "Édouard Riou’s painting of ships opening the Suez Canal in 1869, halving sea voyages to India.",
+          "sourceTag": "SUEZ & CABLES · 1853–1900",
+          "sourceMeta": "Global Steam & Wire Network",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 43.06,
+          "durSec": 19.09,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Supporters praised empire transport links. After 1853, crews laid 25,000 miles of Indian rail, dug canals, and strung sea cables. With 1869’s Suez Canal, steamships and wires cut London-to-Bombay post from months to minutes.",
+          "midImage": "/images/great_eastern_telegraph_cable.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Robert Charles Dudley’s 1866 painting of crews laying undersea telegraph cables aboard SS Great Eastern.",
+          "midSourceTag": "SS GREAT EASTERN · 1866",
+          "midSourceMeta": "Submarine telegraph cable tank"
+        },
+        {
+          "id": "b4",
+          "label": "5. Whose Needs Did Railways Serve?",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_migration_empires/l12_s5_uganda_railway_workers_1900.jpg",
+          "caption": "Nairobi Station on the East African Uganda Railway built largely by 32,000 recruited Punjabi and Gujarati labourers.",
+          "sourceTag": "COLONIAL RAILWAYS · c. 1900",
+          "sourceMeta": "Nairobi Station · Export Routes",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 62.15,
+          "durSec": 13.45,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Yet rail maps showed whose needs came first. Lines ran straight from inland cotton farms to seaports for British mills. In East Africa, 32,000 Indian hands built the Uganda track, while rails sped troops to stop unrest."
+        },
+        {
+          "id": "b5",
+          "label": "6. The 1876–78 Great Famine",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/madras_famine_1877.jpg",
+          "caption": "1877 illustration of starving villagers seeking relief rations at Bellary in the Madras Presidency.",
+          "sourceTag": "MADRAS FAMINE · 1876–78",
+          "sourceMeta": "10 Million Starved Under Raj Policy",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 75.6,
+          "durSec": 16.71,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "When rains failed in 1876, Viceroy Lord Lytton stuck to strict laissez-faire market rules. He refused to cap food prices or stop wheat exports. Around 10 million starved, dropping at stone-breaking camps while grain trains sped past."
+        },
+        {
+          "id": "b6",
+          "label": "7. Naoroji, Durbar & Swadeshi",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg",
+          "caption": "Vintage Bryant & May matchboxes linked to the 1888 London strike challenging Victorian industrial greed.",
+          "sourceTag": "WORKER & DRAIN CRITIQUE",
+          "sourceMeta": "Wellcome Collection · CC BY 4.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 92.31,
+          "durSec": 14.99,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Dadabhai Naoroji proved his Drain of Wealth case, showing Indian tax paid British wars and pensions before he became MP in 1892. After Bengal’s 1905 split, Swadeshi crowds burned British cloth and wore khadi, defying 1911’s Delhi Durbar.",
+          "midImage": "/units/ks2_victorian_britain/assets/queen_victoria_diamond_jubilee_1897_st_pauls.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Victorian imperial pageantry outside St Paul’s, echoed at King George V’s grand 1911 Delhi Durbar.",
+          "midSourceTag": "IMPERIAL POMP · 1897–1911",
+          "midSourceMeta": "St Paul’s royal spectacle"
+        },
+        {
+          "id": "b7",
+          "label": "8. Weighing Two Sides of Empire",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
+          "caption": "1886 Imperial Federation Map framing global maritime routes alongside colonised labour.",
+          "sourceTag": "GLOBAL DEBATE · 1851–1914",
+          "sourceMeta": "Progress vs Extraction",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 107.3,
+          "durSec": 17.24,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Weigh the facts between 1851 and 1914. Engineers laid 25,000 miles of Indian track and sea cables. Yet Lord Lytton shipped wheat out while 10 million starved. Meanwhile, Naoroji and matchgirls proved workers paid the cost.",
+          "compareImages": [
+            {
+              "src": "/images/great_eastern_telegraph_cable.jpg",
+              "label": "INFRASTRUCTURE",
+              "sub": "25,000 rail miles & cables",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/madras_famine_1877.jpg",
+              "label": "1876–78 FAMINE",
+              "sub": "10 million died; wheat shipped",
+              "tone": "red"
+            },
+            {
+              "src": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
+              "label": "DRAIN & TOIL",
+              "sub": "Profits vs workers & peasants",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Historians Divided",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/great_exhibition_1851.jpg",
+          "caption": "From Crystal Palace pride to Swadeshi bonfires, historians still argue over empire’s balance sheet.",
+          "sourceTag": "HISTORICAL DEBATE",
+          "sourceMeta": "Ferguson vs Naoroji & Tharoor",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 124.54,
+          "durSec": 15.53,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Scholars still clash hard on this legacy. Niall Ferguson points to 25,000 rail miles, law courts, and world trade. Dadabhai Naoroji and Shashi Tharoor counter with drained taxes, crushed Bengal looms, and 10 million famine deaths."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Swaraj Ahead",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/great_exhibition_1851.jpg",
+          "caption": "By 1914, Bal Gangadhar Tilak and Congress demanded Swaraj as imperial pride faced mass boycotts.",
+          "sourceTag": "VERDICT · TO DECOLONISATION",
+          "sourceMeta": "End of the Victorian Peak",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 140.07,
+          "durSec": 14.31,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Modern rails and cables served British ports and troops first while colonies paid the bills. Next, we see how mass protests and two world wars broke the empire within twenty years of 1945."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why do historians point to Indian railways as mixed rather than purely generous British gifts?",
+          "opts": [
+            "Tracks mainly connected inland raw-crop farms to export ports and sped British troops to crush unrest, rather than local needs",
+            "All 25,000 miles of rail were destroyed during the 1851 Great Exhibition",
+            "Viceroy Lytton banned British cotton exports from riding steam locomotives"
+          ],
+          "ans": 0,
+          "fb": "Indian taxpayers funded railways built primarily to move raw cotton and grain to seaports and deploy colonial soldiers rapidly."
+        },
+        {
+          "q": "2. Why did roughly 10 million Indians starve during the 1876–1878 Great Famine under Viceroy Lytton?",
+          "opts": [
+            "Dadabhai Naoroji ordered ports closed to emergency wheat ships",
+            "Lytton followed strict laissez-faire dogma, refusing to cap prices or halt grain exports to Britain while forcing starving families into harsh work camps",
+            "Matchgirls in London boycotted Indian agricultural exports"
+          ],
+          "ans": 1,
+          "fb": "Market dogma kept wheat flowing to British ships even as starving villagers broke stones for bare survival rations."
+        },
+        {
+          "q": "3. What did Dadabhai Naoroji prove through his “Drain of Wealth” thesis before becoming Britain’s first Indian MP in 1892?",
+          "opts": [
+            "That the Koh-i-Noor diamond funded all 1911 Delhi Durbar ceremonies",
+            "That Manchester factories paid double wages to Dhaka handloom weavers",
+            "That Indian peasant taxes drained millions of pounds yearly to pay British salaries, pensions, and imperial wars without fair return"
+          ],
+          "ans": 2,
+          "fb": "Using Britain’s own official accounts, Naoroji demonstrated one-way economic extraction starved India of local capital."
+        }
+      ],
+      "audio": "/audio/visual_sheets/second_british_empire/l05_cinema.mp3?v=50684551",
+      "durationSec": 154.4
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Decolonisation & Wind of Change",
+      "label": "Decolonisation: India 1947 & Africa’s ‘Wind of Change’ (1930–1965)",
+      "takeaway": "Gandhi’s Salt March, wartime bankruptcy, 1947 Partition, the 1956 Suez Crisis, and African nationalism led by Nkrumah and Kenyatta turned empire into the Commonwealth and modern Britain.",
+      "cover": {
+        "title": "Why Did the British Empire Collapse So Fast After 1945?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did mass resistance, wartime debt, and the 1956 Suez Crisis end three centuries of British rule in two decades?",
+        "hookSub": "Amritsar & Gandhi’s 1930 Salt March, 1947 Partition, Nasser at Suez 1956, Ghana 1957, Kenya 1963, and Windrush Britain.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Mahatma Gandhi picking sea salt at Dandi beach on 6 April 1930",
+        "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Resistance & Exhaustion",
+          "date": "1919–1946",
+          "kicker": "GANDHI & SECOND WORLD WAR DEBT",
+          "num": "2.5m Indian Troops",
+          "sub": "**Salt March** broke consent while wartime **bankruptcy** broke Attlee’s grip",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · AMRITSAR TO DANDI (1930)",
+              "title": "240-Mile Salt March",
+              "sub": "After **Jallianwala Bagh (1919)**, Gandhi defied British **salt tax**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · 1945 LABOUR VICTORY",
+              "title": "No Funds to Rule by Force",
+              "sub": "**Clement Attlee** lacked cash to hold unwilling Asian and African lands",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "India & Pakistan Born",
+          "date": "Aug 1947",
+          "top": {
+            "kicker": "NEHRU & JINNAH AT MIDNIGHT",
+            "num": "14m Refugees",
+            "sub": "**Mountbatten** moved exit 10 months early; **Radcliffe** drew borders in **5 weeks**",
+            "tone": "gold"
+          },
+          "pill": "COST",
+          "bottom": {
+            "kicker": "PARTITION TRAGEDY",
+            "title": "Roughly 1 Million Killed",
+            "sub": "Rushed borders tore **Punjab and Bengal** villages apart overnight",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Suez Crisis Humiliation",
+          "date": "July–Nov 1956",
+          "top": {
+            "kicker": "NASSER NATIONALISED SUEZ CANAL",
+            "title": "Eden Plotted Port Said Raid",
+            "sub": "Secret **British, French, and Israeli** strike hit Egypt in November 1956",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "EISENHOWER’S FINANCIAL VETO",
+            "title": "US Threatened Pound Crash",
+            "sub": "Forced Britain’s **humiliating retreat**; ended illusion of solo force",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Africa’s Wind of Change",
+          "date": "1957–1963",
+          "kicker": "NKRUMAH, MACMILLAN & KENYATTA",
+          "num": "Ghana & Kenya Free",
+          "sub": "**1957 Ghana** sparked African freedom; **Macmillan (1960)** bowed to change",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · GHANA (6 MARCH 1957)",
+              "title": "Kwame Nkrumah Led Freedom",
+              "sub": "First Black sub-Saharan colony free; rallied **African liberation**",
+              "tone": "green"
+            },
+            {
+              "label": "2 · KENYA (DEC 1963)",
+              "title": "Mau Mau & Jomo Kenyatta",
+              "sub": "Brutal **1952–60 Emergency** ended with Kenyatta leading free Kenya",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Commonwealth & Windrush",
+          "date": "1948–1965",
+          "top": {
+            "kicker": "EQUAL VOLUNTARY PARTNERS",
+            "title": "Empire Became Commonwealth",
+            "sub": "**Nigeria (1960)** and **Jamaica (1962)** raised flags at Marlborough House",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "1948 NATIONALITY ACT",
+            "title": "Empire Came Home to Britain",
+            "sub": "**Windrush passengers** at Tilbury rebuilt British **hospitals and transport**",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Why Empire Fell So Fast",
+          "date": "1930–1965",
+          "rows": [
+            {
+              "kicker": "1 · MASS RESISTANCE",
+              "title": "Gandhi, Nkrumah & Kenyatta",
+              "sub": "Boycotts, strikes, and **anti-colonial struggles** broke colonial consent",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · WAR DEBT & SUEZ (1956)",
+              "title": "Bankruptcy & US Pound Threat",
+              "sub": "**1945 debt** and **Port Said retreat** proved gunboat rule was over",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · NEW WORLD (1947–65)",
+              "title": "14m Partition & Windrush",
+              "sub": "New **Asian and African republics** shaped both continents and **Britain**",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1930–1965",
+          "cards": [
+            {
+              "kicker": "WON FROM BELOW",
+              "title": "People Broke Colonial Rule",
+              "sub": "**Salt March**, **Accra rallies**, and **Mau Mau** defied foreign governance",
+              "stat": "MASS AGENCY",
+              "tone": "gold"
+            },
+            {
+              "kicker": "GLOBAL POWER SHIFT",
+              "title": "WWII Debt & Suez Veto",
+              "sub": "Without cash or **US backing**, Britain bowed to the **Wind of Change**",
+              "stat": "1956 TURNING POINT",
+              "tone": "red"
+            },
+            {
+              "kicker": "ENDURING LEGACY",
+              "title": "Commonwealth & Modern UK",
+              "sub": "Freedom abroad and **Windrush migration** forged twenty-first-century Britain",
+              "stat": "1783–1965",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Collapse After 1945",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+          "caption": "Mahatma Gandhi picking sea salt at Dandi beach on 6 April 1930 beside Sarojini Naidu.",
+          "sourceTag": "DANDI BEACH · 1930–1965",
+          "sourceMeta": "Mass Protest & Decolonisation",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.74,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "India, Suez, and Africa, 1930 to 1965. A vast empire fell within twenty years of 1945. Why did British rule end so fast?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Amritsar & Gandhi’s Salt March",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+          "caption": "Gandhi’s 240-mile Salt March mobilised millions to defy British salt monopolies non-violently.",
+          "sourceTag": "SALT MARCH · 6 APRIL 1930",
+          "sourceMeta": "Amritsar Aftermath to Dandi",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.74,
+          "durSec": 15.07,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 48,
+          "subtitle": "Anger over 1919’s Amritsar killings at Jallianwala Bagh fed Mahatma Gandhi’s mass protests. In April 1930, he walked 240 miles to Dandi beach and scooped sea salt, breaking Britain’s salt tax law."
+        },
+        {
+          "id": "b2",
+          "label": "3. War Service & 1945 Bankruptcy",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+          "caption": "Smiling Indian Army soldiers serving with Bren guns and rifles in Burma, 1944.",
+          "sourceTag": "INDIAN ARMY · BURMA 1944",
+          "sourceMeta": "2.5 Million Indian Troops",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 26.81,
+          "durSec": 12.7,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Over 2.5 million Indian troops and thousands of African soldiers fought for Britain in the Second World War. Veterans came home asking for self-rule. By 1945, Clement Attlee’s government was broke and short of troops.",
+          "midImage": "/images/interwar_ww2/l05_b2_west_african_troops_burma_1944.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "West African Frontier Force soldiers boarding a transport plane during the 1944 Burma campaign.",
+          "midSourceTag": "WEST AFRICAN TROOPS · 1944",
+          "midSourceMeta": "Colonial veterans sought freedom"
+        },
+        {
+          "id": "b3",
+          "label": "4. August 1947 Partition Tragedy",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
+          "caption": "Refugees crowded inside and atop a North Western Railway train during the 1947 Partition of Punjab.",
+          "sourceTag": "PARTITION · AUG 1947",
+          "sourceMeta": "14 Million Uprooted Across Borders",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 39.51,
+          "durSec": 18.07,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Lord Mountbatten rushed India’s exit to August 1947. Cyril Radcliffe drew borders in five weeks, splitting Jawaharlal Nehru’s India from Muhammad Ali Jinnah’s Pakistan. Around 14 million people fled while riots killed roughly one million.",
+          "midImage": "/images/cme_nasser_nehru_bandung_1955.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Gamal Abdel Nasser and Indian Prime Minister Jawaharlal Nehru together at the 1955 Bandung summit.",
+          "midSourceTag": "BANDUNG · 1955",
+          "midSourceMeta": "Nasser & Nehru lead non-aligned Asia-Africa"
+        },
+        {
+          "id": "b4",
+          "label": "5. Nasser & The 1956 Suez Crisis",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+          "caption": "Egyptian President Gamal Abdel Nasser greeted by cheering Cairo crowds after nationalising the Suez Canal.",
+          "sourceTag": "CAIRO · JULY 1956",
+          "sourceMeta": "Suez Canal Nationalised",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 57.58,
+          "durSec": 11.47,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 58,
+          "originY": 44,
+          "subtitle": "In July 1956, Gamal Abdel Nasser seized the British-run Suez Canal to fund his Aswan Dam. Prime Minister Anthony Eden struck a secret deal with France and Israel, bombing Port Said oil tanks in November.",
+          "midImage": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Aerial reconnaissance photograph of burning Port Said oil depots during the November 1956 invasion.",
+          "midSourceTag": "PORT SAID · NOV 1956",
+          "midSourceMeta": "RAF aerial view of burning oil tanks"
+        },
+        {
+          "id": "b5",
+          "label": "6. Suez Retreat, Ghana & Kenya",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/cme_suez_1956_campaign_map.jpg",
+          "caption": "1956 military campaign map tracking the Anglo-French landings at Port Said and Sinai advance.",
+          "sourceTag": "SUEZ RETREAT · NOV 1956",
+          "sourceMeta": "US Financial Veto & Africa Freedom",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 69.05,
+          "durSec": 16.52,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.14,
+          "originX": 34,
+          "originY": 36,
+          "subtitle": "US President Dwight Eisenhower threatened to crash the pound, forcing Eden’s swift Suez retreat. In March 1957, Kwame Nkrumah freed Ghana. After Kenya’s harsh Mau Mau war, Jomo Kenyatta led Kenya to freedom in 1963.",
+          "midImage": "/images/aqa_migration_empires/l15_b5_commonwealth_marlborough_house.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Marlborough House in London, headquarters of the modern Commonwealth of Nations.",
+          "midSourceTag": "COMMONWEALTH · MARLBOROUGH HOUSE",
+          "midSourceMeta": "Voluntary partnership of equal states"
+        },
+        {
+          "id": "b6",
+          "label": "7. Wind of Change & Windrush",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+          "caption": "Troopship HMT Empire Windrush bringing Caribbean citizens to Tilbury Docks in June 1948.",
+          "sourceTag": "WINDRUSH · JUNE 1948",
+          "sourceMeta": "1948 British Nationality Act",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 85.56,
+          "durSec": 12.9,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "In February 1960, Harold Macmillan warned in Cape Town of a wind of change across Africa. Free nations joined the Commonwealth. At home, the 1948 Nationality Act brought Windrush pioneers to rebuild British towns and hospitals.",
+          "midImage": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Original Board of Trade manifest stamped 22 June 1948 recording Empire Windrush arrivals at Tilbury.",
+          "midSourceTag": "TILBURY · 22 JUNE 1948",
+          "midSourceMeta": "Board of Trade passenger manifest"
+        },
+        {
+          "id": "b7",
+          "label": "8. Windrush Map & Three Forces",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/post_war_britain/maps/ks3_pwb_map_l3_empire_windrush_voyage_1948.svg",
+          "caption": "KS3 transatlantic atlas mapping Windrush’s 1948 voyage from Jamaica and Trinidad to London.",
+          "sourceTag": "ATLAS · 1948–1965",
+          "sourceMeta": "Commonwealth & Modern Britain",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 98.46,
+          "durSec": 17.16,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh three forces that broke the empire. Gandhi, Nkrumah, and Kenyatta made foreign rule fail without consent. Rushed 1947 borders tore millions from home. Then 1945 war debt and the 1956 Suez retreat broke gunboat power.",
+          "compareImages": [
+            {
+              "src": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
+              "label": "AUGUST 1947",
+              "sub": "India & Pakistan; 14m uprooted",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+              "label": "NOV 1956 SUEZ",
+              "sub": "US veto ended gunboat rule",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+              "label": "1948–65 BRITAIN",
+              "sub": "Commonwealth & Windrush",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Won From Below",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+          "caption": "Anti-colonial protests across Asia and Africa transformed a global empire into independent states.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Empire to Commonwealth",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 115.62,
+          "durSec": 10.58,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Britain did not give freedom away out of quiet kindness. Mass strikes from Jallianwala Bagh and Dandi to Accra and Nairobi met war debt and US pressure at Suez."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: 1783 to 1965 Complete",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+          "caption": "Independent nations across Asia and Africa and Windrush families reshaped modern Britain by 1965.",
+          "sourceTag": "COURSE COMPLETE · 1783–1965",
+          "sourceMeta": "Second British Empire complete",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 126.2,
+          "durSec": 14.34,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "By 1965, free states in Asia and Africa plus Windrush families had reshaped modern Britain too. You now hold the whole story of the Second British Empire and Decolonisation."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did Britain withdraw rapidly from Port Said during the November 1956 Suez Crisis?",
+          "opts": [
+            "US President Dwight Eisenhower opposed the secret invasion and threatened to crash the British pound",
+            "Nasser surrendered control of the Aswan Dam to Clement Attlee",
+            "Kwame Nkrumah sent Ghanaian warships into Port Said harbour"
+          ],
+          "ans": 0,
+          "fb": "American financial pressure proved Britain could no longer pursue solo imperial gunboat diplomacy after 1945."
+        },
+        {
+          "q": "2. Why did the August 1947 Partition of India uproot around 14 million people?",
+          "opts": [
+            "Gandhi called on every citizen to migrate to Tilbury Docks",
+            "Mountbatten rushed exit 10 months early and Cyril Radcliffe drew new borders in just five weeks without visiting the land",
+            "Harold Macmillan refused to allow independent republics inside the Commonwealth"
+          ],
+          "ans": 1,
+          "fb": "Rushed boundary drawing split villages, railways, and communities across Punjab and Bengal overnight, costing roughly one million lives."
+        },
+        {
+          "q": "3. What landmark change did Ghana’s independence under Kwame Nkrumah in March 1957 trigger?",
+          "opts": [
+            "It ended the 1948 British Nationality Act in London",
+            "It created the 1889 Two-Power Standard across African coastlines",
+            "It made Ghana the first Black sub-Saharan African colony to win freedom, accelerating Macmillan’s 1960 “Wind of Change” exits across Africa"
+          ],
+          "ans": 2,
+          "fb": "Nkrumah’s 1957 triumph inspired liberation movements across the continent, followed by Nigeria (1960) and Kenyatta’s Kenya (1963)."
+        }
+      ],
+      "audio": "/audio/visual_sheets/second_british_empire/l06_cinema.mp3?v=8cc2ca09",
+      "durationSec": 140.5
+    }
+  ]
+}
