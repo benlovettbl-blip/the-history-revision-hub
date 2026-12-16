@@ -15,10 +15,11 @@
 ---
 
 ## Live Progress Summary
-- **Audio Compiled (Cinema JSON + Studio TTS):** **46 / 46 units**
-- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **46 / 46 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
+- **Audio Compiled (Cinema JSON + Studio TTS):** **47 / 47 units**
+- **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **47 / 47 units** (**0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE):** **30 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `maos_china`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_health_people`, `aqa_migration_empires`, `aqa_conflict_ww1`, `aqa_power_people`, `ocr_alexander`, `ocr_cleopatra`, `ocr_foundations_of_rome`, `ocr_persian_empire`, **431 lessons — 100% GCSE COMPLETE**) | **0 pending**
 - **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4A, 4 Built Cinema Units):** **4 / 4 done** (`medieval_world_connected`, `age_of_revolutions`, `interwar_ww2`, `us_civil_rights`, 26 lessons) | **0 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (KS3 Phase 4B, 12 New Builds):** **1 / 12 done** (`first_british_empire`, 7 lessons) | **11 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -73,8 +74,8 @@
 - [x] `interwar_ww2` — Inter-War Europe & The Second World War, 1919–45 (6 lessons / 60 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.2`, maxSent `21`, RA `13.0` (maxLessonRA `13.7`), Rotating Cast A/B (Part 1 `l01–l03` Cast A, Part 2 `l04–l06` Cast B), 0 strict-visuals violations · [Open Chat](conversation://960bdf3e-e344-48f5-902d-3c6eb377af5e)
 - [x] `us_civil_rights` — US Civil Rights & Global Protest, 1954–70 (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `10.9`, maxSent `20`, RA `12.4` (maxLessonRA `12.8`), Rotating Cast A/B (Part 1 `l01–l04` Cast A, Part 2 `l05–l07` Cast B), 0 strict-visuals violations + 5-bridge schema wired · [Open Chat](conversation://2543da49-f98f-4f60-89be-e6c3ccbe30c0)
 
-### Phase 4B: Unbuilt Key Stage 3 Units (12 Units / 68 Lessons — Cinema JSON unbuilt)
-- [ ] `first_british_empire` (7 lessons) — **⬜ PENDING**
+### Phase 4B: Unbuilt Key Stage 3 Units (12 Units / 68 Lessons — 1 / 12 Complete)
+- [x] `first_british_empire` — The First British Empire, 1600–1838 (7 lessons / 70 beats) — **✅ v3 DONE (2026-12-16)** · authored from scratch · avgWps `10.7`, maxSent `22`, RA `11.5` (`maxLessonRA 12.1`), Rotating Cast A/B (`l01–l04` Cast A, `l05–l07` Cast B), 0 strict-visuals violations · [Open Chat](conversation://6268603f-57bd-4e90-ab71-6cb2f2d35b8b)
 - [ ] `second_british_empire` (5 lessons) — **⬜ PENDING**
 - [ ] `medieval_england` (5 lessons) — **⬜ PENDING**
 - [ ] `monarchy_religion_power` (5 lessons) — **⬜ PENDING**

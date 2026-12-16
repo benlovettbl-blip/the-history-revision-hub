@@ -1,0 +1,3119 @@
+{
+  "unitId": "first_british_empire",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "East India Company & Bengal",
+      "label": "The East India Company & Mughal Bengal (1600–1757)",
+      "takeaway": "Mughal fragmentation, sepoy forts, Clive’s bribery at Plassey, and the 1765 Diwani turned a London spice company into Bengal’s ruthless tax ruler.",
+      "cover": {
+        "title": "How Did Spice Merchants Seize Mughal Bengal?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did a private London trading company seize military control of Mughal Bengal?",
+        "hookSub": "Elizabethan charter ships, Emperor Jahangir’s court, Plassey bribery, and Bengal’s 1765 tax takeover.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Fort William in Bengal along the Hooghly River, Jan van Ryne · 1754",
+        "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "1600 Royal Charter",
+          "date": "31 Dec 1600",
+          "kicker": "LONDON MERCHANTS POOL CAPITAL",
+          "num": "£68,000",
+          "sub": "**218 London merchants** won an Asian spice monopoly paying **300%+ profits**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · ROYAL MONOPOLY",
+              "title": "Elizabeth I’s Charter",
+              "sub": "Barred rival English ships from **Indian Ocean spice routes**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · HIGH-RISK PROFITS",
+              "title": "300% Cargo Returns",
+              "sub": "Pepper and cotton repaid storms and **scurvy losses**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "World Power Balance",
+          "date": "c. 1615",
+          "top": {
+            "kicker": "MUGHAL SUPERPOWER",
+            "num": "25% World Goods",
+            "sub": "Emperor **Jahangir** ruled **100 million** skilled makers",
+            "tone": "gold"
+          },
+          "pill": "CONTRAST",
+          "bottom": {
+            "kicker": "HUMBLE ENGLISH GUESTS",
+            "title": "Small Leadenhall Office",
+            "sub": "The Company held **tiny funds** and bowed to Mughal power",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Coastal Bridgeheads",
+          "date": "1615–1700",
+          "top": {
+            "kicker": "SIR THOMAS ROE AT COURT",
+            "title": "Permits for Coastal Factories",
+            "sub": "Built warehouses at **Surat, Madras, Bombay, and Calcutta**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "PRIVATE DEFENCE FORCES",
+            "title": "Recruited Indian Sepoys",
+            "sub": "Traded silver for **cotton chintz** behind cannon walls",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Calcutta Crisis",
+          "date": "1756",
+          "kicker": "BENGAL SOVEREIGNTY CLASH",
+          "num": "50,000 Troops",
+          "sub": "Nawab **Siraj ud-Daulah** stormed **Fort William** over illegal guns",
+          "tone": "red",
+          "bullets": [
+            "Merchants mounted **unauthorised cannons** at Calcutta without consent",
+            "Overnight **Black Hole** cell deaths were spun into **war propaganda**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Battle of Plassey",
+          "date": "23 June 1757",
+          "top": {
+            "kicker": "BRIBERY & BANKERS",
+            "title": "Clive Paid General Mir Jafar",
+            "sub": "Promised **Siraj’s throne** with **Jagat Seth** backing",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "MONSOON DOWNPOUR",
+            "title": "Dry Powder Won Plassey",
+            "sub": "Tarpaulins saved British guns while **Mir Jafar stayed still**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Tax Rule & Famine",
+          "date": "1765–1770",
+          "kicker": "TREATY OF ALLAHABAD",
+          "num": "10 Million",
+          "sub": "Diwani tax rule worsened **1770’s Bengal famine**",
+          "tone": "red",
+          "bullets": [
+            "Emperor **Shah Alam II** yielded **Bengal, Bihar, and Orissa** taxes",
+            "Coins still showed **Mughal calligraphy** to disguise corporate power",
+            "**Ghulam Husain Khan** condemned strangers draining Bengal’s silver"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Shifts in Bengal",
+          "date": "1600–1770",
+          "rows": [
+            {
+              "kicker": "1 · POLITE TRADERS (1615)",
+              "title": "Bowed Before Jahangir",
+              "sub": "Sir Thomas Roe begged **imperial trade permits** at Surat",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · TREACHERY (1757)",
+              "title": "Mir Jafar’s Plassey Deal",
+              "sub": "Bribes defeated **Nawab Siraj ud-Daulah** in monsoon rain",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · TAX RULERS (1765)",
+              "title": "Diwani Turned Plunder Legal",
+              "sub": "Indian taxes bought **Indian cloth** and funded Company armies",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1600–1770",
+          "cards": [
+            {
+              "kicker": "HOW THEY ENTERED",
+              "title": "Armed Ports & Sepoy Guards",
+              "sub": "Coastal factories quietly grew into **fortified towns**",
+              "stat": "4 PRESIDENCIES",
+              "tone": "blue"
+            },
+            {
+              "kicker": "HOW THEY CONQUERED",
+              "title": "Bribes Beat Superior Numbers",
+              "sub": "Divided Bengal politics handed **Clive Plassey’s throne**",
+              "stat": "23 JUNE 1757",
+              "tone": "gold"
+            },
+            {
+              "kicker": "HUMAN COST",
+              "title": "Profit Over Bengali Lives",
+              "sub": "Taxes stayed violently high during **1770 starvation**",
+              "stat": "10M DEAD",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Calcutta’s Armed Port",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+          "caption": "Armed East India Company ships firing salutes before Fort William on the Hooghly River, 1754.",
+          "sourceTag": "CALCUTTA · 1754",
+          "sourceMeta": "Jan van Ryne engraving · Rijksmuseum",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.34,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "India, 1600 to 1765. Armed British ships salute near Calcutta’s Fort William. How did London spice traders seize rule over Mughal Bengal?"
+        },
+        {
+          "id": "b1",
+          "label": "2. 1600 Royal Monopoly Charter",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+          "caption": "Armed Company merchantmen anchoring beneath Fort William’s bastions and Union Flag.",
+          "sourceTag": "ROYAL CHARTER · 1600",
+          "sourceMeta": "218 London merchants & 300% returns",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.34,
+          "durSec": 17.64,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "At first, English ships traded by royal rule alone. On 31 December 1600, Queen Elizabeth I gave 218 London traders an exclusive charter. They pooled £68,000 for risky spice runs paying over 300% profit."
+        },
+        {
+          "id": "b2",
+          "label": "3. Mughal Giant vs London Office",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/east_india_house.jpg",
+          "caption": "East India House on Leadenhall Street, London headquarters of the East India Company (1802 print).",
+          "sourceTag": "LEADENHALL STREET · LONDON",
+          "sourceMeta": "East India Company headquarters",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 27.98,
+          "durSec": 14.45,
+          "isPullBack": false,
+          "scale": 1.18,
+          "driftScale": 1.13,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "From a small Leadenhall Street office, the East India Company held tiny power. Around 1615, the Mughal Empire ruled 100 million people. It also made 25% of all goods sold on Earth.",
+          "midImage": "/images/aqa_elizabethan_england/l08_east_india_company_charter.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Official East India Company coat of arms bearing three sailing ships under full canvas.",
+          "midSourceTag": "COMPANY CREST · 1600",
+          "midSourceMeta": "Coat of arms & armed ships · CC BY-SA 4.0"
+        },
+        {
+          "id": "b3",
+          "label": "4. Jahangir’s Court & Indian Textiles",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l1_cameo_emperor_jahangir_bichitr.jpg",
+          "caption": "Mughal Emperor Jahangir on an hourglass throne preferring a Sufi scholar over European kings including James I.",
+          "sourceTag": "MUGHAL COURT · c. 1615",
+          "sourceMeta": "Freer Gallery miniature by Bichitr",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 42.44,
+          "durSec": 16.69,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 44,
+          "originY": 50,
+          "subtitle": "In 1615, envoy Sir Thomas Roe bowed humbly before Emperor Jahangir. Roe won permits for walled coastal factories at Surat, Madras, Bombay, and Calcutta. There, traders bought bright cotton chintz and drilled Indian sepoy troops.",
+          "midImage": "/images/first_british_empire/museum_01_indian_palampore_chintz_met.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Hand-painted Coromandel Coast cotton chintz palampore exported through Company factories.",
+          "midSourceTag": "INDIAN CHINTZ · COROMANDEL",
+          "midSourceMeta": "Prized painted cotton textile · Met"
+        },
+        {
+          "id": "b4",
+          "label": "5. Siraj ud-Daulah Defends Bengal",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/siraj_ud_daulah.jpg",
+          "caption": "Contemporary Murshidabad gouache painting showing Nawab Siraj ud-Daulah on his terrace court, c. 1756.",
+          "sourceTag": "BENGAL · 1756",
+          "sourceMeta": "Nawab Siraj ud-Daulah · British Library",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 59.13,
+          "durSec": 16.01,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "As Mughal power weakened, British clerks placed illegal guns on Fort William in 1756. Young Nawab Siraj ud-Daulah marched 50,000 troops onto Calcutta. Soon London writers blew up Black Hole cell deaths to demand war."
+        },
+        {
+          "id": "b5",
+          "label": "6. Treachery at Plassey (1757)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
+          "caption": "Survey plan of the Battle of Plassey showing Clive’s line beside mango groves facing Mir Jafar’s wing.",
+          "sourceTag": "PLASSEY · 23 JUNE 1757",
+          "sourceMeta": "Battle plan · British Library",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 75.13,
+          "durSec": 14.92,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 54,
+          "originY": 52,
+          "subtitle": "Robert Clive sailed north with sepoys. He secretly bribed Bengal’s chief general, Mir Jafar, with Siraj’s throne. At Plassey on 23 June 1757, tarps kept British powder dry in heavy rain while Mir Jafar stood still.",
+          "midImage": "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Francis Hayman’s painting of Robert Clive meeting Mir Jafar after the Battle of Plassey.",
+          "midSourceTag": "CLIVE & MIR JAFAR · 1757",
+          "midSourceMeta": "Francis Hayman painting · NPG"
+        },
+        {
+          "id": "b6",
+          "label": "7. The 1765 Diwani & 1770 Famine",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/shah_alam_clive.jpg",
+          "caption": "Benjamin West’s staged London painting of Emperor Shah Alam II handing Bengal’s Diwani scroll to Robert Clive.",
+          "sourceTag": "ALLAHABAD · AUGUST 1765",
+          "sourceMeta": "Diwani tax grant · British Library",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 90.05,
+          "durSec": 16.36,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "After defeat at Buxar, Emperor Shah Alam II signed away Bengal’s Diwani tax rights in 1765. Coins still kept his name. Yet writer Ghulam Husain Khan blamed foreign greed as 10 million died in 1770’s famine.",
+          "midImage": "/images/first_british_empire/bengal_presidency_silver_rupee.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Company silver rupee inscribed in Persian with Mughal Emperor Shah Alam II’s name.",
+          "midSourceTag": "BENGAL RUPEE · c. 1770",
+          "midSourceMeta": "Company silver coin · British Museum"
+        },
+        {
+          "id": "b7",
+          "label": "8. From Guests to Tax Rulers",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_1_bengal.svg",
+          "caption": "Map tracing the Company’s shift from London’s 1600 charter and coastal factories to Bengal Diwani rule in 1765.",
+          "sourceTag": "ATLAS · 1600–1765",
+          "sourceMeta": "Coastal forts to Bengal rule",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 106.42,
+          "durSec": 14.54,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh three steps in Bengal. First, traders bowed to Jahangir in 1615. Next, Plassey bribes toppled Siraj ud-Daulah in 1757. Then the 1765 Diwani turned merchants into harsh tax rulers.",
+          "compareImages": [
+            {
+              "src": "/images/east_india_house.jpg",
+              "label": "1600 CHARTER",
+              "sub": "Merchants sought spice permits",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",
+              "label": "1757 PLASSEY",
+              "sub": "Bribes bought Mir Jafar’s wing",
+              "tone": "red"
+            },
+            {
+              "src": "/images/shah_alam_clive.jpg",
+              "label": "1765 DIWANI",
+              "sub": "Company seized Bengal’s taxes",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Corporate Conquest",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+          "caption": "Calcutta’s Fort William grew from a polite coastal warehouse into the capital of Company rule.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Corporate state in Bengal",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 120.95,
+          "durSec": 12.81,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Winning Bengal depended less on battle genius than on Mughal splits, rich bankers, and Mir Jafar’s betrayal. Clerks used Bengal’s own silver taxes to pay troops and buy fine cloth."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Profit Over Survival",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+          "caption": "Private corporate greed transformed Indian trade into armed colonial rule by 1770.",
+          "sourceTag": "VERDICT · TO THE ATLANTIC",
+          "sourceMeta": "Bengal’s toll · 1770",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 133.77,
+          "durSec": 13.98,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Governor Warren Hastings admitted tax raids stayed fierce during 1770’s famine while London profits soared. Next, we cross the sea to see how enslaved African people faced Britain’s slave trade."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did East India Company merchants bow politely to Emperor Jahangir in 1615?",
+          "opts": [
+            "The wealthy Mughal Empire ruled 100 million people and dwarfed England’s tiny trading power",
+            "Jahangir threatened to invade London with Portuguese warships",
+            "British spice ships needed Mughal help to sail across the Atlantic Ocean"
+          ],
+          "ans": 0,
+          "fb": "In 1615, Mughal India made around a quarter of the world’s goods, so English traders relied completely on imperial permission for coastal factories."
+        },
+        {
+          "q": "2. How did Robert Clive win the Battle of Plassey in June 1757 despite being heavily outnumbered?",
+          "opts": [
+            "He waited until the 1765 Treaty of Allahabad arrived from London",
+            "He bribed Mir Jafar to hold troops motionless and kept British gunpowder dry under tarpaulins",
+            "He sailed fifty warships directly into Delhi to arrest Jahangir"
+          ],
+          "ans": 1,
+          "fb": "Clive secretly promised Bengali commander Mir Jafar the Nawab’s throne while monsoon rain soaked Siraj ud-Daulah’s uncovered powder."
+        },
+        {
+          "q": "3. What devastating change followed the Company winning Bengal’s Diwani in 1765?",
+          "opts": [
+            "Traders shut down Fort William and returned all silver to Bengali farmers",
+            "Indian sepoys banned British merchants from collecting land taxes",
+            "The Company collected Bengal’s land taxes itself and kept demands violently high during the 1770 famine"
+          ],
+          "ans": 2,
+          "fb": "Controlling Bengal’s land taxes let the Company buy Indian goods using Indian revenue, worsening the 1770 famine that killed an estimated ten million people."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l01_cinema.mp3?v=c848bb1d",
+      "durationSec": 147.7
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "Slave Trade & Zong Trial",
+      "label": "The Transatlantic Slave Trade, Middle Passage & The Zong Trial (1619–1783)",
+      "takeaway": "British ports grew rich from triangular human trafficking until the 1781 Zong murders and 1783 trial exposed chattel law and sparked abolition.",
+      "cover": {
+        "title": "How Did Britain’s Slave Trade Run, and What Did 1783 Expose?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did the transatlantic slave trade operate, and what did the 1783 Zong trial expose?",
+        "hookSub": "Triangular trade ports, Royal African Company forts, Middle Passage survival, and the 1783 Zong insurance appeal.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "The Slave Trade on the West African Coast, Auguste François Biard · 1833",
+        "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Triangular Trade",
+          "date": "1619–1783",
+          "top": {
+            "kicker": "BRITISH PORTS TO AFRICA",
+            "title": "Guns, Brass & Iron Bartered",
+            "sub": "**Liverpool and Bristol** ships bought captives after **1619 Virginia**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "PLANTATIONS TO BRITAIN",
+            "title": "Sugar, Rum & Tobacco Wealth",
+            "sub": "**Barbados** and Caribbean estates enriched British banks",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Royal Monopoly & Forts",
+          "date": "1672–1713",
+          "kicker": "CAPTIVES CARRIED ON BRITISH SHIPS",
+          "num": "3.1 Million",
+          "sub": "**Charles II’s Royal African Company** locked captives inside coastal **barracoons**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · COASTAL PRISONS (1672)",
+              "title": "Cape Coast & RAC Brands",
+              "sub": "Branded captives inside **stone forts** before boats loaded",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · SPANISH ASIENTO (1713)",
+              "title": "Sole Atlantic Supplier",
+              "sub": "Expanded **British slave-ship fleets** across the Atlantic",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "The Middle Passage",
+          "date": "1713–1770",
+          "top": {
+            "kicker": "PACKED BELOW DECK",
+            "num": "1 in 6 Died",
+            "sub": "Barely **16 inches** of shelf width on **8-week crossings**",
+            "tone": "red"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "AFRICAN DEFIANCE",
+            "title": "Shipboard Revolts & Equiano",
+            "sub": "**Olaudah Equiano** exposed disease while captives **fought crews**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Slavery Inside Britain",
+          "date": "1750s–1772",
+          "kicker": "NEWSPAPER RUNAWAY ADVERTS",
+          "num": "800+",
+          "sub": "British adverts hunted escaped **Africans inside British ports**",
+          "tone": "blue",
+          "bullets": [
+            "Teenagers **Hannibal and Pembroke** fled into London and Liverpool",
+            "**James Somerset (1772)** barred masters forcing captives back to sea"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "The Zong Trial",
+          "date": "1781–1783",
+          "kicker": "DROWNED FOR £30 INSURANCE",
+          "num": "133 Murdered",
+          "sub": "Captain **Luke Collingwood** threw chained Africans overboard near **Jamaica**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · MARCH–MAY 1783",
+              "title": "Equiano Alerted Sharp",
+              "sub": "Owners claimed **shipping insurance** at King’s Bench",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · CROWN LAWYER’S CLAIM",
+              "title": "Zero Murder Trials",
+              "sub": "**Cugoano and Sharp** turned moral outrage into abolition",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Truths Exposed",
+          "date": "1672–1783",
+          "rows": [
+            {
+              "kicker": "1 · STATE BACKING",
+              "title": "Crown & Banks Profited",
+              "sub": "From **1672 RAC** to **1713 Asiento**, elites funded the trade",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · HUMAN DEFIANCE",
+              "title": "Captives & Runaways Resisted",
+              "sub": "Shipboard revolts, **800+ runaways**, and **Somerset’s 1772 win**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · ZONG TURNING POINT",
+              "title": "133 Drownings Shocked Britain",
+              "sub": "**Equiano, Cugoano, and Sharp** built the anti-slavery crusade",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1783",
+          "cards": [
+            {
+              "kicker": "TRIANGULAR PROFIT",
+              "title": "British Cities Grew Rich",
+              "sub": "Guns, sugar, and **3.1 million voyages** transformed Britain",
+              "stat": "3 LEGS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BRUTAL REALITY",
+              "title": "Law Treated People as Cargo",
+              "sub": "Chattel rules denied **133 Zong victims** justice in court",
+              "stat": "133 LOST",
+              "tone": "red"
+            },
+            {
+              "kicker": "MORAL RECKONING",
+              "title": "Voices Lit Abolition’s Fuse",
+              "sub": "Equiano, Cugoano, and Sharp **broke public silence**",
+              "stat": "1783 SPARK",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: The Atlantic Shore",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+          "caption": "Auguste François Biard’s painting depicting armed European slave traders inspecting chained Africans along the coast.",
+          "sourceTag": "ATLANTIC COAST · 1619–1783",
+          "sourceMeta": "Wilberforce House Museum · Hull",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.36,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "West Africa to the Caribbean, 1619 to 1783. Armed traders inspect chained captives on an Atlantic beach. How did the slave trade work, and what did the Zong trial prove?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Liverpool, Virginia & Barbados",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+          "caption": "British metal goods and cloth bought human captives bound for American tobacco and Caribbean sugar estates.",
+          "sourceTag": "TRIANGULAR ORIGINS · 1619",
+          "sourceMeta": "Liverpool, Bristol & Barbados",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.36,
+          "durSec": 14.25,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Ships sailed out of Liverpool and Bristol loaded with guns, brass pans, iron bars, and cloth. From 1619 in Virginia and early Barbados sugar farms, wealthy colonies ran on stolen African work."
+        },
+        {
+          "id": "b2",
+          "label": "3. Three Legs of Triangular Trade",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_2_triangular_trade.svg",
+          "caption": "Historical GIS map tracing British triangular slave-trading voyages across Europe, West Africa, and the Americas.",
+          "sourceTag": "TRIANGULAR SYSTEM · 1619–1807",
+          "sourceMeta": "Three continents linked by profit",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 26.61,
+          "durSec": 11.5,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "This trade loop linked three lands into one ruthless machine. Captains swapped metal goods for men, women, and children. Then ships hauled sugar, rum, tobacco, and cotton home."
+        },
+        {
+          "id": "b3",
+          "label": "4. Coastal Forts & 3.1m Captives",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/fbe_ki4_cape_coast_castle_cannons.jpg",
+          "caption": "British cannons guarding the Atlantic seawall of Cape Coast Castle, headquarters of the Royal African Company.",
+          "sourceTag": "GOLD COAST · 1672–1713",
+          "sourceMeta": "Cape Coast Castle · Ghana · CC BY-SA 2.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 38.11,
+          "durSec": 16.69,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1672, King Charles II set up the Royal African Company. Guards locked captives inside stone forts and branded chests with hot iron. After 1713’s Spanish deal, British ships forced 3.1 million Africans west.",
+          "midImage": "/images/ks3_fbe/fbe_l2_s3_gold_coast_loading_captives_barbot.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Eighteenth-century engraving of canoes rowing captives past Elmina and Cape Coast to slave vessels.",
+          "midSourceTag": "EMBARKATION · 1747 ENGRAVING",
+          "midSourceMeta": "Surf canoes rowing captives to ships"
+        },
+        {
+          "id": "b4",
+          "label": "5. Inside the Middle Passage",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_fbe/fbe_l2_b2_marie_seraphique_slave_deck_1770.jpg",
+          "caption": "1770 plan of the slave ship Marie-Séraphique documenting tightly packed captives held below deck.",
+          "sourceTag": "MIDDLE PASSAGE · 1770",
+          "sourceMeta": "Musée d’Histoire de Nantes",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 54.8,
+          "durSec": 14.78,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "The eight-week Middle Passage pinned captives onto dark shelves barely 16 inches wide. Freed writer Olaudah Equiano told of choking heat where 1 in 6 died. Still, captives rose up in frequent ship revolts.",
+          "midImage": "/images/first_british_empire/slave_trade_iron_shackles.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "British-made wrought-iron ankle and wrist shackles used along the transatlantic slave route.",
+          "midSourceTag": "IRON SHACKLES · 18TH CENTURY",
+          "midSourceMeta": "International Slavery Museum"
+        },
+        {
+          "id": "b5",
+          "label": "6. Auctions & Runaways in Britain",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l2_s1_charleston_slave_auction_broadside_1769.jpg",
+          "caption": "1769 Charleston auction poster advertising ninety-four African men, women, and children arrived from Sierra Leone.",
+          "sourceTag": "AUCTION & BRITAIN · 1769–72",
+          "sourceMeta": "Library of Congress broadside",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 69.58,
+          "durSec": 16.37,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Auction posters sold families like farm stock, yet slavery reached Britain too. Over 800 British news adverts hunted runaway teens like Hannibal and Pembroke. Then 1772’s James Somerset ruling stopped forced shipping abroad."
+        },
+        {
+          "id": "b6",
+          "label": "7. The Zong Massacre & 1783 Trial",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_fbe/fbe_l2_card_turner_slave_ship_1840.jpg",
+          "caption": "J. M. W. Turner’s painting The Slave Ship depicting shackled captives thrown overboard during a storm.",
+          "sourceTag": "ZONG APPEAL · 1781–1783",
+          "sourceMeta": "Turner 1840 · MFA Boston",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 85.95,
+          "durSec": 16.81,
+          "isPullBack": false,
+          "scale": 1.26,
+          "driftScale": 1.14,
+          "originX": 38,
+          "originY": 60,
+          "subtitle": "At sea, English judges still classed people as insured cargo. In 1781, captain Luke Collingwood drowned 133 chained captives off the Zong. When owners sued for £30 a person in 1783, Equiano alerted lawyer Granville Sharp."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Engines of Injustice",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/first_british_empire/maps/fbe_map_l2_triangular_trade_middle_passage_1619_1807.svg",
+          "caption": "Triangular trade map linking British port goods, West African forts, and Caribbean sugar plantations.",
+          "sourceTag": "SYNTHESIS · 1619–1783",
+          "sourceMeta": "System, survival & court exposure",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 102.76,
+          "durSec": 12.85,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh three truths from the slave trade. Royal forts like Cape Coast Castle held captives at gunpoint. Packed holds drove the Middle Passage. And the Zong’s 133 deaths laid bare cold British law.",
+          "compareImages": [
+            {
+              "src": "/images/ks3_fbe/fbe_ki4_cape_coast_castle_cannons.jpg",
+              "label": "WEST AFRICA",
+              "sub": "Barracoons & RAC forts",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l2_b2_marie_seraphique_slave_deck_1770.jpg",
+              "label": "MIDDLE PASSAGE",
+              "sub": "1 in 6 died below decks",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l2_card_turner_slave_ship_1840.jpg",
+              "label": "1783 ZONG CASE",
+              "sub": "133 drowned, zero trials",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: A Legal Loophole Backfires",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+          "caption": "Cold courtroom defences of the Zong drownings shocked British readers and launched mass protest.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Chattel law challenged · 1783",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 115.61,
+          "durSec": 14.85,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Crown lawyers called drowning 133 people no worse than losing horses at sea, bringing zero murder trials. Yet shock at that 1783 court fight broke Britain’s quiet cover-up."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: First Cracks in the Trade",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+          "caption": "Equiano, Cugoano, and Granville Sharp turned courtroom outrage into Britain’s abolition campaign.",
+          "sourceTag": "VERDICT · TO JAMAICA",
+          "sourceMeta": "Voices against slavery · 1783",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 130.46,
+          "durSec": 13.99,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Led by Equiano and Ottobah Cugoano’s fierce books, campaigners joined forces to fight the trade. Next, we sail to Jamaica, where harsh cane gangs met mountain fighters under Queen Nanny."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did British cities like Liverpool and Bristol grow wealthy from the triangular trade?",
+          "opts": [
+            "They exported British goods for enslaved Africans, then sold slave-grown sugar, tobacco, and rum back in Europe",
+            "They only traded woollen cloth directly with China for tea",
+            "They banned all Royal African Company ships from docking in England after 1672"
+          ],
+          "ans": 0,
+          "fb": "British merchants profited across all three legs: exporting factory goods, trafficking over three million Africans, and importing valuable plantation crops."
+        },
+        {
+          "q": "2. What did Britain’s 1772 James Somerset case decide?",
+          "opts": [
+            "It immediately freed every enslaved person across Jamaica and Barbados",
+            "It ruled that slaveholders in England could not force an escaped captive onto a ship for sale abroad",
+            "It forced Liverpool merchants to pay £30 insurance for drowned captives"
+          ],
+          "ans": 1,
+          "fb": "Lord Mansfield’s 1772 Somerset ruling prevented masters in England from shipping self-liberated people back to colonial plantations, though chattel slavery continued overseas."
+        },
+        {
+          "q": "3. Why was the 1783 Zong insurance trial a crucial turning point?",
+          "opts": [
+            "Captain Luke Collingwood was executed in Westminster for piracy",
+            "The Royal Navy banned all Atlantic slave voyages the very next week",
+            "Hearing lawyers compare 133 drowned captives to horses disgusted the public and spurred Equiano and Sharp to organise abolition"
+          ],
+          "ans": 2,
+          "fb": "Although nobody was tried for murder, the owners’ brazen insurance claim outraged British citizens and united Black and white abolitionists."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l02_cinema.mp3?v=c543fad9",
+      "durationSec": 144.4
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "Plantations & Queen Nanny",
+      "label": "Plantation Reality, Queen Nanny & Maroon Resistance (1655–1740)",
+      "takeaway": "While brutal sugar gangs faced daily sabotage and Anansi culture, Queen Nanny’s Blue Mountain Maroons defeated British troops and won the 1739 peace treaty.",
+      "cover": {
+        "title": "How Did Queen Nanny and Maroons Resist Jamaica’s Sugar Empire?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did enslaved Africans and Queen Nanny resist plantation slavery in Jamaica?",
+        "hookSub": "1655 conquest, deadly cane gangs, quiet estate sabotage, Blue Mountain ambushes, and the 1739 treaty.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Roaring River Estate, Westmoreland Parish, Jamaica, Thomas Vivares after George Robertson · 1778",
+        "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "1655 Conquest",
+          "date": "May 1655",
+          "top": {
+            "kicker": "WESTERN DESIGN FLEET",
+            "title": "Cromwell Seized Jamaica",
+            "sub": "Copied **Barbados’s** brutal sugar model on coastal plains",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SELF-FREED PIONEERS",
+            "title": "Maroons Claimed High Valleys",
+            "sub": "Built **independent towns** inside steep misty **Blue Mountains**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "White Gold Gang System",
+          "date": "1670–1720",
+          "kicker": "HARVEST EXPLOITATION",
+          "num": "18 Hours",
+          "sub": "Daily cane labour under **cowhide whips** and scorching mills",
+          "tone": "red",
+          "bullets": [
+            "Crushing **iron rollers** maimed tired workers feeding cane stalks",
+            "Rich **absentee planters** replaced dead workers instead of easing toil"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Everyday Resistance",
+          "date": "1680–1720",
+          "kicker": "DEFIANCE WITHOUT WEAPONS",
+          "num": "Daily Sabotage",
+          "sub": "**Mary Prince** exposed planter lies while families guarded African memory",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · WORKPLACE RESISTANCE",
+              "title": "Slow Work & Ruined Syrup",
+              "sub": "Broke tools, feigned illness, and **cracked copper pans**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · ANANSI & HEALING",
+              "title": "Cultural Survival at Night",
+              "sub": "Spoke **Anansi trickster tales** of wit beating cruelty",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Windward Guerrilla War",
+          "date": "1720–1734",
+          "kicker": "ASANTE WARRIOR QUEEN NANNY",
+          "num": "Abeng Horns",
+          "sub": "**Queen Nanny** outfought British redcoats along narrow rain ridges",
+          "tone": "green",
+          "bullets": [
+            "Curved **cow-horn abengs** sent coded mountain alerts across valleys",
+            "**Leaf camouflage** hid Maroon sharpshooters for sudden ambushes"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "1739 Peace Treaty",
+          "date": "1739–1740",
+          "top": {
+            "kicker": "MAROON VICTORY",
+            "num": "1,500 Acres",
+            "sub": "**Governor Trelawny** recognised sovereign freedom with **Cudjoe**",
+            "tone": "green"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "BITTER COMPROMISE",
+            "title": "Forced Fugitive Clause",
+            "sub": "Britain compelled Maroon chiefs to **return new runaways**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Forms of Defiance",
+          "date": "1655–1760",
+          "rows": [
+            {
+              "kicker": "1 · DAILY SABOTAGE",
+              "title": "Estate Slowdowns & Culture",
+              "sub": "Broken tools, **Anansi tales**, and **Mary Prince’s** honest witness",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · MOUNTAIN WARFARE",
+              "title": "Queen Nanny’s Ambush Mastery",
+              "sub": "Blue Mountain ridges defeated **bright red British lines**",
+              "tone": "green"
+            },
+            {
+              "kicker": "3 · SOVEREIGN TREATIES",
+              "title": "1,500 Free Maroon Acres",
+              "sub": "Even as **Tacky’s 1760** rising showed resistance never stopped",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1740",
+          "cards": [
+            {
+              "kicker": "PLANTATION REALITY",
+              "title": "Sugar Relied on Exhaustion",
+              "sub": "Eighteen-hour shifts and **absentee wealth** drove high deaths",
+              "stat": "WHITE GOLD",
+              "tone": "red"
+            },
+            {
+              "kicker": "HIDDEN STRENGTH",
+              "title": "Sabotage & Anansi Survived",
+              "sub": "Enslaved communities guarded **wit, herbs, and pride**",
+              "stat": "CULTURAL POWER",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MOUNTAIN SOVEREIGNTY",
+              "title": "Britain Signed Equal Treaties",
+              "sub": "Queen Nanny and Cudjoe proved **imperial troops could lose**",
+              "stat": "1,500 ACRES",
+              "tone": "green"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Jamaica’s Divided Island",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+          "caption": "Roaring River estate in Westmoreland Parish, Jamaica, showing tropical valleys near coastal plantations.",
+          "sourceTag": "JAMAICA · 1655–1740",
+          "sourceMeta": "Yale Center for British Art · CC0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.87,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Jamaica, 1655 to 1740. Beyond lush green rivers lay harsh sugar estates and steep mountain camps. How did enslaved people and Queen Nanny fight back?"
+        },
+        {
+          "id": "b1",
+          "label": "2. 1655 Capture & First Maroons",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+          "caption": "Roaring River’s valley waters ran between Jamaica’s fertile sugar plains and steep rainforest slopes.",
+          "sourceTag": "WESTERN DESIGN · 1655",
+          "sourceMeta": "Barbados sugar model copied",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.87,
+          "durSec": 15.15,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "In May 1655, English warships seized Jamaica from Spain and copied Barbados’s harsh sugar model. As Spanish planters fled, formerly enslaved Africans climbed the misty Blue Mountains to build free Maroon towns."
+        },
+        {
+          "id": "b2",
+          "label": "3. Port Royal & Island Geography",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_fbe/fbe_l3_b0_port_royal_jamaica_conquest_17c.jpg",
+          "caption": "Seventeenth-century manuscript chart of English ships anchored inside Jamaica’s Port Royal harbour.",
+          "sourceTag": "PORT ROYAL · 17TH CENTURY",
+          "sourceMeta": "Royal Museums Greenwich",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 27.02,
+          "durSec": 13.66,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Deep Port Royal docks welcomed slave ships and loaded sugar barrels bound for Bristol and London. Planters carved rich flat coastal fields. Yet steep rainforest ridges stayed beyond British reach.",
+          "midImage": "/images/jamaica_maroons.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "John Seller’s 1672 map outlining coastal sugar parishes beside Jamaica’s steep central mountain ridge.",
+          "midSourceTag": "JAMAICA MAP · 1672",
+          "midSourceMeta": "Parishes below central mountains"
+        },
+        {
+          "id": "b3",
+          "label": "4. Eighteen-Hour Sugar Gang Labour",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/sugar_cane_plantation.jpg",
+          "caption": "William Clark’s 1823 aquatint of enslaved men and women cutting cane under a mounted overseer.",
+          "sourceTag": "GANG SYSTEM · 1670–1720",
+          "sourceMeta": "British Library · William Clark",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 40.68,
+          "durSec": 14.26,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.14,
+          "originX": 44,
+          "originY": 58,
+          "subtitle": "Out on coastal plains, whips drove cane gangs up to 18 hours a day at harvest time. Tired hands pushed stalks into iron crushing mills. Meanwhile rich landlords lived safely in Britain and simply bought more captives.",
+          "midImage": "/images/ks3_fbe/fbe_l3_b1_antigua_sugar_mill_yard_clark_1823.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Windmill yard where tired workers fed harvested cane stalks through heavy vertical iron rollers.",
+          "midSourceTag": "CRUSHING MILLS · SUGAR",
+          "midSourceMeta": "Iron rollers crushed exhausted hands"
+        },
+        {
+          "id": "b4",
+          "label": "5. Sabotage, Mary Prince & Anansi",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/sugar_boiling_house.jpg",
+          "caption": "Steam-filled boiling house where enslaved workers stirred scalding cane syrup beside open brick furnaces.",
+          "sourceTag": "DAILY DEFIANCE · BOILING HOUSE",
+          "sourceMeta": "Sabotage & Anansi stories",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 54.94,
+          "durSec": 15.04,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 42,
+          "originY": 66,
+          "subtitle": "Without guns, workers hit back every day by breaking hoes, slowing down, and spoiling boiling syrup. Mary Prince later crushed myths of mild estates, while night Anansi tales told how smart wit beat brute power.",
+          "midImage": "/images/first_british_empire/antigua_digging_cane_holes_1823.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Enslaved men and women digging cane rows under overseers across steep estate slopes.",
+          "midSourceTag": "FIELD LABOUR · ANTIGUA",
+          "midSourceMeta": "Slowdowns cut planter profits"
+        },
+        {
+          "id": "b5",
+          "label": "6. Queen Nanny & Abeng Tactics",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l3_b3_blue_mountains_windward_maroons_jamaica.jpg",
+          "caption": "Steep, mist-wrapped rainforest ridges of Jamaica’s Blue Mountains protecting Windward Maroon strongholds.",
+          "sourceTag": "BLUE MOUNTAINS · 1720–1734",
+          "sourceMeta": "Queen Nanny’s Windward Maroons",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 69.98,
+          "durSec": 13.85,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 55,
+          "originY": 52,
+          "subtitle": "High in eastern mountains, Asante warrior Queen Nanny led Windward Maroon fighters. Scouts blew curved cow-horn abengs across steep valleys. Leaf-hidden marksmen then ambushed bright redcoat troops.",
+          "midImage": "/images/first_british_empire/maroon_captain_leonard_parkinson_1796.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Engraving of Maroon commander Leonard Parkinson carrying a flintlock along mountain trails.",
+          "midSourceTag": "MAROON TACTICS · 1796",
+          "midSourceMeta": "Captain Leonard Parkinson · Greenwich"
+        },
+        {
+          "id": "b6",
+          "label": "7. 1739 Peace Treaty & Compromise",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_fbe/fbe_l3_s4_old_cudjoe_making_peace_1739.jpg",
+          "caption": "1803 engraving depicting Maroon leader Captain Cudjoe meeting British officers to negotiate the 1739 treaty.",
+          "sourceTag": "PEACE TREATY · 1739",
+          "sourceMeta": "National Library of Jamaica",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 83.83,
+          "durSec": 15.11,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 56,
+          "originY": 52,
+          "subtitle": "Worn down by fever and forest raids, Governor Trelawny signed peace with leader Cudjoe in 1739. Britain agreed to Maroon freedom and 1,500 acres of free land, yet forced chiefs to hand back new runaways.",
+          "midImage": "/images/ks3_fbe/fbe_l3_card_maroon_pacification_brunias.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Agostino Brunias’s print of British officers presenting treaty papers to armed Maroon negotiators.",
+          "midSourceTag": "TREATY TALKS · BRUNIAS",
+          "midSourceMeta": "British officers sign Maroon pact"
+        },
+        {
+          "id": "b7",
+          "label": "8. Jamaica’s Terrain & Resistance",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_3_jamaica_maroons.svg",
+          "caption": "Topographical map contrasting Jamaica’s flat coastal sugar plains with Maroon mountain strongholds.",
+          "sourceTag": "JAMAICA ATLAS · 1655–1740",
+          "sourceMeta": "Plains vs Blue Mountain strongholds",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 98.94,
+          "durSec": 15.12,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Compare Jamaica’s fierce divide. Coastal cane gangs faced eighteen-hour shifts under whips. Blue Mountain cliffs hid Queen Nanny’s traps. Even after 1739 treaties, Tacky’s 1760 war kept planters on edge.",
+          "compareImages": [
+            {
+              "src": "/images/sugar_cane_plantation.jpg",
+              "label": "COASTAL PLAINS",
+              "sub": "18-hour cane gangs & sabotage",
+              "tone": "red"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l3_b3_blue_mountains_windward_maroons_jamaica.jpg",
+              "label": "BLUE MOUNTAINS",
+              "sub": "Queen Nanny’s leaf ambushes",
+              "tone": "green"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l3_s4_old_cudjoe_making_peace_1739.jpg",
+              "label": "1739 TREATY",
+              "sub": "1,500 sovereign Maroon acres",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Limits of Imperial Force",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+          "caption": "Coastal sugar estates depended on brutal force while Maroon ridges defended hard-won autonomy.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Resistance across Jamaica",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 114.06,
+          "durSec": 12.45,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Sugar lords ruled by terror, yet enslaved Jamaicans fought back with slow work, Anansi tales, and mountain raids. Queen Nanny and Cudjoe proved British armies could lose on rugged ground."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: To the Thirteen Colonies",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+          "caption": "Maroon victories won sovereign land even as the 1739 treaty imposed harsh runaway clauses.",
+          "sourceTag": "VERDICT · NORTH TO BOSTON",
+          "sourceMeta": "Maroon sovereignty · 1740",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 126.52,
+          "durSec": 14.06,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Winning 1,500 free acres forced King George II to deal with Maroons as equals, despite harsh runaway rules. Next, we travel north to Boston, where war debt sparked revolt."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. How did enslaved plantation workers resist without weapons inside Jamaican sugar estates?",
+          "opts": [
+            "They sat in Parliament until planters agreed to end gang shifts",
+            "They broke tools, slowed work, ruined syrup batches, and kept Anansi tales alive",
+            "They sailed ships directly back to West Africa from Port Royal"
+          ],
+          "ans": 1,
+          "fb": "Everyday sabotage cut planter profits while West African healing, songs, and Anansi trickster stories defended human dignity."
+        },
+        {
+          "q": "2. Why could British redcoats not defeat Queen Nanny’s Windward Maroons in the Blue Mountains?",
+          "opts": [
+            "Maroons used coded abeng horns, leaf camouflage, and sudden ambushes along steep rainforest trails",
+            "Spanish fleets blocked English supplies from leaving London docks",
+            "Queen Nanny bought off British officers using East India Company silver"
+          ],
+          "ans": 0,
+          "fb": "Bright red wool uniforms stood out on narrow mountain tracks while Maroon scouts signaled by abeng horn and struck from thick forest cover."
+        },
+        {
+          "q": "3. What bitter price did the 1739 British-Maroon Peace Treaty attach to Maroon freedom?",
+          "opts": [
+            "Maroons had to work unpaid eighteen-hour shifts on coastal plantations",
+            "Every Maroon town was forced to surrender its 1,500 acres after one year",
+            "Maroon leaders had to pledge to capture and return newly escaped plantation runaways"
+          ],
+          "ans": 2,
+          "fb": "While Britain formally recognised Maroon independence and 1,500 acres, the treaty divided Maroons from later plantation runaways."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l03_cinema.mp3?v=c503231e",
+      "durationSec": 140.6
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Colonies & Boston Tea Party",
+      "label": "The Thirteen Colonies, The Proclamation of 1763 & The Boston Tea Party (1763–1773)",
+      "takeaway": "Post-1763 war debt, border bans protecting Indigenous nations, and taxes without colonial MPs united thirteen rival colonies behind Boston by 1774.",
+      "cover": {
+        "title": "Why Did British Taxes Push the Thirteen Colonies Toward War?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did British taxes push the Thirteen Colonies toward open rebellion by 1773?",
+        "hookSub": "£133m war debt, the 1763 Proclamation Line, Stamp Act boycotts, Crispus Attucks, and 342 dumped tea chests.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "British Ships of War Landing Their Troops at Boston, Paul Revere · 1768",
+        "image": "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "Post-War Debt Trap",
+          "date": "1763",
+          "top": {
+            "kicker": "SEVEN YEARS’ WAR COST",
+            "num": "£133 Million",
+            "sub": "Britain housed **10,000 peacetime troops** across American towns",
+            "tone": "red"
+          },
+          "pill": "CLASH",
+          "bottom": {
+            "kicker": "1763 PROCLAMATION LINE",
+            "title": "Protected Indigenous Nations",
+            "sub": "**Pontiac and Minavavana** halted settlement west of **Appalachians**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "1765 Stamp Act Crisis",
+          "date": "1765–1766",
+          "top": {
+            "kicker": "TAXATION WITHOUT MPs",
+            "title": "Taxed Deeds, News & Cards",
+            "sub": "**Zero American MPs** sat inside Westminster Parliament",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SONS OF LIBERTY BOYCOTT",
+            "title": "Lost Sales Forced Repeal",
+            "sub": "Burned stamps and import boycotts ended tax in **1766**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Boston Massacre",
+          "date": "5 Mar 1770",
+          "kicker": "KING STREET, MASSACHUSETTS",
+          "num": "5 Dead",
+          "sub": "Snowballs and shells led redcoats to fire into freezing **Boston crowds**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · FIRST FALLEN",
+              "title": "Crispus Attucks",
+              "sub": "Self-liberated **Black and Native** sailor killed at the front",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · PROPAGANDA PRINT",
+              "title": "Paul Revere’s Engraving",
+              "sub": "Hid flying ice to paint **planned military slaughter**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "1773 Tea Monopoly",
+          "date": "May 1773",
+          "kicker": "EAST INDIA COMPANY RESCUE",
+          "num": "18 Million lb",
+          "sub": "Unsold tea in London spurred **Parliament’s Tea Act monopoly**",
+          "tone": "gold",
+          "bullets": [
+            "Cheap Company tea still forced **unconsented parliamentary tax**",
+            "Port crowds tarred customs officers beneath Boston’s **Liberty Tree**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Boston Tea Party",
+          "date": "16 Dec 1773",
+          "kicker": "SMASHED WORTH £10,000",
+          "num": "342 Chests",
+          "sub": "Colonists in **Mohawk disguises** dumped tea into **Boston Harbour**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · 1774 COERCIVE ACTS",
+              "title": "Shut Boston Port",
+              "sub": "Ended **Massachusetts self-rule** until tea was repaid",
+              "tone": "red"
+            },
+            {
+              "label": "2 · WHEATLEY TO OCCOM",
+              "title": "Exposed Patriot Hypocrisy",
+              "sub": "Black poet challenged **slave-owning liberty cries**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Sparks of Crisis",
+          "date": "1763–1774",
+          "rows": [
+            {
+              "kicker": "1 · 1763 BORDER BAN",
+              "title": "Appalachian Land Frustration",
+              "sub": "George III blocked westward expansion near **Indigenous homelands**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · 1770 KING STREET",
+              "title": "Redcoats Killed Five Colonists",
+              "sub": "**Crispus Attucks’s death** and Revere’s print inflamed thirteen towns",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · 1773–74 CRACKDOWN",
+              "title": "Tea Party Met Coercive Acts",
+              "sub": "Closing **Boston’s port** united rival colonies against Westminster",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1774",
+          "cards": [
+            {
+              "kicker": "PRINCIPLE OVER PRICE",
+              "title": "No Consent, No Parliamentary Right",
+              "sub": "Colonists feared small tea duties set **unlimited tax precedent**",
+              "stat": "ZERO MPs",
+              "tone": "gold"
+            },
+            {
+              "kicker": "WHO WAS LEFT OUT",
+              "title": "Indigenous & Black Voices",
+              "sub": "Minavavana and **Phillis Wheatley** exposed settler hypocrisy",
+              "stat": "DOUBLE STANDARDS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "FATAL MISCALCULATION",
+              "title": "Punishment United Thirteen Rivals",
+              "sub": "1774 Coercive laws turned **Boston’s fight continental**",
+              "stat": "13 UNITED",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Troops Land in Boston",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg",
+          "caption": "Paul Revere’s 1768 engraving of British warships landing redcoats along Boston’s Long Wharf.",
+          "sourceTag": "BOSTON HARBOUR · 1768",
+          "sourceMeta": "Boston Public Library · Paul Revere",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.39,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Boston, 1763 to 1773. British warships drop anchor off Long Wharf as redcoats march into town. Why did taxes push thirteen colonies to revolt?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Roanoke, Jamestown & 1763 Debt",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg",
+          "caption": "Redcoat formations marching from Long Wharf straight into Boston’s bustling colonial streets.",
+          "sourceTag": "WAR DEBT · 1763",
+          "sourceMeta": "£133 million debt & 10,000 troops",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.39,
+          "durSec": 15.15,
+          "isPullBack": false,
+          "scale": 1.54,
+          "driftScale": null,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Small posts at Roanoke and Jamestown grew into thirteen colonies of over two million settlers. Yet beating France in 1763 left Britain £133 million in debt, with 10,000 troops kept in North America."
+        },
+        {
+          "id": "b2",
+          "label": "3. Pontiac, Minavavana & 1763 Line",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/first_british_empire/royal_proclamation_1763.jpg",
+          "caption": "King George III’s October 1763 Royal Proclamation broadside forbidding colonial settlement west of the Appalachians.",
+          "sourceTag": "PROCLAMATION · OCT 1763",
+          "sourceMeta": "The National Archives · Kew",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 27.54,
+          "durSec": 15.59,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Odawa leader Pontiac and Ojibwe chief Minavavana warned Britain it held no claim to native lands. To halt costly wars, George III barred settlers west of the Appalachians. Colonists forced to house troops felt furious.",
+          "midImage": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
+          "midAtFrac": 0.56,
+          "midCaption": "GIS map contrasting the thirteen eastern colonies with protected Indigenous nations west of the 1763 line.",
+          "midSourceTag": "NORTH AMERICA · 1763–1783",
+          "midSourceMeta": "Appalachian border & Indigenous land"
+        },
+        {
+          "id": "b3",
+          "label": "4. Stamp Act & Boycott Repeal",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/stamp_act_skull_1765.jpg",
+          "caption": "1765 colonial woodcut replacing the official tax mark with a skull-and-crossbones.",
+          "sourceTag": "STAMP ACT · 1765",
+          "sourceMeta": "Library of Congress woodcut",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 43.13,
+          "durSec": 16.05,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 38,
+          "originY": 44,
+          "subtitle": "Britain’s 1765 Stamp Act taxed legal papers, news sheets, and playing cards. Having zero MPs in London, settlers slammed tax without a vote. Trade boycotts hurt British firms until MPs dropped the tax in 1766.",
+          "midImage": "/images/first_british_empire/stamp_act_repeal_teapot_1766.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1766 English creamware teapot celebrating Parliament’s repeal of the Stamp Act.",
+          "midSourceTag": "REPEAL TEAPOT · 1766",
+          "midSourceMeta": "Peabody Essex Museum"
+        },
+        {
+          "id": "b4",
+          "label": "5. Blood on King Street (1770)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/ks3_fbe/fbe_l4_b2_crispus_attucks_boston_massacre_1770.jpg",
+          "caption": "1856 print centering Crispus Attucks falling at the front during the 5 March 1770 Boston Massacre.",
+          "sourceTag": "BOSTON · 5 MARCH 1770",
+          "sourceMeta": "US National Archives (NARA)",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 59.18,
+          "durSec": 16.88,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Ice, snowballs, and shells flew at British guards on King Street in Boston on 5 March 1770. Panicked troops fired, killing five led by Black and Native sailor Crispus Attucks. Paul Revere’s print soon stoked deep anger.",
+          "midImage": "/images/boston_massacre.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Paul Revere’s famous 1770 print showing disciplined British troops firing into an unarmed crowd.",
+          "midSourceTag": "REVERE PRINT · 1770",
+          "midSourceMeta": "Propaganda omitted thrown ice"
+        },
+        {
+          "id": "b5",
+          "label": "6. 18m Pounds of Unsold Tea",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l4_b3_bostonians_paying_exciseman_tea_1774.jpg",
+          "caption": "1774 satirical print of Boston protestors tarring a tax collector beneath the Liberty Tree.",
+          "sourceTag": "TEA ACT CRISIS · 1773",
+          "sourceMeta": "Metropolitan Museum of Art · CC0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 76.06,
+          "durSec": 14.92,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 55,
+          "originY": 58,
+          "subtitle": "By May 1773, 18 million pounds of East India Company tea sat unsold in London stores. Parliament’s Tea Act gave the Company sole sales rights. Settlers spotted a tax trap and attacked tax men under Boston’s Liberty Tree."
+        },
+        {
+          "id": "b6",
+          "label": "7. Boston Tea Party & Wheatley’s Critique",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/boston_tea_party.jpg",
+          "caption": "Lithograph of colonists disguised in Mohawk blankets throwing 342 tea chests into Boston Harbour.",
+          "sourceTag": "16 DECEMBER 1773",
+          "sourceMeta": "342 chests · Library of Congress",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 90.98,
+          "durSec": 21.21,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 74,
+          "originY": 56,
+          "subtitle": "On 16 December 1773, men dressed in Mohawk blankets dumped 342 tea chests worth £10,000 into Boston Bay. Harsh 1774 British laws shut Boston’s port. Meanwhile poet Phillis Wheatley wrote to Samson Occom calling out slave-holding hypocrisy.",
+          "midImage": "/images/first_british_empire/able_doctor_cartoon_1774.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "May 1774 British cartoon showing Lord North forcing bitter tea down America’s throat.",
+          "midSourceTag": "COERCIVE ACTS · MAY 1774",
+          "midSourceMeta": "London Magazine cartoon"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Sparks of Colonial Revolt",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_4_thirteen_colonies.svg",
+          "caption": "Atlas mapping Boston’s resistance, Stamp Act boycotts, and Indigenous lands west of the 1763 boundary.",
+          "sourceTag": "ATLAS · 1763–1773",
+          "sourceMeta": "Land, blood & tea crises",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 112.19,
+          "durSec": 16.13,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Trace three sparks that broke British rule. The 1763 border blocked western land grabs. Boston’s 1770 shootings turned tax rows deadly. Then dumping 342 chests brought crackdowns uniting thirteen rivals.",
+          "compareImages": [
+            {
+              "src": "/images/first_british_empire/royal_proclamation_1763.jpg",
+              "label": "1763 BORDER",
+              "sub": "Westward land claims halted",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/boston_massacre.jpg",
+              "label": "1770 BOSTON",
+              "sub": "Five dead, propaganda flared",
+              "tone": "red"
+            },
+            {
+              "src": "/images/boston_tea_party.jpg",
+              "label": "1773 TEA PARTY",
+              "sub": "342 chests dumped in harbour",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Consent Over Cost",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg",
+          "caption": "Harsh military policing turned local Boston tax protests into continent-wide resistance.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "No taxation without representation",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 128.32,
+          "durSec": 12.56,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Tea taxes stayed low, yet colonists feared unchecked MPs could tax towns and trade without voters’ consent. Harsh crackdowns turned local Massachusetts anger into shared defiance."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: On the Brink of War",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg",
+          "caption": "Closing Boston’s port backfired by forging solidarity across thirteen rival colonies by 1774.",
+          "sourceTag": "VERDICT · TO LEXINGTON",
+          "sourceMeta": "Thirteen colonies unite · 1774",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 140.88,
+          "durSec": 14.42,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "London hoped closing Boston’s port would scare twelve other colonies into silence. Instead, all thirteen closed ranks for war. Next, gunfire at Lexington and French fleets end Britain’s first empire."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did King George III’s Proclamation Line of 1763 anger American colonists?",
+          "opts": [
+            "It banned white settlement west of the Appalachian Mountains to avoid wars with Indigenous nations",
+            "It forced every Massachusetts family to buy £10,000 of East India Company tea",
+            "It handed Boston Harbour back to the French Navy"
+          ],
+          "ans": 0,
+          "fb": "To limit border war costs after 1763, Britain barred settlers from crossing the Appalachians onto Pontiac and Minavavana’s Indigenous homelands."
+        },
+        {
+          "q": "2. How did Paul Revere’s 1770 engraving shape colonial views of the Boston Massacre?",
+          "opts": [
+            "It praised Crispus Attucks for defending British customs houses",
+            "It removed flying ice and snowballs to present British troops firing on a calm, defenceless crowd",
+            "It urged colonists to elect twelve American MPs to Westminster"
+          ],
+          "ans": 1,
+          "fb": "Revere’s dramatic propaganda print simplified a chaotic street clash into an image of cold-blooded tyranny, spreading outrage across the colonies."
+        },
+        {
+          "q": "3. What did Phillis Wheatley’s February 1774 letter to Samson Occom highlight?",
+          "opts": [
+            "That the East India Company owed money to Boston tea merchants",
+            "That the Stamp Act had never been repealed by Parliament",
+            "The contradiction of slave-owning Patriots crying out for liberty while enslaving Black people"
+          ],
+          "ans": 2,
+          "fb": "Writing two months after the Boston Tea Party, Wheatley exposed the hypocrisy of demanding freedom from Britain while upholding chattel slavery."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l04_cinema.mp3?v=8bfe32bf",
+      "durationSec": 155.3
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "Revolution & Black Loyalists",
+      "label": "The American Revolution, 1776 Declaration & The Black Loyalists (1775–1783)",
+      "takeaway": "French intervention and Yorktown won United States independence in 1783 while 41 Declaration signers held slaves and 3,000 Black Loyalists evacuated via the Book of Negroes.",
+      "cover": {
+        "title": "How Did America Win Freedom While Slavery Survived?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did the American Revolution win independence while leaving slavery intact?",
+        "hookSub": "Lexington gunfire, Dunmore’s freedom offer, Jefferson’s 1776 paradox, Saratoga, Yorktown, and the 1783 Book of Negroes.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Washington Crossing the Delaware, Emanuel Leutze · 1851 (with Black sailor Prince Whipple pulling the lead oar)",
+        "image": "/images/upgraded/ks3-early/fbe_l5_banner_washington_crossing_delaware.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "War & Freedom Offer",
+          "date": "1775",
+          "top": {
+            "kicker": "19 APRIL 1775 · MASSACHUSETTS",
+            "title": "Lexington & Concord Sparks War",
+            "sub": "Redcoats marched on **rebel weapon stores** before dawn",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "NOVEMBER 1775 · VIRGINIA",
+            "title": "Lord Dunmore Freed Rebel Slaves",
+            "sub": "Thousands escaped masters to **fight for Britain**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Paradox of 1776",
+          "date": "July 1776",
+          "top": {
+            "kicker": "THOMAS PAINE & JEFFERSON",
+            "num": "All Men Equal",
+            "sub": "**Common Sense** and **4 July Declaration** rejected King George III",
+            "tone": "blue"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "CHATTEL REALITY",
+            "title": "41 of 56 Signers Owned Slaves",
+            "sub": "**Robert Hemings** served Jefferson as **500,000** stayed unfree",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Global Turning Point",
+          "date": "1776–1778",
+          "kicker": "SARATOGA & ALLIANCES",
+          "num": "France Entered",
+          "sub": "**Burgoyne’s 1777 surrender** turned a colonial rebellion into global war",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · INDIGENOUS DIPLOMACY",
+              "title": "Thayendanegea Backed Crown",
+              "sub": "Mohawk alliance fought to shield **ancestral homelands**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · CARIBBEAN PRIORITY",
+              "title": "Britain Guarded Sugar Islands",
+              "sub": "Diverted Royal Navy warships away from **mainland ports**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Yorktown & Peace",
+          "date": "1781–1783",
+          "kicker": "CHESAPEAKE SEA BLOCKADE",
+          "num": "8,000 Redcoats",
+          "sub": "Lord **Cornwallis** surrendered at **Yorktown** on **19 October 1781**",
+          "tone": "red",
+          "bullets": [
+            "French Admiral **de Grasse** blocked sea escape with **24 warships**",
+            "**Treaty of Paris (1783)** recognised the independent United States"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Black Loyalist Exodus",
+          "date": "1783–1792",
+          "kicker": "NAMED IN THE BOOK OF NEGROES",
+          "num": "3,000 Evacuated",
+          "sub": "**Sir Guy Carleton** honoured British wartime freedom promises",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · BOSTON KING & SQUASH",
+              "title": "Sailed to Nova Scotia",
+              "sub": "Escaped masters including **George Washington’s** own estate",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · THOMAS PETERS (1792)",
+              "title": "1,196 Founded Freetown",
+              "sub": "Sailed on to **Sierra Leone** after Canadian land promises broke",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Why Independence Happened",
+          "date": "1775–1783",
+          "rows": [
+            {
+              "kicker": "1 · WAR OVER SLAVERY",
+              "title": "Dunmore Alarmed Planters",
+              "sub": "Freedom offers pushed southern owners toward **full breakaway**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · FRENCH FLEETS (1778–81)",
+              "title": "Saratoga Brought Allies",
+              "sub": "Admiral **de Grasse** trapped **8,000 troops** at Yorktown",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · BOOK OF NEGROES (1783)",
+              "title": "3,000 Claimed Freedom Papers",
+              "sub": "Lists named **Boston King** and **Deborah Squash** bound for freedom",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1783",
+          "cards": [
+            {
+              "kicker": "GLOBAL WAR WON",
+              "title": "France & Spain Broke Britain",
+              "sub": "Britain saved **Caribbean sugar** over thirteen mainland colonies",
+              "stat": "19 OCT 1781",
+              "tone": "blue"
+            },
+            {
+              "kicker": "UNFINISHED PROMISE",
+              "title": "Half a Million Stayed Enslaved",
+              "sub": "Liberty excluded **Black workers and Indigenous nations**",
+              "stat": "41 OF 56",
+              "tone": "red"
+            },
+            {
+              "kicker": "ATLANTIC REBUILD",
+              "title": "First Empire Pivoted East",
+              "sub": "Black Loyalists built **Freetown**; Britain looked toward India",
+              "stat": "3,000 FREE",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Crossing the Delaware",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l5_banner_washington_crossing_delaware.jpg",
+          "caption": "Emanuel Leutze’s painting of Washington’s 1776 river crossing with Black mariner Prince Whipple rowing front left.",
+          "sourceTag": "AMERICAN REVOLUTION · 1775–83",
+          "sourceMeta": "Metropolitan Museum of Art · CC0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 13.2,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 46,
+          "subtitle": "North America, 1775 to 1783. Boats cut through river ice, rowed by crews including Black sailor Prince Whipple. How did rebels win freedom while slavery lived on?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Lexington & Concord (1775)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l5_banner_washington_crossing_delaware.jpg",
+          "caption": "Winter campaign boats crossing ice floes during the desperate early years of the American War.",
+          "sourceTag": "LEXINGTON · 19 APRIL 1775",
+          "sourceMeta": "Massachusetts militias clash",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 13.2,
+          "durSec": 14.41,
+          "isPullBack": false,
+          "scale": 1.56,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 46,
+          "subtitle": "War began before dawn on 19 April 1775. Redcoats marched out from Boston toward arms stores at Lexington and Concord. One sudden shot turned tax rows into open war against the King."
+        },
+        {
+          "id": "b2",
+          "label": "3. Lord Dunmore’s Freedom Offer",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/battle_of_lexington_1775.jpg",
+          "caption": "Amos Doolittle’s 1775 engraving of British redcoats firing across Lexington Green.",
+          "sourceTag": "LEXINGTON GREEN · 1775",
+          "sourceMeta": "Library of Congress · Doolittle",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 27.62,
+          "durSec": 14.96,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Town fighters chased redcoats back to Boston, yet Britain soon opened a new front in Virginia. In late 1775, Lord Dunmore offered freedom to enslaved people fleeing rebel owners. That threat drove southern planters to break away.",
+          "midImage": "/images/ks3_fbe/fbe_l5_s0_dunmore_proclamation_1775.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Governor Lord Dunmore’s November 1775 broadside freeing enslaved people who fought for Britain.",
+          "midSourceTag": "DUNMORE OFFER · NOV 1775",
+          "midSourceMeta": "Freedom to enslaved rebels’ workers"
+        },
+        {
+          "id": "b3",
+          "label": "4. 1776 Declaration & Its Paradox",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l5_s1_thomas_paine_common_sense_1776.jpg",
+          "caption": "1776 Philadelphia title page of Thomas Paine’s bestselling pamphlet Common Sense.",
+          "sourceTag": "COMMON SENSE · JAN 1776",
+          "sourceMeta": "Library of Congress",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 42.58,
+          "durSec": 17.92,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Thomas Paine’s 1776 book Common Sense urged colonists to reject kings for good. While teen slave Robert Hemings served him, Thomas Jefferson wrote that all men are equal. Yet 41 of 56 signers held slaves, keeping 500,000 in chains.",
+          "midImage": "/images/declaration_of_independence.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "John Trumbull’s painting of the draft Declaration presented inside Congress in Philadelphia.",
+          "midSourceTag": "DECLARATION · 4 JULY 1776",
+          "midSourceMeta": "41 of 56 signers held slaves"
+        },
+        {
+          "id": "b4",
+          "label": "5. Saratoga, Mohawks & France",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l5_b2_surrender_of_burgoyne_saratoga_1777.jpg",
+          "caption": "John Trumbull’s canvas depicting General Burgoyne’s British army surrendering at Saratoga in October 1777.",
+          "sourceTag": "SARATOGA · OCT 1777",
+          "sourceMeta": "US Capitol Rotunda",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 60.5,
+          "durSec": 15.45,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Mohawk chief Thayendanegea backed King George III to shield native homelands from land-hungry settlers. After rebels trapped General Burgoyne at Saratoga in 1777, France and Spain joined the war. Britain then pulled ships south to guard Caribbean sugar.",
+          "midImage": "/images/first_british_empire/museum_05_continental_currency_1776.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1776 Philadelphia half-dollar paper note linking thirteen rebel states around \"WE ARE ONE\".",
+          "midSourceTag": "CONTINENTAL NOTE · 1776",
+          "midSourceMeta": "13 linked colonies currency"
+        },
+        {
+          "id": "b5",
+          "label": "6. Siege of Yorktown (1781)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/surrender_of_cornwallis_1781.jpg",
+          "caption": "Surrender of Lord Cornwallis’s British army at Yorktown, Virginia on 19 October 1781.",
+          "sourceTag": "YORKTOWN · 19 OCT 1781",
+          "sourceMeta": "8,000 redcoats surrender",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 75.95,
+          "durSec": 17.77,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Pinned down at Yorktown in autumn 1781, Lord Cornwallis lost sea rescue. Admiral de Grasse’s 24 French warships blocked Chesapeake Bay. Cornwallis gave up 8,000 redcoats on 19 October 1781, leading to 1783’s Treaty of Paris.",
+          "midImage": "/images/first_british_empire/treaty_of_paris_signatures_1783.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Final signature page of the September 1783 Treaty of Paris bearing Hartley, Adams, Franklin, and Jay’s seals.",
+          "midSourceTag": "TREATY OF PARIS · 1783",
+          "midSourceMeta": "Red wax seals recognise USA"
+        },
+        {
+          "id": "b6",
+          "label": "7. 1783 Book of Negroes & Freetown",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/first_british_empire/book_of_negroes_inspection_1783.png",
+          "caption": "1783 New York evacuation certificate signed under Sir Guy Carleton’s order for Black Loyalist Cato Ramsay.",
+          "sourceTag": "BOOK OF NEGROES · 1783",
+          "sourceMeta": "The National Archives · Kew",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 93.72,
+          "durSec": 17.21,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When George Washington asked for escaped slaves back, British commander Sir Guy Carleton refused to break wartime deals. Clerks wrote 3,000 free names, like Boston King and Deborah Squash, in the 1783 Book of Negroes. Later Thomas Peters led 1,196 to Freetown.",
+          "midImage": "/images/ks3_fbe/fbe_l5_b4_black_loyalist_shelburne_nova_scotia_1788.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1788 watercolour of a free Black Loyalist woodcutter working in Shelburne, Nova Scotia.",
+          "midSourceTag": "NOVA SCOTIA · 1788",
+          "midSourceMeta": "Black wood cutter at Shelburne"
+        },
+        {
+          "id": "b7",
+          "label": "8. Revolution & Black Exodus Atlas",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_5_revolution_loyalists.svg",
+          "caption": "Atlas tracing Yorktown’s surrender and Black Loyalist voyages from New York to Nova Scotia, London, and Sierra Leone.",
+          "sourceTag": "ATLAS · 1775–1792",
+          "sourceMeta": "Independence & Black Loyalist journeys",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 110.93,
+          "durSec": 15.34,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh three turning points from 1775 to 1783. Dunmore’s offer turned slavery into a wartime shield. French fleets sealed Yorktown. And 3,000 Black Loyalists carried hard-won freedom papers across the sea.",
+          "compareImages": [
+            {
+              "src": "/images/ks3_fbe/fbe_l5_s0_dunmore_proclamation_1775.jpg",
+              "label": "1775 PROCLAMATION",
+              "sub": "Freedom to enslaved rebels’ workers",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/surrender_of_cornwallis_1781.jpg",
+              "label": "1781 YORKTOWN",
+              "sub": "8,000 redcoats surrendered",
+              "tone": "red"
+            },
+            {
+              "src": "/images/first_british_empire/book_of_negroes_inspection_1783.png",
+              "label": "1783 EVACUATION",
+              "sub": "3,000 named Black Loyalists",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: End of the First Empire",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l5_banner_washington_crossing_delaware.jpg",
+          "caption": "Losing the Thirteen Colonies pushed Britain toward India while leaving American slavery intact.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "First Empire lost · 1783",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 126.26,
+          "durSec": 13.28,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 46,
+          "subtitle": "Losing thirteen colonies ended Britain’s First Empire, yet London still prized sugar islands and Indian taxes far more. Meanwhile free America left native nations exposed and half a million Black people unfree."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: To Haiti & 1807",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/upgraded/ks3-early/fbe_l5_banner_washington_crossing_delaware.jpg",
+          "caption": "Black Loyalists built Freetown in Sierra Leone while new battles for freedom flared across the Caribbean.",
+          "sourceTag": "VERDICT · TO SAINT-DOMINGUE",
+          "sourceMeta": "Black Loyalists & Atlantic shift",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 139.54,
+          "durSec": 16.86,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 40,
+          "originY": 46,
+          "subtitle": "For Boston King, Deborah Squash, and 3,000 Black Loyalists, crossing lines saved lives before winter pushed voyages to Sierra Leone. Next, Haitian fighters and home boycotts smash Britain’s slave trade in 1807."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did France entering the war in 1778 help American Patriots trap Britain at Yorktown?",
+          "opts": [
+            "French warships blocked Chesapeake Bay and forced Britain to pull ships south to guard Caribbean sugar islands",
+            "France bought all 342 tea chests from Massachusetts ports",
+            "French generals ordered Lord Dunmore to surrender Boston in 1775"
+          ],
+          "ans": 0,
+          "fb": "Britain valued Caribbean sugar wealth above mainland America, while French Admiral de Grasse’s 24 warships sealed Lord Cornwallis’s sea escape at Yorktown."
+        },
+        {
+          "q": "2. Why was the 1776 Declaration of Independence praised yet criticised as hypocritical?",
+          "opts": [
+            "It refused to grant voting rights to New York merchants",
+            "It claimed all men are created equal even though 41 of its 56 signers enslaved people",
+            "It secretly invited King George III to stay ruler of Virginia"
+          ],
+          "ans": 1,
+          "fb": "While Thomas Jefferson proclaimed universal human equality, an enslaved teenager named Robert Hemings served him and half a million Black people stayed unfree."
+        },
+        {
+          "q": "3. What was recorded inside the 1783 Book of Negroes at New York Harbour?",
+          "opts": [
+            "A list of 8,000 British cannons surrendered by Lord Cornwallis",
+            "Tax records collected by Robert Clive across Bengal",
+            "Names and descriptions of 3,000 free Black Loyalists evacuated by Britain to Nova Scotia and beyond"
+          ],
+          "ans": 2,
+          "fb": "Refusing George Washington’s demands to return escaped captives, Sir Guy Carleton’s clerks registered 3,000 Black Loyalists including Boston King and Deborah Squash."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l05_cinema.mp3?v=2d8d0b64",
+      "durationSec": 156.4
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Haiti & 1807 Abolition Act",
+      "label": "The Haitian Revolution & The 1807 Abolition Act (1787–1807)",
+      "takeaway": "Clarkson’s evidence, Equiano and women’s 300,000-home sugar boycott, and Toussaint Louverture’s Haitian victory combined to force the March 1807 trade ban.",
+      "cover": {
+        "title": "Was 1807 Won in Westminster, British Homes, or Haiti?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Was the 1807 Abolition Act won in Westminster, British homes, or revolutionary Haiti?",
+        "hookSub": "Clarkson’s 35,000 miles, 300,000 sugar-boycott homes, Toussaint Louverture’s free Haiti, and 25 March 1807.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Campaign scene in Saint-Domingue beneath Caribbean mountain peaks, January Suchodolski · c. 1845",
+        "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "1787 Print Shop",
+          "date": "22 May 1787",
+          "top": {
+            "kicker": "TWELVE FOUNDERS IN LONDON",
+            "title": "Sharp & Clarkson Launched Committee",
+            "sub": "Aimed to outlaw **British slave ships** through public evidence",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DOCKSIDE INVESTIGATION",
+            "title": "Built Moral & Economic Case",
+            "sub": "Gathered **iron shackles**, ship plans, and witness crews",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Proof & Propaganda",
+          "date": "1787–1788",
+          "kicker": "CLARKSON RIDES BRITAIN",
+          "num": "35,000 Miles",
+          "sub": "**Thomas Clarkson** measured Bristol and Liverpool holds to stun voters",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · BROOKES POSTER (1788)",
+              "title": "8,000 Prints, 454 Captives",
+              "sub": "Diagram exposed **cramped decks** across Britain",
+              "tone": "red"
+            },
+            {
+              "label": "2 · WEDGWOOD MEDALLION",
+              "title": "“Am I Not a Man?”",
+              "sub": "Ceramic cameo turned abolition into **mass wearable protest**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Homes & Black Voices",
+          "date": "1789–1792",
+          "kicker": "BOYCOTTING HOUSEHOLDS",
+          "num": "300,000",
+          "sub": "**Sons of Africa** and women’s boycotts hit slave sugar sales hard",
+          "tone": "gold",
+          "bullets": [
+            "**Equiano (1789)** and **Cugoano** gave lived African witness on tour",
+            "Voters sent **519 petitions** in 1792; bought **free-grown East India sugar**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Saint-Domingue Rising",
+          "date": "1791–1794",
+          "kicker": "BLACK CARIBBEAN REVOLUTION",
+          "num": "1,000+ Estates",
+          "sub": "Half a million enslaved workers rose on **22 August 1791**",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · TOUSSAINT LOUVERTURE",
+              "title": "Trained Disciplined Armies",
+              "sub": "Turned freed fighters into **undefeated mountain regiments**",
+              "tone": "green"
+            },
+            {
+              "label": "2 · 4 FEBRUARY 1794",
+              "title": "Forced French Abolition",
+              "sub": "Paris abolished slavery across **every French colony**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Britain Routed & Free Haiti",
+          "date": "1793–1804",
+          "top": {
+            "kicker": "PITT’S CARIBBEAN INVASION",
+            "num": "40,000 Lost",
+            "sub": "**Louverture’s army** and yellow fever defeated Britain by **1798**",
+            "tone": "red"
+          },
+          "pill": "THEN",
+          "bottom": {
+            "kicker": "1 JANUARY 1804 · DESSALINES",
+            "title": "Republic of Free Haiti Born",
+            "sub": "Crushed **Napoleon’s 1802 fleet**, terrifying British slave owners",
+            "tone": "green"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "1807 Trade Ban",
+          "date": "25 Mar 1807",
+          "kicker": "STILL ENSLAVED IN WEST INDIES",
+          "num": "700,000",
+          "sub": "Wilberforce won the **1807 trade ban**, yet bondage survived on estates",
+          "tone": "blue",
+          "bullets": [
+            "West India Lobby had blocked **Wilberforce eleven times**",
+            "Haiti fear plus **James Stephen’s 1806 law** finally passed **1807 Act**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Engines Behind 1807",
+          "date": "1787–1807",
+          "rows": [
+            {
+              "kicker": "1 · BRITISH HOMES & VOICES",
+              "title": "Equiano, Clarkson & 300k Boycott",
+              "sub": "Books, **Brookes posters**, and sugar boycotts shifted public conscience",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · HAITI’S REVOLUTION",
+              "title": "Louverture & Dessalines Triumphed",
+              "sub": "Cost Britain **40,000 soldiers** and sparked Caribbean planter fear",
+              "tone": "green"
+            },
+            {
+              "kicker": "3 · PARLIAMENTARY STRATEGY",
+              "title": "Wilberforce & Stephen Won 1807",
+              "sub": "Outlawed **British slave ships** yet left **700,000 enslaved**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "25 Mar 1807",
+          "cards": [
+            {
+              "kicker": "GRASSROOTS & PRINT",
+              "title": "Britain’s Conscience Awakened",
+              "sub": "300,000 homes and **Sons of Africa** broke apathy",
+              "stat": "519 PETITIONS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MILITARY PROOF",
+              "title": "Haiti Terrified Slave Empires",
+              "sub": "Self-freed armies beat **Britain and France** cleanly",
+              "stat": "1 JAN 1804",
+              "tone": "green"
+            },
+            {
+              "kicker": "HALFWAY VICTORY",
+              "title": "Ships Banned, Plantations Unbroken",
+              "sub": "700,000 people stayed in **colonial bondage after 1807**",
+              "stat": "700,000 LEFT",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Revolution & Parliament",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg",
+          "caption": "Painting of armed conflict across Saint-Domingue beneath towering Caribbean mountain peaks.",
+          "sourceTag": "BRITAIN & HAITI · 1787–1807",
+          "sourceMeta": "National Museum in Warsaw",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 13.49,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 58,
+          "originY": 60,
+          "subtitle": "London and Saint-Domingue, 1787 to 1807. Island hills echo with gunfire as British homes join mass protest. Was 1807 won in Parliament, kitchens, or Haiti?"
+        },
+        {
+          "id": "b1",
+          "label": "2. 1787 Quaker Print Shop",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg",
+          "caption": "Caribbean terrain where enslaved revolts soon collided with European armies and London politics.",
+          "sourceTag": "LONDON COMMITTEE · MAY 1787",
+          "sourceMeta": "Sharp & Clarkson launch campaign",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 13.49,
+          "durSec": 15.8,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": null,
+          "originX": 58,
+          "originY": 60,
+          "subtitle": "On 22 May 1787, twelve men met in a London Quaker print shop to ban British slave ships. Led by Granville Sharp and Thomas Clarkson, they built a vast movement using hard facts, posters, and moral shock."
+        },
+        {
+          "id": "b2",
+          "label": "3. Clarkson’s 35,000 Miles & Brookes Plan",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/brookes_slave_ship.jpg",
+          "caption": "1788 architectural stowage diagram of the Liverpool slave ship Brookes packing 454 African captives.",
+          "sourceTag": "BROOKES PLAN · 1788",
+          "sourceMeta": "8,000 posters · Library of Congress",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 29.29,
+          "durSec": 15.7,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Clarkson rode 35,000 miles to gather shackles, sailor tales, and African spices at Bristol and Liverpool. Campaigners printed 8,000 copies of the packed slave ship Brookes. Josiah Wedgwood made clay pins asking if captives were not brothers.",
+          "midImage": "/images/ks3_fbe/fbe_l2_s4_wedgwood_am_i_not_a_man_medallion_1787.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Josiah Wedgwood’s 1787 jasperware badge reading \"AM I NOT A MAN AND A BROTHER?\".",
+          "midSourceTag": "WEDGWOOD BADGE · 1787",
+          "midSourceMeta": "MFA Boston · CC0 ceramic medallion"
+        },
+        {
+          "id": "b3",
+          "label": "4. Equiano & 300k Sugar Boycott",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg",
+          "caption": "James Gillray’s 1792 cartoon mocking King George III’s family joining Britain’s slave-sugar boycott.",
+          "sourceTag": "SUGAR BOYCOTT · 1792",
+          "sourceMeta": "300,000 homes · British Museum",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 44.99,
+          "durSec": 19.24,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 52,
+          "originY": 52,
+          "subtitle": "Freed Sons of Africa authors Olaudah Equiano and Ottobah Cugoano spoke across Britain about Middle Passage crimes. When MPs blocked a ban in 1791, women led 300,000 homes in a Sugar Boycott. Families swapped to free sugar and signed 519 petitions.",
+          "midImage": "/images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Blue glass sugar bowl inscribed \"EAST INDIA SUGAR not made by SLAVES\".",
+          "midSourceTag": "BOYCOTT SUGAR BOWL · c. 1820",
+          "midSourceMeta": "British Museum cobalt glass bowl"
+        },
+        {
+          "id": "b4",
+          "label": "5. Saint-Domingue & Louverture (1791)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l6_b3_toussaint_louverture_equestrian.jpg",
+          "caption": "Equestrian engraving of General Toussaint Louverture pointing his army forward across Saint-Domingue.",
+          "sourceTag": "LOUVERTURE · 1791–1794",
+          "sourceMeta": "Bibliothèque nationale de France",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 64.23,
+          "durSec": 17.26,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Meanwhile on 22 August 1791, half a million enslaved workers in Saint-Domingue rose up and burned over 1,000 estates. Freed general Toussaint Louverture built trained armies. That pushed France to abolish slavery across all French colonies on 4 February 1794.",
+          "midImage": "/images/age_of_revolutions/l02_b5_abolition_decree_1794.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Official 4 February 1794 French National Convention decree abolishing slavery in all colonies.",
+          "midSourceTag": "ABOLITION DECREE · FEB 1794",
+          "midSourceMeta": "France frees all colonial captives"
+        },
+        {
+          "id": "b5",
+          "label": "6. Britain Routed & Haiti Born (1804)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l6_card_saint_domingue_1802.jpg",
+          "caption": "French engraving showing colonial troops driven back out of Saint-Domingue by Black revolutionary forces.",
+          "sourceTag": "FREE HAITI · 1 JAN 1804",
+          "sourceMeta": "40,000 British casualties · BnF",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 81.49,
+          "durSec": 19.7,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.14,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Britain invaded in 1793 to seize rich sugar ports, yet Louverture and yellow fever cost Britain 40,000 soldiers. When Napoleon sent troops back in 1802, Jean-Jacques Dessalines crushed French forces. Free Haiti was born on 1 January 1804.",
+          "midImage": "/images/ks3_fbe/fbe_l6_s3_map_saint_domingue_loc.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1764 French map of Saint-Domingue, Europe’s richest sugar colony before Haitian independence.",
+          "midSourceTag": "SAINT-DOMINGUE · 1764 MAP",
+          "midSourceMeta": "Library of Congress"
+        },
+        {
+          "id": "b6",
+          "label": "7. Wilberforce & 25 March 1807",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l6_s4_abolition_commemorative_1807.jpg",
+          "caption": "1807 engraving celebrating the Slave Trade Abolition Act with Britannia trampling chains beside Wilberforce.",
+          "sourceTag": "ABOLITION ACT · 25 MAR 1807",
+          "sourceMeta": "Wikimedia Commons · 1807 print · CC BY-SA 4.0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 101.19,
+          "durSec": 17.7,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Rich sugar-planter MPs had blocked Yorkshire MP William Wilberforce eleven times in votes. Yet fear of Haitian-style revolts and James Stephen’s wartime ship rule passed the 1807 Abolition Act on 25 March. Still, 700,000 people stayed trapped on estates.",
+          "midImage": "/images/first_british_empire/museum_03_georgian_sugar_tongs_lacma.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Georgian silver sugar tongs used in British parlours to break Caribbean cane sugar cones.",
+          "midSourceTag": "SUGAR TONGS · LACMA",
+          "midSourceMeta": "Georgian tea-table luxury"
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Forces Across the Atlantic",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_6_haiti_1807.svg",
+          "caption": "Transatlantic atlas linking British dockside research and 300,000 boycotting homes to Haiti’s 1804 independence.",
+          "sourceTag": "ATLAS · 1787–1807",
+          "sourceMeta": "Britain & Haiti together",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 118.89,
+          "durSec": 16.39,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh three forces behind the 1807 Act. Equiano, Clarkson, and 300,000 boycotting homes turned families against slave sugar. Louverture built free Haiti. And Wilberforce turned fear and reform votes into law.",
+          "compareImages": [
+            {
+              "src": "/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg",
+              "label": "300,000 HOMES",
+              "sub": "Women & Equiano’s sugar boycott",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l6_b3_toussaint_louverture_equestrian.jpg",
+              "label": "HAITIAN ARMIES",
+              "sub": "Beat Britain & France by 1804",
+              "tone": "green"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l6_s4_abolition_commemorative_1807.jpg",
+              "label": "25 MARCH 1807",
+              "sub": "Westminster banned British ships",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Pressure Collided",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg",
+          "caption": "Haitian military triumphs and British grassroots boycotts combined to break the West India Lobby.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Trade banned, bondage intact",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 135.28,
+          "durSec": 11.65,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 58,
+          "originY": 60,
+          "subtitle": "MPs acted in 1807 only when home boycotts and 519 petitions met Black army triumphs in Haiti. Yet banning British slave ships did not unlock one estate gate."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: 700,000 Still Unfree",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg",
+          "caption": "Over 700,000 enslaved people remained trapped under estate whips after 1807.",
+          "sourceTag": "VERDICT · TO 1838",
+          "sourceMeta": "Fight for full freedom next",
+          "graphicIdx": 7,
+          "graphicPart": null,
+          "startSec": 146.93,
+          "durSec": 17.24,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 58,
+          "originY": 60,
+          "subtitle": "After 25 March 1807, 700,000 captives still worked under whips across British sugar islands. Next, island strikes and 1.3 million British signatures tear down colonial slavery by 1838."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. How did Thomas Clarkson gather hard evidence against the slave trade in 1787–1788?",
+          "opts": [
+            "He passed a law inside Parliament freeing all 700,000 Caribbean workers",
+            "He rode 35,000 miles interviewing sailors, measuring slave holds, and collecting shackles",
+            "He sailed with Napoleon’s army to attack Saint-Domingue"
+          ],
+          "ans": 1,
+          "fb": "Clarkson interviewed crews at Liverpool and Bristol and showed shackles beside peaceful African cloth and spices to persuade British voters."
+        },
+        {
+          "q": "2. Why was the 1791–1804 Haitian Revolution vital to passing Britain’s 1807 Abolition Act?",
+          "opts": [
+            "Toussaint Louverture defeated 40,000 British casualties and free Haiti scared MPs that more captives meant Jamaica revolts",
+            "Haitian planters paid William Wilberforce to resign from Yorkshire",
+            "Haiti agreed to import 454 enslaved people every month on British ships"
+          ],
+          "ans": 0,
+          "fb": "Britain’s disastrous Saint-Domingue defeat and Haiti’s 1804 birth terrified planters and weakened the West India Lobby’s argument for importing fresh captives."
+        },
+        {
+          "q": "3. What remained unfinished immediately after Parliament passed the 1807 Abolition Act?",
+          "opts": [
+            "East India sugar bowls were banned across London",
+            "Royal Navy ships were outlawed from patrolling West Africa",
+            "Slave ships were banned, yet 700,000 people across British Caribbean estates remained enslaved"
+          ],
+          "ans": 2,
+          "fb": "The 1807 Act outlawed the British transatlantic slave trade, but chattel slavery itself continued across Jamaica, Barbados, and Guiana until 1834–1838."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l06_cinema.mp3?v=6b2a4d79",
+      "durationSec": 164.2
+    },
+    {
+      "lessonId": "lesson_7",
+      "num": "07",
+      "shortTitle": "Emancipation & £20m Price",
+      "label": "From 1807 to Emancipation: Resistance, 1833 & The £20m Price Tag (1807–1838)",
+      "takeaway": "Demerara and Sam Sharpe’s Baptist War alongside 1.3 million British signatures ended slavery in 1833—with £20m paid to owners and James Williams helping win full 1838 freedom.",
+      "cover": {
+        "title": "Was Emancipation Granted From Above or Won From Below?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Was emancipation in 1833–1838 granted by Parliament, or forced from below at a £20m price?",
+        "hookSub": "Demerara 1823, Sam Sharpe’s 60,000 strikers, 1.3m petitions, £20m T71 payouts, James Williams, and 1 August 1838.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Destruction of Roehampton Estate during Jamaica’s Baptist War, Adolphe Duperly · 1832",
+        "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg"
+      },
+      "graphics": [
+        {
+          "type": "clash",
+          "badge": "After 1807",
+          "date": "1807–1816",
+          "top": {
+            "kicker": "LEFT UNFREE ON ESTATES",
+            "num": "700,000",
+            "sub": "Outlawing slave ships freed **nobody in Jamaica, Barbados, or Guiana**",
+            "tone": "red"
+          },
+          "pill": "SO",
+          "bottom": {
+            "kicker": "BUSSA’S 1816 RISING",
+            "title": "Barbados Revolt Ignites",
+            "sub": "Enslaved people proved **patience with stalled reform** had run out",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Sea Patrols & Demerara",
+          "date": "1807–1829",
+          "kicker": "AT SEA VS ON LAND",
+          "num": "160,000 Freed",
+          "sub": "**HMS Black Joke** stopped illegal slavers while estate terror grew",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · ROYAL NAVY PATROLS",
+              "title": "Freed Captives at Sea",
+              "sub": "Fast warships intercepted **illegal transatlantic slave ships**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · DEMERARA (AUG 1823)",
+              "title": "10,000 Struck Peacefully",
+              "sub": "Guiana estate workers demanded orders; **troops shot hundreds**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Baptist War & 1833 Act",
+          "date": "1831–1833",
+          "kicker": "SAM SHARPE & BRITISH PETITIONS",
+          "num": "1.3 Million",
+          "sub": "Signatures plus **60,000 Baptist War strikers** drove **Buxton’s 1833 Act**",
+          "tone": "gold",
+          "bullets": [
+            "**Samuel Sharpe (1831)**: **60,000 strikers** on **200 estates**; **344 hanged**",
+            "**Elizabeth Heyrick** led women’s groups; **1832 Act** cut **56 sugar seats**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "The £20m Price Tag",
+          "date": "1833–1837",
+          "top": {
+            "kicker": "UCL T71 CLAIMS TO 46,000 OWNERS",
+            "num": "£20 Million",
+            "sub": "**40% of state budget** paid **John Gladstone £106,769** and British elites",
+            "tone": "red"
+          },
+          "pill": "VERSUS",
+          "bottom": {
+            "kicker": "UNPAID APPRENTICESHIP",
+            "title": "Freed Workers Paid Zero",
+            "sub": "Forced onto **prison treadmills** until **James Williams (1837)**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Full Emancipation",
+          "date": "1 Aug 1838",
+          "kicker": "APPRENTICESHIP ENDED EARLY",
+          "num": "800,000 Free",
+          "sub": "Midnight bells rang in **Falmouth** as crowds buried chains",
+          "tone": "green",
+          "actions": [
+            {
+              "label": "1 · FREEDOM WITH FLAWS",
+              "title": "No Land, No Vote",
+              "sub": "Low wages and **Indian indentured workers** kept estate profits",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · LONG PAYOUT LEGACY",
+              "title": "Debt Repaid Until 2015",
+              "sub": "British taxpayers funded the **1833 owner payout** for centuries",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "How Freedom Was Won",
+          "date": "1823–1838",
+          "rows": [
+            {
+              "kicker": "1 · CARIBBEAN REVOLTS",
+              "title": "Demerara 10,000 & Sam Sharpe 60,000",
+              "sub": "Proved **forced estate labour** could never stay peaceful",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · WOMEN & PETITIONS",
+              "title": "Heyrick & 1.3m Names",
+              "sub": "Outlawed **56 sugar boroughs** and forced Parliament to act",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · JAMES WILLIAMS (1837)",
+              "title": "Ended Unpaid Apprenticeship",
+              "sub": "Exposed **treadmill cruelty**, freeing **800,000** in 1838",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1 Aug 1838",
+          "cards": [
+            {
+              "kicker": "FORCED FROM BELOW",
+              "title": "Sharpe & Williams Broke Chains",
+              "sub": "Caribbean strikers and **exposed abuse** forced early 1838 freedom",
+              "stat": "800,000 FREE",
+              "tone": "green"
+            },
+            {
+              "kicker": "POLITICAL COMPROMISE",
+              "title": "Britain Paid Owners £20m",
+              "sub": "UCL T71 shows **46,000 slaveholders** pocketed wealth; freed got £0",
+              "stat": "£20 MILLION",
+              "tone": "red"
+            },
+            {
+              "kicker": "UNFINISHED JUSTICE",
+              "title": "Empire Endured After 1838",
+              "sub": "Landless freed families met **indentured labour** and new colonies",
+              "stat": "1600–1838",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Flames in Jamaica (1832)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "caption": "Adolphe Duperly’s 1832 lithograph showing Roehampton estate burning as enslaved Jamaicans mobilise.",
+          "sourceTag": "JAMAICA · 1807–1838",
+          "sourceMeta": "National Library of Jamaica",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.44,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Jamaica and London, 1807 to 1838. Smoke climbs over Roehampton estate during a huge Christmas strike. Did Britain gift freedom, or was it forced at a £20 million cost?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Empty Promises After 1807",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "caption": "Enslaved workers across St James parish refused to cut cane without wages during December 1831.",
+          "sourceTag": "POST-1807 REALITY",
+          "sourceMeta": "700,000 still enslaved on estates",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.44,
+          "durSec": 17.15,
+          "isPullBack": false,
+          "scale": 1.52,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Banning British slave ships in 1807 freed nobody in Jamaica, Barbados, or Guiana. Over 700,000 people stayed trapped on cane fields. When owners stalled reforms, Bussa’s 1816 Barbados rising proved patience had run out."
+        },
+        {
+          "id": "b2",
+          "label": "3. Navy Patrols & Demerara (1823)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l7_b1_hms_black_joke_1829.jpg",
+          "caption": "Royal Navy brig HMS Black Joke firing on an illegal slave ship along the West African coast, 1829.",
+          "sourceTag": "ROYAL NAVY · 1807–1829",
+          "sourceMeta": "National Maritime Museum · Greenwich",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 31.59,
+          "durSec": 15.8,
+          "isPullBack": false,
+          "scale": 1.24,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "Fast Navy ships like HMS Black Joke freed 160,000 captives at sea, yet estate abuse grew harsher. In August 1823, 10,000 workers in Demerara held a peaceful strike over rumoured freedom orders. Troops shot hundreds down.",
+          "midImage": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Joshua Bryant’s October 1823 survey map of the Guiana sugar estates hit by the Demerara rising.",
+          "midSourceTag": "DEMERARA MAP · AUG 1823",
+          "midSourceMeta": "10,000 rose along Demerara estates"
+        },
+        {
+          "id": "b3",
+          "label": "4. Sam Sharpe & Women’s Petitions",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+          "caption": "Ladies’ Anti-Slavery Society copper token inscribed \"AM I NOT A WOMAN & A SISTER 1838\".",
+          "sourceTag": "WOMEN & SHARPE · 1831–33",
+          "sourceMeta": "1.3m petition names & Baptist War",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 47.39,
+          "durSec": 21.9,
+          "isPullBack": false,
+          "scale": 1.2,
+          "driftScale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "At Christmas 1831, Baptist deacon Samuel Sharpe sparked Jamaica’s ten-day Baptist War with 60,000 strikers on 200 estates. Troops hanged 344 prisoners, sparking shock across Britain. Elizabeth Heyrick’s women’s groups and 1.3 million names pushed Thomas Fowell Buxton’s 1833 Act.",
+          "midImage": "/images/ks3_fbe/fbe_l7_banner_antislavery_convention_haydon.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "Benjamin Haydon’s painting of British and international anti-slavery delegates gathered in London.",
+          "midSourceTag": "ABOLITION CONVENTION · LONDON",
+          "midSourceMeta": "Thomas Clarkson addresses delegates"
+        },
+        {
+          "id": "b4",
+          "label": "5. The £20 Million Owner Payout",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l7_s4_abolition_medal_reverse_1834.jpg",
+          "caption": "1834 pewter medallion prematurely proclaiming the \"Extinction of Colonial Slavery\" on 1 August 1834.",
+          "sourceTag": "UCL T71 CLAIMS · 1833–37",
+          "sourceMeta": "Rijksmuseum · CC0 medallion",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 69.29,
+          "durSec": 20.78,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "After 1832 reforms cut 56 sugar seats, passing the 1833 Act still carried a bitter cost. Britain borrowed £20 million, 40% of its budget, to pay 46,000 owners like John Gladstone £106,769. Freed people got zero."
+        },
+        {
+          "id": "b5",
+          "label": "6. Treadmills & James Williams (1837)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
+          "caption": "1837 London abolitionist print exposing enslaved apprentices strapped to a Jamaican penal treadmill.",
+          "sourceTag": "APPRENTICESHIP · 1837",
+          "sourceMeta": "James Williams exposes treadmills",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 90.07,
+          "durSec": 17.51,
+          "isPullBack": false,
+          "scale": 1.32,
+          "driftScale": 1.14,
+          "originX": 58,
+          "originY": 36,
+          "subtitle": "Worse still, on 1 August 1834 only children under six went free. Adults faced unpaid work called Apprenticeship under old bosses. Rebels suffered painful prison treadmills until eighteen-year-old James Williams exposed the scandal in 1837."
+        },
+        {
+          "id": "b6",
+          "label": "7. 1 August 1838 Midnight Bells",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l7_card_friends_negro_emancipation_1834.jpg",
+          "caption": "Mezzotint celebrating Caribbean families lifting broken iron chains toward freedom.",
+          "sourceTag": "EMANCIPATION · 1 AUG 1838",
+          "sourceMeta": "National Maritime Museum",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 107.58,
+          "durSec": 16.52,
+          "isPullBack": false,
+          "scale": 1.22,
+          "driftScale": 1.13,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Williams’s brave book, Trinidad strikes, and half a million new names ended Apprenticeship two years early. At midnight on 1 August 1838, Falmouth church bells rang out. Around 800,000 newly free people buried whips and chains inside coffins.",
+          "midImage": "/images/ks3_fbe/fbe_l7_b5_emancipation_medal_jubilee_1834.jpg",
+          "midAtFrac": 0.56,
+          "midCaption": "1834 Jubilee medallion depicting broken shackles beside Caribbean palm trees and sugar cane.",
+          "midSourceTag": "JUBILEE MEDAL · RIJKSMUSEUM",
+          "midSourceMeta": "Broken chains beside cane stalks"
+        },
+        {
+          "id": "b7",
+          "label": "8. Emancipation & Compensation Atlas",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/atlas/fbe_atlas_era_7_emancipation_1838.svg",
+          "caption": "Atlas linking West African naval patrols, Demerara and Jamaica strikes, and Britain’s £20 million payout trail.",
+          "sourceTag": "ATLAS · 1807–1838",
+          "sourceMeta": "Revolts, petitions & T71 claims",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 124.1,
+          "durSec": 16.18,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weigh the forces that broke plantation slavery. Demerara’s 10,000 strikers and Sharpe’s 60,000 proved estates could never stay calm. Women’s tokens and 1.3 million names moved MPs. Then James Williams ended Apprenticeship early.",
+          "compareImages": [
+            {
+              "src": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
+              "label": "1823–32 STRIKES",
+              "sub": "Demerara & Sam Sharpe’s 60,000",
+              "tone": "red"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l7_s0_am_i_not_a_woman_token_1838.jpg",
+              "label": "1833 PETITIONS",
+              "sub": "Women & 1.3m British names",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
+              "label": "1837 EXPOSURE",
+              "sub": "Williams broke Apprenticeship",
+              "tone": "green"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Pull Back: Freedom Without Land",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "caption": "Full freedom arrived on 1 August 1838, yet freed workers received no land, vote, or compensation.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Loan paid until 2015",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 140.28,
+          "durSec": 17,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "On 1 August 1838, freedom for 800,000 people still brought sharp limits: workers got no land, no vote, and tiny pay. Owners soon shipped new contract workers from India, while British taxpayers paid off 1833’s loan until 2015."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Shattered Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "caption": "Caribbean resistance, Black writers, and British campaigners tore down two centuries of colonial slavery.",
+          "sourceTag": "COURSE COMPLETE · 1600–1838",
+          "sourceMeta": "First British Empire complete",
+          "graphicIdx": 6,
+          "graphicPart": null,
+          "startSec": 157.28,
+          "durSec": 16.99,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Neither MPs nor protests worked alone; Maroon fighters, island strikers, Black writers, and home boycotters broke slavery together. You now hold the whole story of Britain’s First Empire from 1600 to 1838."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. How did Deacon Samuel Sharpe’s 1831–1832 Baptist War help force the 1833 Abolition Act?",
+          "opts": [
+            "60,000 Jamaicans struck across 200 estates and planter chapel-burnings outraged British voters into backing abolition",
+            "Samuel Sharpe travelled to London to buy 56 rotten borough seats in Parliament",
+            "HMS Black Joke bombarded Montego Bay until planters freed every apprentice"
+          ],
+          "ans": 0,
+          "fb": "Although colonial troops hanged 344 people including Sharpe, the scale of the strike proved slavery was unsafe and chapel burnings rallied 1.3 million British signatures."
+        },
+        {
+          "q": "2. Who received the £20 million borrowed by Britain under the 1833 Slavery Abolition Act?",
+          "opts": [
+            "The 800,000 formerly enslaved families across Jamaica, Barbados, and Guiana",
+            "46,000 slave owners like John Gladstone (£106,769), while enslaved people received zero",
+            "The Royal Navy West Africa Squadron sailors aboard HMS Black Joke"
+          ],
+          "ans": 1,
+          "fb": "UCL T71 compensation records show Parliament paid £20 million to slaveholders for lost property, leaving enslaved workers with unpaid Apprenticeship and zero compensation."
+        },
+        {
+          "q": "3. Why did Apprenticeship end two years early on 1 August 1838?",
+          "opts": [
+            "Planters voluntarily donated estate land and voting rights to every worker",
+            "Queen Elizabeth I’s royal charter expired across the Caribbean",
+            "Teenage apprentice James Williams exposed brutal treadmills in 1837, sparking strikes and half a million new petition names"
+          ],
+          "ans": 2,
+          "fb": "Williams’s gripping 1837 narrative shocked British readers, proving Apprenticeship was slavery in disguise and forcing full emancipation on 1 August 1838."
+        }
+      ],
+      "audio": "/audio/visual_sheets/first_british_empire/l07_cinema.mp3?v=3622a732",
+      "durationSec": 174.3
+    }
+  ]
+}
