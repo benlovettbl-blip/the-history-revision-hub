@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>: Towns, Trade, Guilds &amp; Culture | The History Revision Hub</title>
+  <title>: Towns, Trade, Guilds &amp; Culture | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -278,13 +301,76 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +511,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -457,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -490,7 +584,7 @@
 
       <div class="detective-hook">
         <strong>Enquiry Hook:</strong> Why did towns first devastated by castle clearances boom into French-linked market boroughs by 1100?<br/>
-        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to study a Norman stone merchant house in Lincoln as two historians trace wool, charters, and French.</span>
+        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to explore a Norman stone merchant house in Lincoln as two historians trace wool, charters, and French.</span>
       </div>
 
       <div class="cover-actions">
@@ -517,11 +611,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 8 of 13</span>
         <span class="tb-title">Towns, Trade, Guilds &amp; Culture (c1066–c1100)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 0. Carved Stone on Steep Hill</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=aqa_norman_england" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -546,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Norman limestone townhouse on Steep Hill, Lincoln, displaying Romanesque doorway carving (Public Domain).</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: Explain what was important about language and social changes in Norman England (c1066–c1100).">
+                <span class="efs-badge">🎯 EXAM QUESTION • 8 MARKS</span>
+                <div class="efs-stem">Explain what was important about language and social changes in Norman England (c1066–c1100).</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 8m Exam Q →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -556,46 +658,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 9</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=aqa_norman_england" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:22</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 8</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 9)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 8m Exam Q</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Norman England, c1066–c1100 •  (c1066–c1100)</div>
-          <h2>KT 2.4: Norman Towns, Trade, Guilds &amp; Social Consequences</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 8 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="21" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="28" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="27" y="3" width="1" height="1"/><rect x="29" y="3" width="1" height="1"/><rect x="30" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="21" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="29" y="4" width="1" height="1"/><rect x="30" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="19" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="30" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="21" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="28" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="23" y="7" width="1" height="1"/><rect x="24" y="7" width="1" height="1"/><rect x="29" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="12" y="9" width="1" height="1"/><rect x="15" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="18" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="24" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="27" y="10" width="1" height="1"/><rect x="30" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="36" y="10" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="18" y="11" width="1" height="1"/><rect x="20" y="11" width="1" height="1"/><rect x="21" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="28" y="11" width="1" height="1"/><rect x="33" y="11" width="1" height="1"/><rect x="36" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="34" y="12" width="1" height="1"/><rect x="35" y="12" width="1" height="1"/><rect x="36" y="12" width="1" height="1"/><rect x="37" y="12" width="1" height="1"/><rect x="38" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="6" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="10" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="13" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="30" y="13" width="1" height="1"/><rect x="32" y="13" width="1" height="1"/><rect x="33" y="13" width="1" height="1"/><rect x="38" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="7" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="25" y="14" width="1" height="1"/><rect x="27" y="14" width="1" height="1"/><rect x="28" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="34" y="14" width="1" height="1"/><rect x="35" y="14" width="1" height="1"/><rect x="36" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="27" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="33" y="15" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="15" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="19" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="31" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="37" y="16" width="1" height="1"/><rect x="38" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="5" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="32" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="37" y="17" width="1" height="1"/><rect x="38" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="27" y="18" width="1" height="1"/><rect x="29" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="34" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="37" y="18" width="1" height="1"/><rect x="38" y="18" width="1" height="1"/><rect x="5" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="21" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="26" y="19" width="1" height="1"/><rect x="30" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="16" y="20" width="1" height="1"/><rect x="17" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="24" y="20" width="1" height="1"/><rect x="26" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="30" y="20" width="1" height="1"/><rect x="36" y="20" width="1" height="1"/><rect x="37" y="20" width="1" height="1"/><rect x="38" y="20" width="1" height="1"/><rect x="3" y="21" width="1" height="1"/><rect x="4" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="17" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="30" y="21" width="1" height="1"/><rect x="31" y="21" width="1" height="1"/><rect x="32" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="38" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="7" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="12" y="22" width="1" height="1"/><rect x="14" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="25" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="27" y="22" width="1" height="1"/><rect x="28" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="34" y="22" width="1" height="1"/><rect x="35" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="7" y="23" width="1" height="1"/><rect x="9" y="23" width="1" height="1"/><rect x="12" y="23" width="1" height="1"/><rect x="13" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="23" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="28" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="35" y="23" width="1" height="1"/><rect x="3" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="10" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="20" y="24" width="1" height="1"/><rect x="27" y="24" width="1" height="1"/><rect x="28" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="30" y="24" width="1" height="1"/><rect x="31" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="37" y="24" width="1" height="1"/><rect x="38" y="24" width="1" height="1"/><rect x="6" y="25" width="1" height="1"/><rect x="7" y="25" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="12" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="14" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="17" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="30" y="25" width="1" height="1"/><rect x="31" y="25" width="1" height="1"/><rect x="32" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="37" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="20" y="26" width="1" height="1"/><rect x="22" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="26" y="26" width="1" height="1"/><rect x="27" y="26" width="1" height="1"/><rect x="28" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="34" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="37" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="3" y="27" width="1" height="1"/><rect x="5" y="27" width="1" height="1"/><rect x="6" y="27" width="1" height="1"/><rect x="7" y="27" width="1" height="1"/><rect x="9" y="27" width="1" height="1"/><rect x="10" y="27" width="1" height="1"/><rect x="11" y="27" width="1" height="1"/><rect x="12" y="27" width="1" height="1"/><rect x="17" y="27" width="1" height="1"/><rect x="18" y="27" width="1" height="1"/><rect x="19" y="27" width="1" height="1"/><rect x="21" y="27" width="1" height="1"/><rect x="22" y="27" width="1" height="1"/><rect x="23" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="30" y="27" width="1" height="1"/><rect x="31" y="27" width="1" height="1"/><rect x="33" y="27" width="1" height="1"/><rect x="36" y="27" width="1" height="1"/><rect x="2" y="28" width="1" height="1"/><rect x="6" y="28" width="1" height="1"/><rect x="7" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="10" y="28" width="1" height="1"/><rect x="15" y="28" width="1" height="1"/><rect x="19" y="28" width="1" height="1"/><rect x="22" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="24" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="30" y="28" width="1" height="1"/><rect x="32" y="28" width="1" height="1"/><rect x="34" y="28" width="1" height="1"/><rect x="35" y="28" width="1" height="1"/><rect x="37" y="28" width="1" height="1"/><rect x="38" y="28" width="1" height="1"/><rect x="2" y="29" width="1" height="1"/><rect x="4" y="29" width="1" height="1"/><rect x="5" y="29" width="1" height="1"/><rect x="7" y="29" width="1" height="1"/><rect x="9" y="29" width="1" height="1"/><rect x="10" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="18" y="29" width="1" height="1"/><rect x="20" y="29" width="1" height="1"/><rect x="21" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="24" y="29" width="1" height="1"/><rect x="31" y="29" width="1" height="1"/><rect x="33" y="29" width="1" height="1"/><rect x="34" y="29" width="1" height="1"/><rect x="37" y="29" width="1" height="1"/><rect x="38" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="5" y="30" width="1" height="1"/><rect x="6" y="30" width="1" height="1"/><rect x="7" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="10" y="30" width="1" height="1"/><rect x="12" y="30" width="1" height="1"/><rect x="15" y="30" width="1" height="1"/><rect x="16" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="22" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="27" y="30" width="1" height="1"/><rect x="29" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="35" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="37" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="11" y="31" width="1" height="1"/><rect x="12" y="31" width="1" height="1"/><rect x="15" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="19" y="31" width="1" height="1"/><rect x="20" y="31" width="1" height="1"/><rect x="21" y="31" width="1" height="1"/><rect x="22" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="27" y="31" width="1" height="1"/><rect x="29" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="35" y="31" width="1" height="1"/><rect x="37" y="31" width="1" height="1"/><rect x="38" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="12" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="14" y="32" width="1" height="1"/><rect x="15" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="19" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="27" y="32" width="1" height="1"/><rect x="28" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="36" y="32" width="1" height="1"/><rect x="37" y="32" width="1" height="1"/><rect x="38" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="10" y="33" width="1" height="1"/><rect x="13" y="33" width="1" height="1"/><rect x="19" y="33" width="1" height="1"/><rect x="20" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="24" y="33" width="1" height="1"/><rect x="25" y="33" width="1" height="1"/><rect x="26" y="33" width="1" height="1"/><rect x="28" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="13" y="34" width="1" height="1"/><rect x="16" y="34" width="1" height="1"/><rect x="17" y="34" width="1" height="1"/><rect x="18" y="34" width="1" height="1"/><rect x="21" y="34" width="1" height="1"/><rect x="22" y="34" width="1" height="1"/><rect x="23" y="34" width="1" height="1"/><rect x="24" y="34" width="1" height="1"/><rect x="26" y="34" width="1" height="1"/><rect x="27" y="34" width="1" height="1"/><rect x="28" y="34" width="1" height="1"/><rect x="29" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="37" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="10" y="35" width="1" height="1"/><rect x="14" y="35" width="1" height="1"/><rect x="15" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="17" y="35" width="1" height="1"/><rect x="19" y="35" width="1" height="1"/><rect x="20" y="35" width="1" height="1"/><rect x="21" y="35" width="1" height="1"/><rect x="22" y="35" width="1" height="1"/><rect x="24" y="35" width="1" height="1"/><rect x="25" y="35" width="1" height="1"/><rect x="27" y="35" width="1" height="1"/><rect x="28" y="35" width="1" height="1"/><rect x="29" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="34" y="35" width="1" height="1"/><rect x="35" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="10" y="36" width="1" height="1"/><rect x="14" y="36" width="1" height="1"/><rect x="16" y="36" width="1" height="1"/><rect x="17" y="36" width="1" height="1"/><rect x="18" y="36" width="1" height="1"/><rect x="19" y="36" width="1" height="1"/><rect x="22" y="36" width="1" height="1"/><rect x="24" y="36" width="1" height="1"/><rect x="26" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="31" y="36" width="1" height="1"/><rect x="37" y="36" width="1" height="1"/><rect x="38" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="11" y="37" width="1" height="1"/><rect x="14" y="37" width="1" height="1"/><rect x="15" y="37" width="1" height="1"/><rect x="16" y="37" width="1" height="1"/><rect x="17" y="37" width="1" height="1"/><rect x="21" y="37" width="1" height="1"/><rect x="22" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="26" y="37" width="1" height="1"/><rect x="30" y="37" width="1" height="1"/><rect x="32" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="38" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="12" y="38" width="1" height="1"/><rect x="14" y="38" width="1" height="1"/><rect x="15" y="38" width="1" height="1"/><rect x="17" y="38" width="1" height="1"/><rect x="18" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="21" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="27" y="38" width="1" height="1"/><rect x="28" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="34" y="38" width="1" height="1"/><rect x="35" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 8 of 13 • Norman England, c1066–c1100 • </div>
+            <h2>KT 2.4: Norman Towns, Trade, Guilds &amp; Social Consequences</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 8</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]</strong>
         Wide Social and economic consequences split Anglo-Saxon and Norman society by language and law: rulers spoke Anglo-Norman French (giving royal/food words like &quot;beef&quot;, &quot;crown&quot;, and &quot;justice&quot;) and wrote in Latin, while ordinary folk spoke Old English.
       </div>
     </div>
@@ -620,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Steep Hill Stone","date":"c1100–1170","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LIMESTONE TOWNHOUSE<\/div>\n        <div class=\"sg-title\">Rich Urban Merchants<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Carved Romanesque arch<\/strong> &amp; glazed street shopfront<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ANGLO-JEWISH CREDIT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Invited From Rouen<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Supplied capital under <strong class=\"sg-em\">royal protection<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Initial Shock","date":"1067–1075","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">CASTLES OVER STREETS<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">166 Houses Razed<\/div>\n        <div class=\"sg-hero-sub\"><strong class=\"sg-em\">Lincoln<\/strong> lost blocks for castles, <strong class=\"sg-em\">Norwich &amp; York<\/strong> cleared parishes<\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · FRENCH BOROUGHS<\/div>\n                <div class=\"sg-action-title\">Protected Under Keeps<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">At <strong class=\"sg-em\">Battle, Ludlow &amp; Norwich<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · BURGAGE CHARTERS<\/div>\n                <div class=\"sg-action-title\">Fixed Cash Town Rents<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Freed <strong class=\"sg-em\">burgesses<\/strong> from peasant toil<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Old Burh Walls","date":"Pre-1066","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">ALFRED’S BURH GRID<\/div>\n        <div class=\"sg-title\">Wareham Earth Ramparts<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Already built for <strong class=\"sg-em\">markets &amp; mints<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CHANNEL CORRIDOR<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Flemish Wool Trade<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">English wool sailed straight to <strong class=\"sg-em\">Flanders looms<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Guild Regulation","date":"c1080–1100","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MERCHANT GUILDS<\/div>\n        <div class=\"sg-title\">Standards &amp; Fair Weights<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Protected <strong class=\"sg-em\">local town crafts<\/strong> from outsiders<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">METAL &amp; SALT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Droitwich, Iron &amp; Lead<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Expanded <strong class=\"sg-em\">coastal &amp; inland markets<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Royal Mint Silver","date":"c1083–1086","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">LINCOLN COINS<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">70 Active Mints<\/div>\n        <div class=\"sg-hero-sub\">City <strong class=\"sg-em\">monetised taxes &amp; charters<\/strong> swiftly after conquest<\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · STEADY WEIGHT<\/div>\n                <div class=\"sg-action-title\">Trusted Coinage Abroad<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Made <strong class=\"sg-em\">Rouen &amp; Bruges<\/strong> merchants buy<\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · FAIRS &amp; MARKETS<\/div>\n                <div class=\"sg-action-title\">Saint Giles &amp; Boston Fairs<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Drew <strong class=\"sg-em\">European wines &amp; silks<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Two Languages","date":"1066–1100","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">LAW &amp; COURT FRENCH<\/div>\n        <div class=\"sg-title\">Baron, Beef &amp; Pork<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">French for <strong class=\"sg-em\">palaces, meat &amp; charters<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PEASANT DIALECT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Cow, Sheep &amp; Pig Kept<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Ordinary <strong class=\"sg-em\">English speech<\/strong> survived below<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Knightly Leisure","date":"c1100","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">IVORY CHESSMEN<\/div>\n        <div class=\"sg-title\">Chivalric Court Culture<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Normans brought <strong class=\"sg-em\">falconry &amp; jousts<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BAPTISM NAMES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">William, Robert &amp; Richard<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">French <strong class=\"sg-em\">names<\/strong> quickly eclipsed Saxon ones<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Urban Life: Three Big Shifts","date":"c1066–1100","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COMMERCE<\/div>\n              <div class=\"sg-strip-title\">Wool, Mints &amp; Guilds<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Cross-Channel markets spurred <strong class=\"sg-em\">new towns<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BANKING &amp; CREDIT<\/div>\n              <div class=\"sg-strip-title\">Jewish Lenders Settled<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Funded <strong class=\"sg-em\">stone cathedrals &amp; castles<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LANGUAGE &amp; NAMES<\/div>\n              <div class=\"sg-strip-title\">Bilingual Kingdom Split<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Norman French <strong class=\"sg-em\">above<\/strong> vs English <strong class=\"sg-em\">below<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Historical Verdict","date":"c1100","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">EARLY PAIN<\/div>\n                <div class=\"sg-tri-title\">Clearances Hurt Cities<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Castles briefly <strong class=\"sg-em\">shrunk York &amp; Lincoln<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">DISRUPTION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">BOOM BY 1100<\/div>\n                <div class=\"sg-tri-title\">European Trade Surge<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Flanders wool, guilds &amp; fairs<\/strong> expanded towns<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">GROWTH<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CULTURAL BLEND<\/div>\n                <div class=\"sg-tri-title\">Anglo-Norman Identity<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Merged <strong class=\"sg-em\">French law<\/strong> with English language<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">SYNTHESIS<\/span>\n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Steep Hill Stone","date":"c1100–1170","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LIMESTONE TOWNHOUSE<\/div>\n        <div class=\"sg-title\">Rich Urban Merchants<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Carved Romanesque arch<\/strong> &amp; glazed street shopfront<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ANGLO-JEWISH CREDIT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Invited From Rouen<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Supplied capital under <strong class=\"sg-em\">royal protection<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Initial Shock","date":"1067–1075","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">CASTLES OVER STREETS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">166 Houses Razed<\/div>\n          <div class=\"sg-hero-sub\"><strong class=\"sg-em\">Lincoln<\/strong> lost blocks for castles, <strong class=\"sg-em\">Norwich &amp; York<\/strong> cleared parishes<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · FRENCH BOROUGHS<\/div>\n                <div class=\"sg-action-title\">Protected Under Keeps<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">At <strong class=\"sg-em\">Battle, Ludlow &amp; Norwich<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · BURGAGE CHARTERS<\/div>\n                <div class=\"sg-action-title\">Fixed Cash Town Rents<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Freed <strong class=\"sg-em\">burgesses<\/strong> from peasant toil<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Old Burh Walls","date":"Pre-1066","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">ALFRED’S BURH GRID<\/div>\n        <div class=\"sg-title\">Wareham Earth Ramparts<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Already built for <strong class=\"sg-em\">markets &amp; mints<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CHANNEL CORRIDOR<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Flemish Wool Trade<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">English wool sailed straight to <strong class=\"sg-em\">Flanders looms<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Guild Regulation","date":"c1080–1100","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MERCHANT GUILDS<\/div>\n        <div class=\"sg-title\">Standards &amp; Fair Weights<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Protected <strong class=\"sg-em\">local town crafts<\/strong> from outsiders<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">METAL &amp; SALT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Droitwich, Iron &amp; Lead<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Expanded <strong class=\"sg-em\">coastal &amp; inland markets<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Royal Mint Silver","date":"c1083–1086","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">LINCOLN COINS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">70 Active Mints<\/div>\n          <div class=\"sg-hero-sub\">City <strong class=\"sg-em\">monetised taxes &amp; charters<\/strong> swiftly after conquest<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · STEADY WEIGHT<\/div>\n                <div class=\"sg-action-title\">Trusted Coinage Abroad<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Made <strong class=\"sg-em\">Rouen &amp; Bruges<\/strong> merchants buy<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · FAIRS &amp; MARKETS<\/div>\n                <div class=\"sg-action-title\">Saint Giles &amp; Boston Fairs<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Drew <strong class=\"sg-em\">European wines &amp; silks<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Two Languages","date":"1066–1100","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">LAW &amp; COURT FRENCH<\/div>\n        <div class=\"sg-title\">Baron, Beef &amp; Pork<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">French for <strong class=\"sg-em\">palaces, meat &amp; charters<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PEASANT DIALECT<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Cow, Sheep &amp; Pig Kept<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Ordinary <strong class=\"sg-em\">English speech<\/strong> survived below<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"pair","badge":"Knightly Leisure","date":"c1100","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">IVORY CHESSMEN<\/div>\n        <div class=\"sg-title\">Chivalric Court Culture<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Normans brought <strong class=\"sg-em\">falconry &amp; jousts<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BAPTISM NAMES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">William, Robert &amp; Richard<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">French <strong class=\"sg-em\">names<\/strong> quickly eclipsed Saxon ones<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Urban Life: Three Big Shifts","date":"c1066–1100","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COMMERCE<\/div>\n              <div class=\"sg-strip-title\">Wool, Mints &amp; Guilds<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Cross-Channel markets spurred <strong class=\"sg-em\">new towns<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BANKING &amp; CREDIT<\/div>\n              <div class=\"sg-strip-title\">Jewish Lenders Settled<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Funded <strong class=\"sg-em\">stone cathedrals &amp; castles<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LANGUAGE &amp; NAMES<\/div>\n              <div class=\"sg-strip-title\">Bilingual Kingdom Split<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Norman French <strong class=\"sg-em\">above<\/strong> vs English <strong class=\"sg-em\">below<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Historical Verdict","date":"c1100","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">EARLY PAIN<\/div>\n                <div class=\"sg-tri-title\">Clearances Hurt Cities<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Castles briefly <strong class=\"sg-em\">shrunk York &amp; Lincoln<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">DISRUPTION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">BOOM BY 1100<\/div>\n                <div class=\"sg-tri-title\">European Trade Surge<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Flanders wool, guilds &amp; fairs<\/strong> expanded towns<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">GROWTH<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CULTURAL BLEND<\/div>\n                <div class=\"sg-tri-title\">Anglo-Norman Identity<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Merged <strong class=\"sg-em\">French law<\/strong> with English language<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">SYNTHESIS<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":1,"date":"1066–c1100","num":"The Growth of Norman Towns & Castle Boroughs","lbl":"100+ Towns • French New Boroughs","img":"/images/aqa_norman_england/l08_wareham_burh.jpg","html":"<strong>Norman towns<\/strong> bounced back from early castle clearances to boom around garrisons, cathedrals, and twin French-and-English boroughs."},{"beatIdx":2,"date":"c1066–c1100","num":"Markets, Cross-Channel Trade & Commerce","lbl":"Wool Exports • French Wine & Caen Stone","img":"/images/aqa_norman_england/l08_lewis_chessmen.jpg","html":"Royal <strong>markets<\/strong> multiplied as <strong>trade<\/strong> and <strong>commerce<\/strong> swung south toward Flanders and Normandy—exporting wool for wine and Caen stone."},{"beatIdx":3,"date":"c1066–c1100","num":"Craft Guilds & Burgage Tenure Freedom","lbl":"Cash Rent • Guild Price & Quality","img":"/images/aqa_norman_england/l08_wareham_burh.jpg","html":"Unlike rural villeins, town burgesses enjoyed freer <strong>burgage tenure<\/strong> for cash rent while early <strong>guilds<\/strong> protected craft standards."},{"beatIdx":4,"date":"1070–c1100","num":"Stone Buildings & England’s First Jewish Townsfolk","lbl":"Rouen Financiers • Romanesque Stonework","img":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","html":"Monumental <strong>stone buildings<\/strong>—castles, cathedrals, and merchant houses—transformed timber skylines, aided by Rouen Jewish bankers."},{"beatIdx":5,"date":"1066–c1100","num":"Language & Wide Social Consequences of Conquest","lbl":"French Courts · Latin Scrolls · English Homes","img":"/images/aqa_norman_england/l08_fuller_brooch.jpg","html":"<strong>Social and economic consequences<\/strong> reshaped <strong>Anglo-Saxon and Norman society<\/strong> cleanly—most visibly splitting elite French <strong>language<\/strong> from English speech."},{"beatIdx":6,"date":"c1066–c1100","num":"AQA Paper 2B Exam & Judgement","lbl":"8m Stems · 0 SPaG","img":"/images/aqa_norman_england/l08_medieval_market_port.jpg","html":"Apply Stages 1–5 evidence to <strong>Interpretation (Q1)<\/strong>, <strong>Importance (Q2)<\/strong>, and <strong>Analytical Account (Q3)<\/strong> answers."}];
-    const TOUR_DATA = {"unitId":"aqa_norman_england","lessonId":"lesson_8","coverImage":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/aqa_norman_england/l08_cinema.mp3?v=e6315146","durationSec":187.1,"beats":[{"id":"b0","label":"0. Carved Stone on Steep Hill","speaker":"Close Eye","voiceKey":"male_historian","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Norman limestone townhouse on Steep Hill, Lincoln, displaying Romanesque doorway carving (Public Domain).","sourceTag":"STEEP HILL, LINCOLN · c1100s","sourceMeta":"Norman Limestone Townhouse · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":18.78,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step beside this carved Norman stone doorway climbing Steep Hill in Lincoln. Castles smashed whole English streets after 1066—yet decades later, limestone merchant houses lined bustling boroughs. How did urban life change?"},{"id":"b1","label":"1. Rouen Financiers & Credit","speaker":"Close Eye","voiceKey":"male_historian","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Upper-floor hall fireplace and twin round-headed windows inside Lincoln’s stone merchant house.","sourceTag":"CLOSE EYE · STONE MERCHANT HOUSE","sourceMeta":"Lincoln Jewish & Urban Quarter · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":18.78,"durSec":21.74,"isPullBack":false,"scale":1.6,"driftScale":null,"originX":46,"originY":44,"subtitle":"Zoom onto that warm limestone chimney and rounded Romanesque arch. Because Church rules forbade Christians lending money at interest, Norman kings invited Anglo-Jewish financiers from Rouen to settle in London, Lincoln, and York—financing castles and cathedrals alike."},{"id":"b2","label":"2. From Alfred’s Burhs to Keep Towns","speaker":"Historian","voiceKey":"female_historian","image":"/images/aqa_norman_england/l08_wareham_burh.jpg","caption":"Earth ramparts of Saxon fortified burh at Wareham, Dorset, adapted into an active Norman port town.","sourceTag":"SAXON BURH · WAREHAM","sourceMeta":"Wareham Town Ramparts","graphicIdx":2,"graphicPart":null,"startSec":40.52,"durSec":20.42,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":50,"originY":50,"subtitle":"England already boasted thriving market burhs like Wareham before 1066. After clearing blocks for mottes—demolishing 166 houses in Lincoln alone—Normans built protected French boroughs beside keeps like Norwich and Ludlow to draw merchants back."},{"id":"b3","label":"3. Guilds, Wool & Royal Fairs","speaker":"Close Eye","voiceKey":"male_historian","image":"/images/aqa_norman_england/l04_norwich_castle_keep.jpg","caption":"Norwich’s commanding limestone keep overlooking its bustling French borough and market green.","sourceTag":"NEW BOROUGHS · NORWICH","sourceMeta":"Norwich Keep & Market Quarter · CC BY-SA 2.0","graphicIdx":3,"graphicPart":null,"startSec":60.94,"durSec":18.42,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":46,"subtitle":"Look down from Norwich’s mighty castle keep toward its expanded marketplace. Cross-Channel peace opened Flemish ports to fine English sheep wool, while royal charters granted townsmen burgage tenure and craft guilds policed fair weights and prices."},{"id":"b4","label":"4. Coinage Fuels Commerce","speaker":"Historian","voiceKey":"female_historian","image":"/images/aqa_norman_england/l05_paxs_lincoln_penny.jpg","caption":"Silver PAXS penny minted at Lincoln under William I, guaranteeing high English silver purity.","sourceTag":"TRUSTED SILVER · MINT","sourceMeta":"Lincoln Penny Coinage · CC BY-SA 2.0","graphicIdx":4,"graphicPart":null,"startSec":79.36,"durSec":18.4,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":50,"subtitle":"Notice how trusted silver pennies minted at seventy towns accelerated exchange. Export merchants brought French Bordeaux wine, German iron, and spices up navigable rivers straight to great regional fairs at Winchester and Boston."},{"id":"b5","label":"5. Two Tongues Across Society","speaker":"Close Eye","voiceKey":"male_historian","image":"/images/aqa_norman_england/l08_fuller_brooch.jpg","caption":"Hammered silver-and-niello Anglo-Saxon Fuller Brooch depicting the Five Senses (British Museum).","sourceTag":"CULTURE SHIFT · ANGLO-SAXON ART","sourceMeta":"Anglo-Saxon Silver Craft · CC BY-SA 3.0","graphicIdx":5,"graphicPart":null,"startSec":97.76,"durSec":19.36,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":50,"subtitle":"Craftsmanship slowly blended English artistry with Norman taste, yet language divided rulers from ruled. Law courts and charters spoke French and Latin—giving English beef, pork, and royal—while peasants kept cow, sheep, and bread."},{"id":"b6","label":"6. Knights, Chess & French Names","speaker":"Historian","voiceKey":"female_historian","image":"/images/aqa_norman_england/l08_lewis_chessmen.jpg","caption":"Carved twelfth-century walrus-ivory Lewis Chessmen warriors reflecting knightly court culture.","sourceTag":"ELITE CULTURE · IVORY CHESS","sourceMeta":"Walrus-Ivory Lewis Chessmen · CC BY 2.0","graphicIdx":6,"graphicPart":null,"startSec":117.12,"durSec":19.2,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Look at these carved ivory knights gripping kite shields beside crowned kings. Norman barons brought French hunting etiquette, falconry, and fashionable names like William, Robert, and Matilda—adopted eagerly by rising townsfolk."},{"id":"b7","label":"7. Three Urban Motors","speaker":"Close Eye","voiceKey":"male_historian","image":"/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg","caption":"Comparison across castle boroughs like Richmond, silver coinage, and cathedral towns.","sourceTag":"COMPARISON · URBAN BOOM","sourceMeta":"Castle Boroughs, Coins & Stone · CC BY-SA 2.0","graphicIdx":7,"graphicPart":null,"startSec":136.32,"durSec":16.51,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":48,"subtitle":"Place these three drivers side by side: new French boroughs planted beneath Richmond and Ludlow keeps, trusted silver pennies lubricating wool trade, and soaring stone church projects pouring wages into town shops.","compareImages":[{"src":"/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg","label":"NEW BOROUGHS","sub":"Markets grew under keeps","tone":"blue"},{"src":"/images/aqa_norman_england/l04_william_rufus_penny.jpg","label":"TRADE SILVER","sub":"Wool & port tolls surged","tone":"gold"},{"src":"/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg","label":"STONE TOWNS","sub":"Masons & shops clustered","tone":"green"}]},{"id":"b8","label":"8. Pull Back to Steep Hill","speaker":"Historian","voiceKey":"female_historian","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Full view of the limestone Romanesque townhouse on Steep Hill in Lincoln.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"Urban Limestone Street, Lincoln · CC BY-SA 2.0","graphicIdx":8,"graphicPart":null,"startSec":152.83,"durSec":18.47,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back to Lincoln’s sturdy stone doorway. Norman conquest bruised towns harshly in 1067, yet by 1100 trade across Normandy and Flanders had turned English boroughs wealthier and far more cosmopolitan."},{"id":"b9","label":"9. Turning to the Church","speaker":"Close Eye","voiceKey":"male_historian","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Stone craftsmanship in boroughs echoed Norman cathedrals rising across the skyline.","sourceTag":"1100 VERDICT · TRADE & STONE","sourceMeta":"From Boroughs to Cathedrals · CC BY-SA 2.0","graphicIdx":8,"graphicPart":null,"startSec":171.3,"durSec":15.83,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Look up Steep Hill toward Lincoln’s summit where a great stone cathedral soared above castle walls. Next, how did Archbishop Lanfranc reform and Normanise the entire English Church?"}]};
+    const TOUR_DATA = {"unitId":"aqa_norman_england","lessonId":"lesson_8","stepNum":8,"stepTotal":13,"lessonIndex":7,"examQuestionId":"aqa_norman_england_l08_q2","examMarks":8,"examStem":"Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]","coverImage":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/aqa_norman_england/l08_cinema.mp3?v=3b49e7cb","durationSec":141.9,"beats":[{"id":"b0","label":"0. Carved Stone on Steep Hill","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Norman limestone townhouse on Steep Hill, Lincoln, displaying Romanesque doorway carving (Public Domain).","sourceTag":"STEEP HILL, LINCOLN · c1100s","sourceMeta":"Norman Limestone Townhouse · CC BY-SA 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.31,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Steep Hill, Lincoln, around 1100. Castles smashed entire city streets in 1067, yet stone merchant houses soon lined booming boroughs. How did towns and culture change?"},{"id":"b1","label":"1. Rouen Financiers & Credit","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Carved Norman Romanesque doorway and twin upper arch window on Steep Hill, Lincoln.","sourceTag":"CLOSE EYE · STONE MERCHANT HOUSE","sourceMeta":"Lincoln Jewish & Urban Quarter · CC BY-SA 2.0","graphicIdx":1,"graphicPart":null,"startSec":14.31,"durSec":17.95,"isPullBack":false,"scale":1.58,"driftScale":null,"originX":52,"originY":56,"subtitle":"A carved Romanesque stone arch frames the doorway beneath twin round-headed upper windows on Steep Hill. Though Lincoln lost 166 houses for its castle, new French boroughs, burgage cash rents, and Rouen Jewish financiers funded swift urban growth."},{"id":"b2","label":"2. From Alfred’s Burhs to Keep Towns","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_norman_england/l08_wareham_burh.jpg","caption":"Earth ramparts of Saxon fortified burh at Wareham, Dorset, adapted into an active Norman port town.","sourceTag":"SAXON BURH · WAREHAM","sourceMeta":"Wareham Town Ramparts","graphicIdx":2,"graphicPart":null,"startSec":32.26,"durSec":12.18,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":50,"originY":50,"subtitle":"England already relied on fortified Saxon market burhs like Wareham before 1066. Planting protected French boroughs beside keeps at Norwich, Battle, and Ludlow soon tempted merchants back under royal charters."},{"id":"b3","label":"3. Guilds, Wool & Royal Fairs","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_norman_england/l04_norwich_castle_keep.jpg","caption":"Norwich’s commanding limestone keep overlooking its bustling French borough and market green.","sourceTag":"NEW BOROUGHS · NORWICH","sourceMeta":"Norwich Keep & Market Quarter · CC BY-SA 2.0","graphicIdx":3,"graphicPart":null,"startSec":44.44,"durSec":14.49,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":46,"subtitle":"Above Norwich’s steep mound, the limestone keep watched over thriving marketplaces below. Cross-Channel ties linked English wool straight to Flemish looms, while merchant guilds policed weights, prices, and town crafts."},{"id":"b4","label":"4. Coinage Fuels Commerce","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_norman_england/l05_paxs_lincoln_penny.jpg","caption":"Silver PAXS penny minted at Lincoln under William I, guaranteeing high English silver purity.","sourceTag":"TRUSTED SILVER · MINT","sourceMeta":"Lincoln Penny Coinage · CC BY-SA 2.0","graphicIdx":4,"graphicPart":null,"startSec":58.93,"durSec":14.03,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":50,"subtitle":"Pure silver coins minted across seventy English towns kept European merchants eager to trade. Great regional fairs at Winchester and Boston drew French Bordeaux wine, German iron, and Baltic furs up navigable rivers."},{"id":"b5","label":"5. Two Tongues Across Society","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_norman_england/l08_fuller_brooch.jpg","caption":"Hammered silver-and-niello Anglo-Saxon Fuller Brooch depicting the Five Senses (British Museum).","sourceTag":"CULTURE SHIFT · ANGLO-SAXON ART","sourceMeta":"Anglo-Saxon Silver Craft · CC BY-SA 3.0","graphicIdx":5,"graphicPart":null,"startSec":72.96,"durSec":15.69,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":50,"originY":50,"subtitle":"Fine silver work like the Fuller Brooch shows Saxon art enduring, yet language split top from bottom. Law courts and castles spoke French and Latin—giving English words like beef, pork, and royal—while peasants kept cow and sheep."},{"id":"b6","label":"6. Knights, Chess & French Names","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_norman_england/l08_lewis_chessmen.jpg","caption":"Carved twelfth-century walrus-ivory Lewis Chessmen warriors reflecting knightly court culture.","sourceTag":"ELITE CULTURE · IVORY CHESS","sourceMeta":"Walrus-Ivory Lewis Chessmen · CC BY 2.0","graphicIdx":6,"graphicPart":null,"startSec":88.65,"durSec":12.82,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Walrus-ivory Lewis chessmen clutching kite shields reflect knightly Norman taste. Barons brought falconry, chivalric tournaments, and French names like William, Robert, and Matilda into daily English town life."},{"id":"b7","label":"7. Three Urban Motors","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg","caption":"Comparison across castle boroughs like Richmond, trusted English silver coinage, and cathedral towns.","sourceTag":"COMPARISON · URBAN BOOM","sourceMeta":"Castle Boroughs, Coins & Stone · CC BY-SA 2.0","graphicIdx":7,"graphicPart":null,"startSec":101.47,"durSec":12.68,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":48,"subtitle":"Three forces fuelled urban growth. New boroughs sheltered beneath Richmond and Ludlow keeps, while trusted silver pennies powered wool exports. Great stone church builds also poured wages into town shops.","compareImages":[{"src":"/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg","label":"NEW BOROUGHS","sub":"Markets grew under keeps","tone":"blue"},{"src":"/images/aqa_norman_england/l01_edward_silver_penny.jpg","label":"TRADE SILVER","sub":"Pre-1066 silver purity kept","tone":"gold"},{"src":"/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg","label":"STONE TOWNS","sub":"Masons & shops clustered","tone":"green"}]},{"id":"b8","label":"8. Steep Hill Verdict","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Full view of the limestone Romanesque townhouse on Steep Hill in Lincoln.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"Urban Limestone Street, Lincoln · CC BY-SA 2.0","graphicIdx":8,"graphicPart":null,"startSec":114.15,"durSec":14.2,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Return to Steep Hill’s sturdy limestone doorway in Lincoln. Castle clearances bruised major English cities right after Hastings. By 1100, Flemish wool trade, guilds, and burgage rights had turned boroughs wealthier and far more European."},{"id":"b9","label":"9. Turning to the Church","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/aqa_norman_england/l08_lincoln_jews_house.jpg","caption":"Stone craftsmanship in boroughs echoed Norman cathedrals rising across the skyline.","sourceTag":"1100 VERDICT · TRADE & STONE","sourceMeta":"From Boroughs to Cathedrals · CC BY-SA 2.0","graphicIdx":8,"graphicPart":null,"startSec":128.35,"durSec":13.55,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"From Steep Hill, Lincoln’s soaring cathedral tower crowned the ridge beside its castle walls. Next, how did Archbishop Lanfranc reform and Normanise the entire English Church?"}]};
     const QC = [{"q":"1. Why did urban populations at Lincoln, Norwich, and York drop temporarily right after 1066?","opts":["Normans demolished dozens of town dwellings to make space for strategic castles","All townsmen emigrated voluntarily to Burgundy","William banned sheep farming across southern England"],"ans":0,"fb":"Domesday records 166 houses cleared in Lincoln alone alongside heavy demolitions at York, Norwich, and Shrewsbury."},{"q":"2. Why did Norman kings invite small Anglo-Jewish communities from Rouen into English cities?","opts":["To serve as parish priests under Archbishop Lanfranc","To supply credit and loans prohibited to Christian moneylenders by Church usury laws","To command garrison troops inside Marcher castles"],"ans":1,"fb":"Protected under the king’s peace, Jewish lenders provided essential credit financing royal projects, barons, and cathedrals."},{"q":"3. How did Norman-French and Old English sit side by side by c1100?","opts":["Peasants abandoned English within three years of Hastings","Norman-French dominated royal courts, law, and noble life while ordinary villagers kept English","Every Domesday manor was recorded strictly in Old English verse"],"ans":1,"fb":"Law and aristocratic culture shifted to Norman-French and Latin, while everyday farming life preserved Old English roots."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +774,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +787,117 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
-      ? 'https://media.historyrevisionhub.co.uk' + TOUR_DATA.audio
+      ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,38 +1264,190 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
-        if (isLastBeat) {
-          el.classList.add('is-lit');
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
         }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1086,6 +1456,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1096,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1110,6 +1486,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1511,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1544,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1616,102 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1721,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1758,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1794,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1829,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1839,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>

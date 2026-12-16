@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **20 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, 294 lessons) | **10 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **21 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, `warfare_british_society`, `edexcel_medicine`, `aqa_germany`, `aqa_conflict_interwar`, `aqa_cold_war`, `aqa_america_opportunity`, `aqa_conflict_asia`, `aqa_elizabethan_england`, `aqa_norman_england`, 307 lessons) | **9 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -47,7 +47,7 @@
 - [x] `aqa_america_opportunity` — America, 1920–73: Opportunity and Inequality (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.7`, maxSent `23`, RA `11.5`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://412734bf-41be-47b5-9938-d41be7a86e22)
 - [x] `aqa_conflict_asia` — Conflict and Tension in Asia, 1950–75 (12 lessons / 120 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `12.0`, maxSent `24`, RA `12.9`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 Cast B), 0 strict-visuals violations · [Open Chat](conversation://86fe0765-b79d-4cd6-a974-0dc1465997f4)
 - [x] `aqa_elizabethan_england` — Elizabethan England, c.1568–1603 (13 lessons / 130 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.3`, maxSent `22`, RA `12.1`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 & 4 Historic Env Cast B), 0 strict-visuals violations · [Open Chat](conversation://cc33687b-6ec8-4a67-8e5e-3ebc1799879e)
-- [ ] `aqa_norman_england` — Norman England, c.1066–c.1100 (13 lessons) — **⬜ PENDING v3**
+- [x] `aqa_norman_england` — Norman England, c.1066–c.1100 (13 lessons / 130 beats) — **✅ v3 DONE (2026-12-16)** · avgWps `11.8`, maxSent `22`, RA `13`, Rotating Cast A/B (Part 1 & 3 Cast A, Part 2 & 4 Historic Env Cast B), 0 strict-visuals violations · [Open Chat](conversation://9554ba92-3ad3-429a-95a7-51cc890abf07)
 - [ ] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split 2 × 8) — **⬜ PENDING v3**
 - [ ] `aqa_migration_empires` — Britain: Migration, Empires and the People, c.790–present (16 lessons — split 2 × 8) — **⬜ PENDING v3**
 - [ ] `aqa_power_people` — Britain: Power and the People, c.1170–present (16 lessons — Cinema JSON unbuilt) — **⬜ UNBUILT v3**
