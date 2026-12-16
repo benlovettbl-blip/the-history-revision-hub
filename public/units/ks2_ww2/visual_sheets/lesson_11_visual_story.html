@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Morning light glowing across calm Lake Windermere and the green Cumbria fells.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Flown from Prague in converted RAF bombers, 300 orphaned child survivors healed through gentle care, English lessons, and red bicycles by Lake Windermere.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:37</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:57</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Lake Sanctuary","date":"August 1945","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CALM CUMBRIA FELLS<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">300 Children<\/div>\n          <div class=\"sg-hero-sub\">After years of <strong class=\"sg-em\">persecution and loss<\/strong>, Windermere offered <strong class=\"sg-em\">gentle safety<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Lake Dawn:<\/strong> misty water and <strong class=\"sg-em\">green Cumbria hills<\/strong> welcomed 300 orphaned survivors<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Quiet Breeze:<\/strong> stepping off noisy planes into <strong class=\"sg-em\">peaceful lakeside safety<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Mercy Airlift","date":"14 August 1945","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PRAGUE → CUMBRIA<\/div>\n        <div class=\"sg-title\">10 RAF Short Stirling Bombers<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Britain cleared <strong class=\"sg-em\">ten converted warplanes<\/strong> for a sky bridge across Europe<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">STRAIGHT INTO PEACE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Orphaned Survivors Flown Safe<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Children flew from <strong class=\"sg-em\">Prague<\/strong> straight into calm <strong class=\"sg-em\">Cumbria<\/strong> hills<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Aeroplanes of Mercy","date":"Calgarth Estate","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">WARPLANES TURNED TO PEACE<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Safe &amp; Fed<\/div>\n          <div class=\"sg-hero-sub\">Patient carers at <strong class=\"sg-em\">Calgarth Estate<\/strong> helped frightened children <strong class=\"sg-em\">trust again<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · AEROPLANES OF MERCY<\/div>\n                <div class=\"sg-action-title\">Bombers of Peace<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Planes built for <strong class=\"sg-em\">battles<\/strong> carried youngsters away from <strong class=\"sg-em\">danger<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · BREAD UNDER PILLOWS<\/div>\n                <div class=\"sg-action-title\">Food Promised Forever<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">When frightened children <strong class=\"sg-em\">hid dinner bread<\/strong>, patient carers reassured them gently<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Bikes & Lifelong Bonds","date":"1945 → 1963","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">LOCAL KINDNESS<\/div>\n              <div class=\"sg-strip-title\">Red Bicycles, Paints &amp; Footballs<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Cumbria neighbours <strong class=\"sg-em\">donated toys<\/strong> to bring back <strong class=\"sg-em\">childhood joy<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LIFELONG BONDS<\/div>\n              <div class=\"sg-strip-title\">Friends for Life<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Young survivors formed <strong class=\"sg-em\">unbreakable bonds<\/strong> as they grew up together<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">FOUNDED IN 1963<\/div>\n              <div class=\"sg-strip-title\">The '45 Aid Society<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Grown survivors visited <strong class=\"sg-em\">British schools<\/strong> to teach <strong class=\"sg-em\">real history<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 11 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MERCY AIRLIFT<\/div>\n                <div class=\"sg-tri-title\">10 RAF Bombers of Peace<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Flew <strong class=\"sg-em\">300 orphaned youngsters<\/strong> safely from <strong class=\"sg-em\">Prague<\/strong> to Carlisle in August 1945<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">14 AUG 1945<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SANCTUARY<\/div>\n                <div class=\"sg-tri-title\">Patience at Calgarth<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Kind carers, <strong class=\"sg-em\">English lessons, art<\/strong>, and <strong class=\"sg-em\">red bikes<\/strong> helped children heal<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">300 LIVES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CONTRIBUTION<\/div>\n                <div class=\"sg-tri-title\">Enriched Modern Britain<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Members of <strong class=\"sg-em\">The '45 Aid Society<\/strong> shared <strong class=\"sg-em\">living hope<\/strong> across UK schools<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1963–TODAY<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Flown from Prague in converted RAF bombers, 300 orphaned child survivors healed through gentle care, English lessons, and red bicycles by Lake Windermere.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Lake Sanctuary","date":"August 1945","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">CALM CUMBRIA FELLS<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">300 Children<\/div>\n          <div class=\"sg-hero-sub\">After years of <strong class=\"sg-em\">persecution and loss<\/strong>, Windermere offered <strong class=\"sg-em\">gentle safety<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Lake Dawn:<\/strong> misty water and <strong class=\"sg-em\">green Cumbria hills<\/strong> welcomed 300 orphaned survivors<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Quiet Breeze:<\/strong> stepping off noisy planes into <strong class=\"sg-em\">peaceful lakeside safety<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Mercy Airlift","date":"14 August 1945","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PRAGUE → CUMBRIA<\/div>\n        <div class=\"sg-title\">10 RAF Short Stirling Bombers<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Britain cleared <strong class=\"sg-em\">ten converted warplanes<\/strong> for a sky bridge across Europe<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">STRAIGHT INTO PEACE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Orphaned Survivors Flown Safe<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Children flew from <strong class=\"sg-em\">Prague<\/strong> straight into calm <strong class=\"sg-em\">Cumbria<\/strong> hills<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Aeroplanes of Mercy","date":"Calgarth Estate","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">WARPLANES TURNED TO PEACE<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Safe &amp; Fed<\/div>\n          <div class=\"sg-hero-sub\">Patient carers at <strong class=\"sg-em\">Calgarth Estate<\/strong> helped frightened children <strong class=\"sg-em\">trust again<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · AEROPLANES OF MERCY<\/div>\n                <div class=\"sg-action-title\">Bombers of Peace<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Planes built for <strong class=\"sg-em\">battles<\/strong> carried youngsters away from <strong class=\"sg-em\">danger<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · BREAD UNDER PILLOWS<\/div>\n                <div class=\"sg-action-title\">Food Promised Forever<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">When frightened children <strong class=\"sg-em\">hid dinner bread<\/strong>, patient carers reassured them gently<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Bikes & Lifelong Bonds","date":"1945 → 1963","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div class=\"sg-kicker\" style=\"color:#fca5a5;\">LOCAL KINDNESS<\/div>\n              <div class=\"sg-strip-title\">Red Bicycles, Paints &amp; Footballs<\/div>\n              <div class=\"sg-sub\" style=\"color:#fecaca;\">Cumbria neighbours <strong class=\"sg-em\">donated toys<\/strong> to bring back <strong class=\"sg-em\">childhood joy<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">LIFELONG BONDS<\/div>\n              <div class=\"sg-strip-title\">Friends for Life<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Young survivors formed <strong class=\"sg-em\">unbreakable bonds<\/strong> as they grew up together<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">FOUNDED IN 1963<\/div>\n              <div class=\"sg-strip-title\">The '45 Aid Society<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Grown survivors visited <strong class=\"sg-em\">British schools<\/strong> to teach <strong class=\"sg-em\">real history<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 11 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MERCY AIRLIFT<\/div>\n                <div class=\"sg-tri-title\">10 RAF Bombers of Peace<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Flew <strong class=\"sg-em\">300 orphaned youngsters<\/strong> safely from <strong class=\"sg-em\">Prague<\/strong> to Carlisle in August 1945<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">14 AUG 1945<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">SANCTUARY<\/div>\n                <div class=\"sg-tri-title\">Patience at Calgarth<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Kind carers, <strong class=\"sg-em\">English lessons, art<\/strong>, and <strong class=\"sg-em\">red bikes<\/strong> helped children heal<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">300 LIVES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CONTRIBUTION<\/div>\n                <div class=\"sg-tri-title\">Enriched Modern Britain<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Members of <strong class=\"sg-em\">The '45 Aid Society<\/strong> shared <strong class=\"sg-em\">living hope<\/strong> across UK schools<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1963–TODAY<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"14 Aug 1945","num":"RAF Mercy Flight from Prague","lbl":"10 Converted RAF Stirling Bombers Fly 300 Kids","img":"/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.png","html":"In August 1945, ten converted <strong>RAF bombers<\/strong> flew <strong>300 orphaned<\/strong> Holocaust child survivors from Prague to peaceful <strong>Lake Windermere<\/strong>."},{"beatIdx":3,"date":"Autumn 1945","num":"Bread Under Pillows & Bikes","lbl":"Calgarth Estate: Art, English & Red Bicycles","img":"/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg","html":"At <strong>Calgarth Estate<\/strong>, gentle carers offered <strong>English lessons<\/strong>, art, football, and donated <strong>red bicycles<\/strong> until the children felt safe."},{"beatIdx":4,"date":"1963 to Today","num":"The '45 Aid Society & Voices","lbl":"Survivors Share Eyewitness Memories in Schools","img":"/units/ks2_ww2/assets/lake_windermere_cumbria.jpg","html":"Rebuilding proud lives, survivors founded the <strong>Forty-Five Aid Society<\/strong> in 1963 and shared <strong>oral history<\/strong> memories in <strong>British schools<\/strong>."},{"beatIdx":5,"date":"1945 Onwards","num":"From Darkness to Sanctuary","lbl":"Bombers of War Turned Into Aeroplanes of Peace","img":"/units/ks2_ww2/assets/windermere_raf_stirling_airlift_1945.jpg","html":"Kindness beside <strong>Lake Windermere<\/strong> helped <strong>300 young survivors<\/strong> heal from trauma, build families, and enrich <strong>modern Britain<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_11","stepNum":11,"stepTotal":11,"lessonIndex":10,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l11_cinema.mp3?v=dedd8544","durationSec":97.3,"beats":[{"id":"b0","label":"1. Lake Dawn Mist","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","caption":"Morning light glowing across calm Lake Windermere and the green Cumbria fells.","sourceTag":"Lake Windermere","sourceMeta":"Cumbria Lake District · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":17.21,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Early morning mist lifts gently across Lake Windermere's silver water and green Cumbria hills. How did three hundred orphaned child survivors rebuild their lives right here in August 1945?"},{"id":"b1","label":"2. Calm New Start","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","caption":"Close view of wooded bays and quiet slopes beside Calgarth Estate in Cumbria.","sourceTag":"Close Eye","sourceMeta":"Cumbria Lake District · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":17.21,"durSec":14.08,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":50,"subtitle":"Imagine stepping off a noisy plane into this quiet breeze! After years of persecution and loss, Lake Windermere offered 300 orphaned youngsters gentle safety."},{"id":"b2","label":"3. Mercy Flight Map","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.png","caption":"Map tracing the August 1945 mercy airlift from Prague airfield across Europe to Cumbria.","sourceTag":"Mercy Flight","sourceMeta":"HistoryStep Cartography","graphicIdx":1,"graphicPart":null,"startSec":31.29,"durSec":16.64,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Follow this sky bridge from Prague to Cumbria! In August 1945, Britain cleared ten converted RAF Short Stirling bombers to fly orphaned survivors straight into peace."},{"id":"b3","label":"4. Walking Toward Stirlings","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/windermere_raf_stirling_airlift_1945.jpg","caption":"Young survivors carrying small suitcases across the airfield toward converted RAF Short Stirling aircraft.","sourceTag":"RAF Airlift","sourceMeta":"Imperial War Museums Airlift Photo","graphicIdx":2,"graphicPart":null,"startSec":47.93,"durSec":14.89,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":52,"subtitle":"Warplanes once built for battles became aeroplanes of mercy! At Calgarth Estate, when frightened children hid dinner bread under pillows, patient carers gently promised food forever."},{"id":"b4","label":"5. Suitcases & Red Bikes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg","caption":"RAF helpers carefully handing suitcases down beside peaceful huts as children began anew.","sourceTag":"Calgarth Estate","sourceMeta":"'45 Aid Society / IWM Archive","graphicIdx":3,"graphicPart":null,"startSec":62.82,"durSec":16.99,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":50,"subtitle":"Local Cumbria neighbours donated shiny red bicycles, paints, and footballs! Many youngsters formed lifelong bonds, founding the Forty-Five Aid Society in 1963 to teach British schools."},{"id":"b5","label":"6. From Loss to Hope","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","caption":"Lake Windermere's calm fells, where kindness helped 300 orphaned survivors build bright new futures.","sourceTag":"Full Scene","sourceMeta":"Cumbria Lake District · CC BY-SA 4.0","graphicIdx":4,"graphicPart":null,"startSec":79.81,"durSec":17.49,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Beside Lake Windermere's peaceful water, 300 young survivors healed and rebuilt proud new lives! Their courage, friendships, and oral history voices continue enriching modern Britain today."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_11","stepNum":11,"stepTotal":11,"lessonIndex":10,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l11_cinema.mp3?v=ce9b8ccb","durationSec":117.4,"beats":[{"id":"b0","label":"1. Lake Dawn Mist","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","caption":"Morning light glowing across calm Lake Windermere and the green Cumbria fells.","sourceTag":"Lake Windermere","sourceMeta":"Cumbria Lake District · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16.36,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"In August 1945, how did 300 child survivors rebuild their lives by Lake Windermere? Soft pink light shines over calm silver water and green Cumbria hills."},{"id":"b1","label":"2. Calm New Start","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","caption":"Close view of wooded bays and quiet slopes beside Calgarth Estate in Cumbria.","sourceTag":"Close Eye","sourceMeta":"Cumbria Lake District · CC BY-SA 4.0","graphicIdx":0,"graphicPart":null,"startSec":16.36,"durSec":20.73,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":50,"subtitle":"Wooded shores cradle still water far away from noisy airfields. After years of unfair laws and deep loss, Lake Windermere offered 300 orphaned children gentle safety. Fresh mountain air welcomed a calm new start."},{"id":"b2","label":"3. Mercy Flight Map","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.png","caption":"Map tracing the August 1945 mercy airlift from Prague airfield across Europe to Cumbria.","sourceTag":"Mercy Flight","sourceMeta":"HistoryStep Cartography","graphicIdx":1,"graphicPart":null,"startSec":37.09,"durSec":18.25,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"A blue flight line crosses Europe from Prague to Carlisle in northern England. On 14 August 1945, ten RAF Short Stirling planes took off. They carried young survivors safely into Cumbria."},{"id":"b3","label":"4. Walking Toward Stirlings","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/windermere_raf_stirling_airlift_1945.jpg","caption":"Young survivors carrying small suitcases across the airfield toward converted RAF Short Stirling aircraft.","sourceTag":"RAF Airlift","sourceMeta":"Imperial War Museums Airlift Photo","graphicIdx":2,"graphicPart":null,"startSec":55.34,"durSec":21.01,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":52,"subtitle":"Young boys cross grassy turf carrying little cases toward giant four-engine RAF planes. Warplanes built for battles became aeroplanes of mercy. At Calgarth Estate, kind carers reassured frightened children who hid bread under pillows."},{"id":"b4","label":"5. Suitcases & Red Bikes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/windermere_children_airlift_prague_1945.jpg","caption":"RAF helpers carefully handing suitcases down beside peaceful huts as children began anew.","sourceTag":"Calgarth Estate","sourceMeta":"'45 Aid Society / IWM Archive","graphicIdx":3,"graphicPart":null,"startSec":76.35,"durSec":19.73,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":50,"subtitle":"RAF helpers lift tied-up suitcases beside wooden estate huts in summer shade. Kind Cumbria neighbours donated red bicycles, paints, and footballs. In 1963, lifelong friends founded the Forty-Five Aid Society to visit schools."},{"id":"b5","label":"6. From Loss to Hope","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg","caption":"Lake Windermere's calm fells, where kindness helped 300 orphaned survivors build bright new futures.","sourceTag":"Full Scene","sourceMeta":"Cumbria Lake District · CC BY-SA 4.0","graphicIdx":4,"graphicPart":null,"startSec":96.08,"durSec":21.33,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Flown safely on 14 August 1945, 300 young Windermere survivors healed through patience and play. From red bikes to their 1963 society, their courage and living memories still enrich Britain today."}]};
     const QC = [{"q":"How did 300 orphaned child survivors travel from Prague to Cumbria in August 1945?","opts":["Inside ten converted RAF Short Stirling bombers turned into mercy planes","On coastal canal narrowboats through Wales","Aboard Dover Castle submarines"],"ans":0,"fb":"In August 1945, ten converted RAF Short Stirling bombers flew 300 orphaned children safely from Prague."},{"q":"How did kind Calgarth Estate carers respond when hungry children hid slices of bread under pillows?","opts":["They locked away the kitchen bakery overnight","They showed endless patience and proved fresh food would always be there","They sent every child back to London"],"ans":1,"fb":"Alice Goldberger and Oscar Friedmann responded gently, helping frightened youngsters trust they were finally safe."},{"q":"Why did Lake Windermere survivors create The '45 Aid Society in 1963?","opts":["To buy Victorian steam trains for museums","To dig new wartime garden Anderson shelters","To support one another like family and share eyewitness memories in British schools"],"ans":2,"fb":"Calling themselves The Boys, survivors stayed close lifelong friends and shared oral history talks with young people."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

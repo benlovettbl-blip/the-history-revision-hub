@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Rare colour photograph of crowds filling Whitehall around the Cenotaph on VE Day, 8 May 1945.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">VE Day on 8 May 1945 mixed joyful street parties with quiet grief, inspiring post-war rebuilding, the free NHS, and annual poppy Remembrance.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:29</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:49</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Peace in Europe","date":"8 May 1945 · 3:00pm","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">VICTORY IN EUROPE DAY<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">VE Day<\/div>\n          <div class=\"sg-hero-sub\">Winston Churchill announced <strong class=\"sg-em\">six years of war in Europe<\/strong> were over<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Blackout Curtains Down:<\/strong> neighbours hung <strong class=\"sg-em\">homemade bunting<\/strong> and shared scarce tea and cakes<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Lights Back On:<\/strong> Buckingham Palace glowed and Londoners <strong class=\"sg-em\">danced past midnight<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Global Courage","date":"1945 Tears & Cheers","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BRITISH &amp; COMMONWEALTH FORCES<\/div>\n        <div class=\"sg-title\">Indian, Caribbean, Canadian &amp; ANZAC Troops<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Millions across the <strong class=\"sg-em\">Commonwealth<\/strong> fought bravely beside Britain<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">QUIET EMPTY CHAIRS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Families Mourned Missing Loved Ones<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">While crowds cheered, many knew <strong class=\"sg-em\">fathers or siblings<\/strong> never returned<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Bombed Streets","date":"1945 Onwards","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">JOY ON THE RUBBLE<\/div>\n          <div class=\"sg-title\">Two Young Flags Beside Ruins<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Even atop <strong class=\"sg-em\">2 million bombed homes<\/strong>, kids cheered freedom<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">REBUILD<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">FAIRER BRITAIN<\/div>\n          <div class=\"sg-title\" style=\"color:#6ee7b7;\">Houses, Parks &amp; Schools<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Towns cleared bricks to raise <strong class=\"sg-em\">new neighbourhoods and classrooms<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Shared Care","date":"5 July 1948","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">BUILDING A HEALTHIER PEACE<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Free NHS<\/div>\n          <div class=\"sg-hero-sub\">Aneurin Bevan launched <strong class=\"sg-em\">free healthcare for everyone<\/strong> in 1948<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · FREE DOCTORS &amp; HOSPITALS<\/div>\n                <div class=\"sg-action-title\">Care From Birth to Old Age<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">No family feared <strong class=\"sg-em\">hospital bills<\/strong> when illness struck<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · EVERY NOVEMBER<\/div>\n                <div class=\"sg-action-title\">Cenotaph &amp; Red Poppies<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">An <strong class=\"sg-em\">11am two-minute silence<\/strong> honours all lost courage<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 10 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">RELIEF<\/div>\n                <div class=\"sg-tri-title\">8 May 1945 Celebrations<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Street parties celebrated <strong class=\"sg-em\">end of European bombing<\/strong> and blackout nights<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">8 MAY 1945<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SORROW<\/div>\n                <div class=\"sg-tri-title\">Honouring Every Sacrifice<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Red poppies<\/strong> and the <strong class=\"sg-em\">Cenotaph<\/strong> honour British &amp; Commonwealth courage<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">11 AM SILENCE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">REBUILDING<\/div>\n                <div class=\"sg-tri-title\">Homes &amp; Free NHS (1948)<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Post-war Britain built <strong class=\"sg-em\">new houses<\/strong> and free <strong class=\"sg-em\">NHS hospitals<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">5 JULY 1948<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">VE Day on 8 May 1945 mixed joyful street parties with quiet grief, inspiring post-war rebuilding, the free NHS, and annual poppy Remembrance.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Peace in Europe","date":"8 May 1945 · 3:00pm","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">VICTORY IN EUROPE DAY<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">VE Day<\/div>\n          <div class=\"sg-hero-sub\">Winston Churchill announced <strong class=\"sg-em\">six years of war in Europe<\/strong> were over<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Blackout Curtains Down:<\/strong> neighbours hung <strong class=\"sg-em\">homemade bunting<\/strong> and shared scarce tea and cakes<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Lights Back On:<\/strong> Buckingham Palace glowed and Londoners <strong class=\"sg-em\">danced past midnight<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Global Courage","date":"1945 Tears & Cheers","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BRITISH &amp; COMMONWEALTH FORCES<\/div>\n        <div class=\"sg-title\">Indian, Caribbean, Canadian &amp; ANZAC Troops<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Millions across the <strong class=\"sg-em\">Commonwealth<\/strong> fought bravely beside Britain<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">QUIET EMPTY CHAIRS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Families Mourned Missing Loved Ones<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">While crowds cheered, many knew <strong class=\"sg-em\">fathers or siblings<\/strong> never returned<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Bombed Streets","date":"1945 Onwards","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">JOY ON THE RUBBLE<\/div>\n          <div class=\"sg-title\">Two Young Flags Beside Ruins<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Even atop <strong class=\"sg-em\">2 million bombed homes<\/strong>, kids cheered freedom<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">REBUILD<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">FAIRER BRITAIN<\/div>\n          <div class=\"sg-title\" style=\"color:#6ee7b7;\">Houses, Parks &amp; Schools<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Towns cleared bricks to raise <strong class=\"sg-em\">new neighbourhoods and classrooms<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Shared Care","date":"5 July 1948","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">BUILDING A HEALTHIER PEACE<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Free NHS<\/div>\n          <div class=\"sg-hero-sub\">Aneurin Bevan launched <strong class=\"sg-em\">free healthcare for everyone<\/strong> in 1948<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · FREE DOCTORS &amp; HOSPITALS<\/div>\n                <div class=\"sg-action-title\">Care From Birth to Old Age<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">No family feared <strong class=\"sg-em\">hospital bills<\/strong> when illness struck<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · EVERY NOVEMBER<\/div>\n                <div class=\"sg-action-title\">Cenotaph &amp; Red Poppies<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">An <strong class=\"sg-em\">11am two-minute silence<\/strong> honours all lost courage<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 10 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">RELIEF<\/div>\n                <div class=\"sg-tri-title\">8 May 1945 Celebrations<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Street parties celebrated <strong class=\"sg-em\">end of European bombing<\/strong> and blackout nights<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">8 MAY 1945<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SORROW<\/div>\n                <div class=\"sg-tri-title\">Honouring Every Sacrifice<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Red poppies<\/strong> and the <strong class=\"sg-em\">Cenotaph<\/strong> honour British &amp; Commonwealth courage<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">11 AM SILENCE<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">REBUILDING<\/div>\n                <div class=\"sg-tri-title\">Homes &amp; Free NHS (1948)<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Post-war Britain built <strong class=\"sg-em\">new houses<\/strong> and free <strong class=\"sg-em\">NHS hospitals<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">5 JULY 1948<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"8 May 1945","num":"Bunting & Street Parties","lbl":"3:00pm Broadcast Marks Victory in Europe Day","img":"/units/ks2_ww2/assets/churchill_ve_day_whitehall_1945.jpg","html":"On <strong>8 May 1945<\/strong>, <strong>Winston Churchill<\/strong> announced peace in Europe, and neighbours tore down blackout curtains for <strong>street parties<\/strong>."},{"beatIdx":3,"date":"1945–1948","num":"Sorrow & Building the NHS","lbl":"2 Million Bombed Homes & Free NHS in 1948","img":"/units/ks2_ww2/assets/bevan_first_day_nhs_1948.jpg","html":"Families mourned fallen <strong>British and Commonwealth<\/strong> troops, rebuilt bombed homes, and created the free <strong>National Health Service<\/strong> in <strong>1948<\/strong>."},{"beatIdx":4,"date":"Every November","num":"The Cenotaph & Red Poppies","lbl":"11:00am Two-Minute Silence Across the UK","img":"/units/ks2_ww2/assets/cenotaph_whitehall_remembrance.jpg","html":"Before Whitehall's <strong>Cenotaph<\/strong> monument on <strong>Remembrance Sunday<\/strong>, people wear <strong>red poppies<\/strong> and keep a two-minute silence at eleven o'clock."},{"beatIdx":5,"date":"1945 to Today","num":"Guarding Peace Together","lbl":"Shared Sacrifice Builds a Fairer Peace","img":"/units/ks2_ww2/assets/ve_day_children_table_1945.jpg","html":"<strong>VE Day<\/strong> celebrated freedom while reminding every new generation to honour <strong>ordinary courage<\/strong> and protect <strong>peace<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_10","stepNum":10,"stepTotal":11,"lessonIndex":9,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l10_cinema.mp3?v=c0b87880","durationSec":89,"beats":[{"id":"b0","label":"1. Flags on Whitehall","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","caption":"Rare colour photograph of crowds filling Whitehall around the Cenotaph on VE Day, 8 May 1945.","sourceTag":"VE Day Colour","sourceMeta":"Imperial War Museums TR 2876","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.31,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Red, white, and blue flags flutter down a sunlit London street on 8 May 1945! Why was Victory in Europe Day filled with both joyful parties and quiet sadness?"},{"id":"b1","label":"2. Beside the Cenotaph","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","caption":"Close view of Whitehall's stone Cenotaph monument framed by celebrating VE Day crowds.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums TR 2876","graphicIdx":0,"graphicPart":null,"startSec":15.31,"durSec":13.48,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":52,"originY":54,"subtitle":"Notice the stone Cenotaph standing right amidst those cheering flags! At three o'clock, Winston Churchill broadcast peace in Europe, and blacked-out lights blazed back on."},{"id":"b2","label":"3. Cheers & Empty Chairs","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/ve_day_celebrations_london_1945.jpg","caption":"Cheering London crowds waving hats and flags around a mounted police constable in May 1945.","sourceTag":"London Crowd","sourceMeta":"May 1945 Celebration Archive","graphicIdx":1,"graphicPart":null,"startSec":28.79,"durSec":15.21,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":48,"subtitle":"Crowds danced past midnight, yet peace was not finished globally until August—nor simple! Many families cheered softly beside empty chairs for fallen British and Commonwealth heroes."},{"id":"b3","label":"4. Hope Amidst Rubble","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/ve_day_children_table_1945.jpg","caption":"Two young Londoners smiling and waving little Union Flags beside bombed brick rubble, 1945.","sourceTag":"Children's Hope","sourceMeta":"1945 Home Front Archive","graphicIdx":2,"graphicPart":null,"startSec":44,"durSec":14.29,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Look at these two youngsters waving tiny flags atop brick ruins! Rationing lasted years longer while families cleared two million bombed homes to rebuild fairer streets."},{"id":"b4","label":"5. Free NHS 1948","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/bevan_first_day_nhs_1948.jpg","caption":"Aneurin Bevan speaking with hospital nurses on the first day of the NHS, 5 July 1948.","sourceTag":"First NHS Day","sourceMeta":"Park Hospital Davyhulme 1948","graphicIdx":3,"graphicPart":null,"startSec":58.29,"durSec":14.76,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":40,"originY":44,"subtitle":"Out of wartime unity grew a gentler Britain! On 5 July 1948, Aneurin Bevan stood in Manchester launching the free National Health Service for every family."},{"id":"b5","label":"6. Guarding Peace","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","caption":"Whitehall Cenotaph reminding every new November to honour ordinary courage and guard peace.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums TR 2876","graphicIdx":4,"graphicPart":null,"startSec":73.05,"durSec":15.94,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Every November at eleven o'clock, red poppies gather once more before that Cenotaph! VE Day reminds every generation to honour shared sacrifice and protect peace together."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_10","stepNum":10,"stepTotal":11,"lessonIndex":9,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l10_cinema.mp3?v=d63e6a07","durationSec":108.6,"beats":[{"id":"b0","label":"1. Flags on Whitehall","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","caption":"Rare colour photograph of crowds filling Whitehall around the Cenotaph on VE Day, 8 May 1945.","sourceTag":"VE Day Colour","sourceMeta":"Imperial War Museums TR 2876","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.42,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did 8 May 1945 bring both joyful parties and quiet sadness? Bright red, white, and blue flags flutter high above sunlit crowds packing Whitehall."},{"id":"b1","label":"2. Beside the Cenotaph","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","caption":"Close view of Whitehall's stone Cenotaph monument framed by celebrating VE Day crowds.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums TR 2876","graphicIdx":0,"graphicPart":null,"startSec":15.42,"durSec":17.26,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":80,"originY":58,"subtitle":"Cheering crowds circle Whitehall's tall white stone Cenotaph draped with bright flags. At three o'clock, Winston Churchill announced peace across Europe. Blackout curtains came down as street lights blazed back on."},{"id":"b2","label":"3. Cheers & Empty Chairs","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/ve_day_celebrations_london_1945.jpg","caption":"Cheering London crowds waving hats and flags around a mounted police constable in May 1945.","sourceTag":"London Crowd","sourceMeta":"May 1945 Celebration Archive","graphicIdx":1,"graphicPart":null,"startSec":32.68,"durSec":17.77,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":48,"subtitle":"Londoners wave hats and smile round a mounted police officer in the street. Yet war in Asia lasted until August, and many homes held empty chairs. Britain honoured brave Indian, Caribbean, Canadian, and ANZAC troops."},{"id":"b3","label":"4. Hope Amidst Rubble","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/ve_day_children_table_1945.jpg","caption":"Two young Londoners smiling and waving little Union Flags beside bombed brick rubble, 1945.","sourceTag":"Children's Hope","sourceMeta":"1945 Home Front Archive","graphicIdx":2,"graphicPart":null,"startSec":50.45,"durSec":18.82,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Two young children wave Union Flags atop crumbled bricks outside a bombed doorway. Rationing stayed for years while towns cleared two million damaged homes. Families began rebuilding brighter parks, houses, and schools."},{"id":"b4","label":"5. Free NHS 1948","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/bevan_first_day_nhs_1948.jpg","caption":"Aneurin Bevan speaking with hospital nurses on the first day of the NHS, 5 July 1948.","sourceTag":"First NHS Day","sourceMeta":"Park Hospital Davyhulme 1948","graphicIdx":3,"graphicPart":null,"startSec":69.27,"durSec":18.69,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":40,"originY":44,"subtitle":"Beside sunny hospital windows, Aneurin Bevan chats with nurses and a young patient. On 5 July 1948, Britain launched the free National Health Service. Now every family received free care without hospital bills."},{"id":"b5","label":"6. Guarding Peace","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg","caption":"Whitehall Cenotaph reminding every new November to honour ordinary courage and guard peace.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums TR 2876","graphicIdx":4,"graphicPart":null,"startSec":87.96,"durSec":20.6,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Each November at 11 am, red poppies gather round Whitehall's Cenotaph. On 8 May 1945, peace brought relief. With the 5 July 1948 NHS, Britain honoured courage by building fairer lives."}]};
     const QC = [{"q":"Why did some British families feel quiet sadness amidst the street parties of 8 May 1945?","opts":["Radio broadcasts broke down before afternoon tea","Many mourned loved ones lost in battle and war in the Far East continued until August","Blackout curtains stayed banned until 1955"],"ans":1,"fb":"Joy over peace in Europe mixed with sorrow for fallen British and Commonwealth troops and ongoing war against Japan."},{"q":"Which major service giving free healthcare to everyone launched on 5 July 1948?","opts":["The National Health Service (NHS)","The Ordnance Survey Benchmark Board","Operation Pied Piper"],"ans":0,"fb":"Aneurin Bevan and post-war leaders founded the free National Health Service on 5 July 1948."},{"q":"What happens at the Cenotaph and local war memorials every November?","opts":["People wear red poppies and keep a two-minute silence at 11am","Grocers hand out free sugar rations","Steam trains race between London and Devon"],"ans":0,"fb":"Communities wear poppies and pause for two minutes at 11am to remember ordinary courage and sacrifice."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

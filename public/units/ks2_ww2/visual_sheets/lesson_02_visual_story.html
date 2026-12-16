@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Young British evacuees smiling on steps while wearing gas-mask boxes over their coats.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Operation Pied Piper moved 1.5 million children and mothers from dangerous cities to country host families, keeping young lives safe from air raids.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:22</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:39</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Giant Departure","date":"1 Sept 1939","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">OPERATION PIED PIPER BEGINS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">1.5 Million<\/div>\n          <div class=\"sg-hero-sub\">Children and mothers left big cities in <strong class=\"sg-em\">four days<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Luggage Labels:<\/strong> every child wore a string <strong class=\"sg-em\">name-tag<\/strong> pinned to their coat<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">School crocodile:<\/strong> pupils marched straight from <strong class=\"sg-em\">school to railway platforms<\/strong> with gas masks<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Danger to Safety","date":"1939–1941","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">EVACUATION ZONES (CITIES &amp; PORTS)<\/div>\n        <div class=\"sg-title\">London, Glasgow &amp; Docklands<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Officials expected <strong class=\"sg-em\">heavy bombing raids<\/strong> near railways and factories<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RECEPTION ZONES (COUNTRYSIDE)<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Devon, Wales &amp; Quiet Villages<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Green <strong class=\"sg-em\">rural towns<\/strong> welcomed city children away from bombs<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Village Hall","date":"Station Arrival","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">MEETING BILLETING OFFICERS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Host Homes<\/div>\n          <div class=\"sg-hero-sub\">Tired evacuees waited anxiously to see <strong class=\"sg-em\">who picked them<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · STAYING TOGETHER<\/div>\n                <div class=\"sg-action-title\">Siblings Held Tight<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Billeting Officers tried to place <strong class=\"sg-em\">brothers and sisters<\/strong> in one cottage<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · STRANGE VOICES<\/div>\n                <div class=\"sg-action-title\">Mix of Kindness &amp; Tears<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Many found <strong class=\"sg-em\">warm hearths<\/strong>, while others missed parents badly<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"City Meets Farm","date":"1939 Onwards","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WHAT THEY KNEW<\/div>\n          <div class=\"sg-title\">Noisy Trams &amp; Brick Terraces<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Many London pupils had <strong class=\"sg-em\">never seen cows, pigs<\/strong>, or quiet starry nights<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">VS<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COUNTRY REALITY<\/div>\n          <div class=\"sg-title\" style=\"color:#6ee7b7;\">Fresh Milk, Mud &amp; Chores<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Country air brought <strong class=\"sg-em\">apple orchards<\/strong>, outdoor loos, and farm surprises<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">OPERATION<\/div>\n                <div class=\"sg-tri-title\">1.5 Million Moved Safely<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Britain's <strong class=\"sg-em\">largest ever movement<\/strong> emptied high-risk streets in days<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1.5 MILLION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EXPERIENCE<\/div>\n                <div class=\"sg-tri-title\">Joy, Surprises &amp; Homesickness<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Billeting matched children with <strong class=\"sg-em\">kind hosts<\/strong> yet separation hurt<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">VILLAGE HALLS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">IMPACT<\/div>\n                <div class=\"sg-tri-title\">Saved a Young Generation<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Leaving target cities kept <strong class=\"sg-em\">thousands of pupils alive<\/strong> during raids<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1939–1945<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Operation Pied Piper moved 1.5 million children and mothers from dangerous cities to country host families, keeping young lives safe from air raids.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Giant Departure","date":"1 Sept 1939","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">OPERATION PIED PIPER BEGINS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">1.5 Million<\/div>\n          <div class=\"sg-hero-sub\">Children and mothers left big cities in <strong class=\"sg-em\">four days<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Luggage Labels:<\/strong> every child wore a string <strong class=\"sg-em\">name-tag<\/strong> pinned to their coat<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">School crocodile:<\/strong> pupils marched straight from <strong class=\"sg-em\">school to railway platforms<\/strong> with gas masks<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Danger to Safety","date":"1939–1941","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">EVACUATION ZONES (CITIES &amp; PORTS)<\/div>\n        <div class=\"sg-title\">London, Glasgow &amp; Docklands<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Officials expected <strong class=\"sg-em\">heavy bombing raids<\/strong> near railways and factories<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">RECEPTION ZONES (COUNTRYSIDE)<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Devon, Wales &amp; Quiet Villages<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Green <strong class=\"sg-em\">rural towns<\/strong> welcomed city children away from bombs<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Village Hall","date":"Station Arrival","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">MEETING BILLETING OFFICERS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Host Homes<\/div>\n          <div class=\"sg-hero-sub\">Tired evacuees waited anxiously to see <strong class=\"sg-em\">who picked them<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · STAYING TOGETHER<\/div>\n                <div class=\"sg-action-title\">Siblings Held Tight<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Billeting Officers tried to place <strong class=\"sg-em\">brothers and sisters<\/strong> in one cottage<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · STRANGE VOICES<\/div>\n                <div class=\"sg-action-title\">Mix of Kindness &amp; Tears<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Many found <strong class=\"sg-em\">warm hearths<\/strong>, while others missed parents badly<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"City Meets Farm","date":"1939 Onwards","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">WHAT THEY KNEW<\/div>\n          <div class=\"sg-title\">Noisy Trams &amp; Brick Terraces<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Many London pupils had <strong class=\"sg-em\">never seen cows, pigs<\/strong>, or quiet starry nights<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">VS<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COUNTRY REALITY<\/div>\n          <div class=\"sg-title\" style=\"color:#6ee7b7;\">Fresh Milk, Mud &amp; Chores<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Country air brought <strong class=\"sg-em\">apple orchards<\/strong>, outdoor loos, and farm surprises<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">OPERATION<\/div>\n                <div class=\"sg-tri-title\">1.5 Million Moved Safely<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Britain's <strong class=\"sg-em\">largest ever movement<\/strong> emptied high-risk streets in days<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1.5 MILLION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EXPERIENCE<\/div>\n                <div class=\"sg-tri-title\">Joy, Surprises &amp; Homesickness<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Billeting matched children with <strong class=\"sg-em\">kind hosts<\/strong> yet separation hurt<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">VILLAGE HALLS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">IMPACT<\/div>\n                <div class=\"sg-tri-title\">Saved a Young Generation<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Leaving target cities kept <strong class=\"sg-em\">thousands of pupils alive<\/strong> during raids<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1939–1945<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1 Sept 1939","num":"Operation Pied Piper Begins","lbl":"1.5 Million Evacuees Leave Big Cities","img":"/units/ks2_ww2/assets/evacuation_map_ks2_pupil.png","html":"Under <strong>Operation Pied Piper<\/strong>, around <strong>1.5 million<\/strong> children and mothers kissed family goodbye and boarded trains wearing <strong>luggage labels<\/strong>."},{"beatIdx":3,"date":"Autumn 1939","num":"Waiting in the Village Hall","lbl":"Billeting Officers Match Host Families","img":"/units/ks2_ww2/assets/evacuees_devon_arrival.jpg","html":"Inside village halls, a <strong>Billeting Officer<\/strong> matched tired evacuees with <strong>host families<\/strong>, while nervous siblings hoped to <strong>stay together<\/strong>."},{"beatIdx":4,"date":"1940 Onwards","num":"Surprises on Country Farms","lbl":"Fresh Country Air, Farm Chores & Homesickness","img":"/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg","html":"Many children saw <strong>cows and farm pigs<\/strong> for the first time. Thousands found <strong>kind country homes<\/strong>, though others felt <strong>lonely and homesick<\/strong>."},{"beatIdx":5,"date":"1939–1945","num":"Kept Safe from City Bombs","lbl":"Biggest Movement of People in UK History","img":"/units/ks2_ww2/assets/evacuees_railway_1939.jpg","html":"Moving <strong>schoolchildren<\/strong> to safer country villages protected a generation from heavy <strong>city bombing<\/strong> and forged <strong>lifelong friendships<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_2","stepNum":2,"stepTotal":11,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l02_cinema.mp3?v=78f47d01","durationSec":81.9,"beats":[{"id":"b0","label":"1. Ready to Leave","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","caption":"Young British evacuees smiling on steps while wearing gas-mask boxes over their coats.","sourceTag":"Operation Pied Piper","sourceMeta":"Imperial War Museums D 824","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.95,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Look at these young evacuees gripping leather straps over their Sunday coats! What was it like for children sent away from home wearing just a string luggage label?"},{"id":"b1","label":"2. Giant Train Plan","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","caption":"Close view of smiling young faces hugging shoulder boxes before climbing aboard country trains.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums D 824","graphicIdx":0,"graphicPart":null,"startSec":13.95,"durSec":12.58,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":54,"originY":46,"subtitle":"Notice those cheerful smiles hiding nerves! From 1 September 1939, Operation Pied Piper moved 1.5 million children and mothers away from cities."},{"id":"b2","label":"3. Reception Map","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/evacuation_map_ks2_pupil.png","caption":"Studio map showing industrial evacuation danger zones and green rural reception areas across Britain.","sourceTag":"Evacuation Map","sourceMeta":"HistoryStep Cartography","graphicIdx":1,"graphicPart":null,"startSec":26.53,"durSec":13.37,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":52,"subtitle":"Follow these green arrows across Britain! Steam trains pulled pupils from crowded ports and factories toward quiet villages in Wales, Somerset, Devon, and Scotland."},{"id":"b3","label":"4. Coat Labels Checked","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/evacuees_railway_1939.jpg","caption":"Policeman and helper checking young evacuees' cardboard name labels beside a 1939 railway carriage.","sourceTag":"Station Check","sourceMeta":"1939 Railway Evacuation","graphicIdx":2,"graphicPart":null,"startSec":39.9,"durSec":11.92,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":40,"originY":58,"subtitle":"See the helper reading this girl's paper tag! Inside village halls, Billeting Officers matched tired arrivals with local hosts while siblings begged to stay together."},{"id":"b4","label":"5. Devon Farm Life","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg","caption":"Smiling city evacuee boy feeding white farm pigs inside a sunny Devon barn in 1941.","sourceTag":"Devon Farm","sourceMeta":"Imperial War Museums Photo","graphicIdx":3,"graphicPart":null,"startSec":51.82,"durSec":13.28,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":34,"subtitle":"What a change for city children! Seeing real cows and feeding Devon pigs felt thrilling, though quiet dark nights still left many youngsters terribly homesick."},{"id":"b5","label":"6. Safe From Bombs","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","caption":"Evacuee schoolchildren whose giant wartime journey shielded a generation from heavy city bombing.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums D 824","graphicIdx":4,"graphicPart":null,"startSec":65.1,"durSec":16.75,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Despite tearful station goodbyes, Britain's biggest evacuation worked! Moving 1.5 million people to the countryside saved young lives and forged lifelong friendships."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_2","stepNum":2,"stepTotal":11,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l02_cinema.mp3?v=36d4336c","durationSec":99.2,"beats":[{"id":"b0","label":"1. Ready to Leave","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","caption":"Young British evacuees smiling on steps while wearing gas-mask boxes over their coats.","sourceTag":"Operation Pied Piper","sourceMeta":"Imperial War Museums D 824","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":12.77,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"In September 1939, what was it like for children sent away with a luggage label? Eleven young evacuees walk hand-in-hand carrying gas-mask cases."},{"id":"b1","label":"2. Giant Train Plan","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","caption":"Close view of smiling young faces hugging shoulder boxes before climbing aboard country trains.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums D 824","graphicIdx":0,"graphicPart":null,"startSec":12.77,"durSec":19.81,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":54,"originY":46,"subtitle":"Cheerful smiles hid quiet nerves as pupils left home in their best coats. From 1 September 1939, Operation Pied Piper began. Steam trains moved 1.5 million children and mothers away from danger."},{"id":"b2","label":"3. Reception Map","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/evacuation_map_ks2_pupil.png","caption":"Studio map showing industrial evacuation danger zones and green rural reception areas across Britain.","sourceTag":"Evacuation Map","sourceMeta":"HistoryStep Cartography","graphicIdx":1,"graphicPart":null,"startSec":32.58,"durSec":15.11,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":52,"subtitle":"Green arrows cross Britain from crowded ports and factories toward quiet villages. Trains carried children out of London, Glasgow, and Liverpool. Safer farms in Devon, Wales, and the Highlands welcomed them."},{"id":"b3","label":"4. Coat Labels Checked","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/evacuees_railway_1939.jpg","caption":"Policeman and helper checking young evacuees' cardboard name labels beside a 1939 railway carriage.","sourceTag":"Station Check","sourceMeta":"1939 Railway Evacuation","graphicIdx":2,"graphicPart":null,"startSec":47.69,"durSec":14.88,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":40,"originY":58,"subtitle":"Beside a train carriage, a policeman gently checks a young child's paper name tag. In village halls, Billeting Officers found spare rooms with local hosts. Brothers and sisters hoped to stay together."},{"id":"b4","label":"5. Devon Farm Life","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg","caption":"Smiling city evacuee boy feeding white farm pigs inside a sunny Devon barn in 1941.","sourceTag":"Devon Farm","sourceMeta":"Imperial War Museums Photo","graphicIdx":3,"graphicPart":null,"startSec":62.57,"durSec":15.65,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":34,"subtitle":"Inside a sunny Devon barn, a city boy pours food for five white pigs. Fresh milk and country air felt thrilling to town pupils. Yet quiet dark nights still made many feel homesick."},{"id":"b5","label":"6. Safe From Bombs","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg","caption":"Evacuee schoolchildren whose giant wartime journey shielded a generation from heavy city bombing.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums D 824","graphicIdx":4,"graphicPart":null,"startSec":78.22,"durSec":20.97,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Despite tearful goodbyes, Britain's huge evacuation saved young lives. Moving 1.5 million people from target cities between 1939 and 1945 kept children safe. Many lifelong friendships grew in country villages."}]};
     const QC = [{"q":"What was the codename for evacuating 1.5 million children and mothers in September 1939?","opts":["Operation Pied Piper","Operation Dig for Victory","Operation Colossus"],"ans":0,"fb":"Britain named the huge 1939 railway evacuation plan Operation Pied Piper."},{"q":"What job did a Billeting Officer do when evacuees reached a country village?","opts":["Taught everyone to drive farm tractors","Found spare bedrooms with local host families for the children","Checked shopfront blackout curtains at midnight"],"ans":1,"fb":"Billeting Officers matched each arriving evacuee with families in safer reception villages."},{"q":"Why did many evacuated children feel amazed—and sometimes puzzled—on farms?","opts":["Many had never seen farm animals or pitch-black rural skies before","Farms banned children from walking outdoors","Every farm spoke French instead of English"],"ans":0,"fb":"City children often saw cows, pigs, and orchard lanes for the very first time in rural villages."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -581,10 +638,16 @@
         </div>
         <div class="photo-stage-body" id="photo-stage">
           <img class="bg-blur" id="photo-blur" src="/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg" alt="" aria-hidden="true" />
-          <img class="fg is-active" id="photo-fg-a" src="/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg" alt="Families resting with mugs of tea beside spades on their Acton vegetable plot in 1940." draggable="false" />
+          <img class="fg is-active" id="photo-fg-a" src="/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg" alt="Allotment gardeners sharing tea at a long outdoor table beside spades in Acton, 1940." draggable="false" />
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
-          <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Families resting with mugs of tea beside spades on their Acton vegetable plot in 1940.</span></div>
+          <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Allotment gardeners sharing tea at a long outdoor table beside spades in Acton, 1940.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Ration books shared scarce imported food fairly while 1.4 million Dig for Victory allotments helped British children grow up healthier than ever before.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:27</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:36</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Atlantic Danger","date":"Jan 1940","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">SEVEN OUT OF TEN MEALS CAME BY SHIP<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">70%+<\/div>\n          <div class=\"sg-hero-sub\">Before 1939, most <strong class=\"sg-em\">wheat, butter, and sugar<\/strong> crossed oceans<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">German U-Boats:<\/strong> submarines stalked cargo ships in the <strong class=\"sg-em\">North Atlantic<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Fair Shares:<\/strong> rationing from <strong class=\"sg-em\">January 1940<\/strong> ensured rich and poor ate equally<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Atlantic Convoys","date":"Sea Lifeline","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ARMED ROYAL NAVY ESCORTS<\/div>\n        <div class=\"sg-title\">Ships Sailed in Convoys<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Merchant sailors risked icy waves to bring <strong class=\"sg-em\">Canadian flour and cheese<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EVERY OUNCE PRECIOUS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Save Food, Save Shipping Space<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Less imported food meant <strong class=\"sg-em\">fewer sailors risked<\/strong> at sea<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Coupon Booklets","date":"1940–1945","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">ONE EGG A WEEK FOR ADULTS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">1 Egg<\/div>\n          <div class=\"sg-hero-sub\">Grocers snipped <strong class=\"sg-em\">ration stamps<\/strong> for meat, sugar, tea, and butter<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · CHILDREN'S EXTRAS<\/div>\n                <div class=\"sg-action-title\">Milk &amp; Orange Juice<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Under-fives received <strong class=\"sg-em\">free cod-liver oil<\/strong>, milk, and concentrated orange juice<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · STRICT RULES<\/div>\n                <div class=\"sg-action-title\">No Cheating Black Market<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Even <strong class=\"sg-em\">Queen Elizabeth<\/strong> carried coupons for wartime family meals<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Unrationed Greens","date":"1941–1945","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1.4 MILLION PLOTS<\/div>\n              <div class=\"sg-strip-title\">Lawns, Parks &amp; Tower Moat<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Schools and families dug <strong class=\"sg-em\">1.4 million vegetable plots<\/strong> by 1943<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">POTATO PETE &amp; DR CARROT<\/div>\n              <div class=\"sg-strip-title\">Cartoon Kitchen Posters<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Fun characters encouraged <strong class=\"sg-em\">home-grown potatoes<\/strong> instead of imported wheat<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SURPRISE HEALTH BOOST<\/div>\n              <div class=\"sg-strip-title\">Taller, Healthier Kids<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Less sweets plus <strong class=\"sg-em\">fresh carrots and greens<\/strong> boosted child growth<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 7 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">OCEAN RISK<\/div>\n                <div class=\"sg-tri-title\">U-Boats Forced Fair Shares<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Sinking merchant ships forced Britain to protect <strong class=\"sg-em\">70% imported diets<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">JAN 1940<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">HOME GARDENS<\/div>\n                <div class=\"sg-tri-title\">1.4 Million Allotments<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Dig for Victory<\/strong> turned parks and flowerbeds into rich <strong class=\"sg-em\">veg gardens<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1.4M PLOTS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">OUTCOME<\/div>\n                <div class=\"sg-tri-title\">Fairness &amp; Stronger Growth<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Ration books<\/strong> and <strong class=\"sg-em\">Potato Pete<\/strong> kept hunger away across Britain<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">HEALTHIER<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Ration books shared scarce imported food fairly while 1.4 million Dig for Victory allotments helped British children grow up healthier than ever before.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Atlantic Danger","date":"Jan 1940","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">SEVEN OUT OF TEN MEALS CAME BY SHIP<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">70%+<\/div>\n          <div class=\"sg-hero-sub\">Before 1939, most <strong class=\"sg-em\">wheat, butter, and sugar<\/strong> crossed oceans<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">German U-Boats:<\/strong> submarines stalked cargo ships in the <strong class=\"sg-em\">North Atlantic<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Fair Shares:<\/strong> rationing from <strong class=\"sg-em\">January 1940<\/strong> ensured rich and poor ate equally<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Atlantic Convoys","date":"Sea Lifeline","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ARMED ROYAL NAVY ESCORTS<\/div>\n        <div class=\"sg-title\">Ships Sailed in Convoys<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Merchant sailors risked icy waves to bring <strong class=\"sg-em\">Canadian flour and cheese<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EVERY OUNCE PRECIOUS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Save Food, Save Shipping Space<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Less imported food meant <strong class=\"sg-em\">fewer sailors risked<\/strong> at sea<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Coupon Booklets","date":"1940–1945","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">ONE EGG A WEEK FOR ADULTS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">1 Egg<\/div>\n          <div class=\"sg-hero-sub\">Grocers snipped <strong class=\"sg-em\">ration stamps<\/strong> for meat, sugar, tea, and butter<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · CHILDREN'S EXTRAS<\/div>\n                <div class=\"sg-action-title\">Milk &amp; Orange Juice<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Under-fives received <strong class=\"sg-em\">free cod-liver oil<\/strong>, milk, and concentrated orange juice<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · STRICT RULES<\/div>\n                <div class=\"sg-action-title\">No Cheating Black Market<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Even <strong class=\"sg-em\">Queen Elizabeth<\/strong> carried coupons for wartime family meals<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Unrationed Greens","date":"1941–1945","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1.4 MILLION PLOTS<\/div>\n              <div class=\"sg-strip-title\">Lawns, Parks &amp; Tower Moat<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Schools and families dug <strong class=\"sg-em\">1.4 million vegetable plots<\/strong> by 1943<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">POTATO PETE &amp; DR CARROT<\/div>\n              <div class=\"sg-strip-title\">Cartoon Kitchen Posters<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Fun characters encouraged <strong class=\"sg-em\">home-grown potatoes<\/strong> instead of imported wheat<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">SURPRISE HEALTH BOOST<\/div>\n              <div class=\"sg-strip-title\">Taller, Healthier Kids<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Less sweets plus <strong class=\"sg-em\">fresh carrots and greens<\/strong> boosted child growth<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 7 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">OCEAN RISK<\/div>\n                <div class=\"sg-tri-title\">U-Boats Forced Fair Shares<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Sinking merchant ships forced Britain to protect <strong class=\"sg-em\">70% imported diets<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">JAN 1940<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">HOME GARDENS<\/div>\n                <div class=\"sg-tri-title\">1.4 Million Allotments<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Dig for Victory<\/strong> turned parks and flowerbeds into rich <strong class=\"sg-em\">veg gardens<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">1.4M PLOTS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">OUTCOME<\/div>\n                <div class=\"sg-tri-title\">Fairness &amp; Stronger Growth<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Ration books<\/strong> and <strong class=\"sg-em\">Potato Pete<\/strong> kept hunger away across Britain<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">HEALTHIER<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"January 1940","num":"U-Boats & Atlantic Convoys","lbl":"Over 70% of Pre-War Food Arrived by Ship","img":"/units/ks2_ww2/assets/atlantic_lifeline_map.jpg","html":"When German <strong>U-boat submarines<\/strong> sank food ships crossing the <strong>Atlantic Ocean<\/strong>, Britain introduced <strong>rationing<\/strong> in 1940 so nobody went hungry."},{"beatIdx":3,"date":"1940–1945","num":"Ration Books & Fair Shares","lbl":"Weekly Adult Allowance: 1 Fresh Egg & 2 Bacon","img":"/units/ks2_ww2/assets/ration_book_coupons_1940.jpg","html":"Shopkeepers stamped <strong>ration coupons<\/strong> for butter, sugar, and <strong>one egg a week<\/strong>, while young children received free <strong>orange juice<\/strong> and milk."},{"beatIdx":4,"date":"1941–1945","num":"Dig for Victory Allotments","lbl":"1.4 Million Vegetable Allotments by 1943","img":"/units/ks2_ww2/assets/dig_for_victory_allotment_london_1942.jpg","html":"Families and schools turned lawns, parks, and even the <strong>Tower of London moat<\/strong> into <strong>1.4 million allotments<\/strong> under <strong>Dig for Victory<\/strong>."},{"beatIdx":5,"date":"By 1945","num":"Potato Pete & Healthier Kids","lbl":"Less Sugar + Fresh Veg = Healthier Generation","img":"/units/ks2_ww2/assets/potato_pete_rationing_poster.jpg","html":"Guided by <strong>Potato Pete<\/strong> and Doctor Carrot, eating less sugar and more <strong>fresh vegetables<\/strong> helped British children grow <strong>taller and healthier<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_7","stepNum":7,"stepTotal":11,"lessonIndex":6,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l07_cinema.mp3?v=82f04398","durationSec":86.5,"beats":[{"id":"b0","label":"1. Tea on the Plot","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","caption":"Families resting with mugs of tea beside spades on their Acton vegetable plot in 1940.","sourceTag":"Allotment Tea","sourceMeta":"Imperial War Museums D 477","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.08,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Neighbours sit on overturned buckets for tea after turning a grassy London field into rows of fresh greens! Why did Britain ration food and ask families to Dig for Victory?"},{"id":"b1","label":"2. Fair Shares Needed","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","caption":"Close view of gardeners resting beside their wooden shed and digging tools in Acton.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums D 477","graphicIdx":0,"graphicPart":null,"startSec":15.08,"durSec":14.57,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":46,"originY":52,"subtitle":"Notice how every neighbour pitched in! Before 1939, seventy percent of Britain's food arrived by sea, until German U-boat submarines sank cargo ships, making fair rationing essential."},{"id":"b2","label":"3. Atlantic Lifeline","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/atlantic_lifeline_map.jpg","caption":"Map tracing North Atlantic food convoys from North America past U-boat waters to British ports.","sourceTag":"Supply Lifeline","sourceMeta":"HistoryStep Cartography","graphicIdx":1,"graphicPart":null,"startSec":29.65,"durSec":14.36,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Follow these brave Atlantic convoys! Every ship carried flour, sugar, and bacon across stormy ocean waters, so saving scraps at home directly saved merchant sailors' lives."},{"id":"b3","label":"4. Child's Ration Book","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/ration_book_coupons_1940.jpg","caption":"Child's Ration Book belonging to G. M. E. Bourne showing fair allowances for British shops.","sourceTag":"Ration Book","sourceMeta":"Ministry of Food Booklet","graphicIdx":2,"graphicPart":null,"startSec":44.01,"durSec":13.43,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":68,"originY":50,"subtitle":"Inspect this real Child's Ration Book! Shopkeepers stamped coupons for sugar, butter, and one adult egg weekly, while young children received extra orange juice and milk."},{"id":"b4","label":"5. Potato Pete","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/potato_pete_rationing_poster.jpg","caption":"Ministry of Food 'Potato Pete' poster cheering families to eat unrationed home-grown potatoes.","sourceTag":"Ministry Poster","sourceMeta":"Ministry of Food Poster","graphicIdx":3,"graphicPart":null,"startSec":57.44,"durSec":14.62,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":38,"originY":46,"subtitle":"Say hello to Potato Pete! Because fresh vegetables stayed unrationed, families dug 1.4 million allotments—even inside the Tower of London moat—growing far healthier kids."},{"id":"b5","label":"6. Healthy Harvest","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","caption":"Acton gardeners sharing community effort on plots that nourished wartime Britain.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums D 477","graphicIdx":4,"graphicPart":null,"startSec":72.06,"durSec":14.4,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Fair shares beat starvation! Eating less sugar and fresh garden greens with Potato Pete helped British children grow taller and healthier by 1945."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_7","stepNum":7,"stepTotal":11,"lessonIndex":6,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l07_cinema.mp3?v=5b677cfe","durationSec":96.1,"beats":[{"id":"b0","label":"1. Tea on the Plot","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","caption":"Allotment gardeners sharing tea at a long outdoor table beside spades in Acton, 1940.","sourceTag":"Allotment Tea","sourceMeta":"Imperial War Museums D 477","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.29,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"From January 1940, why did Britain ration food and Dig for Victory? Acton neighbours share hot mugs of tea beside spades on their new allotment."},{"id":"b1","label":"2. Fair Shares Needed","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","caption":"Close view of gardeners resting beside their wooden shed and digging tools in Acton.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums D 477","graphicIdx":0,"graphicPart":null,"startSec":13.29,"durSec":17.97,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":46,"originY":52,"subtitle":"Rows of neighbours in warm coats rest together after turning grass into rich veg beds. Before war, over 70 percent of Britain's food arrived by ship. German U-boat submarines sank cargo ships, forcing fair rationing."},{"id":"b2","label":"3. Atlantic Lifeline","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/atlantic_lifeline_map.jpg","caption":"Map tracing North Atlantic food convoys from North America past U-boat waters to British ports.","sourceTag":"Supply Lifeline","sourceMeta":"HistoryStep Cartography","graphicIdx":1,"graphicPart":null,"startSec":31.26,"durSec":15.88,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Green convoy tracks cross the North Atlantic past a red U-boat danger zone. Royal Navy warships escorted merchant crews carrying flour, cheese, and sugar. Saving scraps at home saved brave sailors' lives."},{"id":"b3","label":"4. Child's Ration Book","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/ration_book_coupons_1940.jpg","caption":"Child's Ration Book belonging to G. M. E. Bourne showing fair allowances for British shops.","sourceTag":"Ration Book","sourceMeta":"Ministry of Food Booklet","graphicIdx":2,"graphicPart":null,"startSec":47.14,"durSec":16.97,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":68,"originY":50,"subtitle":"Printed rules and numbered shop stamps fill an open Child's Ration Book. Grocers clipped coupons for sugar, butter, meat, and one adult egg each week. Young children received free milk and sweet orange juice."},{"id":"b4","label":"5. Potato Pete","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/potato_pete_rationing_poster.jpg","caption":"Ministry of Food 'Potato Pete' poster cheering families to eat unrationed home-grown potatoes.","sourceTag":"Ministry Poster","sourceMeta":"Ministry of Food Poster","graphicIdx":3,"graphicPart":null,"startSec":64.11,"durSec":15.79,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":38,"originY":46,"subtitle":"Cheerful Potato Pete tips his green hat beneath a bright umbrella. Home-grown vegetables needed zero coupons! Families dug 1.4 million plots, even inside the Tower of London moat."},{"id":"b5","label":"6. Healthy Harvest","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg","caption":"Acton gardeners sharing community effort on plots that nourished wartime Britain.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums D 477","graphicIdx":4,"graphicPart":null,"startSec":79.9,"durSec":16.21,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Fair shares beat hunger across wartime Britain from January 1940 onwards. Eating less sugar alongside fresh veg from 1.4 million plots helped children grow taller and healthier."}]};
     const QC = [{"q":"Why did Britain start rationing food in January 1940?","opts":["Over 70% of pre-war food arrived by ship, and German U-boats sank supply ships","British farmers forgot how to plant potatoes","Grocers closed all shops during the Blackout"],"ans":0,"fb":"Because Britain imported most food by sea, U-boat attacks forced strict fair shares for everyone."},{"q":"By 1943, roughly how many Dig for Victory vegetable plots were growing food across Britain?","opts":["Around 1,400 school lawns","1.4 million vegetable allotments","Ten royal greenhouses"],"ans":1,"fb":"Families turned gardens, parks, railway verges, and the Tower of London moat into 1.4 million allotments."},{"q":"What surprising health result did wartime rationing and allotments bring to British children?","opts":["Less sugar and fresh vegetables helped many children grow taller and healthier","Every child lost teeth from eating dry bread","Shopkeepers banned children from eating carrots"],"ans":0,"fb":"Fair milk allowances, less sugar, and fresh garden vegetables improved children's health overall."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

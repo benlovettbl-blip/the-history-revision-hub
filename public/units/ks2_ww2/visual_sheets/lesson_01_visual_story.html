@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Auxiliary crew operating an anti-aircraft searchlight in Chelsea, London, sweeping skies for enemy aircraft.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">In September 1939, radio news, 38 million gas masks, and strict Blackout curtains prepared ordinary British families for air raids at home.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:26</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:42</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"War Begins","date":"3 Sept 1939 · 11:15am","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">BRITAIN HEARS CHAMBERLAIN<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">11:15 AM<\/div>\n          <div class=\"sg-hero-sub\">Families gathered around <strong class=\"sg-em\">wireless radios<\/strong> on Sunday morning<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Nazi Invasion:<\/strong> Germany invaded Poland on <strong class=\"sg-em\">1 September 1939<\/strong>, prompting Britain's declaration<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">First Sirens:<\/strong> air-raid sirens wailed minutes later, sending Londoners scrambling for <strong class=\"sg-em\">shelter<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"38 Million Issued","date":"Sept 1939","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CARDBOARD BOXES EVERYWHERE<\/div>\n        <div class=\"sg-title\">38 Million Free Gas Masks<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Civilians carried rubber <strong class=\"sg-em\">respirators<\/strong>, while toddlers wore red <strong class=\"sg-em\">Mickey Mouse masks<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DAILY SCHOOL DRILLS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Why? Fear of Poison Gas<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Officials remembered First World War gas and trained <strong class=\"sg-em\">every pupil<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Total Darkness","date":"From 1 Sept 1939","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">1.4 MILLION VOLUNTEER ARP WARDENS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Blackout<\/div>\n          <div class=\"sg-hero-sub\">Towns hid <strong class=\"sg-em\">every beam of light<\/strong> from enemy bombers overhead<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · COVER WINDOWS<\/div>\n                <div class=\"sg-action-title\">Thick Curtains &amp; Tape<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Paper strips stopped shattered <strong class=\"sg-em\">window glass<\/strong> flying indoors<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · MASKED LIGHTS<\/div>\n                <div class=\"sg-action-title\">Slotted Headlamps &amp; White Kerbs<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Cars fitted metal <strong class=\"sg-em\">headlamp slits<\/strong> and streets painted white kerbs<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Home Front Shift","date":"Autumn 1939","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">GLASS PROTECTION<\/div>\n          <div class=\"sg-title\">Criss-Crossed Window Tape<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Parents stuck <strong class=\"sg-em\">paper strips<\/strong> across glass so blasts would not shatter bedrooms<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">PLUS<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">EVERYWHERE THEY WENT<\/div>\n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Gas-Mask Boxes on Every Shoulder<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Carrying <strong class=\"sg-em\">cardboard boxes<\/strong> showed modern war now gripped <strong class=\"sg-em\">ordinary families<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 1 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">BROADCAST<\/div>\n                <div class=\"sg-tri-title\">War Reached Homes Fast<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Chamberlain's <strong class=\"sg-em\">3 Sept 1939<\/strong> broadcast launched <strong class=\"sg-em\">Home Front<\/strong> precautions<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">3 SEPT 1939<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">GAS FEARS<\/div>\n                <div class=\"sg-tri-title\">38 Million Respirators<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Schools and families carried <strong class=\"sg-em\">gas mask boxes<\/strong> everywhere they went<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">38 MILLION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BLACKOUT<\/div>\n                <div class=\"sg-tri-title\">1.4 Million Wardens<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Masked lamps, <strong class=\"sg-em\">taped glass<\/strong>, and dark curtains hid British cities<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1.4M WARDENS<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">In September 1939, radio news, 38 million gas masks, and strict Blackout curtains prepared ordinary British families for air raids at home.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"War Begins","date":"3 Sept 1939 · 11:15am","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">BRITAIN HEARS CHAMBERLAIN<\/div>\n          <div class=\"big-num\" style=\"color:#fca5a5;\">11:15 AM<\/div>\n          <div class=\"sg-hero-sub\">Families gathered around <strong class=\"sg-em\">wireless radios<\/strong> on Sunday morning<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">Nazi Invasion:<\/strong> Germany invaded Poland on <strong class=\"sg-em\">1 September 1939<\/strong>, prompting Britain's declaration<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fca5a5;\"><\/span><span><strong class=\"sg-em\">First Sirens:<\/strong> air-raid sirens wailed minutes later, sending Londoners scrambling for <strong class=\"sg-em\">shelter<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"38 Million Issued","date":"Sept 1939","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CARDBOARD BOXES EVERYWHERE<\/div>\n        <div class=\"sg-title\">38 Million Free Gas Masks<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Civilians carried rubber <strong class=\"sg-em\">respirators<\/strong>, while toddlers wore red <strong class=\"sg-em\">Mickey Mouse masks<\/strong><\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DAILY SCHOOL DRILLS<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Why? Fear of Poison Gas<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Officials remembered First World War gas and trained <strong class=\"sg-em\">every pupil<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Total Darkness","date":"From 1 Sept 1939","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">1.4 MILLION VOLUNTEER ARP WARDENS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Blackout<\/div>\n          <div class=\"sg-hero-sub\">Towns hid <strong class=\"sg-em\">every beam of light<\/strong> from enemy bombers overhead<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · COVER WINDOWS<\/div>\n                <div class=\"sg-action-title\">Thick Curtains &amp; Tape<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Paper strips stopped shattered <strong class=\"sg-em\">window glass<\/strong> flying indoors<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · MASKED LIGHTS<\/div>\n                <div class=\"sg-action-title\">Slotted Headlamps &amp; White Kerbs<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Cars fitted metal <strong class=\"sg-em\">headlamp slits<\/strong> and streets painted white kerbs<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Home Front Shift","date":"Autumn 1939","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">GLASS PROTECTION<\/div>\n          <div class=\"sg-title\">Criss-Crossed Window Tape<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Parents stuck <strong class=\"sg-em\">paper strips<\/strong> across glass so blasts would not shatter bedrooms<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">PLUS<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">EVERYWHERE THEY WENT<\/div>\n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Gas-Mask Boxes on Every Shoulder<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Carrying <strong class=\"sg-em\">cardboard boxes<\/strong> showed modern war now gripped <strong class=\"sg-em\">ordinary families<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 1 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">BROADCAST<\/div>\n                <div class=\"sg-tri-title\">War Reached Homes Fast<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Chamberlain's <strong class=\"sg-em\">3 Sept 1939<\/strong> broadcast launched <strong class=\"sg-em\">Home Front<\/strong> precautions<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">3 SEPT 1939<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">GAS FEARS<\/div>\n                <div class=\"sg-tri-title\">38 Million Respirators<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Schools and families carried <strong class=\"sg-em\">gas mask boxes<\/strong> everywhere they went<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">38 MILLION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BLACKOUT<\/div>\n                <div class=\"sg-tri-title\">1.4 Million Wardens<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Masked lamps, <strong class=\"sg-em\">taped glass<\/strong>, and dark curtains hid British cities<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1.4M WARDENS<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"3 Sept 1939","num":"Sunday Morning Radio News","lbl":"11:15am: Chamberlain Declares War by Radio","img":"/units/ks2_ww2/assets/neville_chamberlain_1939.jpg","html":"On 3 September 1939, families listened to <strong>wireless radios<\/strong> as <strong>Neville Chamberlain<\/strong> declared war. Soon after, <strong>air raid sirens<\/strong> wailed across London."},{"beatIdx":3,"date":"September 1939","num":"38 Million Free Gas Masks","lbl":"38 Million Respirators in Cardboard Boxes","img":"/units/ks2_ww2/assets/gas_mask_warning_poster_1939.jpg","html":"Britain gave out <strong>38 million gas masks<\/strong> in cardboard shoulder boxes. Schoolchildren practised drills, while toddlers wore bright <strong>Mickey Mouse masks<\/strong>."},{"beatIdx":4,"date":"From 1 Sept 1939","num":"Blackout Curtains & Wardens","lbl":"1.4 Million Volunteer ARP Wardens Patrol","img":"/units/ks2_ww2/assets/arp_warden_duty_1941.jpg","html":"Strict <strong>Blackout rules<\/strong> switched off streetlights and covered windows with <strong>thick curtains<\/strong>, while volunteer <strong>ARP wardens<\/strong> shouted if light showed."},{"beatIdx":5,"date":"Autumn 1939","num":"Ordinary Homes on Alert","lbl":"Every Street & School Prepared for Raids","img":"/units/ks2_ww2/assets/gas_masks_children_1939.jpg","html":"Carrying <strong>gas mask boxes<\/strong>, taping windows, and walking past <strong>white-striped kerbs<\/strong> showed that modern war now reached <strong>ordinary homes<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_1","stepNum":1,"stepTotal":11,"lessonIndex":0,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l01_cinema.mp3?v=ce817b4a","durationSec":86.1,"beats":[{"id":"b0","label":"1. Evening Searchlight","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","caption":"Auxiliary crew operating an anti-aircraft searchlight in Chelsea, London, sweeping skies for enemy aircraft.","sourceTag":"Air Defence","sourceMeta":"Imperial War Museums H 1291","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.34,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Picture dusk falling over Chelsea as a giant beam sweeps London's dark sky. Why did British families carry gas masks and tape their windows in September 1939?"},{"id":"b1","label":"2. Sunday Radio","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","caption":"Close view of the massive carbon-arc searchlight drum and crew ready for air raids.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums H 1291","graphicIdx":0,"graphicPart":null,"startSec":14.34,"durSec":15.18,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":46,"originY":50,"subtitle":"Focus on that huge searchlight crew! At eleven fifteen on Sunday, 3 September 1939, Neville Chamberlain announced war by radio, and sirens soon wailed."},{"id":"b2","label":"3. Cardboard Boxes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/gas_mask_box_1939.jpg","caption":"Standard 1939 civilian black rubber gas mask resting beside its square brown cardboard shoulder box.","sourceTag":"Gas Mask","sourceMeta":"Home Front Artefact · CC BY-SA","graphicIdx":1,"graphicPart":null,"startSec":29.52,"durSec":13.64,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":62,"originY":46,"subtitle":"Fearing poison gas attacks from above, Britain handed out 38 million free gas masks in cardboard boxes! Schools drilled weekly while toddlers wore Mickey Mouse masks."},{"id":"b3","label":"4. Slotted Headlamps","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/blackout_bus_london_1941.jpg","caption":"Wartime British car fitted with a hooded metal blackout mask directing light downwards through narrow slits.","sourceTag":"Blackout Mask","sourceMeta":"Wartime Road Precautions","graphicIdx":2,"graphicPart":null,"startSec":43.16,"durSec":14,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":62,"originY":34,"subtitle":"Look closely at this car's hooded headlamp slit! Blackout laws switched off streetlights and covered windows with heavy curtains, patrolled nightly by 1.4 million ARP wardens."},{"id":"b4","label":"5. Window Tape & Stations","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/evacuees_station_1940_hu36871.jpg","caption":"Mothers and children carrying shoulder gas-mask boxes alongside a British railway platform.","sourceTag":"Station Scene","sourceMeta":"Imperial War Museums HU 36871","graphicIdx":3,"graphicPart":null,"startSec":57.16,"durSec":12.87,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":48,"subtitle":"Parents criss-crossed window glass with sticky tape so blasts would not shatter bedrooms! Carrying gas-mask boxes everywhere showed modern war now gripped ordinary families."},{"id":"b5","label":"6. Home Front Alert","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","caption":"Searchlight team guarding wartime Britain after ordinary homes mobilised in September 1939.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums H 1291","graphicIdx":4,"graphicPart":null,"startSec":70.03,"durSec":16.07,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Overnight, everyday Britain changed completely! From gas-mask boxes and window tape to white-striped kerbs and blackout curtains, every household joined the Home Front effort."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_1","stepNum":1,"stepTotal":11,"lessonIndex":0,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l01_cinema.mp3?v=33b01f23","durationSec":101.5,"beats":[{"id":"b0","label":"1. Evening Searchlight","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","caption":"Auxiliary crew operating an anti-aircraft searchlight in Chelsea, London, sweeping skies for enemy aircraft.","sourceTag":"Air Defence","sourceMeta":"Imperial War Museums H 1291","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.77,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Why did British families carry gas masks and tape their windows in September 1939? Two helmeted soldiers guard a giant searchlight inside a sandbagged Chelsea pit."},{"id":"b1","label":"2. Sunday Radio","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","caption":"Close view of the massive carbon-arc searchlight drum and crew ready for air raids.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums H 1291","graphicIdx":0,"graphicPart":null,"startSec":14.77,"durSec":16.48,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":46,"originY":50,"subtitle":"Bright light beams swept dark skies watching for enemy planes. At eleven fifteen on 3 September 1939, Neville Chamberlain announced war by radio. Air-raid sirens soon wailed across London."},{"id":"b2","label":"3. Cardboard Boxes","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/gas_mask_box_1939.jpg","caption":"Standard 1939 civilian black rubber gas mask beside its green metal filter tin.","sourceTag":"Gas Mask","sourceMeta":"Home Front Artefact · CC BY-SA","graphicIdx":1,"graphicPart":null,"startSec":31.25,"durSec":17.62,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":62,"originY":46,"subtitle":"Britain feared deadly poison gas attacks from above. Officials handed out 38 million free rubber gas masks in cardboard boxes. Schools held daily drills, while toddlers wore red Mickey Mouse masks."},{"id":"b3","label":"4. Slotted Headlamps","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/blackout_bus_london_1941.jpg","caption":"Wartime British car fitted with a hooded metal blackout mask directing light downwards through narrow slits.","sourceTag":"Blackout Mask","sourceMeta":"Wartime Road Precautions","graphicIdx":2,"graphicPart":null,"startSec":48.87,"durSec":18.51,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":62,"originY":34,"subtitle":"A metal hood with narrow slits dims a car's bright headlamp. Strict blackout rules turned off streetlights and hung thick curtains. Every night, 1.4 million volunteer ARP wardens patrolled dark streets."},{"id":"b4","label":"5. Window Tape & Stations","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/evacuees_station_1940_hu36871.jpg","caption":"Mothers and children carrying shoulder gas-mask boxes alongside a British railway platform.","sourceTag":"Station Scene","sourceMeta":"Imperial War Museums HU 36871","graphicIdx":3,"graphicPart":null,"startSec":67.38,"durSec":15.88,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":42,"originY":48,"subtitle":"Children walk past a brick station carrying satchels and gas-mask bags. At home, parents taped window panes in criss-cross strips so blasts could not scatter glass. Modern war now touched every family."},{"id":"b5","label":"6. Home Front Alert","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg","caption":"Searchlight team guarding wartime Britain after ordinary homes mobilised in September 1939.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums H 1291","graphicIdx":4,"graphicPart":null,"startSec":83.27,"durSec":18.26,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"After 3 September 1939, daily British life changed fast. With 38 million gas masks, taped windows, and 1.4 million ARP wardens, every household joined the Home Front."}]};
     const QC = [{"q":"Why did British officials hand out 38 million gas masks in cardboard boxes?","opts":["To keep rain off winter coats","They feared enemy planes might drop poison gas over cities","Only postmen wore masks after sunset"],"ans":1,"fb":"Remembering poison gas in the First World War, Britain prepared respirators for every man, woman, and child."},{"q":"Why did families criss-cross window panes with paper strips or sticky tape?","opts":["To stop broken glass flying across rooms during bomb blasts","To help ARP wardens count windows from across the street","To decorate streets for summer parties"],"ans":0,"fb":"Tape helped hold cracked panes together so explosions did not spray sharp glass indoors."},{"q":"Who patrolled British streets at night checking for chinks of light during the Blackout?","opts":["Forestry Lumberjills","1.4 million volunteer ARP Wardens","Village Billeting Officers"],"ans":1,"fb":"Air Raid Precautions (ARP) wardens walked streets every night shouting 'Put that light out!' if curtains leaked."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_ww2",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -131,13 +131,13 @@
           "sourceTag": "Air Defence",
           "sourceMeta": "Imperial War Museums H 1291",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Picture dusk falling over Chelsea as a giant beam sweeps London's dark sky. Why did British families carry gas masks and tape their windows in September 1939?",
-          "ttsText": "Picture dusk falling over Chelsea as a giant beam sweeps London's dark sky. Why did British families carry gas masks and tape their windows in September nineteen thirty-nine?"
+          "text": "Why did British families carry gas masks and tape their windows in September 1939? Two helmeted soldiers guard a giant searchlight inside a sandbagged Chelsea pit.",
+          "ttsText": "Why did British families carry gas masks and tape their windows in September nineteen thirty-nine? <short pause> Two helmeted soldiers guard a giant searchlight inside a sandbagged Chelsea pit."
         },
         {
           "id": "b1",
@@ -153,8 +153,8 @@
           "scale": 1.56,
           "originX": 46,
           "originY": 50,
-          "text": "Focus on that huge searchlight crew! <short pause> At eleven fifteen on Sunday, 3 September 1939, Neville Chamberlain announced war by radio, and sirens soon wailed.",
-          "ttsText": "Focus on that huge searchlight crew! <short pause> At eleven fifteen on Sunday, the third of September nineteen thirty-nine, Neville Chamberlain announced war by radio, and sirens soon wailed."
+          "text": "Bright light beams swept dark skies watching for enemy planes. At eleven fifteen on 3 September 1939, Neville Chamberlain announced war by radio. Air-raid sirens soon wailed across London.",
+          "ttsText": "Bright light beams swept dark skies watching for enemy planes. <short pause> At eleven fifteen on the third of September nineteen thirty-nine, Neville Chamberlain announced war by radio. Air-raid sirens soon wailed across London."
         },
         {
           "id": "b2",
@@ -163,7 +163,7 @@
           "voiceKey": "ks2_storyteller_male",
           "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
           "image": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
-          "caption": "Standard 1939 civilian black rubber gas mask resting beside its square brown cardboard shoulder box.",
+          "caption": "Standard 1939 civilian black rubber gas mask beside its green metal filter tin.",
           "sourceTag": "Gas Mask",
           "sourceMeta": "Home Front Artefact",
           "graphicIdx": 1,
@@ -171,8 +171,8 @@
           "driftScale": 1.13,
           "originX": 62,
           "originY": 46,
-          "text": "Fearing poison gas attacks from above, Britain handed out 38 million free gas masks in cardboard boxes! Schools drilled weekly while toddlers wore Mickey Mouse masks.",
-          "ttsText": "Fearing poison gas attacks from above, Britain handed out thirty-eight million free gas masks in cardboard boxes! Schools drilled weekly while toddlers wore Mickey Mouse masks."
+          "text": "Britain feared deadly poison gas attacks from above. Officials handed out 38 million free rubber gas masks in cardboard boxes. Schools held daily drills, while toddlers wore red Mickey Mouse masks.",
+          "ttsText": "Britain feared deadly poison gas attacks from above. <short pause> Officials handed out thirty-eight million free rubber gas masks in cardboard boxes. Schools held daily drills, while toddlers wore red Mickey Mouse masks."
         },
         {
           "id": "b3",
@@ -189,8 +189,8 @@
           "driftScale": 1.13,
           "originX": 62,
           "originY": 34,
-          "text": "Look closely at this car's hooded headlamp slit! Blackout laws switched off streetlights and covered windows with heavy curtains, patrolled nightly by 1.4 million ARP wardens.",
-          "ttsText": "Look closely at this car's hooded headlamp slit! Blackout laws switched off streetlights and covered windows with heavy curtains, patrolled nightly by one point four million A R P wardens."
+          "text": "A metal hood with narrow slits dims a car's bright headlamp. Strict blackout rules turned off streetlights and hung thick curtains. Every night, 1.4 million volunteer ARP wardens patrolled dark streets.",
+          "ttsText": "A metal hood with narrow slits dims a car's bright headlamp. <short pause> Strict blackout rules turned off streetlights and hung thick curtains. Every night, one point four million volunteer A R P wardens patrolled dark streets."
         },
         {
           "id": "b4",
@@ -207,8 +207,8 @@
           "driftScale": 1.13,
           "originX": 42,
           "originY": 48,
-          "text": "Parents criss-crossed window glass with sticky tape so blasts would not shatter bedrooms! Carrying gas-mask boxes everywhere showed modern war now gripped ordinary families.",
-          "ttsText": "Parents cris-crossed window glass with sticky tape so blasts would not shatter bedrooms! Carrying gas-mask boxes everywhere showed modern war now gripped ordinary families."
+          "text": "Children walk past a brick station carrying satchels and gas-mask bags. At home, parents taped window panes in criss-cross strips so blasts could not scatter glass. Modern war now touched every family.",
+          "ttsText": "Children walk past a brick station carrying satchels and gas-mask bags. <short pause> At home, parents taped window panes in criss-cross strips so blasts could not scatter glass. Modern war now touched every family."
         },
         {
           "id": "b5",
@@ -225,8 +225,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Overnight, everyday Britain changed completely! From gas-mask boxes and window tape to white-striped kerbs and blackout curtains, every household joined the Home Front effort.",
-          "ttsText": "Overnight, everyday Britain changed completely! From gas-mask boxes and window tape to white-striped kerbs and blackout curtains, every household joined the Home Front effort."
+          "text": "After 3 September 1939, daily British life changed fast. With 38 million gas masks, taped windows, and 1.4 million ARP wardens, every household joined the Home Front.",
+          "ttsText": "After the third of September nineteen thirty-nine, daily British life changed fast. <short pause> With thirty-eight million gas masks, taped windows, and one point four million A R P wardens, every household joined the Home Front."
         }
       ],
       "quickCheck": [
@@ -391,13 +391,13 @@
           "sourceTag": "Operation Pied Piper",
           "sourceMeta": "Imperial War Museums D 824",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Look at these young evacuees gripping leather straps over their Sunday coats! What was it like for children sent away from home wearing just a string luggage label?",
-          "ttsText": "Look at these young evacuees gripping leather straps over their Sunday coats! What was it like for children sent away from home wearing just a string luggage label?"
+          "text": "In September 1939, what was it like for children sent away with a luggage label? Eleven young evacuees walk hand-in-hand carrying gas-mask cases.",
+          "ttsText": "In September nineteen thirty-nine, what was it like for children sent away with a luggage label? <short pause> Eleven young evacuees walk hand-in-hand carrying gas-mask cases."
         },
         {
           "id": "b1",
@@ -413,8 +413,8 @@
           "scale": 1.56,
           "originX": 54,
           "originY": 46,
-          "text": "Notice those cheerful smiles hiding nerves! <short pause> From 1 September 1939, Operation Pied Piper moved 1.5 million children and mothers away from cities.",
-          "ttsText": "Notice those cheerful smiles hiding nerves! <short pause> From September nineteen thirty-nine, Operation Pied Piper moved one point five million children and mothers from danger."
+          "text": "Cheerful smiles hid quiet nerves as pupils left home in their best coats. From 1 September 1939, Operation Pied Piper began. Steam trains moved 1.5 million children and mothers away from danger.",
+          "ttsText": "Cheerful smiles hid quiet nerves as pupils left home in their best coats. <short pause> From the first of September nineteen thirty-nine, Operation Pied Piper began. Steam trains moved one point five million children and mothers away from danger."
         },
         {
           "id": "b2",
@@ -431,8 +431,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 52,
-          "text": "Follow these green arrows across Britain! Steam trains pulled pupils from crowded ports and factories toward quiet villages in Wales, Somerset, Devon, and Scotland.",
-          "ttsText": "Follow these green arrows across Britain! Steam trains pulled pupils from crowded ports and factories toward quiet villages in Wales, Somerset, Devon, and Scotland."
+          "text": "Green arrows cross Britain from crowded ports and factories toward quiet villages. Trains carried children out of London, Glasgow, and Liverpool. Safer farms in Devon, Wales, and the Highlands welcomed them.",
+          "ttsText": "Green arrows cross Britain from crowded ports and factories toward quiet villages. <short pause> Trains carried children out of London, Glasgow, and Liverpool. Safer farms in Devon, Wales, and the Highlands welcomed them."
         },
         {
           "id": "b3",
@@ -449,8 +449,8 @@
           "driftScale": 1.13,
           "originX": 40,
           "originY": 58,
-          "text": "See the helper reading this girl's paper tag! Inside village halls, Billeting Officers matched tired arrivals with local hosts while siblings begged to stay together.",
-          "ttsText": "See the helper reading this girl's paper tag! Inside village halls, Billeting Officers matched tired arrivals with local hosts while siblings begged to stay together."
+          "text": "Beside a train carriage, a policeman gently checks a young child's paper name tag. In village halls, Billeting Officers found spare rooms with local hosts. Brothers and sisters hoped to stay together.",
+          "ttsText": "Beside a train carriage, a policeman gently checks a young child's paper name tag. <short pause> In village halls, Billeting Officers found spare rooms with local hosts. Brothers and sisters hoped to stay together."
         },
         {
           "id": "b4",
@@ -467,8 +467,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 34,
-          "text": "What a change for city children! Seeing real cows and feeding Devon pigs felt thrilling, though quiet dark nights still left many youngsters terribly homesick.",
-          "ttsText": "What a change for city children! Seeing real cows and feeding Devon pigs felt thrilling, though quiet dark nights still left many youngsters terribly homesick."
+          "text": "Inside a sunny Devon barn, a city boy pours food for five white pigs. Fresh milk and country air felt thrilling to town pupils. Yet quiet dark nights still made many feel homesick.",
+          "ttsText": "Inside a sunny Devon barn, a city boy pours food for five white pigs. <short pause> Fresh milk and country air felt thrilling to town pupils. Yet quiet dark nights still made many feel homesick."
         },
         {
           "id": "b5",
@@ -485,8 +485,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Despite tearful station goodbyes, Britain's biggest evacuation worked! Moving 1.5 million people to the countryside saved young lives and forged lifelong friendships.",
-          "ttsText": "Despite tearful station goodbyes, Britain's biggest evacuation worked! Moving one point five million people to the countryside saved young lives and forged lifelong friendships."
+          "text": "Despite tearful goodbyes, Britain's huge evacuation saved young lives. Moving 1.5 million people from target cities between 1939 and 1945 kept children safe. Many lifelong friendships grew in country villages.",
+          "ttsText": "Despite tearful goodbyes, Britain's huge evacuation saved young lives. <short pause> Moving one point five million people from target cities between nineteen thirty-nine and nineteen forty-five kept children safe. Many lifelong friendships grew in country villages."
         }
       ],
       "quickCheck": [
@@ -651,13 +651,13 @@
           "sourceTag": "Pre-War Life",
           "sourceMeta": "European Jewish Community Archive",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Walk along this bright 1934 street filled with friendly conversations and busy shops. How were everyday childhood rights slowly taken away from Jewish children after 1933?",
-          "ttsText": "Walk along this bright nineteen thirty-four street filled with friendly conversations and busy shops. How were everyday childhood rights slowly taken away from Jewish children after nineteen thirty-three?"
+          "text": "How were everyday rights taken away from Jewish children after 1933? Sunlight shines across a lively 1934 street of trams, busy shops, and neighbours in Warsaw.",
+          "ttsText": "How were everyday rights taken away from Jewish children after nineteen thirty-three? <short pause> Sunlight shines across a lively nineteen thirty-four street of trams, busy shops, and neighbours in Warsaw."
         },
         {
           "id": "b1",
@@ -673,8 +673,8 @@
           "scale": 1.56,
           "originX": 58,
           "originY": 44,
-          "text": "Look into these smiling faces! <short pause> Before 1933, over nine million Jewish Europeans played in football clubs, rode bikes, and hugged sweet school cones.",
-          "ttsText": "Look into these smiling faces! <short pause> Before nineteen thirty-three, over nine million Jewish Europeans played in football clubs, rode bikes, and hugged sweet school cones."
+          "text": "People chat and shop peacefully along paved tracks in warm spring light. Before 1933, over nine million Jewish Europeans lived as doctors, bakers, and friends. Children played football and hugged sweet school cones.",
+          "ttsText": "People chat and shop peacefully along paved tracks in warm spring light. <short pause> Before nineteen thirty-three, over nine million Jewish Europeans lived as doctors, bakers, and friends. Children played football and hugged sweet school cones."
         },
         {
           "id": "b2",
@@ -691,8 +691,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "text": "Meet the warm Kracowski family in 1935! Remembering ordinary days of music, reading, and picnics reminds us who these vibrant European communities truly were.",
-          "ttsText": "Meet the warm Krah-KOFF-skee family in nineteen thirty-five! Remembering ordinary days of music, reading, and picnics reminds us who these vibrant European communities truly were."
+          "text": "Three generations of the Kracowski family sit calmly beneath leafy trees in 1935. A little girl wears a crisp white bow in her hair. Knowing their happy lives shows what unfair laws stole.",
+          "ttsText": "Three generations of the Krah-KOFF-skee family sit calmly beneath leafy trees in nineteen thirty-five. <short pause> A little girl wears a crisp white bow in her hair. Knowing their happy lives shows what unfair laws stole."
         },
         {
           "id": "b3",
@@ -709,8 +709,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 44,
-          "text": "Everything darkened when Adolf Hitler took power in 1933! Over 400 unfair Nazi laws took away citizenship and barred Jewish pupils from parks, pools, and bicycles.",
-          "ttsText": "Everything darkened when Adolf Hitler took power in nineteen thirty-three! Over four hundred unfair Nazi laws took away citizenship and barred Jewish pupils from parks, pools, and bicycles."
+          "text": "Uniformed Nazi guards paste a boycott sign across a Berlin dress shop in 1933. Over 400 unfair laws stripped Jewish families of equal rights. Cruel signs barred Jewish children from parks, pools, and bikes.",
+          "ttsText": "Uniformed Nazi guards paste a boycott sign across a Berlin dress shop in nineteen thirty-three. <short pause> Over four hundred unfair laws stripped Jewish families of equal rights. Cruel signs barred Jewish children from parks, pools, and bikes."
         },
         {
           "id": "b4",
@@ -727,8 +727,8 @@
           "driftScale": 1.13,
           "originX": 28,
           "originY": 36,
-          "text": "By November 1938, mobs smashed hundreds of Jewish shops and burned prayer houses! Days later, Jewish pupils were banned from state schools, leaving families desperate.",
-          "ttsText": "By November nineteen thirty-eight, mobs smashed hundreds of Jewish shops and burned prayer houses! Days later, Jewish pupils were banned from state schools, leaving families desperate."
+          "text": "Jagged shards hang inside a shattered Berlin shop window after November 1938. Organised gangs attacked Jewish shops and prayer houses on 9 and 10 November. Days later, Jewish pupils were banned from state schools.",
+          "ttsText": "Jagged shards hang inside a shattered Berlin shop window after November nineteen thirty-eight. <short pause> Organised gangs attacked Jewish shops and prayer houses on the ninth and tenth of November. Days later, Jewish pupils were banned from state schools."
         },
         {
           "id": "b5",
@@ -745,8 +745,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Stripped of civil rights and safety at home, loving parents faced a heartbreaking decision! Before 1938 ended, they searched urgently for rescue trains to Britain.",
-          "ttsText": "Stripped of civil rights and safety at home, loving parents faced a heartbreaking decision! Before nineteen thirty-eight ended, they searched urgently for rescue trains to Britain."
+          "text": "Nine million citizens lived peacefully until 400 unfair laws stole their safety. By late 1938, loving parents faced a brave, heartbreaking choice. Thousands searched urgently for rescue trains to carry children to Britain.",
+          "ttsText": "Nine million citizens lived peacefully until four hundred unfair laws stole their safety. <short pause> By late nineteen thirty-eight, loving parents faced a brave, heartbreaking choice. Thousands searched urgently for rescue trains to carry children to Britain."
         }
       ],
       "quickCheck": [
@@ -918,13 +918,13 @@
           "sourceTag": "Bronze Statue",
           "sourceMeta": "Hook of Holland Memorial",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Standing beside windy Dutch water, this bronze statue recalls children gripping tiny suitcases and teddy bears. How did ten thousand Kindertransport children travel alone to safety in Britain?",
-          "ttsText": "Standing beside windy Dutch water, this bronze statue recalls children gripping tiny suitcases and teddy bears. How did ten thousand KIN-der-trans-port children travel alone to safety in Britain?"
+          "text": "How did 10,000 Kindertransport children travel alone to safety in Britain? Beside breezy Dutch fields, a bronze statue remembers children gripping suitcases and a teddy bear.",
+          "ttsText": "How did ten thousand Kin-der-trans-port children travel alone to safety in Britain? <short pause> Beside breezy Dutch fields, a bronze statue remembers children gripping suitcases and a teddy bear."
         },
         {
           "id": "b1",
@@ -940,8 +940,8 @@
           "scale": 1.56,
           "originX": 44,
           "originY": 48,
-          "text": "Look at their coats and bundled bags! <short pause> Shocked by November 1938 attacks, Parliament approved Kindertransport trains bringing nearly 10,000 unaccompanied children safely here.",
-          "ttsText": "Look at their coats and bundled bags! <short pause> Shocked by November nineteen thirty-eight attacks, Parliament approved KIN-der-trans-port trains bringing nearly ten thousand unaccompanied children safely here."
+          "text": "Sculpted coats, satchels, and trunks capture a moment of quiet courage. Shocked by November 1938 attacks, Britain opened its doors to young refugees. Nearly 10,000 children travelling alone escaped on Kindertransport trains.",
+          "ttsText": "Sculpted coats, satchels, and trunks capture a moment of quiet courage. <short pause> Shocked by November nineteen thirty-eight attacks, Britain opened its doors to young refugees. Nearly ten thousand children travelling alone escaped on Kin-der-trans-port trains."
         },
         {
           "id": "b2",
@@ -958,8 +958,8 @@
           "driftScale": 1.13,
           "originX": 56,
           "originY": 48,
-          "text": "Trace those long red rail lines! Crossing Germany into the Netherlands, volunteers welcomed cold youngsters with hot chocolate before overnight ferries reached Harwich.",
-          "ttsText": "Trace those long red rail lines! Crossing Germany into the Netherlands, volunteers welcomed cold youngsters with hot chocolate before overnight ferries reached Harwich."
+          "text": "Red rail lines stretch from Berlin, Vienna, and Prague into the safe Netherlands. Kind Dutch helpers poured warm cocoa beside the docks at Hook of Holland. Overnight North Sea ferries then sailed to Harwich.",
+          "ttsText": "Red rail lines stretch from Berlin, Vienna, and Prague into the safe Netherlands. <short pause> Kind Dutch helpers poured warm cocoa beside the docks at Hook of Holland. Overnight North Sea ferries then sailed to Harridge."
         },
         {
           "id": "b3",
@@ -976,8 +976,8 @@
           "driftScale": 1.13,
           "originX": 36,
           "originY": 48,
-          "text": "Imagine walking down that wooden gangway aged nine! Young Vera packed one small suitcase holding clothes, a signed class diary, and her treasured porcelain doll.",
-          "ttsText": "Imagine walking down that wooden gangway aged nine! Young Vera packed one small suitcase holding clothes, a signed class diary, and her treasured porcelain doll."
+          "text": "Young girls walk steadily down a steep wooden ferry gangway onto English ground. Nine-year-old Vera packed only one small suitcase for her solo trip. Inside rested clothes, a signed diary, and her small doll.",
+          "ttsText": "Young girls walk steadily down a steep wooden ferry gangway onto English ground. <short pause> Nine-year-old Vera packed only one small suitcase for her solo trip. Inside rested clothes, a signed diary, and her small doll."
         },
         {
           "id": "b4",
@@ -994,8 +994,8 @@
           "driftScale": 1.13,
           "originX": 58,
           "originY": 54,
-          "text": "Today this bronze group stands at Liverpool Street Station where foster parents waited! Many survivors like Vera grew up here, though war sadly divided families.",
-          "ttsText": "Today this bronze group stands at Liverpool Street Station where foster parents waited! Many survivors like Vera grew up here, though war sadly divided families."
+          "text": "Bronze children stand beside steel tracks outside London Liverpool Street Station. Named stone plaques honour towns from Prague to Berlin where trains began. Kind British foster families waited with open arms.",
+          "ttsText": "Bronze children stand beside steel tracks outside London Liverpool Street Station. <short pause> Named stone plaques honour towns from Prague to Berlin where trains began. Kind British foster families waited with open arms."
         },
         {
           "id": "b5",
@@ -1012,8 +1012,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "When borders snapped shut in September 1939, nearly ten thousand young lives had reached safety! Kind sponsors, teachers, and hosts gave them a second chance.",
-          "ttsText": "When borders snapped shut in September nineteen thirty-nine, nearly ten thousand young lives had reached safety! Kind sponsors, teachers, and hosts gave them a second chance."
+          "text": "Before borders closed in September 1939, nearly 10,000 children arrived safely with one small suitcase. Brave parents stayed behind so their daughters and sons could live. British sponsors and teachers built new homes.",
+          "ttsText": "Before borders closed in September nineteen thirty-nine, nearly ten thousand children arrived safely with one small suitcase. <short pause> Brave parents stayed behind so their daughters and sons could live. British sponsors and teachers built new homes."
         }
       ],
       "quickCheck": [
@@ -1185,13 +1185,13 @@
           "sourceTag": "Rescue Train",
           "sourceMeta": "Liverpool Street Commemoration",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Hissing white steam wraps a green locomotive bearing a bright Prague-to-London crest! How did ordinary volunteers like Nicholas Winton rescue 669 children from danger?",
-          "ttsText": "Hissing white steam wraps a green locomotive bearing a bright Prague-to-London crest! How did ordinary volunteers like Nicholas Winton rescue six hundred and sixty-nine children from danger?"
+          "text": "How did volunteers like Nicholas Winton rescue 669 children from Prague? White steam curls above a green train engine bearing a blue Prague-to-London crest.",
+          "ttsText": "How did volunteers like Nicholas Winton rescue six hundred and sixty-nine children from Prague? <short pause> White steam curls above a green train engine bearing a blue Prague-to-London crest."
         },
         {
           "id": "b1",
@@ -1207,8 +1207,8 @@
           "scale": 1.56,
           "originX": 68,
           "originY": 30,
-          "text": "Read that round train emblem! <short pause> In December 1938, twenty-nine-year-old Nicholas Winton cancelled his Swiss skiing trip, chose to be an upstander, and hurried straight to Prague.",
-          "ttsText": "Read that round train emblem! <short pause> In December nineteen thirty-eight, twenty-nine-year-old Nicholas Winton cancelled his Swiss skiing trip, chose to be an upstander, and hurried straight to Prague."
+          "text": "Czech and British flags crown the smokebox plate above a white flower wreath. In December 1938, Nicholas Winton cancelled his Swiss ski holiday. He hurried to Prague to help families in danger.",
+          "ttsText": "Czech and British flags crown the smokebox plate above a white flower wreath. <short pause> In December nineteen thirty-eight, Nicholas Winton cancelled his Swiss ski holiday. He hurried to Prague to help families in danger."
         },
         {
           "id": "b2",
@@ -1225,8 +1225,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 56,
-          "text": "Rescue never came from one hero alone! In Prague, Doreen Warriner and teacher Trevor Chadwick guided children onto trains while Winton and his mother Babi found London homes.",
-          "ttsText": "Rescue never came from one hero alone! In Prague, Doreen Warriner and teacher Trevor Chadwick guided children onto trains while Winton and his mother Babi found London homes."
+          "text": "Inside Prague station, a bronze statue shows Winton holding a young child beside flowers. Heroic teamwork across two cities saved young lives. Doreen Warriner and Trevor Chadwick ran Prague while Winton found London homes.",
+          "ttsText": "Inside Prague station, a bronze statue shows Winton holding a young child beside flowers. <short pause> Heroic teamwork across two cities saved young lives. Doreen Warriner and Trevor Chadwick ran Prague while Winton found London homes."
         },
         {
           "id": "b3",
@@ -1243,8 +1243,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 48,
-          "text": "Wearing cardboard tags like this, 669 children crossed safely on eight rescue trains! Sadly, when war erupted on 1 September, the ninth train could not leave.",
-          "ttsText": "Wearing cardboard tags like this, six hundred and sixty-nine children crossed safely on eight rescue trains! Sadly, when war erupted on the first of September, the ninth train could not leave."
+          "text": "A round printed rescue tag carried each young traveller's matching number. Between March and August 1939, eight Prague trains carried 669 children safely to Britain. Sadly, war halted the ninth train on 1 September.",
+          "ttsText": "A round printed rescue tag carried each young traveller's matching number. <short pause> Between March and August nineteen thirty-nine, eight Prague trains carried six hundred and sixty-nine children safely to Britain. Sadly, war halted the ninth train on the first of September."
         },
         {
           "id": "b4",
@@ -1261,8 +1261,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 44,
-          "text": "Astonishingly, Winton never boasted about saving these girls and boys! Only in 1988 did his wife find his attic scrapbook, leading to an unforgettable television reunion.",
-          "ttsText": "Astonishingly, Winton never boasted about saving these girls and boys! Only in nineteen eighty-eight did his wife find his attic scrapbook, leading to an unforgettable television reunion."
+          "text": "Tired young refugee girls lean against each other on a wooden train bench. For fifty years, Winton stayed silent about his work. In 1988, his wife found his attic scrapbook, sparking a TV surprise.",
+          "ttsText": "Tired young refugee girls lean against each other on a wooden train bench. <short pause> For fifty years, Winton stayed silent about his work. In nineteen eighty-eight, his wife found his attic scrapbook, sparking a TV surprise."
         },
         {
           "id": "b5",
@@ -1279,8 +1279,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Grown survivors stood smiling around Sir Nicholas Winton in 1988! Today thousands of children and grandchildren owe their lives to ordinary upstanders acting together.",
-          "ttsText": "Grown survivors stood smiling around Sir Nicholas Winton in nineteen eighty-eight! Today thousands of children and grandchildren owe their lives to ordinary upstanders acting together."
+          "text": "Grown survivors stood smiling round Nicholas Winton during the moving 1988 reveal. Eight trains between two cities had saved 669 children. Today thousands of lives honour ordinary people who chose to act.",
+          "ttsText": "Grown survivors stood smiling round Nicholas Winton during the moving nineteen eighty-eight reveal. <short pause> Eight trains between two cities had saved six hundred and sixty-nine children. Today thousands of lives honour ordinary people who chose to act."
         }
       ],
       "quickCheck": [
@@ -1452,13 +1452,13 @@
           "sourceTag": "Black Saturday",
           "sourceMeta": "London Blitz 1940",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Thick smoke rolls up the River Thames beside Tower Bridge on Black Saturday, 7 September 1940! How did ordinary families protect themselves night after night during the Blitz?",
-          "ttsText": "Thick smoke rolls up the River Thames beside Tower Bridge on Black Saturday, the seventh of September nineteen forty! How did ordinary families protect themselves night after night during the Blitz?"
+          "text": "On 7 September 1940, how did families stay safe during the Blitz? Thick dark smoke rises behind Tower Bridge across London's busy river docks.",
+          "ttsText": "On the seventh of September nineteen forty, how did families stay safe during the Blitz? <short pause> Thick dark smoke rises behind Tower Bridge across London's busy river docks."
         },
         {
           "id": "b1",
@@ -1474,8 +1474,8 @@
           "scale": 1.56,
           "originX": 42,
           "originY": 48,
-          "text": "Frame Tower Bridge inside that wall of smoke! <short pause> Enemy planes bombed London for 57 straight nights, testing whether ordinary British townspeople would lose hope.",
-          "ttsText": "Frame Tower Bridge inside that wall of smoke! <short pause> Enemy planes bombed London for fifty-seven straight nights, testing whether ordinary British townspeople would lose hope."
+          "text": "Billowing clouds tower above river cranes as dockside warehouses burn. From Black Saturday onwards, enemy bombers raided London for 57 nights in a row. Yet British cities refused to lose hope.",
+          "ttsText": "Billowing clouds tower above river cranes as dockside warehouses burn. <short pause> From Black Saturday onwards, enemy bombers raided London for fifty-seven nights in a row. Yet British cities refused to lose hope."
         },
         {
           "id": "b2",
@@ -1492,8 +1492,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 50,
-          "text": "Check this map carefully—the Blitz never struck London alone! From Coventry's workshops to Liverpool docks, Belfast, and Clydebank shipyards, communities across Britain stood strong.",
-          "ttsText": "Check this map carefully—the Blitz never struck London alone! From Coventry's workshops to Liverpool docks, Belfast, and Clydebank shipyards, communities across Britain stood strong."
+          "text": "Red raid lines cross the sea toward ports and factories across Britain. Bombers hit Coventry, Liverpool, Hull, Belfast, and Clydebank shipyards. Towns across all four nations stood firm together.",
+          "ttsText": "Red raid lines cross the sea toward ports and factories across Britain. <short pause> Bombers hit Coventry, Liverpool, Hull, Belfast, and Clydebank shipyards. Towns across all four nations stood firm together."
         },
         {
           "id": "b3",
@@ -1510,8 +1510,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 58,
-          "text": "Peek inside this clever 1941 Morrison shelter! Families without gardens built steel table cages right indoors, while two million gardens buried cold corrugated Anderson bunkers.",
-          "ttsText": "Peek inside this clever nineteen forty-one Morrison shelter! Families without gardens built steel table cages right indoors, while two million gardens buried cold corrugated Anderson bunkers."
+          "text": "A father lifts a steel Morrison table flap while his child crawls inside. Indoor cages kept families safe inside rooms without gardens. Outside, over two million homes buried curved steel Anderson shelters.",
+          "ttsText": "A father lifts a steel Morrison table flap while his child crawls inside. <short pause> Indoor cages kept families safe inside rooms without gardens. Outside, over two million homes buried curved steel Anderson shelters."
         },
         {
           "id": "b4",
@@ -1528,8 +1528,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 52,
-          "text": "Look along Swiss Cottage Tube platform! Every night 150,000 Londoners slept underground, while brave firewatchers dashed across rooftops to save St Paul's Cathedral.",
-          "ttsText": "Look along Swiss Cottage Tube platform! Every night one hundred and fifty thousand Londoners slept underground. Meanwhile, brave firewatchers saved Saint Paul's Cathedral."
+          "text": "Londoners wrap in warm blankets on three-tier bunks along Swiss Cottage Tube platform. At peak raids, 150,000 people slept deep underground. Up above, brave firewatchers saved St Paul's Cathedral.",
+          "ttsText": "Londoners wrap in warm blankets on three-tier bunks along Swiss Cottage Tube platform. <short pause> At peak raids, one hundred and fifty thousand people slept deep underground. Up above, brave firewatchers saved Saint Paul's Cathedral."
         },
         {
           "id": "b5",
@@ -1546,8 +1546,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "When heavy raids ended in May 1941, Britain had never surrendered! Garden bunkers, steel tables, underground platforms, and neighbourly teamwork kept families going through the darkest nights.",
-          "ttsText": "When heavy raids ended in May nineteen forty-one, Britain had never surrendered! Garden bunkers, steel tables, underground platforms, and neighbourly teamwork kept families going through the darkest nights."
+          "text": "When raids ended in May 1941, Britain still stood proud. Over 2 million garden shelters and indoor Morrison cages shielded homes. With 150,000 Tube sleepers and firewatchers, families kept safe together.",
+          "ttsText": "When raids ended in May nineteen forty-one, Britain still stood proud. <short pause> Over two million garden shelters and indoor Morrison cages shielded homes. With one hundred and fifty thousand Tube sleepers and firewatchers, families kept safe together."
         }
       ],
       "quickCheck": [
@@ -1715,17 +1715,17 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg",
-          "caption": "Families resting with mugs of tea beside spades on their Acton vegetable plot in 1940.",
+          "caption": "Allotment gardeners sharing tea at a long outdoor table beside spades in Acton, 1940.",
           "sourceTag": "Allotment Tea",
           "sourceMeta": "Imperial War Museums D 477",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Neighbours sit on overturned buckets for tea after turning a grassy London field into rows of fresh greens! Why did Britain ration food and ask families to Dig for Victory?",
-          "ttsText": "Neighbours sit on overturned buckets for tea after turning a grassy London field into rows of fresh greens! Why did Britain ration food and ask families to Dig for Victory?"
+          "text": "From January 1940, why did Britain ration food and Dig for Victory? Acton neighbours share hot mugs of tea beside spades on their new allotment.",
+          "ttsText": "From January nineteen forty, why did Britain ration food and Dig for Victory? <short pause> Acton neighbours share hot mugs of tea beside spades on their new allotment."
         },
         {
           "id": "b1",
@@ -1741,8 +1741,8 @@
           "scale": 1.56,
           "originX": 46,
           "originY": 52,
-          "text": "Notice how every neighbour pitched in! <short pause> Before 1939, seventy percent of Britain's food arrived by sea, until German U-boat submarines sank cargo ships, making fair rationing essential.",
-          "ttsText": "Notice how every neighbour pitched in! <short pause> Before nineteen thirty-nine, seventy percent of Britain's food arrived by sea, until German U-boat submarines sank cargo ships, making fair rationing essential."
+          "text": "Rows of neighbours in warm coats rest together after turning grass into rich veg beds. Before war, over 70 percent of Britain's food arrived by ship. German U-boat submarines sank cargo ships, forcing fair rationing.",
+          "ttsText": "Rows of neighbours in warm coats rest together after turning grass into rich veg beds. <short pause> Before war, over seventy percent of Britain's food arrived by ship. German U-boat submarines sank cargo ships, forcing fair rationing."
         },
         {
           "id": "b2",
@@ -1759,8 +1759,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "text": "Follow these brave Atlantic convoys! Every ship carried flour, sugar, and bacon across stormy ocean waters, so saving scraps at home directly saved merchant sailors' lives.",
-          "ttsText": "Follow these brave Atlantic convoys! Every ship carried flour, sugar, and bacon across stormy ocean waters, so saving scraps at home directly saved merchant sailors' lives."
+          "text": "Green convoy tracks cross the North Atlantic past a red U-boat danger zone. Royal Navy warships escorted merchant crews carrying flour, cheese, and sugar. Saving scraps at home saved brave sailors' lives.",
+          "ttsText": "Green convoy tracks cross the North Atlantic past a red U-boat danger zone. <short pause> Royal Navy warships escorted merchant crews carrying flour, cheese, and sugar. Saving scraps at home saved brave sailors' lives."
         },
         {
           "id": "b3",
@@ -1777,8 +1777,8 @@
           "driftScale": 1.13,
           "originX": 68,
           "originY": 50,
-          "text": "Inspect this real Child's Ration Book! Shopkeepers stamped coupons for sugar, butter, and one adult egg weekly, while young children received extra orange juice and milk.",
-          "ttsText": "Inspect this real Child's Ration Book! Shopkeepers stamped coupons for sugar, butter, and one adult egg weekly, while young children received extra orange juice and milk."
+          "text": "Printed rules and numbered shop stamps fill an open Child's Ration Book. Grocers clipped coupons for sugar, butter, meat, and one adult egg each week. Young children received free milk and sweet orange juice.",
+          "ttsText": "Printed rules and numbered shop stamps fill an open Child's Ration Book. <short pause> Grocers clipped coupons for sugar, butter, meat, and one adult egg each week. Young children received free milk and sweet orange juice."
         },
         {
           "id": "b4",
@@ -1795,8 +1795,8 @@
           "driftScale": 1.13,
           "originX": 38,
           "originY": 46,
-          "text": "Say hello to Potato Pete! Because fresh vegetables stayed unrationed, families dug 1.4 million allotments—even inside the Tower of London moat—growing far healthier kids.",
-          "ttsText": "Say hello to Potato Pete! Because fresh vegetables stayed unrationed, families dug one point four million allotments—even inside the Tower of London moat—growing far healthier kids."
+          "text": "Cheerful Potato Pete tips his green hat beneath a bright umbrella. Home-grown vegetables needed zero coupons! Families dug 1.4 million plots, even inside the Tower of London moat.",
+          "ttsText": "Cheerful Potato Pete tips his green hat beneath a bright umbrella. <short pause> Home-grown vegetables needed zero coupons! Families dug one point four million plots, even inside the Tower of London moat."
         },
         {
           "id": "b5",
@@ -1813,8 +1813,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Fair shares beat starvation! Eating less sugar and fresh garden greens with Potato Pete helped British children grow taller and healthier by 1945.",
-          "ttsText": "Fair shares beat starvation! Eating less sugar and fresh garden greens with Potato Pete helped British children grow taller and healthier by nineteen forty-five."
+          "text": "Fair shares beat hunger across wartime Britain from January 1940 onwards. Eating less sugar alongside fresh veg from 1.4 million plots helped children grow taller and healthier.",
+          "ttsText": "Fair shares beat hunger across wartime Britain from January nineteen forty onwards. <short pause> Eating less sugar alongside fresh veg from one point four million plots helped children grow taller and healthier."
         }
       ],
       "quickCheck": [
@@ -1859,7 +1859,7 @@
         "title": "How Did Women on Farms and in Factories Keep Britain Fighting in the War?",
         "hookLabel": "Enquiry Hook",
         "hookQuestion": "How did women on farms and in factories keep Britain fighting in the war?",
-        "hookSub": "Press Play to join Land Girls harvesting flax, visit noisy shell factories, meet ATA Spitfire ferry pilots, and watch Princess Elizabeth fix an army truck.",
+        "hookSub": "Press Play to join Land Girls harvesting flax, visit busy munitions factories, meet brave ATA ferry pilots, and see Princess Elizabeth in ATS overalls.",
         "sourceLabel": "Key Evidence",
         "provenance": "Three Women's Land Army workers harvesting flax beside a Fordson tractor in Huntingdonshire, 1942 (IWM D 9617).",
         "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg"
@@ -1986,13 +1986,13 @@
           "sourceTag": "Land Girls",
           "sourceMeta": "Imperial War Museums D 9617",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Out in a windswept 1942 field, three Women's Land Army workers bundle flax beside a grumbling tractor! How did women on farms and in factories keep Britain fighting?",
-          "ttsText": "Out in a windswept nineteen forty-two field, three Women's Land Army workers bundle flax beside a grumbling tractor! How did women on farms and in factories keep Britain fighting?"
+          "text": "Between 1941 and 1945, how did women keep Britain fighting? Three Women's Land Army workers bundle golden flax beside a spoked-wheel tractor in a breezy field.",
+          "ttsText": "Between nineteen forty-one and nineteen forty-five, how did women keep Britain fighting? <short pause> Three Women's Land Army workers bundle golden flax beside a spoked-wheel tractor in a breezy field."
         },
         {
           "id": "b1",
@@ -2008,8 +2008,8 @@
           "scale": 1.56,
           "originX": 70,
           "originY": 42,
-          "text": "Look at these sturdy boots and sleeves! <short pause> In December 1941 Britain called up women for war work, sending 80,000 Land Girls and Lumberjills across fields and forests.",
-          "ttsText": "Look at these sturdy boots and sleeves! <short pause> In December nineteen forty-one Britain called up women for war work, sending eighty thousand Land Girls and Lumberjills across fields and forests."
+          "text": "A Land Girl turns and smiles from her high iron tractor seat. In December 1941, Britain called up unmarried women for war service. Over 80,000 Land Girls and Lumberjills grew food and cut timber.",
+          "ttsText": "A Land Girl turns and smiles from her high iron tractor seat. <short pause> In December nineteen forty-one, Britain called up unmarried women for war service. Over eighty thousand Land Girls and Lumberjills grew food and cut timber."
         },
         {
           "id": "b2",
@@ -2026,8 +2026,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 52,
-          "text": "Nearly a million women stepped into noisy munitions plants like this! Brave Canary Girls wore wooden-soled shoes so no stray spark ignited the yellow explosive dust.",
-          "ttsText": "Nearly a million women stepped into noisy munitions plants like this! Brave Canary Girls wore wooden-soled shoes so no stray spark ignited the yellow explosive dust."
+          "text": "Nearly one million women worked in noisy arms plants lining up gleaming brass shells. Brave Canary Girls wore wooden-soled shoes to prevent deadly sparks. Fine yellow powder stained their skin and hair bright gold.",
+          "ttsText": "Nearly one million women worked in noisy arms plants lining up gleaming brass shells. <short pause> Brave Canary Girls wore wooden-soled shoes to prevent deadly sparks. Fine yellow powder stained their skin and hair bright gold."
         },
         {
           "id": "b3",
@@ -2036,7 +2036,7 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_ww2/assets/ata_women_pilots_1942.jpg",
-          "caption": "Smiling Air Transport Auxiliary woman ferry pilot seated in a Spitfire cockpit before delivery flight, 1942.",
+          "caption": "Air Transport Auxiliary woman ferry pilot in the cockpit of a twin-engine RAF plane before delivery flight, 1942.",
           "sourceTag": "ATA Pilot",
           "sourceMeta": "Air Transport Auxiliary 1942",
           "graphicIdx": 2,
@@ -2044,8 +2044,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 34,
-          "text": "High above Britain, 168 brave women pilots ferried brand-new Spitfires and bombers using only paper maps! In 1943, these sky pioneers famously won equal pay.",
-          "ttsText": "High above Britain, one hundred and sixty-eight brave women pilots ferried brand-new Spitfires and bombers using only paper maps! In nineteen forty-three, these sky pioneers famously won equal pay."
+          "text": "High in the cockpit of a twin-engine plane, a woman ferry pilot prepares for takeoff. Using only paper maps, 168 ATA women delivered Spitfires and bombers to airfields. In 1943, they won equal pay.",
+          "ttsText": "High in the cockpit of a twin-engine plane, a woman ferry pilot prepares for takeoff. <short pause> Using only paper maps, one hundred and sixty-eight A T A women delivered Spitfires and bombers to airfields. In nineteen forty-three, they won equal pay."
         },
         {
           "id": "b4",
@@ -2054,7 +2054,7 @@
           "voiceKey": "ks2_storyteller_male",
           "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
           "image": "/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg",
-          "caption": "Young Princess Elizabeth in ATS khaki overalls changing a military vehicle wheel in 1945.",
+          "caption": "Eighteen-year-old Princess Elizabeth in ATS khaki overalls standing beside army trucks and repair tools in 1945.",
           "sourceTag": "ATS Service",
           "sourceMeta": "Imperial War Museums 1945",
           "graphicIdx": 3,
@@ -2062,8 +2062,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 44,
-          "text": "Even eighteen-year-old Princess Elizabeth insisted on joining the army! Wearing oily ATS overalls in 1945, she learned to drive heavy ambulances and mend army lorry engines.",
-          "ttsText": "Even eighteen-year-old Princess Elizabeth insisted on joining the army! Wearing oily A T S overalls in nineteen forty-five, she learned to drive heavy ambulances and mend army lorry engines."
+          "text": "Eighteen-year-old Princess Elizabeth stands proudly in khaki ATS overalls beside army trucks and repair tools. In 1945, she trained as a driver and mechanic. She learned to mend heavy lorry engines like everyone else.",
+          "ttsText": "Eighteen-year-old Princess Elizabeth stands proudly in khaki A T S overalls beside army trucks and repair tools. <short pause> In nineteen forty-five, she trained as a driver and mechanic. She learned to mend heavy lorry engines like everyone else."
         },
         {
           "id": "b5",
@@ -2080,8 +2080,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Without women ploughing farms, building planes, and piloting Spitfires, Britain could never have held out! Their courage forever reshaped ideas about what women could achieve.",
-          "ttsText": "Without women ploughing farms, building planes, and piloting Spitfires, Britain could never have held out! Their courage forever reshaped ideas about what women could achieve."
+          "text": "Britain could never have won without 80,000 Land Girls, 1 million factory women, and 168 sky pilots. Their courage and 1943 equal pay victory reshaped women's lives forever.",
+          "ttsText": "Britain could never have won without eighty thousand Land Girls, one million factory women, and one hundred and sixty-eight sky pilots. <short pause> Their courage and nineteen forty-three equal pay victory reshaped women's lives forever."
         }
       ],
       "quickCheck": [
@@ -2253,13 +2253,13 @@
           "sourceTag": "Bletchley Park",
           "sourceMeta": "Bletchley Park Heritage",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Behind sleepy lawns and red-brick arches stood Britain's greatest secret: Station X! How did codebreakers inside Bletchley Park help shorten the Second World War?",
-          "ttsText": "Behind sleepy lawns and red-brick arches stood Britain's greatest secret: Station X! How did codebreakers inside Bletchley Park help shorten the Second World War?"
+          "text": "How did secret Bletchley Park codebreakers help end the war years early? Behind quiet lawns and tall brick gables stood Station X, Britain's hidden mansion.",
+          "ttsText": "How did secret Bletchley Park codebreakers help end the war years early? <short pause> Behind quiet lawns and tall brick gables stood Station X, Britain's hidden mansion."
         },
         {
           "id": "b1",
@@ -2275,8 +2275,8 @@
           "scale": 1.56,
           "originX": 42,
           "originY": 50,
-          "text": "Peek toward those bay windows! <short pause> Building on heroic Polish clues, 10,000 linguists, chess players, and mathematicians worked inside wooden garden huts without ever telling family.",
-          "ttsText": "Peek toward those bay windows! <short pause> Building on heroic Polish clues, ten thousand linguists, chess players, and mathematicians worked inside wooden garden huts without ever telling family."
+          "text": "Inside wooden huts behind tall windows, 10,000 puzzle solvers worked in silence. Polish experts cracked early German wiring and shared key clues. Staff never told family a word.",
+          "ttsText": "Inside wooden huts behind tall windows, ten thousand puzzle solvers worked in silence. <short pause> Polish experts cracked early German wiring and shared key clues. Staff never told family a word."
         },
         {
           "id": "b2",
@@ -2293,8 +2293,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 56,
-          "text": "See those three metal wheels inside the German Enigma machine? Scrambling radio orders with 158 quintillion settings—reset every midnight—beat every human brain alone!",
-          "ttsText": "See those three metal wheels inside the German eh-NIG-muh machine? Scrambling radio orders with one hundred and fifty-eight quintillion settings—reset every midnight—beat every human brain alone!"
+          "text": "Three metal wheels sit inside a wooden German Enigma machine. Keys scrambled radio orders in 158 quintillion ways. Crews reset wheels every midnight, beating human pens.",
+          "ttsText": "Three metal wheels sit inside a wooden German eh-NIG-muh machine. <short pause> Keys scrambled radio orders in one hundred and fifty-eight quintillion ways. Crews reset wheels every midnight, beating human pens."
         },
         {
           "id": "b3",
@@ -2311,8 +2311,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 52,
-          "text": "Listen to those brass Bombe drums clicking! Helped by mathematician Alan Turing, these clever electric machines hunted down Germany's daily cipher key before lunchtime.",
-          "ttsText": "Listen to those brass Bomb drums clicking! Helped by mathematician Alan Turing, these clever electric machines hunted down Germany's daily cipher key before lunchtime."
+          "text": "Rows of bright brass drums spin inside Alan Turing's humming Bombe machine. Smart weather clues let Bombes test fast pairs each hour. Britain soon cracked Germany's daily code before lunch.",
+          "ttsText": "Rows of bright brass drums spin inside Alan Turing's humming Bomb machine. <short pause> Smart weather clues let Bombs test fast pairs each hour. Britain soon cracked Germany's daily code before lunch."
         },
         {
           "id": "b4",
@@ -2329,8 +2329,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 44,
-          "text": "Three-quarters of Bletchley's staff were women! Here Wrens run Tommy Flowers's Colossus, the world's first programmable electronic computer, cracking high-command orders before D-Day.",
-          "ttsText": "Three-quarters of Bletchley's staff were women! Here Rens run Tommy Flowers's kuh-LOSS-uss, the world's first programmable electronic computer, cracking high-command orders before D-Day."
+          "text": "Two naval Wrens guide paper tape past glowing valves on Tommy Flowers's Colossus. Built in 1944, it became the world's first electronic computer. Three in four staff were women.",
+          "ttsText": "Two naval Rens guide paper tape past glowing valves on Tommy Flowers's kuh-LOSS-uss. <short pause> Built in nineteen forty-four, it became the world's first electronic computer. Three in four staff were women."
         },
         {
           "id": "b5",
@@ -2347,8 +2347,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Bletchley kept total silence for thirty years! Historians agree their decoded Ultra messages steered food convoys past U-boats, shortened the war by two years, and saved millions.",
-          "ttsText": "Bletchley kept total silence for thirty years! Historians agree their decoded Ultra messages steered food convoys past U-boats, shortened the war by two years, and saved millions."
+          "text": "Bletchley's 7,500 women and teams kept silent for thirty years. Their decoded Enigma secrets steered food ships past U-boats. They cut the war by two years and saved millions.",
+          "ttsText": "Bletchley's seven thousand five hundred women and teams kept silent for thirty years. <short pause> Their decoded eh-NIG-muh secrets steered food ships past U-boats. They cut the war by two years and saved millions."
         }
       ],
       "quickCheck": [
@@ -2513,13 +2513,13 @@
           "sourceTag": "VE Day Colour",
           "sourceMeta": "Imperial War Museums TR 2876",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Red, white, and blue flags flutter down a sunlit London street on 8 May 1945! Why was Victory in Europe Day filled with both joyful parties and quiet sadness?",
-          "ttsText": "Red, white, and blue flags flutter down a sunlit London street on the eighth of May nineteen forty-five! Why was Victory in Europe Day filled with both joyful parties and quiet sadness?"
+          "text": "Why did 8 May 1945 bring both joyful parties and quiet sadness? Bright red, white, and blue flags flutter high above sunlit crowds packing Whitehall.",
+          "ttsText": "Why did the eighth of May nineteen forty-five bring both joyful parties and quiet sadness? <short pause> Bright red, white, and blue flags flutter high above sunlit crowds packing Whitehall."
         },
         {
           "id": "b1",
@@ -2533,17 +2533,17 @@
           "sourceMeta": "Imperial War Museums TR 2876",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 52,
-          "originY": 54,
-          "text": "Notice the stone Cenotaph standing right amidst those cheering flags! <short pause> At three o'clock, Winston Churchill broadcast peace in Europe, and blacked-out lights blazed back on.",
-          "ttsText": "Notice the stone SEN-uh-tahf standing right amidst those cheering flags! <short pause> At three o'clock, Winston Churchill broadcast peace in Europe, and blacked-out lights blazed back on."
+          "originX": 80,
+          "originY": 58,
+          "text": "Cheering crowds circle Whitehall's tall white stone Cenotaph draped with bright flags. At three o'clock, Winston Churchill announced peace across Europe. Blackout curtains came down as street lights blazed back on.",
+          "ttsText": "Cheering crowds circle Whitehall's tall white stone SEN-uh-tahf draped with bright flags. <short pause> At three o'clock, Winston Churchill announced peace across Europe. Blackout curtains came down as street lights blazed back on."
         },
         {
           "id": "b2",
           "label": "3. Cheers & Empty Chairs",
           "speaker": "Explorer",
           "voiceKey": "ks2_storyteller_male",
-          "style": "warm, friendly, lively British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
+          "style": "warm, clear, respectful British primary-school history storyteller speaking clearly at an engaging pace for 7-to-11-year-olds",
           "image": "/units/ks2_ww2/assets/ve_day_celebrations_london_1945.jpg",
           "caption": "Cheering London crowds waving hats and flags around a mounted police constable in May 1945.",
           "sourceTag": "London Crowd",
@@ -2553,8 +2553,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 48,
-          "text": "Crowds danced past midnight, yet peace was not finished globally until August—nor simple! Many families cheered softly beside empty chairs for fallen British and Commonwealth heroes.",
-          "ttsText": "Crowds danced past midnight, yet peace was not finished globally until August—nor simple! Many families cheered softly beside empty chairs for fallen British and Commonwealth heroes."
+          "text": "Londoners wave hats and smile round a mounted police officer in the street. Yet war in Asia lasted until August, and many homes held empty chairs. Britain honoured brave Indian, Caribbean, Canadian, and ANZAC troops.",
+          "ttsText": "Londoners wave hats and smile round a mounted police officer in the street. <medium pause> Yet war in Asia lasted until August, and many homes held empty chairs. Britain honoured brave Indian, Caribbean, Canadian, and ANZAC troops."
         },
         {
           "id": "b3",
@@ -2571,8 +2571,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 44,
-          "text": "Look at these two youngsters waving tiny flags atop brick ruins! Rationing lasted years longer while families cleared two million bombed homes to rebuild fairer streets.",
-          "ttsText": "Look at these two youngsters waving tiny flags atop brick ruins! Rationing lasted years longer while families cleared two million bombed homes to rebuild fairer streets."
+          "text": "Two young children wave Union Flags atop crumbled bricks outside a bombed doorway. Rationing stayed for years while towns cleared two million damaged homes. Families began rebuilding brighter parks, houses, and schools.",
+          "ttsText": "Two young children wave Union Flags atop crumbled bricks outside a bombed doorway. <short pause> Rationing stayed for years while towns cleared two million damaged homes. Families began rebuilding brighter parks, houses, and schools."
         },
         {
           "id": "b4",
@@ -2589,8 +2589,8 @@
           "driftScale": 1.13,
           "originX": 40,
           "originY": 44,
-          "text": "Out of wartime unity grew a gentler Britain! On 5 July 1948, Aneurin Bevan stood in Manchester launching the free National Health Service for every family.",
-          "ttsText": "Out of wartime unity grew a gentler Britain! On the fifth of July nineteen forty-eight, uh-NYE-rin Bevan stood in Manchester launching the free National Health Service for every family."
+          "text": "Beside sunny hospital windows, Aneurin Bevan chats with nurses and a young patient. On 5 July 1948, Britain launched the free National Health Service. Now every family received free care without hospital bills.",
+          "ttsText": "Beside sunny hospital windows, uh-NYE-rin Bevan chats with nurses and a young patient. <short pause> On the fifth of July nineteen forty-eight, Britain launched the free National Health Service. Now every family received free care without hospital bills."
         },
         {
           "id": "b5",
@@ -2607,8 +2607,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Every November at eleven o'clock, red poppies gather once more before that Cenotaph! VE Day reminds every generation to honour shared sacrifice and protect peace together.",
-          "ttsText": "Every November at eleven o'clock, red poppies gather once more before that SEN-uh-tahf! V E Day reminds every generation to honour shared sacrifice and protect peace together."
+          "text": "Each November at 11 am, red poppies gather round Whitehall's Cenotaph. On 8 May 1945, peace brought relief. With the 5 July 1948 NHS, Britain honoured courage by building fairer lives.",
+          "ttsText": "Each November at eleven am, red poppies gather round Whitehall's SEN-uh-tahf. <short pause> On the eighth of May nineteen forty-five, peace brought relief. With the fifth of July nineteen forty-eight N H S, Britain honoured courage by building fairer lives."
         }
       ],
       "quickCheck": [
@@ -2780,13 +2780,13 @@
           "sourceTag": "Lake Windermere",
           "sourceMeta": "Cumbria Lake District",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Early morning mist lifts gently across Lake Windermere's silver water and green Cumbria hills. How did three hundred orphaned child survivors rebuild their lives right here in August 1945?",
-          "ttsText": "Early morning mist lifts gently across Lake Windermere's silver water and green Cumbria hills. How did three hundred orphaned child survivors rebuild their lives right here in August nineteen forty-five?"
+          "text": "In August 1945, how did 300 child survivors rebuild their lives by Lake Windermere? Soft pink light shines over calm silver water and green Cumbria hills.",
+          "ttsText": "In August nineteen forty-five, how did three hundred child survivors rebuild their lives by Lake Windermere? <short pause> Soft pink light shines over calm silver water and green Cumbria hills."
         },
         {
           "id": "b1",
@@ -2802,8 +2802,8 @@
           "scale": 1.56,
           "originX": 52,
           "originY": 50,
-          "text": "Imagine stepping off a noisy plane into this quiet breeze! <short pause> After years of persecution and loss, Lake Windermere offered 300 orphaned youngsters gentle safety.",
-          "ttsText": "Imagine stepping off a noisy plane into this quiet breeze! <short pause> After years of persecution and loss, Lake Windermere offered three hundred orphaned youngsters gentle safety."
+          "text": "Wooded shores cradle still water far away from noisy airfields. After years of unfair laws and deep loss, Lake Windermere offered 300 orphaned children gentle safety. Fresh mountain air welcomed a calm new start.",
+          "ttsText": "Wooded shores cradle still water far away from noisy airfields. <short pause> After years of unfair laws and deep loss, Lake Windermere offered three hundred orphaned children gentle safety. Fresh mountain air welcomed a calm new start."
         },
         {
           "id": "b2",
@@ -2820,8 +2820,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "text": "Follow this sky bridge from Prague to Cumbria! In August 1945, Britain cleared ten converted RAF Short Stirling bombers to fly orphaned survivors straight into peace.",
-          "ttsText": "Follow this sky bridge from Prague to Cumbria! In August nineteen forty-five, Britain cleared ten converted R A F Short Stirling bombers to fly orphaned survivors straight into peace."
+          "text": "A blue flight line crosses Europe from Prague to Carlisle in northern England. On 14 August 1945, ten RAF Short Stirling planes took off. They carried young survivors safely into Cumbria.",
+          "ttsText": "A blue flight line crosses Europe from Prague to Carlisle in northern England. <short pause> On the fourteenth of August nineteen forty-five, ten R A F Short Stirling planes took off. They carried young survivors safely into Cumbria."
         },
         {
           "id": "b3",
@@ -2838,8 +2838,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 52,
-          "text": "Warplanes once built for battles became aeroplanes of mercy! At Calgarth Estate, when frightened children hid dinner bread under pillows, patient carers gently promised food forever.",
-          "ttsText": "Warplanes once built for battles became aeroplanes of mercy! At Calgarth Estate, when frightened children hid dinner bread under pillows, patient carers gently promised food forever."
+          "text": "Young boys cross grassy turf carrying little cases toward giant four-engine RAF planes. Warplanes built for battles became aeroplanes of mercy. At Calgarth Estate, kind carers reassured frightened children who hid bread under pillows.",
+          "ttsText": "Young boys cross grassy turf carrying little cases toward giant four-engine R A F planes. <short pause> Warplanes built for battles became aeroplanes of mercy. At Calgarth Estate, kind carers reassured frightened children who hid bread under pillows."
         },
         {
           "id": "b4",
@@ -2856,8 +2856,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 50,
-          "text": "Local Cumbria neighbours donated shiny red bicycles, paints, and footballs! Many youngsters formed lifelong bonds, founding the Forty-Five Aid Society in 1963 to teach British schools.",
-          "ttsText": "Local Cumbria neighbours donated shiny red bicycles, paints, and footballs! Many youngsters formed lifelong bonds, founding the Forty-Five Aid Society in nineteen sixty-three to teach British schools."
+          "text": "RAF helpers lift tied-up suitcases beside wooden estate huts in summer shade. Kind Cumbria neighbours donated red bicycles, paints, and footballs. In 1963, lifelong friends founded the Forty-Five Aid Society to visit schools.",
+          "ttsText": "R A F helpers lift tied-up suitcases beside wooden estate huts in summer shade. <short pause> Kind Cumbria neighbours donated red bicycles, paints, and footballs. In nineteen sixty-three, lifelong friends founded the Forty-Five Aid Society to visit schools."
         },
         {
           "id": "b5",
@@ -2874,8 +2874,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Beside Lake Windermere's peaceful water, 300 young survivors healed and rebuilt proud new lives! Their courage, friendships, and oral history voices continue enriching modern Britain today.",
-          "ttsText": "Beside Lake Windermere's peaceful water, three hundred young survivors healed and rebuilt proud new lives! Their courage, friendships, and oral history voices continue enriching modern Britain today."
+          "text": "Flown safely on 14 August 1945, 300 young Windermere survivors healed through patience and play. From red bikes to their 1963 society, their courage and living memories still enrich Britain today.",
+          "ttsText": "Flown safely on the fourteenth of August nineteen forty-five, three hundred young Windermere survivors healed through patience and play. <short pause> From red bikes to their nineteen sixty-three society, their courage and living memories still enrich Britain today."
         }
       ],
       "quickCheck": [

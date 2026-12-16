@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -527,7 +584,7 @@
 
       <div class="detective-hook">
         <strong>Enquiry Hook:</strong> How did women on farms and in factories keep Britain fighting in the war?<br/>
-        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to join Land Girls harvesting flax, visit noisy shell factories, meet ATA Spitfire ferry pilots, and watch Princess Elizabeth fix an army truck.</span>
+        <span style="color:#94a3b8; font-size:0.92em; display:inline-block; margin-top:6px;">Press Play to join Land Girls harvesting flax, visit busy munitions factories, meet brave ATA ferry pilots, and see Princess Elizabeth in ATS overalls.</span>
       </div>
 
       <div class="cover-actions">
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Three Women's Land Army workers stacking golden flax beside a Fordson tractor in Huntingdonshire, 1942.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">From Land Girls and Lumberjills to Canary Girls and Spitfire ferry pilots, millions of women powered Britain's farms, factories, and skies.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:28</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:45</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Women Called Up","date":"December 1941","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">KEEPING FARMS AND FACTORIES RUNNING<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Dec 1941<\/div>\n          <div class=\"sg-hero-sub\">Parliament called up <strong class=\"sg-em\">unmarried women aged 20–30<\/strong> for vital war service<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Three Big Choices:<\/strong> Women joined <strong class=\"sg-em\">farms, factories<\/strong>, or military services like the <strong class=\"sg-em\">ATS<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Over 80,000 Land Girls:<\/strong> ploughed mud and milked cows while <strong class=\"sg-em\">Lumberjills<\/strong> cut pine props<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Dangerous Factories","date":"1940–1945","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NEARLY 1 MILLION FACTORY WOMEN<\/div>\n        <div class=\"sg-title\">Munitions &amp; 'Canary Girls'<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Packed explosive shells wearing <strong class=\"sg-em\">wooden-soled shoes<\/strong> to prevent sparks<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">YELLOW TNT DYE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Why Called Canary Girls?<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Fine <strong class=\"sg-em\">explosive powder<\/strong> turned factory workers' hair and skin bright yellow<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"High in the Clouds","date":"1943 Equal Pay","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">AIR TRANSPORT AUXILIARY FERRY PILOTS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">168 Pilots<\/div>\n          <div class=\"sg-hero-sub\">Delivered <strong class=\"sg-em\">Spitfires and heavy bombers<\/strong> straight to RAF bases<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · ZERO RADIOS<\/div>\n                <div class=\"sg-action-title\">Paper Maps &amp; Compasses<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Women pilots dodged <strong class=\"sg-em\">barrage balloons<\/strong> by checking railways below<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · HISTORIC WIN<\/div>\n                <div class=\"sg-action-title\">Won Equal Pay in 1943<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">First British pilots to earn <strong class=\"sg-em\">identical wages<\/strong> to male colleagues<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Princess in Overalls","date":"1945","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">AGE EIGHTEEN<\/div>\n              <div class=\"sg-strip-title\">Elizabeth Joined the ATS<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Future <strong class=\"sg-em\">Queen Elizabeth II<\/strong> trained as a <strong class=\"sg-em\">lorry driver and mechanic<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">OILY WRENCHES<\/div>\n              <div class=\"sg-strip-title\">Fixed Trucks &amp; Tyres<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Learned to <strong class=\"sg-em\">dismantle engines<\/strong> alongside ordinary young women<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ATTITUDES SHIFTED<\/div>\n              <div class=\"sg-strip-title\">Proved Equal Skill<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">After 1945, Britain never forgot <strong class=\"sg-em\">what women could achieve<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 8 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COUNTRYSIDE<\/div>\n                <div class=\"sg-tri-title\">80,000 Land Girls<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Farm women and <strong class=\"sg-em\">Lumberjills<\/strong> kept food and <strong class=\"sg-em\">pit timber<\/strong> flowing<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">80,000+<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">INDUSTRY<\/div>\n                <div class=\"sg-tri-title\">1 Million Munitions Workers<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Brave <strong class=\"sg-em\">Canary Girls<\/strong> risked daily danger in <strong class=\"sg-em\">wooden-soled shoes<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1 MILLION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">EQUALITY<\/div>\n                <div class=\"sg-tri-title\">ATA Pilots &amp; Mechanics<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">168 ferry pilots<\/strong> won <strong class=\"sg-em\">1943 equal pay<\/strong>, transforming British society<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1943 EQUAL PAY<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">From Land Girls and Lumberjills to Canary Girls and Spitfire ferry pilots, millions of women powered Britain's farms, factories, and skies.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Women Called Up","date":"December 1941","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">KEEPING FARMS AND FACTORIES RUNNING<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Dec 1941<\/div>\n          <div class=\"sg-hero-sub\">Parliament called up <strong class=\"sg-em\">unmarried women aged 20–30<\/strong> for vital war service<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Three Big Choices:<\/strong> Women joined <strong class=\"sg-em\">farms, factories<\/strong>, or military services like the <strong class=\"sg-em\">ATS<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Over 80,000 Land Girls:<\/strong> ploughed mud and milked cows while <strong class=\"sg-em\">Lumberjills<\/strong> cut pine props<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Dangerous Factories","date":"1940–1945","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NEARLY 1 MILLION FACTORY WOMEN<\/div>\n        <div class=\"sg-title\">Munitions &amp; 'Canary Girls'<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Packed explosive shells wearing <strong class=\"sg-em\">wooden-soled shoes<\/strong> to prevent sparks<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">YELLOW TNT DYE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Why Called Canary Girls?<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Fine <strong class=\"sg-em\">explosive powder<\/strong> turned factory workers' hair and skin bright yellow<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"High in the Clouds","date":"1943 Equal Pay","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">AIR TRANSPORT AUXILIARY FERRY PILOTS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">168 Pilots<\/div>\n          <div class=\"sg-hero-sub\">Delivered <strong class=\"sg-em\">Spitfires and heavy bombers<\/strong> straight to RAF bases<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · ZERO RADIOS<\/div>\n                <div class=\"sg-action-title\">Paper Maps &amp; Compasses<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Women pilots dodged <strong class=\"sg-em\">barrage balloons<\/strong> by checking railways below<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · HISTORIC WIN<\/div>\n                <div class=\"sg-action-title\">Won Equal Pay in 1943<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">First British pilots to earn <strong class=\"sg-em\">identical wages<\/strong> to male colleagues<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Princess in Overalls","date":"1945","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">AGE EIGHTEEN<\/div>\n              <div class=\"sg-strip-title\">Elizabeth Joined the ATS<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Future <strong class=\"sg-em\">Queen Elizabeth II<\/strong> trained as a <strong class=\"sg-em\">lorry driver and mechanic<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">OILY WRENCHES<\/div>\n              <div class=\"sg-strip-title\">Fixed Trucks &amp; Tyres<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Learned to <strong class=\"sg-em\">dismantle engines<\/strong> alongside ordinary young women<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ATTITUDES SHIFTED<\/div>\n              <div class=\"sg-strip-title\">Proved Equal Skill<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">After 1945, Britain never forgot <strong class=\"sg-em\">what women could achieve<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 8 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COUNTRYSIDE<\/div>\n                <div class=\"sg-tri-title\">80,000 Land Girls<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Farm women and <strong class=\"sg-em\">Lumberjills<\/strong> kept food and <strong class=\"sg-em\">pit timber<\/strong> flowing<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">80,000+<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">INDUSTRY<\/div>\n                <div class=\"sg-tri-title\">1 Million Munitions Workers<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Brave <strong class=\"sg-em\">Canary Girls<\/strong> risked daily danger in <strong class=\"sg-em\">wooden-soled shoes<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1 MILLION<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">EQUALITY<\/div>\n                <div class=\"sg-tri-title\">ATA Pilots &amp; Mechanics<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">168 ferry pilots<\/strong> won <strong class=\"sg-em\">1943 equal pay<\/strong>, transforming British society<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">1943 EQUAL PAY<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"December 1941","num":"Women Called Up for War Work","lbl":"Dec 1941: Unmarried Women Aged 20–30 Conscripted","img":"/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg","html":"In December 1941, Parliament called up <strong>unmarried women<\/strong> for war work, and young <strong>Princess Elizabeth<\/strong> later trained as an <strong>army mechanic<\/strong>."},{"beatIdx":3,"date":"1939–1945","num":"Land Girls & Lumberjills","lbl":"Over 80,000 Women's Land Army Workers","img":"/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg","html":"Over <strong>80,000 Land Girls<\/strong> ploughed fields and milked cows, while strong <strong>Lumberjills<\/strong> felled tall forest pines for <strong>coal mines<\/strong>."},{"beatIdx":4,"date":"1940–1945","num":"Canary Girls & Munitions","lbl":"Nearly 1 Million Women Build Shells & Bombs","img":"/units/ks2_ww2/assets/women_munitions_workers_inspecting_shells_1942.jpg","html":"Brave <strong>Canary Girls<\/strong> packed explosive shells with toxic yellow powder, wearing <strong>wooden-soled shoes<\/strong> so no stray spark caused an <strong>explosion<\/strong>."},{"beatIdx":5,"date":"1943–1945","num":"Flying Spitfires & Equal Pay","lbl":"168 Women Ferry Pilots Win Equal Pay in 1943","img":"/units/ks2_ww2/assets/ata_women_pilots_1942.jpg","html":"Flying new <strong>Spitfires and bombers<\/strong> to airfields without radios, <strong>168 women ferry pilots<\/strong> won <strong>equal pay<\/strong> and changed attitudes forever."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_8","stepNum":8,"stepTotal":11,"lessonIndex":7,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l08_cinema.mp3?v=92b004ae","durationSec":88.4,"beats":[{"id":"b0","label":"1. Harvesting Flax","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","caption":"Three Women's Land Army workers stacking golden flax beside a Fordson tractor in Huntingdonshire, 1942.","sourceTag":"Land Girls","sourceMeta":"Imperial War Museums D 9617","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.43,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Out in a windswept 1942 field, three Women's Land Army workers bundle flax beside a grumbling tractor! How did women on farms and in factories keep Britain fighting?"},{"id":"b1","label":"2. Land & Timber","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","caption":"Close view of Land Girls loading crops while men served in armed forces overseas.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums D 9617","graphicIdx":0,"graphicPart":null,"startSec":15.43,"durSec":13.8,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":70,"originY":42,"subtitle":"Look at these sturdy boots and sleeves! In December 1941 Britain called up women for war work, sending 80,000 Land Girls and Lumberjills across fields and forests."},{"id":"b2","label":"3. Munitions Factories","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/women_munitions_workers_inspecting_shells_1942.jpg","caption":"Women workers checking rows of gleaming brass artillery shell casings inside a 1942 munitions factory.","sourceTag":"Munitions Work","sourceMeta":"Imperial War Museums Factory Photo","graphicIdx":1,"graphicPart":null,"startSec":29.23,"durSec":14.49,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":52,"subtitle":"Nearly a million women stepped into noisy munitions plants like this! Brave Canary Girls wore wooden-soled shoes so no stray spark ignited the yellow explosive dust."},{"id":"b3","label":"4. Flying Spitfires","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/ata_women_pilots_1942.jpg","caption":"Smiling Air Transport Auxiliary woman ferry pilot seated in a Spitfire cockpit before delivery flight, 1942.","sourceTag":"ATA Pilot","sourceMeta":"Air Transport Auxiliary 1942","graphicIdx":2,"graphicPart":null,"startSec":43.72,"durSec":15.76,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":34,"subtitle":"High above Britain, 168 brave women pilots ferried brand-new Spitfires and bombers using only paper maps! In 1943, these sky pioneers famously won equal pay."},{"id":"b4","label":"5. Royal Mechanic","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg","caption":"Young Princess Elizabeth in ATS khaki overalls changing a military vehicle wheel in 1945.","sourceTag":"ATS Service","sourceMeta":"Imperial War Museums 1945","graphicIdx":3,"graphicPart":null,"startSec":59.48,"durSec":14.97,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Even eighteen-year-old Princess Elizabeth insisted on joining the army! Wearing oily ATS overalls in 1945, she learned to drive heavy ambulances and mend army lorry engines."},{"id":"b5","label":"6. Changed Forever","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","caption":"Women's Land Army workers whose harvests, factories, and flights reshaped British equality.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums D 9617","graphicIdx":4,"graphicPart":null,"startSec":74.45,"durSec":13.94,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Without women ploughing farms, building planes, and piloting Spitfires, Britain could never have held out! Their courage forever reshaped ideas about what women could achieve."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_8","stepNum":8,"stepTotal":11,"lessonIndex":7,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l08_cinema.mp3?v=249ea519","durationSec":105.4,"beats":[{"id":"b0","label":"1. Harvesting Flax","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","caption":"Three Women's Land Army workers stacking golden flax beside a Fordson tractor in Huntingdonshire, 1942.","sourceTag":"Land Girls","sourceMeta":"Imperial War Museums D 9617","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.5,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between 1941 and 1945, how did women keep Britain fighting? Three Women's Land Army workers bundle golden flax beside a spoked-wheel tractor in a breezy field."},{"id":"b1","label":"2. Land & Timber","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","caption":"Close view of Land Girls loading crops while men served in armed forces overseas.","sourceTag":"Close Eye","sourceMeta":"Imperial War Museums D 9617","graphicIdx":0,"graphicPart":null,"startSec":15.5,"durSec":16.49,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":70,"originY":42,"subtitle":"A Land Girl turns and smiles from her high iron tractor seat. In December 1941, Britain called up unmarried women for war service. Over 80,000 Land Girls and Lumberjills grew food and cut timber."},{"id":"b2","label":"3. Munitions Factories","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/women_munitions_workers_inspecting_shells_1942.jpg","caption":"Women workers checking rows of gleaming brass artillery shell casings inside a 1942 munitions factory.","sourceTag":"Munitions Work","sourceMeta":"Imperial War Museums Factory Photo","graphicIdx":1,"graphicPart":null,"startSec":31.99,"durSec":18.4,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":52,"subtitle":"Nearly one million women worked in noisy arms plants lining up gleaming brass shells. Brave Canary Girls wore wooden-soled shoes to prevent deadly sparks. Fine yellow powder stained their skin and hair bright gold."},{"id":"b3","label":"4. Flying Spitfires","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/ata_women_pilots_1942.jpg","caption":"Air Transport Auxiliary woman ferry pilot in the cockpit of a twin-engine RAF plane before delivery flight, 1942.","sourceTag":"ATA Pilot","sourceMeta":"Air Transport Auxiliary 1942","graphicIdx":2,"graphicPart":null,"startSec":50.39,"durSec":18.74,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":34,"subtitle":"High in the cockpit of a twin-engine plane, a woman ferry pilot prepares for takeoff. Using only paper maps, 168 ATA women delivered Spitfires and bombers to airfields. In 1943, they won equal pay."},{"id":"b4","label":"5. Royal Mechanic","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg","caption":"Eighteen-year-old Princess Elizabeth in ATS khaki overalls standing beside army trucks and repair tools in 1945.","sourceTag":"ATS Service","sourceMeta":"Imperial War Museums 1945","graphicIdx":3,"graphicPart":null,"startSec":69.13,"durSec":17.66,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Eighteen-year-old Princess Elizabeth stands proudly in khaki ATS overalls beside army trucks and repair tools. In 1945, she trained as a driver and mechanic. She learned to mend heavy lorry engines like everyone else."},{"id":"b5","label":"6. Changed Forever","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg","caption":"Women's Land Army workers whose harvests, factories, and flights reshaped British equality.","sourceTag":"Full Scene","sourceMeta":"Imperial War Museums D 9617","graphicIdx":4,"graphicPart":null,"startSec":86.79,"durSec":18.58,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Britain could never have won without 80,000 Land Girls, 1 million factory women, and 168 sky pilots. Their courage and 1943 equal pay victory reshaped women's lives forever."}]};
     const QC = [{"q":"Why did munitions workers known as 'Canary Girls' wear special wooden-soled shoes?","opts":["Metal nails on boots could make sparks and explode factory powder","They marched through muddy potato allotments","Wooden shoes kept pilots warmer inside cockpits"],"ans":0,"fb":"Wooden clogs prevented dangerous sparks inside buildings packed with explosive TNT powder."},{"q":"What historic breakthrough did 168 ATA women ferry pilots win in 1943?","opts":["Free ration books for every RAF airfield","Equal pay matching male pilots flying the same planes","Permission to turn streetlights back on"],"ans":1,"fb":"In 1943, ATA women ferry pilots became some of the first workers in Britain to win equal pay."},{"q":"What war job did 18-year-old Princess Elizabeth train for in 1945?","opts":["A London Tube ticket inspector","A codebreaker operating Colossus","An army mechanic and driver in the ATS"],"ans":2,"fb":"Princess Elizabeth joined the Auxiliary Territorial Service (ATS) and learned engine repair and driving."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

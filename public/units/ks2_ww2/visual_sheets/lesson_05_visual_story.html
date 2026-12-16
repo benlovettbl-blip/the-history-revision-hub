@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Historic steam locomotive wearing 'The Winton Train: Prague–London' crest on arrival in Britain.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Refusing to be bystanders, Nicholas Winton, Doreen Warriner, and Trevor Chadwick worked together to rescue 669 children from Prague on eight trains.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:28</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:46</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Ski Trip Cancelled","date":"Dec 1938","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CHOOSING TO BE AN UPSTANDER<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">1 Decision<\/div>\n          <div class=\"sg-hero-sub\"><strong class=\"sg-em\">Nicholas Winton<\/strong> flew to <strong class=\"sg-em\">Prague<\/strong> instead of skiing in Switzerland<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Hotel Dining Desk:<\/strong> parents queued at <strong class=\"sg-em\">Hotel Evropa<\/strong> to list endangered sons and daughters<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Upstander Power:<\/strong> ordinary volunteers chose <strong class=\"sg-em\">action<\/strong> instead of looking away<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Two-City Teamwork","date":"Spring 1939","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DOREEN WARRINER<\/div>\n              <div class=\"sg-strip-title\">Organised Prague's Office<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Stayed calmly in <strong class=\"sg-em\">occupied Prague<\/strong>, matching families with exit papers<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">TREVOR CHADWICK<\/div>\n              <div class=\"sg-strip-title\">Guided Children to Trains<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">A Sussex teacher who bravely escorted youngsters onto <strong class=\"sg-em\">crowded platforms<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NICHOLAS &amp; BABI WINTON<\/div>\n              <div class=\"sg-strip-title\">Found London Homes<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">From Hampstead, <strong class=\"sg-em\">Winton and his mother<\/strong> raised £50 guarantees and hosts<\/div>\n            <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Eight Rescue Trains","date":"Mar–Aug 1939","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">669 YOUNG LIVES REACHED BRITAIN<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">669<\/div>\n          <div class=\"sg-hero-sub\"><strong class=\"sg-em\">Eight trains<\/strong> crossed Europe before war slammed borders shut<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · TRAGIC NINTH TRAIN<\/div>\n                <div class=\"sg-action-title\">1 September 1939<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">250 children waited in Prague—war began and <strong class=\"sg-em\">only two reached safety<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · NUMBERED TAGS<\/div>\n                <div class=\"sg-action-title\">Hilfsverein Identity Slips<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Small stamped tags linked every child to <strong class=\"sg-em\">London foster papers<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Fifty Years Silent","date":"1939 → 1988","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SECRET SCRAPBOOK<\/div>\n        <div class=\"sg-title\">Hidden Inside an Attic Box<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Winton kept quiet for <strong class=\"sg-em\">fifty years<\/strong> until wife Grete found his 1939 book<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1988 TELEVISION SURPRISE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">That's Life Audience Stood<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Rows of <strong class=\"sg-em\">grown-up survivors<\/strong> rose around him in a moving studio thank-you<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 5 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TEAMWORK<\/div>\n                <div class=\"sg-tri-title\">Four Heroes Across Cities<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Warriner, Chadwick, Babi<\/strong>, and <strong class=\"sg-em\">Nicholas Winton<\/strong> built a rescue chain<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">2 CITIES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COURAGE<\/div>\n                <div class=\"sg-tri-title\">8 Trains Saved 669<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Ordinary <strong class=\"sg-em\">upstanders<\/strong> forged visas, funds, and kind British homes<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">669 SAVED<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LEGACY<\/div>\n                <div class=\"sg-tri-title\">Thousands Alive Today<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Winton's <strong class=\"sg-em\">1988 reunion<\/strong> proved kindness ripples down generations<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1988 REVEAL<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Refusing to be bystanders, Nicholas Winton, Doreen Warriner, and Trevor Chadwick worked together to rescue 669 children from Prague on eight trains.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Ski Trip Cancelled","date":"Dec 1938","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">CHOOSING TO BE AN UPSTANDER<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">1 Decision<\/div>\n          <div class=\"sg-hero-sub\"><strong class=\"sg-em\">Nicholas Winton<\/strong> flew to <strong class=\"sg-em\">Prague<\/strong> instead of skiing in Switzerland<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Hotel Dining Desk:<\/strong> parents queued at <strong class=\"sg-em\">Hotel Evropa<\/strong> to list endangered sons and daughters<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Upstander Power:<\/strong> ordinary volunteers chose <strong class=\"sg-em\">action<\/strong> instead of looking away<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Two-City Teamwork","date":"Spring 1939","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">DOREEN WARRINER<\/div>\n              <div class=\"sg-strip-title\">Organised Prague's Office<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Stayed calmly in <strong class=\"sg-em\">occupied Prague<\/strong>, matching families with exit papers<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">TREVOR CHADWICK<\/div>\n              <div class=\"sg-strip-title\">Guided Children to Trains<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">A Sussex teacher who bravely escorted youngsters onto <strong class=\"sg-em\">crowded platforms<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NICHOLAS &amp; BABI WINTON<\/div>\n              <div class=\"sg-strip-title\">Found London Homes<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">From Hampstead, <strong class=\"sg-em\">Winton and his mother<\/strong> raised £50 guarantees and hosts<\/div>\n            <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Eight Rescue Trains","date":"Mar–Aug 1939","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">669 YOUNG LIVES REACHED BRITAIN<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">669<\/div>\n          <div class=\"sg-hero-sub\"><strong class=\"sg-em\">Eight trains<\/strong> crossed Europe before war slammed borders shut<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · TRAGIC NINTH TRAIN<\/div>\n                <div class=\"sg-action-title\">1 September 1939<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">250 children waited in Prague—war began and <strong class=\"sg-em\">only two reached safety<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">2 · NUMBERED TAGS<\/div>\n                <div class=\"sg-action-title\">Hilfsverein Identity Slips<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Small stamped tags linked every child to <strong class=\"sg-em\">London foster papers<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Fifty Years Silent","date":"1939 → 1988","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SECRET SCRAPBOOK<\/div>\n        <div class=\"sg-title\">Hidden Inside an Attic Box<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Winton kept quiet for <strong class=\"sg-em\">fifty years<\/strong> until wife Grete found his 1939 book<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1988 TELEVISION SURPRISE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">That's Life Audience Stood<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Rows of <strong class=\"sg-em\">grown-up survivors<\/strong> rose around him in a moving studio thank-you<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 5 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TEAMWORK<\/div>\n                <div class=\"sg-tri-title\">Four Heroes Across Cities<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Warriner, Chadwick, Babi<\/strong>, and <strong class=\"sg-em\">Nicholas Winton<\/strong> built a rescue chain<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">2 CITIES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">COURAGE<\/div>\n                <div class=\"sg-tri-title\">8 Trains Saved 669<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Ordinary <strong class=\"sg-em\">upstanders<\/strong> forged visas, funds, and kind British homes<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">669 SAVED<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LEGACY<\/div>\n                <div class=\"sg-tri-title\">Thousands Alive Today<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Winton's <strong class=\"sg-em\">1988 reunion<\/strong> proved kindness ripples down generations<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">1988 REVEAL<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"Dec 1938","num":"A Cancelled Skiing Holiday","lbl":"Prague Hotel Dining Table Becomes Rescue Desk","img":"/units/ks2_ww2/assets/nicholas_winton_memorial_prague_station.jpg","html":"Cancelling his skiing trip in December 1938, <strong>Nicholas Winton<\/strong> chose to be an <strong>upstander<\/strong> and listed endangered children in <strong>Prague<\/strong>."},{"beatIdx":3,"date":"Spring 1939","num":"Teamwork Across Two Cities","lbl":"Warriner, Chadwick & Babi Winton Unite","img":"/units/ks2_ww2/assets/trevor_chadwick_portrait_pd.jpg","html":"<strong>Doreen Warriner<\/strong> and teacher <strong>Trevor Chadwick<\/strong> guided children onto Prague trains while Winton and his mother found British <strong>foster homes<\/strong>."},{"beatIdx":4,"date":"1939 & 1988","num":"669 Saved & Secret Scrapbook","lbl":"8 Trains Save 669 Children Before War Begins","img":"/units/ks2_ww2/assets/fuer_das_kind_winton_memorial_liverpool_st.jpg","html":"Winton saved <strong>669 children<\/strong> yet stayed silent for fifty years, until his wife Grete found his <strong>1939 scrapbook<\/strong> in their <strong>attic<\/strong>."},{"beatIdx":5,"date":"1988 Onwards","num":"Upstanders Remembered Forever","lbl":"Thousands Alive Today Thanks to Prague Team","img":"/units/ks2_ww2/assets/sir_nicholas_winton_portrait_2007.jpg","html":"Grown-up survivors stood around <strong>Sir Nicholas Winton<\/strong>, proving how ordinary <strong>upstanders<\/strong> working together saved <strong>669 young lives<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_5","stepNum":5,"stepTotal":11,"lessonIndex":4,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l05_cinema.mp3?v=a129abd2","durationSec":88.2,"beats":[{"id":"b0","label":"1. The Winton Train","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","caption":"Historic steam locomotive wearing 'The Winton Train: Prague–London' crest on arrival in Britain.","sourceTag":"Rescue Train","sourceMeta":"Liverpool Street Commemoration","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16.27,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Hissing white steam wraps a green locomotive bearing a bright Prague-to-London crest! How did ordinary volunteers like Nicholas Winton rescue 669 children from danger?"},{"id":"b1","label":"2. Cancelled Holiday","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","caption":"Close view of the locomotive smokebox plate and crest marking the 1939 Prague rescue.","sourceTag":"Close Eye","sourceMeta":"Liverpool Street Commemoration","graphicIdx":0,"graphicPart":null,"startSec":16.27,"durSec":13.19,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":68,"originY":30,"subtitle":"Read that round train emblem! In December 1938, twenty-nine-year-old Nicholas Winton cancelled his Swiss skiing trip, chose to be an upstander, and hurried straight to Prague."},{"id":"b2","label":"3. Prague Platform Team","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/nicholas_winton_memorial_prague_station.jpg","caption":"Bronze memorial on Prague railway platform depicting Nicholas Winton with two rescued children.","sourceTag":"Prague Station","sourceMeta":"Prague Main Station Statue · CC BY-SA","graphicIdx":1,"graphicPart":null,"startSec":29.46,"durSec":13.4,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":56,"subtitle":"Rescue never came from one hero alone! In Prague, Doreen Warriner and teacher Trevor Chadwick guided children onto trains while Winton and his mother Babi found London homes."},{"id":"b3","label":"4. Numbered Rescue Tag","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/kindertransport_hilfsverein_tag_pd.jpg","caption":"Original cardboard German Hilfsverein rescue tag worn around a travelling child's neck.","sourceTag":"Identity Tag","sourceMeta":"Kindertransport Tag Archive","graphicIdx":2,"graphicPart":null,"startSec":42.86,"durSec":14.84,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"Wearing cardboard tags like this, 669 children crossed safely on eight rescue trains! Sadly, when war erupted on 1 September, the ninth train could not leave."},{"id":"b4","label":"5. Secret 1988 Reveal","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg","caption":"Tired yet safe young refugee girls seated together aboard a rescue train in Britain.","sourceTag":"Safe Journey","sourceMeta":"Federal Archives Rescue Photo · CC BY-SA 3.0","graphicIdx":3,"graphicPart":null,"startSec":57.7,"durSec":14.1,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":44,"subtitle":"Astonishingly, Winton never boasted about saving these girls and boys! Only in 1988 did his wife find his attic scrapbook, leading to an unforgettable television reunion."},{"id":"b5","label":"6. Power of Upstanders","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","caption":"The Winton Train honours how ordinary upstanders gave 669 Prague children their future.","sourceTag":"Full Scene","sourceMeta":"Liverpool Street Commemoration","graphicIdx":4,"graphicPart":null,"startSec":71.8,"durSec":16.39,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Grown survivors stood smiling around Sir Nicholas Winton in 1988! Today thousands of children and grandchildren owe their lives to ordinary upstanders acting together."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_5","stepNum":5,"stepTotal":11,"lessonIndex":4,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l05_cinema.mp3?v=eb536d4d","durationSec":106.3,"beats":[{"id":"b0","label":"1. The Winton Train","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","caption":"Historic steam locomotive wearing 'The Winton Train: Prague–London' crest on arrival in Britain.","sourceTag":"Rescue Train","sourceMeta":"Liverpool Street Commemoration","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.03,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"How did volunteers like Nicholas Winton rescue 669 children from Prague? White steam curls above a green train engine bearing a blue Prague-to-London crest."},{"id":"b1","label":"2. Cancelled Holiday","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","caption":"Close view of the locomotive smokebox plate and crest marking the 1939 Prague rescue.","sourceTag":"Close Eye","sourceMeta":"Liverpool Street Commemoration","graphicIdx":0,"graphicPart":null,"startSec":15.03,"durSec":16.11,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":68,"originY":30,"subtitle":"Czech and British flags crown the smokebox plate above a white flower wreath. In December 1938, Nicholas Winton cancelled his Swiss ski holiday. He hurried to Prague to help families in danger."},{"id":"b2","label":"3. Prague Platform Team","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/nicholas_winton_memorial_prague_station.jpg","caption":"Bronze memorial on Prague railway platform depicting Nicholas Winton with two rescued children.","sourceTag":"Prague Station","sourceMeta":"Prague Main Station Statue · CC BY-SA","graphicIdx":1,"graphicPart":null,"startSec":31.14,"durSec":16.71,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":56,"subtitle":"Inside Prague station, a bronze statue shows Winton holding a young child beside flowers. Heroic teamwork across two cities saved young lives. Doreen Warriner and Trevor Chadwick ran Prague while Winton found London homes."},{"id":"b3","label":"4. Numbered Rescue Tag","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/kindertransport_hilfsverein_tag_pd.jpg","caption":"Original cardboard German Hilfsverein rescue tag worn around a travelling child's neck.","sourceTag":"Identity Tag","sourceMeta":"Kindertransport Tag Archive","graphicIdx":2,"graphicPart":null,"startSec":47.85,"durSec":20.74,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":48,"subtitle":"A round printed rescue tag carried each young traveller's matching number. Between March and August 1939, eight Prague trains carried 669 children safely to Britain. Sadly, war halted the ninth train on 1 September."},{"id":"b4","label":"5. Secret 1988 Reveal","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg","caption":"Tired yet safe young refugee girls seated together aboard a rescue train in Britain.","sourceTag":"Safe Journey","sourceMeta":"Federal Archives Rescue Photo · CC BY-SA 3.0","graphicIdx":3,"graphicPart":null,"startSec":68.59,"durSec":17.24,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":44,"subtitle":"Tired young refugee girls lean against each other on a wooden train bench. For fifty years, Winton stayed silent about his work. In 1988, his wife found his attic scrapbook, sparking a TV surprise."},{"id":"b5","label":"6. Power of Upstanders","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg","caption":"The Winton Train honours how ordinary upstanders gave 669 Prague children their future.","sourceTag":"Full Scene","sourceMeta":"Liverpool Street Commemoration","graphicIdx":4,"graphicPart":null,"startSec":85.83,"durSec":20.44,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Grown survivors stood smiling round Nicholas Winton during the moving 1988 reveal. Eight trains between two cities had saved 669 children. Today thousands of lives honour ordinary people who chose to act."}]};
     const QC = [{"q":"Who worked alongside Nicholas Winton inside dangerous Prague to put children onto trains?","opts":["Doreen Warriner and Sussex teacher Trevor Chadwick","Sir Fabian Ware and Octavia Hill","Only Swiss ski instructors"],"ans":0,"fb":"While Winton and his mother arranged British homes, Doreen Warriner and Trevor Chadwick bravely worked in Prague."},{"q":"How many children did the eight Prague rescue trains carry safely to Britain?","opts":["Exactly 66","669 children","38 million"],"ans":1,"fb":"Eight Prague trains reached Britain between March and August 1939, saving 669 children."},{"q":"How was Nicholas Winton's secret discovered nearly fifty years later in 1988?","opts":["His wife Grete found his 1939 scrapbook inside their attic","He wrote a bestselling book in 1945","A sunken U-boat carried his luggage tag"],"ans":0,"fb":"Grete Winton discovered his old 1939 scrapbook of children's photos and addresses in their attic."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
