@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Great Ball Court walls at Chichén Itzá where sacred Pok-ta-Pok matches unfolded.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Maya families ground limewater maize on stone metates, spent cacao beans as market cash, traded jade by porter and canoe, and played sacred Pok-ta-Pok.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:24</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:43</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Everyday Maya Life","date":"c. AD 600–900","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">KITCHENS, MARKETS &amp; SPORT<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Daily Life<\/div>\n          <div class=\"sg-hero-sub\">Work, trade, and sacred games connected <strong class=\"sg-em\">every Maya town<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Dawn Tortillas:<\/strong> limewater maize ground on <strong class=\"sg-em\">volcanic metates<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Cacao Money &amp; Pok-ta-Pok:<\/strong> chocolate beans bought food while athletes bounced a <strong class=\"sg-em\">4kg rubber ball<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Every Dawn","date":"Three Steps","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">STEP 1 · LIMEWATER<\/div>\n              <div class=\"sg-strip-title\">Soak Maize Overnight<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Chalky limewater unlocked <strong class=\"sg-em\">essential vitamins<\/strong> inside dried corn<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STEP 2 · METATE TROUGH<\/div>\n              <div class=\"sg-strip-title\">Grind Smooth Corn Dough<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Cooks rolled a stone cylinder across rough <strong class=\"sg-em\">volcanic metate troughs<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">STEP 3 · HEARTH FIRE<\/div>\n              <div class=\"sg-strip-title\">Warm Flat Tortillas<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Served fresh alongside <strong class=\"sg-em\">beans, chilli, and garden squash<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Plaza Money","date":"Market Prices","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SHADED MARKETS<\/div>\n        <div class=\"sg-title\">10 Beans = Rabbit • 100 = Turkey<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Shoppers spent dried <strong class=\"sg-em\">cacao beans<\/strong> while judges checked for clay fakes<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HUMAN PORTERS &amp; CANOES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Trade Without Horses or Wheels<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Strong porters hauled <strong class=\"sg-em\">salt, black obsidian, and green jade<\/strong> across forests<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Frothy Luxury","date":"Royal Drink","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">NOT SWEET BARS!<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Bitter Foam<\/div>\n          <div class=\"sg-hero-sub\">Roasted cacao made a <strong class=\"sg-em\">spicy, frothy cup<\/strong> for feasts<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · CHILLI &amp; HONEY<\/div>\n                <div class=\"sg-action-title\">Poured High for Foam<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Servants poured hot cacao from cup to cup for <strong class=\"sg-em\">rich brown froth<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · CARVED CYLINDERS<\/div>\n                <div class=\"sg-action-title\">Painted Pottery Vessels<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Royal glyphs even named <strong class=\"sg-em\">who owned each chocolate cup<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">KITCHENS<\/div>\n                <div class=\"sg-tri-title\">Limewater Maize &amp; Metates<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Smart cooking turned dried kernels into <strong class=\"sg-em\">healthy daily tortillas<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">NUTRITIOUS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MARKETS<\/div>\n                <div class=\"sg-tri-title\">Cacao Money &amp; Porters<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Plazas traded sea salt and jade using <strong class=\"sg-em\">cacao beans as cash<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">CACAO CASH<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BALLGAME<\/div>\n                <div class=\"sg-tri-title\">Sacred Pok-ta-Pok<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">4kg rubber balls flew off <strong class=\"sg-em\">padded hips<\/strong> to honour sun and rain<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">NO HANDS!<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Maya families ground limewater maize on stone metates, spent cacao beans as market cash, traded jade by porter and canoe, and played sacred Pok-ta-Pok.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Everyday Maya Life","date":"c. AD 600–900","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">KITCHENS, MARKETS &amp; SPORT<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">Daily Life<\/div>\n          <div class=\"sg-hero-sub\">Work, trade, and sacred games connected <strong class=\"sg-em\">every Maya town<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Dawn Tortillas:<\/strong> limewater maize ground on <strong class=\"sg-em\">volcanic metates<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Cacao Money &amp; Pok-ta-Pok:<\/strong> chocolate beans bought food while athletes bounced a <strong class=\"sg-em\">4kg rubber ball<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Every Dawn","date":"Three Steps","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">STEP 1 · LIMEWATER<\/div>\n              <div class=\"sg-strip-title\">Soak Maize Overnight<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Chalky limewater unlocked <strong class=\"sg-em\">essential vitamins<\/strong> inside dried corn<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STEP 2 · METATE TROUGH<\/div>\n              <div class=\"sg-strip-title\">Grind Smooth Corn Dough<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">Cooks rolled a stone cylinder across rough <strong class=\"sg-em\">volcanic metate troughs<\/strong><\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">STEP 3 · HEARTH FIRE<\/div>\n              <div class=\"sg-strip-title\">Warm Flat Tortillas<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Served fresh alongside <strong class=\"sg-em\">beans, chilli, and garden squash<\/strong><\/div>\n            <\/div>\n      <\/div>"},{"type":"pair","badge":"Plaza Money","date":"Market Prices","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">SHADED MARKETS<\/div>\n        <div class=\"sg-title\">10 Beans = Rabbit • 100 = Turkey<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Shoppers spent dried <strong class=\"sg-em\">cacao beans<\/strong> while judges checked for clay fakes<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">HUMAN PORTERS &amp; CANOES<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Trade Without Horses or Wheels<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Strong porters hauled <strong class=\"sg-em\">salt, black obsidian, and green jade<\/strong> across forests<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Frothy Luxury","date":"Royal Drink","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">NOT SWEET BARS!<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Bitter Foam<\/div>\n          <div class=\"sg-hero-sub\">Roasted cacao made a <strong class=\"sg-em\">spicy, frothy cup<\/strong> for feasts<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · CHILLI &amp; HONEY<\/div>\n                <div class=\"sg-action-title\">Poured High for Foam<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Servants poured hot cacao from cup to cup for <strong class=\"sg-em\">rich brown froth<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · CARVED CYLINDERS<\/div>\n                <div class=\"sg-action-title\">Painted Pottery Vessels<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Royal glyphs even named <strong class=\"sg-em\">who owned each chocolate cup<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 4 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">KITCHENS<\/div>\n                <div class=\"sg-tri-title\">Limewater Maize &amp; Metates<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Smart cooking turned dried kernels into <strong class=\"sg-em\">healthy daily tortillas<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">NUTRITIOUS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">MARKETS<\/div>\n                <div class=\"sg-tri-title\">Cacao Money &amp; Porters<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Plazas traded sea salt and jade using <strong class=\"sg-em\">cacao beans as cash<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">CACAO CASH<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BALLGAME<\/div>\n                <div class=\"sg-tri-title\">Sacred Pok-ta-Pok<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">4kg rubber balls flew off <strong class=\"sg-em\">padded hips<\/strong> to honour sun and rain<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">NO HANDS!<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"Every Dawn","num":"Metate Maize & Spiced Cacao","lbl":"Limewater Maize Tortillas & Chilli Chocolate","img":"/units/ks2_maya_civilisation/assets/stone_metate_maize_grinding_troughs.jpg","html":"Soaking <strong>maize<\/strong> in limewater unlocked vital nutrients before cooks ground soft dough on volcanic <strong>stone metates<\/strong>. Growers also roasted bitter <strong>cacao seeds<\/strong> for frothy chilli-spiced drinks."},{"beatIdx":3,"date":"AD 600–900","num":"Cacao Money, Jade & Porters","lbl":"10 Beans = 1 Rabbit • 100 Beans = 1 Turkey","img":"/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg","html":"Traders spent <strong>cacao beans<\/strong> like cash while judges checked for clay fakes. Without horses or carts, human <strong>porters and canoes<\/strong> carried salt, black obsidian, and <strong>green jade<\/strong>."},{"beatIdx":4,"date":"AD 600–900","num":"Sacred Pok-ta-Pok Ballcourts","lbl":"4kg Solid Rubber Ball & Padded Hip Yokes","img":"/units/ks2_maya_civilisation/assets/copan_ballcourt_macaw_marker.jpg","html":"Playing sacred <strong>Pok-ta-Pok<\/strong>, athletes wore thick <strong>hip yokes<\/strong> to bounce a heavy four-kilogram <strong>rubber ball<\/strong>. Without using hands or feet, teams aimed at high stone rings."},{"beatIdx":5,"date":"c. AD 600–900","num":"Work, Markets & Sacred Sport","lbl":"Daily Food, Long Trade & Honouring the Gods","img":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","html":"From dawn <strong>tortillas<\/strong> and <strong>cacao-bean markets<\/strong> to fierce matches in stone ballcourts, Maya communities worked hard together. Everyday food, trade, and sport honoured <strong>sun and rain<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_maya_civilisation","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_maya_civilisation/l04_cinema.mp3?v=d8e44af0","durationSec":83.8,"beats":[{"id":"b0","label":"1. Into the Great Court","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","caption":"Great Ball Court walls at Chichén Itzá where sacred Pok-ta-Pok matches unfolded.","sourceTag":"Ball Court","sourceMeta":"Chichén Itzá Archaeological Site · CC BY 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.42,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Walk through a bustling Maya city between AD 600 and 900. What did ordinary families cook, buy in plaza markets, and cheer in stone arenas?"},{"id":"b1","label":"2. Pok-ta-Pok Arena","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","caption":"Steep limestone walls and upper temple of the Great Ball Court.","sourceTag":"Close Eye","sourceMeta":"Chichén Itzá Archaeological Site · CC BY 2.0","graphicIdx":0,"graphicPart":null,"startSec":15.42,"durSec":13,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":34,"originY":42,"subtitle":"Look up at that towering stone wall! Cheering crowds watched Pok-ta-Pok athletes bounce a heavy four-kilogram rubber ball using padded hips, never hands or feet."},{"id":"b2","label":"3. Stone Metate Grinding","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/stone_metate_maize_grinding_troughs.jpg","caption":"Volcanic stone metates and cylindrical rollers used to grind maize dough.","sourceTag":"Kitchen Stones","sourceMeta":"Excavated Maya Metates · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":28.42,"durSec":13.85,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":74,"subtitle":"Every dawn began beside rough volcanic stone metates like these. Soaking maize in chalky limewater unlocked vital vitamins before stone rollers ground warm tortilla dough."},{"id":"b3","label":"4. Cacao Money Markets","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg","caption":"Cut golden cacao pods packed with white-coated seeds dried into market currency.","sourceTag":"Market Goods","sourceMeta":"Ripe Tropical Cacao Pods","graphicIdx":2,"graphicPart":null,"startSec":42.27,"durSec":12.63,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":56,"subtitle":"Out in shaded market squares, dried cacao beans worked just like pocket money! Ten beans bought a plump rabbit, while human porters hauled salt and jade."},{"id":"b4","label":"5. Spicy Cacao Cups","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg","caption":"Carved Maya ceramic drinking cup for frothy spiced cacao at royal banquets.","sourceTag":"Royal Vessel","sourceMeta":"Carved Maya Ceramic Cup","graphicIdx":3,"graphicPart":null,"startSec":54.9,"durSec":14.92,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":58,"subtitle":"At royal feasts, servants poured roasted cacao into tall carved pottery cups. Far from sweet modern bars, Maya chocolate tasted wonderfully bitter and foamy with spice!"},{"id":"b5","label":"6. Towns Connected","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","caption":"Kitchens, busy markets, and roaring ballcourts united Maya communities.","sourceTag":"Big Picture","sourceMeta":"Chichén Itzá Archaeological Site · CC BY 2.0","graphicIdx":4,"graphicPart":null,"startSec":69.82,"durSec":14.02,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step back along that Great Ball Court floor! Dawn metate kitchens, cacao-bean markets, and thrilling Pok-ta-Pok games wove everyday Maya towns together."}]};
+    const TOUR_DATA = {"unitId":"ks2_maya_civilisation","lessonId":"lesson_4","stepNum":4,"stepTotal":6,"lessonIndex":3,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_maya_civilisation/l04_cinema.mp3?v=b9963201","durationSec":102.8,"beats":[{"id":"b0","label":"1. Into the Great Court","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","caption":"Great Ball Court walls at Chichén Itzá where sacred Pok-ta-Pok matches unfolded.","sourceTag":"Ball Court","sourceMeta":"Chichén Itzá Archaeological Site · CC BY 2.0","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.99,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step inside a busy Maya city between AD 600 and 900. What did ordinary families cook at dawn, buy in plaza markets, and cheer in stone courts?"},{"id":"b1","label":"2. Pok-ta-Pok Arena","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","caption":"Steep limestone walls and upper temple of the Great Ball Court.","sourceTag":"Ball Court Walls","sourceMeta":"Chichén Itzá Archaeological Site · CC BY 2.0","graphicIdx":0,"graphicPart":null,"startSec":14.99,"durSec":16.12,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":34,"originY":42,"subtitle":"High limestone walls frame the Great Ball Court at Chichén Itzá. Roaring crowds watched Pok-ta-Pok athletes bounce a heavy four-kilogram rubber ball. Players used padded hips, never hands or feet."},{"id":"b2","label":"3. Stone Metate Grinding","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/stone_metate_maize_grinding_troughs.jpg","caption":"Volcanic stone metates and cylindrical rollers used to grind maize dough.","sourceTag":"Kitchen Stones","sourceMeta":"Excavated Maya Metates · CC BY-SA 3.0","graphicIdx":1,"graphicPart":null,"startSec":31.11,"durSec":19.46,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":74,"subtitle":"Every Maya dawn began beside rough volcanic stone metates. Cooks soaked dried maize kernels overnight in chalky limewater to unlock key vitamins. Stone rollers then ground soft dough for warm hearth tortillas."},{"id":"b3","label":"4. Cacao Money Markets","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/ripe_cacao_pods_and_beans.jpg","caption":"Cut golden cacao pods packed with white-coated seeds dried into market currency.","sourceTag":"Market Goods","sourceMeta":"Ripe Tropical Cacao Pods","graphicIdx":2,"graphicPart":null,"startSec":50.57,"durSec":17.34,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":56,"subtitle":"In shaded plazas, dried cacao beans served as real pocket money. Ten beans bought a plump rabbit, while one hundred bought a turkey. Without wheels or horses, strong porters hauled salt and green jade."},{"id":"b4","label":"5. Spicy Cacao Cups","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg","caption":"Carved Maya ceramic drinking cup for frothy spiced cacao at royal banquets.","sourceTag":"Royal Vessel","sourceMeta":"Carved Maya Ceramic Cup","graphicIdx":3,"graphicPart":null,"startSec":67.91,"durSec":17.87,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":58,"subtitle":"At royal feasts, servants poured roasted cacao from tall carved pottery cups. Far from sweet modern chocolate bars, this drink tasted bitter, spicy, and foamy. Carved glyphs even named each noble cup owner."},{"id":"b5","label":"6. Towns Connected","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg","caption":"Kitchens, busy markets, and roaring ballcourts united Maya communities.","sourceTag":"Big Picture","sourceMeta":"Chichén Itzá Archaeological Site · CC BY 2.0","graphicIdx":4,"graphicPart":null,"startSec":85.78,"durSec":16.99,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Dawn metate kitchens, cacao-bean markets, and thrilling Pok-ta-Pok games wove everyday Maya life together. Clever food, long-distance trade, and sacred sport kept cities thriving."}]};
     const QC = [{"q":"What everyday seed worked as money in busy Maya city markets?","opts":["Dried cacao beans — ten could buy a plump rabbit","Round gold coins stamped by Roman emperors","Bright green parrot feathers wrapped in paper"],"ans":0,"fb":"Spot on! Shoppers paid in cacao beans — roughly ten for a rabbit and a hundred for a turkey — while market judges checked for clay fakes!"},{"q":"How did Maya cooks prepare nutritious corn dough on stone metates every morning?","opts":["They froze maize kernels under mountain snow","They soaked maize in limewater first, then ground it with a stone roller","They boiled maize flour inside bronze factory vats"],"ans":1,"fb":"Clever science! Soaking maize in chalky limewater unlocked key vitamins before grinding soft tortilla dough on a volcanic metate."},{"q":"In sacred Pok-ta-Pok, which body parts could players NOT use to bounce the rubber ball?","opts":["Their padded wooden hip guards","Their forearms and shoulders","Their hands and feet"],"ans":2,"fb":"You nailed it! Athletes bounced a heavy four-kilogram solid rubber ball using thick hip yokes, never touching it with hands or feet."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

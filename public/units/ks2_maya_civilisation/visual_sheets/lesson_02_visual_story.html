@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Temple of the Inscriptions step-pyramid rising beside Palenque's lush hillside.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Across forty rival Maya city-states, holy Ajaw kings like Pakal and queens like Lady Six Sky ruled from step-pyramids adorned with green jade and carved stelae.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:32</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:46</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"40+ Rival Cities","date":"AD 250–900","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INDEPENDENT KINGDOMS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">40+ Cities<\/div>\n          <div class=\"sg-hero-sub\">Tikal, Calakmul, and Palenque competed without <strong class=\"sg-em\">one single empire<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Sacred Rulers:<\/strong> each city followed its own holy <strong class=\"sg-em\">K'uhul Ajaw<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Royal Queens:<\/strong> leaders like Lady Sak K'uk' and warrior queen Lady Six Sky governed kingdoms<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Palenque & Rivals","date":"AD 615–683","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PAKAL THE GREAT<\/div>\n          <div class=\"sg-title\">68-Year Reign at Palenque<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Crowned aged twelve, he raised white palaces and a <strong class=\"sg-em\">hidden pyramid tomb<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">&amp;<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ROYAL QUEENS<\/div>\n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Lady Sak K'uk' &amp; Lady Six Sky<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Mighty queens guided city alliances and stood tall on <strong class=\"sg-em\">carved stone stelae<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Royal Symbols","date":"Sacred Power","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PRECIOUS SYMBOLS<\/div>\n        <div class=\"sg-title\">Green Jade &amp; Quetzal Plumes<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Rulers wore polished <strong class=\"sg-em\">emerald jade jewellery<\/strong> matching rain and young maize<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">DIVINE MESSAGE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Shown as Bridge to the Gods<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Jade funerary masks and towering plumes proved <strong class=\"sg-em\">royal authority<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Bonampak Murals","date":"c. AD 790","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">INSIDE MAYA COURTS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Royal Life<\/div>\n          <div class=\"sg-hero-sub\">Vivid painted walls reveal <strong class=\"sg-em\">noisy, colourful palace celebrations<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · PALACE MUSIC<\/div>\n                <div class=\"sg-action-title\">Horns, Rattles &amp; Drums<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Court musicians played <strong class=\"sg-em\">turtle-shell drums<\/strong> and long wooden trumpets<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · CARVED STELAE<\/div>\n                <div class=\"sg-action-title\">Stone Plaza Billboards<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Standing monuments told citizens <strong class=\"sg-em\">every royal triumph<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CITY-STATES<\/div>\n                <div class=\"sg-tri-title\">40+ Independent Kingdoms<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Tikal, Calakmul, and Palenque stayed <strong class=\"sg-em\">fierce rivals without one empire<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">40+ CITIES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PAKAL &amp; QUEENS<\/div>\n                <div class=\"sg-tri-title\">68 Years &amp; Warrior Queens<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Kings and queens used <strong class=\"sg-em\">jade masks and tombs<\/strong> to prove sacred power<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">68 YEARS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">PLAZA STAGE<\/div>\n                <div class=\"sg-tri-title\">Pyramids, Murals &amp; Stelae<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Stone art and feasts turned cities into <strong class=\"sg-em\">gleaming royal stages<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">SACRED RULE<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Across forty rival Maya city-states, holy Ajaw kings like Pakal and queens like Lady Six Sky ruled from step-pyramids adorned with green jade and carved stelae.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"40+ Rival Cities","date":"AD 250–900","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">INDEPENDENT KINGDOMS<\/div>\n          <div class=\"big-num\" style=\"color:#7dd3fc;\">40+ Cities<\/div>\n          <div class=\"sg-hero-sub\">Tikal, Calakmul, and Palenque competed without <strong class=\"sg-em\">one single empire<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Sacred Rulers:<\/strong> each city followed its own holy <strong class=\"sg-em\">K'uhul Ajaw<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#7dd3fc;\"><\/span><span><strong class=\"sg-em\">Royal Queens:<\/strong> leaders like Lady Sak K'uk' and warrior queen Lady Six Sky governed kingdoms<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Palenque & Rivals","date":"AD 615–683","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PAKAL THE GREAT<\/div>\n          <div class=\"sg-title\">68-Year Reign at Palenque<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Crowned aged twelve, he raised white palaces and a <strong class=\"sg-em\">hidden pyramid tomb<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">&amp;<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ROYAL QUEENS<\/div>\n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Lady Sak K'uk' &amp; Lady Six Sky<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">Mighty queens guided city alliances and stood tall on <strong class=\"sg-em\">carved stone stelae<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Royal Symbols","date":"Sacred Power","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PRECIOUS SYMBOLS<\/div>\n        <div class=\"sg-title\">Green Jade &amp; Quetzal Plumes<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Rulers wore polished <strong class=\"sg-em\">emerald jade jewellery<\/strong> matching rain and young maize<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">DIVINE MESSAGE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Shown as Bridge to the Gods<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Jade funerary masks and towering plumes proved <strong class=\"sg-em\">royal authority<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Bonampak Murals","date":"c. AD 790","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">INSIDE MAYA COURTS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Royal Life<\/div>\n          <div class=\"sg-hero-sub\">Vivid painted walls reveal <strong class=\"sg-em\">noisy, colourful palace celebrations<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:1.5px solid #38bdf8;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">1 · PALACE MUSIC<\/div>\n                <div class=\"sg-action-title\">Horns, Rattles &amp; Drums<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#bae6fd;\">Court musicians played <strong class=\"sg-em\">turtle-shell drums<\/strong> and long wooden trumpets<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · CARVED STELAE<\/div>\n                <div class=\"sg-action-title\">Stone Plaza Billboards<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Standing monuments told citizens <strong class=\"sg-em\">every royal triumph<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 2 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CITY-STATES<\/div>\n                <div class=\"sg-tri-title\">40+ Independent Kingdoms<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Tikal, Calakmul, and Palenque stayed <strong class=\"sg-em\">fierce rivals without one empire<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">40+ CITIES<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">PAKAL &amp; QUEENS<\/div>\n                <div class=\"sg-tri-title\">68 Years &amp; Warrior Queens<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Kings and queens used <strong class=\"sg-em\">jade masks and tombs<\/strong> to prove sacred power<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">68 YEARS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">PLAZA STAGE<\/div>\n                <div class=\"sg-tri-title\">Pyramids, Murals &amp; Stelae<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Stone art and feasts turned cities into <strong class=\"sg-em\">gleaming royal stages<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">SACRED RULE<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"AD 250–900","num":"40+ Rival Cities & Holy Ajaws","lbl":"40+ Independent City-States & Step-Pyramids","img":"/units/ks2_maya_civilisation/assets/calakmul_stela_and_jungle_pyramid.jpg","html":"Over forty rival <strong>Maya city-states<\/strong> like Tikal, Calakmul, and Palenque competed without forming one empire. Each obeyed a sacred <strong>K'uhul Ajaw<\/strong> atop tall <strong>step-pyramids<\/strong>."},{"beatIdx":3,"date":"AD 615–683","num":"King Pakal & His Jade Mask","lbl":"68-Year Reign at Palenque & Hidden Pyramid Tomb","img":"/units/ks2_maya_civilisation/assets/king_pakal_jade_funerary_mask.jpg","html":"Crowned in AD 615, <strong>Pakal the Great<\/strong> ruled peacefully for <strong>sixty-eight years<\/strong> and raised white palaces. Beneath the Temple of the Inscriptions, a mosaic <strong>green jade mask<\/strong> covered his face."},{"beatIdx":4,"date":"c. AD 600–800","num":"Royal Queens & Painted Courts","lbl":"Lady Six Sky's Stelae & Bonampak Murals","img":"/units/ks2_maya_civilisation/assets/bonampak_painted_court_murals.jpg","html":"Leaders like <strong>Lady Sak K'uk'<\/strong> and warrior queen <strong>Lady Six Sky<\/strong> governed kingdoms and stood on carved stelae. At <strong>Bonampak<\/strong>, vivid murals showed royal horns, turtle-shell drums, and dancers."},{"beatIdx":5,"date":"Classic Maya","num":"Sacred Power Carved in Stone","lbl":"Pyramids, Stelae & Jade Proved Royal Rule","img":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","html":"Towering <strong>step-pyramids<\/strong>, carved <strong>limestone stelae<\/strong>, and quetzal plumes linked holy rulers with the gods. Rival kings and queens turned rainforest plazas into <strong>royal stages<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_maya_civilisation","lessonId":"lesson_2","stepNum":2,"stepTotal":6,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_maya_civilisation/l02_cinema.mp3?v=7a65a5e9","durationSec":92.1,"beats":[{"id":"b0","label":"1. Rival City-States","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","caption":"Temple of the Inscriptions step-pyramid rising beside Palenque's lush hillside.","sourceTag":"Royal Pyramid","sourceMeta":"Palenque Archaeological Zone, Mexico","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":15.78,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step into Classic Maya kingdoms between AD 250 and 900. How did powerful kings and queens rule more than forty rival stone city-states?"},{"id":"b1","label":"2. Pakal's Hidden Tomb","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","caption":"Close view of the terraced limestone steps leading to Pakal's buried tomb.","sourceTag":"Close Eye","sourceMeta":"Palenque Archaeological Zone, Mexico","graphicIdx":0,"graphicPart":null,"startSec":15.78,"durSec":13.99,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":48,"originY":44,"subtitle":"Climb those sunlit stone terraces at Palenque! Hidden beneath this very step-pyramid waited King Pakal's secret limestone stairway and buried tomb."},{"id":"b2","label":"3. Holy Rulers Carved","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/maya_enthroned_ruler_painted_relief.jpg","caption":"Maya stucco relief showing an enthroned royal ruler receiving feathered headdress homage.","sourceTag":"Palace Carving","sourceMeta":"Palenque Museum Relief","graphicIdx":1,"graphicPart":null,"startSec":29.77,"durSec":16.2,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":42,"subtitle":"Unlike Rome, the Maya never joined one empire. Rival capitals like Tikal and Palenque obeyed holy rulers like Pakal, who was crowned at twelve and ruled sixty-eight years."},{"id":"b3","label":"4. Precious Green Jade","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/maya_jade_royal_earflares.jpg","caption":"Polished green Maya royal jade earflares symbolising water, young maize, and life.","sourceTag":"Royal Treasure","sourceMeta":"Classic Maya Jadework","graphicIdx":2,"graphicPart":null,"startSec":45.97,"durSec":14.5,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Rulers prized gleaming green jade more than gold because green matched rainwater and fresh corn. When Pakal died, a shimmering jade mosaic mask covered his face."},{"id":"b4","label":"5. Queens & Painted Courts","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/bonampak_painted_court_murals.jpg","caption":"Vivid royal court murals painted across plastered rooms at Bonampak.","sourceTag":"Court Mural","sourceMeta":"Bonampak Murals, Chiapas","graphicIdx":3,"graphicPart":null,"startSec":60.47,"durSec":15.11,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":46,"subtitle":"Royal women shaped history too, from Lady Sak K'uk' to warrior queen Lady Six Sky. At Bonampak, bright painted murals burst with long horns, drums, and royal feasts."},{"id":"b5","label":"6. Power in Stone","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","caption":"Limestone pyramids, jade treasure, and carved stelae turned Maya cities into royal stages.","sourceTag":"Big Picture","sourceMeta":"Palenque Archaeological Zone, Mexico","graphicIdx":4,"graphicPart":null,"startSec":75.58,"durSec":16.52,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Step back across Palenque's quiet forest plaza! Towering pyramids, green jade masks, and tall stelae broadcast royal power across every rival kingdom."}]};
+    const TOUR_DATA = {"unitId":"ks2_maya_civilisation","lessonId":"lesson_2","stepNum":2,"stepTotal":6,"lessonIndex":1,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_maya_civilisation/l02_cinema.mp3?v=bb5f484d","durationSec":105.5,"beats":[{"id":"b0","label":"1. Rival City-States","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","caption":"Temple of the Inscriptions step-pyramid rising beside Palenque's lush hillside.","sourceTag":"Royal Pyramid","sourceMeta":"Palenque Archaeological Zone, Mexico","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.8,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between AD 250 and 900, Maya kingdoms never joined one single empire. How did kings and queens rule more than forty rival stone city-states?"},{"id":"b1","label":"2. Pakal's Hidden Tomb","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","caption":"Stepped limestone terraces leading up to the Temple of the Inscriptions at Palenque.","sourceTag":"Pyramid Steps","sourceMeta":"Palenque Archaeological Zone, Mexico","graphicIdx":0,"graphicPart":null,"startSec":13.8,"durSec":15.63,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":48,"originY":44,"subtitle":"Sunlit limestone terraces step skyward at Palenque beside lush green forest hills. Over forty Maya cities stayed rival kingdoms. Each obeyed a holy ruler called a K'uhul Ajaw."},{"id":"b2","label":"3. Holy Rulers Carved","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/maya_enthroned_ruler_painted_relief.jpg","caption":"Maya stucco relief showing an enthroned royal ruler receiving feathered headdress homage.","sourceTag":"Palace Carving","sourceMeta":"Palenque Museum Relief","graphicIdx":1,"graphicPart":null,"startSec":29.43,"durSec":21.59,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":46,"originY":42,"subtitle":"Rival capitals like Tikal and Palenque carved leaders into warm reddish stone panels. Crowned aged twelve, King Pakal ruled Palenque for sixty-eight years. Hidden stairs inside his pyramid guarded his tomb."},{"id":"b3","label":"4. Precious Green Jade","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/maya_jade_royal_earflares.jpg","caption":"Polished green Maya royal jade earflares symbolising water, young maize, and life.","sourceTag":"Royal Treasure","sourceMeta":"Classic Maya Jadework","graphicIdx":2,"graphicPart":null,"startSec":51.02,"durSec":18,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":50,"subtitle":"Rulers prized gleaming green jade even more than yellow gold. Polished earflares and quetzal plumes matched precious rain and fresh corn. When Pakal died, a green jade mask covered his face."},{"id":"b4","label":"5. Queens & Painted Courts","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/bonampak_painted_court_murals.jpg","caption":"Vivid royal court murals painted across plastered rooms at Bonampak.","sourceTag":"Court Mural","sourceMeta":"Bonampak Murals, Chiapas","graphicIdx":3,"graphicPart":null,"startSec":69.02,"durSec":19.1,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":54,"originY":46,"subtitle":"Royal women shaped kingdoms too, from Lady Sak K'uk' to warrior queen Lady Six Sky. Tall stone stelae told plaza crowds about royal wins. At Bonampak, bright murals show musicians with rattles, horns, and drums."},{"id":"b5","label":"6. Power in Stone","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg","caption":"Limestone pyramids, jade treasure, and carved stelae turned Maya cities into royal stages.","sourceTag":"Big Picture","sourceMeta":"Palenque Archaeological Zone, Mexico","graphicIdx":4,"graphicPart":null,"startSec":88.12,"durSec":17.38,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Across forty rival capitals, kings and queens ruled with grand stone display. Pakal's sixty-eight-year reign, green jade masks, and tall step-pyramids proved sacred royal power."}]};
     const QC = [{"q":"Were the Classic Maya united under one single emperor like ancient Rome?","opts":["Yes, one king ruled every rainforest city from Mexico City","No, over forty rival city-states had their own holy rulers","Yes, every town elected a parliament every five years"],"ans":1,"fb":"Spot on! Tikal, Calakmul, Palenque, and dozens more city-states competed as independent kingdoms."},{"q":"Why did Maya kings like Pakal prize green jade and wear jade masks?","opts":["Because jade shone like precious rainwater and green maize shoots","Because jade was softer and lighter than wooden beads","Because iron coins were banned in rainforest markets"],"ans":0,"fb":"Right answer! Green jade symbolised precious water and young maize plants, linking Pakal to eternal life."},{"q":"What do carved limestone stelae and Bonampak's painted walls prove about Maya courts?","opts":["Maya nobles lived in plain mud huts without music or statues","Maya cities banned painting and music completely","Powerful royal women also ruled, while palaces hosted music and feasts"],"ans":2,"fb":"Brilliant work! Stelae honour powerful queens like Lady Six Sky, while Bonampak murals burst with horns, drums, and royal dancers."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 

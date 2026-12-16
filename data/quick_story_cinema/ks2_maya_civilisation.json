@@ -1,6 +1,6 @@
 {
   "unitId": "ks2_maya_civilisation",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "lessonId": "lesson_1",
@@ -143,13 +143,13 @@
           "sourceTag": "Archaeological Site",
           "sourceMeta": "Tikal National Park, Guatemala",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Travel west across Central America between 2000 BC and AD 600. How did Maya families raise towering stone cities inside thick rainforest without metal tools or wheels?",
-          "ttsText": "Travel west across Central America between 2000 BC and 600 A D. How did Maya families raise towering stone cities inside thick rainforest without metal tools or wheels?"
+          "text": "Between 2000 BC and AD 600, Maya cities rose across Central America. How did builders raise tall stone temples inside thick rainforest without metal tools or wheels?",
+          "ttsText": "Between two thousand BC and AD six hundred, Maya cities rose across Central America. <short pause> How did builders raise tall stone temples inside thick rainforest without metal tools or wheels?"
         },
         {
           "id": "b1",
@@ -158,15 +158,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_maya_civilisation/assets/tikal_pyramids_above_rainforest.jpg",
-          "caption": "Zooming onto pale limestone temple roof combs above the Tikal jungle.",
-          "sourceTag": "Close Eye",
+          "caption": "Pale limestone temple roof combs rising above the Tikal jungle.",
+          "sourceTag": "Temple Focus",
           "sourceMeta": "Tikal National Park, Guatemala",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 60,
           "originY": 36,
-          "text": "Look closely above that sea of green treetops! <short pause> Pale limestone temple roofs soar high into the misty tropical sky at Tikal.",
-          "ttsText": "Look closely above that sea of green treetops! <short pause> Pale limestone temple roofs soar high into the misty tropical sky at Tee-KAHL."
+          "text": "Pale limestone roof combs soar above a green sea of treetops at Tikal. Without iron axes, masons shaped hard rock using flint chisels and volcanic obsidian. Three clever solutions turned dense jungle into bustling cities.",
+          "ttsText": "Pale limestone roof combs soar above a green sea of treetops at Tee-KAHL. <short pause> Without iron axes, masons shaped hard rock using flint chisels and volcanic obsidian. Three clever solutions turned dense jungle into bustling cities."
         },
         {
           "id": "b2",
@@ -183,8 +183,8 @@
           "driftScale": 1.13,
           "originX": 38,
           "originY": 56,
-          "text": "This map shows three contrasting zones across Mesoamerica. Traders carried sharp black volcanic obsidian from misty southern mountains down forest trails into lowland plazas.",
-          "ttsText": "This map shows three contrasting zones across Meh-zoh-ah-MEH-rih-kah. Traders carried sharp black volcanic obsidian from misty southern mountains down forest trails into lowland plazas."
+          "text": "Three contrasting Maya zones stretched across Mesoamerica. Traders carried sharp black obsidian and green jade from misty southern volcanoes. Trails linked those mountains to rainforest Tikal and flat Yucatán lowlands rich in sea salt.",
+          "ttsText": "Three contrasting Maya zones stretched across Meh-zoh-ah-MEH-rih-kah. <short pause> Traders carried sharp black obsidian and green jade from misty southern volcanoes. Trails linked those mountains to rainforest Tee-KAHL and flat Yoo-kah-TAHN lowlands rich in sea salt."
         },
         {
           "id": "b3",
@@ -201,8 +201,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 58,
-          "text": "Rain sank straight through porous limestone, leaving few surface rivers. Families collected cool water from deep cenote sinkholes and plastered underground chultun cisterns.",
-          "ttsText": "Rain sank straight through porous limestone, leaving few surface rivers. Families collected cool water from deep seh-NOH-tay sinkholes and plastered underground chool-TOON cisterns."
+          "text": "Tropical rain sank straight through porous limestone, leaving few surface rivers. Families collected cool water from deep natural cenote sinkholes. At Tikal, Maya engineers also plastered underground chultun rock cisterns to save monsoon rain.",
+          "ttsText": "Tropical rain sank straight through porous limestone, leaving few surface rivers. <short pause> Families collected cool water from deep natural seh-NOH-tay sinkholes. At Tee-KAHL, Maya engineers also plastered underground chool-TOON rock cisterns to save monsoon rain."
         },
         {
           "id": "b4",
@@ -219,8 +219,8 @@
           "driftScale": 1.13,
           "originX": 52,
           "originY": 48,
-          "text": "Near every home, Three Sisters gardens grew tall maize alongside climbing beans and shady squash. Harvests fed tens of thousands while Anglo-Saxon Britain raised small timber halls.",
-          "ttsText": "Near every home, Three Sisters gardens grew tall maize alongside climbing beans and shady squash. Harvests fed tens of thousands while Anglo-Saxon Britain raised small timber halls."
+          "text": "Near every home, Three Sisters gardens grew tall maize alongside climbing beans and broad squash. Rich harvests fed tens of thousands around AD 900. Across the ocean, Anglo-Saxon Britain still lived in smaller timber halls.",
+          "ttsText": "Near every home, Three Sisters gardens grew tall maize alongside climbing beans and broad squash. <short pause> Rich harvests fed tens of thousands around AD nine hundred. Across the ocean, Anglo-Saxon Britain still lived in smaller timber halls."
         },
         {
           "id": "b5",
@@ -237,8 +237,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across that jungle skyline now! <short pause> Smart cisterns, Three Sisters farming, and razor-sharp stone tools turned dense tropical forest into thriving capitals.",
-          "ttsText": "Pull back across that jungle skyline now! <short pause> Smart cisterns, Three Sisters farming, and razor-sharp stone tools turned dense tropical forest into thriving capitals."
+          "text": "Across Tikal's misty jungle skyline, Maya builders mastered forest life without metal or wheels. Saved cenote water, Three Sisters harvests, and stone chisels built gleaming capitals.",
+          "ttsText": "Across Tee-KAHL's misty jungle skyline, Maya builders mastered forest life without metal or wheels. <short pause> Saved seh-NOH-tay water, Three Sisters harvests, and stone chisels built gleaming capitals."
         }
       ],
       "quickCheck": [
@@ -403,13 +403,13 @@
           "sourceTag": "Royal Pyramid",
           "sourceMeta": "Palenque Archaeological Zone, Mexico",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step into Classic Maya kingdoms between AD 250 and 900. How did powerful kings and queens rule more than forty rival stone city-states?",
-          "ttsText": "Step into Classic Maya kingdoms between 250 and 900 A D. How did powerful kings and queens rule more than forty rival stone city-states?"
+          "text": "Between AD 250 and 900, Maya kingdoms never joined one single empire. How did kings and queens rule more than forty rival stone city-states?",
+          "ttsText": "Between AD two fifty and nine hundred, Maya kingdoms never joined one single empire. <short pause> How did kings and queens rule more than forty rival stone city-states?"
         },
         {
           "id": "b1",
@@ -418,15 +418,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
-          "caption": "Close view of the terraced limestone steps leading to Pakal's buried tomb.",
-          "sourceTag": "Close Eye",
+          "caption": "Stepped limestone terraces leading up to the Temple of the Inscriptions at Palenque.",
+          "sourceTag": "Pyramid Steps",
           "sourceMeta": "Palenque Archaeological Zone, Mexico",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 48,
           "originY": 44,
-          "text": "Climb those sunlit stone terraces at Palenque! <short pause> Hidden beneath this very step-pyramid waited King Pakal's secret limestone stairway and buried tomb.",
-          "ttsText": "Climb those sunlit stone terraces at Pah-LEN-kay! <short pause> Hidden beneath this very step-pyramid waited King Pah-KAHL's secret limestone stairway and buried tomb."
+          "text": "Sunlit limestone terraces step skyward at Palenque beside lush green forest hills. Over forty Maya cities stayed rival kingdoms. Each obeyed a holy ruler called a K'uhul Ajaw.",
+          "ttsText": "Sunlit limestone terraces step skyward at Pah-LEN-kay beside lush green forest hills. <short pause> Over forty Maya cities stayed rival kingdoms. Each obeyed a holy ruler called a Koo-hool ah-HOW."
         },
         {
           "id": "b2",
@@ -443,8 +443,8 @@
           "driftScale": 1.13,
           "originX": 46,
           "originY": 42,
-          "text": "Unlike Rome, the Maya never joined one empire. Rival capitals like Tikal and Palenque obeyed holy rulers like Pakal, who was crowned at twelve and ruled sixty-eight years.",
-          "ttsText": "Unlike Rome, the Maya never joined one empire. Rival capitals like Tee-KAHL and Pah-LEN-kay obeyed holy rulers like Pah-KAHL, who was crowned at twelve and ruled sixty-eight years."
+          "text": "Rival capitals like Tikal and Palenque carved leaders into warm reddish stone panels. Crowned aged twelve, King Pakal ruled Palenque for sixty-eight years. Hidden stairs inside his pyramid guarded his tomb.",
+          "ttsText": "Rival capitals like Tee-KAHL and Pah-LEN-kay carved leaders into warm reddish stone panels. <short pause> Crowned aged twelve, King Pah-KAHL ruled Pah-LEN-kay for sixty-eight years. Hidden stairs inside his pyramid guarded his tomb."
         },
         {
           "id": "b3",
@@ -461,8 +461,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 50,
-          "text": "Rulers prized gleaming green jade more than gold because green matched rainwater and fresh corn. When Pakal died, a shimmering jade mosaic mask covered his face.",
-          "ttsText": "Rulers prized gleaming green jade more than gold because green matched rainwater and fresh corn. When Pah-KAHL died, a shimmering jade mosaic mask covered his face."
+          "text": "Rulers prized gleaming green jade even more than yellow gold. Polished earflares and quetzal plumes matched precious rain and fresh corn. When Pakal died, a green jade mask covered his face.",
+          "ttsText": "Rulers prized gleaming green jade even more than yellow gold. <short pause> Polished earflares and ket-ZAHL plumes matched precious rain and fresh corn. When Pah-KAHL died, a green jade mask covered his face."
         },
         {
           "id": "b4",
@@ -479,8 +479,8 @@
           "driftScale": 1.13,
           "originX": 54,
           "originY": 46,
-          "text": "Royal women shaped history too, from Lady Sak K'uk' to warrior queen Lady Six Sky. At Bonampak, bright painted murals burst with long horns, drums, and royal feasts.",
-          "ttsText": "Royal women shaped history too, from Lady Sahk Kook to warrior queen Lady Six Sky. At Bon-ahm-PAHK, bright painted murals burst with long horns, drums, and royal feasts."
+          "text": "Royal women shaped kingdoms too, from Lady Sak K'uk' to warrior queen Lady Six Sky. Tall stone stelae told plaza crowds about royal wins. At Bonampak, bright murals show musicians with rattles, horns, and drums.",
+          "ttsText": "Royal women shaped kingdoms too, from Lady Sahk Kook to warrior queen Lady Six Sky. <short pause> Tall stone STEE-lee told plaza crowds about royal wins. At Bon-ahm-PAHK, bright murals show musicians with rattles, horns, and drums."
         },
         {
           "id": "b5",
@@ -497,8 +497,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back across Palenque's quiet forest plaza! <short pause> Towering pyramids, green jade masks, and tall stelae broadcast royal power across every rival kingdom.",
-          "ttsText": "Step back across Pah-LEN-kay's quiet forest plaza! <short pause> Towering pyramids, green jade masks, and tall STEE-lee broadcast royal power across every rival kingdom."
+          "text": "Across forty rival capitals, kings and queens ruled with grand stone display. Pakal's sixty-eight-year reign, green jade masks, and tall step-pyramids proved sacred royal power.",
+          "ttsText": "Across forty rival capitals, kings and queens ruled with grand stone display. <short pause> Pah-KAHL's sixty-eight-year reign, green jade masks, and tall step-pyramids proved sacred royal power."
         }
       ],
       "quickCheck": [
@@ -663,13 +663,13 @@
           "sourceTag": "Observatory",
           "sourceMeta": "Chichén Itzá Archaeological Site",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Gaze up at the night sky between AD 300 and 900. Why were Maya writers, mathematicians, and astronomers centuries ahead of medieval Europe?",
-          "ttsText": "Gaze up at the night sky between 300 and 900 A D. Why were Maya writers, mathematicians, and astronomers centuries ahead of medieval Europe?"
+          "text": "Between AD 300 and 900, Maya scholars mapped stars and numbers with sharp skill. Why were their writers, maths thinkers, and sky-watchers ahead of medieval Europe?",
+          "ttsText": "Between AD three hundred and nine hundred, Maya scholars mapped stars and numbers with sharp skill. <short pause> Why were their writers, maths thinkers, and sky-watchers ahead of medieval Europe?"
         },
         {
           "id": "b1",
@@ -678,15 +678,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg",
-          "caption": "Close-up of the upper viewing chamber and narrow window slits atop El Caracol.",
-          "sourceTag": "Close Eye",
+          "caption": "Upper stone dome and narrow viewing slits atop El Caracol at Chichén Itzá.",
+          "sourceTag": "Observatory Dome",
           "sourceMeta": "Chichén Itzá Archaeological Site",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 48,
           "originY": 42,
-          "text": "Zoom onto that round stone snail-shell tower! <short pause> Without glass telescopes, Maya sky-watchers peered through narrow window slits at bright planet Venus.",
-          "ttsText": "Zoom onto that round stone snail-shell tower! <short pause> Without glass telescopes, Maya sky-watchers peered through narrow window slits at bright planet Venus."
+          "text": "El Caracol's round stone tower curves upward like a snail shell at Chichén Itzá. Without glass lenses, Maya sky-watchers peered through narrow window slits at bright Venus. Below, scribes wrote over eight hundred signs and counted with zero.",
+          "ttsText": "El Cah-rah-KOHL's round stone tower curves upward like a snail shell at Chee-CHEN Eet-ZAH. <short pause> Without glass lenses, Maya sky-watchers peered through narrow window slits at bright Venus. Below, scribes wrote over eight hundred signs and counted with zero."
         },
         {
           "id": "b2",
@@ -703,8 +703,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "text": "Maya scribes read over eight hundred detailed hieroglyphs! Each square glyph block blended sounds and pictures to record royal history in stone.",
-          "ttsText": "Maya scribes read over eight hundred detailed hieroglyphs! Each square glyph block blended sounds and pictures to record royal history in stone."
+          "text": "Skilled scribes mastered over eight hundred square hieroglyphs mixing sounds and pictures. At Copán, carvers chiselled 2,000 signs across sixty-three stone steps. On soft beaten fig bark, writers painted folding books with fine turkey quills.",
+          "ttsText": "Skilled scribes mastered over eight hundred square hieroglyphs mixing sounds and pictures. <short pause> At Koh-PAHN, carvers chiselled two thousand signs across sixty-three stone steps. On soft beaten fig bark, writers painted folding books with fine turkey quills."
         },
         {
           "id": "b3",
@@ -713,7 +713,7 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/units/ks2_maya_civilisation/assets/maya_number_calendar_system_ks2.png",
-          "caption": "Maya base-20 number bars, dots, and shell zero compared with Roman numerals.",
+          "caption": "Maya base-20 chart showing shell zero (0), pebble dot (1), wooden bar (5), and twin calendars.",
           "sourceTag": "Number Diagram",
           "sourceMeta": "HistoryStep Number Reference Plate",
           "graphicIdx": 2,
@@ -721,8 +721,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 48,
-          "text": "Counting in base twenty, scholars invented place-value zero all on their own! Stacking a carved shell for zero with dots and bars solved giant star sums.",
-          "ttsText": "Counting in base twenty, scholars invented place-value zero all on their own! Stacking a carved shell for zero with dots and bars solved giant star sums."
+          "text": "While Europe used clunky Roman letters without zero, Maya scholars invented zero on their own. Counting in groups of twenty, they drew three crisp marks. A shell meant zero, a dot meant one, and a bar meant five.",
+          "ttsText": "While Europe used clunky Roman letters without zero, Maya scholars invented zero on their own. <short pause> Counting in groups of twenty, they drew three crisp marks. A shell meant zero, a dot meant one, and a bar meant five."
         },
         {
           "id": "b4",
@@ -739,8 +739,8 @@
           "driftScale": 1.13,
           "originX": 56,
           "originY": 56,
-          "text": "Using fine turkey quills, scribes painted astronomy onto accordion-folded fig-bark codices. Their twin 260-day and 365-day calendars meshed together like two giant cogwheels.",
-          "ttsText": "Using fine turkey quills, scribes painted astronomy onto accordion-folded fig-bark codices. Their twin 260-day and 365-day calendars meshed together like two giant cogwheels."
+          "text": "Painted fig-bark codices tracked eclipses, bright Venus, and exact planting weeks. Two toothed calendars turned side by side like clever cogwheels. The 260-day sacred wheel and 365-day farming year met every fifty-two years.",
+          "ttsText": "Painted fig-bark codices tracked eclipses, bright Venus, and exact planting weeks. <short pause> Two toothed calendars turned side by side like clever cogwheels. The two hundred and sixty-day sacred wheel and three hundred and sixty-five-day farming year met every fifty-two years."
         },
         {
           "id": "b5",
@@ -757,8 +757,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across Chichén Itzá's treetops! <short pause> Full hieroglyphic writing, independent zero, and exact sky calendars made Maya cities gleaming centres of science.",
-          "ttsText": "Pull back across Chee-CHEN Eet-ZAH's treetops! <short pause> Full hieroglyphic writing, independent zero, and exact sky calendars made Maya cities gleaming centres of science."
+          "text": "At Chichén Itzá and beyond, Maya scholars turned bark and stone into lasting science. Over eight hundred glyphs, a shell for zero, and twin calendars tracked the skies.",
+          "ttsText": "At Chee-CHEN Eet-ZAH and beyond, Maya scholars turned bark and stone into lasting science. <short pause> Over eight hundred glyphs, a shell for zero, and twin calendars tracked the skies."
         }
       ],
       "quickCheck": [
@@ -930,13 +930,13 @@
           "sourceTag": "Ball Court",
           "sourceMeta": "Chichén Itzá Archaeological Site",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Walk through a bustling Maya city between AD 600 and 900. What did ordinary families cook, buy in plaza markets, and cheer in stone arenas?",
-          "ttsText": "Walk through a bustling Maya city between 600 and 900 A D. What did ordinary families cook, buy in plaza markets, and cheer in stone arenas?"
+          "text": "Step inside a busy Maya city between AD 600 and 900. What did ordinary families cook at dawn, buy in plaza markets, and cheer in stone courts?",
+          "ttsText": "Step inside a busy Maya city between AD six hundred and nine hundred. <short pause> What did ordinary families cook at dawn, buy in plaza markets, and cheer in stone courts?"
         },
         {
           "id": "b1",
@@ -946,14 +946,14 @@
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg",
           "caption": "Steep limestone walls and upper temple of the Great Ball Court.",
-          "sourceTag": "Close Eye",
+          "sourceTag": "Ball Court Walls",
           "sourceMeta": "Chichén Itzá Archaeological Site",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 34,
           "originY": 42,
-          "text": "Look up at that towering stone wall! <short pause> Cheering crowds watched Pok-ta-Pok athletes bounce a heavy four-kilogram rubber ball using padded hips, never hands or feet.",
-          "ttsText": "Look up at that towering stone wall! <short pause> Cheering crowds watched Pohk-tah-POHK athletes bounce a heavy four-kilogram rubber ball using padded hips, never hands or feet."
+          "text": "High limestone walls frame the Great Ball Court at Chichén Itzá. Roaring crowds watched Pok-ta-Pok athletes bounce a heavy four-kilogram rubber ball. Players used padded hips, never hands or feet.",
+          "ttsText": "High limestone walls frame the Great Ball Court at Chee-CHEN Eet-ZAH. <short pause> Roaring crowds watched Pohk-tah-POHK athletes bounce a heavy four-kilogram rubber ball. Players used padded hips, never hands or feet."
         },
         {
           "id": "b2",
@@ -970,8 +970,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 74,
-          "text": "Every dawn began beside rough volcanic stone metates like these. Soaking maize in chalky limewater unlocked vital vitamins before stone rollers ground warm tortilla dough.",
-          "ttsText": "Every dawn began beside rough volcanic stone meh-TAH-tays like these. Soaking maize in chalky limewater unlocked vital vitamins before stone rollers ground warm tortilla dough."
+          "text": "Every Maya dawn began beside rough volcanic stone metates. Cooks soaked dried maize kernels overnight in chalky limewater to unlock key vitamins. Stone rollers then ground soft dough for warm hearth tortillas.",
+          "ttsText": "Every Maya dawn began beside rough volcanic stone meh-TAH-tays. <short pause> Cooks soaked dried maize kernels overnight in chalky limewater to unlock key vitamins. Stone rollers then ground soft dough for warm hearth tortillas."
         },
         {
           "id": "b3",
@@ -988,8 +988,8 @@
           "driftScale": 1.13,
           "originX": 48,
           "originY": 56,
-          "text": "Out in shaded market squares, dried cacao beans worked just like pocket money! Ten beans bought a plump rabbit, while human porters hauled salt and jade.",
-          "ttsText": "Out in shaded market squares, dried kah-KOW beans worked just like pocket money! Ten beans bought a plump rabbit, while human porters hauled salt and jade."
+          "text": "In shaded plazas, dried cacao beans served as real pocket money. Ten beans bought a plump rabbit, while one hundred bought a turkey. Without wheels or horses, strong porters hauled salt and green jade.",
+          "ttsText": "In shaded plazas, dried kah-KOW beans served as real pocket money. <short pause> Ten beans bought a plump rabbit, while one hundred bought a turkey. Without wheels or horses, strong porters hauled salt and green jade."
         },
         {
           "id": "b4",
@@ -1006,8 +1006,8 @@
           "driftScale": 1.13,
           "originX": 50,
           "originY": 58,
-          "text": "At royal feasts, servants poured roasted cacao into tall carved pottery cups. Far from sweet modern bars, Maya chocolate tasted wonderfully bitter and foamy with spice!",
-          "ttsText": "At royal feasts, servants poured roasted kah-KOW into tall carved pottery cups. Far from sweet modern bars, Maya chocolate tasted wonderfully bitter and foamy with spice!"
+          "text": "At royal feasts, servants poured roasted cacao from tall carved pottery cups. Far from sweet modern chocolate bars, this drink tasted bitter, spicy, and foamy. Carved glyphs even named each noble cup owner.",
+          "ttsText": "At royal feasts, servants poured roasted kah-KOW from tall carved pottery cups. <short pause> Far from sweet modern chocolate bars, this drink tasted bitter, spicy, and foamy. Carved glyphs even named each noble cup owner."
         },
         {
           "id": "b5",
@@ -1024,8 +1024,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step back along that Great Ball Court floor! <short pause> Dawn metate kitchens, cacao-bean markets, and thrilling Pok-ta-Pok games wove everyday Maya towns together.",
-          "ttsText": "Step back along that Great Ball Court floor! <short pause> Dawn meh-TAH-tay kitchens, kah-KOW-bean markets, and thrilling Pohk-tah-POHK games wove everyday Maya towns together."
+          "text": "Dawn metate kitchens, cacao-bean markets, and thrilling Pok-ta-Pok games wove everyday Maya life together. Clever food, long-distance trade, and sacred sport kept cities thriving.",
+          "ttsText": "Dawn meh-TAH-tay kitchens, kah-KOW-bean markets, and thrilling Pohk-tah-POHK games wove everyday Maya life together. <short pause> Clever food, long-distance trade, and sacred sport kept cities thriving."
         }
       ],
       "quickCheck": [
@@ -1197,13 +1197,13 @@
           "sourceTag": "Sacred Plaza",
           "sourceMeta": "Chichén Itzá Archaeological Site",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "text": "Stand in northern Yucatán between AD 600 and 1200. How did Maya beliefs about maize gods, rain caves, and the sun shape giant stone temples?",
-          "ttsText": "Stand in northern Yoo-kah-TAHN between 600 and 1200 A D. How did Maya beliefs about maize gods, rain caves, and the sun shape giant stone temples?"
+          "ttsText": "Stand in northern Yoo-kah-TAHN between AD six hundred and twelve hundred. <short pause> How did Maya beliefs about maize gods, rain caves, and the sun shape giant stone temples?"
         },
         {
           "id": "b1",
@@ -1212,15 +1212,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/images/upgraded/ks2-world/maya_l5_banner_temple_of_warriors_columns.jpg",
-          "caption": "Zooming along carved limestone colonnade columns beside Chichén Itzá's temple stairs.",
-          "sourceTag": "Close Eye",
+          "caption": "Carved limestone colonnade columns standing beside Chichén Itzá's temple stairs.",
+          "sourceTag": "Colonnade Focus",
           "sourceMeta": "Chichén Itzá Archaeological Site",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 42,
           "originY": 62,
-          "text": "Look along those tidy rows of limestone pillars at Chichén Itzá! <short pause> Huge roofed colonnades once sheltered crowds gathering beside gleaming painted pyramids.",
-          "ttsText": "Look along those tidy rows of limestone pillars at Chee-CHEN Eet-ZAH! <short pause> Huge roofed colonnades once sheltered crowds gathering beside gleaming painted pyramids."
+          "text": "Neat rows of carved limestone pillars stand in silent lines beside Chichén Itzá's temple stairs. Roofed colonnades once sheltered crowds at sacred feasts. Every temple turned Maya faith and seasons into stone.",
+          "ttsText": "Neat rows of carved limestone pillars stand in silent lines beside Chee-CHEN Eet-ZAH's temple stairs. <short pause> Roofed colonnades once sheltered crowds at sacred feasts. Every temple turned Maya faith and seasons into stone."
         },
         {
           "id": "b2",
@@ -1237,8 +1237,8 @@
           "driftScale": 1.13,
           "originX": 44,
           "originY": 48,
-          "text": "Sacred Popol Vuh tales taught that gods made humans from maize dough and Hero Twins braved Xibalba. At Kabah, stacked Chaac masks begged for monsoon rain.",
-          "ttsText": "Sacred Poh-pohl VOO tales taught that gods made humans from maize dough and Hero Twins braved Shee-BAHL-bah. At Kah-BAH, stacked CHAHK masks begged for monsoon rain."
+          "text": "Sacred Popol Vuh tales taught that gods made people from golden maize dough. Hero Twins outwitted dark Xibalba lords. Priests burned sweet incense in caves while Kabah's Chaac masks pleaded for rain.",
+          "ttsText": "Sacred Poh-pohl VOO tales taught that gods made people from golden maize dough. <short pause> Hero Twins outwitted dark Shee-BAHL-bah lords. Priests burned sweet incense in caves while Kah-BAH's CHAHK masks pleaded for rain."
         },
         {
           "id": "b3",
@@ -1255,8 +1255,8 @@
           "driftScale": 1.13,
           "originX": 28,
           "originY": 66,
-          "text": "Wait until spring or autumn equinox! Four stairs of 91 steps plus one top platform equal 365, and seven sunlit triangles glide down the stone.",
-          "ttsText": "Wait until spring or autumn equinox! Four stairs of 91 steps plus one top platform equal 365, and seven sunlit triangles glide down the stone."
+          "text": "At Chichén Itzá, builders designed El Castillo as a giant solar clock. Four staircases of 91 steps plus 1 top temple equal 365 days. Priests tracked exact sowing weeks from its summit.",
+          "ttsText": "At Chee-CHEN Eet-ZAH, builders designed El Kahs-TEE-yoh as a giant solar clock. <short pause> Four staircases of ninety-one steps plus one top temple equal three hundred and sixty-five days. Priests tracked exact sowing weeks from its summit."
         },
         {
           "id": "b4",
@@ -1273,8 +1273,8 @@
           "driftScale": 1.13,
           "originX": 32,
           "originY": 38,
-          "text": "Right at the bottom, golden light meets these open stone jaws of feathered serpent god Kukulkan! Priests knew exact maize-planting and harvest days had arrived.",
-          "ttsText": "Right at the bottom, golden light meets these open stone jaws of feathered serpent god Koo-kool-KAHN! Priests knew exact maize-planting and harvest days had arrived."
+          "text": "Each March and September equinox, afternoon sun casts seven bright triangles down the stairs. Golden light joins the carved stone jaws of serpent god Kukulkan below. Crowds gathered with vivid Maya Blue gifts.",
+          "ttsText": "Each March and September equinox, afternoon sun casts seven bright triangles down the stairs. <short pause> Golden light joins the carved stone jaws of serpent god Koo-kool-KAHN below. Crowds gathered with vivid Maya Blue gifts."
         },
         {
           "id": "b5",
@@ -1291,8 +1291,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across Chichén Itzá's sun-baked stone courtyard! <short pause> Carved rain masks, cave prayers, and 365-step pyramids welded Maya religion onto exact solar science.",
-          "ttsText": "Pull back across Chee-CHEN Eet-ZAH's sun-baked stone courtyard! <short pause> Carved rain masks, cave prayers, and 365-step pyramids welded Maya religion onto exact solar science."
+          "text": "Popol Vuh stories, carved rain-god masks, and 365-step pyramids united faith with solar science. Maya builders etched their sacred calendar straight into living limestone.",
+          "ttsText": "Poh-pohl VOO stories, carved rain-god masks, and three-hundred-and-sixty-five-step pyramids united faith with solar science. <short pause> Maya builders etched their sacred calendar straight into living limestone."
         }
       ],
       "quickCheck": [
@@ -1464,13 +1464,13 @@
           "sourceTag": "Living Landscape",
           "sourceMeta": "Lake Atitlán, Guatemalan Highlands",
           "graphicIdx": 0,
-          "pauseBeforeSec": 0.55,
-          "pauseAfterSec": 0.65,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Journey from AD 800 right to the present day. Why did southern Maya jungle cities empty around AD 900, and why is calling them vanished totally wrong?",
-          "ttsText": "Journey from 800 A D right to the present day. Why did southern Maya jungle cities empty around 900 A D, and why is calling them vanished totally wrong?"
+          "text": "Travel from AD 800 right through to today. Why did southern jungle cities empty around AD 900, yet the Maya people never vanished?",
+          "ttsText": "Travel from AD eight hundred right through to today. <short pause> Why did southern jungle cities empty around AD nine hundred, yet the Maya people never vanished?"
         },
         {
           "id": "b1",
@@ -1479,15 +1479,15 @@
           "voiceKey": "ks2_storyteller_female",
           "style": "warm, bright, expressive British primary-school history storyteller speaking clearly at a lively, friendly pace for 7-to-11-year-olds",
           "image": "/images/upgraded/ks2-world/maya_l6_banner_lake_atitlan_maya_highlands.jpg",
-          "caption": "Zooming across blue Lake Atitlán toward the misty volcanic cone beyond.",
-          "sourceTag": "Close Eye",
+          "caption": "Blue Lake Atitlán stretching toward a misty volcanic peak in Guatemala.",
+          "sourceTag": "Highland Lake",
           "sourceMeta": "Lake Atitlán, Guatemalan Highlands",
           "graphicIdx": 0,
           "scale": 1.56,
           "originX": 54,
           "originY": 40,
-          "text": "Look across misty Lake Atitlán towards that tall volcano! <short pause> Highland Maya communities still live around these blue waters today, farming maize just like their ancestors.",
-          "ttsText": "Look across misty Lake Ah-teet-LAHN towards that tall volcano! <short pause> Highland Maya communities still live around these blue waters today, farming maize just like their ancestors."
+          "text": "Blue Lake Atitlán gleams beneath tall volcanic peaks in the Guatemalan highlands. Over 7 million Maya people still thrive across five countries today. Calling them vanished is completely wrong.",
+          "ttsText": "Blue Lake Ah-teet-LAHN gleams beneath tall volcanic peaks in the Guatemalan highlands. <short pause> Over seven million Maya people still thrive across five countries today. Calling them vanished is completely wrong."
         },
         {
           "id": "b2",
@@ -1504,8 +1504,8 @@
           "driftScale": 1.13,
           "originX": 22,
           "originY": 42,
-          "text": "Around AD 800 to 950, families steadily walked away from southern Tikal and Palenque. Ancient snail shells show severe drought mixed with tree cutting and rival wars.",
-          "ttsText": "Around 800 to 950 A D, families steadily walked away from southern Tee-KAHL and Pah-LEN-kay. Ancient snail shells show severe drought mixed with tree cutting and rival wars."
+          "text": "Between AD 800 and 950, families steadily left southern capitals like Tikal. Lake-mud snail shells prove severe droughts parched crops. Tree cutting for plaster and rival city wars worsened the crisis.",
+          "ttsText": "Between AD eight hundred and nine fifty, families steadily left southern capitals like Tee-KAHL. <short pause> Lake-mud snail shells prove severe droughts parched crops. Tree cutting for plaster and rival city wars worsened the crisis."
         },
         {
           "id": "b3",
@@ -1522,8 +1522,8 @@
           "driftScale": 1.13,
           "originX": 34,
           "originY": 34,
-          "text": "Crucially, Maya people never disappeared! Families moved north to cliffside Tulum, where busy sea-canoe traders thrived until Spanish invasions arrived in the 1500s.",
-          "ttsText": "Crucially, Maya people never disappeared! Families moved north to cliffside Too-LOOM, where busy sea-canoe traders thrived until Spanish invasions arrived in the 1500s."
+          "text": "Northern towns with deep cenotes boomed instead from AD 950 to 1520. Cliffside Tulum welcomed trading sea canoes packed with salt and cotton. Later, island Maya fiercely resisted Spanish troops until 1697.",
+          "ttsText": "Northern towns with deep seh-NOH-tays boomed instead from AD nine fifty to fifteen twenty. <short pause> Cliffside Too-LOOM welcomed trading sea canoes packed with salt and cotton. Later, island Maya fiercely resisted Spanish troops until sixteen ninety-seven."
         },
         {
           "id": "b4",
@@ -1540,8 +1540,8 @@
           "driftScale": 1.13,
           "originX": 66,
           "originY": 72,
-          "text": "Even after conquest, Maya resistance held out on lake islands until 1697. Today over seven million Maya speak thirty Mayan languages and weave bright huipil blouses.",
-          "ttsText": "Even after conquest, Maya resistance held out on lake islands until 1697. Today over seven million Maya speak thirty Mayan languages and weave bright wee-PEEL blouses."
+          "text": "Today, over seven million Maya proudly keep ancient customs alive. Families speak more than thirty Mayan tongues, helping modern scholars read old glyphs. Weavers craft bright huipil blouses on backstrap looms.",
+          "ttsText": "Today, over seven million Maya proudly keep ancient customs alive. <short pause> Families speak more than thirty Mayan tongues, helping modern scholars read old glyphs. Weavers craft bright wee-PEEL blouses on backstrap looms."
         },
         {
           "id": "b5",
@@ -1558,8 +1558,8 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Pull back across Lake Atitlán's shining valley! <short pause> Southern jungle capitals fell quiet, yet living Maya communities proudly keep their languages, farming, and heritage alive today.",
-          "ttsText": "Pull back across Lake Ah-teet-LAHN's shining valley! <short pause> Southern jungle capitals fell quiet, yet living Maya communities proudly keep their languages, farming, and heritage alive today."
+          "text": "Drought, lost trees, and war emptied southern plazas between AD 800 and 950. Northern ports thrived until 1697, and seven million Maya flourish today.",
+          "ttsText": "Drought, lost trees, and war emptied southern plazas between AD eight hundred and nine fifty. <short pause> Northern ports thrived until sixteen ninety-seven, and seven million Maya flourish today."
         }
       ],
       "quickCheck": [

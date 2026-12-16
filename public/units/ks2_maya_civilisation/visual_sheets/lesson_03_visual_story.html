@@ -301,6 +301,58 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
       min-height: 44px; overflow: hidden; padding: 2px 20px;
@@ -494,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -585,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">El Caracol, the round stone astronomical tower at Chichén Itzá.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openQuickCheck()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickCheck();}" aria-label="60 second Quick Check">
+                <span class="efs-badge">★ KEY STORY TAKEAWAY</span>
+                <div class="efs-stem">Maya scholars created over 800 hieroglyphs, painted fig-bark codices, independently invented place-value zero, and tracked Venus to run interlocking calendars.</div>
+                <div class="efs-signpost">← Use the verdict cards on the left to test your memory</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openQuickCheck();">⚡ Try 60s Quick Check →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -609,7 +672,7 @@
         <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
           <div class="scrub-fill" id="scrub-fill"></div>
         </div>
-        <span class="scrub-meta" id="scrub-meta">0:00 / 1:27</span>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:51</span>
       </div>
 
       <div class="hrh-cinema-bar-wrap">
@@ -679,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_actions","badge":"Scholars & Stars","date":"c. AD 300–900","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">THREE SCIENTIFIC BREAKTHROUGHS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Centuries Ahead<\/div>\n          <div class=\"sg-hero-sub\">Writing, maths, and star-gazing made cities <strong class=\"sg-em\">centres of science<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · FULL WRITING<\/div>\n                <div class=\"sg-action-title\">800+ Syllabic Hieroglyphs<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Carved stelae and accordion-folded <strong class=\"sg-em\">fig-bark codices<\/strong> recorded history<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · BASE-20 ZERO<\/div>\n                <div class=\"sg-action-title\">Shell = 0, Dot = 1, Bar = 5<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Invented <strong class=\"sg-em\">place-value zero<\/strong> without any contact from Europe or Asia<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"hero_bullets","badge":"Stone & Bark Books","date":"800+ Glyphs","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HOW SCRIBES WROTE<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">800+ Glyphs<\/div>\n          <div class=\"sg-hero-sub\">Full writing combined spoken syllables and picture signs<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Carved History:<\/strong> Copán's sixty-three steps held over <strong class=\"sg-em\">2,000 stone glyphs<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Turkey-Quill Codices:<\/strong> beaten <strong class=\"sg-em\">fig-tree bark<\/strong> folded like concertinas<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Maths Comparison","date":"Zero Invented","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MAYA BASE-20 MATHS<\/div>\n          <div class=\"sg-title\">Independent Place-Value Zero<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Carved <strong class=\"sg-em\">shell (0), pebble dot (1), and bar (5)<\/strong> solved giant sky sums<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">VS<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MEDIEVAL EUROPE<\/div>\n          <div class=\"sg-title\" style=\"color:#7dd3fc;\">Roman Numerals Without Zero<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Letters like XLIV had <strong class=\"sg-em\">no zero digit<\/strong>, making big sums much slower<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Twin Calendars","date":"52-Year Sync","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">260-DAY &amp; 365-DAY WHEELS<\/div>\n        <div class=\"sg-title\">Sacred Tzolk'in &amp; Solar Haab'<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Tracked eclipses and <strong class=\"sg-em\">planet Venus<\/strong> from narrow tower slits<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EXACT TIMETABLE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Matched Planting &amp; Royal Dates<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Two toothed wheels aligned on the <strong class=\"sg-em\">same day every 52 years<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WRITING<\/div>\n                <div class=\"sg-tri-title\">800+ Glyphs &amp; Bark Books<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Full script captured spoken Maya words in <strong class=\"sg-em\">stone and fig bark<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">800+ SIGNS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MATHEMATICS<\/div>\n                <div class=\"sg-tri-title\">Zero Invented Independently<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Shells, dots, and bars powered <strong class=\"sg-em\">base-20 sky calculations<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">SHELL = 0<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ASTRONOMY<\/div>\n                <div class=\"sg-tri-title\">Twin Calendars Tracked Venus<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">El Caracol timed eclipses and <strong class=\"sg-em\">farming seasons accurately<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">EXACT SKY<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Maya scholars created over 800 hieroglyphs, painted fig-bark codices, independently invented place-value zero, and tracked Venus to run interlocking calendars.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_actions","badge":"Scholars & Stars","date":"c. AD 300–900","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">THREE SCIENTIFIC BREAKTHROUGHS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">Centuries Ahead<\/div>\n          <div class=\"sg-hero-sub\">Writing, maths, and star-gazing made cities <strong class=\"sg-em\">centres of science<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">1 · FULL WRITING<\/div>\n                <div class=\"sg-action-title\">800+ Syllabic Hieroglyphs<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Carved stelae and accordion-folded <strong class=\"sg-em\">fig-bark codices<\/strong> recorded history<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · BASE-20 ZERO<\/div>\n                <div class=\"sg-action-title\">Shell = 0, Dot = 1, Bar = 5<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Invented <strong class=\"sg-em\">place-value zero<\/strong> without any contact from Europe or Asia<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"hero_bullets","badge":"Stone & Bark Books","date":"800+ Glyphs","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">HOW SCRIBES WROTE<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">800+ Glyphs<\/div>\n          <div class=\"sg-hero-sub\">Full writing combined spoken syllables and picture signs<\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Carved History:<\/strong> Copán's sixty-three steps held over <strong class=\"sg-em\">2,000 stone glyphs<\/strong><\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Turkey-Quill Codices:<\/strong> beaten <strong class=\"sg-em\">fig-tree bark<\/strong> folded like concertinas<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"Maths Comparison","date":"Zero Invented","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MAYA BASE-20 MATHS<\/div>\n          <div class=\"sg-title\">Independent Place-Value Zero<\/div>\n          <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Carved <strong class=\"sg-em\">shell (0), pebble dot (1), and bar (5)<\/strong> solved giant sky sums<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">VS<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">MEDIEVAL EUROPE<\/div>\n          <div class=\"sg-title\" style=\"color:#7dd3fc;\">Roman Numerals Without Zero<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Letters like XLIV had <strong class=\"sg-em\">no zero digit<\/strong>, making big sums much slower<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Twin Calendars","date":"52-Year Sync","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">260-DAY &amp; 365-DAY WHEELS<\/div>\n        <div class=\"sg-title\">Sacred Tzolk'in &amp; Solar Haab'<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Tracked eclipses and <strong class=\"sg-em\">planet Venus<\/strong> from narrow tower slits<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">EXACT TIMETABLE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Matched Planting &amp; Royal Dates<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Two toothed wheels aligned on the <strong class=\"sg-em\">same day every 52 years<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WRITING<\/div>\n                <div class=\"sg-tri-title\">800+ Glyphs &amp; Bark Books<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">Full script captured spoken Maya words in <strong class=\"sg-em\">stone and fig bark<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">800+ SIGNS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">MATHEMATICS<\/div>\n                <div class=\"sg-tri-title\">Zero Invented Independently<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Shells, dots, and bars powered <strong class=\"sg-em\">base-20 sky calculations<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">SHELL = 0<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">ASTRONOMY<\/div>\n                <div class=\"sg-tri-title\">Twin Calendars Tracked Venus<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">El Caracol timed eclipses and <strong class=\"sg-em\">farming seasons accurately<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">EXACT SKY<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c. AD 300–900","num":"800+ Glyphs & Fig-Bark Books","lbl":"2,000+ Stairway Glyphs & Accordion Codices","img":"/units/ks2_maya_civilisation/assets/copan_hieroglyphic_stairway_stela.jpg","html":"Maya scribes combined over <strong>800 hieroglyphs<\/strong> to carve stone stelae and Copán's 63-step stairway. Using turkey-quill brushes, they painted accordion-folded <strong>fig-bark codices<\/strong> like the <strong>Dresden Codex<\/strong>."},{"beatIdx":3,"date":"c. AD 350–900","num":"Shell, Dot, Bar & Place Zero","lbl":"Shell = 0, Dot = 1, Bar = 5 in Base-20 Maths","img":"/units/ks2_maya_civilisation/assets/maya_number_calendar_system_ks2.png","html":"Counting in <strong>base-20<\/strong>, scholars invented <strong>place-value zero<\/strong> all on their own! Stacking a <strong>carved shell (0)<\/strong>, pebble dot (1), and wooden bar (5) tallied huge sums accurately."},{"beatIdx":4,"date":"c. AD 600–900","num":"El Caracol & Twin Calendars","lbl":"260-Day Tzolk'in & 365-Day Haab' Sync in 52 Yrs","img":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","html":"From Chichén Itzá's round <strong>El Caracol<\/strong> tower, sky-watchers tracked eclipses and planets. They linked the 260-day <strong>Tzolk'in<\/strong> and 365-day solar <strong>Haab' calendar<\/strong> like interlocking cogwheels."},{"beatIdx":5,"date":"Centuries Ahead","num":"Science Carved in Bark & Stone","lbl":"Full Writing, Independent Zero & Exact Star Maps","img":"/units/ks2_maya_civilisation/assets/catherwood_copan_jungle_stela_1844.jpg","html":"Inventing <strong>800 glyphs<\/strong>, independent <strong>place-value zero<\/strong>, and exact solar calendars guided Maya harvests and temples. Modern scholars still marvel at their <strong>mathematical precision<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_maya_civilisation","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_maya_civilisation/l03_cinema.mp3?v=7ad70e52","durationSec":87.1,"beats":[{"id":"b0","label":"1. Night Sky Scholars","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","caption":"El Caracol, the round stone astronomical tower at Chichén Itzá.","sourceTag":"Observatory","sourceMeta":"Chichén Itzá Archaeological Site","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.29,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Gaze up at the night sky between AD 300 and 900. Why were Maya writers, mathematicians, and astronomers centuries ahead of medieval Europe?"},{"id":"b1","label":"2. Window Slits to Venus","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","caption":"Close-up of the upper viewing chamber and narrow window slits atop El Caracol.","sourceTag":"Close Eye","sourceMeta":"Chichén Itzá Archaeological Site","graphicIdx":0,"graphicPart":null,"startSec":13.29,"durSec":12.67,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":48,"originY":42,"subtitle":"Zoom onto that round stone snail-shell tower! Without glass telescopes, Maya sky-watchers peered through narrow window slits at bright planet Venus."},{"id":"b2","label":"3. 800+ Carved Glyphs","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg","caption":"Precision-carved square Maya hieroglyph blocks from Palenque.","sourceTag":"Stone Script","sourceMeta":"Palenque Hieroglyphic Tablet","graphicIdx":1,"graphicPart":null,"startSec":25.96,"durSec":13.11,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Maya scribes read over eight hundred detailed hieroglyphs! Each square glyph block blended sounds and pictures to record royal history in stone."},{"id":"b3","label":"4. Inventing Zero","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/maya_number_calendar_system_ks2.png","caption":"Maya base-20 number bars, dots, and shell zero compared with Roman numerals.","sourceTag":"Number Diagram","sourceMeta":"HistoryStep Number Reference Plate","graphicIdx":2,"graphicPart":null,"startSec":39.07,"durSec":13.5,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Counting in base twenty, scholars invented place-value zero all on their own! Stacking a carved shell for zero with dots and bars solved giant star sums."},{"id":"b4","label":"5. Fig-Bark Codices","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/madrid_codex_folding_bark_book.jpg","caption":"Surviving accordion-folded fig-bark Maya book known as the Madrid Codex.","sourceTag":"Bark Book","sourceMeta":"Museo de América, Madrid","graphicIdx":3,"graphicPart":null,"startSec":52.57,"durSec":18.55,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":56,"originY":56,"subtitle":"Using fine turkey quills, scribes painted astronomy onto accordion-folded fig-bark codices. Their twin 260-day and 365-day calendars meshed together like two giant cogwheels."},{"id":"b5","label":"6. Science in Stone & Bark","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","caption":"Maya scribes and astronomers turned rainforest capitals into centres of exact learning.","sourceTag":"Big Picture","sourceMeta":"Chichén Itzá Archaeological Site","graphicIdx":4,"graphicPart":null,"startSec":71.12,"durSec":15.93,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Pull back across Chichén Itzá's treetops! Full hieroglyphic writing, independent zero, and exact sky calendars made Maya cities gleaming centres of science."}]};
+    const TOUR_DATA = {"unitId":"ks2_maya_civilisation","lessonId":"lesson_3","stepNum":3,"stepTotal":6,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_maya_civilisation/l03_cinema.mp3?v=1bab249e","durationSec":110.9,"beats":[{"id":"b0","label":"1. Night Sky Scholars","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","caption":"El Caracol, the round stone astronomical tower at Chichén Itzá.","sourceTag":"Observatory","sourceMeta":"Chichén Itzá Archaeological Site","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":14.61,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between AD 300 and 900, Maya scholars mapped stars and numbers with sharp skill. Why were their writers, maths thinkers, and sky-watchers ahead of medieval Europe?"},{"id":"b1","label":"2. Window Slits to Venus","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","caption":"Upper stone dome and narrow viewing slits atop El Caracol at Chichén Itzá.","sourceTag":"Observatory Dome","sourceMeta":"Chichén Itzá Archaeological Site","graphicIdx":0,"graphicPart":null,"startSec":14.61,"durSec":20.79,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":48,"originY":42,"subtitle":"El Caracol's round stone tower curves upward like a snail shell at Chichén Itzá. Without glass lenses, Maya sky-watchers peered through narrow window slits at bright Venus. Below, scribes wrote over eight hundred signs and counted with zero."},{"id":"b2","label":"3. 800+ Carved Glyphs","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg","caption":"Precision-carved square Maya hieroglyph blocks from Palenque.","sourceTag":"Stone Script","sourceMeta":"Palenque Hieroglyphic Tablet","graphicIdx":1,"graphicPart":null,"startSec":35.4,"durSec":20.83,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"Skilled scribes mastered over eight hundred square hieroglyphs mixing sounds and pictures. At Copán, carvers chiselled 2,000 signs across sixty-three stone steps. On soft beaten fig bark, writers painted folding books with fine turkey quills."},{"id":"b3","label":"4. Inventing Zero","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/maya_number_calendar_system_ks2.png","caption":"Maya base-20 chart showing shell zero (0), pebble dot (1), wooden bar (5), and twin calendars.","sourceTag":"Number Diagram","sourceMeta":"HistoryStep Number Reference Plate","graphicIdx":2,"graphicPart":null,"startSec":56.23,"durSec":17.15,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":50,"originY":48,"subtitle":"While Europe used clunky Roman letters without zero, Maya scholars invented zero on their own. Counting in groups of twenty, they drew three crisp marks. A shell meant zero, a dot meant one, and a bar meant five."},{"id":"b4","label":"5. Fig-Bark Codices","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_maya_civilisation/assets/madrid_codex_folding_bark_book.jpg","caption":"Surviving accordion-folded fig-bark Maya book known as the Madrid Codex.","sourceTag":"Bark Book","sourceMeta":"Museo de América, Madrid","graphicIdx":3,"graphicPart":null,"startSec":73.38,"durSec":22.07,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":56,"originY":56,"subtitle":"Painted fig-bark codices tracked eclipses, bright Venus, and exact planting weeks. Two toothed calendars turned side by side like clever cogwheels. The 260-day sacred wheel and 365-day farming year met every fifty-two years."},{"id":"b5","label":"6. Science in Stone & Bark","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg","caption":"Maya scribes and astronomers turned rainforest capitals into centres of exact learning.","sourceTag":"Big Picture","sourceMeta":"Chichén Itzá Archaeological Site","graphicIdx":4,"graphicPart":null,"startSec":95.45,"durSec":15.46,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"At Chichén Itzá and beyond, Maya scholars turned bark and stone into lasting science. Over eight hundred glyphs, a shell for zero, and twin calendars tracked the skies."}]};
     const QC = [{"q":"Which three simple symbols built the Maya base-20 number system?","opts":["Letters X, V, and I carved by Roman clerks","A carved shell for zero, a dot for one, and a bar for five","Ten coloured knots tied along woolly alpaca ropes"],"ans":1,"fb":"Bullseye! While Europe still used Roman numerals without zero, Maya scholars invented place-value zero independently using a shell."},{"q":"What were Maya accordion-folded books painted onto?","opts":["Soft clay bricks baked inside bread ovens","Rolled sheets of Egyptian Nile reed papyrus","Beaten fig-tree bark coated in smooth white lime plaster"],"ans":2,"fb":"Exactly right! Scribes beat fig bark into smooth lime-coated strips and painted vivid glyphs with fine turkey-quill brushes."},{"q":"What did sky-watchers track from Chichén Itzá's round El Caracol observatory?","opts":["Eclipses, bright planet Venus, and two interlocking calendars","Steam trains crossing mountain bridges","Atlantic sailing winds blowing towards Britain"],"ans":0,"fb":"Well spotted! Narrow window slits aligned with Venus and eclipses, locking together the 260-day sacred and 365-day solar calendars."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -730,6 +793,8 @@
     const upnextBar = document.getElementById('upnext-bar');
     const upnextText = document.getElementById('upnext-text');
     const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
 
     const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
     const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
@@ -827,6 +892,7 @@
           lessonId: TOUR_DATA.lessonId,
           lessonIndex: TOUR_DATA.lessonIndex,
           examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
         });
         return false;
       }
@@ -1223,33 +1289,165 @@
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
+    }
+
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
-      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
         const partAttr = el.dataset.part;
         if (partAttr === 'finale') {
-          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
           return;
         }
         const part = Number(partAttr || 0);
-        if (isLastBeat) {
-          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (gType === 'strip3' || gType === 'hero_actions') {
-          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
         }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1270,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1474,6 +1676,7 @@
             saveLocalAndReportProgress({ watchedToEnd: true });
             getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
             endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
           }
           handleTimeProgress(hostState.currentTime, hostState.paused);
         } else if (msg.type === 'hh-host-show-upnext') {
@@ -1506,6 +1709,7 @@
         syncPlayUi();
         getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
         endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
       });
     }
 
