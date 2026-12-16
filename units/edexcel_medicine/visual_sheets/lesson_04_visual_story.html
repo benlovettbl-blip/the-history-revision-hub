@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -278,13 +301,76 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +511,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -457,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -517,11 +611,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 4 of 26</span>
         <span class="tb-title">Medics &amp; Hospitals: Care Not Cure (c1250 – c1500)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 0. Establish: Hôtel-Dieu Hospital Ward</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=edexcel_medicine" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -546,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">15th-century French illuminated manuscript depicting nuns tending patients in the Hôtel-Dieu, Paris.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: Explain why hospital care in medieval England was based on the concept of ‘care rather than cure’ in the period c1250–c1500.">
+                <span class="efs-badge">🎯 EXAM QUESTION • 12 MARKS</span>
+                <div class="efs-stem">Explain why hospital care in medieval England was based on the concept of ‘care rather than cure’ in the period c1250–c1500.</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 12m Exam Q →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -556,46 +658,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 5</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=edexcel_medicine" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:27</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 4</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 5)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 12m Exam Q</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Medicine Through Time with the Western Front • Key Topic 1.4 • Medieval (c1250 – c1500)</div>
-          <h2>Who Treated the Sick in Medieval England—and Who Missed Out?</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 4 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="21" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="27" y="2" width="1" height="1"/><rect x="28" y="2" width="1" height="1"/><rect x="29" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="13" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="22" y="3" width="1" height="1"/><rect x="23" y="3" width="1" height="1"/><rect x="28" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="19" y="4" width="1" height="1"/><rect x="21" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="25" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="29" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="17" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="21" y="5" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="29" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="27" y="6" width="1" height="1"/><rect x="29" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="17" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="21" y="7" width="1" height="1"/><rect x="23" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="12" y="9" width="1" height="1"/><rect x="15" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="18" y="9" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="20" y="9" width="1" height="1"/><rect x="22" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="25" y="9" width="1" height="1"/><rect x="26" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="30" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="11" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="23" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="29" y="10" width="1" height="1"/><rect x="30" y="10" width="1" height="1"/><rect x="31" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="38" y="10" width="1" height="1"/><rect x="2" y="11" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="18" y="11" width="1" height="1"/><rect x="21" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="23" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="27" y="11" width="1" height="1"/><rect x="28" y="11" width="1" height="1"/><rect x="29" y="11" width="1" height="1"/><rect x="31" y="11" width="1" height="1"/><rect x="34" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="18" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="25" y="12" width="1" height="1"/><rect x="26" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="30" y="12" width="1" height="1"/><rect x="31" y="12" width="1" height="1"/><rect x="32" y="12" width="1" height="1"/><rect x="33" y="12" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="6" y="13" width="1" height="1"/><rect x="10" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="25" y="13" width="1" height="1"/><rect x="26" y="13" width="1" height="1"/><rect x="29" y="13" width="1" height="1"/><rect x="30" y="13" width="1" height="1"/><rect x="31" y="13" width="1" height="1"/><rect x="33" y="13" width="1" height="1"/><rect x="36" y="13" width="1" height="1"/><rect x="37" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="17" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="22" y="14" width="1" height="1"/><rect x="23" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="33" y="14" width="1" height="1"/><rect x="36" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="5" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="14" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="23" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="28" y="15" width="1" height="1"/><rect x="29" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="34" y="15" width="1" height="1"/><rect x="35" y="15" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="15" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="25" y="16" width="1" height="1"/><rect x="27" y="16" width="1" height="1"/><rect x="28" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="30" y="16" width="1" height="1"/><rect x="31" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="36" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="5" y="17" width="1" height="1"/><rect x="7" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="15" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="26" y="17" width="1" height="1"/><rect x="28" y="17" width="1" height="1"/><rect x="30" y="17" width="1" height="1"/><rect x="32" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="36" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="30" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="33" y="18" width="1" height="1"/><rect x="35" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="2" y="19" width="1" height="1"/><rect x="4" y="19" width="1" height="1"/><rect x="5" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="23" y="19" width="1" height="1"/><rect x="24" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="27" y="19" width="1" height="1"/><rect x="29" y="19" width="1" height="1"/><rect x="31" y="19" width="1" height="1"/><rect x="34" y="19" width="1" height="1"/><rect x="36" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="17" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="25" y="20" width="1" height="1"/><rect x="26" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="31" y="20" width="1" height="1"/><rect x="32" y="20" width="1" height="1"/><rect x="36" y="20" width="1" height="1"/><rect x="5" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="17" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="19" y="21" width="1" height="1"/><rect x="21" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="29" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="34" y="21" width="1" height="1"/><rect x="36" y="21" width="1" height="1"/><rect x="37" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="7" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="9" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="13" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="23" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="29" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="33" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="7" y="23" width="1" height="1"/><rect x="14" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="22" y="23" width="1" height="1"/><rect x="23" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="27" y="23" width="1" height="1"/><rect x="29" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="33" y="23" width="1" height="1"/><rect x="34" y="23" width="1" height="1"/><rect x="2" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="9" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="25" y="24" width="1" height="1"/><rect x="26" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="31" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="36" y="24" width="1" height="1"/><rect x="4" y="25" width="1" height="1"/><rect x="5" y="25" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="10" y="25" width="1" height="1"/><rect x="11" y="25" width="1" height="1"/><rect x="14" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="19" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="26" y="25" width="1" height="1"/><rect x="32" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="36" y="25" width="1" height="1"/><rect x="37" y="25" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="12" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="17" y="26" width="1" height="1"/><rect x="20" y="26" width="1" height="1"/><rect x="21" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="29" y="26" width="1" height="1"/><rect x="30" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="33" y="26" width="1" height="1"/><rect x="35" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="37" y="26" width="1" height="1"/><rect x="38" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="4" y="27" width="1" height="1"/><rect x="6" y="27" width="1" height="1"/><rect x="10" y="27" width="1" height="1"/><rect x="12" y="27" width="1" height="1"/><rect x="14" y="27" width="1" height="1"/><rect x="18" y="27" width="1" height="1"/><rect x="24" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="27" y="27" width="1" height="1"/><rect x="28" y="27" width="1" height="1"/><rect x="29" y="27" width="1" height="1"/><rect x="34" y="27" width="1" height="1"/><rect x="35" y="27" width="1" height="1"/><rect x="36" y="27" width="1" height="1"/><rect x="4" y="28" width="1" height="1"/><rect x="5" y="28" width="1" height="1"/><rect x="7" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="10" y="28" width="1" height="1"/><rect x="11" y="28" width="1" height="1"/><rect x="18" y="28" width="1" height="1"/><rect x="22" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="25" y="28" width="1" height="1"/><rect x="26" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="30" y="28" width="1" height="1"/><rect x="31" y="28" width="1" height="1"/><rect x="34" y="28" width="1" height="1"/><rect x="35" y="28" width="1" height="1"/><rect x="6" y="29" width="1" height="1"/><rect x="7" y="29" width="1" height="1"/><rect x="11" y="29" width="1" height="1"/><rect x="12" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="15" y="29" width="1" height="1"/><rect x="16" y="29" width="1" height="1"/><rect x="19" y="29" width="1" height="1"/><rect x="20" y="29" width="1" height="1"/><rect x="21" y="29" width="1" height="1"/><rect x="22" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="25" y="29" width="1" height="1"/><rect x="26" y="29" width="1" height="1"/><rect x="32" y="29" width="1" height="1"/><rect x="33" y="29" width="1" height="1"/><rect x="36" y="29" width="1" height="1"/><rect x="38" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="3" y="30" width="1" height="1"/><rect x="5" y="30" width="1" height="1"/><rect x="6" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="9" y="30" width="1" height="1"/><rect x="10" y="30" width="1" height="1"/><rect x="12" y="30" width="1" height="1"/><rect x="14" y="30" width="1" height="1"/><rect x="16" y="30" width="1" height="1"/><rect x="17" y="30" width="1" height="1"/><rect x="18" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="23" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="25" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="28" y="30" width="1" height="1"/><rect x="29" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="11" y="31" width="1" height="1"/><rect x="13" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="19" y="31" width="1" height="1"/><rect x="20" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="27" y="31" width="1" height="1"/><rect x="28" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="10" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="12" y="32" width="1" height="1"/><rect x="15" y="32" width="1" height="1"/><rect x="16" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="18" y="32" width="1" height="1"/><rect x="20" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="24" y="32" width="1" height="1"/><rect x="25" y="32" width="1" height="1"/><rect x="26" y="32" width="1" height="1"/><rect x="28" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="11" y="33" width="1" height="1"/><rect x="12" y="33" width="1" height="1"/><rect x="15" y="33" width="1" height="1"/><rect x="16" y="33" width="1" height="1"/><rect x="17" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="28" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="36" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="14" y="34" width="1" height="1"/><rect x="16" y="34" width="1" height="1"/><rect x="17" y="34" width="1" height="1"/><rect x="18" y="34" width="1" height="1"/><rect x="22" y="34" width="1" height="1"/><rect x="23" y="34" width="1" height="1"/><rect x="24" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="35" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="37" y="34" width="1" height="1"/><rect x="38" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="11" y="35" width="1" height="1"/><rect x="15" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="20" y="35" width="1" height="1"/><rect x="23" y="35" width="1" height="1"/><rect x="24" y="35" width="1" height="1"/><rect x="25" y="35" width="1" height="1"/><rect x="26" y="35" width="1" height="1"/><rect x="28" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="33" y="35" width="1" height="1"/><rect x="35" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="12" y="36" width="1" height="1"/><rect x="13" y="36" width="1" height="1"/><rect x="15" y="36" width="1" height="1"/><rect x="16" y="36" width="1" height="1"/><rect x="17" y="36" width="1" height="1"/><rect x="19" y="36" width="1" height="1"/><rect x="20" y="36" width="1" height="1"/><rect x="25" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="30" y="36" width="1" height="1"/><rect x="32" y="36" width="1" height="1"/><rect x="36" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="11" y="37" width="1" height="1"/><rect x="12" y="37" width="1" height="1"/><rect x="14" y="37" width="1" height="1"/><rect x="16" y="37" width="1" height="1"/><rect x="17" y="37" width="1" height="1"/><rect x="18" y="37" width="1" height="1"/><rect x="19" y="37" width="1" height="1"/><rect x="20" y="37" width="1" height="1"/><rect x="22" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="24" y="37" width="1" height="1"/><rect x="26" y="37" width="1" height="1"/><rect x="29" y="37" width="1" height="1"/><rect x="32" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="35" y="37" width="1" height="1"/><rect x="36" y="37" width="1" height="1"/><rect x="37" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="14" y="38" width="1" height="1"/><rect x="15" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="21" y="38" width="1" height="1"/><rect x="22" y="38" width="1" height="1"/><rect x="23" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="25" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="29" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="33" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 4 of 26 • Medicine Through Time with the Western Front • Key Topic 1.4 • Medieval</div>
+            <h2>Who Treated the Sick in Medieval England—and Who Missed Out?</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 4</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: Explain why hospital care in medieval England was based on the concept of ‘care rather than cure’ in the period c1250–c1500. [12 marks]</strong>
         Medieval care depended on wealth and Church charity: rare university physicians served the rich, monasteries offered 'care not cure', while wise women and barber-surgeons treated most people.
       </div>
     </div>
@@ -620,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"pair","badge":"Cover Detail","date":"c1450s","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TWO TO A BED<\/div>\n        <div class=\"sg-title\">Crowded Wooden Beds<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Warmth &amp; rest, <strong class=\"sg-em\">no surgeons<\/strong> present<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">NUNS IN CHARGE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Care Not Cure<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Clean sheets, <strong class=\"sg-em\">broth<\/strong> &amp; daily <strong class=\"sg-em\">prayer<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"University Elite","date":"c1300","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ENGLAND’S PHYSICIANS<\/div>\n        <div class=\"big-num\" style=\"color:#fbbf24;\">&lt; 100<\/div>\n        <div class=\"sg-hero-sub\">Rare, costly &amp; strictly <strong class=\"sg-em\">hands-off<\/strong><\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Spent <strong class=\"sg-em\">7–10 years<\/strong> reading Latin Galen<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Checked <strong class=\"sg-em\">urine &amp; pulse<\/strong> for rich nobles<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Too <strong class=\"sg-em\">expensive<\/strong> for ordinary families<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Town Shops","date":"c1300–1450","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">APOTHECARIES<\/div>\n        <div class=\"sg-title\">Apprentice Guilds<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Weighed <strong class=\"sg-em\">herbs, syrups<\/strong> &amp; spices on scales<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">AFFORDABLE HELP<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">No Physician’s Fee<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Practical <strong class=\"sg-em\">remedies<\/strong> for town families<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Craft Surgery","date":"c1320","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <div class=\"big-num\" style=\"color:#7dd3fc;\">Barber-Surgeons<\/div>\n          \n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">NO PAIN RELIEF<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Teeth, Cuts &amp; Wounds<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Sealed stumps with <strong class=\"sg-em\">hot irons<\/strong> or oil<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Monastic Hospitals","date":"By 1500","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">CHURCH CHARITY<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">1,100+ Houses<\/div>\n        <div class=\"sg-hero-sub\">Run by <strong class=\"sg-em\">monks &amp; nuns<\/strong>, e.g. St Bartholomew’s<\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · WHAT THEY GAVE<\/div>\n                <div class=\"sg-action-title\">Food, Rest &amp; Chapel Mass<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Care not cure<\/strong> for the needy<\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · STRICT LIMITS<\/div>\n                <div class=\"sg-action-title\">Barred Infectious Sick<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Turned away <strong class=\"sg-em\">lepers<\/strong> &amp; plague cases<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Village Care","date":"c1400","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">90% RURAL ENGLAND<\/div>\n        <div class=\"sg-title\">Mothers &amp; Wise Women<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Midwives<\/strong> &amp; trusted herbal cures<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(99,102,241,0.14);border:2px solid #6366f1;\">\n        <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">FAMILY TRADITION<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Passed Down by Word<\/div>\n        <div class=\"sg-sub\" style=\"color:#c7d2fe;\">Backbone of <strong class=\"sg-em\">everyday village care<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Three Tiers of Care","date":"c1250–1500","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NOBLES &amp; CLERGY<\/div>\n              <div class=\"sg-strip-title\">University Physicians<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Latin Galen<\/strong> &amp; bedside fees for the rich<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TOWNSPEOPLE<\/div>\n              <div class=\"sg-strip-title\">Apothecaries &amp; Barbers<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Guild crafts<\/strong>, remedies &amp; minor surgery<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">VILLAGE &amp; POOR<\/div>\n              <div class=\"sg-strip-title\">Wise Women &amp; Hospitals<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Home nursing<\/strong>, midwives &amp; monastic beds<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Thematic Verdict","date":"c1250–c1500","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CONTINUITY<\/div>\n                <div class=\"sg-tri-title\">Care Not Cure<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Monastic hospitals<\/strong> stayed spiritual shelters<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">NO DOCTORS ON STAFF<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">HOSPITAL GROWTH<\/div>\n                <div class=\"sg-tri-title\">1,100+ By 1500<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Charity houses<\/strong> grew across towns &amp; roads<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">MORE BEDS, SAME AIM<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">KEY FACTOR<\/div>\n                <div class=\"sg-tri-title\">Church &amp; Wealth<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Monasteries<\/strong> gave care; rich paid physicians<\/div>\n                <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">1530s Dissolution<\/strong> triggered a hospital crisis<\/span><\/li><\/ul>\n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">TWO-TIER SYSTEM<\/span>\n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"pair","badge":"Cover Detail","date":"c1450s","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">TWO TO A BED<\/div>\n        <div class=\"sg-title\">Crowded Wooden Beds<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Warmth &amp; rest, <strong class=\"sg-em\">no surgeons<\/strong> present<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">NUNS IN CHARGE<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Care Not Cure<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Clean sheets, <strong class=\"sg-em\">broth<\/strong> &amp; daily <strong class=\"sg-em\">prayer<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"University Elite","date":"c1300","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">ENGLAND’S PHYSICIANS<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">&lt; 100<\/div>\n          <div class=\"sg-hero-sub\">Rare, costly &amp; strictly <strong class=\"sg-em\">hands-off<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Spent <strong class=\"sg-em\">7–10 years<\/strong> reading Latin Galen<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Checked <strong class=\"sg-em\">urine &amp; pulse<\/strong> for rich nobles<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span>Too <strong class=\"sg-em\">expensive<\/strong> for ordinary families<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Town Shops","date":"c1300–1450","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">APOTHECARIES<\/div>\n        <div class=\"sg-title\">Apprentice Guilds<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Weighed <strong class=\"sg-em\">herbs, syrups<\/strong> &amp; spices on scales<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">AFFORDABLE HELP<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">No Physician’s Fee<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Practical <strong class=\"sg-em\">remedies<\/strong> for town families<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"clash","badge":"Craft Surgery","date":"c1320","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          \n          <div class=\"big-num clash-num\" style=\"color:#7dd3fc;\">Barber-Surgeons<\/div>\n          \n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">NO PAIN RELIEF<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          \n          <div class=\"sg-title\" style=\"color:#fca5a5;\">Teeth, Cuts &amp; Wounds<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">Sealed stumps with <strong class=\"sg-em\">hot irons<\/strong> or oil<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Monastic Hospitals","date":"By 1500","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">CHURCH CHARITY<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">1,100+ Houses<\/div>\n          <div class=\"sg-hero-sub\">Run by <strong class=\"sg-em\">monks &amp; nuns<\/strong>, e.g. St Bartholomew’s<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1 · WHAT THEY GAVE<\/div>\n                <div class=\"sg-action-title\">Food, Rest &amp; Chapel Mass<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Care not cure<\/strong> for the needy<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">2 · STRICT LIMITS<\/div>\n                <div class=\"sg-action-title\">Barred Infectious Sick<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Turned away <strong class=\"sg-em\">lepers<\/strong> &amp; plague cases<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Village Care","date":"c1400","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">90% RURAL ENGLAND<\/div>\n        <div class=\"sg-title\">Mothers &amp; Wise Women<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Midwives<\/strong> &amp; trusted herbal cures<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">↓<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(99,102,241,0.14);border:2px solid #6366f1;\">\n        <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">FAMILY TRADITION<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Passed Down by Word<\/div>\n        <div class=\"sg-sub\" style=\"color:#c7d2fe;\">Backbone of <strong class=\"sg-em\">everyday village care<\/strong><\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"strip3","badge":"Three Tiers of Care","date":"c1250–1500","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">NOBLES &amp; CLERGY<\/div>\n              <div class=\"sg-strip-title\">University Physicians<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Latin Galen<\/strong> &amp; bedside fees for the rich<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">TOWNSPEOPLE<\/div>\n              <div class=\"sg-strip-title\">Apothecaries &amp; Barbers<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Guild crafts<\/strong>, remedies &amp; minor surgery<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">VILLAGE &amp; POOR<\/div>\n              <div class=\"sg-strip-title\">Wise Women &amp; Hospitals<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Home nursing<\/strong>, midwives &amp; monastic beds<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Thematic Verdict","date":"c1250–c1500","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">CONTINUITY<\/div>\n                <div class=\"sg-tri-title\">Care Not Cure<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\"><strong class=\"sg-em\">Monastic hospitals<\/strong> stayed spiritual shelters<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">NO DOCTORS ON STAFF<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">HOSPITAL GROWTH<\/div>\n                <div class=\"sg-tri-title\">1,100+ By 1500<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\"><strong class=\"sg-em\">Charity houses<\/strong> grew across towns &amp; roads<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">MORE BEDS, SAME AIM<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">KEY FACTOR<\/div>\n                <div class=\"sg-tri-title\">Church &amp; Wealth<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\"><strong class=\"sg-em\">Monasteries<\/strong> gave care; rich paid physicians<\/div>\n                <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">1530s Dissolution<\/strong> triggered a hospital crisis<\/span><\/li><\/ul>\n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#fbbf24;\">TWO-TIER SYSTEM<\/span>\n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"c1250–1300","num":"Elite University Physicians","lbl":"Fewer Than 100 Physicians in England (1300)","img":"/images/medieval_physician_bedside.jpg","html":"Spending up to ten years reading <strong>Latin Galenic books<\/strong> at Oxford or Paris, <strong>university physicians<\/strong> charged high fees to nobles and left cutting to craftsmen."},{"beatIdx":3,"date":"c1300","num":"Town Guild Apothecaries","lbl":"Apprentice-Trained Herbal & Spice Mixers","img":"/images/med_stage_tacuinum_apothecary.jpg","html":"Trained through <strong>guild apprenticeships<\/strong>, town <strong>apothecaries<\/strong> mixed herbs, syrups, and spices—giving ordinary townspeople <strong>cheaper remedies<\/strong> without a physician’s fee."},{"beatIdx":4,"date":"c1320","num":"Practical Barber-Surgeons","lbl":"Boiling Oil & Red-Hot Cautery Irons","img":"/images/medieval_barber_surgeon.jpg","html":"Using sharp razors, <strong>barber-surgeons<\/strong> pulled teeth, bled veins, and <strong>cut off limbs<\/strong> without painkillers, sealing wounds with <strong>red-hot irons<\/strong> or boiling oil."},{"beatIdx":5,"date":"By 1500","num":"Monastic Hospitals: Care Not Cure","lbl":"Over 1,100 Monastic Hospitals Across England","img":"/images/hotel_dieu_hospital.jpg","html":"Monks and nuns ran over <strong>1,100 charity hospitals<\/strong> like St Bartholomew’s on a <strong>“care not cure”<\/strong> rule: warm soup, clean sheets, and chapel <strong>prayer<\/strong>, barring infectious lepers."},{"beatIdx":6,"date":"c1400","num":"Wise Women & Home Nursing","lbl":"Over 90% of People Lived in Villages","img":"/images/upgraded/gcse-med-eee/med_l1_4_medieval_midwife_nursing.jpg","html":"With 90% of people in villages, <strong>care in the community<\/strong> and home nursing fell to <strong>mothers and wise women<\/strong> acting as <strong>midwives<\/strong> and mixing family <strong>herbs<\/strong>."},{"beatIdx":7,"date":"By c1500","num":"Care Shaped by Class & Faith","lbl":"Rich Bought Theory; Poor Relied on Kin","img":"/images/edexcel_medicine/kt12/med_l1_4_st_bartholomews_courtyard_wellcome.jpg","html":"Medieval care split sharply by wealth: nobles paid <strong>physicians<\/strong>, monasteries offered <strong>spiritual rest<\/strong>, and peasant families relied on <strong>women healers<\/strong> and craft surgeons."}];
-    const TOUR_DATA = {"unitId":"edexcel_medicine","lessonId":"lesson_1_4","coverImage":"/images/hotel_dieu_hospital.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/edexcel_medicine/l04_cinema.mp3","durationSec":160,"beats":[{"id":"b0","label":"0. Establish: Hôtel-Dieu Hospital Ward","speaker":"Close Eye","voiceKey":"female_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/hotel_dieu_hospital.jpg","caption":"15th-century French illuminated manuscript depicting nuns tending patients in the Hôtel-Dieu, Paris.","sourceTag":"15C MANUSCRIPT · HÔTEL-DIEU PARIS","sourceMeta":"Illuminated Hospital Ward · c1450s","graphicIdx":0,"scale":1,"originX":50,"originY":50,"isPullBack":false,"pauseBeforeSec":0.25,"pauseAfterSec":0.7,"text":"Fifteenth-century Paris — inside the Hôtel-Dieu, where nuns tended the sick in crowded wooden beds."},{"id":"b1","label":"1. Close Eye on the Hospital Beds","speaker":"Close Eye","voiceKey":"female_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/hotel_dieu_hospital.jpg","caption":"Detail of patients sharing wooden beds in white nightcaps inside the Hôtel-Dieu.","sourceTag":"MANUSCRIPT DETAIL · HOSPITAL WARD","sourceMeta":"Two-to-a-bed nursing care by nuns","graphicIdx":0,"scale":1.6,"originX":50,"originY":30,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.75,"text":"Look closely at those wooden beds along the back wall — <short pause> patients lie two to a bed in white nightcaps while nuns bring broth and comfort. Yet notice who is absent: there is not a single physician or surgeon in the room."},{"id":"b2","label":"2. Rare University Physicians","speaker":"Historian","voiceKey":"male_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/medieval_physician_bedside.jpg","caption":"Early woodcut showing three robed university physicians attending a wealthy patient’s bedside.","sourceTag":"WOODCUT PRINT · PHYSICIANS","sourceMeta":"Robed physicians taking pulse & checking urine","graphicIdx":1,"scale":1.13,"driftScale":1.13,"originX":50,"originY":44,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.8,"text":"University physicians were rare — fewer than a hundred across all of England around 1300. <short pause> After seven to ten years reading Galen in Latin at Oxford or Paris, they charged nobles steep fees simply to inspect urine and feel a pulse."},{"id":"b3","label":"3. Town Apothecaries","speaker":"Close Eye","voiceKey":"female_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/med_stage_tacuinum_apothecary.jpg","caption":"Medieval Tacuinum Sanitatis miniature of a town trader weighing goods on brass scales.","sourceTag":"TACUINUM SANITATIS · TOWN SHOP","sourceMeta":"Guild scales & remedies · c1400","graphicIdx":2,"scale":1.14,"driftScale":1.14,"originX":55,"originY":50,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.75,"text":"So if you lived in a town and could not afford a physician, you stepped up to a counter like this. <short pause> Guild-trained apothecaries weighed out herbs, syrups, and imported spices on brass scales for a fraction of the price."},{"id":"b4","label":"4. Practical Barber-Surgeons","speaker":"Historian","voiceKey":"male_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/medieval_barber_surgeon.jpg","caption":"Medieval manuscript margin drawing of a barber-surgeon treating a patient’s bleeding scalp wound.","sourceTag":"MARGIN DRAWING · SURGERY","sourceMeta":"Treating a scalp wound · Medieval MS","midAtFrac":0.56,"midImage":"/images/edexcel_medicine/kt12/med_l1_4_s2_roger_frugardi_chirurgia_wellcome.jpg","midSourceTag":"ROGER FRUGARDI · CHIRURGIA","midSourceMeta":"13th-century surgical panels · Head wounds","midCaption":"13th-century illuminated manuscript of Roger Frugardi’s Chirurgia showing cranial surgery panels.","graphicIdx":3,"scale":1.14,"driftScale":1.14,"originX":78,"originY":78,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.85,"text":"For physical injuries — pulling teeth, setting bones, or stitching cuts — ordinary people turned to barber-surgeons. <short pause> Trained by apprenticeship and practical manuals like Roger Frugardi's Chirurgia, they worked fast without anaesthetic and sealed amputations with boiling oil or hot irons."},{"id":"b5","label":"5. Monastic Hospitals & St Bartholomew’s","speaker":"Close Eye","voiceKey":"female_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/med_banner_kt1_4_monastic_hospital.jpg","caption":"16th-century woodcut of a Hôtel-Dieu ward showing nuns tending patients beside an altar.","sourceTag":"MONASTIC HOSPITAL · HÔTEL-DIEU","sourceMeta":"Nuns, shared beds & ward altar","midAtFrac":0.58,"midImage":"/images/edexcel_medicine/kt12/med_l1_4_st_bartholomews_courtyard_wellcome.jpg","midSourceTag":"ST BARTHOLOMEW’S · LONDON","midSourceMeta":"Samuel Wale / Benjamin Green · Wellcome V0012987","midCaption":"Eighteenth-century engraving of St Bartholomew’s Hospital in Smithfield, London, originally founded by Rahere in 1123.","graphicIdx":4,"scale":1.13,"driftScale":1.13,"originX":50,"originY":50,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.85,"text":"By 1500, England held over eleven hundred monastic hospitals. Nuns and monks offered 'care not cure' — warm broth, clean bedding, and chapel prayer — while turning infectious lepers away. <short pause> Great London foundations like St Bartholomew's, built by Rahere whose tomb stands on the right, endured for centuries."},{"id":"b6","label":"6. Mothers & Wise Women","speaker":"Historian","voiceKey":"male_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/upgraded/gcse-med-eee/med_l1_4_medieval_midwife_nursing.jpg","caption":"15th-century engraving of women nursing a mother in bed while tending a newborn by the hearth.","sourceTag":"HOME & VILLAGE CARE · 15C","sourceMeta":"Midwife & women nursing by the hearth","graphicIdx":5,"scale":1.13,"driftScale":1.13,"originX":55,"originY":52,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.85,"text":"And remember, nine out of ten people lived in villages far from city shops. <short pause> Almost all childbirth and everyday nursing fell to mothers and village wise women — acting as midwives and brewing inherited herbal remedies passed down across generations."},{"id":"b7","label":"7. Three Tiers of Medieval Care","speaker":"Close Eye","voiceKey":"female_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/hotel_dieu_hospital.jpg","caption":"Medieval care depended sharply on wealth, parish, and access to towns.","sourceTag":"CARE COMPARISON · c1250–1500","sourceMeta":"Physicians, crafts & village/hospital care","compareImages":[{"src":"/images/medieval_physician_bedside.jpg","label":"PHYSICIANS","sub":"Costly Latin theory","tone":"gold"},{"src":"/images/med_stage_tacuinum_apothecary.jpg","label":"TOWN CRAFTS","sub":"Apothecaries & barbers","tone":"blue"},{"src":"/images/upgraded/gcse-med-eee/med_l1_4_medieval_midwife_nursing.jpg","label":"HOME & CHURCH","sub":"Wise women & wards","tone":"green"}],"graphicIdx":6,"scale":1.12,"originX":50,"originY":48,"isPullBack":false,"pauseBeforeSec":0.45,"pauseAfterSec":0.7,"text":"Who treated you in medieval England depended squarely on your purse and parish. Rich nobles summoned robed physicians, townspeople relied on apothecaries and barber-surgeons, while rural families leaned on wise women and monastic charity."},{"id":"b8","label":"8. Weighing Hospitals & Care","speaker":"Historian","voiceKey":"male_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/hotel_dieu_hospital.jpg","caption":"Full view of the Hôtel-Dieu hospital ward.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"Hôtel-Dieu Ward · c1250–1500","graphicIdx":7,"scale":1,"originX":50,"originY":50,"isPullBack":true,"pauseBeforeSec":0.5,"pauseAfterSec":0.75,"text":"Step back now to weigh medieval care. Between 1250 and 1500, hospital foundations grew past eleven hundred — <short pause> yet their purpose stayed unchanged: spiritual rest, warm shelter, and nursing care rather than medical cure."},{"id":"b9","label":"9. Why the Dissolution Mattered Next","speaker":"Close Eye","voiceKey":"female_historian","style":"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume","image":"/images/hotel_dieu_hospital.jpg","caption":"Monastic hospitals set the benchmark before Henry VIII’s 1530s Dissolution.","sourceTag":"TURNING POINT AHEAD · 1530s","sourceMeta":"Why Church funding shaped Tudor hospital reform","graphicIdx":7,"scale":1,"originX":50,"originY":50,"isPullBack":true,"pauseBeforeSec":0.4,"pauseAfterSec":1.85,"text":"And notice the decisive institution behind those beds: the Catholic Church funded and staffed them. <short pause> When Henry the Eighth closed the monasteries in the 1530s, towns were suddenly forced to rebuild English hospitals along new lines."}]};
+    const TOUR_DATA = {"unitId":"edexcel_medicine","lessonId":"lesson_1_4","stepNum":4,"stepTotal":26,"lessonIndex":3,"examQuestionId":null,"examMarks":12,"examStem":"Explain why hospital care in medieval England was based on the concept of ‘care rather than cure’ in the period c1250–c1500. [12 marks]","coverImage":"/images/hotel_dieu_hospital.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/edexcel_medicine/l04_cinema.mp3?v=8266319f","durationSec":147.4,"beats":[{"id":"b0","label":"0. Establish: Hôtel-Dieu Hospital Ward","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/hotel_dieu_hospital.jpg","caption":"15th-century French illuminated manuscript depicting nuns tending patients in the Hôtel-Dieu, Paris.","sourceTag":"15C MANUSCRIPT · HÔTEL-DIEU PARIS","sourceMeta":"Illuminated Hospital Ward · c1450s","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":8.08,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Fifteenth-century Paris. Inside the Hôtel-Dieu hospital, nuns tend sick patients two to a bed."},{"id":"b1","label":"1. Close Eye on the Hospital Beds","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/hotel_dieu_hospital.jpg","caption":"Detail of patients sharing wooden beds in white nightcaps inside the Hôtel-Dieu.","sourceTag":"MANUSCRIPT DETAIL · HOSPITAL WARD","sourceMeta":"Two-to-a-bed nursing care by nuns","graphicIdx":0,"graphicPart":null,"startSec":8.08,"durSec":13.81,"isPullBack":false,"scale":1.6,"driftScale":null,"originX":50,"originY":30,"subtitle":"Patients lie in wooden beds wearing white nightcaps while nuns carry warm broth and clean linen. Yet not a single physician or surgeon stands inside the ward."},{"id":"b2","label":"2. Rare University Physicians","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/medieval_physician_bedside.jpg","caption":"Early woodcut showing three robed university physicians attending a wealthy patient’s bedside.","sourceTag":"WOODCUT PRINT · PHYSICIANS","sourceMeta":"Robed physicians taking pulse & checking urine","graphicIdx":1,"graphicPart":null,"startSec":21.89,"durSec":14.94,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":50,"originY":44,"subtitle":"University physicians were rare, numbering under a hundred across England around 1300. After seven to ten years reading Latin Galen, they charged nobles steep fees for pulse and urine checks."},{"id":"b3","label":"3. Town Apothecaries","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/med_stage_tacuinum_apothecary.jpg","caption":"Medieval Tacuinum Sanitatis miniature of a town trader weighing goods on brass scales.","sourceTag":"TACUINUM SANITATIS · TOWN SHOP","sourceMeta":"Guild scales & remedies · c1400 · Wellcome Collection · CC BY 4.0","graphicIdx":2,"graphicPart":null,"startSec":36.83,"durSec":13.04,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":55,"originY":50,"subtitle":"Town families who could not afford a physician visited an apothecary counter instead. Guild-trained apothecaries weighed herbs, syrups, and imported spices for a fraction of the fee."},{"id":"b4","label":"4. Practical Barber-Surgeons","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/medieval_barber_surgeon.jpg","caption":"Medieval manuscript margin drawing of a barber-surgeon treating a patient’s bleeding scalp wound.","sourceTag":"MARGIN DRAWING · SURGERY","sourceMeta":"Treating a scalp wound · Medieval MS","graphicIdx":3,"graphicPart":null,"startSec":49.87,"durSec":16.34,"isPullBack":false,"scale":1.14,"driftScale":1.14,"originX":78,"originY":78,"subtitle":"For pulled teeth, broken bones, or deep cuts, people turned to barber-surgeons. Trained by apprenticeship and practical manuals like Frugardi's Chirurgia, they sealed wounds fast with boiling oil or hot irons.","midImage":"/images/edexcel_medicine/kt12/med_l1_4_s2_roger_frugardi_chirurgia_wellcome.jpg","midAtFrac":0.56,"midCaption":"13th-century illuminated manuscript of Roger Frugardi’s Chirurgia showing cranial surgery panels.","midSourceTag":"ROGER FRUGARDI · CHIRURGIA","midSourceMeta":"13th-century surgical panels · Head wounds · Wellcome Collection · CC BY 4.0"},{"id":"b5","label":"5. Monastic Hospitals & St Bartholomew’s","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/med_banner_kt1_4_monastic_hospital.jpg","caption":"16th-century woodcut of a Hôtel-Dieu ward showing nuns tending patients beside an altar.","sourceTag":"MONASTIC HOSPITAL · HÔTEL-DIEU","sourceMeta":"Nuns, shared beds & ward altar · Wellcome Collection · CC BY 4.0","graphicIdx":4,"graphicPart":null,"startSec":66.21,"durSec":18.01,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":50,"originY":50,"subtitle":"By 1500, England held over 1,100 monastic hospitals, including St Bartholomew's founded by Rahere. Nuns and monks gave 'care not cure': broth, clean sheets, and chapel prayer, turning lepers away.","midImage":"/images/edexcel_medicine/kt12/med_l1_4_st_bartholomews_courtyard_wellcome.jpg","midAtFrac":0.58,"midCaption":"Eighteenth-century engraving of St Bartholomew’s Hospital in Smithfield, London, originally founded by Rahere in 1123.","midSourceTag":"ST BARTHOLOMEW’S · LONDON","midSourceMeta":"Samuel Wale / Benjamin Green · Wellcome V0012987 · CC BY 4.0"},{"id":"b6","label":"6. Mothers & Wise Women","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/upgraded/gcse-med-eee/med_l1_4_medieval_midwife_nursing.jpg","caption":"15th-century engraving of women nursing a mother in bed while tending a newborn by the hearth.","sourceTag":"HOME & VILLAGE CARE · 15C","sourceMeta":"Midwife & women nursing by the hearth · Wellcome Collection · CC BY 4.0","graphicIdx":5,"graphicPart":null,"startSec":84.22,"durSec":14.15,"isPullBack":false,"scale":1.13,"driftScale":1.13,"originX":55,"originY":52,"subtitle":"Remember that nine out of ten people lived in rural villages. Almost all childbirth and home nursing fell to mothers, midwives, and wise women passing down trusted herbal cures."},{"id":"b7","label":"7. Three Tiers of Medieval Care","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/edexcel_medicine/kt12/med_l1_4_banner_santa_maria_della_scala_siena.jpg","caption":"1440s fresco of Santa Maria della Scala hospital in Siena showing nursing brothers tending the sick.","sourceTag":"Santa Maria della Scala","sourceMeta":"1440s Fresco (CC BY-SA 3.0)","graphicIdx":6,"graphicPart":null,"startSec":98.37,"durSec":14.21,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":48,"subtitle":"Medieval care depended squarely on purse and parish. Rich nobles called physicians, while townsfolk paid apothecaries and barbers. Meanwhile, rural villages and monks delivered most everyday nursing.","compareImages":[{"src":"/images/medieval_physician_bedside.jpg","label":"PHYSICIANS","sub":"Costly Latin theory","tone":"gold"},{"src":"/images/med_stage_tacuinum_apothecary.jpg","label":"TOWN CRAFTS","sub":"Apothecaries & barbers","tone":"blue"},{"src":"/images/upgraded/gcse-med-eee/med_l1_4_medieval_midwife_nursing.jpg","label":"HOME & CHURCH","sub":"Wise women & wards","tone":"green"}]},{"id":"b8","label":"8. Weighing Hospitals & Care","speaker":"Presenter B","voiceKey":"rev_male_northern_gb","image":"/images/hotel_dieu_hospital.jpg","caption":"Full view of the Hôtel-Dieu hospital ward.","sourceTag":"HISTORICAL VERDICT · FULL FRAME","sourceMeta":"Hôtel-Dieu Ward · c1250–1500","graphicIdx":7,"graphicPart":null,"startSec":112.58,"durSec":18.04,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Between 1250 and 1500, hospitals expanded past 1,100 houses across towns and pilgrim roads. Even so, their core goal stayed unchanged: spiritual comfort and nursing rest, never medical cure."},{"id":"b9","label":"9. Why the Dissolution Mattered Next","speaker":"Presenter A","voiceKey":"rev_female_modern_gb","image":"/images/hotel_dieu_hospital.jpg","caption":"Monastic hospitals set the benchmark before Henry VIII’s 1530s Dissolution.","sourceTag":"TURNING POINT AHEAD · 1530s","sourceMeta":"Why Church funding shaped Tudor hospital reform","graphicIdx":7,"graphicPart":null,"startSec":130.62,"durSec":16.77,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Notice the institution holding that system together: the Catholic Church funded and staffed almost every ward. When Henry VIII closed the monasteries in the 1530s, towns faced a sudden hospital crisis."}]};
     const QC = [{"q":"1. What did medieval monastic hospitals mainly provide?","opts":["Rest, clean sheets, food, and prayer ('care not cure')","Operations by university-trained surgeons","Free smallpox vaccinations for travellers"],"ans":0,"fb":"Monastic hospitals focused on 'care not cure', offering hospitality, clean bedding, warm food, and daily prayers."},{"q":"2. Who delivered most everyday care and childbirth help in medieval villages?","opts":["Oxford-trained Latin physicians","Mothers, local wise women, and midwives","Royal Society scientists"],"ans":1,"fb":"Over 90% of people lived in villages, where mothers and wise women provided midwifery and herbal remedies."},{"q":"3. Why were barber-surgeons considered lower status than physicians?","opts":["They worked with their hands as craftsmen rather than reading Latin books at university","They were banned from pulling teeth or letting blood","They charged ten times more than royal physicians"],"ans":0,"fb":"Physicians spent years reading Latin texts at university and avoided manual cutting, leaving practical work to barber-surgeons."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +774,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +787,117 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
       ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,38 +1264,190 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
-        if (isLastBeat) {
-          el.classList.add('is-lit');
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
         }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1086,6 +1456,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1096,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1110,6 +1486,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1511,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1544,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1616,102 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1721,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1758,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1794,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1829,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1839,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>
