@@ -8368,7 +8368,7 @@
               "image": "/images/cme_samu_raid_halftracks_1966.jpg",
               "source": "/images/cme_samu_raid_halftracks_1966.jpg",
               "image_alt": "Black-and-white photo of Israeli paratroopers in half-track vehicles on a road at the edge of the village of Samu as smoke rises behind them.",
-              "caption": "Israeli paratroopers in half-tracks at the entrance to the West Bank village of Samu during the raid of 13 November 1966.",
+              "caption": "Israeli paratroopers in open military troop trucks at the entrance to the West Bank village of Samu during the raid of 13 November 1966.",
               "desc": "Photograph of the 13 November 1966 Samu raid, with the operative paragraphs of UN Security Council Resolution 228 (25 November 1966).",
               "provenance": "Text: UN Security Council Resolution 228, adopted 25 November 1966. Photo: Mickey Astel / Bamahane (IDF magazine), 13 November 1966, via Wikimedia Commons (CC BY-SA 3.0).",
               "citation": "United Nations Security Council, S/RES/228 (1966); Wikimedia Commons, File:Samu_Incident._VI.jpg.",
@@ -8554,7 +8554,7 @@
           "image": "/images/cme_samu_raid_halftracks_1966.jpg",
           "source": "/images/cme_samu_raid_halftracks_1966.jpg",
           "image_alt": "Black-and-white photo of Israeli paratroopers in half-track vehicles on a road at the edge of the village of Samu as smoke rises behind them.",
-          "caption": "Israeli paratroopers in half-tracks at the entrance to the West Bank village of Samu during the raid of 13 November 1966.",
+          "caption": "Israeli paratroopers in open military troop trucks at the entrance to the West Bank village of Samu during the raid of 13 November 1966.",
           "desc": "Photograph of the 13 November 1966 Samu raid, with the operative paragraphs of UN Security Council Resolution 228 (25 November 1966).",
           "provenance": "Text: UN Security Council Resolution 228, adopted 25 November 1966. Photo: Mickey Astel / Bamahane (IDF magazine), 13 November 1966, via Wikimedia Commons (CC BY-SA 3.0).",
           "citation": "United Nations Security Council, S/RES/228 (1966); Wikimedia Commons, File:Samu_Incident._VI.jpg.",
@@ -19038,7 +19038,7 @@
       },
       "banner": {
         "image": "/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg",
-        "alt": "Wide panoramic view of the White House South Portico, fountain, and manicured South Lawn in Washington, D.C.",
+        "alt": "Close-up photograph in the White House East Room showing Egyptian President Anwar Sadat, US President Jimmy Carter, and Israeli Prime Minister Menachem Begin clasping hands at the Camp David Accords signing on 17 September 1978",
         "caption": "Egyptian President Anwar Sadat, US President Jimmy Carter, and Israeli Prime Minister Menachem Begin clasping hands in the White House East Room at the signing of the Camp David Accords, 17 September 1978 (Public Domain, Jimmy Carter Presidential Library / NARA).",
         "position": "centre 56%"
       },
@@ -20656,7 +20656,7 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>",
           "sources": [
             {
-              "id": "cme_l11_source_a",
+              "id": "cme_l12_source_a",
               "letter": "A",
               "title": "Source A: Reference Map: Israel and the Occupied Territories (West Bank & Gaza Strip)",
               "src": "/images/cme_1967_occupied_territories_cia_map.png",
@@ -20682,7 +20682,30 @@
           "image": "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
           "image_alt": "Long line of Palestinian cars and vans waiting at an Israeli military roadblock where a soldier checks documents in 1988.",
           "caption": "Palestinian vehicles held up at an Israeli military roadblock, 1988. Daily checkpoints, searches, and expanding Jewish settlements across the West Bank and Gaza fuelled twenty years of mounting frustration (CC BY-SA 3.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>",
+          "source": {
+            "id": "cme_l12_source_a",
+            "letter": "A",
+            "title": "Source A: Reference Map: Israel and the Occupied Territories (West Bank & Gaza Strip)",
+            "src": "/images/cme_1967_occupied_territories_cia_map.png",
+            "image": "/images/cme_1967_occupied_territories_cia_map.png",
+            "source": "/images/cme_1967_occupied_territories_cia_map.png",
+            "image_alt": "Reference map showing Israel alongside the Israeli-occupied West Bank, Gaza Strip, East Jerusalem, and Golan Heights.",
+            "caption": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Jewish settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain).",
+            "desc": "US government cartographic reference map of Israel, the West Bank, and the Gaza Strip.",
+            "provenance": "United States Central Intelligence Agency Cartographic Division (Public Domain, 17 U.S.C. § 105).",
+            "citation": "Library of Congress Geography and Map Division (Public Domain).",
+            "source_context": "By 1987, Palestinians in Gaza and the West Bank had lived under Israeli military occupation for twenty years, facing daily checkpoints, house searches, curfews, and arrest without trial while subsidised Jewish settlements expanded on confiscated land.",
+            "context": "By 1987, twenty years of military rule, checkpoints, and expanding Jewish settlements across the West Bank and Gaza had created explosive resentment.",
+            "question_badge": "Historical Context",
+            "question_type": "Historical Context",
+            "model_answer": "Source A highlights how densely crowded Gaza and the West Bank remained under tight Israeli military control twenty years after 1967. Checkpoints, detention without trial, and the steady confiscation of Arab land for subsidised Jewish settlements convinced Palestinians that military occupation was becoming permanent, fuelling the 1987 uprising.",
+            "teacher_notes": {
+              "source_context": "Israel maintained strict military rule over Gaza and the West Bank for security while encouraging Jewish settlers with tax breaks, subsidies, and religious claims to the Promised Land. **Class Discussion:** Why did the growth of Jewish settlements make daily life and future statehood seem hopeless to Palestinians by 1987?",
+              "hinge_question": "Why did the growth of Jewish settlements make daily life and future statehood seem hopeless to Palestinians by 1987?"
+            },
+            "question": "Using Source A and your own knowledge, why had tension risen so sharply inside the West Bank and Gaza Strip by December 1987?"
+          }
         },
         {
           "title": "Outbreak of the First Palestinian Intifada",
@@ -20710,7 +20733,7 @@
               "question_type": "Source Inference",
               "model_answer": "By calling on shopkeepers, transport workers, and neighbourhood committees across cities, villages, and refugee camps to strike and boycott Israeli goods, the UNLU turned civil disobedience into a coordinated community-wide campaign. Because ordinary civilians used economic pressure and non-cooperation rather than a conventional army, Israeli military force struggled to break the uprising without drawing heavy international criticism.",
               "teacher_notes": {
-                "source_context": "After the December 1987 Gaza army lorry crash sparked mass protests, local community leaders formed the Unified National Leadership of the Uprising (UNLU) to coordinate non-violent boycotts, strikes, and tax refusals alongside street protests.",
+                "source_context": "Printed secretly inside the occupied territories rather than by PLO exiles in Tunis, UNLU leaflets organised coordinated strikes, boycotts of Israeli goods, and refusal to pay taxes or carry ID cards. **Class Discussion:** Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?",
                 "hinge_question": "Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?"
               },
               "question": "Notice how this January 1988 UNLU leaflet addresses \"every city, camp, and village\" and orders \"neighbourhood committees\" to enforce a three-day strike and boycott of Israeli goods. What can we infer from this language about why the First Intifada proved so difficult for Israeli forces to suppress?",
@@ -20722,7 +20745,30 @@
           "image": "/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg",
           "image_alt": "Helmeted Israeli soldiers carrying wooden batons facing a crowd of Palestinian protesters waving a Palestinian flag behind barbed wire in Gaza in December 1987.",
           "caption": "Israeli soldiers carrying batons face Palestinian demonstrators waving the Palestinian flag across concertina wire in Gaza at the outbreak of the First Intifada, December 1987 (CC BY 4.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>",
+          "source": {
+            "id": "cme_l12_source_b",
+            "letter": "B",
+            "title": "Source B: Underground UNLU Leaflet Calling for Strikes and Boycotts (January 1988)",
+            "caption": "Adapted English extract from an underground leaflet distributed across the West Bank and Gaza in January 1988 calling on Palestinian workers, shopkeepers, and transport drivers to join a general strike.",
+            "content": "“All sectors of our people in every city, camp, and village: observe a comprehensive general strike from 11 to 13 January 1988 covering all public and private trade, Palestinian workers, and public transport… Boycott Israeli goods, strengthen neighbourhood committees, and stand united until the occupation ends.”\n— Adapted English translation from an underground UNLU strike leaflet, January 1988.",
+            "desc": "Underground Palestinian strike leaflet coordinated by local Intifada committees, January 1988.",
+            "provenance": "Palestinian National Forces / Unified National Leadership of the Uprising (UNLU), West Bank and Gaza, January 1988.",
+            "citation": "Archival Intifada Leaflet Collection (Quoted for historical criticism & review under CDPA 1988 s.30).",
+            "source_context": "After the December 1987 Gaza army lorry crash sparked mass protests, local community leaders formed the Unified National Leadership of the Uprising (UNLU) to coordinate non-violent boycotts, strikes, and tax refusals alongside street protests.",
+            "context": "Local community organisers inside the UNLU steered the Intifada through printed leaflets calling for boycotts of Israeli goods, strikes, and refusal to pay taxes.",
+            "question_badge": "Source Inference",
+            "question_type": "Source Inference",
+            "model_answer": "By calling on shopkeepers, transport workers, and neighbourhood committees across cities, villages, and refugee camps to strike and boycott Israeli goods, the UNLU turned civil disobedience into a coordinated community-wide campaign. Because ordinary civilians used economic pressure and non-cooperation rather than a conventional army, Israeli military force struggled to break the uprising without drawing heavy international criticism.",
+            "teacher_notes": {
+              "source_context": "Printed secretly inside the occupied territories rather than by PLO exiles in Tunis, UNLU leaflets organised coordinated strikes, boycotts of Israeli goods, and refusal to pay taxes or carry ID cards. **Class Discussion:** Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?",
+              "hinge_question": "Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?"
+            },
+            "question": "Notice how this January 1988 UNLU leaflet addresses \"every city, camp, and village\" and orders \"neighbourhood committees\" to enforce a three-day strike and boycott of Israeli goods. What can we infer from this language about why the First Intifada proved so difficult for Israeli forces to suppress?",
+            "studio_audio": "/audio/sources/cme_new/lesson_11_sB.mp3",
+            "studio_voice_label": "Underground UNLU Leaflet Calling…",
+            "type": "text"
+          }
         },
         {
           "title": "Israel’s Response & Consequences of the Intifada",
@@ -20736,7 +20782,7 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>",
           "sources": [
             {
-              "id": "cme_l11_source_c",
+              "id": "cme_l12_source_c",
               "letter": "C",
               "title": "Source C: Israeli Troops and Palestinian Demonstrators in the Gaza Strip (21 December 1987)",
               "src": "/units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg",
@@ -20757,29 +20803,6 @@
                 "hinge_question": "How did television coverage of Israel’s crackdown change attitudes inside both the USA and Israel?"
               },
               "question": "Why did Israel’s tough military response under Yitzhak Rabin fail to end the First Intifada between 1987 and 1993?"
-            },
-            {
-              "id": "cme_l11_source_d",
-              "letter": "D",
-              "title": "Source D: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
-              "src": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
-              "image": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
-              "source": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
-              "image_alt": "Hamas leader seated between two Israeli military police guards inside an Israeli military court in Gaza in 1990.",
-              "caption": "A senior Hamas figure flanked by Israeli Military Police guards in Gaza, 1990. Founded at the start of the Intifada in December 1987, Hamas rejected any two-state compromise with Israel (IDF Spokesperson’s Unit, CC BY-SA 3.0).",
-              "desc": "IDF Spokesperson’s Unit photograph from Gaza military court proceedings, 1990 (CC BY-SA 3.0).",
-              "provenance": "IDF Spokesperson’s Unit Archive via Wikimedia Commons, 1990 (CC BY-SA 3.0).",
-              "citation": "IDF Spokesperson’s Unit / Wikimedia Commons (CC BY-SA 3.0).",
-              "source_context": "As the Intifada erupted in December 1987, Palestinian Islamist militants in Gaza founded Hamas. Unlike Arafat’s secular PLO, Hamas rejected all peace talks and demanded the complete destruction of Israel, challenging Arafat’s authority from within.",
-              "context": "Founded in Gaza in December 1987, Hamas rivalled the exiled Tunis PLO for street support and rejected Arafat’s 1988 move toward a two-state compromise.",
-              "question_badge": "Perspective & Motive",
-              "question_type": "Perspective & Motive",
-              "model_answer": "Source D illustrates why Arafat felt urgent pressure in 1988 to seize the diplomatic initiative: inside Gaza and the West Bank, new Islamist groups such as Hamas were winning support and challenging the PLO’s claim to lead Palestinians. At the same time, Hamas’s refusal to accept Israel meant extremist attacks continued even after Arafat renounced terrorism.",
-              "teacher_notes": {
-                "source_context": "The rise of Hamas in Gaza during December 1987 cut two ways: it pushed Arafat to pursue a diplomatic breakthrough before the exiled PLO lost authority, yet continuing Hamas attacks made Israelis distrust Palestinian peace promises. **Class Discussion:** Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?",
-                "hinge_question": "Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?"
-              },
-              "question": "How did the emergence of Hamas during the Intifada both pressure Yasser Arafat in 1988 and complicate hopes for peace?"
             }
           ],
           "concept_widget": {
@@ -20813,7 +20836,30 @@
             ],
             "prose_hash": "f17cc81178dd"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>",
+          "source": {
+            "id": "cme_l12_source_c",
+            "letter": "C",
+            "title": "Source C: Israeli Troops and Palestinian Demonstrators in the Gaza Strip (21 December 1987)",
+            "src": "/units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg",
+            "image": "/units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg",
+            "source": "/units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg",
+            "image_alt": "Helmeted Israeli soldiers carrying riot shields and batons facing a crowd of Palestinian demonstrators raising V-signs and a Palestinian flag behind coiled barbed wire in Gaza, 21 December 1987",
+            "caption": "Israeli soldiers in helmets and riot gear facing Palestinian demonstrators raising V-signs and a Palestinian flag behind barbed wire in the Gaza Strip, 21 December 1987 (Efi Sharir, Dan Hadani Collection, National Library of Israel, CC BY 4.0).",
+            "desc": "Documentary photograph of Israeli soldiers and Palestinian protesters separated by barbed wire in Gaza during the opening month of the First Intifada, 21 December 1987.",
+            "provenance": "Photograph by Efi Sharir, 21 December 1987, Dan Hadani Collection, National Library of Israel (CC BY 4.0).",
+            "citation": "Efi Sharir / National Library of Israel, Dan Hadani Collection (CC BY 4.0).",
+            "source_context": "Determined to crush the uprising quickly, Defence Minister Yitzhak Rabin sent thousands of extra troops into Gaza and the West Bank, enforcing curfews, school closures, home demolitions, mass arrests, tear gas, rubber bullets, and beatings.",
+            "context": "Defence Minister Yitzhak Rabin enforced tough military measures across Gaza and the West Bank, yet harsh tactics backfired on global television screens.",
+            "question_badge": "Consequence & Impact",
+            "question_type": "Consequence & Impact",
+            "model_answer": "The photograph shows armed, helmeted soldiers confronting large crowds of civilian protesters across barbed wire: under Defence Minister Yitzhak Rabin, Israel’s harsh crackdown—curfews, mass arrests, home demolitions, tear gas, and rubber bullets—failed to extinguish the grassroots uprising. Broadcast worldwide, footage of military policing against demonstrators alarmed US allies and deepened debate inside Israel over whether security could be achieved by force alone.",
+            "teacher_notes": {
+              "source_context": "Rabin initially hoped tough military measures (\"force, might, and beatings\") would restore order, but five years of curfews, arrests, and casualties damaged Israel’s economy, divided Israelis, and convinced Rabin himself by 1992 that a political deal was needed. **Class Discussion:** How did television coverage of Israel’s crackdown change attitudes inside both the USA and Israel?",
+              "hinge_question": "How did television coverage of Israel’s crackdown change attitudes inside both the USA and Israel?"
+            },
+            "question": "Why did Israel’s tough military response under Yitzhak Rabin fail to end the First Intifada between 1987 and 1993?"
+          }
         },
         {
           "title": "Arafat Renounces Terrorism at the UN (1988)",
@@ -20827,13 +20873,11 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In **July 1988**, Jordan’s **King Hussein** gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there. Meanwhile, Egypt and the USA pressed Arafat to accept Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> For years, Washington had refused to talk to the PLO unless it recognised Israel’s right to exist and abandoned violence. In November 1988, Arafat announced that the PLO backed a **two-state solution** alongside Israel. Addressing a special United Nations session in Geneva in **December 1988**, Arafat delivered his landmark **renunciation of terrorism** in a speech at the UN and accepted **UN Resolution 242**.</p>",
           "sources": [
             {
-              "id": "cme_l11_source_e",
-              "letter": "E",
-              "title": "Source E: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
+              "id": "cme_l12_source_d",
+              "letter": "D",
+              "title": "Source D: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
               "src": "/images/cme_arafat_strasbourg_1988.jpg",
-              "image": "/images/cme_arafat_strasbourg_1988.jpg",
               "source": "/images/cme_arafat_strasbourg_1988.jpg",
-              "image_alt": "Close-up photograph of PLO Chairman Yasser Arafat wearing a chequered keffiyeh and olive jacket during his European diplomatic tour in autumn 1988.",
               "caption": "PLO Chairman Yasser Arafat during his 1988 diplomatic campaign culminating in his December 1988 UN address in Geneva (© European Union 1988 – European Parliament).",
               "content": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism, including individual, group, and state terrorism.”\n— Yasser Arafat, Geneva UN address and press statement, 13–14 December 1988.",
               "desc": "Extract from Yasser Arafat’s Geneva UN address and press clarification (13–14 December 1988).",
@@ -20843,20 +20887,46 @@
               "context": "Addressing the UN in Geneva in December 1988, Arafat explicitly accepted UN Resolution 242, recognised Israel’s right to exist, and renounced terrorism.",
               "question_badge": "Turning Point Insight",
               "question_type": "Turning Point Insight",
-              "model_answer": "Source E marks a historic diplomatic turning point because Arafat publicly abandoned the PLO’s old goal of destroying Israel, endorsing a two-state solution under UN Resolution 242 and renouncing terrorism. Within hours, the USA ended its long refusal to speak to the PLO and opened official talks, laying essential groundwork for the 1993 Oslo Accords.",
+              "model_answer": "Source D marks a historic diplomatic turning point because Arafat publicly abandoned the PLO’s old goal of destroying Israel, endorsing a two-state solution under UN Resolution 242 and renouncing terrorism. Within hours, the USA ended its long refusal to speak to the PLO and opened official talks, laying essential groundwork for the 1993 Oslo Accords.",
               "teacher_notes": {
                 "source_context": "Because the US government had refused to talk to the PLO until it accepted Resolution 242, recognised Israel, and renounced terrorism, Arafat’s December 1988 Geneva statements immediately unlocked official US–PLO negotiations. **Class Discussion:** Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?",
                 "hinge_question": "Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?"
               },
               "question": "Why was Yasser Arafat’s December 1988 speech to the United Nations such an important turning point for the peace process?",
-              "studio_audio": "/audio/sources/cme_new/lesson_11_sE.mp3",
-              "studio_voice_label": "Yasser Arafat’s UN Statement Ren…"
+              "studio_audio": "/audio/sources/cme_new/lesson_11_sD.mp3",
+              "studio_voice_label": "Yasser Arafat’s UN Statement Ren…",
+              "image": "/images/cme_arafat_strasbourg_1988.jpg"
             }
           ],
           "image": "/images/cme_plate_reagan_shultz_diplomacy_1988.jpg",
           "image_alt": "US President Ronald Reagan conferring with Secretary of State George Shultz behind the United States nameplate at an international summit in 1988.",
           "caption": "US President Ronald Reagan and Secretary of State George Shultz in 1988. Once Arafat explicitly accepted UN Resolution 242 and renounced terrorism in December 1988, Washington lifted its ban on official talks with the PLO (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In **July 1988**, Jordan’s **King Hussein** gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there. Meanwhile, Egypt and the USA pressed Arafat to accept Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> For years, Washington had refused to talk to the PLO unless it recognised Israel’s right to exist and abandoned violence. In November 1988, Arafat announced that the PLO backed a **two-state solution** alongside Israel. Addressing a special United Nations session in Geneva in **December 1988**, Arafat delivered his landmark **renunciation of terrorism** in a speech at the UN and accepted **UN Resolution 242**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In **July 1988**, Jordan’s **King Hussein** gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there. Meanwhile, Egypt and the USA pressed Arafat to accept Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> For years, Washington had refused to talk to the PLO unless it recognised Israel’s right to exist and abandoned violence. In November 1988, Arafat announced that the PLO backed a **two-state solution** alongside Israel. Addressing a special United Nations session in Geneva in **December 1988**, Arafat delivered his landmark **renunciation of terrorism** in a speech at the UN and accepted **UN Resolution 242**.</p>",
+          "source": {
+            "id": "cme_l12_source_d",
+            "letter": "D",
+            "title": "Source D: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
+            "src": "/images/cme_arafat_strasbourg_1988.jpg",
+            "source": "/images/cme_arafat_strasbourg_1988.jpg",
+            "caption": "PLO Chairman Yasser Arafat during his 1988 diplomatic campaign culminating in his December 1988 UN address in Geneva (© European Union 1988 – European Parliament).",
+            "content": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism, including individual, group, and state terrorism.”\n— Yasser Arafat, Geneva UN address and press statement, 13–14 December 1988.",
+            "desc": "Extract from Yasser Arafat’s Geneva UN address and press clarification (13–14 December 1988).",
+            "provenance": "United Nations General Assembly Session in Geneva & Official Press Statement, 13–14 December 1988.",
+            "citation": "UN Official Records (December 1988) & European Parliament Multimedia Archive.",
+            "source_context": "After King Hussein gave up Jordan’s claim to the West Bank in July 1988, Arafat accepted a two-state solution in November and spoke to the UN in Geneva in December 1988, meeting Washington’s strict conditions for opening US–PLO talks.",
+            "context": "Addressing the UN in Geneva in December 1988, Arafat explicitly accepted UN Resolution 242, recognised Israel’s right to exist, and renounced terrorism.",
+            "question_badge": "Turning Point Insight",
+            "question_type": "Turning Point Insight",
+            "model_answer": "Source D marks a historic diplomatic turning point because Arafat publicly abandoned the PLO’s old goal of destroying Israel, endorsing a two-state solution under UN Resolution 242 and renouncing terrorism. Within hours, the USA ended its long refusal to speak to the PLO and opened official talks, laying essential groundwork for the 1993 Oslo Accords.",
+            "teacher_notes": {
+              "source_context": "Because the US government had refused to talk to the PLO until it accepted Resolution 242, recognised Israel, and renounced terrorism, Arafat’s December 1988 Geneva statements immediately unlocked official US–PLO negotiations. **Class Discussion:** Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?",
+              "hinge_question": "Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?"
+            },
+            "question": "Why was Yasser Arafat’s December 1988 speech to the United Nations such an important turning point for the peace process?",
+            "studio_audio": "/audio/sources/cme_new/lesson_11_sD.mp3",
+            "studio_voice_label": "Yasser Arafat’s UN Statement Ren…",
+            "image": "/images/cme_arafat_strasbourg_1988.jpg"
+          }
         },
         {
           "title": "Significance of Arafat’s 1988 UN Speech",
@@ -20868,7 +20938,31 @@
           "act_title": "Stage 5: Significance of Arafat’s 1988 UN Speech — Why was Arafat’s 1988 UN speech so significant for attempts at peace?",
           "theme_heading": "Significance of Arafat’s 1988 UN Speech",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "cme_l12_source_e",
+              "letter": "E",
+              "title": "Source E: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
+              "src": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
+              "image": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
+              "source": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
+              "image_alt": "Hamas leader seated between two Israeli military police guards inside an Israeli military court in Gaza in 1990.",
+              "caption": "A senior Hamas figure flanked by Israeli Military Police guards in Gaza, 1990. Founded at the start of the Intifada in December 1987, Hamas rejected any two-state compromise with Israel (IDF Spokesperson’s Unit, CC BY-SA 3.0).",
+              "desc": "IDF Spokesperson’s Unit photograph from Gaza military court proceedings, 1990 (CC BY-SA 3.0).",
+              "provenance": "IDF Spokesperson’s Unit Archive via Wikimedia Commons, 1990 (CC BY-SA 3.0).",
+              "citation": "IDF Spokesperson’s Unit / Wikimedia Commons (CC BY-SA 3.0).",
+              "source_context": "As the Intifada erupted in December 1987, Palestinian Islamist militants in Gaza founded Hamas. Unlike Arafat’s secular PLO, Hamas rejected all peace talks and demanded the complete destruction of Israel, challenging Arafat’s authority from within.",
+              "context": "Founded in Gaza in December 1987, Hamas rivalled the exiled Tunis PLO for street support and rejected Arafat’s 1988 move toward a two-state compromise.",
+              "question_badge": "Perspective & Motive",
+              "question_type": "Perspective & Motive",
+              "model_answer": "Source E illustrates why Arafat felt urgent pressure in 1988 to seize the diplomatic initiative: inside Gaza and the West Bank, new Islamist groups such as Hamas were winning support and challenging the PLO’s claim to lead Palestinians. At the same time, Hamas’s refusal to accept Israel meant extremist attacks continued even after Arafat renounced terrorism.",
+              "teacher_notes": {
+                "source_context": "The rise of Hamas in Gaza during December 1987 cut two ways: it pushed Arafat to pursue a diplomatic breakthrough before the exiled PLO lost authority, yet continuing Hamas attacks made Israelis distrust Palestinian peace promises. **Class Discussion:** Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?",
+                "hinge_question": "Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?"
+              },
+              "question": "How did the emergence of Hamas during the Intifada both pressure Yasser Arafat in 1988 and complicate hopes for peace?"
+            }
+          ],
           "concept_widget": {
             "discussion_prompt": "Was Arafat’s December 1988 UN speech a genuine turning point or only a first diplomatic step?",
             "shift_nodes": [
@@ -20895,7 +20989,30 @@
             "continuity_anchor": "Yet Hamas and Islamic Jihad kept attacking, leaving Israel’s government distrustful of PLO promises until 1991–93.",
             "prose_hash": "81ce00c0c95d"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>",
+          "source": {
+            "id": "cme_l12_source_e",
+            "letter": "E",
+            "title": "Source E: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
+            "src": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
+            "image": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
+            "source": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
+            "image_alt": "Hamas leader seated between two Israeli military police guards inside an Israeli military court in Gaza in 1990.",
+            "caption": "A senior Hamas figure flanked by Israeli Military Police guards in Gaza, 1990. Founded at the start of the Intifada in December 1987, Hamas rejected any two-state compromise with Israel (IDF Spokesperson’s Unit, CC BY-SA 3.0).",
+            "desc": "IDF Spokesperson’s Unit photograph from Gaza military court proceedings, 1990 (CC BY-SA 3.0).",
+            "provenance": "IDF Spokesperson’s Unit Archive via Wikimedia Commons, 1990 (CC BY-SA 3.0).",
+            "citation": "IDF Spokesperson’s Unit / Wikimedia Commons (CC BY-SA 3.0).",
+            "source_context": "As the Intifada erupted in December 1987, Palestinian Islamist militants in Gaza founded Hamas. Unlike Arafat’s secular PLO, Hamas rejected all peace talks and demanded the complete destruction of Israel, challenging Arafat’s authority from within.",
+            "context": "Founded in Gaza in December 1987, Hamas rivalled the exiled Tunis PLO for street support and rejected Arafat’s 1988 move toward a two-state compromise.",
+            "question_badge": "Perspective & Motive",
+            "question_type": "Perspective & Motive",
+            "model_answer": "Source E illustrates why Arafat felt urgent pressure in 1988 to seize the diplomatic initiative: inside Gaza and the West Bank, new Islamist groups such as Hamas were winning support and challenging the PLO’s claim to lead Palestinians. At the same time, Hamas’s refusal to accept Israel meant extremist attacks continued even after Arafat renounced terrorism.",
+            "teacher_notes": {
+              "source_context": "The rise of Hamas in Gaza during December 1987 cut two ways: it pushed Arafat to pursue a diplomatic breakthrough before the exiled PLO lost authority, yet continuing Hamas attacks made Israelis distrust Palestinian peace promises. **Class Discussion:** Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?",
+              "hinge_question": "Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?"
+            },
+            "question": "How did the emergence of Hamas during the Intifada both pressure Yasser Arafat in 1988 and complicate hopes for peace?"
+          }
         }
       ],
       "sources": [
@@ -20971,7 +21088,32 @@
         {
           "id": "cme_l12_source_d",
           "letter": "D",
-          "title": "Source D: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
+          "title": "Source D: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
+          "src": "/images/cme_arafat_strasbourg_1988.jpg",
+          "source": "/images/cme_arafat_strasbourg_1988.jpg",
+          "caption": "PLO Chairman Yasser Arafat during his 1988 diplomatic campaign culminating in his December 1988 UN address in Geneva (© European Union 1988 – European Parliament).",
+          "content": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism, including individual, group, and state terrorism.”\n— Yasser Arafat, Geneva UN address and press statement, 13–14 December 1988.",
+          "desc": "Extract from Yasser Arafat’s Geneva UN address and press clarification (13–14 December 1988).",
+          "provenance": "United Nations General Assembly Session in Geneva & Official Press Statement, 13–14 December 1988.",
+          "citation": "UN Official Records (December 1988) & European Parliament Multimedia Archive.",
+          "source_context": "After King Hussein gave up Jordan’s claim to the West Bank in July 1988, Arafat accepted a two-state solution in November and spoke to the UN in Geneva in December 1988, meeting Washington’s strict conditions for opening US–PLO talks.",
+          "context": "Addressing the UN in Geneva in December 1988, Arafat explicitly accepted UN Resolution 242, recognised Israel’s right to exist, and renounced terrorism.",
+          "question_badge": "Turning Point Insight",
+          "question_type": "Turning Point Insight",
+          "model_answer": "Source D marks a historic diplomatic turning point because Arafat publicly abandoned the PLO’s old goal of destroying Israel, endorsing a two-state solution under UN Resolution 242 and renouncing terrorism. Within hours, the USA ended its long refusal to speak to the PLO and opened official talks, laying essential groundwork for the 1993 Oslo Accords.",
+          "teacher_notes": {
+            "source_context": "Because the US government had refused to talk to the PLO until it accepted Resolution 242, recognised Israel, and renounced terrorism, Arafat’s December 1988 Geneva statements immediately unlocked official US–PLO negotiations. **Class Discussion:** Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?",
+            "hinge_question": "Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?"
+          },
+          "question": "Why was Yasser Arafat’s December 1988 speech to the United Nations such an important turning point for the peace process?",
+          "studio_audio": "/audio/sources/cme_new/lesson_11_sD.mp3",
+          "studio_voice_label": "Yasser Arafat’s UN Statement Ren…",
+          "image": "/images/cme_arafat_strasbourg_1988.jpg"
+        },
+        {
+          "id": "cme_l12_source_e",
+          "letter": "E",
+          "title": "Source E: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
           "src": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
           "image": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
           "source": "/images/cme_hamas_ahmed_yassin_gaza_1990.jpg",
@@ -20984,36 +21126,12 @@
           "context": "Founded in Gaza in December 1987, Hamas rivalled the exiled Tunis PLO for street support and rejected Arafat’s 1988 move toward a two-state compromise.",
           "question_badge": "Perspective & Motive",
           "question_type": "Perspective & Motive",
-          "model_answer": "Source D illustrates why Arafat felt urgent pressure in 1988 to seize the diplomatic initiative: inside Gaza and the West Bank, new Islamist groups such as Hamas were winning support and challenging the PLO’s claim to lead Palestinians. At the same time, Hamas’s refusal to accept Israel meant extremist attacks continued even after Arafat renounced terrorism.",
+          "model_answer": "Source E illustrates why Arafat felt urgent pressure in 1988 to seize the diplomatic initiative: inside Gaza and the West Bank, new Islamist groups such as Hamas were winning support and challenging the PLO’s claim to lead Palestinians. At the same time, Hamas’s refusal to accept Israel meant extremist attacks continued even after Arafat renounced terrorism.",
           "teacher_notes": {
             "source_context": "The rise of Hamas in Gaza during December 1987 cut two ways: it pushed Arafat to pursue a diplomatic breakthrough before the exiled PLO lost authority, yet continuing Hamas attacks made Israelis distrust Palestinian peace promises. **Class Discussion:** Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?",
             "hinge_question": "Why did the rise of Hamas both push Arafat toward diplomacy in 1988 and make Israelis hesitant to trust him?"
           },
           "question": "How did the emergence of Hamas during the Intifada both pressure Yasser Arafat in 1988 and complicate hopes for peace?"
-        },
-        {
-          "id": "cme_l12_source_e",
-          "letter": "E",
-          "title": "Source E: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
-          "src": "/images/cme_arafat_strasbourg_1988.jpg",
-          "source": "/images/cme_arafat_strasbourg_1988.jpg",
-          "caption": "PLO Chairman Yasser Arafat during his 1988 diplomatic campaign culminating in his December 1988 UN address in Geneva (© European Union 1988 – European Parliament).",
-          "content": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism, including individual, group, and state terrorism.”\n— Yasser Arafat, Geneva UN address and press statement, 13–14 December 1988.",
-          "desc": "Extract from Yasser Arafat’s Geneva UN address and press clarification (13–14 December 1988).",
-          "provenance": "United Nations General Assembly Session in Geneva & Official Press Statement, 13–14 December 1988.",
-          "citation": "UN Official Records (December 1988) & European Parliament Multimedia Archive.",
-          "source_context": "After King Hussein gave up Jordan’s claim to the West Bank in July 1988, Arafat accepted a two-state solution in November and spoke to the UN in Geneva in December 1988, meeting Washington’s strict conditions for opening US–PLO talks.",
-          "context": "Addressing the UN in Geneva in December 1988, Arafat explicitly accepted UN Resolution 242, recognised Israel’s right to exist, and renounced terrorism.",
-          "question_badge": "Turning Point Insight",
-          "question_type": "Turning Point Insight",
-          "model_answer": "Source E marks a historic diplomatic turning point because Arafat publicly abandoned the PLO’s old goal of destroying Israel, endorsing a two-state solution under UN Resolution 242 and renouncing terrorism. Within hours, the USA ended its long refusal to speak to the PLO and opened official talks, laying essential groundwork for the 1993 Oslo Accords.",
-          "teacher_notes": {
-            "source_context": "Because the US government had refused to talk to the PLO until it accepted Resolution 242, recognised Israel, and renounced terrorism, Arafat’s December 1988 Geneva statements immediately unlocked official US–PLO negotiations. **Class Discussion:** Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?",
-            "hinge_question": "Compare Arafat’s December 1988 UN statement with his November 1974 UN speech—what had changed, and why?"
-          },
-          "question": "Why was Yasser Arafat’s December 1988 speech to the United Nations such an important turning point for the peace process?",
-          "studio_audio": "/audio/sources/cme_new/lesson_11_sE.mp3",
-          "studio_voice_label": "Yasser Arafat’s UN Statement Ren…"
         }
       ],
       "workbook_stages": [
@@ -21369,7 +21487,7 @@
             },
             {
               "phase": "4. Stages 4–5: 1988 Geneva UN Breakthrough (20 mins)",
-              "detail": "Read Arafat’s December 1988 statement (Source E) and trace why Washington opened official talks with the PLO."
+              "detail": "Read Arafat’s December 1988 statement (Source D) and trace why Washington opened official talks with the PLO."
             },
             {
               "phase": "5. Paper 2 Exam Practice & Consolidate (30 mins)",
@@ -24600,7 +24718,7 @@
       },
       "banner": {
         "image": "/images/cme_new/kt3/cme_l11_banner_oslo_white_house_1993.jpg",
-        "alt": "Wide architectural view of the twin red-brick towers and waterfront plaza of Oslo City Hall (Oslo Rådhus) in Oslo, Norway",
+        "alt": "Elevated rear-view photograph from behind Yasser Arafat, Bill Clinton, Yitzhak Rabin, Shimon Peres, and Mahmoud Abbas looking out over 3,000 guests and the press gallery on the White House South Lawn at the Oslo I signing on 13 September 1993",
         "caption": "View from behind Yasser Arafat, Bill Clinton, Yitzhak Rabin, Shimon Peres, and Mahmoud Abbas looking out over 3,000 guests and the international press gallery on the White House South Lawn at the Oslo I signing, 13 September 1993 (Public Domain, Clinton Presidential Library / NARA).",
         "position": "centre 48%"
       },

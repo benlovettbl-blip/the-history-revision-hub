@@ -253,35 +253,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_1_3_banner"
       ],
-      "title": "The Court of King’s Bench at Westminster — Royal Justice Centralised (c1460)",
-      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER HALL, c1460",
-      "image": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
-      "credit": "Whaddon Folio Illumination of the Court of King’s Bench at Westminster (c1460) • Inner Temple Library / Wikimedia Commons (Public Domain)",
-      "styleSuffix": "speaking with measured courtroom gravitas and vivid visual focus",
+      "title": "Textus Roffensis (c1123) — From Anglo-Saxon Codes to Royal Common Law",
+      "eyebrow": "LESSON SCENE SETTER • ROCHESTER CATHEDRAL ARCHIVE, c1123",
+      "image": "/units/ks2_crime_and_punishment/assets/anglo_saxon_law_code_manuscript.jpg",
+      "credit": "Textus Roffensis (c1123), Rochester Cathedral Library MS A.3.5 • Photograph by Clem Rutter / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with quiet scholarly reverence and crisp historical clarity",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Scarlet Royal Justices",
+          "label": "1. Red-Ink Royal Opening",
           "scale": 2,
-          "originX": 48,
-          "originY": 23,
-          "text": "High on the raised bench sit five royal judges robed in scarlet and white fur beneath the painted heraldic shields of England’s crown."
+          "originX": 55,
+          "originY": 22,
+          "text": "Open inside Rochester’s glass display case to red-ink capitals reading “GODES FEOH” — early English fines copied in the 1120s under Norman kings."
         },
         {
           "id": "b2",
-          "label": "2. Parchment Rolls and Inkhorns",
-          "scale": 2.1,
-          "originX": 48,
-          "originY": 42,
-          "text": "Below them around a green cloth table, court clerks dip quills into pewter inkhorns to record royal pleas across long Latin parchment rolls."
+          "label": "2. Wergild & Written Tariffs",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 54,
+          "text": "Line after line sets fixed silver compensation for theft or injury, written in Old English so local hundred and shire courts could settle feuds without anarchy."
         },
         {
           "id": "b3",
-          "label": "3. Fettered at the Bar",
-          "scale": 2.05,
-          "originX": 46,
-          "originY": 77,
-          "text": "Along the bottom rail wait six prisoners chained together at the ankles, showing how later medieval monarchs drew serious justice tightly under royal control."
+          "label": "3. Henry II’s Royal Takeover",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 36,
+          "text": "Look right to centuries of scholarly Latin margin notes: within fifty years, Henry the Second replaced local patchwork custom with nationwide Assize judges and royal Common Law."
         }
       ]
     },
@@ -290,7 +290,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_1_3_source_d"
+        "cp_lesson_1_3_source_e"
       ],
       "matchImageSubstrings": [
         "medieval_tudor_ducking_stool.jpg"
@@ -412,7 +412,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cp_lesson_1_4_source_d"
+        "cp_lesson_1_4_source_c"
       ],
       "matchImageSubstrings": [
         "medieval_wooden_pillory_engraving.jpg"
@@ -556,7 +556,7 @@
           "scale": 2.05,
           "originX": 34,
           "originY": 42,
-          "text": "Left of the throne stands Archbishop Cranmer beside kneeling scarlet-robed City aldermen, showing how Protestant Reformation bishops and London magistrates joined forces."
+          "text": "Left of the throne stands Lord Chancellor Thomas Goodrich, Bishop of Ely, holding the crimson Great Seal burse beside kneeling scarlet-robed City aldermen, showing how Protestant Reformation bishops and London magistrates joined forces."
         },
         {
           "id": "b3",
@@ -576,35 +576,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_2_2_banner"
       ],
-      "title": "London’s Bridewell Palace — England’s First House of Correction",
-      "eyebrow": "LESSON SCENE SETTER • CITY OF LONDON, TUDOR–STUART ERA",
-      "image": "/images/crime_punishment/kt2_bridewell_house_of_correction.jpg",
-      "credit": "Monogrammist W. H., Bridewell Palace and House of Correction Courtyard • Wellcome Collection V0012961 (CC BY 4.0)",
-      "styleSuffix": "speaking with measured historical authority and vivid urban detail",
+      "title": "The Shambles, York — Crowded Streets & Unpaid Tudor Watchmen",
+      "eyebrow": "LESSON SCENE SETTER • ENGLISH MARKET TOWNS, c1500–1700",
+      "image": "/units/ks2_crime_and_punishment/assets/tudor_timber_street_england.jpg",
+      "credit": "The Shambles, York — Historic Timber-Framed Street • Photograph by MuleAthon / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with measured urban detail and vivid early-modern atmosphere",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Palace Turned Work-Prison",
-          "scale": 1.9,
-          "originX": 48,
-          "originY": 52,
-          "text": "Look into the enclosed brick quadrangle of Bridewell, a former royal palace gifted to London in 1553 to lock up and reform wandering vagrants."
+          "label": "1. Jettying Timber Storeys",
+          "scale": 2,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look up at the heavy oak-framed upper storeys leaning almost together across the sky — hiding shadowy doorways where pickpockets and vagrants slipped out of sight."
         },
         {
           "id": "b2",
-          "label": "2. Regulated by the Bell",
-          "scale": 2.1,
-          "originX": 18,
-          "originY": 35,
-          "text": "Above the left range rises the clock turret whose bell governed gruelling shifts of beating hemp, spinning wool, and whipping stubborn inmates."
+          "label": "2. Night Watchmen & Constables",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 74,
+          "text": "Down on these narrow cobbles after dusk, poorly paid town watchmen walked with lanterns and bells while unpaid parish constables tried to keep order part-time."
         },
         {
           "id": "b3",
-          "label": "3. Fear of Masterless Poor",
-          "scale": 2.05,
-          "originX": 52,
-          "originY": 78,
-          "text": "Rising population, bad harvests, and monastery closures filled Tudor roads with jobless families whom anxious magistrates criminalised for vagabondage."
+          "label": "3. Growing Towns, Tighter Laws",
+          "scale": 1.8,
+          "originX": 64,
+          "originY": 46,
+          "text": "As Tudor and Stuart populations swelled, panic over masterless wanderers drove Parliament toward parish stocks, whipping posts, and Bridewell Houses of Correction."
         }
       ]
     },
@@ -613,7 +613,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_2_2_source_d"
+        "cp_lesson_2_2_source_c"
       ],
       "title": "Parish Wooden Ankle Stocks — Enforcing Tudor Vagabond Laws",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BELSTONE, DEVON",
@@ -777,35 +777,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_2_4_banner"
       ],
-      "title": "Inside the Manningtree Interrogation Room — East Anglia, Spring 1645",
-      "eyebrow": "LESSON SCENE SETTER • MANNINGTREE, ESSEX, 1645",
-      "image": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
-      "credit": "Frontispiece Woodcut to Matthew Hopkins, The Discovery of Witches (London, May 1647) • Wikimedia Commons (Public Domain)",
-      "styleSuffix": "speaking with taut Civil War atmosphere and measured analytical poise",
+      "title": "Parish Wooden Stocks — Everyday Order Before Witchcraft Panic",
+      "eyebrow": "LESSON SCENE SETTER • RURAL ENGLISH PARISHES, 1600–1647",
+      "image": "/units/ks2_crime_and_punishment/assets/english_village_wooden_stocks.jpg",
+      "credit": "Surviving Oak Parish Stocks at Belstone, Devon • Photograph by Ethan Doyle White / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with crisp local detail and taut early-modern atmosphere",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Sleepless Nights in Essex",
+          "label": "1. Twin Ankle Holes",
           "scale": 2.05,
-          "originX": 18,
+          "originX": 48,
           "originY": 50,
-          "text": "Beneath leaded casement windows in spring 1645, an elderly Essex woman sits watched day and night inside a cold chamber at Manningtree."
+          "text": "Two carved circular holes cut between weathered oak planks held petty offenders seated by their ankles on the open village green in full view of neighbours."
         },
         {
           "id": "b2",
-          "label": "2. Neighbours Turned Accusers",
-          "scale": 2.05,
-          "originX": 84,
-          "originY": 52,
-          "text": "Opposite sits a second exhausted suspect: Civil War taxes, absent magistrates, and failed harvests had poisoned trust between vulnerable women and village neighbours."
+          "label": "2. Iron Chain & Granite Posts",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 58,
+          "text": "Notice the rusted iron chain bolted below heavy granite pillars — enough for public humiliation in peacetime, yet powerless when suspicion turned deadly."
         },
         {
           "id": "b3",
-          "label": "3. Three Hundred Suspects Questioned",
-          "scale": 2.05,
-          "originX": 10,
-          "originY": 20,
-          "text": "Through that open timber door spread a two-year East Anglian panic that sent more accused witches to the gallows than a century of earlier trials."
+          "label": "3. From Petty Disorder to Hangings",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 48,
+          "text": "During the 1645 Civil War breakdown across East Anglia, Matthew Hopkins turned village quarrels from mild parish discipline into deadly witchcraft hangings."
         }
       ]
     },
@@ -854,7 +854,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_2_4_source_d"
+        "cp_lesson_2_4_source_b"
       ],
       "title": "The Leominster Ducking Stool — Parish Shaming vs Hopkins’s Ordeal",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EARLY MODERN PUNISHMENT",
@@ -896,35 +896,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_3_1_banner"
       ],
-      "title": "The Louth–London Royal Mail Coach — Target on the Open Heath",
-      "eyebrow": "LESSON SCENE SETTER • GEORGIAN TURNPIKE ROADS, c1700–1830",
-      "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
-      "credit": "Charles Cooper Henderson, Mail Coaches on the Road: The Louth–London Royal Mail (c1820–30) • Google Art Project / Wikimedia Commons (Public Domain)",
-      "styleSuffix": "speaking with brisk Georgian pace and vivid roadside atmosphere",
+      "title": "Hogarth’s Tyburn Execution (1747) — Spectacle Under the Bloody Code",
+      "eyebrow": "LESSON SCENE SETTER • TYBURN GALLOWS, LONDON, 1747",
+      "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+      "credit": "William Hogarth (engr. Thomas Cook), The Idle ’Prentice Executed at Tyburn (Industry and Idleness, Plate 11, 1747) • Wellcome Collection (CC BY 4.0)",
+      "styleSuffix": "speaking with brisk Georgian drama and sharp social observation",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Galloping Across Unlit Heaths",
-          "scale": 2,
-          "originX": 32,
-          "originY": 62,
-          "text": "Four matched horses thunder flat-out along an unlit dirt turnpike road, miles from any town watchman or parish constable."
+          "label": "1. The Cart & Coffin",
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 36,
+          "text": "Left of centre in an open horse cart, condemned Tom Idle kneels beside his own wooden coffin while a preacher exhorts him before the crowd."
         },
         {
           "id": "b2",
-          "label": "2. Cash and Gold Inside",
-          "scale": 2.05,
-          "originX": 68,
-          "originY": 52,
-          "text": "Gold lettering on the maroon door marks the Louth-to-London Royal Mail, carrying coin pouches and wealthy travellers before provincial banks spread."
+          "label": "2. Triple Tree & Grandstands",
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 28,
+          "text": "Across to the right rises Tyburn’s wooden Triple Tree gallows beside packed spectator stands — Parliament multiplied capital crimes to over two hundred to terrify property thieves."
         },
         {
           "id": "b3",
-          "label": "3. Lone Guard on the Roof",
-          "scale": 2.15,
-          "originX": 80,
-          "originY": 38,
-          "text": "Standing at the rear rides the solitary mail guard: improved roads, cheap horses, and pocket flintlock pistols turned eighteenth-century highways into ambush zones."
+          "label": "3. Pickpockets & Broadsides",
+          "scale": 2,
+          "originX": 56,
+          "originY": 64,
+          "text": "Yet look into the brawling foreground where a hawker cries dying speeches while thieves pick pockets, showing why public hangings failed as a deterrent."
         }
       ]
     },
@@ -973,7 +973,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cp_lesson_3_1_source_d"
+        "cp_lesson_3_1_source_a"
       ],
       "matchImageSubstrings": [
         "kt3_dick_turpin_engraving.jpg"
@@ -1055,7 +1055,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cp_lesson_3_2_source_d"
+        "cp_lesson_3_2_source_e"
       ],
       "matchImageSubstrings": [
         "british_convict_prison_hulk_ship.jpg"
@@ -1100,35 +1100,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_3_3_banner"
       ],
-      "title": "Number Four Bow Street — Birthplace of London’s Detective Runners (1808)",
-      "eyebrow": "LESSON SCENE SETTER • COVENT GARDEN, LONDON, 1808",
-      "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
-      "credit": "Thomas Rowlandson & Augustus Pugin, Bow Street Office, Microcosm of London Plate 11 (1808) • British Library (Public Domain)",
-      "styleSuffix": "speaking with lively Georgian courtroom energy and clear historical focus",
+      "title": "Royal Courts of Justice — Rise of Professional Law & Policing",
+      "eyebrow": "LESSON SCENE SETTER • THE STRAND, LONDON, VICTORIAN ERA",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
+      "credit": "Royal Courts of Justice on the Strand, London • Photograph by David Castor / Wikimedia Commons (CC0 Public Domain)",
+      "styleSuffix": "speaking with crisp Victorian institutional clarity and clear historical pacing",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Beneath the Domed Skylight",
-          "scale": 2.05,
-          "originX": 48,
-          "originY": 10,
-          "text": "Daylight streams through a round ceiling cupola into Number Four Bow Street, captured by Rowlandson and Pugin in 1808."
+          "label": "1. Spire & Rose Window",
+          "scale": 2,
+          "originX": 50,
+          "originY": 34,
+          "text": "Rising high above London’s Strand, this Gothic stone spire and rose window proclaimed Victorian confidence in permanent, centralised courts and professional law."
         },
         {
           "id": "b2",
-          "label": "2. The Fieldings’ Magistrate Desk",
-          "scale": 2.15,
-          "originX": 36,
-          "originY": 58,
-          "text": "Behind that curved iron railing sits the examining magistrate, continuing Henry and John Fielding’s work coordinating paid Bow Street Runners and crime newspapers."
+          "label": "2. From Watchmen to Salaried Police",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 64,
+          "text": "Behind those vaulted archways lay a revolution: Britain had replaced chaotic amateur parish watchmen with Peel’s uniformed, salaried Metropolitan Police."
         },
         {
           "id": "b3",
-          "label": "3. A Metropolis Outgrowing Watchmen",
-          "scale": 2,
-          "originX": 78,
-          "originY": 72,
-          "text": "Packed complainants, clerks, and suspects jam the floorboards — showing why million-strong industrial London soon demanded a full-time uniformed police force."
+          "label": "3. Detectives & Prevention",
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 48,
+          "text": "From Bow Street Runners hunting highwaymen to the 1842 Detective Branch and 1856 nationwide County Forces, how did Britain build modern policing?"
         }
       ]
     },
@@ -1177,7 +1177,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_3_3_source_c"
+        "cp_lesson_3_3_source_b"
       ],
       "matchImageSubstrings": [
         "victorian_peeler_top_hat_bobby.jpg"
@@ -1299,7 +1299,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cp_lesson_3_4_source_c"
+        "cp_lesson_3_4_source_e"
       ],
       "matchImageSubstrings": [
         "victorian_prison_treadwheel_engraving.jpg"
@@ -1421,7 +1421,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_4_1_source_d"
+        "cp_lesson_4_1_source_a"
       ],
       "title": "Roadside CCTV and Neighbourhood Watch Sign — Deterrence Everywhere",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MODERN BRITISH CRIME PREVENTION",
@@ -1662,7 +1662,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_4_3_source_e"
+        "cp_lesson_4_3_source_d"
       ],
       "title": "John Howard (c1789) — From Gaol Inspection to Modern Open Prisons",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PENAL REFORM CONTINUITY",
@@ -1786,35 +1786,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_5_1_banner"
       ],
-      "title": "The Commercial Street Peabody Dwellings — Model Flats Beside Slums",
-      "eyebrow": "LESSON SCENE SETTER • WHITECHAPEL BORDER, c1870–1900",
-      "image": "/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg",
-      "credit": "Henry Astley Darbishire, Peabody Dwellings on Commercial Street, Spitalfields/Whitechapel (1863–64) • Illustrated London News (Public Domain)",
-      "styleSuffix": "speaking with vivid Victorian East End atmosphere and sharp social contrast",
+      "title": "Doré’s Wentworth Street (1872) — Inside Whitechapel’s Crowded Rookeries",
+      "eyebrow": "LESSON SCENE SETTER • WHITECHAPEL, EAST LONDON, 1872",
+      "image": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
+      "credit": "Gustave Doré, Wentworth Street, Whitechapel (from London: A Pilgrimage, 1872) • Bibliothèque nationale de France (Public Domain)",
+      "styleSuffix": "speaking with vivid Victorian East End atmosphere and gritty social realism",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Five Storeys of Clean Brick",
-          "scale": 2,
-          "originX": 44,
-          "originY": 48,
-          "text": "Rising five storeys above Commercial Street stands architect Henry Darbishire’s sanitary brick block, model for Whitechapel’s 1881 Royal Mint Street Peabody Estate."
+          "label": "1. Overcrowded Brick Tenements",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 22,
+          "text": "Up on the brick tenement sill, a girl leans out over washing lines hung across narrow alleys where entire families squeezed into single damp rooms."
         },
         {
           "id": "b2",
-          "label": "2. Built by Philanthropy",
-          "scale": 2.15,
-          "originX": 58,
-          "originY": 74,
-          "text": "Funded by American banker George Peabody after slum clearances, each landing offered clean water, shared laundries, and airy rooms free from rookery damp."
+          "label": "2. Teeming Street Economy",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 50,
+          "text": "Below, Gustave Doré packs top-hatted stallholders, ragged hawkers, and mothers clutching infants shoulder-to-shoulder along smoky Wentworth Street."
         },
         {
           "id": "b3",
-          "label": "3. Priced Beyond the Poorest",
-          "scale": 2.1,
-          "originX": 24,
-          "originY": 83,
-          "text": "Yet look at the street carters outside: strict three-to-six-shilling weekly rents excluded casual labourers, squeezing evicted families even tighter into nearby alleys."
+          "label": "3. Childhood & Survival on the Cobbles",
+          "scale": 2,
+          "originX": 42,
+          "originY": 80,
+          "text": "Look down to barefoot youngsters beside a stray dog on the gutter stones: desperate poverty, casual dock labour, and dark courts fuelled high Whitechapel crime."
         }
       ]
     },
@@ -1863,7 +1863,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cp_lesson_5_1_source_c"
+        "cp_lesson_5_1_source_a"
       ],
       "matchImageSubstrings": [
         "kt5_punch_nemesis_of_neglect_1888.jpg"
@@ -1985,7 +1985,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_5_2_source_d"
+        "cp_lesson_5_2_source_e"
       ],
       "title": "Mapping Whitechapel’s Communities — Docks, Brick Lane and Berner Street",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WHITECHAPEL GEOGRAPHY, c1870–1900",
@@ -2027,35 +2027,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_5_3_banner"
       ],
-      "title": "“Blind-Man’s Buff” — H Division Constables Under Fire (22 Sept 1888)",
-      "eyebrow": "LESSON SCENE SETTER • PUNCH SATIRE ON H DIVISION, 1888",
-      "image": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
-      "credit": "Sir John Tenniel, “Blind-Man’s Buff (As Played by the Police)”, Punch (22 September 1888, p. 139) • British Library (Public Domain)",
-      "styleSuffix": "speaking with sharp satirical energy and clear policing context",
+      "title": "Dorset Street, Spitalfields (c1900) — Night Beat Through the Rookeries",
+      "eyebrow": "LESSON SCENE SETTER • H DIVISION TERRITORY, WHITECHAPEL, c1900",
+      "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+      "credit": "Jack London, Dorset Street, Spitalfields (published in The People of the Abyss, 1903) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with measured documentary realism and taut street policing focus",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Blindfolded on the Beat",
+          "label": "1. Pavement Outside the Lodging Houses",
           "scale": 2.1,
-          "originX": 47,
-          "originY": 36,
-          "text": "Buttoned into his dark tunic with a bull’s-eye lantern at his belt, a Metropolitan constable gropes blindfolded across a gloomy Whitechapel court."
+          "originX": 24,
+          "originY": 68,
+          "text": "Lower left on the kerb outside dark wooden shutters, a seated mother cradles her baby beside an aproned woman watching the photographer down Dorset Street."
         },
         {
           "id": "b2",
-          "label": "2. Murder Bills on the Fence",
-          "scale": 2.25,
-          "originX": 68,
-          "originY": 26,
-          "text": "Over his left shoulder, a handbill stamped Murder curls off a wooden fence while flat-capped underworld figures jeer just beyond his fingertips."
+          "label": "2. Dim Gas Lamps & Blind Alleys",
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 32,
+          "text": "Weak bracket gas lamps cast pools of light down brick lodging houses — where fourpence bought a bed inside Miller’s Court and suspects vanished into narrow passages."
         },
         {
           "id": "b3",
-          "label": "3. Five Hundred Men for 176,000",
+          "label": "3. Stretching H Division Thin",
           "scale": 1.9,
-          "originX": 52,
+          "originX": 56,
           "originY": 56,
-          "text": "Published after Commissioner Sir Charles Warren’s 1887 Bloody Sunday crackdown, Tenniel’s cartoon asks why H Division struggled so badly to police Whitechapel."
+          "text": "Walking predictable beats through streets like this with only truncheons and whistles, why did fewer than six hundred H Division constables struggle in 1888?"
         }
       ]
     },
@@ -2106,35 +2106,35 @@
       "matchSourceIds": [
         "crime_punishment_lesson_5_4_banner"
       ],
-      "title": "“Police Notice: To the Occupier” — 80,000 Handbills Across Whitechapel",
-      "eyebrow": "LESSON SCENE SETTER • WHITECHAPEL DOORSTEPS, 30 SEPTEMBER 1888",
-      "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
-      "credit": "Metropolitan Police House-to-House Handbill, “Police Notice. To the Occupier.” (30 September 1888) • The National Archives, Kew, MEPO 3/140 (Public Domain)",
-      "styleSuffix": "speaking with taut forensic urgency and measured archival authority",
+      "title": "The Nemesis of Neglect (1888) — Terror, Press Frenzy & CID Limits",
+      "eyebrow": "LESSON SCENE SETTER • PUNCH MAGAZINE, 29 SEPTEMBER 1888",
+      "image": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
+      "credit": "Sir John Tenniel (engr. Joseph Swain), “The Nemesis of Neglect”, Punch (29 September 1888) • Public Domain",
+      "styleSuffix": "speaking with sharp forensic urgency and dramatic Victorian press tone",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Pushed Through 80,000 Doors",
-          "scale": 2.05,
-          "originX": 47,
-          "originY": 18,
-          "text": "Printed in urgent black capitals, Police Notice to the Occupier was delivered house to house across Whitechapel after the double murder of 30 September 1888."
+          "label": "1. Ghost Labelled “CRIME”",
+          "scale": 2.2,
+          "originX": 35,
+          "originY": 20,
+          "text": "John Tenniel’s phantom wears the word “CRIME” across its brow, warning comfortable West End Punch readers that Whitechapel’s neglected slums bred violent terror."
         },
         {
           "id": "b2",
-          "label": "2. Profiling a Local Resident",
-          "scale": 2.05,
-          "originX": 48,
-          "originY": 52,
-          "text": "Read the central appeal warning that women had been murdered by someone residing in the immediate neighbourhood and begging lodgers to report suspicions."
+          "label": "2. Dagger in the Alley Shadows",
+          "scale": 2.1,
+          "originX": 25,
+          "originY": 28,
+          "text": "Notice the raised blade poised above steep stone tenement steps — published one day before the Double Event murders pushed panic to fever pitch."
         },
         {
           "id": "b3",
-          "label": "3. Detective Limits in 1888",
-          "scale": 2.15,
-          "originX": 26,
-          "originY": 88,
-          "text": "Signed by the Metropolitan Police Office at the foot, this leaflet shows Inspector Abberline’s CID relying on doorstep witnesses, sketches, and post-mortems without forensic science."
+          "label": "3. Why Catching the Killer Proved Hard",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 78,
+          "text": "Across shattered crocks in the dark alley, Scotland Yard’s Inspector Abberline hunted a killer with no fingerprints, no blood typing, and three hundred hoax letters."
         }
       ]
     },
@@ -2143,7 +2143,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cp_lesson_5_4_source_b"
+        "cp_lesson_5_4_source_d"
       ],
       "matchImageSubstrings": [
         "kt5_dear_boss_letter_1888.jpg"
@@ -2348,27 +2348,27 @@
       "matchSourceIds": [
         "crime_punishment_lesson_5_3_cameo"
       ],
-      "title": "Victorian Wooden Police Alarm Rattle and Painted Beat Truncheons",
+      "title": "Painted British Beat Truncheons and Watchman’s Handbell",
       "eyebrow": "WHITECHAPEL BEAT CLUE • H DIVISION POLICING, 1870–1900",
       "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-      "credit": "Victorian Wooden Police Rattle and Painted Truncheons • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Nineteenth- and Early-Twentieth-Century Edinburgh Police Truncheons and Watchman’s Handbell • Wikimedia Commons (CC BY-SA 3.0)",
       "styleSuffix": "speaking with fog-bound East End street immediacy and practical detail",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Hardwood Beat Truncheons",
+          "label": "1. Painted Hardwood Truncheons",
           "originX": 54,
           "originY": 46,
           "scale": 1.9,
-          "text": "Painted with gilded Victorian royal ciphers, heavy wooden truncheons were the sole defensive weapon carried by H Division constables down dark Whitechapel alleys."
+          "text": "Painted with gilded Victorian royal ciphers and civic crests—alongside later 1914 Special Constable staffs—hardwood truncheons were the sole defensive weapon carried by H Division constables down dark Whitechapel alleys."
         },
         {
           "id": "b2",
-          "label": "2. Wooden Rattle on the Left",
+          "label": "2. Watchman’s Bell & Calling for Help",
           "originX": 10,
           "originY": 56,
           "scale": 2.15,
-          "text": "Look far left at the wooden ratchet rattle, only replaced by brass Metropolitan whistles in the mid-1880s so lone constables could call help through thick fog."
+          "text": "Look far left at the small metal handbell hanging on its cord: earlier watchmen rang bells and London’s first police spun wooden rattles before brass Metropolitan whistles arrived in the mid-1880s to cut through thick fog."
         },
         {
           "id": "b3",
@@ -2427,7 +2427,7 @@
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
         "cp_l5_1_wb_source_a",
-        "cp_lesson_5_1_source_a"
+        "cp_lesson_5_1_source_d"
       ],
       "matchImageSubstrings": [
         "kt5_booth_poverty_map_whitechapel_1889.jpg"
@@ -2507,7 +2507,7 @@
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
         "cp_l5_2_wb_source_a",
-        "cp_lesson_5_2_source_a"
+        "cp_lesson_5_2_source_b"
       ],
       "matchImageSubstrings": [
         "kt5_dorset_street_spitalfields_1900.jpg"
@@ -2557,7 +2557,7 @@
       "ctaLabel": "Examiner's Provenance Note",
       "matchSourceIds": [
         "cp_l5_2_wb_source_b",
-        "cp_lesson_5_2_source_b"
+        "cp_lesson_5_2_source_c"
       ],
       "title": "Examiner's Provenance Note: Hugh Edward Hoare Inside a Whitechapel Lodging House (1888)",
       "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
@@ -2637,7 +2637,7 @@
       "ctaLabel": "Examiner's Provenance Note",
       "matchSourceIds": [
         "cp_l5_3_wb_source_b",
-        "cp_lesson_5_3_source_b"
+        "cp_lesson_5_3_source_c"
       ],
       "title": "Examiner's Provenance Note: H Division Night Sergeant’s Beat Report (1888)",
       "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
@@ -2667,7 +2667,7 @@
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
         "cp_l5_4_wb_source_a",
-        "cp_lesson_5_4_source_a"
+        "cp_lesson_5_4_source_b"
       ],
       "matchImageSubstrings": [
         "kt5_whitechapel_police_notice_handbill_1888.jpg"

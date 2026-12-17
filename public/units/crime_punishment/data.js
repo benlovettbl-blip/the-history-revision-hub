@@ -3948,13 +3948,35 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_1_3_source_d",
           "letter": "D",
-          "title": "Source D: Leominster Ducking Stool — Shaming Community Offenders",
+          "title": "Source D: Rebel Priest John Ball’s Speech in the 1381 Peasants’ Revolt",
+          "provenance": "Recorded in Jean Froissart’s Chronicles describing radical preacher John Ball’s sermons to Kentish and Essex rebels in June 1381 before his execution for high treason at St Albans.",
+          "citation": "Chronicles of Froissart, trans. Lord Berners (Public Domain).",
+          "question_badge": "Multi-Perspective Voice",
+          "question_type": "Multi-Perspective Voice",
+          "question": "Why did King Richard II’s judges execute John Ball by hanging, drawing, and quartering in July 1381 for preaching ideas like Source D?",
+          "model_answer": "Ball’s radical Christian argument that serfdom and gentry privilege were unjust directly threatened the feudal social order, wage laws, and royal authority—making him guilty of high treason under the 1351 Act.",
+          "context": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381.",
+          "source_context": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381.",
+          "teacher_notes": {
+            "source_context": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381. Hinge Question: Even though aristocratic chronicler Froissart hated the rebels, why is Source D vital evidence of how peasants viewed gentry JPs and the Statute of Labourers?",
+            "hinge_question": "Even though aristocratic chronicler Froissart hated the rebels, why is Source D vital evidence of how peasants viewed gentry JPs and the Statute of Labourers?"
+          },
+          "type": "written",
+          "text": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common.",
+          "content": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_3_sD.mp3",
+          "studio_voice_label": "Rebel Priest John Ball’s Speech…"
+        },
+        {
+          "id": "cp_lesson_1_3_source_e",
+          "letter": "E",
+          "title": "Source E: Leominster Ducking Stool — Shaming Community Offenders",
           "provenance": "Photographed inside Leominster Priory, Herefordshire (Michael Garlick / Geograph, CC BY-SA 2.0).",
           "citation": "Wikimedia Commons / Geograph 4639643 (CC BY-SA 2.0).",
           "question_badge": "Gender & Social Control",
           "question_type": "Gender & Social Control",
-          "question": "What does the ducking stool in Source D reveal about how medieval communities policed women’s speech and trade?",
-          "model_answer": "Source D shows towns using public humiliation and dunking in river water to silence outspoken women labelled \"common scolds\" as well as traders selling short-measure bread or ale.",
+          "question": "What does the ducking stool in Source E reveal about how medieval communities policed women’s speech and trade?",
+          "model_answer": "Source E shows towns using public humiliation and dunking in river water to silence outspoken women labelled \"common scolds\" as well as traders selling short-measure bread or ale.",
           "context": "Alongside wooden stocks and the pillory, cucking and ducking stools enforced strict gender and market norms publicly.",
           "source_context": "Alongside wooden stocks and the pillory, cucking and ducking stools enforced strict gender and market norms publicly.",
           "teacher_notes": {
@@ -3967,28 +3989,6 @@ const crimePunishmentData = {
           "source": "/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg",
           "image_alt": "Wooden wheeled ducking-stool beam and chair preserved inside Leominster Priory church",
           "caption": "Surviving wooden wheeled ducking/cucking stool preserved in Leominster Priory, Herefordshire—used across later medieval and early modern towns to shame \"scolds\" and dishonest ale-wives or bakers."
-        },
-        {
-          "id": "cp_lesson_1_3_source_e",
-          "letter": "E",
-          "title": "Source E: Rebel Priest John Ball’s Speech in the 1381 Peasants’ Revolt",
-          "provenance": "Recorded in Jean Froissart’s Chronicles describing radical preacher John Ball’s sermons to Kentish and Essex rebels in June 1381 before his execution for high treason at St Albans.",
-          "citation": "Chronicles of Froissart, trans. Lord Berners (Public Domain).",
-          "question_badge": "Multi-Perspective Voice",
-          "question_type": "Multi-Perspective Voice",
-          "question": "Why did King Richard II’s judges execute John Ball by hanging, drawing, and quartering in July 1381 for preaching ideas like Source E?",
-          "model_answer": "Ball’s radical Christian argument that serfdom and gentry privilege were unjust directly threatened the feudal social order, wage laws, and royal authority—making him guilty of high treason under the 1351 Act.",
-          "context": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381.",
-          "source_context": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381.",
-          "teacher_notes": {
-            "source_context": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381. Hinge Question: Even though aristocratic chronicler Froissart hated the rebels, why is Source E vital evidence of how peasants viewed gentry JPs and the Statute of Labourers?",
-            "hinge_question": "Even though aristocratic chronicler Froissart hated the rebels, why is Source E vital evidence of how peasants viewed gentry JPs and the Statute of Labourers?"
-          },
-          "type": "written",
-          "text": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common.",
-          "content": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_1_3_sE.mp3",
-          "studio_voice_label": "Rebel Priest John Ball’s Speech…"
         }
       ],
       "vocab": [
@@ -4607,8 +4607,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Voices",
-                "activity": "Read Stages 4–5 and contrast the 1351 Statute of Labourers (Source C) with John Ball’s 1381 speech (Source E).",
-                "instruction": "Read Stages 4–5 and contrast the 1351 Statute of Labourers (Source C) with John Ball’s 1381 speech (Source E)."
+                "activity": "Read Stages 4–5 and contrast the 1351 Statute of Labourers (Source C) with John Ball’s 1381 speech (Source D).",
+                "instruction": "Read Stages 4–5 and contrast the 1351 Statute of Labourers (Source C) with John Ball’s 1381 speech (Source D)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Writing (20 mins)",
@@ -4647,7 +4647,7 @@ const crimePunishmentData = {
           "Source B": "Edward I’s 1285 statute remained England’s core local policing law for over five centuries. Hinge Question: Why did growing thirteenth-century towns need night watchmen at their gates whereas tiny Saxon villages had not?",
           "Source C": "Over 70% of early Quarter Sessions cases heard by JPs in the 1350s–60s prosecuted workers breaking wage caps. Hinge Question: What does it tell us about medieval fairness when the gentry JPs judging wage-cap breakers were themselves the very landlords employing those peasants?",
           "Source D": "Alongside wooden stocks and the pillory, cucking and ducking stools enforced strict gender and market norms publicly. Hinge Question: Why were outspoken women punished on cucking stools as \"scolds\" while men who argued in taverns were rarely given that label?",
-          "Source E": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381. Hinge Question: Even though aristocratic chronicler Froissart hated the rebels, why is Source E vital evidence of how peasants viewed gentry JPs and the Statute of Labourers?"
+          "Source E": "Following Wat Tyler’s killing at Smithfield, John Ball was tried and hanged, drawn, and quartered at St Albans on 15 July 1381. Hinge Question: Even though aristocratic chronicler Froissart hated the rebels, why is Source D vital evidence of how peasants viewed gentry JPs and the Statute of Labourers?"
         }
       },
       "pair_share": {
@@ -5283,35 +5283,13 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_1_4_source_b",
           "letter": "B",
-          "title": "Source B: Canon 18 of the Fourth Lateran Council Ending Ordeal (November 1215)",
-          "provenance": "Translated decree of Pope Innocent III and the Fourth Lateran Council, Rome, November 1215.",
-          "citation": "Decrees of the Ecumenical Councils: Fourth Lateran Council, Canon 18 (1215, Public Domain).",
-          "question_badge": "Causal Turning Point",
-          "question_type": "Causal Turning Point",
-          "question": "Why did Canon 18 in Source B bring trial by ordeal to an abrupt halt in English royal courts?",
-          "model_answer": "Because trial by ordeal depended entirely on an ordained priest consecrating the iron or water so God would judge truth, forbidding clerics to bless those elements stripped the ritual of all religious legitimacy overnight.",
-          "context": "King John died in 1216 during civil war, so Henry III’s regency council issued formal replacement jury orders to circuit judges in January 1219.",
-          "source_context": "King John died in 1216 during civil war, so Henry III’s regency council issued formal replacement jury orders to circuit judges in January 1219.",
-          "teacher_notes": {
-            "source_context": "King John died in 1216 during civil war, so Henry III’s regency council issued formal replacement jury orders to circuit judges in January 1219. Hinge Question: Did Pope Innocent III issue Canon 18 to modernise English law courts, or to protect the spiritual purity of Catholic priests?",
-            "hinge_question": "Did Pope Innocent III issue Canon 18 to modernise English law courts, or to protect the spiritual purity of Catholic priests?"
-          },
-          "type": "written",
-          "text": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron.",
-          "content": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sB.mp3",
-          "studio_voice_label": "Canon 18 of the Fourth Lateran C…"
-        },
-        {
-          "id": "cp_lesson_1_4_source_c",
-          "letter": "C",
-          "title": "Source C: Durham Cathedral Sanctuary Register Entry (1477)",
+          "title": "Source B: Durham Cathedral Sanctuary Register Entry (1477)",
           "provenance": "Translated extract from the Sanctuarium Dunelmense (Durham Cathedral Sanctuary Register), recording real sanctuary claimants.",
           "citation": "Surtees Society Vol. 5: Sanctuarium Dunelmense et Beverlacense (Public Domain).",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "How does Christopher Brown’s case in Source C confirm the exact legal stages of medieval Sanctuary?",
-          "model_answer": "Source C verifies every formal stage: ringing the cathedral door knocker/bell, confessing the specific homicide openly, sheltering up to forty days, and swearing before the county coroner to abjure the realm from an assigned port (Newcastle).",
+          "question": "How does Christopher Brown’s case in Source B confirm the exact legal stages of medieval Sanctuary?",
+          "model_answer": "Source B verifies every formal stage: ringing the cathedral door knocker/bell, confessing the specific homicide openly, sheltering up to forty days, and swearing before the county coroner to abjure the realm from an assigned port (Newcastle).",
           "context": "Durham monks kept two watchmen in chambers above the north porch day and night to admit fugitives and record their confessions.",
           "source_context": "Durham monks kept two watchmen in chambers above the north porch day and night to admit fugitives and record their confessions.",
           "teacher_notes": {
@@ -5321,18 +5299,18 @@ const crimePunishmentData = {
           "type": "written",
           "text": "Be it remembered that on the sixth day of October came Christopher Brown of York to the Cathedral Church of Durham, and rang the bell outside the north door, praying the immunity of the Church and Saint Cuthbert because in a fray at York he struck one William Askwith upon the head with a dagger, whereof he died. And within forty days came the coroner, before whom he abjured the realm to take ship at Newcastle.",
           "content": "Be it remembered that on the sixth day of October came Christopher Brown of York to the Cathedral Church of Durham, and rang the bell outside the north door, praying the immunity of the Church and Saint Cuthbert because in a fray at York he struck one William Askwith upon the head with a dagger, whereof he died. And within forty days came the coroner, before whom he abjured the realm to take ship at Newcastle.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sC.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sB.mp3",
           "studio_voice_label": "Durham Cathedral Sanctuary Regis…"
         },
         {
-          "id": "cp_lesson_1_4_source_d",
-          "letter": "D",
-          "title": "Source D: Daniel Defoe in the Wooden Pillory — Public Shame vs Mercy",
+          "id": "cp_lesson_1_4_source_c",
+          "letter": "C",
+          "title": "Source C: Daniel Defoe in the Wooden Pillory — Public Shame vs Mercy",
           "provenance": "Line engraving by J. C. Armytage after Eyre Crowe (Wellcome Collection L0002774 / CC BY 4.0).",
           "citation": "Wellcome Collection L0002774 (CC BY 4.0).",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "How did secular market pillories (like Source D) compare with medieval Church court penances in their use of public visibility?",
+          "question": "How did secular market pillories (like Source C) compare with medieval Church court penances in their use of public visibility?",
           "model_answer": "Both relied on public visibility before neighbours, yet secular pillories sought harsh deterrent humiliation and physical pelting, whereas Church penances—such as standing barefoot in a white sheet holding a candle—aimed at spiritual repentance and reintegration.",
           "context": "Medieval secular courts used pillories for dishonest bakers and perjurers while Church courts ordered barefoot candle processions. (Note: this later engraving shows Daniel Defoe in 1703 solely to illustrate how a wooden pillory looked—do NOT cite Defoe in medieval c1000–c1500 exam answers.)",
           "source_context": "Medieval secular courts used pillories for dishonest bakers and perjurers while Church courts ordered barefoot candle processions. (Note: this later engraving shows Daniel Defoe in 1703 solely to illustrate how a wooden pillory looked—do NOT cite Defoe in medieval c1000–c1500 exam answers.)",
@@ -5346,6 +5324,28 @@ const crimePunishmentData = {
           "source": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
           "image_alt": "Engraving after Eyre Crowe showing writer Daniel Defoe standing in a raised wooden pillory surrounded by townspeople",
           "caption": "Engraving after Eyre Crowe of the raised wooden pillory (depicting Daniel Defoe’s 1703 pillorying); introduced across medieval markets alongside Church penances to expose offenders’ heads and hands."
+        },
+        {
+          "id": "cp_lesson_1_4_source_d",
+          "letter": "D",
+          "title": "Source D: Canon 18 of the Fourth Lateran Council Ending Ordeal (November 1215)",
+          "provenance": "Translated decree of Pope Innocent III and the Fourth Lateran Council, Rome, November 1215.",
+          "citation": "Decrees of the Ecumenical Councils: Fourth Lateran Council, Canon 18 (1215, Public Domain).",
+          "question_badge": "Causal Turning Point",
+          "question_type": "Causal Turning Point",
+          "question": "Why did Canon 18 in Source D bring trial by ordeal to an abrupt halt in English royal courts?",
+          "model_answer": "Because trial by ordeal depended entirely on an ordained priest consecrating the iron or water so God would judge truth, forbidding clerics to bless those elements stripped the ritual of all religious legitimacy overnight.",
+          "context": "King John died in 1216 during civil war, so Henry III’s regency council issued formal replacement jury orders to circuit judges in January 1219.",
+          "source_context": "King John died in 1216 during civil war, so Henry III’s regency council issued formal replacement jury orders to circuit judges in January 1219.",
+          "teacher_notes": {
+            "source_context": "King John died in 1216 during civil war, so Henry III’s regency council issued formal replacement jury orders to circuit judges in January 1219. Hinge Question: Did Pope Innocent III issue Canon 18 to modernise English law courts, or to protect the spiritual purity of Catholic priests?",
+            "hinge_question": "Did Pope Innocent III issue Canon 18 to modernise English law courts, or to protect the spiritual purity of Catholic priests?"
+          },
+          "type": "written",
+          "text": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron.",
+          "content": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sD.mp3",
+          "studio_voice_label": "Canon 18 of the Fourth Lateran C…"
         },
         {
           "id": "cp_lesson_1_4_source_e",
@@ -5983,11 +5983,11 @@ const crimePunishmentData = {
                 "instruction": "Oral check: 40 days, coroner, wooden cross, Psalm 51, thumb branding."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Canon 18 (Source B) (17 mins)",
+                "phase": "Phase 2: Stages 4–5 & Canon 18 (Source D) (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and analyse Canon 18 of the 1215 Fourth Lateran Council (Source B) + Durham Register (Source C).",
-                "instruction": "Read Stages 4–5 and analyse Canon 18 of the 1215 Fourth Lateran Council (Source B) + Durham Register (Source C)."
+                "activity": "Read Stages 4–5 and analyse Canon 18 of the 1215 Fourth Lateran Council (Source D) + Durham Register (Source B).",
+                "instruction": "Read Stages 4–5 and analyse Canon 18 of the 1215 Fourth Lateran Council (Source D) + Durham Register (Source B)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Case Study Practice (20 mins)",
@@ -6654,34 +6654,12 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_2_1_source_b",
           "letter": "B",
-          "title": "Source B: Elizabethan Act Against Jesuits and Seminary Priests (1585)",
-          "provenance": "Extract from the Act against Jesuits, Seminary Priests, and Such Other Like Disobedient Persons (27 Elizabeth I, c. 2), 1585.",
-          "citation": "Statutes of the Realm, Vol. IV (1585, Public Domain).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "How does the wording of Source B prove Elizabeth I deliberately framed Catholic priests as political criminals rather than religious heretics?",
-          "model_answer": "Source B labels any priest ordained by Rome inside England a \"high traitor\" rather than a heretic, allowing the Crown to execute priests as disloyal foreign agents without appearing to persecute private religious conscience.",
-          "context": "Passed amid war fears with Catholic Spain and plots around Mary, Queen of Scots.",
-          "source_context": "Passed amid war fears with Catholic Spain and plots around Mary, Queen of Scots.",
-          "teacher_notes": {
-            "source_context": "Passed amid war fears with Catholic Spain and plots around Mary, Queen of Scots. Hinge Question: Why didSource B also strip \"Benefit of Clergy\" from ordinary English householders caught hiding a priest?",
-            "hinge_question": "Why didSource B also strip \"Benefit of Clergy\" from ordinary English householders caught hiding a priest?"
-          },
-          "type": "written",
-          "text": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy.",
-          "content": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sB.mp3",
-          "studio_voice_label": "Elizabethan Act Against Jesuits…"
-        },
-        {
-          "id": "cp_lesson_2_1_source_c",
-          "letter": "C",
-          "title": "Source C: Venetian Ambassador’s Report on Mary I’s Heresy Burnings (1555)",
+          "title": "Source B: Venetian Ambassador’s Report on Mary I’s Heresy Burnings (1555)",
           "provenance": "Adapted from dispatches of Venetian Ambassador Giovanni Michiel from London during Queen Mary I’s Marian burnings, 1555–56.",
           "citation": "Calendar of State Papers, Venetian, Vol. VI (Public Domain).",
           "question_badge": "Utility & Context",
           "question_type": "Utility & Context",
-          "question": "Why is a Catholic Venetian diplomat’s dispatch (Source C) especially useful evidence on whether heresy burnings achieved deterrence?",
+          "question": "Why is a Catholic Venetian diplomat’s dispatch (Source B) especially useful evidence on whether heresy burnings achieved deterrence?",
           "model_answer": "Because Venice was itself a Catholic state with no Protestant propaganda motive, Michiel’s candid admission that burnings bred sympathy for martyrs rather than fear proves Mary I’s public deterrence strategy was backfiring in London.",
           "context": "Around 283 Protestants were burned between February 1555 and November 1558.",
           "source_context": "Around 283 Protestants were burned between February 1555 and November 1558.",
@@ -6692,8 +6670,30 @@ const crimePunishmentData = {
           "type": "written",
           "text": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy inflames the onlookers’ hearts and makes many hate the bishops.",
           "content": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy inflames the onlookers’ hearts and makes many hate the bishops.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sC.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sB.mp3",
           "studio_voice_label": "Venetian Ambassador’s Report on…"
+        },
+        {
+          "id": "cp_lesson_2_1_source_c",
+          "letter": "C",
+          "title": "Source C: Elizabethan Act Against Jesuits and Seminary Priests (1585)",
+          "provenance": "Extract from the Act against Jesuits, Seminary Priests, and Such Other Like Disobedient Persons (27 Elizabeth I, c. 2), 1585.",
+          "citation": "Statutes of the Realm, Vol. IV (1585, Public Domain).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "How does the wording of Source C prove Elizabeth I deliberately framed Catholic priests as political criminals rather than religious heretics?",
+          "model_answer": "Source C labels any priest ordained by Rome inside England a \"high traitor\" rather than a heretic, allowing the Crown to execute priests as disloyal foreign agents without appearing to persecute private religious conscience.",
+          "context": "Passed amid war fears with Catholic Spain and plots around Mary, Queen of Scots.",
+          "source_context": "Passed amid war fears with Catholic Spain and plots around Mary, Queen of Scots.",
+          "teacher_notes": {
+            "source_context": "Passed amid war fears with Catholic Spain and plots around Mary, Queen of Scots. Hinge Question: Why didSource B also strip \"Benefit of Clergy\" from ordinary English householders caught hiding a priest?",
+            "hinge_question": "Why didSource B also strip \"Benefit of Clergy\" from ordinary English householders caught hiding a priest?"
+          },
+          "type": "written",
+          "text": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy.",
+          "content": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sC.mp3",
+          "studio_voice_label": "Elizabethan Act Against Jesuits…"
         },
         {
           "id": "cp_lesson_2_1_source_d",
@@ -7336,8 +7336,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Voices Check — Anne Askew & Venetian Envoy (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare Anne Askew’s Tower account (Source A) with Source C on public reaction to burnings.",
-                "instruction": "Compare Anne Askew’s Tower account (Source A) with Source C on public reaction to burnings."
+                "activity": "Compare Anne Askew’s Tower account (Source A) with Source B on public reaction to burnings.",
+                "instruction": "Compare Anne Askew’s Tower account (Source A) with Source B on public reaction to burnings."
               }
             ]
           },
@@ -7356,8 +7356,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & 1671 Game Act (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the 1585 Jesuits Act (Source B) and 1671 Game Act (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate the 1585 Jesuits Act (Source B) and 1671 Game Act (Source E)."
+                "activity": "Read Stages 4–5 and interrogate the 1585 Jesuits Act (Source C) and 1671 Game Act (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate the 1585 Jesuits Act (Source C) and 1671 Game Act (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Writing (20 mins)",
@@ -8022,34 +8022,12 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_2_2_source_a",
           "letter": "A",
-          "title": "Source A: Thomas Harman on the \"Counterfeit Crank\" Vagabond (1567)",
-          "provenance": "Extract from Kent JP Thomas Harman’s printed pamphlet A Caveat or Warening, for Commen Cursetors Vulgarely Called Vagabones (London, 1567).",
-          "citation": "Thomas Harman, Caveat for Common Cursetors (1567, British Library / Public Domain).",
-          "question_badge": "Media & Attitudes",
-          "question_type": "Media & Attitudes",
-          "question": "How did cheap printed books like Source A influence sixteenth-century attitudes and laws towards vagabondage?",
-          "model_answer": "Harman’s vivid portrayal of \"strong rogues\" faking illness with soap convinced literate gentry MPs and householders that homeless beggars were deceitful criminals rather than victims of unemployment, justifying the harsh 1572 ear-boring and whipping law.",
-          "context": "Printing made rogue literature a Tudor bestseller among magistrates and townspeople.",
-          "source_context": "Printing made rogue literature a Tudor bestseller among magistrates and townspeople.",
-          "teacher_notes": {
-            "source_context": "Printing made rogue literature a Tudor bestseller among magistrates and townspeople. Hinge Question: Why must historians cross-reference Harman’s sensational stories against parish Poor Rate records rather than taking him at face value?",
-            "hinge_question": "Why must historians cross-reference Harman’s sensational stories against parish Poor Rate records rather than taking him at face value?"
-          },
-          "type": "written",
-          "text": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns.",
-          "content": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sA.mp3",
-          "studio_voice_label": "Thomas Harman on the \"Counterfei…"
-        },
-        {
-          "id": "cp_lesson_2_2_source_b",
-          "letter": "B",
-          "title": "Source B: Norwich Census of the Poor — Real Lives Behind Vagabondage (1570)",
+          "title": "Source A: Norwich Census of the Poor — Real Lives Behind Vagabondage (1570)",
           "provenance": "Adapted from the official Municipal Census of the Poor conducted by the Mayor and Aldermen of Norwich in 1570, surveying 2,359 impoverished residents.",
           "citation": "Records of the City of Norwich, Vol. II: Census of the Poor (1570, Public Domain).",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "How does the 1570 Norwich Census in Source B challenge Thomas Harman’s stereotype of early modern poverty in Source A?",
+          "question": "How does the 1570 Norwich Census in Source A challenge Thomas Harman’s stereotype of early modern poverty in Source B?",
           "model_answer": "Whereas Harman portrayed the poor as lazy, feasting con-artists, Norwich’s systematic door-to-door survey found out-of-work cloth weavers pawning coats to feed young children and frail elderly widows—proving economic distress drove Tudor poverty.",
           "context": "Norwich’s pioneering 1570 poor rate and work scheme directly inspired Elizabeth I’s national 1597 and 1601 Poor Laws.",
           "source_context": "Norwich’s pioneering 1570 poor rate and work scheme directly inspired Elizabeth I’s national 1597 and 1601 Poor Laws.",
@@ -8060,40 +8038,40 @@ const crimePunishmentData = {
           "type": "written",
           "text": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in one eye and lame, living in one damp cellar without fuel.",
           "content": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in one eye and lame, living in one damp cellar without fuel.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sB.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sA.mp3",
           "studio_voice_label": "Norwich Census of the Poor (1570)"
+        },
+        {
+          "id": "cp_lesson_2_2_source_b",
+          "letter": "B",
+          "title": "Source B: Thomas Harman on the \"Counterfeit Crank\" Vagabond (1567)",
+          "provenance": "Extract from Kent JP Thomas Harman’s printed pamphlet A Caveat or Warening, for Commen Cursetors Vulgarely Called Vagabones (London, 1567).",
+          "citation": "Thomas Harman, Caveat for Common Cursetors (1567, British Library / Public Domain).",
+          "question_badge": "Media & Attitudes",
+          "question_type": "Media & Attitudes",
+          "question": "How did cheap printed books like Source B influence sixteenth-century attitudes and laws towards vagabondage?",
+          "model_answer": "Harman’s vivid portrayal of \"strong rogues\" faking illness with soap convinced literate gentry MPs and householders that homeless beggars were deceitful criminals rather than victims of unemployment, justifying the harsh 1572 ear-boring and whipping law.",
+          "context": "Printing made rogue literature a Tudor bestseller among magistrates and townspeople.",
+          "source_context": "Printing made rogue literature a Tudor bestseller among magistrates and townspeople.",
+          "teacher_notes": {
+            "source_context": "Printing made rogue literature a Tudor bestseller among magistrates and townspeople. Hinge Question: Why must historians cross-reference Harman’s sensational stories against parish Poor Rate records rather than taking him at face value?",
+            "hinge_question": "Why must historians cross-reference Harman’s sensational stories against parish Poor Rate records rather than taking him at face value?"
+          },
+          "type": "written",
+          "text": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns.",
+          "content": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sB.mp3",
+          "studio_voice_label": "Thomas Harman on the \"Counterfei…"
         },
         {
           "id": "cp_lesson_2_2_source_c",
           "letter": "C",
-          "title": "Source C: Thomas Dekker’s The Bellman of London on Town Watchmen (1608)",
-          "provenance": "Extract from London playwright and pamphleteer Thomas Dekker’s The Belman of London (1608).",
-          "citation": "Thomas Dekker, The Belman of London (1608, Public Domain).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What weakness in early modern urban law enforcement does Thomas Dekker highlight in Source C?",
-          "model_answer": "Dekker shows that although town watchmen patrolled at night with lanterns, staves, and bells, wealthy householders routinely dodged unpaid civic duty by paying fourpence to elderly, exhausted substitutes who could not catch agile thieves.",
-          "context": "Shakespeare mocked this exact weakness through Dogberry and the bumbling watchmen in Much Ado About Nothing (1598).",
-          "source_context": "Shakespeare mocked this exact weakness through Dogberry and the bumbling watchmen in Much Ado About Nothing (1598).",
-          "teacher_notes": {
-            "source_context": "Shakespeare mocked this exact weakness through Dogberry and the bumbling watchmen in Much Ado About Nothing (1598). Hinge Question: Did town watchmen fail everywhere, or did Dekker’s London satire overlook their useful deterrent role checking locked doors and fires?",
-            "hinge_question": "Did town watchmen fail everywhere, or did Dekker’s London satire overlook their useful deterrent role checking locked doors and fires?"
-          },
-          "type": "written",
-          "text": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane.",
-          "content": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sC.mp3",
-          "studio_voice_label": "Thomas Dekker’s The Bellman of L…"
-        },
-        {
-          "id": "cp_lesson_2_2_source_d",
-          "letter": "D",
-          "title": "Source D: Bridewell Hospital & House of Correction Courtyard",
+          "title": "Source C: Surviving Parish Wooden Ankle Stocks (Belstone, Devon)",
           "provenance": "Surviving parish stocks at Belstone, Devon (Ethan Doyle White / Wikimedia Commons, CC BY-SA 4.0).",
           "citation": "Wikimedia Commons / Ethan Doyle White (CC BY-SA 4.0).",
           "question_badge": "Change & Continuity",
           "question_type": "Change & Continuity",
-          "question": "How did locking \"sturdy beggars\" in Bridewell Houses of Correction after 1553–1601 mark a new purpose of punishment compared with parish stocks (Source D)?",
+          "question": "How did locking \"sturdy beggars\" in Bridewell Houses of Correction after 1553–1601 mark a new purpose of punishment compared with parish stocks (Source C)?",
           "model_answer": "Parish stocks relied purely on short-term public shame and deterrence before expelling vagrants, whereas Bridewell Houses of Correction used custodial confinement and compulsory wool/hemp labour to instil work habits and reform behaviour.",
           "context": "Under the 1609 Vagabonds Act, every English county was ordered to build its own House of Correction.",
           "source_context": "Under the 1609 Vagabonds Act, every English county was ordered to build its own House of Correction.",
@@ -8107,6 +8085,28 @@ const crimePunishmentData = {
           "source": "/units/ks2_crime_and_punishment/assets/english_village_wooden_stocks.jpg",
           "image_alt": "Wooden village ankle stocks on a parish green used under the 1495 Vagabonds Act alongside whipping posts",
           "caption": "Wooden parish ankle stocks—mandated for three days on bread and water under the 1495 Vagabonds Act before counties built Bridewell Houses of Correction."
+        },
+        {
+          "id": "cp_lesson_2_2_source_d",
+          "letter": "D",
+          "title": "Source D: Thomas Dekker’s The Bellman of London on Town Watchmen (1608)",
+          "provenance": "Extract from London playwright and pamphleteer Thomas Dekker’s The Belman of London (1608).",
+          "citation": "Thomas Dekker, The Belman of London (1608, Public Domain).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What weakness in early modern urban law enforcement does Thomas Dekker highlight in Source D?",
+          "model_answer": "Dekker shows that although town watchmen patrolled at night with lanterns, staves, and bells, wealthy householders routinely dodged unpaid civic duty by paying fourpence to elderly, exhausted substitutes who could not catch agile thieves.",
+          "context": "Shakespeare mocked this exact weakness through Dogberry and the bumbling watchmen in Much Ado About Nothing (1598).",
+          "source_context": "Shakespeare mocked this exact weakness through Dogberry and the bumbling watchmen in Much Ado About Nothing (1598).",
+          "teacher_notes": {
+            "source_context": "Shakespeare mocked this exact weakness through Dogberry and the bumbling watchmen in Much Ado About Nothing (1598). Hinge Question: Did town watchmen fail everywhere, or did Dekker’s London satire overlook their useful deterrent role checking locked doors and fires?",
+            "hinge_question": "Did town watchmen fail everywhere, or did Dekker’s London satire overlook their useful deterrent role checking locked doors and fires?"
+          },
+          "type": "written",
+          "text": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane.",
+          "content": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sD.mp3",
+          "studio_voice_label": "Thomas Dekker’s The Bellman of L…"
         },
         {
           "id": "cp_lesson_2_2_source_e",
@@ -8678,7 +8678,7 @@ const crimePunishmentData = {
         ]
       },
       "teacher_notes": {
-        "primer": "Word-Lock Alert: Pearson Edexcel Option 10 prints \"vagabondage\" on the question paper—train pupils to write \"vagabondage\" instinctively! Pair Thomas Harman’s 1567 rogue woodcut (Source A) directly against Norwich’s 1570 Census of the Poor (Source B) so pupils see how elite media stereotypes clashed with working-class reality.",
+        "primer": "Word-Lock Alert: Pearson Edexcel Option 10 prints \"vagabondage\" on the question paper—train pupils to write \"vagabondage\" instinctively! Pair Thomas Harman’s 1567 rogue woodcut (Source B) directly against Norwich’s 1570 Census of the Poor (Source A) so pupils see how elite media stereotypes clashed with working-class reality.",
         "objectives": [
           {
             "objective": "Explain economic, religious, and media causes of sixteenth-century vagabondage.",
@@ -8727,8 +8727,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Source Clash — Harman (1567) vs Norwich Census (1570) (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference Source A (\"soap in mouth\") against Source B (weaver pawning his coat).",
-                "instruction": "Cross-reference Source A (\"soap in mouth\") against Source B (weaver pawning his coat)."
+                "activity": "Cross-reference Source B (\"soap in mouth\") against Source A (weaver pawning his coat).",
+                "instruction": "Cross-reference Source B (\"soap in mouth\") against Source A (weaver pawning his coat)."
               }
             ]
           },
@@ -8747,8 +8747,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Dekker on Watchmen (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and analyse Dekker’s Bellman of London (Source C) and the 1601 Act (Source E).",
-                "instruction": "Read Stages 4–5 and analyse Dekker’s Bellman of London (Source C) and the 1601 Act (Source E)."
+                "activity": "Read Stages 4–5 and analyse Dekker’s Bellman of London (Source D) and the 1601 Act (Source E).",
+                "instruction": "Read Stages 4–5 and analyse Dekker’s Bellman of London (Source D) and the 1601 Act (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Guided Writing (20 mins)",
@@ -10792,51 +10792,7 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_2_4_source_b",
           "letter": "B",
-          "title": "Source B: Matthew Hopkins’s The Discovery of Witches on Manningtree (1647)",
-          "provenance": "Extract from Matthew Hopkins’s defensive question-and-answer pamphlet The Discovery of Witches (London, May 1647).",
-          "citation": "Matthew Hopkins, The Discovery of Witches (1647, British Library / Public Domain).",
-          "question_badge": "Reliability & Motive",
-          "question_type": "Reliability & Motive",
-          "question": "Why must historians read Hopkins’s account of Elizabeth Clarke’s confession in Source B with deep scepticism?",
-          "model_answer": "Hopkins wrote Source B in 1647 specifically to defend his lucrative £23 town fees against parliamentary critics, and his own admission that eighty-year-old Clarke confessed on her \"fourth night of watching\" proves sleepless delirium—not witchcraft—produced her words.",
-          "context": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges.",
-          "source_context": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges.",
-          "teacher_notes": {
-            "source_context": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges. Hinge Question: How does Hopkins unintentionally condemn himself in Source B by boasting that Clarke confessed on \"her fourth night of watching\"?",
-            "hinge_question": "How does Hopkins unintentionally condemn himself in Source B by boasting that Clarke confessed on \"her fourth night of watching\"?"
-          },
-          "type": "written",
-          "text": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom.",
-          "content": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sB.mp3",
-          "studio_voice_label": "Matthew Hopkins’s The Discovery…"
-        },
-        {
-          "id": "cp_lesson_2_4_source_c",
-          "letter": "C",
-          "title": "Source C: Vicar John Gaule Condemns Witchfinders’ Abuses (1646)",
-          "provenance": "Extract from Rev. John Gaule (Vicar of Great Staughton, Huntingdonshire), Select Cases of Conscience Touching Witches and Witchcrafts (1646).",
-          "citation": "John Gaule, Select Cases of Conscience Touching Witches (1646, Public Domain).",
-          "question_badge": "Multi-Perspective Critique",
-          "question_type": "Multi-Perspective Critique",
-          "question": "Which physical, social, and behavioural traits in John Gaule’s 1646 protest made poor elderly women especially vulnerable to Matthew Hopkins’s sleep-deprivation methods?",
-          "model_answer": "Gaule singles out impoverished, elderly, physically frail, or outspoken women—marked by a 'ragged coat', 'wrinkled face', 'scolding tongue', and household pets—who lacked wealthy protectors. Keeping them awake 'days and nights' until they 'scarce know what they say' shows how forced exhaustion extracted false confessions from society’s most defenceless neighbours.",
-          "context": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty.",
-          "source_context": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty.",
-          "teacher_notes": {
-            "source_context": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty. Hinge Question: Why is John Gaule’s protest in 1646 proof that not everyone in seventeenth-century England accepted Hopkins’s methods?",
-            "hinge_question": "Why is John Gaule’s protest in 1646 proof that not everyone in seventeenth-century England accepted Hopkins’s methods?"
-          },
-          "type": "written",
-          "text": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say.",
-          "content": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sC.mp3",
-          "studio_voice_label": "Vicar John Gaule Condemns Witchf…"
-        },
-        {
-          "id": "cp_lesson_2_4_source_d",
-          "letter": "D",
-          "title": "Source D: Surviving Early Modern Ducking Stool Preserved in Leominster Priory",
+          "title": "Source B: Surviving Early Modern Ducking Stool Preserved in Leominster Priory",
           "provenance": "Preserved wheeled oak seesaw ducking stool (used up to 1809) inside Leominster Priory, Herefordshire, illustrating local parish water punishments.",
           "citation": "Leominster Priory Heritage Record (Wikimedia Commons, Public Domain / CC BY-SA archival photograph).",
           "question_badge": "Source Inference",
@@ -10857,15 +10813,37 @@ const crimePunishmentData = {
           "caption": "Surviving wooden wheeled ducking stool in Leominster Priory—highlighting how traditional water shaming differed from Hopkins’s illegal 1645 witch-swimming ordeal."
         },
         {
-          "id": "cp_lesson_2_4_source_e",
-          "letter": "E",
-          "title": "Source E: Suffolk Assize Record — Hanging of Eighteen Convicted Witches (August 1645)",
+          "id": "cp_lesson_2_4_source_c",
+          "letter": "C",
+          "title": "Source C: Matthew Hopkins’s The Discovery of Witches on Manningtree (1647)",
+          "provenance": "Extract from Matthew Hopkins’s defensive question-and-answer pamphlet The Discovery of Witches (London, May 1647).",
+          "citation": "Matthew Hopkins, The Discovery of Witches (1647, British Library / Public Domain).",
+          "question_badge": "Reliability & Motive",
+          "question_type": "Reliability & Motive",
+          "question": "Why must historians read Hopkins’s account of Elizabeth Clarke’s confession in Source C with deep scepticism?",
+          "model_answer": "Hopkins wrote Source C in 1647 specifically to defend his lucrative £23 town fees against parliamentary critics, and his own admission that eighty-year-old Clarke confessed on her \"fourth night of watching\" proves sleepless delirium—not witchcraft—produced her words.",
+          "context": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges.",
+          "source_context": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges.",
+          "teacher_notes": {
+            "source_context": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges. Hinge Question: How does Hopkins unintentionally condemn himself in Source C by boasting that Clarke confessed on \"her fourth night of watching\"?",
+            "hinge_question": "How does Hopkins unintentionally condemn himself in Source C by boasting that Clarke confessed on \"her fourth night of watching\"?"
+          },
+          "type": "written",
+          "text": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom.",
+          "content": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sC.mp3",
+          "studio_voice_label": "Matthew Hopkins’s The Discovery…"
+        },
+        {
+          "id": "cp_lesson_2_4_source_d",
+          "letter": "D",
+          "title": "Source D: Suffolk Assize Record — Hanging of Eighteen Convicted Witches (August 1645)",
           "provenance": "Summarised from contemporary accounts and parliamentary tracts recording the Bury St Edmunds Special Assize, 27 August 1645.",
           "citation": "A True Relation of the Araignment of Eighteen Witches at St Edmunds-bury (London, 1645, Public Domain).",
           "question_badge": "Punishment Verification",
           "question_type": "Punishment Verification",
-          "question": "Which two essential exam facts about the 1645–47 witch-hunts are confirmed directly by Source E?",
-          "model_answer": "Source E confirms first that convicted English witches were executed by hanging on the gallows (\"felonious witchcraft\"), and second that although women formed the vast majority (16 of 18), men—even an elderly parish vicar—could also be convicted.",
+          "question": "Which two essential exam facts about the 1645–47 witch-hunts are confirmed directly by Source D?",
+          "model_answer": "Source D confirms first that convicted English witches were executed by hanging on the gallows (\"felonious witchcraft\"), and second that although women formed the vast majority (16 of 18), men—even an elderly parish vicar—could also be convicted.",
           "context": "John Lowes read his own burial service aloud from memory while walking to the Bury St Edmunds gallows.",
           "source_context": "John Lowes read his own burial service aloud from memory while walking to the Bury St Edmunds gallows.",
           "teacher_notes": {
@@ -10875,8 +10853,30 @@ const crimePunishmentData = {
           "type": "written",
           "text": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and the keeping of evil spirits, were found guilty by the jurors and hanged by the neck upon the gallows until dead.",
           "content": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and the keeping of evil spirits, were found guilty by the jurors and hanged by the neck upon the gallows until dead.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sE.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sD.mp3",
           "studio_voice_label": "Suffolk Assize Record"
+        },
+        {
+          "id": "cp_lesson_2_4_source_e",
+          "letter": "E",
+          "title": "Source E: Vicar John Gaule Condemns Witchfinders’ Abuses (1646)",
+          "provenance": "Extract from Rev. John Gaule (Vicar of Great Staughton, Huntingdonshire), Select Cases of Conscience Touching Witches and Witchcrafts (1646).",
+          "citation": "John Gaule, Select Cases of Conscience Touching Witches (1646, Public Domain).",
+          "question_badge": "Multi-Perspective Critique",
+          "question_type": "Multi-Perspective Critique",
+          "question": "Which physical, social, and behavioural traits in John Gaule’s 1646 protest made poor elderly women especially vulnerable to Matthew Hopkins’s sleep-deprivation methods?",
+          "model_answer": "Gaule singles out impoverished, elderly, physically frail, or outspoken women—marked by a 'ragged coat', 'wrinkled face', 'scolding tongue', and household pets—who lacked wealthy protectors. Keeping them awake 'days and nights' until they 'scarce know what they say' shows how forced exhaustion extracted false confessions from society’s most defenceless neighbours.",
+          "context": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty.",
+          "source_context": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty.",
+          "teacher_notes": {
+            "source_context": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty. Hinge Question: Why is John Gaule’s protest in 1646 proof that not everyone in seventeenth-century England accepted Hopkins’s methods?",
+            "hinge_question": "Why is John Gaule’s protest in 1646 proof that not everyone in seventeenth-century England accepted Hopkins’s methods?"
+          },
+          "type": "written",
+          "text": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say.",
+          "content": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sE.mp3",
+          "studio_voice_label": "Vicar John Gaule Condemns Witchf…"
         }
       ],
       "vocab": [
@@ -11438,12 +11438,12 @@ const crimePunishmentData = {
           },
           {
             "objective": "Weigh Hopkins’s methods against Civil War, Puritanism, and poverty.",
-            "primer": "Use Elizabeth Clarke (Manningtree) and John Gaule’s 1646 quote (Source C) to centre accused women’s voices.",
+            "primer": "Use Elizabeth Clarke (Manningtree) and John Gaule’s 1646 quote (Source E) to centre accused women’s voices.",
             "question": "Why did over 80% of accusations target older, poor, widowed women?"
           },
           {
             "objective": "Verify English hanging punishment and post-1660 scientific decline.",
-            "primer": "Connect Bury St Edmunds (18 hanged, Source E) to the 1660 Royal Society.",
+            "primer": "Connect Bury St Edmunds (18 hanged, Source D) to the 1660 Royal Society.",
             "question": "Why did returning assize judges and the Royal Society end witch hangings while villagers still believed in curses?"
           }
         ],
@@ -11478,8 +11478,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Source Clash — Hopkins (1647) vs John Gaule (1646) (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference Hopkins’s Discovery of Witches (Source B) against Vicar Gaule’s protest (Source C).",
-                "instruction": "Cross-reference Hopkins’s Discovery of Witches (Source B) against Vicar Gaule’s protest (Source C)."
+                "activity": "Cross-reference Hopkins’s Discovery of Witches (Source C) against Vicar Gaule’s protest (Source E).",
+                "instruction": "Cross-reference Hopkins’s Discovery of Witches (Source C) against Vicar Gaule’s protest (Source E)."
               }
             ]
           },
@@ -11498,8 +11498,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Bury St Edmunds Record (15 mins)",
                 "time": "15m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate Source A (Daemonologie) and Source E (18 hanged at Bury St Edmunds).",
-                "instruction": "Read Stages 4–5 and interrogate Source A (Daemonologie) and Source E (18 hanged at Bury St Edmunds)."
+                "activity": "Read Stages 4–5 and interrogate Source A (Daemonologie) and Source D (18 hanged at Bury St Edmunds).",
+                "instruction": "Read Stages 4–5 and interrogate Source A (Daemonologie) and Source D (18 hanged at Bury St Edmunds)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q6 (16m + 4 SPaG) Essay Writing (22 mins)",
@@ -11535,7 +11535,7 @@ const crimePunishmentData = {
         "stretch_challenge": "Explain why elite judges stopped convicting witches by 1685 (after the 1660 Royal Society) even though uneducated rural villagers occasionally tried to swim suspected witches illegally into the 1700s.",
         "source_context": {
           "Source A": "Echoed the logic of medieval cold-water ordeal despite Pope Innocent III’s 1215 ban. Hinge Question: Why did having England’s own King publish Source A make county magistrates far readier to convict suspects after 1603?",
-          "Source B": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges. Hinge Question: How does Hopkins unintentionally condemn himself in Source B by boasting that Clarke confessed on \"her fourth night of watching\"?",
+          "Source B": "Hopkins wrote The Discovery of Witches in response to harsh questioning from Norfolk assize judges. Hinge Question: How does Hopkins unintentionally condemn himself in Source C by boasting that Clarke confessed on \"her fourth night of watching\"?",
           "Source C": "Notice that Gaule was a devout Puritan minister—proving even religious contemporaries recognised Hopkins’s cruelty. Hinge Question: Why is John Gaule’s protest in 1646 proof that not everyone in seventeenth-century England accepted Hopkins’s methods?",
           "Source D": "Parliamentary judges eventually condemned Hopkins’s swimming test as unlawful torture, even though local crowds had demanded it during the 1645–47 panic. Class Discussion: Why were frightened East Anglian villagers willing to pay Matthew Hopkins’s fees for illegal swimming tests in 1645?",
           "Source E": "John Lowes read his own burial service aloud from memory while walking to the Bury St Edmunds gallows. Hinge Question: Why had Brandeston parishioners quarrelled with their vicar John Lowes for years before accusing him when Hopkins arrived?"
@@ -12146,25 +12146,25 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_3_1_source_a",
           "letter": "A",
-          "title": "Source A: Coastal Smugglers’ Cove at Polperro, Cornwall",
-          "provenance": "Coastal photograph of Polperro, Cornwall (Partonez / Wikimedia Commons, CC BY-SA 4.0).",
-          "citation": "Wikimedia Commons / Partonez (CC BY-SA 4.0).",
-          "question_badge": "Environmental Factor",
-          "question_type": "Environmental Factor",
-          "question": "Why did Britain’s coastal geography (like Source A) make eighteenth-century smuggling almost impossible for Customs officers to eradicate?",
-          "model_answer": "Thousands of miles of indented cliffs, hidden coves, and marshland across Cornwall, Dorset, Sussex, and Kent let local boatmen land contraband unseen long before a handful of mounted riding officers could arrive.",
-          "context": "Before 1820s Coastguard expansion and 1784 tax cuts, fewer than 2,000 customs men watched all of Britain.",
-          "source_context": "Before 1820s Coastguard expansion and 1784 tax cuts, fewer than 2,000 customs men watched all of Britain.",
+          "title": "Source A: Dick Turpin in His Epping Forest Cave Hideout",
+          "provenance": "Historical collector print depicting Turpin’s Cave, Epping Forest (Wikimedia Commons / Public Domain).",
+          "citation": "Wikimedia Commons (Public Domain).",
+          "question_badge": "Myth vs Reality",
+          "question_type": "Myth vs Reality",
+          "question": "Why must historians separate nineteenth-century popular prints of Dick Turpin (like Source A) from his real 1730s court record?",
+          "model_answer": "Romantic prints and William Harrison Ainsworth’s 1834 novel Rookwood invented Turpin’s \"gentleman highwayman\" image and Black Bess ride AFTER highway robbery ended, whereas contemporary 1730s records show his gang tortured farmhouse victims with fire before his 1739 hanging.",
+          "context": "Turpin was recognised in York Castle gaol by his former schoolmaster identifying his handwriting on an unpaid letter.",
+          "source_context": "Turpin was recognised in York Castle gaol by his former schoolmaster identifying his handwriting on an unpaid letter.",
           "teacher_notes": {
-            "source_context": "Before 1820s Coastguard expansion and 1784 tax cuts, fewer than 2,000 customs men watched all of Britain. Hinge Question: Why did Prime Minister William Pitt’s 1784 tea-tax cut achieve overnight what seventy years of coastal patrols had failed to do?",
-            "hinge_question": "Why did Prime Minister William Pitt’s 1784 tea-tax cut achieve overnight what seventy years of coastal patrols had failed to do?"
+            "source_context": "Turpin was recognised in York Castle gaol by his former schoolmaster identifying his handwriting on an unpaid letter. Hinge Question: Why did Victorian readers love romanticising Dick Turpin in 1834 only AFTER real highwaymen had vanished from roads?",
+            "hinge_question": "Why did Victorian readers love romanticising Dick Turpin in 1834 only AFTER real highwaymen had vanished from roads?"
           },
           "type": "visual",
-          "image": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
-          "src": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
-          "source": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
-          "image_alt": "Steep rocky inlet and sheltered harbour walls at Polperro on the Cornish coast",
-          "caption": "Polperro Harbour tucked between steep Cornish cliffs—one of hundreds of secluded southern coves where eighteenth-century smugglers landed untaxed French brandy and tea by moonless night."
+          "image": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
+          "src": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
+          "source": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
+          "image_alt": "Historical colour print showing highwayman Dick Turpin in a tricorn hat and red coat inside his Epping Forest cave hideout",
+          "caption": "Illustrated print titled \"DICK TURPIN. 1.\" depicting Turpin in his Epping Forest hideout; nineteenth-century novels turned a brutal Essex gang robber hanged in 1739 into a dashing folk hero."
         },
         {
           "id": "cp_lesson_3_1_source_b",
@@ -12191,7 +12191,30 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_3_1_source_c",
           "letter": "C",
-          "title": "Source C: The Waltham Black Act (1723) Against Disguised Poachers",
+          "title": "Source C: Coastal Smugglers’ Cove at Polperro, Cornwall",
+          "provenance": "Coastal photograph of Polperro, Cornwall (Partonez / Wikimedia Commons, CC BY-SA 4.0).",
+          "citation": "Wikimedia Commons / Partonez (CC BY-SA 4.0).",
+          "question_badge": "Environmental Factor",
+          "question_type": "Environmental Factor",
+          "question": "Why did Britain’s coastal geography (like Source C) make eighteenth-century smuggling almost impossible for Customs officers to eradicate?",
+          "model_answer": "Thousands of miles of indented cliffs, hidden coves, and marshland across Cornwall, Dorset, Sussex, and Kent let local boatmen land contraband unseen long before a handful of mounted riding officers could arrive.",
+          "context": "Before 1820s Coastguard expansion and 1784 tax cuts, fewer than 2,000 customs men watched all of Britain.",
+          "source_context": "Before 1820s Coastguard expansion and 1784 tax cuts, fewer than 2,000 customs men watched all of Britain.",
+          "teacher_notes": {
+            "source_context": "Before 1820s Coastguard expansion and 1784 tax cuts, fewer than 2,000 customs men watched all of Britain. Hinge Question: Why did Prime Minister William Pitt’s 1784 tea-tax cut achieve overnight what seventy years of coastal patrols had failed to do?",
+            "hinge_question": "Why did Prime Minister William Pitt’s 1784 tea-tax cut achieve overnight what seventy years of coastal patrols had failed to do?"
+          },
+          "type": "visual",
+          "image": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
+          "src": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
+          "source": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
+          "image_alt": "Steep rocky inlet and sheltered harbour walls at Polperro on the Cornish coast",
+          "caption": "Polperro Harbour tucked between steep Cornish cliffs—one of hundreds of secluded southern coves where eighteenth-century smugglers landed untaxed French brandy and tea by moonless night."
+        },
+        {
+          "id": "cp_lesson_3_1_source_d",
+          "letter": "D",
+          "title": "Source D: The Waltham Black Act (1723) Against Disguised Poachers",
           "provenance": "Extract from the Criminal Law Act 1723 (9 George I c. 22, universally known as the Waltham Black Act).",
           "citation": "Statutes of the Realm, 9 George I c. 22 (1723, Public Domain).",
           "question_badge": "Author’s Purpose",
@@ -12207,31 +12230,8 @@ const crimePunishmentData = {
           "type": "written",
           "text": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or shall unlawfully hunt, wound, kill, or steal any red or fallow deer, or rob any warren or fish-pond... every person so offending shall be adjudged guilty of felony, and shall suffer death without Benefit of Clergy.",
           "content": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or shall unlawfully hunt, wound, kill, or steal any red or fallow deer, or rob any warren or fish-pond... every person so offending shall be adjudged guilty of felony, and shall suffer death without Benefit of Clergy.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_1_sC.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_1_sD.mp3",
           "studio_voice_label": "The Waltham Black Act (1723) Aga…"
-        },
-        {
-          "id": "cp_lesson_3_1_source_d",
-          "letter": "D",
-          "title": "Source D: Dick Turpin in His Epping Forest Cave Hideout",
-          "provenance": "Historical collector print depicting Turpin’s Cave, Epping Forest (Wikimedia Commons / Public Domain).",
-          "citation": "Wikimedia Commons (Public Domain).",
-          "question_badge": "Myth vs Reality",
-          "question_type": "Myth vs Reality",
-          "question": "Why must historians separate nineteenth-century popular prints of Dick Turpin (like Source D) from his real 1730s court record?",
-          "model_answer": "Romantic prints and William Harrison Ainsworth’s 1834 novel Rookwood invented Turpin’s \"gentleman highwayman\" image and Black Bess ride AFTER highway robbery ended, whereas contemporary 1730s records show his gang tortured farmhouse victims with fire before his 1739 hanging.",
-          "context": "Turpin was recognised in York Castle gaol by his former schoolmaster identifying his handwriting on an unpaid letter.",
-          "source_context": "Turpin was recognised in York Castle gaol by his former schoolmaster identifying his handwriting on an unpaid letter.",
-          "teacher_notes": {
-            "source_context": "Turpin was recognised in York Castle gaol by his former schoolmaster identifying his handwriting on an unpaid letter. Hinge Question: Why did Victorian readers love romanticising Dick Turpin in 1834 only AFTER real highwaymen had vanished from roads?",
-            "hinge_question": "Why did Victorian readers love romanticising Dick Turpin in 1834 only AFTER real highwaymen had vanished from roads?"
-          },
-          "type": "visual",
-          "image": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
-          "src": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
-          "source": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
-          "image_alt": "Historical colour print showing highwayman Dick Turpin in a tricorn hat and red coat inside his Epping Forest cave hideout",
-          "caption": "Illustrated print titled \"DICK TURPIN. 1.\" depicting Turpin in his Epping Forest hideout; nineteenth-century novels turned a brutal Essex gang robber hanged in 1739 into a dashing folk hero."
         },
         {
           "id": "cp_lesson_3_1_source_e",
@@ -12812,7 +12812,7 @@ const crimePunishmentData = {
           },
           {
             "objective": "Analyse why smuggling and poaching remained resilient \"social crimes\".",
-            "primer": "Use Parson Woodforde’s 1777 diary (Source B) and the 1723 Waltham Black Act (Source C).",
+            "primer": "Use Parson Woodforde’s 1777 diary (Source B) and the 1723 Waltham Black Act (Source D).",
             "question": "Why was Parson Woodforde happy to buy gin from a smuggler yet terrified of a highwayman?"
           },
           {
@@ -12852,8 +12852,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Myth vs Reality Check — Dick Turpin & Parson Woodforde (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare romanticised Turpin (Source D) and Woodforde’s smuggled tea (Source B).",
-                "instruction": "Compare romanticised Turpin (Source D) and Woodforde’s smuggled tea (Source B)."
+                "activity": "Compare romanticised Turpin (Source A) and Woodforde’s smuggled tea (Source B).",
+                "instruction": "Compare romanticised Turpin (Source A) and Woodforde’s smuggled tea (Source B)."
               }
             ]
           },
@@ -12872,8 +12872,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & 1723 Waltham Black Act (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate Source C (1723 Black Act) and jury nullification.",
-                "instruction": "Read Stages 4–5 and interrogate Source C (1723 Black Act) and jury nullification."
+                "activity": "Read Stages 4–5 and interrogate Source D (1723 Black Act) and jury nullification.",
+                "instruction": "Read Stages 4–5 and interrogate Source D (1723 Black Act) and jury nullification."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Guided Writing (20 mins)",
@@ -13547,34 +13547,12 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_3_2_source_b",
           "letter": "B",
-          "title": "Source B: Squire James Frampton’s Warning Poster in Tolpuddle (22 February 1834)",
-          "provenance": "Public handbill posted around Tolpuddle on Saturday 22 February 1834 on the orders of Dorset magistrate James Frampton—two days BEFORE arresting George Loveless.",
-          "citation": "Home Office Papers, The National Archives HO 52/24 (1834, Public Domain).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Squire James Frampton issue the poster in Source B, and why was its timing unfair to the Tolpuddle labourers?",
-          "model_answer": "Frampton issued Source B to intimidate Dorset farmworkers out of joining unions—yet he arrested Loveless and his five comrades just forty-eight hours later for an oath they had taken months BEFORE the warning poster went up.",
-          "context": "Loveless actually had a copy of Source B in his pocket when the parish constable arrested him walking to work on 24 February 1834.",
-          "source_context": "Loveless actually had a copy of Source B in his pocket when the parish constable arrested him walking to work on 24 February 1834.",
-          "teacher_notes": {
-            "source_context": "Loveless actually had a copy of Source B in his pocket when the parish constable arrested him walking to work on 24 February 1834. Hinge Question: Why couldn’t Frampton prosecute the men simply for forming a trade union in 1834?",
-            "hinge_question": "Why couldn’t Frampton prosecute the men simply for forming a trade union in 1834?"
-          },
-          "type": "written",
-          "text": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years.",
-          "content": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sB.mp3",
-          "studio_voice_label": "Squire James Frampton’s Warning…"
-        },
-        {
-          "id": "cp_lesson_3_2_source_c",
-          "letter": "C",
-          "title": "Source C: George Loveless’s Courtroom Statement & Scaffold Verse (March 1834)",
+          "title": "Source B: George Loveless’s Courtroom Statement & Scaffold Verse (March 1834)",
           "provenance": "Verbatim courtroom defence and dock poem written by Methodist farm labourer George Loveless at Dorchester Assizes, March 1834.",
           "citation": "George Loveless, The Victims of Whiggery (London, 1837, Public Domain).",
           "question_badge": "Working-Class Voice",
           "question_type": "Working-Class Voice",
-          "question": "How did George Loveless’s calm Christian dignity and literacy in Source C help win nationwide sympathy for the Tolpuddle Martyrs?",
+          "question": "How did George Loveless’s calm Christian dignity and literacy in Source B help win nationwide sympathy for the Tolpuddle Martyrs?",
           "model_answer": "Far from being violent rioters, Loveless showed that respectable, God-fearing husbands and fathers had united peacefully only to stop their children starving on seven shillings a week—shaming the government in national newspapers.",
           "context": "Published in radical newspapers across Britain within days of the March 1834 verdict.",
           "source_context": "Published in radical newspapers across Britain within days of the March 1834 verdict.",
@@ -13585,18 +13563,62 @@ const crimePunishmentData = {
           "type": "written",
           "text": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.\n\n[Written on a scrap of paper tossed from the dock:]\nGod is our guide! from field, from wave,\nFrom plough, from anvil, and from loom;\nWe come, our country’s rights to save,\nAnd speak a tyrant faction’s doom:\nWe raise the watch-word liberty;\nWe will, we will, we will be free!",
           "content": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.\n\n[Written on a scrap of paper tossed from the dock:]\nGod is our guide! from field, from wave,\nFrom plough, from anvil, and from loom;\nWe come, our country’s rights to save,\nAnd speak a tyrant faction’s doom:\nWe raise the watch-word liberty;\nWe will, we will, we will be free!",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sC.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sB.mp3",
           "studio_voice_label": "George Loveless’s Courtroom Stat…"
+        },
+        {
+          "id": "cp_lesson_3_2_source_c",
+          "letter": "C",
+          "title": "Source C: Squire James Frampton’s Warning Poster in Tolpuddle (22 February 1834)",
+          "provenance": "Public handbill posted around Tolpuddle on Saturday 22 February 1834 on the orders of Dorset magistrate James Frampton—two days BEFORE arresting George Loveless.",
+          "citation": "Home Office Papers, The National Archives HO 52/24 (1834, Public Domain).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Squire James Frampton issue the poster in Source C, and why was its timing unfair to the Tolpuddle labourers?",
+          "model_answer": "Frampton issued Source C to intimidate Dorset farmworkers out of joining unions—yet he arrested Loveless and his five comrades just forty-eight hours later for an oath they had taken months BEFORE the warning poster went up.",
+          "context": "Loveless actually had a copy of Source C in his pocket when the parish constable arrested him walking to work on 24 February 1834.",
+          "source_context": "Loveless actually had a copy of Source C in his pocket when the parish constable arrested him walking to work on 24 February 1834.",
+          "teacher_notes": {
+            "source_context": "Loveless actually had a copy of Source C in his pocket when the parish constable arrested him walking to work on 24 February 1834. Hinge Question: Why couldn’t Frampton prosecute the men simply for forming a trade union in 1834?",
+            "hinge_question": "Why couldn’t Frampton prosecute the men simply for forming a trade union in 1834?"
+          },
+          "type": "written",
+          "text": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years.",
+          "content": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sC.mp3",
+          "studio_voice_label": "Squire James Frampton’s Warning…"
         },
         {
           "id": "cp_lesson_3_2_source_d",
           "letter": "D",
-          "title": "Source D: British Prison Hulks Moored on the River Thames",
+          "title": "Source D: The Times Reports on the Copenhagen Fields Demonstration (22 April 1834)",
+          "provenance": "Adapted from London newspaper accounts (including The Times and The Poor Man’s Guardian) of the 21 April 1834 London demonstration.",
+          "citation": "London Press Reports, 22 April 1834 (Public Domain).",
+          "question_badge": "Media & Protest Impact",
+          "question_type": "Media & Protest Impact",
+          "question": "Why was the peaceful discipline of the Copenhagen Fields march in Source D crucial to winning the 1836 pardon?",
+          "model_answer": "Lord Melbourne had deployed troops and artillery hoping violent disorder would discredit trade unions; marching five abreast in complete calm denied the government any excuse for repression and won middle-class MP sympathy.",
+          "context": "Followed by two years of parliamentary petitions reaching 800,000 signatures.",
+          "source_context": "Followed by two years of parliamentary petitions reaching 800,000 signatures.",
+          "teacher_notes": {
+            "source_context": "Followed by two years of parliamentary petitions reaching 800,000 signatures. Hinge Question: Compare 1834–36 with medieval peasant revolts: why could peaceful petitions succeed in the 1830s when earlier rural protests had ended on the gallows?",
+            "hinge_question": "Compare 1834–36 with medieval peasant revolts: why could peaceful petitions succeed in the 1830s when earlier rural protests had ended on the gallows?"
+          },
+          "type": "written",
+          "text": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester.",
+          "content": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sD.mp3",
+          "studio_voice_label": "The Times Reports on the Copenha…"
+        },
+        {
+          "id": "cp_lesson_3_2_source_e",
+          "letter": "E",
+          "title": "Source E: British Prison Hulks Moored on the River Thames",
           "provenance": "Historical painting of Thames prison hulks, c1814 (National Library of Australia / Wikimedia Commons, CC BY-SA 3.0 AU).",
           "citation": "Wikimedia Commons (CC BY-SA 3.0 AU).",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What role did wooden prison hulks (Source D) play in the transportation system faced by the Tolpuddle Martyrs in 1834?",
+          "question": "What role did wooden prison hulks (Source E) play in the transportation system faced by the Tolpuddle Martyrs in 1834?",
           "model_answer": "Rotting, overcrowded ex-warships (\"hulks\") anchored at Portsmouth and on the Thames held chained convicts for weeks or months in disease-ridden conditions before convict ships departed for Australia.",
           "context": "Introduced in 1776 when American Independence halted Atlantic transportation, hulks held up to a quarter of British convicts.",
           "source_context": "Introduced in 1776 when American Independence halted Atlantic transportation, hulks held up to a quarter of British convicts.",
@@ -13610,28 +13632,6 @@ const crimePunishmentData = {
           "source": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
           "image_alt": "Circa 1814 oil painting showing dismasted wooden prison hulks anchored on the River Thames at dusk",
           "caption": "Dismasted wooden naval \"prison hulks\" moored on rivers and at Portsmouth (c1814); the six Tolpuddle Martyrs were held in fetters aboard Portsmouth and Woolwich hulks before sailing for Australia."
-        },
-        {
-          "id": "cp_lesson_3_2_source_e",
-          "letter": "E",
-          "title": "Source E: The Times Reports on the Copenhagen Fields Demonstration (22 April 1834)",
-          "provenance": "Adapted from London newspaper accounts (including The Times and The Poor Man’s Guardian) of the 21 April 1834 London demonstration.",
-          "citation": "London Press Reports, 22 April 1834 (Public Domain).",
-          "question_badge": "Media & Protest Impact",
-          "question_type": "Media & Protest Impact",
-          "question": "Why was the peaceful discipline of the Copenhagen Fields march in Source E crucial to winning the 1836 pardon?",
-          "model_answer": "Lord Melbourne had deployed troops and artillery hoping violent disorder would discredit trade unions; marching five abreast in complete calm denied the government any excuse for repression and won middle-class MP sympathy.",
-          "context": "Followed by two years of parliamentary petitions reaching 800,000 signatures.",
-          "source_context": "Followed by two years of parliamentary petitions reaching 800,000 signatures.",
-          "teacher_notes": {
-            "source_context": "Followed by two years of parliamentary petitions reaching 800,000 signatures. Hinge Question: Compare 1834–36 with medieval peasant revolts: why could peaceful petitions succeed in the 1830s when earlier rural protests had ended on the gallows?",
-            "hinge_question": "Compare 1834–36 with medieval peasant revolts: why could peaceful petitions succeed in the 1830s when earlier rural protests had ended on the gallows?"
-          },
-          "type": "written",
-          "text": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester.",
-          "content": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sE.mp3",
-          "studio_voice_label": "The Times Reports on the Copenha…"
         }
       ],
       "vocab": [
@@ -14189,12 +14189,12 @@ const crimePunishmentData = {
           },
           {
             "objective": "Analyse why the Tolpuddle labourers were transported in 1834.",
-            "primer": "Read George Loveless’s moving courtroom speech (Source C) alongside Frampton’s warning handbill (Source B).",
+            "primer": "Read George Loveless’s moving courtroom speech (Source B) alongside Frampton’s warning handbill (Source C).",
             "question": "Why did Judge Williams admit openly he was punishing the men \"not for anything they have done, but as an example\"?"
           },
           {
             "objective": "Evaluate how mass public protest won the March 1836 pardon.",
-            "primer": "Highlight the 100,000 peaceful Copenhagen Fields marchers (Source E) and 800,000 signatures.",
+            "primer": "Highlight the 100,000 peaceful Copenhagen Fields marchers (Source D) and 800,000 signatures.",
             "question": "Why would a violent riot at Copenhagen Fields in April 1834 have ruined the Martyrs’ chance of a pardon?"
           }
         ],
@@ -14229,8 +14229,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Voices Check — Frampton Poster vs George Loveless (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare Squire Frampton’s poster (Source B) against George Loveless’s courtroom defence (Source C).",
-                "instruction": "Compare Squire Frampton’s poster (Source B) against George Loveless’s courtroom defence (Source C)."
+                "activity": "Compare Squire Frampton’s poster (Source C) against George Loveless’s courtroom defence (Source B).",
+                "instruction": "Compare Squire Frampton’s poster (Source C) against George Loveless’s courtroom defence (Source B)."
               }
             ]
           },
@@ -14249,8 +14249,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Copenhagen Fields Report (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate Source A (1736 Act), Source D (Hulks), and Source E (Copenhagen Fields).",
-                "instruction": "Read Stages 4–5 and interrogate Source A (1736 Act), Source D (Hulks), and Source E (Copenhagen Fields)."
+                "activity": "Read Stages 4–5 and interrogate Source A (1736 Act), Source E (Hulks), and Source D (Copenhagen Fields).",
+                "instruction": "Read Stages 4–5 and interrogate Source A (1736 Act), Source E (Hulks), and Source D (Copenhagen Fields)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Guided Practice (20 mins)",
@@ -14290,7 +14290,7 @@ const crimePunishmentData = {
         "stretch_challenge": "Link the 1832 Great Reform Act (widening middle-class voting and political debate two years before Tolpuddle) to why MPs took an 800,000-signature petition seriously in 1834–36.",
         "source_context": {
           "Source A": "Replaced James I’s 1604 Act across both England and Scotland. Hinge Question: Why did the 1751 Tring drowning of Ruth Osborne show a gap between educated London MPs and some rural villagers?",
-          "Source B": "Loveless actually had a copy of Source B in his pocket when the parish constable arrested him walking to work on 24 February 1834. Hinge Question: Why couldn’t Frampton prosecute the men simply for forming a trade union in 1834?",
+          "Source B": "Loveless actually had a copy of Source C in his pocket when the parish constable arrested him walking to work on 24 February 1834. Hinge Question: Why couldn’t Frampton prosecute the men simply for forming a trade union in 1834?",
           "Source C": "Published in radical newspapers across Britain within days of the March 1834 verdict. Hinge Question: Why did Judge Williams find literate, articulate Methodist preacher George Loveless even more threatening than an angry rioter?",
           "Source D": "Introduced in 1776 when American Independence halted Atlantic transportation, hulks held up to a quarter of British convicts. Hinge Question: Why did rushing the Tolpuddle men onto Portsmouth hulks and out to sea within weeks of trial fail to silence protest at home?",
           "Source E": "Followed by two years of parliamentary petitions reaching 800,000 signatures. Hinge Question: Compare 1834–36 with medieval peasant revolts: why could peaceful petitions succeed in the 1830s when earlier rural protests had ended on the gallows?"
@@ -14691,8 +14691,8 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uniformed constables deterred street theft, yet blue coats warned cunning fraudsters from afar. In **1842**, Scotland Yard formed a tiny eight-man plain-clothes **Detective Branch** amid public distrust of undercover spies. Confidence collapsed in the 1877 Turf Fraud Scandal when three senior detectives were jailed for bribery.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In **1878**, barrister **Howard Vincent** restored trust by founding the **Criminal Investigation Department (CID)** with 250 plain-clothes detectives, rising to 800 by 1884. Supported by telegraph links, crime photography, and criminal registers, the **rise of CID** established specialist detection despite lacking fingerprints.</p>",
           "isReversed": false,
           "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-          "image_alt": "Museum display of nineteenth-century painted wooden police truncheons and a wooden alarm rattle",
-          "caption": "Nineteenth-century painted wooden police truncheons and a wooden rattle (replaced by the Metropolitan Police whistle in 1884)—symbolising Britain’s commitment to unarmed beat policing."
+          "image_alt": "Museum display of six painted nineteenth- and early-twentieth-century British wooden police truncheons beside a metal watchman’s handbell",
+          "caption": "Museum display of painted nineteenth- and early-twentieth-century British wooden police truncheons (including Victorian royal cipher and 1914 Edinburgh Special Constable staffs) beside a metal watchman’s handbell—reflecting Britain’s tradition of unarmed beat policing, where London constables carried wooden rattles until whistles replaced them in 1884."
         }
       ],
       "workbook_stages": [
@@ -14929,34 +14929,12 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_3_3_source_b",
           "letter": "B",
-          "title": "Source B: Metropolitan Police General Instructions on Prevention (September 1829)",
-          "provenance": "Opening instructions written by Metropolitan Police Commissioners Charles Rowan and Richard Mayne under Home Secretary Sir Robert Peel, September 1829.",
-          "citation": "Metropolitan Police General Instructions, 1829 (The National Archives MEPO 8/1, Public Domain).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "How does Source B explain how Peel, Rowan, and Mayne overcame fierce early hostility towards the 1829 Metropolitan Police?",
-          "model_answer": "By making visible \"Prevention of Crime\" the supreme goal rather than secret spying, and ordering strict politeness toward \"every rank and class\", Source B reassured suspicious Londoners that unarmed Peelers existed to serve citizens rather than oppress them.",
-          "context": "Memorised by every new recruit joining Scotland Yard from 29 September 1829.",
-          "source_context": "Memorised by every new recruit joining Scotland Yard from 29 September 1829.",
-          "teacher_notes": {
-            "source_context": "Memorised by every new recruit joining Scotland Yard from 29 September 1829. Hinge Question: Why did early working-class radicals still jeer at Peelers as \"raw lobsters\" and \"crushers\" during the early 1830s?",
-            "hinge_question": "Why did early working-class radicals still jeer at Peelers as \"raw lobsters\" and \"crushers\" during the early 1830s?"
-          },
-          "type": "written",
-          "text": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class.",
-          "content": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_3_sB.mp3",
-          "studio_voice_label": "Metropolitan Police General Inst…"
-        },
-        {
-          "id": "cp_lesson_3_3_source_c",
-          "letter": "C",
-          "title": "Source C: Mounted Late-Victorian Metropolitan Policeman (1898)",
+          "title": "Source B: Mounted Late-Victorian Metropolitan Policeman (1898)",
           "provenance": "Hand-coloured woodcut by William Nicholson, 1898 (Cleveland Museum of Art 2010.675, Public Domain).",
           "citation": "Cleveland Museum of Art (Public Domain).",
           "question_badge": "Change Over Time",
           "question_type": "Change Over Time",
-          "question": "What does respectful popular artwork like Source C suggest about how public attitudes toward the police changed between 1829 and 1898?",
+          "question": "What does respectful popular artwork like Source B suggest about how public attitudes toward the police changed between 1829 and 1898?",
           "model_answer": "Whereas 1829–33 cartoons mocked Peelers as drunken bullies or political spies, by 1898—especially in wealthier West End districts like Constitution Hill—the uniformed \"Bobby\" had become a respected symbol of British public order.",
           "context": "Custodian helmets and tunics replaced Peel’s original top hats and tailcoats in 1863–64.",
           "source_context": "Custodian helmets and tunics replaced Peel’s original top hats and tailcoats in 1863–64.",
@@ -14970,6 +14948,28 @@ const crimePunishmentData = {
           "source": "/units/ks2_crime_and_punishment/assets/victorian_peeler_top_hat_bobby.jpg",
           "image_alt": "William Nicholson 1898 colour woodcut showing a mounted Victorian policeman in a dark coat and custodian helmet at Constitution Hill",
           "caption": "William Nicholson’s 1898 woodcut \"London Types: Policeman (Constitution Hill)\" (Cleveland Museum of Art, Public Domain), showing the calm authority of the late-Victorian \"Bobby\" in his custodian helmet (adopted 1863)."
+        },
+        {
+          "id": "cp_lesson_3_3_source_c",
+          "letter": "C",
+          "title": "Source C: Metropolitan Police General Instructions on Prevention (September 1829)",
+          "provenance": "Opening instructions written by Metropolitan Police Commissioners Charles Rowan and Richard Mayne under Home Secretary Sir Robert Peel, September 1829.",
+          "citation": "Metropolitan Police General Instructions, 1829 (The National Archives MEPO 8/1, Public Domain).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "How does Source C explain how Peel, Rowan, and Mayne overcame fierce early hostility towards the 1829 Metropolitan Police?",
+          "model_answer": "By making visible \"Prevention of Crime\" the supreme goal rather than secret spying, and ordering strict politeness toward \"every rank and class\", Source C reassured suspicious Londoners that unarmed Peelers existed to serve citizens rather than oppress them.",
+          "context": "Memorised by every new recruit joining Scotland Yard from 29 September 1829.",
+          "source_context": "Memorised by every new recruit joining Scotland Yard from 29 September 1829.",
+          "teacher_notes": {
+            "source_context": "Memorised by every new recruit joining Scotland Yard from 29 September 1829. Hinge Question: Why did early working-class radicals still jeer at Peelers as \"raw lobsters\" and \"crushers\" during the early 1830s?",
+            "hinge_question": "Why did early working-class radicals still jeer at Peelers as \"raw lobsters\" and \"crushers\" during the early 1830s?"
+          },
+          "type": "written",
+          "text": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class.",
+          "content": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_3_sC.mp3",
+          "studio_voice_label": "Metropolitan Police General Inst…"
         },
         {
           "id": "cp_lesson_3_3_source_d",
@@ -15612,11 +15612,11 @@ const crimePunishmentData = {
                 "instruction": "Read Stages 1–3 and complete Workbook Verso Stages 1–3."
               },
               {
-                "phase": "Phase 4: Source Check — 1829 General Instructions (Source B) (10 mins)",
+                "phase": "Phase 4: Source Check — 1829 General Instructions (Source C) (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Analyse Rowan & Mayne’s 1829 Prevention & Civility instructions (Source B).",
-                "instruction": "Analyse Rowan & Mayne’s 1829 Prevention & Civility instructions (Source B)."
+                "activity": "Analyse Rowan & Mayne’s 1829 Prevention & Civility instructions (Source C).",
+                "instruction": "Analyse Rowan & Mayne’s 1829 Prevention & Civility instructions (Source C)."
               }
             ]
           },
@@ -16299,12 +16299,78 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_3_4_source_a",
           "letter": "A",
-          "title": "Source A: Isometric Radial Plan of Pentonville Model Prison (1842)",
+          "title": "Source A: Charles Dickens’s Letter to The Times Against Public Hangings (1849)",
+          "provenance": "Extract from novelist Charles Dickens’s famous letter to The Times (13 November 1849) after watching the public hanging of Frederick and Maria Manning before 30,000 spectators.",
+          "citation": "The Times, 14 November 1849 (Public Domain).",
+          "question_badge": "Attitudes & Reform",
+          "question_type": "Attitudes & Reform",
+          "question": "How did eyewitness accounts like Dickens’s letter in Source A contribute to the 1868 Capital Punishment Amendment Act?",
+          "model_answer": "Dickens convinced MPs and respectable readers that public hangings degraded public morality and sparked crime in the watching crowd rather than deterring murder—leading Parliament in 1868 to move executions inside private prison courtyards.",
+          "context": "Britain’s last public hanging took place outside Newgate in May 1868.",
+          "source_context": "Britain’s last public hanging took place outside Newgate in May 1868.",
+          "teacher_notes": {
+            "source_context": "Britain’s last public hanging took place outside Newgate in May 1868. Hinge Question: Notice carefully: did the 1868 Act abolish the death penalty itself, or only PUBLIC executions?",
+            "hinge_question": "Notice carefully: did the 1868 Act abolish the death penalty itself, or only PUBLIC executions?"
+          },
+          "type": "written",
+          "text": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved.",
+          "content": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sA.mp3",
+          "studio_voice_label": "Charles Dickens’s Letter to The…"
+        },
+        {
+          "id": "cp_lesson_3_4_source_b",
+          "letter": "B",
+          "title": "Source B: Henry Mayhew Visiting Masked Prisoners at Pentonville (1862)",
+          "provenance": "Adapted from journalist Henry Mayhew and John Binny, The Criminal Prisons of London and Scenes of Prison Life (1862).",
+          "citation": "Mayhew & Binny, The Criminal Prisons of London (1862, Public Domain).",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "How do Mayhew’s own horrified descriptions—and the prison medical officer’s admission—help historians weigh the trustworthiness of this 1862 account of Pentonville’s Separate System?",
+          "model_answer": "Mayhew’s vivid eyewitness details of eye-hole face masks and boxed chapel stalls corroborate official Separate System rules, while quoting the prison doctor’s concession about 'madness' strengthens the evidence against solitary confinement. Even so, journalists seeking dramatic 'ghostly, ghastly' scenes could exaggerate extremes, so historians cross-check his account against prison registers.",
+          "context": "Following suicides and delusions, Pentonville reduced strict solitary confinement from 18 months to 12 (1848) and then 9 months (1853).",
+          "source_context": "Following suicides and delusions, Pentonville reduced strict solitary confinement from 18 months to 12 (1848) and then 9 months (1853).",
+          "teacher_notes": {
+            "source_context": "Following suicides and delusions, Pentonville reduced strict solitary confinement from 18 months to 12 (1848) and then 9 months (1853). Hinge Question: Why had Pentonville’s Christian designers sincerely believed solitary silence would heal prisoners’ souls rather than drive them mad?",
+            "hinge_question": "Why had Pentonville’s Christian designers sincerely believed solitary silence would heal prisoners’ souls rather than drive them mad?"
+          },
+          "type": "written",
+          "text": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness.",
+          "content": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sB.mp3",
+          "studio_voice_label": "Henry Mayhew Visiting Masked Pri…"
+        },
+        {
+          "id": "cp_lesson_3_4_source_c",
+          "letter": "C",
+          "title": "Source C: John Howard’s The State of the Prisons on Gaol Fees & Typhus (1777)",
+          "provenance": "Extract from John Howard’s landmark inspection report The State of the Prisons in England and Wales (1777).",
+          "citation": "John Howard, The State of the Prisons in England and Wales (Warrington, 1777, Public Domain).",
+          "question_badge": "Factor: Individuals",
+          "question_type": "Factor: Individuals",
+          "question": "Which two shocking abuses in eighteenth-century prisons did John Howard expose in Source C?",
+          "model_answer": "Howard exposed private unpaid gaolers keeping innocent, acquitted people locked up until they paid extortionate discharge fees, alongside filthy, unventilated cells where epidemic typhus killed more inmates than the gallows.",
+          "context": "Howard himself died of typhus in 1790 while inspecting prisons in Eastern Europe.",
+          "source_context": "Howard himself died of typhus in 1790 while inspecting prisons in Eastern Europe.",
+          "teacher_notes": {
+            "source_context": "Howard himself died of typhus in 1790 while inspecting prisons in Eastern Europe. Hinge Question: Why did local county magistrates largely ignore Howard’s 1774 reform acts until Peel’s 1823 Gaols Act and 1835 inspectors?",
+            "hinge_question": "Why did local county magistrates largely ignore Howard’s 1774 reform acts until Peel’s 1823 Gaols Act and 1835 inspectors?"
+          },
+          "type": "written",
+          "text": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom.",
+          "content": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sC.mp3",
+          "studio_voice_label": "John Howard’s The State of the P…"
+        },
+        {
+          "id": "cp_lesson_3_4_source_d",
+          "letter": "D",
+          "title": "Source D: Isometric Radial Plan of Pentonville Model Prison (1842)",
           "provenance": "Official 1842 Report of the Surveyor-General of Prisons (Joshua Jebb, Public Domain).",
           "citation": "Parliamentary Papers: Report of the Surveyor-General of Prisons (1842, Public Domain).",
           "question_badge": "Architectural Inference",
           "question_type": "Architectural Inference",
-          "question": "How does Pentonville’s radial wing and exercise-yard layout in Source A reflect the goals of the 1842 Separate System?",
+          "question": "How does Pentonville’s radial wing and exercise-yard layout in Source D reflect the goals of the 1842 Separate System?",
           "model_answer": "Four wings radiating from one central hall allowed a handful of warders to supervise all 520 single cells continuously, while circular segmented exercise yards ensured prisoners exercised outdoors without ever seeing or speaking to another inmate.",
           "context": "Over 90 prisons across Victorian Britain copied Pentonville’s radial blueprint between 1842 and 1877.",
           "source_context": "Over 90 prisons across Victorian Britain copied Pentonville’s radial blueprint between 1842 and 1877.",
@@ -16320,31 +16386,9 @@ const crimePunishmentData = {
           "caption": "Joshua Jebb’s 1842 isometric architectural plan of Pentonville Prison, showing four wings radiating from a central inspection hall and circular \"pie-slice\" solitary exercise yards."
         },
         {
-          "id": "cp_lesson_3_4_source_b",
-          "letter": "B",
-          "title": "Source B: John Howard’s The State of the Prisons on Gaol Fees & Typhus (1777)",
-          "provenance": "Extract from John Howard’s landmark inspection report The State of the Prisons in England and Wales (1777).",
-          "citation": "John Howard, The State of the Prisons in England and Wales (Warrington, 1777, Public Domain).",
-          "question_badge": "Factor: Individuals",
-          "question_type": "Factor: Individuals",
-          "question": "Which two shocking abuses in eighteenth-century prisons did John Howard expose in Source B?",
-          "model_answer": "Howard exposed private unpaid gaolers keeping innocent, acquitted people locked up until they paid extortionate discharge fees, alongside filthy, unventilated cells where epidemic typhus killed more inmates than the gallows.",
-          "context": "Howard himself died of typhus in 1790 while inspecting prisons in Eastern Europe.",
-          "source_context": "Howard himself died of typhus in 1790 while inspecting prisons in Eastern Europe.",
-          "teacher_notes": {
-            "source_context": "Howard himself died of typhus in 1790 while inspecting prisons in Eastern Europe. Hinge Question: Why did local county magistrates largely ignore Howard’s 1774 reform acts until Peel’s 1823 Gaols Act and 1835 inspectors?",
-            "hinge_question": "Why did local county magistrates largely ignore Howard’s 1774 reform acts until Peel’s 1823 Gaols Act and 1835 inspectors?"
-          },
-          "type": "written",
-          "text": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom.",
-          "content": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sB.mp3",
-          "studio_voice_label": "John Howard’s The State of the P…"
-        },
-        {
-          "id": "cp_lesson_3_4_source_c",
-          "letter": "C",
-          "title": "Source C: Broadside on the Brixton Prison Tread-Mill (\"Terror to Evil-Doers\")",
+          "id": "cp_lesson_3_4_source_e",
+          "letter": "E",
+          "title": "Source E: Broadside on the Brixton Prison Tread-Mill (\"Terror to Evil-Doers\")",
           "provenance": "Printed broadside by James Catnach, Seven Dials, London, c1822 (British Library / Public Domain).",
           "citation": "British Library Collection / Wikimedia Commons (Public Domain).",
           "question_badge": "Purpose of Punishment",
@@ -16363,50 +16407,6 @@ const crimePunishmentData = {
           "source": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
           "image_alt": "Circa 1822 James Catnach illustrated broadside titled THE TREAD-MILL showing convicts climbing a wide wooden treadwheel under warders’ eyes",
           "caption": "London penny broadside \"THE TREAD-MILL\" printed by J. Catnach (c1822, British Library), showing prisoners climbing William Cubitt’s revolving wooden step-wheel (\"that terror to evil-doers\")."
-        },
-        {
-          "id": "cp_lesson_3_4_source_d",
-          "letter": "D",
-          "title": "Source D: Henry Mayhew Visiting Masked Prisoners at Pentonville (1862)",
-          "provenance": "Adapted from journalist Henry Mayhew and John Binny, The Criminal Prisons of London and Scenes of Prison Life (1862).",
-          "citation": "Mayhew & Binny, The Criminal Prisons of London (1862, Public Domain).",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "How do Mayhew’s own horrified descriptions—and the prison medical officer’s admission—help historians weigh the trustworthiness of this 1862 account of Pentonville’s Separate System?",
-          "model_answer": "Mayhew’s vivid eyewitness details of eye-hole face masks and boxed chapel stalls corroborate official Separate System rules, while quoting the prison doctor’s concession about 'madness' strengthens the evidence against solitary confinement. Even so, journalists seeking dramatic 'ghostly, ghastly' scenes could exaggerate extremes, so historians cross-check his account against prison registers.",
-          "context": "Following suicides and delusions, Pentonville reduced strict solitary confinement from 18 months to 12 (1848) and then 9 months (1853).",
-          "source_context": "Following suicides and delusions, Pentonville reduced strict solitary confinement from 18 months to 12 (1848) and then 9 months (1853).",
-          "teacher_notes": {
-            "source_context": "Following suicides and delusions, Pentonville reduced strict solitary confinement from 18 months to 12 (1848) and then 9 months (1853). Hinge Question: Why had Pentonville’s Christian designers sincerely believed solitary silence would heal prisoners’ souls rather than drive them mad?",
-            "hinge_question": "Why had Pentonville’s Christian designers sincerely believed solitary silence would heal prisoners’ souls rather than drive them mad?"
-          },
-          "type": "written",
-          "text": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness.",
-          "content": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sD.mp3",
-          "studio_voice_label": "Henry Mayhew Visiting Masked Pri…"
-        },
-        {
-          "id": "cp_lesson_3_4_source_e",
-          "letter": "E",
-          "title": "Source E: Charles Dickens’s Letter to The Times Against Public Hangings (1849)",
-          "provenance": "Extract from novelist Charles Dickens’s famous letter to The Times (13 November 1849) after watching the public hanging of Frederick and Maria Manning before 30,000 spectators.",
-          "citation": "The Times, 14 November 1849 (Public Domain).",
-          "question_badge": "Attitudes & Reform",
-          "question_type": "Attitudes & Reform",
-          "question": "How did eyewitness accounts like Dickens’s letter in Source E contribute to the 1868 Capital Punishment Amendment Act?",
-          "model_answer": "Dickens convinced MPs and respectable readers that public hangings degraded public morality and sparked crime in the watching crowd rather than deterring murder—leading Parliament in 1868 to move executions inside private prison courtyards.",
-          "context": "Britain’s last public hanging took place outside Newgate in May 1868.",
-          "source_context": "Britain’s last public hanging took place outside Newgate in May 1868.",
-          "teacher_notes": {
-            "source_context": "Britain’s last public hanging took place outside Newgate in May 1868. Hinge Question: Notice carefully: did the 1868 Act abolish the death penalty itself, or only PUBLIC executions?",
-            "hinge_question": "Notice carefully: did the 1868 Act abolish the death penalty itself, or only PUBLIC executions?"
-          },
-          "type": "written",
-          "text": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved.",
-          "content": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sE.mp3",
-          "studio_voice_label": "Charles Dickens’s Letter to The…"
         }
       ],
       "vocab": [
@@ -16963,17 +16963,17 @@ const crimePunishmentData = {
         "objectives": [
           {
             "objective": "Explain why the Bloody Code, public hangings (1868), and Australian transportation (1868) ended.",
-            "primer": "Use Hogarth’s Tyburn engraving + Dickens’s 1849 Times letter (Source E) + the 4-reason Australia stepper.",
+            "primer": "Use Hogarth’s Tyburn engraving + Dickens’s 1849 Times letter (Source A) + the 4-reason Australia stepper.",
             "question": "Why did 1868 mark the final victory of the prison over both the public scaffold and the convict ship?"
           },
           {
             "objective": "Compare John Howard (1777) and Elizabeth Fry (1813–17).",
-            "primer": "Pair Howard’s war on gaol fees/typhus (Source B) with Fry’s Newgate school and female matrons.",
+            "primer": "Pair Howard’s war on gaol fees/typhus (Source C) with Fry’s Newgate school and female matrons.",
             "question": "How did Peel’s 1823 Gaols Act turn Howard and Fry’s campaigning into law?"
           },
           {
             "objective": "Evaluate Pentonville’s Separate System (1842) vs the 1865 Silent System.",
-            "primer": "Inspect Jebb’s 1842 radial plan (Source A), Cell No. 6, and Mayhew on cloth masks (Source D).",
+            "primer": "Inspect Jebb’s 1842 radial plan (Source D), Cell No. 6, and Mayhew on cloth masks (Source B).",
             "question": "Why did Victorian prisons swing from Christian reflection in 1842 to \"hard labour, hard fare, and a hard board\" in 1865?"
           }
         ],
@@ -17008,8 +17008,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Voices Check — Howard (1777) & Dickens (1849) (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Source B (acquitted prisoners held for fees) and Source E (Dickens on public hanging crowds).",
-                "instruction": "Examine Source B (acquitted prisoners held for fees) and Source E (Dickens on public hanging crowds)."
+                "activity": "Examine Source C (acquitted prisoners held for fees) and Source A (Dickens on public hanging crowds).",
+                "instruction": "Examine Source C (acquitted prisoners held for fees) and Source A (Dickens on public hanging crowds)."
               }
             ]
           },
@@ -17028,8 +17028,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Pentonville Sources A, C & D (15 mins)",
                 "time": "15m",
                 "label": "Narrative & Sources",
-                "activity": "Inspect Jebb’s 1842 radial plan (Source A), Brixton Tread-Mill (Source C), and Mayhew on masks (Source D).",
-                "instruction": "Inspect Jebb’s 1842 radial plan (Source A), Brixton Tread-Mill (Source C), and Mayhew on masks (Source D)."
+                "activity": "Inspect Jebb’s 1842 radial plan (Source D), Brixton Tread-Mill (Source E), and Mayhew on masks (Source B).",
+                "instruction": "Inspect Jebb’s 1842 radial plan (Source D), Brixton Tread-Mill (Source E), and Mayhew on masks (Source B)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q6 (16m + 4 SPaG) Essay Writing (22 mins)",
@@ -17320,7 +17320,7 @@ const crimePunishmentData = {
       "card_position": "center center",
       "banner": {
         "image": "/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg",
-        "caption": "Twentieth-century forensic whorl fingerprint record card symbolising how modern technology transformed both criminal activity and detection after 1900.",
+        "caption": "Macro forensic photograph of a human fingertip showing a central pocket loop whorl fingerprint pattern, symbolising how modern science transformed both criminal activity and detection after 1900.",
         "position": "center center"
       },
       "banner_image": "/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg",
@@ -17679,74 +17679,7 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_4_1_source_a",
           "letter": "A",
-          "title": "Source A: Modern Forensic DNA Electrophoresis Bench and Micropipette",
-          "provenance": "Contemporary forensic genetics laboratory bench with gel electrophoresis tank, power supply, and micropipette used in DNA profiling since Sir Alec Jeffreys’s 1984 breakthrough.",
-          "citation": "The History Revision Hub Digital Archive (CC BY-SA 4.0 laboratory photograph).",
-          "question_badge": "Science & Crime",
-          "question_type": "Science & Crime",
-          "question": "Looking at the precision micropipette and gel electrophoresis tank on this forensic bench, why did molecular DNA profiling become vital once modern transport made crime far more mobile and anonymous?",
-          "model_answer": "Because cars, motorways, and cross-border networks let offenders strike far from home without local witnesses, precision laboratory tools extract and separate unique DNA profiles from microscopic biological traces. Linked to the National DNA Database, that trace evidence connects suspects to distant crime scenes across the country.",
-          "context": "Sir Alec Jeffreys discovered genetic fingerprinting at Leicester University in 1984, solving the Enderby murders in 1987 and transforming modern criminal investigation.",
-          "source_context": "Sir Alec Jeffreys discovered genetic fingerprinting at Leicester University in 1984, solving the Enderby murders in 1987 and transforming modern criminal investigation.",
-          "teacher_notes": {
-            "source_context": "Sir Alec Jeffreys discovered genetic fingerprinting at Leicester University in 1984, solving the Enderby murders in 1987 and transforming modern criminal investigation. Class Discussion: Do modern DNA databases and ANPR cameras solve crime more effectively, or do they raise new privacy concerns for innocent citizens?",
-            "hinge_question": "Do modern DNA databases and ANPR cameras solve crime more effectively, or do they raise new privacy concerns for innocent citizens?"
-          },
-          "type": "visual",
-          "image": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
-          "src": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
-          "source": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
-          "image_alt": "Modern forensic laboratory bench displaying gel electrophoresis chamber, power pack, and micropipette",
-          "caption": "Modern forensic DNA electrophoresis equipment—illustrating how scientific analysis countered mobile, anonymous crime after 1984."
-        },
-        {
-          "id": "cp_lesson_4_1_source_b",
-          "letter": "B",
-          "title": "Source B: Ministry of Transport Public Campaign on the 1967 Breathalyser Law",
-          "provenance": "Summary of the Ministry of Transport public information notice introducing Barbara Castle’s Road Safety Act, October 1967.",
-          "citation": "Road Safety Act 1967 (c. 30) / Ministry of Transport Public Notice (Open Government Licence v3.0).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did the government combine scientific blood-alcohol limits with automatic twelve-month driving bans in Source B?",
-          "model_answer": "Before 1967 juries often sympathised with tipsy drivers unless they looked visibly staggering, so an objective scientific breath test plus mandatory licence loss deterred everyday social drink-driving.",
-          "context": "Within twelve months of Barbara Castle’s October 1967 breathalyser law, annual British road deaths fell by over 1,100.",
-          "source_context": "Within twelve months of Barbara Castle’s October 1967 breathalyser law, annual British road deaths fell by over 1,100.",
-          "teacher_notes": {
-            "source_context": "Within twelve months of Barbara Castle’s October 1967 breathalyser law, annual British road deaths fell by over 1,100. Hinge Question: Why did public attitudes toward drink-driving shift from jokes in the 1950s to fierce moral disapproval by the 1980s?",
-            "hinge_question": "Why did public attitudes toward drink-driving shift from jokes in the 1950s to fierce moral disapproval by the 1980s?"
-          },
-          "type": "written",
-          "text": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment.",
-          "content": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sB.mp3",
-          "studio_voice_label": "Ministry of Transport Public Cam…"
-        },
-        {
-          "id": "cp_lesson_4_1_source_c",
-          "letter": "C",
-          "title": "Source C: Race Relations Act (1968) and Criminal Justice Act (2005) on Race and Hate Crimes",
-          "provenance": "Paired statutory extracts from the Race Relations Act 1968 (c. 71) and the Criminal Justice Act 2003/2005 hate-crime sentencing provisions.",
-          "citation": "UK Public General Acts, 1968 c. 71 and 2003 c. 44 s. 145–146 (Open Government Licence v3.0).",
-          "question_badge": "Legal Evolution",
-          "question_type": "Legal Evolution",
-          "question": "How do the two extracts in Source C show British law going further between 1968 and 2005 to protect minority communities?",
-          "model_answer": "Whereas the 1968 Race Relations Act outlawed civil discrimination in housing, jobs, and shops, the 2005 sentencing provisions empowered criminal courts to hand down tougher prison terms whenever assaults or abuse were motivated by racial, religious, or anti-LGBT hostility.",
-          "context": "Campaigns by Black and Asian British communities—especially after the racist murder of teenager Stephen Lawrence in 1993 and the 1999 Macpherson Report—drove stronger hate-crime prosecutions.",
-          "source_context": "Campaigns by Black and Asian British communities—especially after the racist murder of teenager Stephen Lawrence in 1993 and the 1999 Macpherson Report—drove stronger hate-crime prosecutions.",
-          "teacher_notes": {
-            "source_context": "Campaigns by Black and Asian British communities—especially after the racist murder of teenager Stephen Lawrence in 1993 and the 1999 Macpherson Report—drove stronger hate-crime prosecutions. Hinge Question: Why does modern British law punish an assault motivated by racial or religious hatred more severely than an ordinary pub fight?",
-            "hinge_question": "Why does modern British law punish an assault motivated by racial or religious hatred more severely than an ordinary pub fight?"
-          },
-          "type": "written",
-          "text": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence.",
-          "content": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sC.mp3",
-          "studio_voice_label": "Race Relations Act (1968) and Cr…"
-        },
-        {
-          "id": "cp_lesson_4_1_source_d",
-          "letter": "D",
-          "title": "Source D: Roadside Recorded CCTV and Neighbourhood Watch Warning Sign",
+          "title": "Source A: Roadside Recorded CCTV and Neighbourhood Watch Warning Sign",
           "provenance": "Photograph of a British rural CCTV and Neighbourhood Watch warning sign (Wikimedia Commons, CC BY-SA).",
           "citation": "Wikimedia Commons (CC BY-SA, Commercial Use Permitted).",
           "question_badge": "Reliability & Provenance",
@@ -17767,14 +17700,14 @@ const crimePunishmentData = {
           "caption": "A UK roadside deterrence sign combining a \"RECORDED CCTV\" camera warning with the yellow \"NEIGHBOURHOOD WATCH\" emblem to deter vehicle and rural property theft."
         },
         {
-          "id": "cp_lesson_4_1_source_e",
-          "letter": "E",
-          "title": "Source E: Contrasting Statutory Shifts — 1967 Sexual Offences Act vs 1971 Misuse of Drugs Act",
+          "id": "cp_lesson_4_1_source_b",
+          "letter": "B",
+          "title": "Source B: Contrasting Statutory Shifts — 1967 Sexual Offences Act vs 1971 Misuse of Drugs Act",
           "provenance": "Extracts from the Sexual Offences Act 1967 (c. 60) following the Wolfenden Report, and the Misuse of Drugs Act 1971 (c. 38).",
           "citation": "UK Public General Acts, 1967 c. 60 and 1971 c. 38 (Open Government Licence v3.0).",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "Why are the two laws in Source E passed just four years apart ideal evidence that social attitudes can both unmake and create crimes?",
+          "question": "Why are the two laws in Source B passed just four years apart ideal evidence that social attitudes can both unmake and create crimes?",
           "model_answer": "In 1967 Parliament stepped back from policing private adult morality by decriminalising consensual male homosexuality over twenty-one, yet in 1971 MPs criminalised Class A, B, and C drugs to curb perceived public harm and youth addiction.",
           "context": "Many narcotics such as heroin drops and cocaine tonics had been sold legally over Victorian chemist counters before twentieth-century controls.",
           "source_context": "Many narcotics such as heroin drops and cocaine tonics had been sold legally over Victorian chemist counters before twentieth-century controls.",
@@ -17785,8 +17718,75 @@ const crimePunishmentData = {
           "type": "written",
           "text": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May 1971): Subject to the provisions of this Act, it shall not be lawful for a person to produce, supply, or have in his possession a controlled drug of Class A (including heroin, morphine, and LSD), Class B (including cannabis and amphetamines), or Class C.",
           "content": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May 1971): Subject to the provisions of this Act, it shall not be lawful for a person to produce, supply, or have in his possession a controlled drug of Class A (including heroin, morphine, and LSD), Class B (including cannabis and amphetamines), or Class C.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sE.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sB.mp3",
           "studio_voice_label": "Contrasting Statutory Shifts"
+        },
+        {
+          "id": "cp_lesson_4_1_source_c",
+          "letter": "C",
+          "title": "Source C: Modern Forensic DNA Electrophoresis Bench and Micropipette",
+          "provenance": "Contemporary forensic genetics laboratory bench with gel electrophoresis tank, power supply, and micropipette used in DNA profiling since Sir Alec Jeffreys’s 1984 breakthrough.",
+          "citation": "The History Revision Hub Digital Archive (CC BY-SA 4.0 laboratory photograph).",
+          "question_badge": "Science & Crime",
+          "question_type": "Science & Crime",
+          "question": "Looking at the precision micropipette and gel electrophoresis tank on this forensic bench, why did molecular DNA profiling become vital once modern transport made crime far more mobile and anonymous?",
+          "model_answer": "Because cars, motorways, and cross-border networks let offenders strike far from home without local witnesses, precision laboratory tools extract and separate unique DNA profiles from microscopic biological traces. Linked to the National DNA Database, that trace evidence connects suspects to distant crime scenes across the country.",
+          "context": "Sir Alec Jeffreys discovered genetic fingerprinting at Leicester University in 1984, solving the Enderby murders in 1987 and transforming modern criminal investigation.",
+          "source_context": "Sir Alec Jeffreys discovered genetic fingerprinting at Leicester University in 1984, solving the Enderby murders in 1987 and transforming modern criminal investigation.",
+          "teacher_notes": {
+            "source_context": "Sir Alec Jeffreys discovered genetic fingerprinting at Leicester University in 1984, solving the Enderby murders in 1987 and transforming modern criminal investigation. Class Discussion: Do modern DNA databases and ANPR cameras solve crime more effectively, or do they raise new privacy concerns for innocent citizens?",
+            "hinge_question": "Do modern DNA databases and ANPR cameras solve crime more effectively, or do they raise new privacy concerns for innocent citizens?"
+          },
+          "type": "visual",
+          "image": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
+          "src": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
+          "source": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
+          "image_alt": "Modern forensic laboratory bench displaying gel electrophoresis chamber, power pack, and micropipette",
+          "caption": "Modern forensic DNA electrophoresis equipment—illustrating how scientific analysis countered mobile, anonymous crime after 1984."
+        },
+        {
+          "id": "cp_lesson_4_1_source_d",
+          "letter": "D",
+          "title": "Source D: Ministry of Transport Public Campaign on the 1967 Breathalyser Law",
+          "provenance": "Summary of the Ministry of Transport public information notice introducing Barbara Castle’s Road Safety Act, October 1967.",
+          "citation": "Road Safety Act 1967 (c. 30) / Ministry of Transport Public Notice (Open Government Licence v3.0).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did the government combine scientific blood-alcohol limits with automatic twelve-month driving bans in Source D?",
+          "model_answer": "Before 1967 juries often sympathised with tipsy drivers unless they looked visibly staggering, so an objective scientific breath test plus mandatory licence loss deterred everyday social drink-driving.",
+          "context": "Within twelve months of Barbara Castle’s October 1967 breathalyser law, annual British road deaths fell by over 1,100.",
+          "source_context": "Within twelve months of Barbara Castle’s October 1967 breathalyser law, annual British road deaths fell by over 1,100.",
+          "teacher_notes": {
+            "source_context": "Within twelve months of Barbara Castle’s October 1967 breathalyser law, annual British road deaths fell by over 1,100. Hinge Question: Why did public attitudes toward drink-driving shift from jokes in the 1950s to fierce moral disapproval by the 1980s?",
+            "hinge_question": "Why did public attitudes toward drink-driving shift from jokes in the 1950s to fierce moral disapproval by the 1980s?"
+          },
+          "type": "written",
+          "text": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment.",
+          "content": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sD.mp3",
+          "studio_voice_label": "Ministry of Transport Public Cam…"
+        },
+        {
+          "id": "cp_lesson_4_1_source_e",
+          "letter": "E",
+          "title": "Source E: Race Relations Act (1968) and Criminal Justice Act (2005) on Race and Hate Crimes",
+          "provenance": "Paired statutory extracts from the Race Relations Act 1968 (c. 71) and the Criminal Justice Act 2003/2005 hate-crime sentencing provisions.",
+          "citation": "UK Public General Acts, 1968 c. 71 and 2003 c. 44 s. 145–146 (Open Government Licence v3.0).",
+          "question_badge": "Legal Evolution",
+          "question_type": "Legal Evolution",
+          "question": "How do the two extracts in Source E show British law going further between 1968 and 2005 to protect minority communities?",
+          "model_answer": "Whereas the 1968 Race Relations Act outlawed civil discrimination in housing, jobs, and shops, the 2005 sentencing provisions empowered criminal courts to hand down tougher prison terms whenever assaults or abuse were motivated by racial, religious, or anti-LGBT hostility.",
+          "context": "Campaigns by Black and Asian British communities—especially after the racist murder of teenager Stephen Lawrence in 1993 and the 1999 Macpherson Report—drove stronger hate-crime prosecutions.",
+          "source_context": "Campaigns by Black and Asian British communities—especially after the racist murder of teenager Stephen Lawrence in 1993 and the 1999 Macpherson Report—drove stronger hate-crime prosecutions.",
+          "teacher_notes": {
+            "source_context": "Campaigns by Black and Asian British communities—especially after the racist murder of teenager Stephen Lawrence in 1993 and the 1999 Macpherson Report—drove stronger hate-crime prosecutions. Hinge Question: Why does modern British law punish an assault motivated by racial or religious hatred more severely than an ordinary pub fight?",
+            "hinge_question": "Why does modern British law punish an assault motivated by racial or religious hatred more severely than an ordinary pub fight?"
+          },
+          "type": "written",
+          "text": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence.",
+          "content": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sE.mp3",
+          "studio_voice_label": "Race Relations Act (1968) and Cr…"
         }
       ],
       "vocab": [
@@ -18344,12 +18344,12 @@ const crimePunishmentData = {
           },
           {
             "objective": "Explain why motoring spawned strict statutory driving offences from 1934 and 1967.",
-            "primer": "Examine Source B on Barbara Castle’s October 1967 80mg/100ml breathalyser rule.",
+            "primer": "Examine Source D on Barbara Castle’s October 1967 80mg/100ml breathalyser rule.",
             "question": "Why did the 1967 breathalyser cut road deaths by over 1,100 in a single year?"
           },
           {
             "objective": "Contrast post-war criminalisation (race/hate & drugs) with 1967 decriminalisations.",
-            "primer": "Pair Source C (1968/2005 Race & Hate laws) with Source E (1967 Sexual Offences vs 1971 Drugs Act).",
+            "primer": "Pair Source E (1968/2005 Race & Hate laws) with Source B (1967 Sexual Offences vs 1971 Drugs Act).",
             "question": "How could the same generation of MPs decriminalise homosexuality in 1967 yet criminalise drugs in 1971?"
           }
         ],
@@ -18384,8 +18384,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Source Check — Atlas & Rural CCTV Sign (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Interrogate Source A (Era 4 Reference Map) and Source D (Recorded CCTV + Neighbourhood Watch sign).",
-                "instruction": "Interrogate Source A (Era 4 Reference Map) and Source D (Recorded CCTV + Neighbourhood Watch sign)."
+                "activity": "Interrogate Source C (Era 4 Reference Map) and Source A (Recorded CCTV + Neighbourhood Watch sign).",
+                "instruction": "Interrogate Source C (Era 4 Reference Map) and Source A (Recorded CCTV + Neighbourhood Watch sign)."
               }
             ]
           },
@@ -19055,25 +19055,24 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_4_2_source_a",
           "letter": "A",
-          "title": "Source A: Sir Francis Galton’s Rolled Fingerprint Pattern Specimens (1892)",
-          "provenance": "Plate from Sir Francis Galton, Finger Prints (Macmillan, London, 1892; Wellcome Collection, CC BY 4.0 / Public Domain).",
-          "citation": "Wellcome Collection / Sir Francis Galton, Finger Prints (1892, Public Domain).",
-          "question_badge": "Forensic Breakthrough",
-          "question_type": "Forensic Breakthrough",
-          "question": "Why was the scientific classification of fingerprint patterns shown in Source A such a turning point for Scotland Yard in 1901?",
-          "model_answer": "Before 1901 Whitechapel detectives relied on eyewitnesses, sketches, and memory, whereas Edward Henry’s 1901 Metropolitan Fingerprint Branch used Galton’s unique ridge patterns to prove beyond doubt whether a suspect had touched a crime scene.",
-          "context": "In 1902 burglar Harry Jackson became the first British criminal convicted by fingerprint evidence left on a freshly painted windowsill.",
-          "source_context": "In 1902 burglar Harry Jackson became the first British criminal convicted by fingerprint evidence left on a freshly painted windowsill.",
+          "title": "Source A: Home Office Neighbourhood Watch Guidance Leaflet (1980s)",
+          "provenance": "Adapted from early Home Office and Cheshire Constabulary Neighbourhood Watch guidance issued following the 1982 Mollington pilot.",
+          "citation": "Home Office Crime Prevention Publicity Archive (Open Government Licence v3.0).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "How does Source A show both continuity and difference compared with medieval Anglo-Saxon tithings and the hue and cry?",
+          "model_answer": "Like medieval villagers watching neighbours, Source A urges local residents to stay vigilant, yet unlike compulsory unpaid tithings who chased thieves themselves, modern Neighbourhood Watch is purely voluntary and phones professional police.",
+          "context": "By 2000 over 150,000 Neighbourhood Watch schemes existed across the UK.",
+          "source_context": "By 2000 over 150,000 Neighbourhood Watch schemes existed across the UK.",
           "teacher_notes": {
-            "source_context": "In 1902 burglar Harry Jackson became the first British criminal convicted by fingerprint evidence left on a freshly painted windowsill. Hinge Question: Why did criminals immediately start wearing gloves after 1902—and why could gloves NOT defeat 1984 DNA profiling?",
-            "hinge_question": "Why did criminals immediately start wearing gloves after 1902—and why could gloves NOT defeat 1984 DNA profiling?"
+            "source_context": "By 2000 over 150,000 Neighbourhood Watch schemes existed across the UK. Hinge Question: Why did Neighbourhood Watch flourish quickly in quiet villages like Mollington yet struggle to recruit in transient inner-city tower blocks?",
+            "hinge_question": "Why did Neighbourhood Watch flourish quickly in quiet villages like Mollington yet struggle to recruit in transient inner-city tower blocks?"
           },
-          "type": "visual",
-          "image": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
-          "src": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
-          "source": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
-          "image_alt": "Scientific plate titled Fig. 9 Examples of Outlined Patterns showing eight rolled black ink fingerprint impressions labelled a to h",
-          "caption": "Plate \"FIG. 9. EXAMPLES OF OUTLINED PATTERNS\" from Sir Francis Galton’s Finger Prints (1892, Wellcome Collection), proving human friction ridges form permanent, unique arches, loops, and whorls."
+          "type": "written",
+          "text": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime.",
+          "content": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sA.mp3",
+          "studio_voice_label": "Home Office Neighbourhood Watch…"
         },
         {
           "id": "cp_lesson_4_2_source_b",
@@ -19145,24 +19144,25 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_4_2_source_e",
           "letter": "E",
-          "title": "Source E: Home Office Neighbourhood Watch Guidance Leaflet (1980s)",
-          "provenance": "Adapted from early Home Office and Cheshire Constabulary Neighbourhood Watch guidance issued following the 1982 Mollington pilot.",
-          "citation": "Home Office Crime Prevention Publicity Archive (Open Government Licence v3.0).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "How does Source E show both continuity and difference compared with medieval Anglo-Saxon tithings and the hue and cry?",
-          "model_answer": "Like medieval villagers watching neighbours, Source E urges local residents to stay vigilant, yet unlike compulsory unpaid tithings who chased thieves themselves, modern Neighbourhood Watch is purely voluntary and phones professional police.",
-          "context": "By 2000 over 150,000 Neighbourhood Watch schemes existed across the UK.",
-          "source_context": "By 2000 over 150,000 Neighbourhood Watch schemes existed across the UK.",
+          "title": "Source E: Sir Francis Galton’s Rolled Fingerprint Pattern Specimens (1892)",
+          "provenance": "Plate from Sir Francis Galton, Finger Prints (Macmillan, London, 1892; Wellcome Collection, CC BY 4.0 / Public Domain).",
+          "citation": "Wellcome Collection / Sir Francis Galton, Finger Prints (1892, Public Domain).",
+          "question_badge": "Forensic Breakthrough",
+          "question_type": "Forensic Breakthrough",
+          "question": "Why was the scientific classification of fingerprint patterns shown in Source E such a turning point for Scotland Yard in 1901?",
+          "model_answer": "Before 1901 Whitechapel detectives relied on eyewitnesses, sketches, and memory, whereas Edward Henry’s 1901 Metropolitan Fingerprint Branch used Galton’s unique ridge patterns to prove beyond doubt whether a suspect had touched a crime scene.",
+          "context": "In 1902 burglar Harry Jackson became the first British criminal convicted by fingerprint evidence left on a freshly painted windowsill.",
+          "source_context": "In 1902 burglar Harry Jackson became the first British criminal convicted by fingerprint evidence left on a freshly painted windowsill.",
           "teacher_notes": {
-            "source_context": "By 2000 over 150,000 Neighbourhood Watch schemes existed across the UK. Hinge Question: Why did Neighbourhood Watch flourish quickly in quiet villages like Mollington yet struggle to recruit in transient inner-city tower blocks?",
-            "hinge_question": "Why did Neighbourhood Watch flourish quickly in quiet villages like Mollington yet struggle to recruit in transient inner-city tower blocks?"
+            "source_context": "In 1902 burglar Harry Jackson became the first British criminal convicted by fingerprint evidence left on a freshly painted windowsill. Hinge Question: Why did criminals immediately start wearing gloves after 1902—and why could gloves NOT defeat 1984 DNA profiling?",
+            "hinge_question": "Why did criminals immediately start wearing gloves after 1902—and why could gloves NOT defeat 1984 DNA profiling?"
           },
-          "type": "written",
-          "text": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime.",
-          "content": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sE.mp3",
-          "studio_voice_label": "Home Office Neighbourhood Watch…"
+          "type": "visual",
+          "image": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
+          "src": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
+          "source": "/images/crime_punishment/kt4_galton_fingerprints.jpg",
+          "image_alt": "Scientific plate titled Fig. 9 Examples of Outlined Patterns showing eight rolled black ink fingerprint impressions labelled a to h",
+          "caption": "Plate \"FIG. 9. EXAMPLES OF OUTLINED PATTERNS\" from Sir Francis Galton’s Finger Prints (1892, Wellcome Collection), proving human friction ridges form permanent, unique arches, loops, and whorls."
         }
       ],
       "vocab": [
@@ -19721,7 +19721,7 @@ const crimePunishmentData = {
         "objectives": [
           {
             "objective": "Compare modern Neighbourhood Watch (1982) and PCSOs (2002) with earlier community policing.",
-            "primer": "Use the Recorded CCTV / Neighbourhood Watch sign (Stage 1) and Source E Home Office leaflet.",
+            "primer": "Use the Recorded CCTV / Neighbourhood Watch sign (Stage 1) and Source A Home Office leaflet.",
             "question": "Why is 1982 Neighbourhood Watch voluntary support rather than a return to Anglo-Saxon tithings?"
           },
           {
@@ -19731,7 +19731,7 @@ const crimePunishmentData = {
           },
           {
             "objective": "Evaluate the impact of 1901 fingerprinting, 1974 PNC, and 1984 DNA profiling.",
-            "primer": "Compare Galton’s 1892 fingerprints (Source A) with Sir Alec Jeffreys’s Pitchfork account (Sources C & D).",
+            "primer": "Compare Galton’s 1892 fingerprints (Source E) with Sir Alec Jeffreys’s Pitchfork account (Sources C & D).",
             "question": "Why did Jeffreys say innocent Richard Buckland would have spent life in jail without 1984 DNA?"
           }
         ],
@@ -19766,8 +19766,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Voices Check — Pioneer Policewoman Edith Smith (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Source B (Edith Smith) and Source E (1980s Neighbourhood Watch leaflet).",
-                "instruction": "Examine Source B (Edith Smith) and Source E (1980s Neighbourhood Watch leaflet)."
+                "activity": "Examine Source B (Edith Smith) and Source A (1980s Neighbourhood Watch leaflet).",
+                "instruction": "Examine Source B (Edith Smith) and Source A (1980s Neighbourhood Watch leaflet)."
               }
             ]
           },
@@ -19786,8 +19786,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Forensics Sources A, C & D (15 mins)",
                 "time": "15m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate Galton (Source A) and Sir Alec Jeffreys on Pitchfork (Sources C–D).",
-                "instruction": "Read Stages 4–5 and interrogate Galton (Source A) and Sir Alec Jeffreys on Pitchfork (Sources C–D)."
+                "activity": "Read Stages 4–5 and interrogate Galton (Source E) and Sir Alec Jeffreys on Pitchfork (Sources C–D).",
+                "instruction": "Read Stages 4–5 and interrogate Galton (Source E) and Sir Alec Jeffreys on Pitchfork (Sources C–D)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q5 (16m + 4 SPaG) Essay Writing (22 mins)",
@@ -20469,35 +20469,13 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_4_3_source_b",
           "letter": "B",
-          "title": "Source B: Quaker Absolutist Stephen Hobhouse on Hard Labour and Silence in Exeter Prison (1917)",
-          "provenance": "Adapted from Quaker absolutist Conscientious Objector Stephen Hobhouse’s prison testimony (1917), co-published in English Prisons Today (1922).",
-          "citation": "Stephen Hobhouse & Fenner Brockway, English Prisons Today (1922, Public Domain).",
-          "question_badge": "Prisoner Voice",
-          "question_type": "Prisoner Voice",
-          "question": "Why did locking educated WWI absolutists like Stephen Hobhouse (Source B) inside civilian jails unexpectedly boost peacetime prison reform in the 1920s?",
-          "model_answer": "Articulate Quaker and socialist COs experienced harsh Victorian silence rules and bread-and-water cells firsthand, then published devastating 1922 prison reports that directly encouraged Commissioner Alexander Paterson’s reforms!",
-          "context": "Ten COs died inside WWI prisons and sixty-three more died shortly after release from broken health.",
-          "source_context": "Ten COs died inside WWI prisons and sixty-three more died shortly after release from broken health.",
-          "teacher_notes": {
-            "source_context": "Ten COs died inside WWI prisons and sixty-three more died shortly after release from broken health. Hinge Question: Why did absolutists like Hobhouse refuse even ambulance work that alternativists willingly accepted?",
-            "hinge_question": "Why did absolutists like Hobhouse refuse even ambulance work that alternativists willingly accepted?"
-          },
-          "type": "written",
-          "text": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells.",
-          "content": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sB.mp3",
-          "studio_voice_label": "Quaker Absolutist Stephen Hobhou…"
-        },
-        {
-          "id": "cp_lesson_4_3_source_c",
-          "letter": "C",
-          "title": "Source C: Second World War Conscientious Objector Serving in the London Blitz (1940)",
+          "title": "Source B: Second World War Conscientious Objector Serving in the London Blitz (1940)",
           "provenance": "Composite oral-history testimony from Friends’ Ambulance Unit and Civil Defence Conscientious Objectors during the 1940–41 Blitz (Imperial War Museums Sound Archive context).",
           "citation": "Friends’ Ambulance Unit Wartime Records (1940–45, Educational Testimony).",
           "question_badge": "Continuity vs Change",
           "question_type": "Continuity vs Change",
-          "question": "How does Source C illustrate the key contrast between official government policy and everyday public attitudes toward WWII Conscientious Objectors?",
-          "model_answer": "Source C shows judge-led 1940 civilian tribunals treated objectors politely and assigned life-saving Blitz rescue work, whereas local employers and councils still sacked and stigmatised \"conchies\" just as in 1916.",
+          "question": "How does Source B illustrate the key contrast between official government policy and everyday public attitudes toward WWII Conscientious Objectors?",
+          "model_answer": "Source B shows judge-led 1940 civilian tribunals treated objectors politely and assigned life-saving Blitz rescue work, whereas local employers and councils still sacked and stigmatised \"conchies\" just as in 1916.",
           "context": "Several WWII Conscientious Objectors won the George Medal for bravery in Blitz rescue and parachute-mine bomb disposal.",
           "source_context": "Several WWII Conscientious Objectors won the George Medal for bravery in Blitz rescue and parachute-mine bomb disposal.",
           "teacher_notes": {
@@ -20507,18 +20485,18 @@ const crimePunishmentData = {
           "type": "written",
           "text": "The Bristol civilian tribunal listened courteously for twenty minutes and registered me conditionally for full-time ambulance and bomb-rescue duty. Night after night in East London we dug families out of collapsed streets while incendiaries fell—yet my old Borough Council employer still wrote that no \"conchie\" would ever get his clerk’s desk back.",
           "content": "The Bristol civilian tribunal listened courteously for twenty minutes and registered me conditionally for full-time ambulance and bomb-rescue duty. Night after night in East London we dug families out of collapsed streets while incendiaries fell—yet my old Borough Council employer still wrote that no \"conchie\" would ever get his clerk’s desk back.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sC.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sB.mp3",
           "studio_voice_label": "Second World War Conscientious O…"
         },
         {
-          "id": "cp_lesson_4_3_source_d",
-          "letter": "D",
-          "title": "Source D: Prison Commissioner Sir Alexander Paterson on Rehabilitation (1930s)",
+          "id": "cp_lesson_4_3_source_c",
+          "letter": "C",
+          "title": "Source C: Prison Commissioner Sir Alexander Paterson on Rehabilitation (1930s)",
           "provenance": "Adapted from Prison Commissioner Sir Alexander Paterson’s principles of penal administration (1930–34).",
           "citation": "Paterson on Prisons, ed. S. K. Ruck (1951 / Home Office Prison Commission Reports).",
           "question_badge": "Reform Philosophy",
           "question_type": "Reform Philosophy",
-          "question": "How did Sir Alexander Paterson’s principle in Source D completely reverse Sir Edmund Du Cane’s 1865 Silent System?",
+          "question": "How did Sir Alexander Paterson’s principle in Source C completely reverse Sir Edmund Du Cane’s 1865 Silent System?",
           "model_answer": "Whereas Du Cane’s 1865 Silent System deliberately added \"hard labour, hard fare, and a hard board\" inside prison to terrify inmates, Paterson argued losing freedom was the entire punishment and prison time must build self-respect and work skills through Borstals and open prisons.",
           "context": "Paterson inspired Wakefield’s New Hall Camp open prison in 1933 and modernised Borstal house systems.",
           "source_context": "Paterson inspired Wakefield’s New Hall Camp open prison in 1933 and modernised Borstal house systems.",
@@ -20529,13 +20507,13 @@ const crimePunishmentData = {
           "type": "written",
           "text": "Men are sent to prison as a punishment, not for punishment. The loss of liberty itself is the penalty fixed by the court. You cannot train men for freedom in a condition of captivity where every decision, every word, and every shred of self-respect is crushed out of them; if we wish youths in Borstals and men in camps to live honestly outside, we must trust them with work and responsibility inside.",
           "content": "Men are sent to prison as a punishment, not for punishment. The loss of liberty itself is the penalty fixed by the court. You cannot train men for freedom in a condition of captivity where every decision, every word, and every shred of self-respect is crushed out of them; if we wish youths in Borstals and men in camps to live honestly outside, we must trust them with work and responsibility inside.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sD.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sC.mp3",
           "studio_voice_label": "Prison Commissioner Sir Alexande…"
         },
         {
-          "id": "cp_lesson_4_3_source_e",
-          "letter": "E",
-          "title": "Source E: Portrait of Eighteenth-Century Prison Reformer John Howard (c1789)",
+          "id": "cp_lesson_4_3_source_d",
+          "letter": "D",
+          "title": "Source D: Portrait of Eighteenth-Century Prison Reformer John Howard (c1789)",
           "provenance": "Portrait painting of Bedfordshire High Sheriff John Howard (1726–1790), whose 1777 report The State of the Prisons exposed filthy, fee-ridden gaols.",
           "citation": "National Portrait Gallery / Wikimedia Commons (Public Domain, 18th century).",
           "question_badge": "Historical Significance",
@@ -20554,6 +20532,28 @@ const crimePunishmentData = {
           "source": "/images/crime_punishment/kt3_john_howard_portrait.jpg",
           "image_alt": "Oval oil portrait of prison reformer John Howard wearing a powdered wig and plain dark coat",
           "caption": "Portrait of John Howard (c1789), whose inspection of squalid county gaols began a long reform journey culminating in twentieth-century Borstals, open prisons, and probation."
+        },
+        {
+          "id": "cp_lesson_4_3_source_e",
+          "letter": "E",
+          "title": "Source E: Quaker Absolutist Stephen Hobhouse on Hard Labour and Silence in Exeter Prison (1917)",
+          "provenance": "Adapted from Quaker absolutist Conscientious Objector Stephen Hobhouse’s prison testimony (1917), co-published in English Prisons Today (1922).",
+          "citation": "Stephen Hobhouse & Fenner Brockway, English Prisons Today (1922, Public Domain).",
+          "question_badge": "Prisoner Voice",
+          "question_type": "Prisoner Voice",
+          "question": "Why did locking educated WWI absolutists like Stephen Hobhouse (Source E) inside civilian jails unexpectedly boost peacetime prison reform in the 1920s?",
+          "model_answer": "Articulate Quaker and socialist COs experienced harsh Victorian silence rules and bread-and-water cells firsthand, then published devastating 1922 prison reports that directly encouraged Commissioner Alexander Paterson’s reforms!",
+          "context": "Ten COs died inside WWI prisons and sixty-three more died shortly after release from broken health.",
+          "source_context": "Ten COs died inside WWI prisons and sixty-three more died shortly after release from broken health.",
+          "teacher_notes": {
+            "source_context": "Ten COs died inside WWI prisons and sixty-three more died shortly after release from broken health. Hinge Question: Why did absolutists like Hobhouse refuse even ambulance work that alternativists willingly accepted?",
+            "hinge_question": "Why did absolutists like Hobhouse refuse even ambulance work that alternativists willingly accepted?"
+          },
+          "type": "written",
+          "text": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells.",
+          "content": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sE.mp3",
+          "studio_voice_label": "Quaker Absolutist Stephen Hobhou…"
         }
       ],
       "vocab": [
@@ -21111,7 +21111,7 @@ const crimePunishmentData = {
           },
           {
             "objective": "Explain modern prison reforms (Paterson, 1933 Open Prisons, 1948 Act) and youth institutions (1902 Borstal -> 1982 YOIs).",
-            "primer": "Read Hobhouse (Source B) + Paterson’s famous maxim (Source D).",
+            "primer": "Read Hobhouse (Source E) + Paterson’s famous maxim (Source C).",
             "question": "What did Paterson mean by saying men go to prison AS a punishment, not FOR punishment?"
           },
           {
@@ -21168,11 +21168,11 @@ const crimePunishmentData = {
                 "instruction": "Check 1902 Borstal, 1907 Probation, 1916/1939 COs, 1933 Open Prison, 1948 Act, 1972 CSO, 1982 YOI."
               },
               {
-                "phase": "Phase 2: Stages 3–5 & Paterson Source D (17 mins)",
+                "phase": "Phase 2: Stages 3–5 & Paterson Source C (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 3–5 and contrast Paterson (Source D) with Victorian Du Cane.",
-                "instruction": "Read Stages 3–5 and contrast Paterson (Source D) with Victorian Du Cane."
+                "activity": "Read Stages 3–5 and contrast Paterson (Source C) with Victorian Du Cane.",
+                "instruction": "Read Stages 3–5 and contrast Paterson (Source C) with Victorian Du Cane."
               },
               {
                 "phase": "Phase 3: Paper 1 Q3 (4m) & Q4 (12m) Guided Writing (20 mins)",
@@ -21895,34 +21895,12 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_4_4_source_d",
           "letter": "D",
-          "title": "Source D: Iris Bentley on Standing Outside Wandsworth Prison (28 January 1953)",
-          "provenance": "Adapted from Iris Bentley’s campaign memoir Let Him Have Justice (1988), recalling the morning of 28 January 1953.",
-          "citation": "Iris Bentley with Penelope Dening, Let Him Have Justice (1988, Educational Fair Dealing Critique s.30(1ZA) CDPA).",
-          "question_badge": "Campaigner Voice",
-          "question_type": "Campaigner Voice",
-          "question": "How did family campaigners like Iris Bentley (Source D) keep the case in the public eye both before and after 1965?",
-          "model_answer": "Iris Bentley’s speeches, petitions, and books humanised her vulnerable nineteen-year-old brother for millions of Britons, sustaining public pressure that helped discredit hanging before 1965 and eventually secured his 1993 pardon and 1998 acquittal.",
-          "context": "Cruelly, Iris Bentley died of cancer in January 1997 just eighteen months before the Court of Appeal cleared Derek’s name.",
-          "source_context": "Cruelly, Iris Bentley died of cancer in January 1997 just eighteen months before the Court of Appeal cleared Derek’s name.",
-          "teacher_notes": {
-            "source_context": "Cruelly, Iris Bentley died of cancer in January 1997 just eighteen months before the Court of Appeal cleared Derek’s name. Hinge Question: Why did the government’s 1957 Homicide Act STILL keep \"murder of a police officer\" as a capital crime despite the Bentley outcry?",
-            "hinge_question": "Why did the government’s 1957 Homicide Act STILL keep \"murder of a police officer\" as a capital crime despite the Bentley outcry?"
-          },
-          "type": "written",
-          "text": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy.",
-          "content": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sD.mp3",
-          "studio_voice_label": "Iris Bentley on Standing Outside…"
-        },
-        {
-          "id": "cp_lesson_4_4_source_e",
-          "letter": "E",
-          "title": "Source E: Sydney Silverman MP Moving the Second Reading of the Murder (Abolition of Death Penalty) Bill (21 December 1964)",
+          "title": "Source D: Sydney Silverman MP Moving the Second Reading of the Murder (Abolition of Death Penalty) Bill (21 December 1964)",
           "provenance": "Extract from Labour MP Sydney Silverman’s House of Commons speech introducing the Private Member’s Bill that suspended and then abolished capital punishment for murder in Britain.",
           "citation": "Hansard, House of Commons Debates, Vol. 704, 21 December 1964 (Open Government Licence v3.0).",
           "question_badge": "Causation & Parliament",
           "question_type": "Causation & Parliament",
-          "question": "Using Source E and your own knowledge, why must historians link the Derek Bentley case to OTHER 1950s trials and parliamentary reformers rather than crediting Bentley alone?",
+          "question": "Using Source D and your own knowledge, why must historians link the Derek Bentley case to OTHER 1950s trials and parliamentary reformers rather than crediting Bentley alone?",
           "model_answer": "Bentley was hanged in 1953 yet Parliament kept capital punishment for twelve more years—proving abolition also required the Timothy Evans miscarriage (exposed 1953), Ruth Ellis’s hanging (1955), the unworkable 1957 Homicide Act, shifting moral attitudes, and Sydney Silverman’s persistent Commons campaign.",
           "context": "Essential evaluative balance for Q5/Q6 16-mark essays on the Derek Bentley case and the 1965 Abolition Act.",
           "source_context": "Essential evaluative balance for Q5/Q6 16-mark essays on the Derek Bentley case and the 1965 Abolition Act.",
@@ -21933,8 +21911,30 @@ const crimePunishmentData = {
           "type": "written",
           "text": "There is no longer any division of opinion about the facts: innocent men have been hanged, and the law has proved arbitrary in deciding who shall live and who shall die. The 1957 compromise has broken down completely in practice. Let this House now end a degrading and irreversible penalty that neither deters murder nor serves justice.",
           "content": "There is no longer any division of opinion about the facts: innocent men have been hanged, and the law has proved arbitrary in deciding who shall live and who shall die. The 1957 compromise has broken down completely in practice. Let this House now end a degrading and irreversible penalty that neither deters murder nor serves justice.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sE.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sD.mp3",
           "studio_voice_label": "Sydney Silverman MP Moving the S…"
+        },
+        {
+          "id": "cp_lesson_4_4_source_e",
+          "letter": "E",
+          "title": "Source E: Iris Bentley on Standing Outside Wandsworth Prison (28 January 1953)",
+          "provenance": "Adapted from Iris Bentley’s campaign memoir Let Him Have Justice (1988), recalling the morning of 28 January 1953.",
+          "citation": "Iris Bentley with Penelope Dening, Let Him Have Justice (1988, Educational Fair Dealing Critique s.30(1ZA) CDPA).",
+          "question_badge": "Campaigner Voice",
+          "question_type": "Campaigner Voice",
+          "question": "How did family campaigners like Iris Bentley (Source E) keep the case in the public eye both before and after 1965?",
+          "model_answer": "Iris Bentley’s speeches, petitions, and books humanised her vulnerable nineteen-year-old brother for millions of Britons, sustaining public pressure that helped discredit hanging before 1965 and eventually secured his 1993 pardon and 1998 acquittal.",
+          "context": "Cruelly, Iris Bentley died of cancer in January 1997 just eighteen months before the Court of Appeal cleared Derek’s name.",
+          "source_context": "Cruelly, Iris Bentley died of cancer in January 1997 just eighteen months before the Court of Appeal cleared Derek’s name.",
+          "teacher_notes": {
+            "source_context": "Cruelly, Iris Bentley died of cancer in January 1997 just eighteen months before the Court of Appeal cleared Derek’s name. Hinge Question: Why did the government’s 1957 Homicide Act STILL keep \"murder of a police officer\" as a capital crime despite the Bentley outcry?",
+            "hinge_question": "Why did the government’s 1957 Homicide Act STILL keep \"murder of a police officer\" as a capital crime despite the Bentley outcry?"
+          },
+          "type": "written",
+          "text": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy.",
+          "content": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sE.mp3",
+          "studio_voice_label": "Iris Bentley on Standing Outside…"
         }
       ],
       "vocab": [
@@ -22538,8 +22538,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Courtroom & Family Voices — Sources B, C & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Interrogate \"Let him have it, Chris\" (Source B), Commons outrage (Source C), and Iris Bentley (Source D).",
-                "instruction": "Interrogate \"Let him have it, Chris\" (Source B), Commons outrage (Source C), and Iris Bentley (Source D)."
+                "activity": "Interrogate \"Let him have it, Chris\" (Source B), Commons outrage (Source C), and Iris Bentley (Source E).",
+                "instruction": "Interrogate \"Let him have it, Chris\" (Source B), Commons outrage (Source C), and Iris Bentley (Source E)."
               }
             ]
           },
@@ -23204,26 +23204,25 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_5_1_source_a",
           "letter": "A",
-          "title": "Source A: Charles Booth’s Descriptive Map of London Poverty — Whitechapel Sheet (1889)",
-          "provenance": "Colour-coded street survey map published in Charles Booth’s Life and Labour of the People in London (1889), compiled from 1886–89 School Board visitor and police notebooks.",
-          "citation": "LSE Charles Booth Archive / Wikimedia Commons (1889, Public Domain).",
-          "question_badge": "Paper 1 Utility Anchor",
-          "question_type": "Paper 1 Utility Anchor",
-          "question": "What does Charles Booth’s colour-coding around Commercial Street and Whitechapel High Street (Source A) reveal about how poverty and crime clustered in Whitechapel?",
-          "model_answer": "Source A shows prosperous red-shaded main commercial roads (\"Middle class\") sitting just yards from solid black backstreet blocks along Flower and Dean Street and Dorset Street (\"Lowest class: vicious, semi-criminal\"), proving extreme slum poverty and survival crime clustered inside hidden courts right behind busy thoroughfares.",
-          "context": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889.",
-          "source_context": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889.",
+          "title": "Source A: \"The Nemesis of Neglect\" — Punch Cartoon on Whitechapel Slums (29 September 1888)",
+          "provenance": "Full-page satirical wood-engraving by Sir John Tenniel in Punch, or the London Charivari, 29 September 1888.",
+          "citation": "Punch Magazine, 29 September 1888 (Wellcome Collection / Public Domain).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "What message was cartoonist John Tenniel sending to wealthy Victorian readers in Source A during the autumn of 1888?",
+          "model_answer": "By depicting a knife-wielding phantom labelled \"CRIME\" stalking out of filthy, broken Whitechapel tenements, Tenniel warned wealthy Britons that violent East End crime was the direct \"nemesis\" (payback) for decades of elite neglect of inner-city housing and poverty.",
+          "context": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums.",
+          "source_context": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums.",
           "teacher_notes": {
-            "source_context": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889. Hinge Question: Why did wealthy travellers walking along red-shaded Whitechapel High Street make such tempting targets for thieves living fifty yards away in Booth’s black-shaded rookeries?",
-            "hinge_question": "Why did wealthy travellers walking along red-shaded Whitechapel High Street make such tempting targets for thieves living fifty yards away in Booth’s black-shaded rookeries?"
+            "source_context": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums. Hinge Question: Why is a national satirical magazine like Punch useful for revealing educated public attitudes toward Whitechapel slums, even though Tenniel never lived there?",
+            "hinge_question": "Why is a national satirical magazine like Punch useful for revealing educated public attitudes toward Whitechapel slums, even though Tenniel never lived there?"
           },
-          "provenance_clue": "Nature/Origin: Empirical 1889 street-by-street poverty map compiled by shipowner Charles Booth using School Board visitors and H Division police interviews. Purpose/Limitation: Created to measure East End poverty accurately (proving 35.7% poverty), though Booth’s moralising label \"vicious, semi-criminal\" reflects Victorian middle-class judgement.",
           "type": "visual",
-          "image": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
-          "src": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
-          "source": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
-          "image_alt": "Colour-coded 1889 Charles Booth Descriptive Map of London Poverty showing solid black blocks on Flower and Dean Street and Dorset Street north of Whitechapel High Street",
-          "caption": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\")."
+          "image": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
+          "src": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
+          "source": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
+          "image_alt": "John Tenniel Punch cartoon dated 29 September 1888 showing a shrouded knife-wielding phantom with CRIME across its forehead stalking down broken Whitechapel slum steps",
+          "caption": "John Tenniel’s famous Punch cartoon \"The Nemesis of Neglect\" (29 September 1888), portraying a spectral killer branded \"CRIME\" emerging directly from Whitechapel’s neglected slum squalor."
         },
         {
           "id": "cp_lesson_5_1_source_b",
@@ -23251,47 +23250,48 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_5_1_source_c",
           "letter": "C",
-          "title": "Source C: \"The Nemesis of Neglect\" — Punch Cartoon on Whitechapel Slums (29 September 1888)",
-          "provenance": "Full-page satirical wood-engraving by Sir John Tenniel in Punch, or the London Charivari, 29 September 1888.",
-          "citation": "Punch Magazine, 29 September 1888 (Wellcome Collection / Public Domain).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "What message was cartoonist John Tenniel sending to wealthy Victorian readers in Source C during the autumn of 1888?",
-          "model_answer": "By depicting a knife-wielding phantom labelled \"CRIME\" stalking out of filthy, broken Whitechapel tenements, Tenniel warned wealthy Britons that violent East End crime was the direct \"nemesis\" (payback) for decades of elite neglect of inner-city housing and poverty.",
-          "context": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums.",
-          "source_context": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums.",
-          "teacher_notes": {
-            "source_context": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums. Hinge Question: Why is a national satirical magazine like Punch useful for revealing educated public attitudes toward Whitechapel slums, even though Tenniel never lived there?",
-            "hinge_question": "Why is a national satirical magazine like Punch useful for revealing educated public attitudes toward Whitechapel slums, even though Tenniel never lived there?"
-          },
-          "type": "visual",
-          "image": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
-          "src": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
-          "source": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
-          "image_alt": "John Tenniel Punch cartoon dated 29 September 1888 showing a shrouded knife-wielding phantom with CRIME across its forehead stalking down broken Whitechapel slum steps",
-          "caption": "John Tenniel’s famous Punch cartoon \"The Nemesis of Neglect\" (29 September 1888), portraying a spectral killer branded \"CRIME\" emerging directly from Whitechapel’s neglected slum squalor."
-        },
-        {
-          "id": "cp_lesson_5_1_source_d",
-          "letter": "D",
-          "title": "Source D: Dr Thomas Barnardo Recalls Finding Homeless Boys on a Whitechapel Roof (c1870)",
+          "title": "Source C: Dr Thomas Barnardo Recalls Finding Homeless Boys on a Whitechapel Roof (c1870)",
           "provenance": "Adapted from Dr Thomas John Barnardo’s account of rescuing East End street Arab boys in Whitechapel (published in Night and Day, 1877, recalling 1870).",
           "citation": "T. J. Barnardo, Night and Day / Something Attempted, Something Done (Public Domain).",
           "question_badge": "Reliability & Motive",
           "question_type": "Reliability & Motive",
-          "question": "Why is Source D valuable evidence of poor East Enders’ attitude toward the Whitechapel workhouse—and why must historians note Barnardo’s purpose?",
-          "model_answer": "Source D vividly captures destitute boys choosing freezing rooftops over the casual ward’s oakum shed, confirming bitter popular hatred of workhouse deterrence—though Barnardo also wrote dramatic accounts in Night and Day to raise charitable donations for his Stepney Causeway homes.",
+          "question": "Why is Source C valuable evidence of poor East Enders’ attitude toward the Whitechapel workhouse—and why must historians note Barnardo’s purpose?",
+          "model_answer": "Source C vividly captures destitute boys choosing freezing rooftops over the casual ward’s oakum shed, confirming bitter popular hatred of workhouse deterrence—though Barnardo also wrote dramatic accounts in Night and Day to raise charitable donations for his Stepney Causeway homes.",
           "context": "Barnardo opened his first Stepney Causeway ragged school and boys’ shelter in 1870 after former cholera medical work in the East End.",
           "source_context": "Barnardo opened his first Stepney Causeway ragged school and boys’ shelter in 1870 after former cholera medical work in the East End.",
           "teacher_notes": {
-            "source_context": "Barnardo opened his first Stepney Causeway ragged school and boys’ shelter in 1870 after former cholera medical work in the East End. Hinge Question: How does Barnardo’s fundraising motive affect the tone of Source D without invalidating its core truth about workhouse fear?",
-            "hinge_question": "How does Barnardo’s fundraising motive affect the tone of Source D without invalidating its core truth about workhouse fear?"
+            "source_context": "Barnardo opened his first Stepney Causeway ragged school and boys’ shelter in 1870 after former cholera medical work in the East End. Hinge Question: How does Barnardo’s fundraising motive affect the tone of Source C without invalidating its core truth about workhouse fear?",
+            "hinge_question": "How does Barnardo’s fundraising motive affect the tone of Source C without invalidating its core truth about workhouse fear?"
           },
           "type": "written",
           "text": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the casual ward, the eldest boy shuddered and answered that they would sooner freeze upon the slates than face the workhouse master and the oakum shed.",
           "content": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the casual ward, the eldest boy shuddered and answered that they would sooner freeze upon the slates than face the workhouse master and the oakum shed.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_5_1_sD.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_1_sC.mp3",
           "studio_voice_label": "Dr Thomas Barnardo Recalls Findi…"
+        },
+        {
+          "id": "cp_lesson_5_1_source_d",
+          "letter": "D",
+          "title": "Source D: Charles Booth’s Descriptive Map of London Poverty — Whitechapel Sheet (1889)",
+          "provenance": "Colour-coded street survey map published in Charles Booth’s Life and Labour of the People in London (1889), compiled from 1886–89 School Board visitor and police notebooks.",
+          "citation": "LSE Charles Booth Archive / Wikimedia Commons (1889, Public Domain).",
+          "question_badge": "Paper 1 Utility Anchor",
+          "question_type": "Paper 1 Utility Anchor",
+          "question": "What does Charles Booth’s colour-coding around Commercial Street and Whitechapel High Street (Source D) reveal about how poverty and crime clustered in Whitechapel?",
+          "model_answer": "Source D shows prosperous red-shaded main commercial roads (\"Middle class\") sitting just yards from solid black backstreet blocks along Flower and Dean Street and Dorset Street (\"Lowest class: vicious, semi-criminal\"), proving extreme slum poverty and survival crime clustered inside hidden courts right behind busy thoroughfares.",
+          "context": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889.",
+          "source_context": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889.",
+          "teacher_notes": {
+            "source_context": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889. Hinge Question: Why did wealthy travellers walking along red-shaded Whitechapel High Street make such tempting targets for thieves living fifty yards away in Booth’s black-shaded rookeries?",
+            "hinge_question": "Why did wealthy travellers walking along red-shaded Whitechapel High Street make such tempting targets for thieves living fifty yards away in Booth’s black-shaded rookeries?"
+          },
+          "provenance_clue": "Nature/Origin: Empirical 1889 street-by-street poverty map compiled by shipowner Charles Booth using School Board visitors and H Division police interviews. Purpose/Limitation: Created to measure East End poverty accurately (proving 35.7% poverty), though Booth’s moralising label \"vicious, semi-criminal\" reflects Victorian middle-class judgement.",
+          "type": "visual",
+          "image": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
+          "src": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
+          "source": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
+          "image_alt": "Colour-coded 1889 Charles Booth Descriptive Map of London Poverty showing solid black blocks on Flower and Dean Street and Dorset Street north of Whitechapel High Street",
+          "caption": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\")."
         },
         {
           "id": "cp_lesson_5_1_source_e",
@@ -24082,11 +24082,11 @@ const crimePunishmentData = {
           {
             "objective": "Compare Whitechapel workhouse casual wards with Dr Thomas Barnardo’s homes.",
             "primer": "Contrast Baker’s Row family separation and oakum-picking with Stepney Causeway (1870).",
-            "question": "Why did street boys in Source D prefer freezing on a shed roof to entering Baker’s Row casual ward?"
+            "question": "Why did street boys in Source C prefer freezing on a shed roof to entering Baker’s Row casual ward?"
           },
           {
             "objective": "Master Paper 1 Section A Q1 (4m), Q2(a) Utility (8m), and Q2(b) Follow-Up (4m).",
-            "primer": "Model pairing Booth’s 1889 map (Source A) with Dr Liddle’s 1881 sanitary report (Source B).",
+            "primer": "Model pairing Booth’s 1889 map (Source D) with Dr Liddle’s 1881 sanitary report (Source B).",
             "question": "What can Dr Liddle’s inspection report tell us that Booth’s overhead map cannot?"
           }
         ],
@@ -24141,8 +24141,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5, Booth’s Map & Punch (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and compare Booth’s 1889 map (Source A) with Punch’s \"Nemesis of Neglect\" (Source C).",
-                "instruction": "Read Stages 4–5 and compare Booth’s 1889 map (Source A) with Punch’s \"Nemesis of Neglect\" (Source C)."
+                "activity": "Read Stages 4–5 and compare Booth’s 1889 map (Source D) with Punch’s \"Nemesis of Neglect\" (Source A).",
+                "instruction": "Read Stages 4–5 and compare Booth’s 1889 map (Source D) with Punch’s \"Nemesis of Neglect\" (Source A)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q1 (4m), Q2(a) (8m) & Q2(b) (4m) Practice (20 mins)",
@@ -24184,7 +24184,7 @@ const crimePunishmentData = {
           "Source A": "Booth’s investigators accompanied H Division beat constables and School Board visitors down every Whitechapel court between 1886 and 1889. Hinge Question: Why did wealthy travellers walking along red-shaded Whitechapel High Street make such tempting targets for thieves living fifty yards away in Booth’s black-shaded rookeries?",
           "Source B": "Dr John Liddle campaigned for decades to clear Whitechapel’s worst courts so model blocks like the 1881 Peabody Estate could replace them. Hinge Question: When the Board of Works demolished Liddle’s condemned slums for the 1881 Peabody Estate, why didn’t the seven-person families in Source B move into the new flats?",
           "Source C": "Published the day before the 30 September 1888 \"Double Event\" murders heightened national debate over East End slums. Hinge Question: Why is a national satirical magazine like Punch useful for revealing educated public attitudes toward Whitechapel slums, even though Tenniel never lived there?",
-          "Source D": "Barnardo opened his first Stepney Causeway ragged school and boys’ shelter in 1870 after former cholera medical work in the East End. Hinge Question: How does Barnardo’s fundraising motive affect the tone of Source D without invalidating its core truth about workhouse fear?",
+          "Source D": "Barnardo opened his first Stepney Causeway ragged school and boys’ shelter in 1870 after former cholera medical work in the East End. Hinge Question: How does Barnardo’s fundraising motive affect the tone of Source C without invalidating its core truth about workhouse fear?",
           "Source E": "Matchbox makers in East London earned roughly 2¼d per 144 boxes while providing their own paste and fire to dry the wood. Hinge Question: Why did seasonal slumps in sweated trades immediately push destitute Whitechapel women toward petty theft or street prostitution?"
         }
       },
@@ -24791,18 +24791,40 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_5_2_source_a",
           "letter": "A",
-          "title": "Source A: Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
+          "title": "Source A: East London Observer Report on Anti-Jewish Disturbances in Whitechapel (September 1888)",
+          "provenance": "Adapted from contemporary local press reports in the East London Observer following the murder of Annie Chapman, September 1888.",
+          "citation": "East London Observer, September 1888 (British Newspaper Archive / Public Domain).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Why did rumours about a foreign 'Leather Apron' suspect trigger street assaults along Whitechapel Road—and how did that mob panic hamper H Division’s murder investigation?",
+          "model_answer": "Pre-existing local resentment toward eastern European Jewish immigrants boiled over into stone-throwing and harassment along Commercial Street once wild gossip pinned the Whitechapel murders on a Jewish shoemaker. Containing antisemitic street disorder forced extra H Division constables onto riot-control kerbs instead of hunting the real killer.",
+          "context": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely.",
+          "source_context": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely.",
+          "teacher_notes": {
+            "source_context": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely. Hinge Question: How did sensationalist London newspapers help cause the very street disorder reported in Source A?",
+            "hinge_question": "How did sensationalist London newspapers help cause the very street disorder reported in Source A?"
+          },
+          "type": "written",
+          "text": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs.",
+          "content": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sA.mp3",
+          "studio_voice_label": "East London Observer Report on A…"
+        },
+        {
+          "id": "cp_lesson_5_2_source_b",
+          "letter": "B",
+          "title": "Source B: Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
           "provenance": "Street photograph of Dorset Street taken c1900 (published in Jack London’s East End study The People of the Abyss, 1903).",
           "citation": "Museum of London / Wikimedia Commons (c1900, Public Domain).",
           "question_badge": "Paper 1 Utility Anchor",
           "question_type": "Paper 1 Utility Anchor",
-          "question": "What visual details in Source A help explain why Dorset Street’s common lodging houses created a fluctuating, hard-to-police population?",
-          "model_answer": "Source A shows tall, densely packed multi-storey brick lodging houses lining both sides of a narrow cobbled street, where hundreds of transient inhabitants spilled onto pavements by day and drifted anonymously through fourpenny beds by night.",
+          "question": "What visual details in Source B help explain why Dorset Street’s common lodging houses created a fluctuating, hard-to-police population?",
+          "model_answer": "Source B shows tall, densely packed multi-storey brick lodging houses lining both sides of a narrow cobbled street, where hundreds of transient inhabitants spilled onto pavements by day and drifted anonymously through fourpenny beds by night.",
           "context": "Jack London disguised himself as a stranded sailor in 1902 to experience Whitechapel’s doss-houses and casual wards firsthand.",
           "source_context": "Jack London disguised himself as a stranded sailor in 1902 to experience Whitechapel’s doss-houses and casual wards firsthand.",
           "teacher_notes": {
-            "source_context": "Jack London disguised himself as a stranded sailor in 1902 to experience Whitechapel’s doss-houses and casual wards firsthand. Hinge Question: What aspects of nightly lodging-house life CANNOT be seen in a daytime exterior street photograph like Source A?",
-            "hinge_question": "What aspects of nightly lodging-house life CANNOT be seen in a daytime exterior street photograph like Source A?"
+            "source_context": "Jack London disguised himself as a stranded sailor in 1902 to experience Whitechapel’s doss-houses and casual wards firsthand. Hinge Question: What aspects of nightly lodging-house life CANNOT be seen in a daytime exterior street photograph like Source B?",
+            "hinge_question": "What aspects of nightly lodging-house life CANNOT be seen in a daytime exterior street photograph like Source B?"
           },
           "provenance_clue": "Nature/Origin: Authentic c1900 street photograph of Dorset Street taken for social-reform journalism before 20th-century slum demolition. Purpose/Limitation: Captures the cramped physical canyon of lodging houses and street kerbs objectively, though daytime photography misses the midnight chaos of 8,500 transient beds and pub turn-outs.",
           "type": "visual",
@@ -24813,15 +24835,15 @@ const crimePunishmentData = {
           "caption": "Dorset Street, Whitechapel/Spitalfields (c1900); nearly every multi-storey brick building on Dorset Street operated as a fourpenny or eightpenny common lodging house."
         },
         {
-          "id": "cp_lesson_5_2_source_b",
-          "letter": "B",
-          "title": "Source B: Hugh Edward Hoare’s Eyewitness Account Inside a Whitechapel Lodging House (1888)",
+          "id": "cp_lesson_5_2_source_c",
+          "letter": "C",
+          "title": "Source C: Hugh Edward Hoare’s Eyewitness Account Inside a Whitechapel Lodging House (1888)",
           "provenance": "Description of a Whitechapel common lodging house by philanthropist and later MP Hugh Edward Hoare, published in the National Review (September 1888).",
           "citation": "Hugh Edward Hoare, National Review / Cambridge Independent Press (14 September 1888, Public Domain).",
           "question_badge": "Paper 1 Utility Anchor",
           "question_type": "Paper 1 Utility Anchor",
-          "question": "How does Hugh Edward Hoare’s eyewitness description in Source B show why criminals could hide easily inside Whitechapel’s lodging houses?",
-          "model_answer": "Source B shows lodgers paying fourpence cash at a deputy’s hatch without ID, mixing in basement kitchens, and moving on within two nights where \"no man asks his neighbour’s true name\"—creating complete anonymity.",
+          "question": "How does Hugh Edward Hoare’s eyewitness description in Source C show why criminals could hide easily inside Whitechapel’s lodging houses?",
+          "model_answer": "Source C shows lodgers paying fourpence cash at a deputy’s hatch without ID, mixing in basement kitchens, and moving on within two nights where \"no man asks his neighbour’s true name\"—creating complete anonymity.",
           "context": "Over 200 registered and unregistered common lodging houses operated across Whitechapel in 1888, holding around 8,500 beds.",
           "source_context": "Over 200 registered and unregistered common lodging houses operated across Whitechapel in 1888, holding around 8,500 beds.",
           "teacher_notes": {
@@ -24832,40 +24854,40 @@ const crimePunishmentData = {
           "type": "written",
           "text": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women were sitting on long wooden benches round the fire... On the first floor were the beds for couples at eightpence, and above that a large dormitory for single men. Few stay above two nights together, nor does any man ask his neighbour’s true name.",
           "content": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women were sitting on long wooden benches round the fire... On the first floor were the beds for couples at eightpence, and above that a large dormitory for single men. Few stay above two nights together, nor does any man ask his neighbour’s true name.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sB.mp3",
-          "studio_voice_label": "Hugh Edward Hoare’s Eyewitness A…"
-        },
-        {
-          "id": "cp_lesson_5_2_source_c",
-          "letter": "C",
-          "title": "Source C: Polish-Jewish Refugee Tailor Abraham Mund’s Sweating-Committee Testimony (1888)",
-          "provenance": "Adapted from verbatim refugee tailor evidence given through a Yiddish interpreter before the House of Lords Select Committee on the Sweating System, 1888.",
-          "citation": "House of Lords Select Committee on the Sweating System, First Report (1888, Public Domain).",
-          "question_badge": "Migrant Testimony",
-          "question_type": "Migrant Testimony",
-          "question": "How does Source C explain why newly arrived 1880s Eastern European Jewish refugees clustered in Whitechapel sweatshops?",
-          "model_answer": "Arriving penniless at London Docks fleeing pogroms and speaking only Yiddish, refugees depended on Yiddish-speaking masters near Brick Lane for immediate garment work and shelter that kept them out of Christian workhouses.",
-          "context": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination.",
-          "source_context": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination.",
-          "teacher_notes": {
-            "source_context": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination. Hinge Question: Why did English-born tailors blame the refugee in Source C rather than the wholesale clothing merchants who drove prices down?",
-            "hinge_question": "Why did English-born tailors blame the refugee in Source C rather than the wholesale clothing merchants who drove prices down?"
-          },
-          "type": "written",
-          "text": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse.",
-          "content": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse.",
           "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sC.mp3",
-          "studio_voice_label": "Polish-Jewish Refugee Tailor Abr…"
+          "studio_voice_label": "Hugh Edward Hoare’s Eyewitness A…"
         },
         {
           "id": "cp_lesson_5_2_source_d",
           "letter": "D",
-          "title": "Source D: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
+          "title": "Source D: Polish-Jewish Refugee Tailor Abraham Mund’s Sweating-Committee Testimony (1888)",
+          "provenance": "Adapted from verbatim refugee tailor evidence given through a Yiddish interpreter before the House of Lords Select Committee on the Sweating System, 1888.",
+          "citation": "House of Lords Select Committee on the Sweating System, First Report (1888, Public Domain).",
+          "question_badge": "Migrant Testimony",
+          "question_type": "Migrant Testimony",
+          "question": "How does Source D explain why newly arrived 1880s Eastern European Jewish refugees clustered in Whitechapel sweatshops?",
+          "model_answer": "Arriving penniless at London Docks fleeing pogroms and speaking only Yiddish, refugees depended on Yiddish-speaking masters near Brick Lane for immediate garment work and shelter that kept them out of Christian workhouses.",
+          "context": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination.",
+          "source_context": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination.",
+          "teacher_notes": {
+            "source_context": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination. Hinge Question: Why did English-born tailors blame the refugee in Source D rather than the wholesale clothing merchants who drove prices down?",
+            "hinge_question": "Why did English-born tailors blame the refugee in Source D rather than the wholesale clothing merchants who drove prices down?"
+          },
+          "type": "written",
+          "text": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse.",
+          "content": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sD.mp3",
+          "studio_voice_label": "Polish-Jewish Refugee Tailor Abr…"
+        },
+        {
+          "id": "cp_lesson_5_2_source_e",
+          "letter": "E",
+          "title": "Source E: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
           "provenance": "The History Revision Hub Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic 1888–94 Whitechapel street alignments.",
           "citation": "The History Revision Hub Cartography Studio (Hub IP / Open Government Licence v3.0).",
           "question_badge": "Spatial Cross-Referencing",
           "question_type": "Spatial Cross-Referencing",
-          "question": "Using Reference Map Source D, explain why proximity between the London Docks, Brick Lane, and Berner Street heightened policing anxieties.",
+          "question": "Using Reference Map Source E, explain why proximity between the London Docks, Brick Lane, and Berner Street heightened policing anxieties.",
           "model_answer": "Within roughly one square mile, casual Irish and English dockers, 30,000 Eastern European Jewish refugees around Brick Lane, 8,500 doss-house beds off Commercial Street, and Berner Street socialist/anarchist meetings sat cheek-by-jowl—meaning any rumour could trigger instant street crowds.",
           "context": "Elizabeth Stride’s body was discovered on 30 September 1888 in Dutfield’s Yard right beside the Berner Street International Working Men’s Educational Club.",
           "source_context": "Elizabeth Stride’s body was discovered on 30 September 1888 in Dutfield’s Yard right beside the Berner Street International Working Men’s Educational Club.",
@@ -24879,28 +24901,6 @@ const crimePunishmentData = {
           "source": "/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg",
           "image_alt": "High-detail GIS street map of Whitechapel locating the London Docks, Brick Lane Jewish quarter, Berner Street Socialist Club, Leman Street Station, and Flower and Dean Street",
           "caption": "Whitechapel Historic Environment Street Map (c1870–c1900), showing how the London Docks, Brick Lane Jewish settlement, Berner Street Socialist Club, and Dorset Street lodging houses compressed into one square mile."
-        },
-        {
-          "id": "cp_lesson_5_2_source_e",
-          "letter": "E",
-          "title": "Source E: East London Observer Report on Anti-Jewish Disturbances in Whitechapel (September 1888)",
-          "provenance": "Adapted from contemporary local press reports in the East London Observer following the murder of Annie Chapman, September 1888.",
-          "citation": "East London Observer, September 1888 (British Newspaper Archive / Public Domain).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Why did rumours about a foreign 'Leather Apron' suspect trigger street assaults along Whitechapel Road—and how did that mob panic hamper H Division’s murder investigation?",
-          "model_answer": "Pre-existing local resentment toward eastern European Jewish immigrants boiled over into stone-throwing and harassment along Commercial Street once wild gossip pinned the Whitechapel murders on a Jewish shoemaker. Containing antisemitic street disorder forced extra H Division constables onto riot-control kerbs instead of hunting the real killer.",
-          "context": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely.",
-          "source_context": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely.",
-          "teacher_notes": {
-            "source_context": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely. Hinge Question: How did sensationalist London newspapers help cause the very street disorder reported in Source E?",
-            "hinge_question": "How did sensationalist London newspapers help cause the very street disorder reported in Source E?"
-          },
-          "type": "written",
-          "text": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs.",
-          "content": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sE.mp3",
-          "studio_voice_label": "East London Observer Report on A…"
         }
       ],
       "vocab": [
@@ -25663,7 +25663,7 @@ const crimePunishmentData = {
         "objectives": [
           {
             "objective": "Explain how the London Docks \"call-on\" and 200+ lodging houses created a fluctuating population.",
-            "primer": "Walk through the 8d / 4d / 2d rope hierarchy and Hugh Edward Hoare’s 1888 account (Source B).",
+            "primer": "Walk through the 8d / 4d / 2d rope hierarchy and Hugh Edward Hoare’s 1888 account (Source C).",
             "question": "Why was catching a thief among 8,500 transient doss-house beds completely different from policing a settled town?"
           },
           {
@@ -25673,7 +25673,7 @@ const crimePunishmentData = {
           },
           {
             "objective": "Analyse why sweatshop competition, radicalism, and 1888 rumours triggered antisemitic attacks.",
-            "primer": "Interrogate Abraham Mund’s sweatshop testimony (Source C) and the \"Leather Apron\" report (Source E).",
+            "primer": "Interrogate Abraham Mund’s sweatshop testimony (Source D) and the \"Leather Apron\" report (Source A).",
             "question": "Why did the government fear Berner Street’s socialist club and Fenians so intensely?"
           }
         ],
@@ -25691,7 +25691,7 @@ const crimePunishmentData = {
                 "instruction": "Retrieve Flower & Dean St, 1881 Peabody rents, Booth’s 35.7%, Race Relations Acts, and Tolpuddle."
               },
               {
-                "phase": "Phase 2: Night Economy Stepper & Hoare Source B (15 mins)",
+                "phase": "Phase 2: Night Economy Stepper & Hoare Source C (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
                 "activity": "Explore 8d/4d/2d lodging tiers and read Hoare’s September 1888 eyewitness account.",
@@ -25728,8 +25728,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Multi-Perspective Migrant Voices (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate refugee testimony Source C and East London Observer Source E.",
-                "instruction": "Read Stages 4–5 and interrogate refugee testimony Source C and East London Observer Source E."
+                "activity": "Read Stages 4–5 and interrogate refugee testimony Source D and East London Observer Source A.",
+                "instruction": "Read Stages 4–5 and interrogate refugee testimony Source D and East London Observer Source A."
               },
               {
                 "phase": "Phase 3: Paper 1 Q1 (4m), Q2(a) (8m) & Q2(b) (4m) Writing (20 mins)",
@@ -25768,11 +25768,11 @@ const crimePunishmentData = {
         "send_adaptation": "Pair the two migrant groups cleanly: \"1840s+ Ireland -> Docks/Navvies -> Fenians/Special Branch\" vs \"1881+ Russia/Poland -> Pogroms -> >30,000 Yiddish -> Tailoring/Board of Guardians\".",
         "stretch_challenge": "Compare 1880s press scapegoating of Eastern European Jewish refugees (\"Leather Apron\") with modern hate-crime protections under the 2005 and 2006 Acts (KT4.1).",
         "source_context": {
-          "Source A": "Jack London disguised himself as a stranded sailor in 1902 to experience Whitechapel’s doss-houses and casual wards firsthand. Hinge Question: What aspects of nightly lodging-house life CANNOT be seen in a daytime exterior street photograph like Source A?",
+          "Source A": "Jack London disguised himself as a stranded sailor in 1902 to experience Whitechapel’s doss-houses and casual wards firsthand. Hinge Question: What aspects of nightly lodging-house life CANNOT be seen in a daytime exterior street photograph like Source B?",
           "Source B": "Over 200 registered and unregistered common lodging houses operated across Whitechapel in 1888, holding around 8,500 beds. Hinge Question: Why might a lodging house run by a wealthy philanthropist like Hoare actually understate the filth of unregistered Dorset Street doss-houses?",
-          "Source C": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination. Hinge Question: Why did English-born tailors blame the refugee in Source C rather than the wholesale clothing merchants who drove prices down?",
+          "Source C": "Over 30,000 Russian and Polish Jewish refugees settled in East London during the 1880s after Tsar Alexander II’s 1881 assassination. Hinge Question: Why did English-born tailors blame the refugee in Source D rather than the wholesale clothing merchants who drove prices down?",
           "Source D": "Elizabeth Stride’s body was discovered on 30 September 1888 in Dutfield’s Yard right beside the Berner Street International Working Men’s Educational Club. Hinge Question: Why did Home Secretaries care far more about Berner Street’s radical club than about a provincial factory town?",
-          "Source E": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely. Hinge Question: How did sensationalist London newspapers help cause the very street disorder reported in Source E?"
+          "Source E": "Jewish boot-finisher John Pizer (\"Leather Apron\") voluntarily proved solid alibis to Inspector Abberline, clearing his name completely. Hinge Question: How did sensationalist London newspapers help cause the very street disorder reported in Source A?"
         }
       },
       "pair_share": {
@@ -26417,47 +26417,47 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_5_3_source_b",
           "letter": "B",
-          "title": "Source B: H Division Night Sergeant’s Beat Report on Patrolling Flower and Dean Street (1888)",
+          "title": "Source B: Metropolitan Police Instruction Book on Beat Constables’ Duties (1886)",
+          "provenance": "Official regulations from the Metropolitan Police Instruction Book issued to every recruit joining the force, revised under Sir Charles Warren, 1886.",
+          "citation": "Metropolitan Police Instruction Book (HMSO, 1886, Public Domain).",
+          "question_badge": "Official Ideal vs Reality",
+          "question_type": "Official Ideal vs Reality",
+          "question": "Why must historians cross-reference the Metropolitan Police Instruction Book (Source B) with station punishment books before judging police behaviour?",
+          "model_answer": "Source B sets out the official ideal—sober, calm, 2.5 mph preventative patrols—rather than actual street practice, where exhausted rural recruits were sometimes fined or dismissed for drinking gin on cold night beats.",
+          "context": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats.",
+          "source_context": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats.",
+          "teacher_notes": {
+            "source_context": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats. Hinge Question: How could strictly obeying Source B’s rule to walk at a steady 2.5 mph actually help a Whitechapel mugger?",
+            "hinge_question": "How could strictly obeying Source B’s rule to walk at a steady 2.5 mph actually help a Whitechapel mugger?"
+          },
+          "type": "written",
+          "text": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.",
+          "content": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sB.mp3",
+          "studio_voice_label": "Metropolitan Police Instruction…"
+        },
+        {
+          "id": "cp_lesson_5_3_source_c",
+          "letter": "C",
+          "title": "Source C: H Division Night Sergeant’s Beat Report on Patrolling Flower and Dean Street (1888)",
           "provenance": "Composite extract from H Division Leman Street station night-duty testimony and Inspector Edmund Reid’s recollections of patrolling Whitechapel rookeries in 1888.",
           "citation": "Metropolitan Police H Division Records / East End Policing Inquiries (1888, Public Domain).",
           "question_badge": "Paper 1 Utility Anchor",
           "question_type": "Paper 1 Utility Anchor",
-          "question": "What practical street obstacles described in Source B explain why H Division beat constables struggled to catch criminals in Whitechapel?",
-          "model_answer": "Source B shows heavy regulation boots alerting rookery lookouts, interconnecting back passages letting thieves escape into adjacent streets, and hostile pub crowds hurling bricks and bottles at any lone constable making an arrest.",
+          "question": "What practical street obstacles described in Source C explain why H Division beat constables struggled to catch criminals in Whitechapel?",
+          "model_answer": "Source C shows heavy regulation boots alerting rookery lookouts, interconnecting back passages letting thieves escape into adjacent streets, and hostile pub crowds hurling bricks and bottles at any lone constable making an arrest.",
           "context": "Sir Charles Warren later experimented briefly with giving some Whitechapel beat constables rubber-soled plimsolls to muffle their footsteps!",
           "source_context": "Sir Charles Warren later experimented briefly with giving some Whitechapel beat constables rubber-soled plimsolls to muffle their footsteps!",
           "teacher_notes": {
-            "source_context": "Sir Charles Warren later experimented briefly with giving some Whitechapel beat constables rubber-soled plimsolls to muffle their footsteps! Hinge Question: How does Source B explain the real street-level reason why the constable in Punch’s cartoon (Source A) struggled to catch suspects?",
-            "hinge_question": "How does Source B explain the real street-level reason why the constable in Punch’s cartoon (Source A) struggled to catch suspects?"
+            "source_context": "Sir Charles Warren later experimented briefly with giving some Whitechapel beat constables rubber-soled plimsolls to muffle their footsteps! Hinge Question: How does Source C explain the real street-level reason why the constable in Punch’s cartoon (Source A) struggled to catch suspects?",
+            "hinge_question": "How does Source C explain the real street-level reason why the constable in Punch’s cartoon (Source A) struggled to catch suspects?"
           },
           "provenance_clue": "Nature/Origin: Operational frontline account from H Division officers based at Leman Street station in 1888. Purpose/Limitation: Recorded to explain to senior commanders why double-patrols were needed in rookery courts—providing candid ground-level detail on lookouts, echoing boots, and assaults on police, though emphasising street danger to defend H Division’s record.",
           "type": "written",
           "text": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves slip through back passages into the next street, and a hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.",
           "content": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves slip through back passages into the next street, and a hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sB.mp3",
-          "studio_voice_label": "H Division Night Sergeant’s Beat…"
-        },
-        {
-          "id": "cp_lesson_5_3_source_c",
-          "letter": "C",
-          "title": "Source C: Metropolitan Police Instruction Book on Beat Constables’ Duties (1886)",
-          "provenance": "Official regulations from the Metropolitan Police Instruction Book issued to every recruit joining the force, revised under Sir Charles Warren, 1886.",
-          "citation": "Metropolitan Police Instruction Book (HMSO, 1886, Public Domain).",
-          "question_badge": "Official Ideal vs Reality",
-          "question_type": "Official Ideal vs Reality",
-          "question": "Why must historians cross-reference the Metropolitan Police Instruction Book (Source C) with station punishment books before judging police behaviour?",
-          "model_answer": "Source C sets out the official ideal—sober, calm, 2.5 mph preventative patrols—rather than actual street practice, where exhausted rural recruits were sometimes fined or dismissed for drinking gin on cold night beats.",
-          "context": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats.",
-          "source_context": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats.",
-          "teacher_notes": {
-            "source_context": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats. Hinge Question: How could strictly obeying Source C’s rule to walk at a steady 2.5 mph actually help a Whitechapel mugger?",
-            "hinge_question": "How could strictly obeying Source C’s rule to walk at a steady 2.5 mph actually help a Whitechapel mugger?"
-          },
-          "type": "written",
-          "text": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.",
-          "content": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.",
           "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sC.mp3",
-          "studio_voice_label": "Metropolitan Police Instruction…"
+          "studio_voice_label": "H Division Night Sergeant’s Beat…"
         },
         {
           "id": "cp_lesson_5_3_source_d",
@@ -27309,8 +27309,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Class Discussion — Instruction Book vs Street Reality (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare the 1886 Met Instruction Book (Source C) with Punch’s \"Blind-Man’s Buff\" (Source A).",
-                "instruction": "Compare the 1886 Met Instruction Book (Source C) with Punch’s \"Blind-Man’s Buff\" (Source A)."
+                "activity": "Compare the 1886 Met Instruction Book (Source B) with Punch’s \"Blind-Man’s Buff\" (Source A).",
+                "instruction": "Compare the 1886 Met Instruction Book (Source B) with Punch’s \"Blind-Man’s Buff\" (Source A)."
               }
             ]
           },
@@ -27329,8 +27329,8 @@ const crimePunishmentData = {
                 "phase": "Phase 2: Stages 4–5 & Six Policing Flashpoints (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate H Division report (Source B) and Bessarabian Tigers case (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate H Division report (Source B) and Bessarabian Tigers case (Source E)."
+                "activity": "Read Stages 4–5 and interrogate H Division report (Source C) and Bessarabian Tigers case (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate H Division report (Source C) and Bessarabian Tigers case (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 1 Q1 (4m), Q2(a) (8m) & Q2(b) (4m) Writing (20 mins)",
@@ -27370,8 +27370,8 @@ const crimePunishmentData = {
         "stretch_challenge": "Compare public hostility toward Sir Charles Warren’s Met in 1887–88 with initial working-class suspicion of Peel’s \"Blue Devils\" in 1829 (KT3.4).",
         "source_context": {
           "Source A": "Published six days before the 30 September \"Double Event\" intensified calls for Commissioner Sir Charles Warren’s resignation. Hinge Question: Is Source A fair to ordinary H Division beat constables, or is it blaming street officers for structural slum conditions beyond their control?",
-          "Source B": "Sir Charles Warren later experimented briefly with giving some Whitechapel beat constables rubber-soled plimsolls to muffle their footsteps! Hinge Question: How does Source B explain the real street-level reason why the constable in Punch’s cartoon (Source A) struggled to catch suspects?",
-          "Source C": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats. Hinge Question: How could strictly obeying Source C’s rule to walk at a steady 2.5 mph actually help a Whitechapel mugger?",
+          "Source B": "Sir Charles Warren later experimented briefly with giving some Whitechapel beat constables rubber-soled plimsolls to muffle their footsteps! Hinge Question: How does Source C explain the real street-level reason why the constable in Punch’s cartoon (Source A) struggled to catch suspects?",
+          "Source C": "Recruits received just a few weeks of drill at Wellington Barracks before being posted onto tough inner-city beats. Hinge Question: How could strictly obeying Source B’s rule to walk at a steady 2.5 mph actually help a Whitechapel mugger?",
           "Source D": "Doré was escorted down East End rookery streets by plain-clothes detectives because sketching alone was considered unsafe. Hinge Question: Why did Doré need a police escort simply to sketch Wentworth Street in the 1870s?",
           "Source E": "Because H Division lacked Yiddish-speaking constables in 1888, many street assaults and extortion cases never reached Thames Police Court at all. Hinge Question: Why did protection-racket victims almost always drop charges before cases could reach the Old Bailey?"
         }
@@ -28049,18 +28049,40 @@ const crimePunishmentData = {
         {
           "id": "cp_lesson_5_4_source_a",
           "letter": "A",
-          "title": "Source A: Metropolitan Police House-to-House Handbill — \"POLICE NOTICE. TO THE OCCUPIER.\" (30 September 1888)",
+          "title": "Source A: Coroner Wynne Baxter & Surgeon Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
+          "provenance": "Adapted from verbatim medical inquest testimony recorded by East Middlesex Coroner Wynne Baxter at the Whitechapel Working Lads’ Institute, September 1888.",
+          "citation": "Inquest Proceedings on Annie Chapman, The Times / Coroner’s Reports (September 1888, Public Domain).",
+          "question_badge": "Forensic Evidence",
+          "question_type": "Forensic Evidence",
+          "question": "How did sworn medical testimony in coroners’ reports (like Source A) directly shape CID detective inquiries in autumn 1888?",
+          "model_answer": "Dr Phillips’s sworn inquest testimony pointing to anatomical skill led detectives to draw detailed wound sketches and interview medical students, hospital porters, and Whitechapel slaughtermen—though other police surgeons disagreed over how much skill the killer really had.",
+          "context": "Notice how the \"Dear Boss\" hoaxer in Source D joked \"They say I’m a doctor now\" directly echoing press reports of Source A’s inquest!",
+          "source_context": "Notice how the \"Dear Boss\" hoaxer in Source D joked \"They say I’m a doctor now\" directly echoing press reports of Source A’s inquest!",
+          "teacher_notes": {
+            "source_context": "Notice how the \"Dear Boss\" hoaxer in Source D joked \"They say I’m a doctor now\" directly echoing press reports of Source A’s inquest! Hinge Question: How did publishing verbatim coroner’s inquest details in the evening newspapers accidentally help hoaxers write convincing letters?",
+            "hinge_question": "How did publishing verbatim coroner’s inquest details in the evening newspapers accidentally help hoaxers write convincing letters?"
+          },
+          "type": "written",
+          "text": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\"",
+          "content": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\"",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_4_sA.mp3",
+          "studio_voice_label": "Coroner Wynne Baxter & Surgeon D…"
+        },
+        {
+          "id": "cp_lesson_5_4_source_b",
+          "letter": "B",
+          "title": "Source B: Metropolitan Police House-to-House Handbill — \"POLICE NOTICE. TO THE OCCUPIER.\" (30 September 1888)",
           "provenance": "Official printed Metropolitan Police Office house-to-house handbill dated 30 September 1888 (The National Archives, MEPO 3/140).",
           "citation": "The National Archives, Kew, MEPO 3/140 (Crown Copyright Expired / Public Domain).",
           "question_badge": "Paper 1 Utility Anchor",
           "question_type": "Paper 1 Utility Anchor",
-          "question": "What does this official 30 September 1888 handbill (Source A) prove about both the scale and the limits of CID detective methods in Whitechapel?",
-          "model_answer": "Source A proves detectives conducted massive, systematic house-to-house canvassing—distributing 80,000 notices suspecting a local resident—yet without fingerprints or DNA, police remained wholly dependent on reluctant or non-English-speaking inhabitants coming forward.",
+          "question": "What does this official 30 September 1888 handbill (Source B) prove about both the scale and the limits of CID detective methods in Whitechapel?",
+          "model_answer": "Source B proves detectives conducted massive, systematic house-to-house canvassing—distributing 80,000 notices suspecting a local resident—yet without fingerprints or DNA, police remained wholly dependent on reluctant or non-English-speaking inhabitants coming forward.",
           "context": "Issued immediately after the 30 September \"Double Event\" murders of Elizabeth Stride and Catherine Eddowes.",
           "source_context": "Issued immediately after the 30 September \"Double Event\" murders of Elizabeth Stride and Catherine Eddowes.",
           "teacher_notes": {
-            "source_context": "Issued immediately after the 30 September \"Double Event\" murders of Elizabeth Stride and Catherine Eddowes. Hinge Question: Why would an English-language printed handbill like Source A fail to reach thousands of Whitechapel’s newest Spitalfields residents?",
-            "hinge_question": "Why would an English-language printed handbill like Source A fail to reach thousands of Whitechapel’s newest Spitalfields residents?"
+            "source_context": "Issued immediately after the 30 September \"Double Event\" murders of Elizabeth Stride and Catherine Eddowes. Hinge Question: Why would an English-language printed handbill like Source B fail to reach thousands of Whitechapel’s newest Spitalfields residents?",
+            "hinge_question": "Why would an English-language printed handbill like Source B fail to reach thousands of Whitechapel’s newest Spitalfields residents?"
           },
           "provenance_clue": "Nature/Origin: Official Metropolitan Police Office handbill printed on 30 September 1888 (the day of the Stride and Eddowes \"Double Event\") and distributed in 80,000 copies across Whitechapel. Purpose/Limitation: Created to gather urgent public tip-offs on \"some one residing in the immediate neighbourhood\"—proving systematic CID canvassing, though reliant on English literacy and community willingness to trust police.",
           "type": "visual",
@@ -28071,60 +28093,14 @@ const crimePunishmentData = {
           "caption": "Original printed Metropolitan Police handbill (\"POLICE NOTICE. TO THE OCCUPIER.\", 30th September 1888): 80,000 copies were delivered door-to-door across Whitechapel appealing for suspicion against local residents."
         },
         {
-          "id": "cp_lesson_5_4_source_b",
-          "letter": "B",
-          "title": "Source B: The Red-Ink \"Dear Boss\" Letter Sent to the Central News Agency (25 September 1888)",
-          "provenance": "Anonymous red-ink letter dated 25 September 1888 sent to the Central News Agency in London and forwarded to Scotland Yard on 29 September (The National Archives, MEPO 3/142).",
-          "citation": "The National Archives, Kew, MEPO 3/142 (Public Domain).",
-          "question_badge": "Paper 1 Utility Anchor",
-          "question_type": "Paper 1 Utility Anchor",
-          "question": "Why is Source B highly useful to a historian studying why police struggled in 1888, even though Scotland Yard concluded it was almost certainly a journalist’s hoax?",
-          "model_answer": "Even as a fake concocted for newspaper sales, Source B coined the sensational \"Jack the Ripper\" brand and triggered over 300 copycat hoax letters when published, forcing Inspector Abberline’s small CID team to waste hundreds of hours checking false leads.",
-          "context": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter.",
-          "source_context": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter.",
-          "teacher_notes": {
-            "source_context": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter. Hinge Question: Why is \"unreliable as a confession\" the exact reason Source B IS useful for an enquiry into media problems?",
-            "hinge_question": "Why is \"unreliable as a confession\" the exact reason Source B IS useful for an enquiry into media problems?"
-          },
-          "provenance_clue": "Nature/Origin: Anonymous red-ink letter sent to a commercial press agency (Central News Agency) in late September 1888 and publicised in newspapers. Purpose/Limitation: Almost certainly concocted by an enterprising journalist to boost newspaper sales (\"ha ha\")—completely unreliable as genuine evidence of the killer, yet immensely useful for showing how media sensationalism invented \"Jack the Ripper\" and buried CID under 300+ copycat hoax letters!",
-          "type": "visual",
-          "image": "/images/crime_punishment/kt5_dear_boss_letter_1888.jpg",
-          "src": "/images/crime_punishment/kt5_dear_boss_letter_1888.jpg",
-          "source": "/images/crime_punishment/kt5_dear_boss_letter_1888.jpg",
-          "image_alt": "Colour archival photograph of the 25 September 1888 red-ink handwritten Dear Boss letter signed yours truly Jack the Ripper with vertical postscript",
-          "caption": "Page 2 of the original red-ink \"Dear Boss\" letter (received by the Central News Agency on 27 September 1888, MEPO 3/142), signed \"yours truly Jack the Ripper\" (\"Dont mind me giving the trade name\")."
-        },
-        {
           "id": "cp_lesson_5_4_source_c",
           "letter": "C",
-          "title": "Source C: Coroner Wynne Baxter & Surgeon Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
-          "provenance": "Adapted from verbatim medical inquest testimony recorded by East Middlesex Coroner Wynne Baxter at the Whitechapel Working Lads’ Institute, September 1888.",
-          "citation": "Inquest Proceedings on Annie Chapman, The Times / Coroner’s Reports (September 1888, Public Domain).",
-          "question_badge": "Forensic Evidence",
-          "question_type": "Forensic Evidence",
-          "question": "How did sworn medical testimony in coroners’ reports (like Source C) directly shape CID detective inquiries in autumn 1888?",
-          "model_answer": "Dr Phillips’s sworn inquest testimony pointing to anatomical skill led detectives to draw detailed wound sketches and interview medical students, hospital porters, and Whitechapel slaughtermen—though other police surgeons disagreed over how much skill the killer really had.",
-          "context": "Notice how the \"Dear Boss\" hoaxer in Source B joked \"They say I’m a doctor now\" directly echoing press reports of Source C’s inquest!",
-          "source_context": "Notice how the \"Dear Boss\" hoaxer in Source B joked \"They say I’m a doctor now\" directly echoing press reports of Source C’s inquest!",
-          "teacher_notes": {
-            "source_context": "Notice how the \"Dear Boss\" hoaxer in Source B joked \"They say I’m a doctor now\" directly echoing press reports of Source C’s inquest! Hinge Question: How did publishing verbatim coroner’s inquest details in the evening newspapers accidentally help hoaxers write convincing letters?",
-            "hinge_question": "How did publishing verbatim coroner’s inquest details in the evening newspapers accidentally help hoaxers write convincing letters?"
-          },
-          "type": "written",
-          "text": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\"",
-          "content": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\"",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_5_4_sC.mp3",
-          "studio_voice_label": "Coroner Wynne Baxter & Surgeon D…"
-        },
-        {
-          "id": "cp_lesson_5_4_source_d",
-          "letter": "D",
-          "title": "Source D: George Lusk’s Whitechapel Vigilance Committee Petition to the Home Secretary (September 1888)",
+          "title": "Source C: George Lusk’s Whitechapel Vigilance Committee Petition to the Home Secretary (September 1888)",
           "provenance": "Adapted from public petitions and press notices issued by Chairman George Lusk on behalf of the Whitechapel Vigilance Committee, Crown Tavern, Mile End Road, September 1888.",
           "citation": "The Daily Telegraph / National Archives HO 144/221/A49301C (September–October 1888, Public Domain).",
           "question_badge": "Community Reaction",
           "question_type": "Community Reaction",
-          "question": "Why did the Whitechapel Vigilance Committee (Source D) both reflect local frustration AND create extra difficulties for H Division detectives?",
+          "question": "Why did the Whitechapel Vigilance Committee (Source C) both reflect local frustration AND create extra difficulties for H Division detectives?",
           "model_answer": "Formed by local businessmen led by George Lusk because Home Secretary Matthews refused a state reward, the Committee’s noisy torch-and-whistle patrols frightened off suspects, generated false reward hunters, and publicly undermined confidence in CID.",
           "context": "Home Office officials had stopped offering government murder rewards in the 1880s because past rewards prompted false accusations for cash.",
           "source_context": "Home Office officials had stopped offering government murder rewards in the 1880s because past rewards prompted false accusations for cash.",
@@ -28135,8 +28111,32 @@ const crimePunishmentData = {
           "type": "written",
           "text": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night to guard our wives and daughters.",
           "content": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night to guard our wives and daughters.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_5_4_sD.mp3",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_4_sC.mp3",
           "studio_voice_label": "George Lusk’s Whitechapel Vigila…"
+        },
+        {
+          "id": "cp_lesson_5_4_source_d",
+          "letter": "D",
+          "title": "Source D: The Red-Ink \"Dear Boss\" Letter Sent to the Central News Agency (25 September 1888)",
+          "provenance": "Anonymous red-ink letter dated 25 September 1888 sent to the Central News Agency in London and forwarded to Scotland Yard on 29 September (The National Archives, MEPO 3/142).",
+          "citation": "The National Archives, Kew, MEPO 3/142 (Public Domain).",
+          "question_badge": "Paper 1 Utility Anchor",
+          "question_type": "Paper 1 Utility Anchor",
+          "question": "Why is Source D highly useful to a historian studying why police struggled in 1888, even though Scotland Yard concluded it was almost certainly a journalist’s hoax?",
+          "model_answer": "Even as a fake concocted for newspaper sales, Source D coined the sensational \"Jack the Ripper\" brand and triggered over 300 copycat hoax letters when published, forcing Inspector Abberline’s small CID team to waste hundreds of hours checking false leads.",
+          "context": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter.",
+          "source_context": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter.",
+          "teacher_notes": {
+            "source_context": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter. Hinge Question: Why is \"unreliable as a confession\" the exact reason Source D IS useful for an enquiry into media problems?",
+            "hinge_question": "Why is \"unreliable as a confession\" the exact reason Source D IS useful for an enquiry into media problems?"
+          },
+          "provenance_clue": "Nature/Origin: Anonymous red-ink letter sent to a commercial press agency (Central News Agency) in late September 1888 and publicised in newspapers. Purpose/Limitation: Almost certainly concocted by an enterprising journalist to boost newspaper sales (\"ha ha\")—completely unreliable as genuine evidence of the killer, yet immensely useful for showing how media sensationalism invented \"Jack the Ripper\" and buried CID under 300+ copycat hoax letters!",
+          "type": "visual",
+          "image": "/images/crime_punishment/kt5_dear_boss_letter_1888.jpg",
+          "src": "/images/crime_punishment/kt5_dear_boss_letter_1888.jpg",
+          "source": "/images/crime_punishment/kt5_dear_boss_letter_1888.jpg",
+          "image_alt": "Colour archival photograph of the 25 September 1888 red-ink handwritten Dear Boss letter signed yours truly Jack the Ripper with vertical postscript",
+          "caption": "Page 2 of the original red-ink \"Dear Boss\" letter (received by the Central News Agency on 27 September 1888, MEPO 3/142), signed \"yours truly Jack the Ripper\" (\"Dont mind me giving the trade name\")."
         },
         {
           "id": "cp_lesson_5_4_source_e",
@@ -28920,7 +28920,7 @@ const crimePunishmentData = {
         "objectives": [
           {
             "objective": "Evaluate 1888 CID detective methods and forensic gaps.",
-            "primer": "Inspect the 30 September 1888 Police Notice (Source A) and Coroner Wynne Baxter’s inquest testimony (Source C).",
+            "primer": "Inspect the 30 September 1888 Police Notice (Source B) and Coroner Wynne Baxter’s inquest testimony (Source A).",
             "question": "Why could 80,000 handbills and anatomical post-mortems not compensate for lacking fingerprints and blood-typing in 1888?"
           },
           {
@@ -28965,8 +28965,8 @@ const crimePunishmentData = {
                 "phase": "Phase 4: Class Discussion — Why Hoaxes Are Useful Sources! (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare the 30 Sept Police Notice (Source A) and red-ink \"Dear Boss\" hoax (Source B).",
-                "instruction": "Compare the 30 Sept Police Notice (Source A) and red-ink \"Dear Boss\" hoax (Source B)."
+                "activity": "Compare the 30 Sept Police Notice (Source B) and red-ink \"Dear Boss\" hoax (Source D).",
+                "instruction": "Compare the 30 Sept Police Notice (Source B) and red-ink \"Dear Boss\" hoax (Source D)."
               }
             ]
           },
@@ -29010,7 +29010,7 @@ const crimePunishmentData = {
         "hinge_guidance": "Warren feared anti-Jewish riots breaking out in Spitalfields at dawn if crowds saw \"The Juwes...\" beside a bloodied apron; City Police detectives cared only about photographing a crucial crime-scene clue from the Mitre Square murder.",
         "misconceptions": [
           {
-            "misconception": "Writing in Q2(a) that the \"Dear Boss\" letter (Source B) is \"useless because it is fake\".",
+            "misconception": "Writing in Q2(a) that the \"Dear Boss\" letter (Source D) is \"useless because it is fake\".",
             "correction": "An unreliable hoax is HIGHLY useful for an enquiry into media disruption because it proves how press stunts generated 300+ copycat letters that wasted CID hours!"
           },
           {
@@ -29029,9 +29029,9 @@ const crimePunishmentData = {
         "send_adaptation": "Keep the 4-archive cheat-sheet visible: \"Rooms/Jobs = 1891 Census | Street Poverty = Booth 1889 | Petty Arrests = Leman St / Thames Court | CID Leads = MEPO 3\".",
         "stretch_challenge": "Synthesise across the entire 1,000-year course (KT1–KT5): how did the failures of 1888 Whitechapel policing accelerate 20th-century forensic and communications breakthroughs in KT4.2?",
         "source_context": {
-          "Source A": "Issued immediately after the 30 September \"Double Event\" murders of Elizabeth Stride and Catherine Eddowes. Hinge Question: Why would an English-language printed handbill like Source A fail to reach thousands of Whitechapel’s newest Spitalfields residents?",
-          "Source B": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter. Hinge Question: Why is \"unreliable as a confession\" the exact reason Source B IS useful for an enquiry into media problems?",
-          "Source C": "Notice how the \"Dear Boss\" hoaxer in Source B joked \"They say I’m a doctor now\" directly echoing press reports of Source C’s inquest! Hinge Question: How did publishing verbatim coroner’s inquest details in the evening newspapers accidentally help hoaxers write convincing letters?",
+          "Source A": "Issued immediately after the 30 September \"Double Event\" murders of Elizabeth Stride and Catherine Eddowes. Hinge Question: Why would an English-language printed handbill like Source B fail to reach thousands of Whitechapel’s newest Spitalfields residents?",
+          "Source B": "Senior CID officers later named an unscrupulous London journalist at the Central News Agency as the likely author of the \"Dear Boss\" letter. Hinge Question: Why is \"unreliable as a confession\" the exact reason Source D IS useful for an enquiry into media problems?",
+          "Source C": "Notice how the \"Dear Boss\" hoaxer in Source D joked \"They say I’m a doctor now\" directly echoing press reports of Source A’s inquest! Hinge Question: How did publishing verbatim coroner’s inquest details in the evening newspapers accidentally help hoaxers write convincing letters?",
           "Source D": "Home Office officials had stopped offering government murder rewards in the 1880s because past rewards prompted false accusations for cash. Hinge Question: Why was Home Secretary Henry Matthews actually following sound policing experience in refusing Lusk’s demand for a £500 reward?",
           "Source E": "Over 90% of everyday Whitechapel arrests were summary offences handled locally by Thames Police Court magistrates rather than Old Bailey juries. Hinge Question: If a student chooses \"Old Bailey trial records\" in Q2(b) to find out who Jack the Ripper was, why will they lose marks immediately?"
         }

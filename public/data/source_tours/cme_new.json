@@ -2,331 +2,11 @@
   "unitId": "cme_new",
   "version": 1,
   "tours": {
-    "cme_new_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:26)",
-      "matchSourceIds": [
-        "cme_new_unit_cover"
-      ],
-      "title": "Conflict in the Middle East — The Big Story (1945–1995)",
-      "eyebrow": "EDEXCEL GCSE PAPER 2 (1HI0/P5) • 1945–1995",
-      "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
-      "audio": "/audio/source_tours/cme_new_unit_cover_voice.mp3",
-      "audioHash": "f771176d79ec",
-      "scoreAudio": "/audio/source_tours/cme_new_unit_cover_score.mp3",
-      "scoreHash": "13f6f380fde9",
-      "credit": "Archival plates & museum artefacts: American Colony / Library of Congress (Damascus Gate, PD), Warren K. Leffler / Library of Congress (1974 Rationing Coupons, PD), Fred Csasznik (1948 Refugees, PD), Israel GPO (Tel Aviv 1948, Suez 1973, PD), Yehezkel Rahamim (Sinai 1967, CC0), Egyptian Press Archive (Cairo 1956, PD), Anglo-Palestine Bank Issue (PD), Simon Villeneuve / Musée de la Défense aérienne (UNEF Badge, CC BY-SA 4.0), Efi Sharir / Dan Hadani Archive (Gaza 1987, CC BY 4.0), Ma’moun Othman / Palestinian Cultural Heritage Collection (CC BY-SA 4.0), Clinton Presidential Library (Oslo 1993, PD) & Andrew Shiva (Jerusalem, CC BY-SA 4.0)",
-      "durationSec": 146.4,
-      "openingTitle": {
-        "eyebrow": "EDEXCEL GCSE PAPER 2 • 1945–1995",
-        "title": "Conflict in the Middle East",
-        "subtitle": "Why did peace prove so hard to build between 1945 and 1995?"
-      },
-      "closingTitle": {
-        "eyebrow": "CONFLICT IN THE MIDDLE EAST • 1945–1995",
-        "title": "Why has peace proved so difficult to achieve in the Middle East?",
-        "tagline": "Three Key Topics • 1945–1995 • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-        "question": "Before we open Key Topic 1: What really drove conflict and peacemaking between 1945 and 1995—great-power diplomacy and formal treaties from above, or local survival, economic leverage, and grassroots identity from below?",
-        "tip": "Pick one archival scene or historical artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Keep testing your verdict across all three Key Topics.",
-        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "museumCta": {
-          "unitId": "cme_new",
-          "label": "Bonus: Unit Museum"
-        },
-        "keyTopics": [
-          {
-            "index": 0,
-            "num": "KT1",
-            "title": "The Birth of the State of Israel (1945–63)"
-          },
-          {
-            "index": 4,
-            "num": "KT2",
-            "title": "The Escalating Conflict (1964–73)"
-          },
-          {
-            "index": 9,
-            "num": "KT3",
-            "title": "Attempts at a Solution (1974–95)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. The Myth",
-          "eraBadge": "1945–1995",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
-          "pauseAfterSec": 0.08,
-          "objectPosition": "50% 54%",
-          "startScale": 2.05,
-          "startSec": 0,
-          "speechStartSec": 2.6,
-          "speechEndSec": 10.75,
-          "durSec": 10.75,
-          "isPullBack": false,
-          "scale": 1.76,
-          "originX": 50,
-          "originY": 66,
-          "subtitle": "Too many people dismiss the Middle East conflict as an ancient quarrel that outside powers merely watched from afar."
-        },
-        {
-          "id": "b2",
-          "label": "2. Mandate Crossroads",
-          "eraBadge": "MANDATE PALESTINE • PRE-1945",
-          "speaker": "Curator Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
-          "pauseAfterSec": 0.14,
-          "objectPosition": "50% 54%",
-          "startSec": 10.83,
-          "speechStartSec": 10.83,
-          "speechEndSec": 23.01,
-          "durSec": 12.18,
-          "isPullBack": true,
-          "scale": 1.04,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back above Mandate Jerusalem. Britain governed Palestine on clashing wartime pledges—leaving both Arab and Jewish communities fearing betrayal before 1945."
-        },
-        {
-          "id": "b3",
-          "label": "3. Statehood & Displacement",
-          "eraBadge": "1948–1949",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/cme_palestinian_refugees_1948.jpg",
-          "cutMode": "crossfade",
-          "pauseAfterSec": 0.72,
-          "objectPosition": "52% 58%",
-          "startScale": 1.06,
-          "startSec": 23.01,
-          "speechStartSec": 23.15,
-          "speechEndSec": 34.92,
-          "durSec": 11.91,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 52,
-          "originY": 58,
-          "subtitle": "When Britain withdrew in 1948, UN partition collapsed into war—establishing the State of Israel, while displacing over seven hundred thousand Palestinians."
-        },
-        {
-          "id": "b4",
-          "label": "4. The 1948 Banknote",
-          "eraBadge": "STATEHOOD • AUGUST 1948",
-          "speaker": "Curator Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
-          "compareImages": [
-            {
-              "image": "/images/cme_bengurion_declaration_1948.jpg",
-              "label": "Tel Aviv • May 1948",
-              "objectPosition": "48% 44%"
-            },
-            {
-              "image": "/images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
-              "label": "Tel Aviv Banknote • Aug 1948",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.1,
-          "startSec": 35.58,
-          "speechStartSec": 35.64,
-          "speechEndSec": 45.99,
-          "durSec": 10.41,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Statehood meant more than speeches. Look closely at this August 1948 Tel Aviv banknote—nowhere does it print ‘State of Israel’. Why?"
-        },
-        {
-          "id": "b5",
-          "label": "5. Nasser & Suez, 1956",
-          "eraBadge": "SUEZ CRISIS • 1956",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg",
-          "cutMode": "hard",
-          "pauseAfterSec": 0.08,
-          "objectPosition": "56% 42%",
-          "startScale": 1.06,
-          "startSec": 46.03,
-          "speechStartSec": 46.09,
-          "speechEndSec": 57.99,
-          "durSec": 11.96,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 56,
-          "originY": 42,
-          "subtitle": "Across the Arab world, Egypt’s Gamal Abdel Nasser defied Western power—nationalising the Suez Canal in 1956 as Britain, France, Israel, and superpowers intervened."
-        },
-        {
-          "id": "b6",
-          "label": "6. UN Peacekeepers",
-          "eraBadge": "SINAI & GAZA • 1956–67",
-          "speaker": "Curator Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/cme_new/museum/cme_museum_03_unef_peacekeeping_badge_1956.jpg",
-          "cutMode": "hard",
-          "pauseAfterSec": 0.12,
-          "objectPosition": "50% 50%",
-          "fit": "contain",
-          "startScale": 0.94,
-          "startSec": 58.01,
-          "speechStartSec": 58.07,
-          "speechEndSec": 69.97,
-          "durSec": 11.96,
-          "isPullBack": false,
-          "scale": 1.03,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "For ten years, soldiers wore this brass UN Emergency Force badge between Sinai and Gaza. How did this peacekeeping force spark the 1967 crisis?"
-        },
-        {
-          "id": "b7",
-          "label": "7. Six-Day War, 1967",
-          "eraBadge": "SIX-DAY WAR • JUNE 1967",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/cme_six_day_war_airfield_1967.jpg",
-          "cutMode": "hard",
-          "pauseAfterSec": 0.1,
-          "objectPosition": "44% 48%",
-          "startScale": 1.06,
-          "startSec": 70.03,
-          "speechStartSec": 70.09,
-          "speechEndSec": 82.72,
-          "durSec": 12.69,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 44,
-          "originY": 48,
-          "subtitle": "In six days of June 1967, Israel captured Sinai, Gaza, the Golan Heights, the West Bank, and East Jerusalem—placing over a million Palestinians under occupation."
-        },
-        {
-          "id": "b8",
-          "label": "8. 1973 & Oil Shock",
-          "eraBadge": "YOM KIPPUR WAR • 1973–74",
-          "speaker": "Curator Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
-          "compareImages": [
-            {
-              "image": "/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg",
-              "label": "Suez Crossing • 1973",
-              "objectPosition": "24% 52%"
-            },
-            {
-              "image": "/images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
-              "label": "US Petrol Coupon • Jan 1974",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.14,
-          "startSec": 82.76,
-          "speechStartSec": 82.82,
-          "speechEndSec": 95.5,
-          "durSec": 12.74,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "When Egypt and Syria struck Sinai and Golan in 1973—and Israel counter-crossed Suez—Washington printed emergency petrol coupons. How did war reach American pumps?"
-        },
-        {
-          "id": "b9",
-          "label": "9. Uprising & Identity",
-          "eraBadge": "CAMP DAVID TO INTIFADA • 1978–87",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
-          "compareImages": [
-            {
-              "image": "/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg",
-              "label": "First Intifada • 1987",
-              "objectPosition": "46% 42%"
-            },
-            {
-              "image": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
-              "label": "Embroidered Thobe • 1980s",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            }
-          ],
-          "cutMode": "hard",
-          "pauseAfterSec": 0.8,
-          "startSec": 95.58,
-          "speechStartSec": 95.64,
-          "speechEndSec": 110.4,
-          "durSec": 14.82,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Camp David brought Egypt–Israel peace, yet Lebanon saw war and Gaza erupted in 1987. Why stitch maps and triangles onto this 1980s embroidered dress?"
-        },
-        {
-          "id": "b10",
-          "label": "10. Fragile Peace, 1993–95",
-          "eraBadge": "OSLO ACCORDS • 1993–1995",
-          "speaker": "Curator Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/cme_oslo_handshake_1993.jpg",
-          "cutMode": "dip-black",
-          "scoreDrop": true,
-          "pauseAfterSec": 0.85,
-          "objectPosition": "50% 36%",
-          "startScale": 1.05,
-          "startSec": 110.88,
-          "speechStartSec": 111.2,
-          "speechEndSec": 128.66,
-          "durSec": 17.78,
-          "isPullBack": false,
-          "scale": 1.16,
-          "originX": 50,
-          "originY": 44,
-          "subtitle": "Even Oslo’s 1993 handshake faltered by 1995. From emergency banknotes to ration coupons and stitched fabric, the evidence refuses any one-sided answer."
-        },
-        {
-          "id": "b11",
-          "label": "11. The Big Question",
-          "eraBadge": "1945–1995 • YOU DECIDE",
-          "speaker": "The Big Enquiry",
-          "voiceKey": "male_historian",
-          "image": "/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg",
-          "cutMode": "crossfade",
-          "scoreGain": 0.14,
-          "objectPosition": "50% 48%",
-          "startScale": 1.65,
-          "startSec": 128.96,
-          "speechStartSec": 129.51,
-          "speechEndSec": 142.59,
-          "durSec": 13.63,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "So did great-power diplomacy shape the Middle East—or did local survival and identity force every turn? Three Key Topics—you decide."
-        }
-      ]
-    },
     "cme_l0_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Ottoman stone, Arab street life, and British Mandate rule all meet at this Jerusalem gate — what suggests a clash was already building here?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Ottoman stone, Arab street life, and British Mandate rule all meet at this Jerusalem gate — what suggests a clash was already building here?",
       "matchSourceIds": [
         "cme_new_lesson_0_banner"
       ],
@@ -364,8 +44,7 @@
           "originY": 76,
           "subtitle": "Britain now governed Palestine under a League of Nations Mandate, caught between incompatible First World War promises made to both Arabs and Jews."
         }
-      ],
-      "audioHash": "9577e8a52f6b"
+      ]
     },
     "cme_l0_cameo": {
       "mode": "cameo_intro",
@@ -408,13 +87,15 @@
           "originY": 48,
           "subtitle": "Between sightseeing excursions in Cairo, Churchill’s forty British advisers mapped new borders and monarchies across Iraq and Transjordan without a single Palestinian delegate."
         }
-      ],
-      "targetStage": 2,
-      "audioHash": "aa6f0b817704"
+      ]
     },
     "cme_l0_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the straight ink ruler lines and stamped letters drawn across desert borders.",
+        "question": "Why would British and French diplomats treat imperial zones on paper as settled, while Arab leaders saw the exposed map as a betrayal of wartime promises?"
+      },
       "matchSourceIds": [
         "cme_l1_source_b"
       ],
@@ -455,18 +136,13 @@
           "originY": 96,
           "subtitle": "Spot the handwritten ink signatures of François Georges-Picot and Mark Sykes in the bottom-right corner. Exposed in 1917, their secret deal fuelled lasting Arab anger."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow the straight ink ruler lines and stamped letters drawn across desert borders.",
-        "question": "Why would British and French diplomats treat imperial zones on paper as settled, while Arab leaders saw the exposed map as a betrayal of wartime promises?"
-      },
-      "audioHash": "c93c6e9ecdbf"
+      ]
     },
     "cme_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "What does turning a luxury Jerusalem hotel into a British military headquarters suggest about post-1945 pressures, and why might even 100,000 troops struggle to satisfy both sides?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "What does turning a luxury Jerusalem hotel into a British military headquarters suggest about post-1945 pressures, and why might even 100,000 troops struggle to satisfy both sides?",
       "matchSourceIds": [
         "cme_new_lesson_1_banner"
       ],
@@ -504,8 +180,7 @@
           "originY": 54,
           "subtitle": "By 1945, war-bankrupted Britain stationed a hundred thousand troops across Palestine, facing Holocaust survivors demanding entry, Arab opposition, and escalating underground insurgency."
         }
-      ],
-      "audioHash": "e858f11a6075"
+      ]
     },
     "cme_l1_cameo": {
       "mode": "cameo_intro",
@@ -548,13 +223,15 @@
           "originY": 83,
           "subtitle": "Notice the heavy telephone in the foreground. President Truman’s public calls to admit a hundred thousand Jewish refugees left Bevin squeezed between Washington and Palestine."
         }
-      ],
-      "targetStage": 1,
-      "audioHash": "6342bb2deee8"
+      ]
     },
     "cme_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the splintered wooden midships deck beside the dark iron hull in port.",
+        "question": "Why could Britain view stopping the ship as enforcing Mandate immigration quotas, while Zionist and international observers saw the deportation as morally indefensible?"
+      },
       "matchSourceIds": [
         "cme_l2_source_e"
       ],
@@ -595,18 +272,13 @@
           "originY": 52,
           "subtitle": "Royal Navy warships rammed this iron hull, then deported the passengers back to Germany—shattering Britain’s moral case before United Nations investigators."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the splintered wooden midships deck beside the dark iron hull in port.",
-        "question": "Why could Britain view stopping the ship as enforcing Mandate immigration quotas, while Zionist and international observers saw the deportation as morally indefensible?"
-      },
-      "audioHash": "523c3b38207d"
+      ]
     },
     "cme_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "High limestone ridges and church towers command every road into Jerusalem. What can we infer about why hilltops mattered so fiercely once British rule ended in May 1948?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "High limestone ridges and church towers command every road into Jerusalem. What can we infer about why hilltops mattered so fiercely once British rule ended in May 1948?",
       "matchSourceIds": [
         "cme_new_lesson_2_banner"
       ],
@@ -644,8 +316,7 @@
           "originY": 32,
           "subtitle": "When the last British High Commissioner departed in May 1948 and Israel declared independence, five neighbouring Arab armies crossed Palestine’s borders within hours."
         }
-      ],
-      "audioHash": "b87c3cd7198e"
+      ]
     },
     "cme_l2_cameo": {
       "mode": "cameo_intro",
@@ -688,15 +359,17 @@
           "originY": 92,
           "subtitle": "A fine watch chain crosses his waistcoat pocket. Having won President Truman’s swift diplomatic recognition, Weizmann held ceremonial office while David Ben-Gurion directed the war."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "80e9837f54d5"
+      ]
     },
     "cme_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:36)",
+      "watchQuestion": {
+        "watchCue": "Look at the mother’s hand shielding her eyes before the rows of canvas tents.",
+        "question": "Why does this relief photograph communicate the human permanence of displacement in ways official armistice maps and casualty tables leave unseen?"
+      },
       "matchSourceIds": [
         "cme_l3_source_c"
       ],
@@ -737,18 +410,13 @@
           "originY": 48,
           "subtitle": "Behind them stretches a pitched relief tent among rows of canvas shelters. Over seven hundred thousand Palestinian refugees were barred from returning after the armistice."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the mother’s hand shielding her eyes before the rows of canvas tents.",
-        "question": "Why does this relief photograph communicate the human permanence of displacement in ways official armistice maps and casualty tables leave unseen?"
-      },
-      "audioHash": "1922b99b0c27"
+      ]
     },
     "cme_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Huge oil tankers rely on a canal dug across Egyptian soil yet owned in Paris and London. What competing fears and ambitions made this narrow waterway a flashpoint after 1955?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Huge oil tankers rely on a canal dug across Egyptian soil yet owned in Paris and London. What competing fears and ambitions made this narrow waterway a flashpoint after 1955?",
       "matchSourceIds": [
         "cme_new_lesson_3_banner"
       ],
@@ -786,8 +454,7 @@
           "originY": 42,
           "subtitle": "Although dug by Egyptian labour across Egyptian soil, foreign shareholders in Paris and London still controlled the canal when President Nasser challenged them in July 1956."
         }
-      ],
-      "audioHash": "ffba8318ef54"
+      ]
     },
     "cme_l3_cameo": {
       "mode": "cameo_intro",
@@ -830,13 +497,15 @@
           "originY": 10,
           "subtitle": "Look up at the crowded apartment balconies overhead. After America and Britain cancelled funding for his Aswan High Dam, Nasser seized canal tolls to build it himself."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "4fba909de7d7"
+      ]
     },
     "cme_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the thick black arrows curving around orchard symbols toward the railway line.",
+        "question": "How does a classified operational diagram explain Israel’s deterrence aim without revealing why Cairo and border communities experienced the raid as an escalation?"
+      },
       "matchSourceIds": [
         "cme_l4_source_a"
       ],
@@ -877,18 +546,13 @@
           "originY": 46,
           "subtitle": "The looped arrows strike the Egyptian camp gates and waterworks beside the Gaza railway, killing thirty-eight Egyptian soldiers and driving Nasser to buy Soviet-bloc arms."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow the thick black arrows curving around orchard symbols toward the railway line.",
-        "question": "How does a classified operational diagram explain Israel’s deterrence aim without revealing why Cairo and border communities experienced the raid as an escalation?"
-      },
-      "audioHash": "5278a6cc42ee"
+      ]
     },
     "cme_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Syria held these steep rocky heights overlooking Israel's main freshwater lake and valley farms. Why might sharing water and living beneath artillery slopes push rival leaders toward war by 1967?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Syria held these steep rocky heights overlooking Israel's main freshwater lake and valley farms. Why might sharing water and living beneath artillery slopes push rival leaders toward war by 1967?",
       "matchSourceIds": [
         "cme_new_lesson_4_banner"
       ],
@@ -926,8 +590,7 @@
           "originY": 64,
           "subtitle": "Notice the winding valley roads and kibbutz fields directly beneath these slopes. Disputes over River Jordan headwaters, guerrilla raids, and artillery duels soon turned deadly."
         }
-      ],
-      "audioHash": "7c1f5b7d5c83"
+      ]
     },
     "cme_l4_cameo": {
       "mode": "cameo_intro",
@@ -970,39 +633,41 @@
           "originY": 88,
           "subtitle": "Look at Eshkol’s hand braced firmly on the rail alongside Rabin’s wristwatch. Publicly mocked as hesitant, Eshkol quietly modernised the army with American tanks and French jets."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "8d039706d45c"
+      ]
     },
     "cme_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the cramped half-track armour with the quiet stone courtyard walls beside it.",
+        "question": "Why did the same raid satisfy Israeli demands for retaliation yet leave Jordan’s King Hussein squeezed between Palestinian anger and Arab pressure?"
+      },
       "matchSourceIds": [
         "cme_l5_source_d"
       ],
       "matchImageSubstrings": [
         "cme_samu_raid_halftracks_1966"
       ],
-      "title": "Israeli Paratroopers in Half-Tracks Entering Samu in the West Bank (13 November 1966)",
+      "title": "Israeli Paratroopers in Military Trucks Entering Samu in the West Bank (13 November 1966)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SAMU, WEST BANK, NOVEMBER 1966",
       "image": "/images/cme_samu_raid_halftracks_1966.jpg",
       "audio": "/audio/source_tours/cme_l4_src.mp3",
-      "credit": "Mickey Astel, Bamahane (IDF Magazine), Israeli Half-Tracks Entering Samu (13 November 1966) • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 40.7,
+      "credit": "Mickey Astel, Bamahane (IDF Magazine), Israeli Paratroopers Entering Samu (13 November 1966) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 41.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Armoured Column at Dawn",
+          "label": "1. Troop Column at Dawn",
           "startSec": 0,
           "scale": 2.05,
           "originX": 74,
           "originY": 62,
-          "subtitle": "13 November 1966. Helmeted Israeli paratroopers packed into armoured half-tracks roll into Samu in the Jordanian-ruled West Bank after a Fatah landmine killed three border policemen."
+          "subtitle": "13 November 1966. Helmeted Israeli paratroopers packed into open military troop trucks roll into Samu in the Jordanian-ruled West Bank after a Fatah landmine killed three border policemen."
         },
         {
           "id": "b2",
           "label": "2. Stone Village Houses",
-          "startSec": 13.7,
+          "startSec": 14.6,
           "scale": 2.05,
           "originX": 24,
           "originY": 61,
@@ -1011,24 +676,19 @@
         {
           "id": "b3",
           "label": "3. Smoke and Diplomatic Fallout",
-          "startSec": 26.3,
+          "startSec": 27,
           "scale": 1.9,
           "originX": 52,
           "originY": 36,
           "subtitle": "Black smoke rises over the ridge. Condemned by the United Nations under Resolution 228, this raid destabilised King Hussein and pushed Jordan toward alliance with Egypt."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the cramped half-track armour with the quiet stone courtyard walls beside it.",
-        "question": "Why did the same raid satisfy Israeli demands for retaliation yet leave Jordan’s King Hussein squeezed between Palestinian anger and Arab pressure?"
-      },
-      "audioHash": "695e933ec37b"
+      ]
     },
     "cme_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Beyond Sinai's barren granite peaks lies Israel's narrow sea lifeline through the Straits of Tiran. Why might false warnings and closing that waterway convince both sides war was imminent?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Beyond Sinai's barren granite peaks lies Israel's narrow sea lifeline through the Straits of Tiran. Why might false warnings and closing that waterway convince both sides war was imminent?",
       "matchSourceIds": [
         "cme_new_lesson_5_banner"
       ],
@@ -1066,8 +726,7 @@
           "originY": 62,
           "subtitle": "After false Soviet warnings of an Israeli troop build-up against Syria in May 1967, Nasser expelled United Nations peacekeepers and blockaded the narrow Straits of Tiran."
         }
-      ],
-      "audioHash": "5c62be293c66"
+      ]
     },
     "cme_l5_cameo": {
       "mode": "cameo_intro",
@@ -1110,13 +769,15 @@
           "originY": 68,
           "subtitle": "Beside Dayan smiles Central Command chief General Uzi Narkiss in dark sunglasses while an aide holds a microphone, broadcasting triumph after weeks of public panic."
         }
-      ],
-      "targetStage": 2,
-      "audioHash": "b8010267f99c"
+      ]
     },
     "cme_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare King Hussein’s combat fatigues beside President Nasser’s dark diplomatic business suit.",
+        "question": "Why could Cairo present this corridor photograph as Arab solidarity, while Israeli ministers read the identical image as proof of imminent encirclement?"
+      },
       "matchSourceIds": [
         "cme_l6_source_b"
       ],
@@ -1157,18 +818,13 @@
           "originY": 38,
           "subtitle": "On the right strides Egyptian commander Abdel Hakim Amer in medal ribbons. Watching Egypt, Syria, and Jordan unite convinced Israel’s cabinet to strike first on 5 June."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare King Hussein’s combat fatigues beside President Nasser’s dark diplomatic business suit.",
-        "question": "Why could Cairo present this corridor photograph as Arab solidarity, while Israeli ministers read the identical image as proof of imminent encirclement?"
-      },
-      "audioHash": "8b5c81518cbf"
+      ]
     },
     "cme_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Both faiths revere this hilltop above East Jerusalem's stone walls — once Israeli troops captured it in 1967, why might trading land for lasting peace prove so hard?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Both faiths revere this hilltop above East Jerusalem's stone walls — once Israeli troops captured it in 1967, why might trading land for lasting peace prove so hard?",
       "matchSourceIds": [
         "cme_new_lesson_6_banner"
       ],
@@ -1206,8 +862,7 @@
           "originY": 36,
           "subtitle": "Holding Sinai, Gaza, the West Bank, East Jerusalem, and the Golan raised a stark choice: trade land for peace, or keep it?"
         }
-      ],
-      "audioHash": "63adecda5691"
+      ]
     },
     "cme_l6_cameo": {
       "mode": "cameo_intro",
@@ -1250,13 +905,15 @@
           "originY": 42,
           "subtitle": "Thousands pack the stone amphitheatre behind him. Within weeks, Arab leaders at Khartoum vowed no negotiations while Israelis argued fiercely over settling captured land."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "0d9601b17cd5"
+      ]
     },
     "cme_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Trace how the shaded blue frontier wraps completely around the pale green hills.",
+        "question": "Why did Israeli planners see this partition as protecting security without annexing Arab cities, while Palestinian and Jordanian leaders rejected it as losing sovereignty?"
+      },
       "matchSourceIds": [
         "cme_l7_source_d"
       ],
@@ -1297,18 +954,13 @@
           "originY": 57,
           "subtitle": "Spot the yellow circles around Gush Etzion and Kiryat Arba near Hebron. King Hussein rejected losing East Jerusalem and the valley, while Israeli settlements steadily expanded."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Trace how the shaded blue frontier wraps completely around the pale green hills.",
-        "question": "Why did Israeli planners see this partition as protecting security without annexing Arab cities, while Palestinian and Jordanian leaders rejected it as losing sovereignty?"
-      },
-      "audioHash": "5b1a2df95942"
+      ]
     },
     "cme_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Munich's 1972 Olympic village was built with light, unarmed security to showcase peace. Why might militants seize that global stage, and how could terror reshape world reaction?",
       "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "Munich's 1972 Olympic village was built with light, unarmed security to showcase peace. Why might militants seize that global stage, and how could terror reshape world reaction?",
       "matchSourceIds": [
         "cme_new_lesson_7_banner"
       ],
@@ -1346,8 +998,7 @@
           "originY": 16,
           "subtitle": "Before dawn on 5 September 1972, armed militants from Black September scaled the village fence, forcing the Palestinian struggle onto live global television through terror."
         }
-      ],
-      "audioHash": "feca4ea27917"
+      ]
     },
     "cme_l7_cameo": {
       "mode": "cameo_intro",
@@ -1390,13 +1041,15 @@
           "originY": 26,
           "subtitle": "Notice the dark-suited palace official watching closely behind him. Having survived assassination attempts, Hussein would use his army in September 1970 to drive the PLO out."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "b9cdd09fe4fa"
+      ]
     },
     "cme_l7_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Observe how both leaders lean inward across the low table in conversation.",
+        "question": "What does this staged White House meeting leave unspoken about the civil conflict inside Jordan and the competing superpower interests behind US support?"
+      },
       "matchSourceIds": [
         "cme_l8_source_b"
       ],
@@ -1437,18 +1090,13 @@
           "originY": 28,
           "subtitle": "This warm welcome reveals the Cold War cost of Dawson’s Field: defying Jordanian rule provoked the bloody Black September crackdown and pushed Amman closer to America."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Observe how both leaders lean inward across the low table in conversation.",
-        "question": "What does this staged White House meeting leave unspoken about the civil conflict inside Jordan and the competing superpower interests behind US support?"
-      },
-      "audioHash": "c81e23897e9a"
+      ]
     },
     "cme_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
       "watchQuestion": "A heavy tank crosses a narrow floating bridge over a canal that divided two armies for six years. Why might sudden crossings here risk pulling both superpowers into crisis?",
-      "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_8_banner"
       ],
@@ -1457,7 +1105,7 @@
       "image": "/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg",
       "audio": "/audio/source_tours/cme_l8_banner.mp3",
       "credit": "Ron Ilan, IDF Tanks Crossing a Mobile Roller Pontoon Bridge Over the Suez Canal (October 1973) • Israel Government Press Office, D607-030 (Public Domain / PD-Israel)",
-      "durationSec": 39.6,
+      "durationSec": 36.2,
       "beats": [
         {
           "id": "b1",
@@ -1466,12 +1114,12 @@
           "scale": 2,
           "originX": 26,
           "originY": 50,
-          "subtitle": "October 1973, on the sunlit Suez Canal. Exhaust smoke trails behind a heavy battle tank rumbling down onto a floating bridge, commander’s machine-gun pointed forward."
+          "subtitle": "October 1973, on the sunlit Suez Canal. Exhaust smoke trails behind an armoured recovery vehicle rumbling down onto a floating bridge, commander’s machine-gun pointed forward."
         },
         {
           "id": "b2",
           "label": "2. Steel Rollers and Grating",
-          "startSec": 13,
+          "startSec": 11.8,
           "scale": 2.05,
           "originX": 56,
           "originY": 48,
@@ -1480,14 +1128,13 @@
         {
           "id": "b3",
           "label": "3. Two Crossings in Ten Days",
-          "startSec": 26.4,
+          "startSec": 24.1,
           "scale": 2.1,
           "originX": 82,
           "originY": 24,
           "subtitle": "Days after Egypt’s shock assault smashed eastward across this canal on Yom Kippur, Israeli armour crossed westward toward those trees, threatening a superpower collision."
         }
-      ],
-      "audioHash": "3c10d3c9c8a7"
+      ]
     },
     "cme_l8_cameo": {
       "mode": "cameo_intro",
@@ -1530,13 +1177,15 @@
           "originY": 32,
           "subtitle": "On the right stands a helmeted military policeman wearing an Arabic armband, reflecting the deception plan that disguised Egypt’s real attack as routine autumn exercises."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "b4aeb919e800"
+      ]
     },
     "cme_l8_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice Golda Meir’s tightly braced posture opposite Nixon and Kissinger’s relaxed lean.",
+        "question": "How does the body language inside this room hint at conflicting priorities between Israel’s survival needs and Washington’s wider Cold War oil diplomacy?"
+      },
       "matchSourceIds": [
         "cme_l9_source_e"
       ],
@@ -1577,18 +1226,13 @@
           "originY": 76,
           "subtitle": "Watching in the right foreground sits Secretary of State Henry Kissinger. Eager to end the oil embargo and win Egypt from Moscow, he pressed Israel for concessions."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice Golda Meir’s tightly braced posture opposite Nixon and Kissinger’s relaxed lean.",
-        "question": "How does the body language inside this room hint at conflicting priorities between Israel’s survival needs and Washington’s wider Cold War oil diplomacy?"
-      },
-      "audioHash": "e07e1ec09f4d"
+      ]
     },
     "cme_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Sadat beams beside Carter while Begin turns halfway from the cameras. What does that split body language suggest about how fragile Camp David's historic handshake really was?",
       "ctaLabel": "Enter the Scene (0:45)",
+      "watchQuestion": "Sadat beams beside Carter while Begin turns halfway from the cameras. What does that split body language suggest about how fragile Camp David's historic handshake really was?",
       "matchSourceIds": [
         "cme_new_lesson_9_banner"
       ],
@@ -1626,8 +1270,7 @@
           "originY": 42,
           "subtitle": "Yet look at Begin turned halfway from the cameras. Before we read on, ask yourself: what broke the deadlock between sworn enemies — and what price would peace demand?"
         }
-      ],
-      "audioHash": "411a875fb81c"
+      ]
     },
     "cme_l9_cameo": {
       "mode": "cameo_intro",
@@ -1670,13 +1313,15 @@
           "originY": 46,
           "subtitle": "Beside him, Anwar Sadat clutches his pipe and spectacle case with a guarded smile. Locked away in the woods for thirteen days, could Carter even keep them talking?"
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "3aa564124f1a"
+      ]
     },
     "cme_l9_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Focus on the tiny gap between both leaders’ faces across the candlelit tablecloth.",
+        "question": "Why did this cordial Jerusalem banquet photograph inspire Western hopes for peace while triggering fierce anger across Arab capitals and scepticism over Palestinian self-rule?"
+      },
       "matchSourceIds": [
         "cme_l10_source_b"
       ],
@@ -1717,19 +1362,14 @@
           "originY": 76,
           "subtitle": "Behind two glowing dinner candles, Sadat’s bold visit shattered psychological barriers. Yet in the Knesset he demanded full Israeli withdrawal and Palestinian rights that Begin resisted."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Focus on the tiny gap between both leaders’ faces across the candlelit tablecloth.",
-        "question": "Why did this cordial Jerusalem banquet photograph inspire Western hopes for peace while triggering fierce anger across Arab capitals and scepticism over Palestinian self-rule?"
-      },
-      "audioHash": "d3db47b09d1e"
+      ]
     },
     "cme_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Four children stand inside a shattered home as a bulldozer clears camp rubble beyond them. What does this scene suggest about the human cost of Israel's 1982 invasion?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (1:01)",
+      "watchQuestion": "Four children stand inside a shattered home as a bulldozer clears camp rubble beyond them. What does this scene suggest about the human cost of Israel's 1982 invasion?",
       "matchSourceIds": [
         "cme_new_lesson_10_banner"
       ],
@@ -1785,8 +1425,7 @@
           "originY": 56,
           "subtitle": "Israel sent tanks north promising a swift forty-kilometre push to stop PLO rockets. Why instead did the war end in a Beirut siege, global outrage, and new enemies?"
         }
-      ],
-      "audioHash": "6242687b4a99"
+      ]
     },
     "cme_l10_cameo": {
       "mode": "cameo_intro",
@@ -1830,13 +1469,15 @@
           "originY": 28,
           "subtitle": "Behind them gapes a concrete house stripped of its front wall. Why did the PLO’s move from Jordan into Lebanon trap civilian families at the centre of war?"
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "be5031e8fb3d"
+      ]
     },
     "cme_l10_src_b": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Contrast the height of the steel armoured carrier with the crouching villagers below.",
+        "question": "How might Israeli and Lebanese viewers draw opposite conclusions from this single street frame about security, civilian vulnerability, and the limits of military force?"
+      },
       "matchSourceIds": [
         "cme_l11_source_b"
       ],
@@ -1847,7 +1488,7 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOUTHERN LEBANON, MARCH 1978",
       "image": "/images/cme_operation_litani_1978_map.jpg",
       "audio": "/audio/source_tours/cme_l10_src_b.mp3",
-      "credit": "Sa’ar Ya’acov / Israel Government Press Office, IDF Troops and Lebanese Civilians During Operation Litani, March 1978 (CC BY-SA 3.0)",
+      "credit": "Dan Hadani Collection, Prizament Press Agency, National Library of Israel, IDF Troops and Lebanese Civilians During Operation Litani, March 1978 (CC BY 4.0)",
       "durationSec": 38.2,
       "beats": [
         {
@@ -1877,16 +1518,15 @@
           "originY": 52,
           "subtitle": "Twenty-six thousand Israeli troops pushed PLO fighters north of the Litani River before UNIFIL peacekeepers arrived, yet long-range rockets still kept northern Israel in reach."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Contrast the height of the steel armoured carrier with the crouching villagers below.",
-        "question": "How might Israeli and Lebanese viewers draw opposite conclusions from this single street frame about security, civilian vulnerability, and the limits of military force?"
-      },
-      "audioHash": "77ab4a556197"
+      ]
     },
     "cme_l10_src_c": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look past Sharon’s plain white shirt toward the dense apartment skyline behind him.",
+        "question": "What tension does framing Sharon as a calm civilian strategist above a crowded capital reveal about how the 1982 siege was justified versus judged abroad?"
+      },
       "matchSourceIds": [
         "cme_l11_source_c"
       ],
@@ -1927,16 +1567,15 @@
           "originY": 14,
           "subtitle": "Scan the crowded apartment blocks stretching across the skyline. Bombarding a packed Arab capital for ten weeks expelled Arafat to Tunis, yet cost Israel dearly in world opinion."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past Sharon’s plain white shirt toward the dense apartment skyline behind him.",
-        "question": "What tension does framing Sharon as a calm civilian strategist above a crowded capital reveal about how the 1982 siege was justified versus judged abroad?"
-      },
-      "audioHash": "fbad65592a45"
+      ]
     },
     "cme_l10_src_e": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the coils of razor wire separating the Marine outpost from the distant hills.",
+        "question": "Why does this fortified airport perimeter reveal how easily an international peacekeeping deployment became drawn into Lebanon’s wider civil and regional conflicts?"
+      },
       "matchSourceIds": [
         "cme_l11_source_e"
       ],
@@ -1977,19 +1616,14 @@
           "originY": 36,
           "subtitle": "Multinational troops had arrived to oversee the PLO’s exit, yet Lebanon’s civil war soon drove Western forces out and saw Hezbollah rise against Israel’s southern buffer zone."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the coils of razor wire separating the Marine outpost from the distant hills.",
-        "question": "Why does this fortified airport perimeter reveal how easily an international peacekeeping deployment became drawn into Lebanon’s wider civil and regional conflicts?"
-      },
-      "audioHash": "b03b04ff8149"
+      ]
     },
     "cme_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Bolted shop shutters, a child gripping a stone, and smoke drifting past military jeeps fill this Gaza street. Why might everyday anger here soon reshape wider peace talks?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:47)",
+      "watchQuestion": "Bolted shop shutters, a child gripping a stone, and smoke drifting past military jeeps fill this Gaza street. Why might everyday anger here soon reshape wider peace talks?",
       "matchSourceIds": [
         "cme_new_lesson_11_banner"
       ],
@@ -2036,8 +1670,7 @@
           "originY": 60,
           "subtitle": "With Yasser Arafat exiled far away in Tunis, how did an unplanned grassroots uprising of local youths and shopkeepers force world diplomacy to shift within a year?"
         }
-      ],
-      "audioHash": "abfcd61187ce"
+      ]
     },
     "cme_l11_cameo": {
       "mode": "cameo_intro",
@@ -2080,13 +1713,15 @@
           "originY": 86,
           "subtitle": "Beside the conference water bottles, a huge decision loomed: would Arafat publicly accept Israel’s right to exist and renounce terrorism to unlock talks with America?"
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "0d9971f725a3"
+      ]
     },
     "cme_l11_src_a": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the compact coastal strip of Gaza with the jagged hills around Jerusalem.",
+        "question": "What does an official intelligence map show clearly about land and borders, yet fail to capture about daily life for both Israelis and Palestinians by 1987?"
+      },
       "matchSourceIds": [
         "cme_l12_source_a"
       ],
@@ -2127,16 +1762,15 @@
           "originY": 43,
           "subtitle": "Look where the dashed 1949 armistice line loops tightly around Jerusalem: expanding subsidised Jewish settlements and daily army checkpoints convinced Palestinians occupation was becoming permanent."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the compact coastal strip of Gaza with the jagged hills around Jerusalem.",
-        "question": "What does an official intelligence map show clearly about land and borders, yet fail to capture about daily life for both Israelis and Palestinians by 1987?"
-      },
-      "audioHash": "d8af7be98a26"
+      ]
     },
     "cme_l11_src_c": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the coiled wire dividing uniformed soldiers from youths raising victory signs.",
+        "question": "Why did street-level camera footage like this challenge Israeli security narratives abroad while encouraging Palestinians that unarmed civil defiance could gain diplomatic attention?"
+      },
       "matchSourceIds": [
         "cme_l12_source_c"
       ],
@@ -2177,18 +1811,13 @@
           "originY": 26,
           "subtitle": "Above the crowd flies a banned Palestinian flag beside raised fingers making victory signs. Televised images like this shifted global opinion and sharpened debate inside Israel."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the coiled wire dividing uniformed soldiers from youths raising victory signs.",
-        "question": "Why did street-level camera footage like this challenge Israeli security narratives abroad while encouraging Palestinians that unarmed civil defiance could gain diplomatic attention?"
-      },
-      "audioHash": "77f77ed3393d"
+      ]
     },
     "cme_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Three thousand guests and a wall of cameras watch Israeli and Palestinian leaders share one podium. What hopes and unspoken doubts can you read into this historic moment?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "Three thousand guests and a wall of cameras watch Israeli and Palestinian leaders share one podium. What hopes and unspoken doubts can you read into this historic moment?",
       "matchSourceIds": [
         "cme_new_lesson_12_banner"
       ],
@@ -2226,8 +1855,7 @@
           "originY": 16,
           "subtitle": "High at the back rises a towering wall of television cameras broadcasting to millions. Yet behind the applause, why did both hopes and deep fears collide over what came next?"
         }
-      ],
-      "audioHash": "098549cf24fd"
+      ]
     },
     "cme_l12_cameo": {
       "mode": "cameo_intro",
@@ -2270,13 +1898,15 @@
           "originY": 42,
           "subtitle": "Across from President Clinton stands PLO Chairman Yasser Arafat in his chequered keffiyeh. With hardliners on both sides furious at every compromise, could this fragile deal possibly hold?"
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "68304855b7bf"
+      ]
     },
     "cme_l12_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the brown and yellow patches form disconnected islands inside pale terrain.",
+        "question": "Why could Israeli and American negotiators celebrate these zones as staged progress in 1995, while Palestinian critics argued the map entrenched division instead of statehood?"
+      },
       "matchSourceIds": [
         "cme_l13_source_d"
       ],
@@ -2317,12 +1947,7 @@
           "originY": 63,
           "subtitle": "Notice the unshaded gap around Jerusalem splitting north from south. Deferring borders, settlements, refugees, and Jerusalem left critics like Edward Said warning statehood was fragmented."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice how the brown and yellow patches form disconnected islands inside pale terrain.",
-        "question": "Why could Israeli and American negotiators celebrate these zones as staged progress in 1995, while Palestinian critics argued the map entrenched division instead of statehood?"
-      },
-      "audioHash": "e222d44b98c3"
+      ]
     }
   }
 }

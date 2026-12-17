@@ -581,19 +581,19 @@
       "matchImageSubstrings": [
         "cme_samu_raid_halftracks_1966"
       ],
-      "title": "Israeli Paratroopers in Half-Tracks Entering Samu in the West Bank (13 November 1966)",
+      "title": "Israeli Paratroopers in Military Trucks Entering Samu in the West Bank (13 November 1966)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SAMU, WEST BANK, NOVEMBER 1966",
       "image": "/images/cme_samu_raid_halftracks_1966.jpg",
-      "credit": "Mickey Astel, Bamahane (IDF Magazine), Israeli Half-Tracks Entering Samu (13 November 1966) • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Mickey Astel, Bamahane (IDF Magazine), Israeli Paratroopers Entering Samu (13 November 1966) • Wikimedia Commons (CC BY-SA 3.0)",
       "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Armoured Column at Dawn",
+          "label": "1. Troop Column at Dawn",
           "scale": 2.05,
           "originX": 74,
           "originY": 62,
-          "text": "13 November 1966. Helmeted Israeli paratroopers packed into armoured half-tracks roll into Samu in the Jordanian-ruled West Bank after a Fatah landmine killed three border policemen."
+          "text": "13 November 1966. Helmeted Israeli paratroopers packed into open military troop trucks roll into Samu in the Jordanian-ruled West Bank after a Fatah landmine killed three border policemen."
         },
         {
           "id": "b2",
@@ -999,7 +999,7 @@
           "scale": 2,
           "originX": 26,
           "originY": 50,
-          "text": "October 1973, on the sunlit Suez Canal. Exhaust smoke trails behind a heavy battle tank rumbling down onto a floating bridge, commander’s machine-gun pointed forward."
+          "text": "October 1973, on the sunlit Suez Canal. Exhaust smoke trails behind an armoured recovery vehicle rumbling down onto a floating bridge, commander’s machine-gun pointed forward."
         },
         {
           "id": "b2",
@@ -1334,7 +1334,7 @@
       "title": "Israeli Armoured Patrol Beside Lebanese Villagers During Operation Litani (March 1978)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOUTHERN LEBANON, MARCH 1978",
       "image": "/images/cme_operation_litani_1978_map.jpg",
-      "credit": "Sa’ar Ya’acov / Israel Government Press Office, IDF Troops and Lebanese Civilians During Operation Litani, March 1978 (CC BY-SA 3.0)",
+      "credit": "Dan Hadani Collection, Prizament Press Agency, National Library of Israel, IDF Troops and Lebanese Civilians During Operation Litani, March 1978 (CC BY 4.0)",
       "styleSuffix": "speaking with crisp analytical clarity, unpacking visual details on the ground",
       "beats": [
         {

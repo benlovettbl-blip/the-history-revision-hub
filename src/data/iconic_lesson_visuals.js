@@ -2919,7 +2919,7 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: "/images/crime_punishment/cinema/kt5_bloody_sunday_iln_1887.jpg",
       cardPosition: "center 32%",
       heroCameo: "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-      cameoAlt: "Victorian wooden police alarm rattle and painted royal cipher truncheons carried on night beat patrol before police whistles replaced rattles",
+      cameoAlt: "Museum display of painted nineteenth- and early-twentieth-century British wooden police truncheons beside a metal watchman’s handbell, illustrating the unarmed beat equipment carried before brass Metropolitan whistles",
     },
     lesson_5_4: {
       cardImage: "/images/crime_punishment/kt5_illustrated_police_news_1888_whitechapel.jpg",
