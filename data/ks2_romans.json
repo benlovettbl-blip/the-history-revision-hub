@@ -2035,7 +2035,7 @@
               {
                 "time": "25–42m",
                 "label": "Tacitus & Archaeological Detective Work",
-                "instruction": "Compare Tacitus's account in Source A with the map in Source B and Colchester's rebuilt Balkerne Gate in Source B."
+                "instruction": "Compare Tacitus's account in Source A with the map in Source B and Londinium's rebuilt stone wall in Source C."
               },
               {
                 "time": "42–50m",
@@ -3018,8 +3018,8 @@
           }
         ],
         "source_context": {
-          "Source A": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
-          "Source B": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers. **Hinge Question:** How do personal letters like Claudia Severa's party invitation change our picture of life on a Roman frontier?",
+          "Source A": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers. **Hinge Question:** How do personal letters like Claudia Severa's party invitation change our picture of life on a Roman frontier?",
+          "Source B": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
           "Source C": "Arbeia guarded sea supplies for Hadrian's Wall, and tombstones outside the fort prove people from Syria, North Africa, and southern Britain lived side by side. **Hinge Question:** Why are carved Roman tombstones at forts like Arbeia such valuable clues about who lived in Roman Britain?"
         },
         "delivery_plan": {
@@ -3195,24 +3195,24 @@
           "image_caption": "Stone ruins of Vindolanda Roman Fort in Northumberland, where wet, oxygen-free mud preserved thin wooden ink letters from around AD 100.",
           "sources": [
             {
-              "id": "ks2_romans_l4_src_b",
-              "letter": "B",
+              "id": "ks2_romans_l4_src_a",
+              "letter": "A",
               "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
               "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
-              "title": "Source B: Vindolanda Wooden Ink Letters — Birthday Party & Warm Socks (c. AD 100)",
+              "title": "Source A: Vindolanda Wooden Ink Letters — Birthday Party & Warm Socks (c. AD 100)",
               "caption": "Paper-thin birchwood letter written in black ink at Vindolanda around AD 100, holding the oldest surviving Latin handwriting by a woman.",
               "author": "Claudia Severa (wife of fort commander Aelius Brocchus)",
               "date": "c. AD 100",
               "context": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers.",
               "question_badge": "Source Inference",
-              "question": "Read Source B. What surprises you most about frontier life from Claudia Severa's letter and the soldier's clothes parcel?",
-              "model_answer": "Source B shows forts were warm communities, not just strict camps. Claudia Severa planned birthday parties, while soldiers received parcels of woollen socks and underpants.",
+              "question": "Read Source A. What surprises you most about frontier life from Claudia Severa's letter and the soldier's clothes parcel?",
+              "model_answer": "Source A shows forts were warm communities, not just strict camps. Claudia Severa planned birthday parties, while soldiers received parcels of woollen socks and underpants.",
               "source_context": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers. **Hinge Question:** How do personal letters like Claudia Severa's party invitation change our picture of life on a Roman frontier?",
               "text": "Vindolanda wooden ink letters (c. AD 100): \"On 11 September, sister, for my birthday, I warmly ask that you come to us, to make the day happier... Farewell, my dearest soul.\" \"I have sent you woollen socks, sandals, and underpants.\"<br><br><strong>In plain words:</strong> One wooden letter invites Claudia Severa's best friend to her birthday party on 11 September. Another letter lists a cosy parcel of warm socks, sandals, and underpants for a cold soldier!",
               "provenance": "Wooden ink letters excavated from wet mud at Vindolanda Roman Fort, Northumberland (c. AD 100).",
-              "studio_audio": "/audio/sources/ks2_romans/lesson_4_sB.mp3",
+              "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
               "studio_voice_label": "Vindolanda Wooden Ink Letters —…"
             }
           ]
@@ -3229,13 +3229,13 @@
           "image_caption": "Hadrian's Wall climbing the steep rocky crags near Housesteads in Northumberland — part of the 73-mile stone frontier begun in AD 122.",
           "sources": [
             {
-              "id": "ks2_romans_l4_src_a",
-              "letter": "A",
+              "id": "ks2_romans_l4_src_b",
+              "letter": "B",
               "source_letter": "A",
               "type": "visual",
               "src": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
               "image": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
-              "title": "Source A: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
+              "title": "Source B: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
               "caption": "Stone ruins of a guarded Roman milecastle perched along high rocky crags on Hadrian's Wall in Northumberland.",
               "author": "Roman Second, Sixth, and Twentieth Legions (Archaeological Site)",
               "date": "c. AD 122–128",
@@ -3245,7 +3245,7 @@
               "model_answer": "Only the bottom stone wall foundations survive here today. Wooden roofs, doors, beds, and everyday cooking pots all rotted or disappeared long ago.",
               "source_context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
               "text": "Artefact note: Spot the two tiny walkers on the grassy path beside this rectangular stone enclosure, where Hadrian's Wall climbs straight along sheer grey rock cliffs high above a northern lake.",
-              "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
+              "studio_audio": "/audio/sources/ks2_romans/lesson_4_sB.mp3",
               "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
             }
           ]
@@ -3289,11 +3289,32 @@
         {
           "id": "ks2_romans_l4_src_a",
           "letter": "A",
+          "source_letter": "C",
+          "type": "artefact",
+          "src": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
+          "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
+          "title": "Source A: Vindolanda Wooden Ink Letters — Birthday Party & Warm Socks (c. AD 100)",
+          "caption": "Paper-thin birchwood letter written in black ink at Vindolanda around AD 100, holding the oldest surviving Latin handwriting by a woman.",
+          "author": "Claudia Severa (wife of fort commander Aelius Brocchus)",
+          "date": "c. AD 100",
+          "context": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers.",
+          "question_badge": "Source Inference",
+          "question": "Read Source A. What surprises you most about frontier life from Claudia Severa's letter and the soldier's clothes parcel?",
+          "model_answer": "Source A shows forts were warm communities, not just strict camps. Claudia Severa planned birthday parties, while soldiers received parcels of woollen socks and underpants.",
+          "source_context": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers. **Hinge Question:** How do personal letters like Claudia Severa's party invitation change our picture of life on a Roman frontier?",
+          "text": "Vindolanda wooden ink letters (c. AD 100): \"On 11 September, sister, for my birthday, I warmly ask that you come to us, to make the day happier... Farewell, my dearest soul.\" \"I have sent you woollen socks, sandals, and underpants.\"<br><br><strong>In plain words:</strong> One wooden letter invites Claudia Severa's best friend to her birthday party on 11 September. Another letter lists a cosy parcel of warm socks, sandals, and underpants for a cold soldier!",
+          "provenance": "Wooden ink letters excavated from wet mud at Vindolanda Roman Fort, Northumberland (c. AD 100).",
+          "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
+          "studio_voice_label": "Vindolanda Wooden Ink Letters —…"
+        },
+        {
+          "id": "ks2_romans_l4_src_b",
+          "letter": "B",
           "source_letter": "A",
           "type": "visual",
           "src": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
           "image": "/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg",
-          "title": "Source A: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
+          "title": "Source B: Milecastle 39 on Hadrian's Wall, Northumberland (Built from AD 122)",
           "caption": "Stone ruins of a guarded Roman milecastle perched along high rocky crags on Hadrian's Wall in Northumberland.",
           "author": "Roman Second, Sixth, and Twentieth Legions (Archaeological Site)",
           "date": "c. AD 122–128",
@@ -3303,29 +3324,8 @@
           "model_answer": "Only the bottom stone wall foundations survive here today. Wooden roofs, doors, beds, and everyday cooking pots all rotted or disappeared long ago.",
           "source_context": "Every single Roman mile along the 73-mile frontier, soldiers built a stone gatehouse called a milecastle to check travellers, stop cattle raids, and collect border taxes. **Hinge Question:** Why did Emperor Hadrian build guarded gateways every mile instead of blocking off the north completely?",
           "text": "Artefact note: Spot the two tiny walkers on the grassy path beside this rectangular stone enclosure, where Hadrian's Wall climbs straight along sheer grey rock cliffs high above a northern lake.",
-          "studio_audio": "/audio/sources/ks2_romans/lesson_4_sA.mp3",
-          "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
-        },
-        {
-          "id": "ks2_romans_l4_src_b",
-          "letter": "B",
-          "source_letter": "C",
-          "type": "artefact",
-          "src": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
-          "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
-          "title": "Source B: Vindolanda Wooden Ink Letters — Birthday Party & Warm Socks (c. AD 100)",
-          "caption": "Paper-thin birchwood letter written in black ink at Vindolanda around AD 100, holding the oldest surviving Latin handwriting by a woman.",
-          "author": "Claudia Severa (wife of fort commander Aelius Brocchus)",
-          "date": "c. AD 100",
-          "context": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers.",
-          "question_badge": "Source Inference",
-          "question": "Read Source B. What surprises you most about frontier life from Claudia Severa's letter and the soldier's clothes parcel?",
-          "model_answer": "Source B shows forts were warm communities, not just strict camps. Claudia Severa planned birthday parties, while soldiers received parcels of woollen socks and underpants.",
-          "source_context": "Preserved for nearly 2,000 years in wet, oxygen-free mud at Vindolanda, thin wooden ink letters reveal warm friendships and parcels of socks sent to chilly soldiers. **Hinge Question:** How do personal letters like Claudia Severa's party invitation change our picture of life on a Roman frontier?",
-          "text": "Vindolanda wooden ink letters (c. AD 100): \"On 11 September, sister, for my birthday, I warmly ask that you come to us, to make the day happier... Farewell, my dearest soul.\" \"I have sent you woollen socks, sandals, and underpants.\"<br><br><strong>In plain words:</strong> One wooden letter invites Claudia Severa's best friend to her birthday party on 11 September. Another letter lists a cosy parcel of warm socks, sandals, and underpants for a cold soldier!",
-          "provenance": "Wooden ink letters excavated from wet mud at Vindolanda Roman Fort, Northumberland (c. AD 100).",
           "studio_audio": "/audio/sources/ks2_romans/lesson_4_sB.mp3",
-          "studio_voice_label": "Vindolanda Wooden Ink Letters —…"
+          "studio_voice_label": "Milecastle 39 on Hadrian's Wall…"
         },
         {
           "id": "ks2_romans_l4_src_c",
@@ -3997,7 +3997,7 @@
         ],
         "source_context": {
           "Source A": "Using a wooden sighting tool called a groma, Roman engineers laid 10,000 miles of stone roads with curved surfaces and side ditches so rainwater ran straight off. **Hinge Question:** Why was building 10,000 miles of all-weather stone roads essential for keeping Roman control over Britain?",
-          "Source B": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
+          "Source B": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
           "Source C": "Wealthy leaders decorated stone villas like Fishbourne Palace with mosaic floors, while almost nine out of ten country Britons kept living in thatched roundhouses. **Hinge Question:** Does a grand mosaic floor at Fishbourne Palace prove that EVERY family in Roman Britain lived in luxury?"
         },
         "delivery_plan": {
@@ -4216,11 +4216,11 @@
               "caption": "Carved stone pillars (pilae) beneath the missing floor of Chedworth Roman Villa in Gloucestershire, letting hot air warm the room above.",
               "author": "Romano-British Architect & Stonemasons (Chedworth, Gloucestershire)",
               "date": "2nd–4th Century AD",
-              "context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor.",
+              "context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor.",
               "question_badge": "Source Inference",
               "question": "Look at the short stone pillars in Source B. How did a hypocaust warm rich Roman villas and bathhouses?",
               "model_answer": "Rows of stone pillars held up the floor slabs above an empty space. Hot air from a wood furnace flowed underneath to heat the room.",
-              "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
+              "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
               "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
               "studio_voice_label": "Underfloor Hypocaust Stone Pilla…"
@@ -4319,11 +4319,11 @@
           "caption": "Carved stone pillars (pilae) beneath the missing floor of Chedworth Roman Villa in Gloucestershire, letting hot air warm the room above.",
           "author": "Romano-British Architect & Stonemasons (Chedworth, Gloucestershire)",
           "date": "2nd–4th Century AD",
-          "context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor.",
+          "context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor.",
           "question_badge": "Source Inference",
           "question": "Look at the short stone pillars in Source B. How did a hypocaust warm rich Roman villas and bathhouses?",
           "model_answer": "Rows of stone pillars held up the floor slabs above an empty space. Hot air from a wood furnace flowed underneath to heat the room.",
-          "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
+          "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between stone pillars or brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
           "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
           "studio_voice_label": "Underfloor Hypocaust Stone Pilla…"

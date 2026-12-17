@@ -62,6 +62,9 @@
       align-items: center;
       letter-spacing: 0.005em;
     }
+    .tb-page em, .tb-page i {
+      font-style: normal;
+    }
 
     .screen-toolbar {
       width: 100%;
@@ -510,6 +513,39 @@
       font-weight: 500;
       color: #1e293b;
     }
+    .left-callout-box {
+      font-size: 9.8pt;
+      line-height: 1.32;
+      color: #1e293b;
+      background: var(--tb-tint);
+      border: 1.2px solid var(--tb-tint-border);
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 1.7mm 2.8mm;
+      flex-shrink: 0;
+    }
+    .left-callout-badge {
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-right: 0.8mm;
+    }
+    .right-voice-box {
+      font-size: 9.8pt;
+      line-height: 1.32;
+      font-style: normal;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1.2px solid #fcd34d;
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 1.8mm 2.8mm;
+      flex-shrink: 0;
+    }
+    .right-voice-badge {
+      font-weight: 700;
+      color: #92400e;
+      margin-right: 0.8mm;
+    }
 
     .lead-feature {
       border: 1.2px solid var(--tb-border);
@@ -634,6 +670,9 @@
     }
     .split-row-portrait {
       grid-template-columns: 120.5mm 60mm;
+    }
+    .split-row-portrait-left {
+      grid-template-columns: 60mm 120.5mm;
     }
     .has-map-bottom .split-row-img-right {
       grid-template-columns: 129mm 52mm;
@@ -1516,6 +1555,626 @@
       gap: 4mm;
       flex-shrink: 0;
     }
+    
+    .d3-swatch-greece {
+      background: #fef3c7;
+      border: 1.2px solid #1d4ed8;
+    }
+    .unit-ks2_ancient_greece #page-2 .d3-map-svg-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_ancient_greece #page-2 .lead-prose .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_ancient_greece #page-2 .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .ng-banner-greece {
+      background: linear-gradient(90deg, #0f172a 0%, #1d4ed8 56%, #b91c1c 100%);
+    }
+    .gr-comp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.4mm;
+      padding: 2.2mm;
+      background: #f8fafc;
+    }
+    .gr-col {
+      background: #ffffff;
+      border: 1.3px solid #cbd5e1;
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .gr-col-hdr {
+      padding: 1.6mm 2.4mm;
+      color: #ffffff;
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .gr-col-athens .gr-col-hdr { background: #1d4ed8; }
+    .gr-col-sparta .gr-col-hdr { background: #b91c1c; }
+    .gr-rows {
+      padding: 1.8mm 2.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+    }
+    .gr-row {
+      font-size: 9.6pt;
+      line-height: 1.26;
+      color: #0f172a;
+      border-bottom: 1px solid #f1f5f9;
+      padding-bottom: 1mm;
+    }
+    .gr-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .unit-ks2_ancient_greece .words-spot-strip {
+      gap: 1.5mm;
+      padding: 1.35mm 2mm;
+    }
+    .unit-ks2_ancient_greece .words-spot-hdr {
+      font-size: 8.3pt;
+    }
+    .unit-ks2_ancient_greece .words-spot-ref {
+      font-size: 7.6pt;
+    }
+    .unit-ks2_ancient_greece .words-spot-list {
+      gap: 1mm;
+      font-size: 8pt;
+    }
+    .unit-ks2_ancient_greece .spot-pill {
+      padding: 0.7mm 1.4mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .story-p {
+      font-size: 12.55pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .recto-body {
+      gap: 2.6mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .part-block {
+      gap: 1.6mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .landscape-media .side-img-wrap {
+      height: 54mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .portrait-media .side-img-wrap {
+      height: 62mm;
+    }
+    .unit-ks2_ancient_greece .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 55mm;
+    }
+    
+
+    .d3-swatch-caliphate {
+      background: #bbf7d0;
+      border: 1.2px solid #065f46;
+    }
+    .d3-line-silk { background: #dc2626 !important; }
+    .d3-line-dhow { background: #1d4ed8 !important; }
+    .d3-line-dirham { background: #7c3aed !important; }
+    .ng-banner-baghdad {
+      background: linear-gradient(90deg, #0f172a 0%, #065f46 62%, #b45309 100%);
+    }
+    .bg-how-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm;
+      padding: 2mm 2.4mm;
+      background: #fafaf9;
+    }
+    .bg-how-card {
+      background: #ffffff;
+      border: 1.3px solid #cbd5e1;
+      border-left: 4px solid #065f46;
+      border-radius: 6px;
+      padding: 1.5mm 2.1mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .bg-card-books { border-left-color: #b45309; }
+    .bg-card-maths { border-left-color: #1d4ed8; }
+    .bg-card-stars { border-left-color: #7c3aed; }
+    .bg-card-med { border-left-color: #065f46; }
+    .bg-how-hdr {
+      display: flex;
+      align-items: center;
+      gap: 1.5mm;
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.2;
+    }
+    .bg-how-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4.4mm;
+      height: 4.4mm;
+      border-radius: 999px;
+      background: #065f46;
+      color: #ffffff;
+      font-size: 9.6pt;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .bg-card-books .bg-how-num { background: #b45309; }
+    .bg-card-maths .bg-how-num { background: #1d4ed8; }
+    .bg-card-stars .bg-how-num { background: #7c3aed; }
+    .bg-how-body {
+      font-size: 9.6pt;
+      line-height: 1.26;
+      color: #1e293b;
+    }
+    .unit-ks2_early_islamic_baghdad .words-spot-strip {
+      gap: 1.3mm;
+      padding: 1.3mm 1.8mm;
+    }
+    .unit-ks2_early_islamic_baghdad .words-spot-hdr {
+      font-size: 8.1pt;
+    }
+    .unit-ks2_early_islamic_baghdad .words-spot-ref {
+      font-size: 7.4pt;
+    }
+    .unit-ks2_early_islamic_baghdad .words-spot-list {
+      gap: 0.9mm;
+      font-size: 7.7pt;
+    }
+    .unit-ks2_early_islamic_baghdad .spot-pill {
+      padding: 0.65mm 1.25mm;
+    }
+    .unit-ks2_early_islamic_baghdad #page-4 .lead-img-wrap {
+      height: 92mm;
+    }
+    .unit-ks2_early_islamic_baghdad #page-6 .lead-img-wrap {
+      height: 92mm;
+    }
+    .unit-ks2_early_islamic_baghdad .d3-baghdad-map .d3-map-key {
+      gap: 3mm;
+      font-size: 9.5pt;
+    }
+    .unit-ks2_early_islamic_baghdad #page-3 .recto-body {
+      gap: 1.5mm;
+      margin: 2mm 0 2mm 0;
+    }
+    .unit-ks2_early_islamic_baghdad #page-3 .part-block {
+      gap: 1.4mm;
+    }
+    .unit-ks2_early_islamic_baghdad #page-3 .d3-map-svg-wrap {
+      height: 62mm;
+    }
+    .unit-ks2_early_islamic_baghdad #page-3 .story-p {
+      font-size: 12.5pt;
+      line-height: 1.44;
+      margin-bottom: 1.5mm;
+    }
+    .unit-ks2_early_islamic_baghdad #page-3 .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_early_islamic_baghdad #page-3 .portrait-media .side-img-wrap {
+      height: 58mm;
+    }
+    .unit-ks2_early_islamic_baghdad .has-two-photos .recto-body {
+      gap: 2.5mm;
+    }
+    .unit-ks2_early_islamic_baghdad .has-two-photos .part-block {
+      gap: 1.5mm;
+    }
+    .unit-ks2_early_islamic_baghdad .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_early_islamic_baghdad .has-two-photos .landscape-media .side-img-wrap {
+      height: 54mm;
+    }
+    .unit-ks2_early_islamic_baghdad .has-two-photos .portrait-media .side-img-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_early_islamic_baghdad #page-9 .showcase-feature {
+      width: 112mm;
+      margin: 0 auto;
+    }
+    .unit-ks2_early_islamic_baghdad .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 58mm;
+    }
+    .unit-ks2_early_islamic_baghdad .has-map-bottom .landscape-media .side-img-wrap {
+      height: 40mm;
+    }
+    
+
+    .d3-swatch-maya {
+      background: #bbf7d0;
+      border: 1.4px dashed #15803d;
+    }
+    .d3-swatch-maya-low {
+      background: #1d4ed8;
+      border: 1.2px solid #1e3a8a;
+    }
+    .d3-swatch-maya-high {
+      background: #b45309;
+      border: 1.2px solid #78350f;
+    }
+    .unit-ks2_maya_civilisation #page-2 .d3-map-svg-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_maya_civilisation #page-2 .lead-prose .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_maya_civilisation #page-2 .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .ng-banner-maya {
+      background: linear-gradient(90deg, #14532d 0%, #15803d 58%, #b45309 100%);
+    }
+    .my-body {
+      padding: 2mm 2.4mm;
+      background: #f0fdf4;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+    .my-tiles-row {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 1.5mm;
+    }
+    .my-num-tile {
+      background: #ffffff;
+      border: 1.2px solid #86efac;
+      border-radius: 5px;
+      padding: 1mm 0.8mm 0.8mm 0.8mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4mm;
+    }
+    .my-num-val {
+      background: #fef3c7;
+      border: 1px solid #d97706;
+      color: #78350f;
+      font-size: 9.8pt;
+      font-weight: 700;
+      padding: 0.2mm 2mm;
+      border-radius: 999px;
+      line-height: 1.15;
+    }
+    .my-info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm;
+    }
+    .my-info-box {
+      background: #ffffff;
+      border: 1.2px solid #cbd5e1;
+      border-left: 4px solid #15803d;
+      border-radius: 5px;
+      padding: 1.4mm 2mm;
+    }
+    .my-box-cal { border-left-color: #b45309; }
+    .my-info-hdr {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #14532d;
+      margin-bottom: 0.5mm;
+      line-height: 1.2;
+    }
+    .my-box-cal .my-info-hdr { color: #92400e; }
+    .my-info-txt {
+      font-size: 9.6pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .unit-ks2_maya_civilisation .words-spot-strip {
+      gap: 1.5mm;
+      padding: 1.35mm 2mm;
+    }
+    .unit-ks2_maya_civilisation .words-spot-hdr {
+      font-size: 8.3pt;
+    }
+    .unit-ks2_maya_civilisation .words-spot-ref {
+      font-size: 7.6pt;
+    }
+    .unit-ks2_maya_civilisation .words-spot-list {
+      gap: 1mm;
+      font-size: 8pt;
+    }
+    .unit-ks2_maya_civilisation .spot-pill {
+      padding: 0.7mm 1.45mm;
+    }
+    .unit-ks2_maya_civilisation #page-6 .lead-img-wrap {
+      height: 92mm;
+    }
+    .unit-ks2_maya_civilisation .has-two-photos .recto-body {
+      gap: 2.6mm;
+    }
+    .unit-ks2_maya_civilisation .has-two-photos .part-block {
+      gap: 1.6mm;
+    }
+    .unit-ks2_maya_civilisation .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_maya_civilisation .has-two-photos .landscape-media .side-img-wrap {
+      height: 55mm;
+    }
+    .unit-ks2_maya_civilisation .has-two-photos .portrait-media .side-img-wrap {
+      height: 75mm;
+    }
+    .unit-ks2_maya_civilisation #page-3 .story-p {
+      font-size: 12.5pt;
+      line-height: 1.45;
+      margin-bottom: 1.6mm;
+    }
+    .unit-ks2_maya_civilisation #page-3 .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_maya_civilisation #page-3 .landscape-media .side-img-wrap {
+      height: 48mm;
+    }
+    .unit-ks2_maya_civilisation #page-3 .showcase-tall .showcase-img-wrap {
+      height: 50mm;
+    }
+    .unit-ks2_maya_civilisation .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 66mm;
+    }
+    
+
+    .d3-swatch-benin-rain {
+      background: #bbf7d0;
+      border: 1.4px dashed #15803d;
+    }
+    .d3-swatch-benin-ng {
+      background: #fef3c7;
+      border: 1.2px solid #7c2d12;
+    }
+    .d3-key-line {
+      display: inline-block;
+      width: 5mm;
+      height: 0;
+      vertical-align: middle;
+    }
+    .unit-ks2_kingdom_of_benin #page-2 .d3-map-svg-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_kingdom_of_benin #page-2 .lead-prose .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_kingdom_of_benin #page-2 .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_kingdom_of_benin .words-spot-strip {
+      gap: 1.4mm;
+      padding: 1.35mm 2mm;
+    }
+    .unit-ks2_kingdom_of_benin .words-spot-hdr {
+      font-size: 8.2pt;
+    }
+    .unit-ks2_kingdom_of_benin .words-spot-ref {
+      font-size: 7.5pt;
+    }
+    .unit-ks2_kingdom_of_benin .words-spot-list {
+      gap: 0.9mm;
+      font-size: 7.9pt;
+    }
+    .unit-ks2_kingdom_of_benin .spot-pill {
+      padding: 0.65mm 1.3mm;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .story-p {
+      font-size: 12.55pt;
+      line-height: 1.47;
+      margin-bottom: 1.6mm;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .recto-body {
+      gap: 2.3mm;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .part-block {
+      gap: 1.4mm;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .landscape-media .side-img-wrap {
+      height: 52mm;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .portrait-media .side-img-wrap {
+      height: 60mm;
+    }
+    .unit-ks2_kingdom_of_benin .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 51mm;
+    }
+    
+
+    .d3-swatch-vic {
+      background: #fef3c7;
+      border: 1.2px solid #312e81;
+    }
+    .unit-ks2_victorian_britain #page-2 .d3-map-svg-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_victorian_britain #page-2 .lead-prose .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_victorian_britain #page-2 .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_victorian_britain .words-spot-strip {
+      gap: 1.2mm;
+      padding: 1.25mm 1.8mm;
+    }
+    .unit-ks2_victorian_britain .words-spot-hdr {
+      font-size: 8pt;
+    }
+    .unit-ks2_victorian_britain .words-spot-ref {
+      font-size: 7.3pt;
+    }
+    .unit-ks2_victorian_britain .words-spot-list {
+      gap: 0.75mm;
+      font-size: 7.45pt;
+    }
+    .unit-ks2_victorian_britain .spot-pill {
+      padding: 0.55mm 1.05mm;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .story-p {
+      font-size: 12.5pt;
+      line-height: 1.45;
+      margin-bottom: 1.4mm;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .recto-body {
+      gap: 2.1mm;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .part-block {
+      gap: 1.2mm;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .landscape-media .side-img-wrap {
+      height: 49mm;
+    }
+    .unit-ks2_victorian_britain .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 49mm;
+    }
+    
+
+    .d3-swatch-crime {
+      background: #fef3c7;
+      border: 1.2px solid #1e3a5f;
+    }
+    .unit-ks2_crime_and_punishment #page-2 .d3-map-svg-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_crime_and_punishment #page-2 .lead-prose .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_crime_and_punishment #page-2 .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_crime_and_punishment .words-spot-strip {
+      gap: 1.35mm;
+      padding: 1.3mm 1.9mm;
+    }
+    .unit-ks2_crime_and_punishment .words-spot-hdr {
+      font-size: 8.2pt;
+    }
+    .unit-ks2_crime_and_punishment .words-spot-ref {
+      font-size: 7.5pt;
+    }
+    .unit-ks2_crime_and_punishment .words-spot-list {
+      gap: 0.85mm;
+      font-size: 7.85pt;
+    }
+    .unit-ks2_crime_and_punishment .spot-pill {
+      padding: 0.65mm 1.25mm;
+    }
+    
+
+    .d3-swatch-local {
+      background: #ecfdf5;
+      border: 1.2px solid #166534;
+    }
+    .d3-swatch-danelaw {
+      background: #ede9fe;
+      border: 1.3px dashed #7c3aed;
+    }
+    .unit-ks2_local_history_detective #page-2 .d3-map-svg-wrap {
+      height: 70mm;
+    }
+    .unit-ks2_local_history_detective #page-2 .lead-prose .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_local_history_detective #page-2 .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_local_history_detective .words-spot-strip {
+      gap: 1.35mm;
+      padding: 1.3mm 1.9mm;
+    }
+    .unit-ks2_local_history_detective .words-spot-hdr {
+      font-size: 8.2pt;
+    }
+    .unit-ks2_local_history_detective .words-spot-ref {
+      font-size: 7.5pt;
+    }
+    .unit-ks2_local_history_detective .words-spot-list {
+      gap: 0.85mm;
+      font-size: 7.85pt;
+    }
+    .unit-ks2_local_history_detective .spot-pill {
+      padding: 0.65mm 1.25mm;
+    }
+    
+
+      .unit-ks2_ww2 .cover-title-block h1 { font-size: 22pt; }
+      .unit-ks2_ww2 .cover-subtitle { font-size: 11.4pt; }
+      .unit-ks2_ww2 .cover-hero-figure { overflow: hidden; }
+      .unit-ks2_ww2 .cover-hero-figure img { height: 55mm; transform: scale(1.04); transform-origin: center 55%; }
+      .unit-ks2_ww2 .cover-hero-cap { padding: 1.5mm 3mm; font-size: 9pt; }
+      .unit-ks2_ww2 .cover-enquiry-box { padding: 2mm 3.2mm; }
+      .unit-ks2_ww2 .cover-enquiry-label { font-size: 9.2pt; }
+      .unit-ks2_ww2 .cover-enquiry-text { font-size: 9.8pt; line-height: 1.3; }
+      .unit-ks2_ww2 .cover-toc-wrap { gap: 1.3mm; }
+      .unit-ks2_ww2 .toc-grid { grid-template-columns: repeat(3, 1fr); gap: 1.7mm; }
+      .unit-ks2_ww2 .toc-card { padding: 1.45mm 2.1mm; border-left-width: 3.5px; }
+      .unit-ks2_ww2 .toc-num { font-size: 8.2pt; }
+      .unit-ks2_ww2 .toc-pages { font-size: 8pt; padding: 0.5px 5px; }
+      .unit-ks2_ww2 .toc-title { font-size: 8.7pt; line-height: 1.18; }
+      .unit-ks2_ww2 .toc-date { font-size: 7.8pt; margin-top: 0.3mm; }
+      .unit-ks2_ww2 .toc-card-ref { background: var(--tb-tint); border-left-color: var(--tb-primary); }
+      .unit-ks2_ww2 .cover-ref-strip { padding: 1.4mm 2.8mm; font-size: 8.4pt; }
+      .unit-ks2_ww2 .part-block-lead { gap: 2.4mm; justify-content: space-between; }
+      .unit-ks2_ww2 .lead-feature, .unit-ks2_ww2 .lead-native-wrap { margin: 0; }
+      .unit-ks2_ww2 .lead-native-wrap .d3-map-svg-wrap { height: 73mm; }
+      .unit-ks2_ww2 .lead-img-wrap { height: 88mm; }
+      .unit-ks2_ww2 .lead-img-wrap.lead-img-contain { height: 82mm; }
+      .unit-ks2_ww2 .words-spot-strip { gap: 1.4mm; padding: 1.3mm 2mm; }
+      .unit-ks2_ww2 .words-spot-hdr { font-size: 8.3pt; }
+      .unit-ks2_ww2 .words-spot-ref { font-size: 7.7pt; }
+      .unit-ks2_ww2 .words-spot-list { gap: 1mm; font-size: 8.2pt; }
+      .unit-ks2_ww2 .spot-pill { padding: 0.7mm 1.5mm; }
+      .unit-ks2_ww2 .has-two-photos .recto-body { justify-content: space-between; gap: 2.8mm; }
+      .unit-ks2_ww2 .big-q-bridge { margin-top: 0; }
+      .unit-ks2_ww2 .split-row { align-items: center; }
+      .unit-ks2_ww2 .split-row-portrait { grid-template-columns: 112.5mm 68mm; }
+      .unit-ks2_ww2 .split-row-portrait-left { grid-template-columns: 68mm 112.5mm; }
+      .unit-ks2_ww2 .has-two-photos .portrait-media .side-img-wrap { height: 65mm; }
+      .unit-ks2_ww2 .has-two-photos .landscape-media .side-img-wrap { height: 63mm; }
+      .unit-ks2_ww2 .has-two-photos .showcase-tall .showcase-img-wrap { height: 64mm; }
+      .unit-ks2_ww2 #page-9 .split-row-img-left .side-img-wrap img {
+        object-position: 100% 38%;
+        transform: scale(1.22);
+        transform-origin: right center;
+      }
+    
   </style>
 </head>
 <body class="unit-ks2_ancient_egypt">
@@ -1542,7 +2201,7 @@
       </div>
 
       <figure class="cover-hero-figure">
-        <img src="/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg" alt="The Great Pyramids of Khufu, Khafre, and Menkaure rising above the desert plateau at Giza near Cairo." style="object-position: center 52%;" />
+        <img src="/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg" alt="The Great Pyramids of Khufu, Khafre, and Menkaure rising above the desert plateau at Giza near Cairo." style="object-position: center 55%;" />
         <figcaption class="cover-hero-cap">The Great Pyramids of Khufu, Khafre, and Menkaure rising above the desert plateau at Giza near Cairo.</figcaption>
       </figure>
 
@@ -1662,6 +2321,7 @@
         </div>
         <figcaption class="plate-caption">View from space near Luxor showing Egypt’s green Nile valley (Kemet, Black Land) beside dry desert cliffs (Deshret, Red Land).</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -1857,6 +2517,7 @@
         </div>
         <figcaption class="plate-caption">Pharaoh Djoser’s six-stepped Step Pyramid at Saqqara (c. 2670 BC), designed by Imhotep as the world’s first giant stone building.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2015,6 +2676,7 @@
       </div>
       <figcaption class="plate-caption">Key Stage 2 Egyptian Social Pyramid showing how power and population ran from the Pharaoh down to millions of peasant farmers.</figcaption>
     </figure></div>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2133,6 +2795,7 @@
         </div>
         <figcaption class="plate-caption">Golden sacred statue showing underworld ruler Osiris between magic goddess Isis and their falcon-headed son Horus.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2248,6 +2911,7 @@
         </div>
         <figcaption class="plate-caption">Pharaoh Hatshepsut’s sweeping terraced temple built beneath tall limestone cliffs at Deir el-Bahari near Thebes.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2363,6 +3027,7 @@
         </div>
         <figcaption class="plate-caption">High desert cliffs in the Valley of the Kings near Thebes, where New Kingdom pharaohs hid rock-cut tombs.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2443,7 +3108,7 @@
     </div>
   </div>
 
-  <!-- PAGE 14: HOW BRITAIN CHANGED + 6 QUICK PARTNER CHECKS -->
+  
   <div class="tb-page page-verso ref-page" data-page="14" id="page-14">
     <div class="tb-head">
       <span>The Big Picture • River to Empire</span>
@@ -2572,7 +3237,6 @@
     </div>
   </div>
 
-  <!-- PAGE 15: PICTURE WORD BANK (12 DUAL-CODED CARDS) -->
   <div class="tb-page page-recto ref-page" data-page="15" id="page-15">
     <div class="tb-head">
       <span>Illustrated Glossary</span>

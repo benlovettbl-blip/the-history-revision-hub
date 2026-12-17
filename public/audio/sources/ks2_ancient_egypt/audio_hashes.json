@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_6_sA": {
-      "hash": "4fd05d750e6beab1",
-      "bytes": 78668,
-      "voiceKey": "female_historian",
-      "badge": "1923 Photograph of Howard Carter…",
-      "updatedAt": "2026-11-27T00:20:59.377Z"
-    },
-    "lesson_6_sC": {
-      "hash": "7fb6e924e8cc190e",
-      "bytes": 74252,
-      "voiceKey": "female_historian",
-      "badge": "Silver Coin Stamped with Queen C…",
-      "updatedAt": "2026-11-27T00:20:59.717Z"
-    },
     "lesson_1_sA": {
       "hash": "52d38e0c5576a743",
       "bytes": 76748,
@@ -35,13 +21,6 @@
       "voiceKey": "female_historian",
       "badge": "Carved Diorite Statue of Pharaoh…",
       "updatedAt": "2026-11-27T00:21:01.613Z"
-    },
-    "lesson_3_sC": {
-      "hash": "c277d9c0f9d6977e",
-      "bytes": 75980,
-      "voiceKey": "female_historian",
-      "badge": "Glazed Blue Faience Senet Game B…",
-      "updatedAt": "2026-11-27T00:21:01.941Z"
     },
     "lesson_4_sA": {
       "hash": "d538551c1c09896a",
@@ -92,20 +71,6 @@
       "badge": "Ancient Egyptian Metal Stone-Wor…",
       "updatedAt": "2026-11-27T00:21:04.892Z"
     },
-    "lesson_3_sA": {
-      "hash": "5aefd8debc8c1c13",
-      "bytes": 85196,
-      "voiceKey": "male_historian",
-      "badge": "The Rosetta Stone Carved in Thre…",
-      "updatedAt": "2026-11-27T00:21:05.242Z"
-    },
-    "lesson_3_sB": {
-      "hash": "7d3e3461b50c7a67",
-      "bytes": 71564,
-      "voiceKey": "male_historian",
-      "badge": "Ancient Egyptian Medical Papyrus…",
-      "updatedAt": "2026-11-27T00:21:05.550Z"
-    },
     "lesson_4_sB": {
       "hash": "cfef353d63f12d86",
       "bytes": 70508,
@@ -120,12 +85,47 @@
       "badge": "Baked Clay Tablet of the Kadesh…",
       "updatedAt": "2026-11-27T00:21:06.138Z"
     },
-    "lesson_6_sB": {
+    "lesson_3_sA": {
+      "hash": "7d3e3461b50c7a67",
+      "bytes": 71564,
+      "voiceKey": "male_historian",
+      "badge": "Ancient Egyptian Medical Papyrus…",
+      "updatedAt": "2026-11-27T00:21:05.550Z"
+    },
+    "lesson_3_sB": {
+      "hash": "c277d9c0f9d6977e",
+      "bytes": 75980,
+      "voiceKey": "female_historian",
+      "badge": "Glazed Blue Faience Senet Game B…",
+      "updatedAt": "2026-11-27T00:21:01.941Z"
+    },
+    "lesson_3_sC": {
+      "hash": "5aefd8debc8c1c13",
+      "bytes": 85196,
+      "voiceKey": "male_historian",
+      "badge": "The Rosetta Stone Carved in Thre…",
+      "updatedAt": "2026-11-27T00:21:05.242Z"
+    },
+    "lesson_6_sA": {
       "hash": "fdf686d37367c5cd",
       "bytes": 82508,
       "voiceKey": "male_historian",
       "badge": "Tutankhamun’s Gilded Wooden Thro…",
       "updatedAt": "2026-11-27T00:21:06.432Z"
+    },
+    "lesson_6_sB": {
+      "hash": "7fb6e924e8cc190e",
+      "bytes": 74252,
+      "voiceKey": "female_historian",
+      "badge": "Silver Coin Stamped with Queen C…",
+      "updatedAt": "2026-11-27T00:20:59.717Z"
+    },
+    "lesson_6_sC": {
+      "hash": "4fd05d750e6beab1",
+      "bytes": 78668,
+      "voiceKey": "female_historian",
+      "badge": "1923 Photograph of Howard Carter…",
+      "updatedAt": "2026-11-27T00:20:59.377Z"
     }
   }
 }

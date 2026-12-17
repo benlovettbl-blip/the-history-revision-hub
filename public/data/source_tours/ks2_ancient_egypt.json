@@ -6,12 +6,12 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice KS2 Storyteller Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:19)",
+      "ctaLabel": "Unit Trailer \u00b7 The Big Story (1:19)",
       "matchSourceIds": [
         "ks2_ancient_egypt_unit_cover"
       ],
-      "title": "Ancient Egypt — The Big Story (c. 3500–30 BC)",
-      "eyebrow": "KS2 HISTORY DETECTIVES • ANCIENT EGYPT",
+      "title": "Ancient Egypt \u2014 The Big Story (c. 3500\u201330 BC)",
+      "eyebrow": "KS2 HISTORY DETECTIVES \u2022 ANCIENT EGYPT",
       "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
       "audio": "/audio/source_tours/ks2_ancient_egypt_unit_cover_voice.mp3",
       "audioHash": "17f23c9bf4cd",
@@ -20,19 +20,19 @@
       "credit": "Archival site photography & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), NASA Earth Observatory (Public Domain), Howard Carter / Griffith Institute & Historic Temple Sites (CC BY-SA)",
       "durationSec": 79.1,
       "openingTitle": {
-        "eyebrow": "KS2 HISTORY • c. 3500–30 BC",
+        "eyebrow": "KS2 HISTORY \u2022 c. 3500\u201330 BC",
         "title": "Ancient Egypt",
         "subtitle": "How did one desert river keep a kingdom thriving for three thousand years?"
       },
       "closingTitle": {
-        "eyebrow": "ANCIENT EGYPT • c. 3500–30 BC",
-        "title": "Who truly built Ancient Egypt’s wonder—mighty pharaohs, or everyday hands?",
-        "tagline": "Six Enquiries • c. 3500–30 BC • Look Closer"
+        "eyebrow": "ANCIENT EGYPT \u2022 c. 3500\u201330 BC",
+        "title": "Who truly built Ancient Egypt\u2019s wonder\u2014mighty pharaohs, or everyday hands?",
+        "tagline": "Six Enquiries \u2022 c. 3500\u201330 BC \u2022 Look Closer"
       },
       "endDilemma": {
-        "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
-        "question": "Before we open Enquiry 1: What really kept Ancient Egypt strong for three thousand years—powerful pharaohs and vast temples, or everyday farmers, scribes, and craftspeople?",
-        "tip": "Pick one temple scene or ancient clue you just spotted and tell your partner your first detective guess—then investigate all six enquiries.",
+        "eyebrow": "UNIT LAUNCH \u2022 60-SECOND PARTNER TALK",
+        "question": "Before we open Enquiry 1: What really kept Ancient Egypt strong for three thousand years\u2014powerful pharaohs and vast temples, or everyday farmers, scribes, and craftspeople?",
+        "tip": "Pick one temple scene or ancient clue you just spotted and tell your partner your first detective guess\u2014then investigate all six enquiries.",
         "bookendNote": "Start of unit: share your first detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
         "museumCta": {
           "unitId": "ks2_ancient_egypt",
@@ -67,7 +67,7 @@
           {
             "index": 5,
             "num": "6",
-            "title": "Tutankhamun’s Tomb & Cleopatra VII"
+            "title": "Tutankhamun\u2019s Tomb & Cleopatra VII"
           }
         ]
       },
@@ -75,7 +75,7 @@
         {
           "id": "b1",
           "label": "1. Riddle of Giza",
-          "eraBadge": "ANCIENT EGYPT • c. 2550 BC",
+          "eraBadge": "ANCIENT EGYPT \u2022 c. 2550 BC",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
@@ -93,8 +93,8 @@
         },
         {
           "id": "b2",
-          "label": "2. Builder’s Mallet",
-          "eraBadge": "OLD KINGDOM • c. 2500 BC",
+          "label": "2. Builder\u2019s Mallet",
+          "eraBadge": "OLD KINGDOM \u2022 c. 2500 BC",
           "speaker": "Detective",
           "voiceKey": "ks2_storyteller_male",
           "image": "/images/ks2_ancient_egypt/museum/museum_02_old_kingdom_mallet_met_cc0.jpg",
@@ -109,12 +109,12 @@
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "No gold crown sits here—just this worn wooden mallet. Whose blistered hands swung it every morning?"
+          "subtitle": "No gold crown sits here\u2014just this worn wooden mallet. Whose blistered hands swung it every morning?"
         },
         {
           "id": "b3",
           "label": "3. Gift of the Nile",
-          "eraBadge": "NILE RIVER • c. 3500 BC",
+          "eraBadge": "NILE RIVER \u2022 c. 3500 BC",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
@@ -134,7 +134,7 @@
         {
           "id": "b4",
           "label": "4. Scribes & Ink",
-          "eraBadge": "SCRIBES & INK • c. 1000 BC",
+          "eraBadge": "SCRIBES & INK \u2022 c. 1000 BC",
           "speaker": "Detective",
           "voiceKey": "ks2_storyteller_male",
           "image": "/images/ks2_ancient_egypt/museum/museum_03_scribe_palette_brushes_met_cc0.jpg",
@@ -153,8 +153,8 @@
         },
         {
           "id": "b5",
-          "label": "5. Hatshepsut’s Reign",
-          "eraBadge": "NEW KINGDOM • c. 1473–1213 BC",
+          "label": "5. Hatshepsut\u2019s Reign",
+          "eraBadge": "NEW KINGDOM \u2022 c. 1473\u20131213 BC",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
@@ -174,7 +174,7 @@
         {
           "id": "b6",
           "label": "6. Dried Flowers",
-          "eraBadge": "TUTANKHAMUN • c. 1323 BC",
+          "eraBadge": "TUTANKHAMUN \u2022 c. 1323 BC",
           "speaker": "Detective",
           "voiceKey": "ks2_storyteller_male",
           "image": "/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg",
@@ -190,12 +190,12 @@
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Even dried flowers from Tutankhamun’s funeral collar tell detectives the exact season the boy king was buried."
+          "subtitle": "Even dried flowers from Tutankhamun\u2019s funeral collar tell detectives the exact season the boy king was buried."
         },
         {
           "id": "b7",
           "label": "7. The Big Question",
-          "eraBadge": "NILE TO PYRAMIDS • LOOK CLOSER",
+          "eraBadge": "NILE TO PYRAMIDS \u2022 LOOK CLOSER",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
@@ -211,23 +211,23 @@
           "scale": 1,
           "originX": 50,
           "originY": 48,
-          "subtitle": "So what kept Ancient Egypt thriving for three thousand years—famous pharaohs, or Nile farmers, builders, and scribes? Open your notebook and investigate!"
+          "subtitle": "So what kept Ancient Egypt thriving for three thousand years\u2014famous pharaohs, or Nile farmers, builders, and scribes? Open your notebook and investigate!"
         }
       ]
     },
     "ks2_egypt_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Almost all of Egypt is empty desert except one thin green ribbon. What do you guess life was like there — and what might happen if the river ever failed to flood?",
+      "watchQuestion": "Almost all of Egypt is empty desert except one thin green ribbon. What do you guess life was like there \u2014 and what might happen if the river ever failed to flood?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_1_banner"
       ],
-      "title": "Egypt From Space — Green River, Golden Desert",
-      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • THE RIVER NILE",
+      "title": "Egypt From Space \u2014 Green River, Golden Desert",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER \u2022 THE RIVER NILE",
       "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l1_banner.mp3",
-      "credit": "International Space Station Crew Earth Observation Photograph of the Nile Delta, Sinai, and Sahara Desert • NASA Johnson Space Center / Wikimedia Commons (Public Domain)",
+      "credit": "International Space Station Crew Earth Observation Photograph of the Nile Delta, Sinai, and Sahara Desert \u2022 NASA Johnson Space Center / Wikimedia Commons (Public Domain)",
       "durationSec": 26.7,
       "beats": [
         {
@@ -267,11 +267,11 @@
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_1_cameo"
       ],
-      "title": "King Narmer’s Royal Sandal-Bearer (c. 3100 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE • HIERAKONPOLIS, c. 3100 BC",
+      "title": "King Narmer\u2019s Royal Sandal-Bearer (c. 3100 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 HIERAKONPOLIS, c. 3100 BC",
       "image": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l1_cameo.mp3",
-      "credit": "Detail of the Royal Sandal-Bearer on the Carved Siltstone Narmer Palette, from Hierakonpolis (c. 3100 BC) • Egyptian Museum, Cairo / Wikimedia Commons (Public Domain)",
+      "credit": "Detail of the Royal Sandal-Bearer on the Carved Siltstone Narmer Palette, from Hierakonpolis (c. 3100 BC) \u2022 Egyptian Museum, Cairo / Wikimedia Commons (Public Domain)",
       "durationSec": 24.2,
       "beats": [
         {
@@ -281,11 +281,11 @@
           "scale": 2.05,
           "originX": 22,
           "originY": 14,
-          "subtitle": "Look closely at this five-thousand-year-old green stone carving! That star flower shows this man served Egypt’s newly united ruler, King Narmer."
+          "subtitle": "Look closely at this five-thousand-year-old green stone carving! That star flower shows this man served Egypt\u2019s newly united ruler, King Narmer."
         },
         {
           "id": "b2",
-          "label": "2. The King’s Sandals",
+          "label": "2. The King\u2019s Sandals",
           "startSec": 9.7,
           "scale": 2.1,
           "originX": 74,
@@ -299,7 +299,7 @@
           "scale": 2.1,
           "originX": 20,
           "originY": 64,
-          "subtitle": "His other hand holds a little water pot to wash the pharaoh’s bare feet on holy ground!"
+          "subtitle": "His other hand holds a little water pot to wash the pharaoh\u2019s bare feet on holy ground!"
         }
       ],
       "targetStage": 3,
@@ -309,7 +309,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "watchQuestion": {
-        "watchCue": "Notice the gardener’s bare feet, his water lever, and his collared dog.",
+        "watchCue": "Notice the gardener\u2019s bare feet, his water lever, and his collared dog.",
         "question": "Why would a rich tomb owner want paintings of hard garden work and ordinary pets inside his burial chamber?"
       },
       "matchSourceIds": [
@@ -319,11 +319,11 @@
         "ipuy_shaduf_garden_painting"
       ],
       "title": "Tomb Painting of an Egyptian Shaduf Gardener (c. 1250 BC)",
-      "eyebrow": "GUIDED OBJECT TOUR • DEIR EL-MEDINA, THEBES",
+      "eyebrow": "GUIDED OBJECT TOUR \u2022 DEIR EL-MEDINA, THEBES",
       "image": "/units/ks2_ancient_egypt/assets/ipuy_shaduf_garden_painting.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l1_src.mp3",
-      "credit": "Facsimile by Norman de Garis Davies of Gardener Using a Shaduf, Tomb of Ipuy (TT217), Deir el-Medina, West Bank of Thebes • Metropolitan Museum of Art / Wikimedia Commons (Public Domain)",
-      "durationSec": 25.1,
+      "credit": "Facsimile by Norman de Garis Davies of Gardener Using a Shaduf, Tomb of Ipuy (TT217), Deir el-Medina, West Bank of Thebes \u2022 Metropolitan Museum of Art / Wikimedia Commons (Public Domain)",
+      "durationSec": 20.3,
       "beats": [
         {
           "id": "b1",
@@ -337,37 +337,37 @@
         {
           "id": "b2",
           "label": "2. Bucket and Flowers",
-          "startSec": 9.1,
+          "startSec": 7.8,
           "scale": 2.1,
           "originX": 43,
           "originY": 78,
-          "subtitle": "His pointed clay bucket dips into a fish-filled canal beside bright blue lotus flowers and fruit trees."
+          "subtitle": "His pointed clay bucket dips into a lotus-filled canal beside bright blue flowers and fruit trees."
         },
         {
           "id": "b3",
           "label": "3. Spot the Pet Dog!",
-          "startSec": 16.6,
+          "startSec": 13.7,
           "scale": 2.2,
           "originX": 72,
           "originY": 75,
           "subtitle": "Look right behind his heels! His little brown dog wears a smart white collar while keeping him company."
         }
       ],
-      "audioHash": "0242f7987c25"
+      "audioHash": "be76fce5f515"
     },
     "ks2_egypt_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "The Sphinx was carved straight out of solid cliff rock with no modern machines. What does a monument this huge tell us about a pharaoh’s power?",
+      "watchQuestion": "The Sphinx was carved straight out of solid cliff rock with no modern machines. What does a monument this huge tell us about a pharaoh\u2019s power?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_2_banner"
       ],
       "title": "The Great Sphinx Standing Guard at Giza (c. 2520 BC)",
-      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • GIZA PLATEAU",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER \u2022 GIZA PLATEAU",
       "image": "/units/ks2_ancient_egypt/assets/great_sphinx_giza_khafre.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l2_banner.mp3",
-      "credit": "The Great Sphinx and Pyramid at Giza (c. 2520 BC) • Photograph via Wikimedia Commons (Public Domain)",
+      "credit": "The Great Sphinx and Pyramid at Giza (c. 2520 BC) \u2022 Photograph via Wikimedia Commons (Public Domain)",
       "durationSec": 30.9,
       "beats": [
         {
@@ -377,7 +377,7 @@
           "scale": 2.05,
           "originX": 50,
           "originY": 25,
-          "subtitle": "Step onto sunlit Giza! Wearing a striped royal headdress, Pharaoh Khafre’s stone face stares out across the sand."
+          "subtitle": "Step onto sunlit Giza! Wearing a striped royal headdress, Pharaoh Khafre\u2019s stone face stares out across the sand."
         },
         {
           "id": "b2",
@@ -404,8 +404,8 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "watchQuestion": {
-        "watchCue": "Look behind the king’s head and down along the throne’s side.",
-        "question": "What message did placing a protective sky-god right behind the pharaoh’s head send to anyone entering his Giza temple?"
+        "watchCue": "Look behind the king\u2019s head and down along the throne\u2019s side.",
+        "question": "What message did placing a protective sky-god right behind the pharaoh\u2019s head send to anyone entering his Giza temple?"
       },
       "matchSourceIds": [
         "ks2_ancient_egypt_l2_src_c"
@@ -414,10 +414,10 @@
         "seated_statue_pharaoh_khafre"
       ],
       "title": "Diorite Statue of Pharaoh Khafre and the Horus Falcon (c. 2520 BC)",
-      "eyebrow": "GUIDED OBJECT TOUR • VALLEY TEMPLE OF GIZA",
+      "eyebrow": "GUIDED OBJECT TOUR \u2022 VALLEY TEMPLE OF GIZA",
       "image": "/units/ks2_ancient_egypt/assets/seated_statue_pharaoh_khafre.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l2_src.mp3",
-      "credit": "Seated Gneiss/Diorite Statue of Pharaoh Khafre Protected by Horus, from the Valley Temple at Giza (c. 2520 BC) • Egyptian Museum, Cairo, CG 14 / Wikimedia Commons (Public Domain)",
+      "credit": "Seated Gneiss/Diorite Statue of Pharaoh Khafre Protected by Horus, from the Valley Temple at Giza (c. 2520 BC) \u2022 Egyptian Museum, Cairo, CG 14 / Wikimedia Commons (Public Domain)",
       "durationSec": 29.8,
       "beats": [
         {
@@ -427,7 +427,7 @@
           "scale": 2.2,
           "originX": 33,
           "originY": 14,
-          "subtitle": "Peek behind Pharaoh Khafre’s striped royal headdress! The sky-god Horus perches there as a stone falcon, wrapping wings around his neck."
+          "subtitle": "Peek behind Pharaoh Khafre\u2019s striped royal headdress! The sky-god Horus perches there as a stone falcon, wrapping wings around his neck."
         },
         {
           "id": "b2",
@@ -436,7 +436,7 @@
           "scale": 1.95,
           "originX": 46,
           "originY": 38,
-          "subtitle": "Craftworkers polished this super-hard dark stone until it shone like glass inside Khafre’s Giza temple."
+          "subtitle": "Craftworkers polished this super-hard dark stone until it shone like glass inside Khafre\u2019s Giza temple."
         },
         {
           "id": "b3",
@@ -459,10 +459,10 @@
         "ks2_ancient_egypt_lesson_3_banner"
       ],
       "title": "Giant Carved Columns at Karnak Temple (c. 1290 BC)",
-      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • KARNAK, THEBES",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER \u2022 KARNAK, THEBES",
       "image": "/images/upgraded/ks2-world/egypt_l3_banner_karnak_panorama.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l3_banner.mp3",
-      "credit": "Great Hypostyle Hall Sandstone Columns Carved in Sunken Relief Hieroglyphs, Karnak Temple Complex, Luxor • Wikimedia Commons (Public Domain)",
+      "credit": "Great Hypostyle Hall Sandstone Columns Carved in Sunken Relief Hieroglyphs, Karnak Temple Complex, Luxor \u2022 Wikimedia Commons (Public Domain)",
       "durationSec": 31.3,
       "beats": [
         {
@@ -481,7 +481,7 @@
           "scale": 2.1,
           "originX": 56,
           "originY": 24,
-          "subtitle": "Every inch is chiselled with sacred hieroglyphs, including oval rings called cartouches protecting the pharaoh’s royal name."
+          "subtitle": "Every inch is chiselled with sacred hieroglyphs, including oval rings called cartouches protecting the pharaoh\u2019s royal name."
         },
         {
           "id": "b3",
@@ -503,10 +503,10 @@
         "ks2_ancient_egypt_lesson_3_cameo"
       ],
       "title": "The Rosetta Stone Carved in Three Scripts (196 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE • RASHID (ROSETTA), 196 BC",
+      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 RASHID (ROSETTA), 196 BC",
       "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l3_cameo.mp3",
-      "credit": "The Rosetta Stone (Granodiorite Decree of King Ptolemy V, 196 BC) • British Museum, London, EA24 / Photograph © Hans Hillewaert, CC BY-SA 4.0",
+      "credit": "The Rosetta Stone (Granodiorite Decree of King Ptolemy V, 196 BC) \u2022 British Museum, London, EA24 / Photograph \u00a9 Hans Hillewaert, CC BY-SA 4.0",
       "durationSec": 29.2,
       "beats": [
         {
@@ -534,7 +534,7 @@
           "scale": 2.05,
           "originX": 52,
           "originY": 76,
-          "subtitle": "At the bottom sit Ancient Greek capital letters. Because scholars still knew Greek, they finally unlocked Egypt’s lost writing!"
+          "subtitle": "At the bottom sit Ancient Greek capital letters. Because scholars still knew Greek, they finally unlocked Egypt\u2019s lost writing!"
         }
       ],
       "targetStage": 3,
@@ -548,16 +548,16 @@
         "question": "Boards like this were buried inside Egyptian tombs as well as played in homes. Why might families pack a game for eternity?"
       },
       "matchSourceIds": [
-        "ks2_ancient_egypt_l3_src_c"
+        "ks2_ancient_egypt_l3_src_b"
       ],
       "matchImageSubstrings": [
         "egypt_l3_srcc_senet_board_amenhotep_iii"
       ],
       "title": "Glazed Blue Faience Senet Board Game (c. 1390 BC)",
-      "eyebrow": "GUIDED OBJECT TOUR • THEBES, c. 1390 BC",
+      "eyebrow": "GUIDED OBJECT TOUR \u2022 THEBES, c. 1390 BC",
       "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l3_src.mp3",
-      "credit": "Glazed Blue Faience Senet Game Board Inscribed for Pharaoh Amenhotep III (c. 1390 BC) • Brooklyn Museum, Charles Edwin Wilbour Fund, 49.56 / Wikimedia Commons (CC BY 3.0)",
+      "credit": "Glazed Blue Faience Senet Game Board Inscribed for Pharaoh Amenhotep III (c. 1390 BC) \u2022 Brooklyn Museum, Charles Edwin Wilbour Fund, 49.56 / Wikimedia Commons (CC BY 3.0)",
       "durationSec": 26.3,
       "beats": [
         {
@@ -593,16 +593,16 @@
     "ks2_egypt_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Hunefer’s heart had to balance a tiny ostrich feather before Anubis and Ammit. What does this scene suggest Egyptians believed happened after death?",
+      "watchQuestion": "Hunefer\u2019s heart had to balance a tiny ostrich feather before Anubis and Ammit. What does this scene suggest Egyptians believed happened after death?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_4_banner"
       ],
-      "title": "Weighing Hunefer’s Heart in the Underworld (c. 1275 BC)",
-      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • BOOK OF THE DEAD",
+      "title": "Weighing Hunefer\u2019s Heart in the Underworld (c. 1275 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER \u2022 BOOK OF THE DEAD",
       "image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l4_banner.mp3",
-      "credit": "Judgement of Hunefer Before Osiris, Painted Papyrus Book of the Dead of Hunefer (c. 1275 BC) • British Museum, London, EA9901,3 / Wikimedia Commons (Public Domain)",
+      "credit": "Judgement of Hunefer Before Osiris, Painted Papyrus Book of the Dead of Hunefer (c. 1275 BC) \u2022 British Museum, London, EA9901,3 / Wikimedia Commons (Public Domain)",
       "durationSec": 28.9,
       "beats": [
         {
@@ -612,7 +612,7 @@
           "scale": 2.1,
           "originX": 28,
           "originY": 66,
-          "subtitle": "Hold your breath inside the Hall of Truth! Jackal-headed Anubis tests royal scribe Hunefer’s heart against one tiny ostrich feather."
+          "subtitle": "Hold your breath inside the Hall of Truth! Jackal-headed Anubis tests royal scribe Hunefer\u2019s heart against one tiny ostrich feather."
         },
         {
           "id": "b2",
@@ -630,7 +630,7 @@
           "scale": 2,
           "originX": 82,
           "originY": 56,
-          "subtitle": "Hunefer passes the test! On the right, green-skinned Osiris welcomes him into Egypt’s peaceful afterlife."
+          "subtitle": "Hunefer passes the test! On the right, green-skinned Osiris welcomes him into Egypt\u2019s peaceful afterlife."
         }
       ],
       "audioHash": "374fdd0cb22e"
@@ -642,11 +642,11 @@
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_4_cameo"
       ],
-      "title": "Gilded Bronze Statue of Jackal-Headed Anubis (c. 664–332 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE • GUARDIAN OF TOMBS",
+      "title": "Gilded Bronze Statue of Jackal-Headed Anubis (c. 664\u2013332 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 GUARDIAN OF TOMBS",
       "image": "/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l4_cameo.mp3",
-      "credit": "Bronze Group Statue of Jackal-Headed Anubis Inlaid With Gold Before a Kneeling Worshipper • Walters Art Museum, Baltimore, 54.400 / Wikimedia Commons (CC0 Public Domain)",
+      "credit": "Bronze Group Statue of Jackal-Headed Anubis Inlaid With Gold Before a Kneeling Worshipper \u2022 Walters Art Museum, Baltimore, 54.400 / Wikimedia Commons (CC0 Public Domain)",
       "durationSec": 29.8,
       "beats": [
         {
@@ -656,7 +656,7 @@
           "scale": 2.1,
           "originX": 31,
           "originY": 24,
-          "subtitle": "Why give the mummy-god a wild jackal’s head? Desert jackals prowled around graveyards, so Egyptians hoped Anubis would guard tombs instead!"
+          "subtitle": "Why give the mummy-god a wild jackal\u2019s head? Desert jackals prowled around graveyards, so Egyptians hoped Anubis would guard tombs instead!"
         },
         {
           "id": "b2",
@@ -694,10 +694,10 @@
         "blue_faience_shabti_servants"
       ],
       "title": "Bright-Blue Glazed Shabti Servant Figurine (c. 1100 BC)",
-      "eyebrow": "GUIDED OBJECT TOUR • TOMB HELPER FOR ETERNITY",
+      "eyebrow": "GUIDED OBJECT TOUR \u2022 TOMB HELPER FOR ETERNITY",
       "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l4_src.mp3",
-      "credit": "Turquoise-Blue Glazed Faience Shabti Servant Figurine Painted With Black Ink Hieroglyphs (New Kingdom / Third Intermediate Period) • Walters Art Museum / Wikimedia Commons (CC0 Public Domain)",
+      "credit": "Turquoise-Blue Glazed Faience Shabti Servant Figurine Painted With Black Ink Hieroglyphs (New Kingdom / Third Intermediate Period) \u2022 Walters Art Museum / Wikimedia Commons (CC0 Public Domain)",
       "durationSec": 29.9,
       "beats": [
         {
@@ -739,10 +739,10 @@
         "ks2_ancient_egypt_lesson_5_banner"
       ],
       "title": "Giant Cliff Statues of Ramesses II at Abu Simbel (c. 1264 BC)",
-      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • NUBIA, SOUTHERN EGYPT",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER \u2022 NUBIA, SOUTHERN EGYPT",
       "image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l5_banner.mp3",
-      "credit": "Colossal Rock-Cut Facade of the Great Temple of Pharaoh Ramesses II at Abu Simbel (c. 1264 BC) • Wikimedia Commons (Public Domain)",
+      "credit": "Colossal Rock-Cut Facade of the Great Temple of Pharaoh Ramesses II at Abu Simbel (c. 1264 BC) \u2022 Wikimedia Commons (Public Domain)",
       "durationSec": 31.5,
       "beats": [
         {
@@ -761,7 +761,7 @@
           "scale": 2.05,
           "originX": 35,
           "originY": 78,
-          "subtitle": "Spot the giant stone head resting in the sand below! An ancient earthquake shook the second statue’s shoulders down."
+          "subtitle": "Spot the giant stone head resting in the sand below! An ancient earthquake shook the second statue\u2019s shoulders down."
         },
         {
           "id": "b3",
@@ -770,7 +770,7 @@
           "scale": 2.1,
           "originX": 55,
           "originY": 64,
-          "subtitle": "Tucked beside the king’s huge shins stand smaller statues of Queen Nefertari. How did Egypt’s greatest rulers show their power?"
+          "subtitle": "Tucked beside the king\u2019s huge shins stand smaller statues of Queen Nefertari. How did Egypt\u2019s greatest rulers show their power?"
         }
       ],
       "audioHash": "a3b66b7cc168"
@@ -783,10 +783,10 @@
         "ks2_ancient_egypt_lesson_5_cameo"
       ],
       "title": "Painted Limestone Bust of Queen Nefertiti (c. 1345 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE • AMARNA SCULPTOR’S WORKSHOP",
+      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 AMARNA SCULPTOR\u2019S WORKSHOP",
       "image": "/units/ks2_ancient_egypt/assets/queen_nefertiti_painted_bust.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l5_cameo.mp3",
-      "credit": "Royal Sculptor Thutmose, Painted Limestone and Stucco Bust of Queen Nefertiti, from Amarna (c. 1345 BC) • Neues Museum, Berlin / Photograph by Philip Pikart, CC BY-SA 3.0",
+      "credit": "Royal Sculptor Thutmose, Painted Limestone and Stucco Bust of Queen Nefertiti, from Amarna (c. 1345 BC) \u2022 Neues Museum, Berlin / Photograph by Philip Pikart, CC BY-SA 3.0",
       "durationSec": 28.8,
       "beats": [
         {
@@ -825,7 +825,7 @@
       "voice": "British Female Historian",
       "watchQuestion": {
         "watchCue": "Compare the face with the headdress and the clothes carved below.",
-        "question": "Why might a female ruler choose to be carved wearing a king’s striped headdress and short kilt rather than queenly robes?"
+        "question": "Why might a female ruler choose to be carved wearing a king\u2019s striped headdress and short kilt rather than queenly robes?"
       },
       "matchSourceIds": [
         "ks2_ancient_egypt_l5_src_a"
@@ -834,20 +834,20 @@
         "queen_hatshepsut_granite_sphinx"
       ],
       "title": "Seated Limestone Statue of Female Pharaoh Hatshepsut (c. 1470 BC)",
-      "eyebrow": "GUIDED OBJECT TOUR • DEIR EL-BAHARI, THEBES",
+      "eyebrow": "GUIDED OBJECT TOUR \u2022 DEIR EL-BAHARI, THEBES",
       "image": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l5_src.mp3",
-      "credit": "Seated Indurated Limestone Statue of Female Pharaoh Hatshepsut, from Deir el-Bahari, Thebes (c. 1479–1458 BC) • Metropolitan Museum of Art, New York, 29.3.2 (CC0 Public Domain)",
+      "credit": "Seated Indurated Limestone Statue of Female Pharaoh Hatshepsut, from Deir el-Bahari, Thebes (c. 1479\u20131458 BC) \u2022 Metropolitan Museum of Art, New York, 29.3.2 (CC0 Public Domain)",
       "durationSec": 27.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. A Woman Wearing the King’s Cloth",
+          "label": "1. A Woman Wearing the King\u2019s Cloth",
           "startSec": 0,
           "scale": 2.15,
           "originX": 58,
           "originY": 15,
-          "subtitle": "Meet Hatshepsut, the bold queen who crowned herself full pharaoh! Notice her delicate face framed by a king’s striped headdress."
+          "subtitle": "Meet Hatshepsut, the bold queen who crowned herself full pharaoh! Notice her delicate face framed by a king\u2019s striped headdress."
         },
         {
           "id": "b2",
@@ -856,7 +856,7 @@
           "scale": 2.05,
           "originX": 55,
           "originY": 38,
-          "subtitle": "Rather than a queen’s long dress, the sculptor dressed her in a traditional ruler’s short pleated kilt."
+          "subtitle": "Rather than a queen\u2019s long dress, the sculptor dressed her in a traditional ruler\u2019s short pleated kilt."
         },
         {
           "id": "b3",
@@ -879,15 +879,15 @@
         "ks2_ancient_egypt_lesson_6_banner"
       ],
       "title": "Secret Cliffs of the Valley of the Kings, Luxor",
-      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • WEST BANK OF THEBES",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER \u2022 WEST BANK OF THEBES",
       "image": "/images/upgraded/ks2-world/egypt_l6_banner_valley_of_the_kings.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l6_banner.mp3",
-      "credit": "Limestone Cliffs and Natural Pyramid Peak (el-Qurn) in the Valley of the Kings, West Bank of Luxor • Photograph by Marc Ryckaert, CC BY 3.0",
+      "credit": "Limestone Cliffs and Natural Pyramid Peak (el-Qurn) in the Valley of the Kings, West Bank of Luxor \u2022 Photograph by Marc Ryckaert, CC BY 3.0",
       "durationSec": 29.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Nature’s Giant Pyramid",
+          "label": "1. Nature\u2019s Giant Pyramid",
           "startSec": 0,
           "scale": 1.95,
           "originX": 80,
@@ -901,7 +901,7 @@
           "scale": 2,
           "originX": 48,
           "originY": 44,
-          "subtitle": "After thieves raided Giza’s pyramids, later pharaohs tunnelled secret royal tombs deep inside these baking limestone cliffs."
+          "subtitle": "After thieves raided Giza\u2019s pyramids, later pharaohs tunnelled secret royal tombs deep inside these baking limestone cliffs."
         },
         {
           "id": "b3",
@@ -910,7 +910,7 @@
           "scale": 2.05,
           "originX": 62,
           "originY": 72,
-          "subtitle": "Rock chippings hid one young boy-king’s doorway for over three thousand years. Ready to step inside Tutankhamun’s tomb?"
+          "subtitle": "Rock chippings hid one young boy-king\u2019s doorway for over three thousand years. Ready to step inside Tutankhamun\u2019s tomb?"
         }
       ],
       "audioHash": "ad989430dd4b"
@@ -923,10 +923,10 @@
         "ks2_ancient_egypt_lesson_6_cameo"
       ],
       "title": "Solid Gold Funerary Mask of Boy-Pharaoh Tutankhamun (c. 1323 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE • TOMB KV62, VALLEY OF THE KINGS",
+      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 TOMB KV62, VALLEY OF THE KINGS",
       "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_death_mask.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l6_cameo.mp3",
-      "credit": "Solid Gold and Lapis Lazuli Funerary Mask of Pharaoh Tutankhamun, from Tomb KV62 (c. 1323 BC) • Photograph by Roland Unger / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Solid Gold and Lapis Lazuli Funerary Mask of Pharaoh Tutankhamun, from Tomb KV62 (c. 1323 BC) \u2022 Photograph by Roland Unger / Wikimedia Commons (CC BY-SA 3.0)",
       "durationSec": 27.1,
       "beats": [
         {
@@ -936,7 +936,7 @@
           "scale": 2.2,
           "originX": 50,
           "originY": 12,
-          "subtitle": "Spot the vulture and cobra perched side by side on Tutankhamun’s brow! Together they guarded both halves of united Egypt."
+          "subtitle": "Spot the vulture and cobra perched side by side on Tutankhamun\u2019s brow! Together they guarded both halves of united Egypt."
         },
         {
           "id": "b2",
@@ -945,7 +945,7 @@
           "scale": 2,
           "originX": 50,
           "originY": 32,
-          "subtitle": "Royal goldsmiths beat solid gold and inlaid deep-blue lapis lazuli stone to protect the nineteen-year-old king’s mummy."
+          "subtitle": "Royal goldsmiths beat solid gold and inlaid deep-blue lapis lazuli stone to protect the nineteen-year-old king\u2019s mummy."
         },
         {
           "id": "b3",
@@ -968,16 +968,16 @@
         "question": "Most pharaoh carvings look stiff and distant. Why might the young royal couple have wanted themselves shown looking so gentle together?"
       },
       "matchSourceIds": [
-        "ks2_ancient_egypt_l6_src_b"
+        "ks2_ancient_egypt_l6_src_a"
       ],
       "matchImageSubstrings": [
         "tutankhamun_golden_throne"
       ],
-      "title": "Inlaid Golden Backrest of Tutankhamun’s Throne (c. 1330 BC)",
-      "eyebrow": "GUIDED OBJECT TOUR • TOMB KV62 TREASURE",
+      "title": "Inlaid Golden Backrest of Tutankhamun\u2019s Throne (c. 1330 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR \u2022 TOMB KV62 TREASURE",
       "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
       "audio": "/audio/source_tours/ks2_egypt_l6_src.mp3",
-      "credit": "Gold, Silver, Carnelian, and Coloured Glass Backrest of Pharaoh Tutankhamun’s Wooden Throne, from Tomb KV62 (c. 1330 BC) • Wikimedia Commons (Public Domain)",
+      "credit": "Gold, Silver, Carnelian, and Coloured Glass Backrest of Pharaoh Tutankhamun\u2019s Wooden Throne, from Tomb KV62 (c. 1330 BC) \u2022 Wikimedia Commons (Public Domain)",
       "durationSec": 25.2,
       "beats": [
         {
@@ -996,7 +996,7 @@
           "scale": 2.05,
           "originX": 64,
           "originY": 44,
-          "subtitle": "Queen Ankhesenamun leans in gently, dabbing sweet-smelling ointment from a little silver cup onto her husband’s collar."
+          "subtitle": "Queen Ankhesenamun leans in gently, dabbing sweet-smelling ointment from a little silver cup onto her husband\u2019s collar."
         },
         {
           "id": "b3",

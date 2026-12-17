@@ -29,13 +29,6 @@
       "badge": "Statue of Boudicca in Her Chario…",
       "updatedAt": "2026-11-23T23:12:00.155Z"
     },
-    "lesson_4_sC": {
-      "hash": "262085b8adefd845",
-      "bytes": 162476,
-      "voiceKey": "female_historian",
-      "badge": "Reconstructed Gatehouse & Tombst…",
-      "updatedAt": "2026-11-27T00:17:30.147Z"
-    },
     "lesson_6_sA": {
       "hash": "f8ae0a3d514468a3",
       "bytes": 129740,
@@ -127,26 +120,33 @@
       "badge": "Rebuilt Roman Stone & Red-Tile W…",
       "updatedAt": "2026-11-27T00:17:28.906Z"
     },
-    "lesson_4_sA": {
-      "hash": "6685c8948d26cdfb",
-      "bytes": 73868,
-      "voiceKey": "female_historian",
-      "badge": "Milecastle 39 on Hadrian's Wall…",
-      "updatedAt": "2026-11-27T00:17:29.257Z"
-    },
-    "lesson_4_sB": {
-      "hash": "bb3d5c91bfa4a63f",
-      "bytes": 167276,
-      "voiceKey": "female_historian",
-      "badge": "Vindolanda Wooden Ink Letters —…",
-      "updatedAt": "2026-11-27T00:17:29.728Z"
-    },
     "lesson_5_sA": {
       "hash": "d7952b04360ca453",
       "bytes": 71276,
       "voiceKey": "female_historian",
       "badge": "Paved Roman Stone Highway over B…",
       "updatedAt": "2026-11-27T00:17:30.479Z"
+    },
+    "lesson_4_sA": {
+      "hash": "bb3d5c91bfa4a63f",
+      "bytes": 167276,
+      "voiceKey": "female_historian",
+      "badge": "Vindolanda Wooden Ink Letters —…",
+      "updatedAt": "2026-11-27T00:17:29.728Z"
+    },
+    "lesson_4_sB": {
+      "hash": "6685c8948d26cdfb",
+      "bytes": 73868,
+      "voiceKey": "female_historian",
+      "badge": "Milecastle 39 on Hadrian's Wall…",
+      "updatedAt": "2026-11-27T00:17:29.257Z"
+    },
+    "lesson_4_sC": {
+      "hash": "262085b8adefd845",
+      "bytes": 162476,
+      "voiceKey": "female_historian",
+      "badge": "Reconstructed Gatehouse & Tombst…",
+      "updatedAt": "2026-11-27T00:17:30.147Z"
     }
   }
 }

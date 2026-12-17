@@ -1068,9 +1068,9 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
+          "Source A": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source A. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
           "Source B": "Roughly chipped flint could shatter against thick oak trunks, so Neolithic makers ground and polished tough stone smooth on wet sandstone. **Hinge Question:** Why did Neolithic farmers spend days polishing a stone axe smooth instead of leaving rough chipped edges?",
-          "Source C": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?"
+          "Source C": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -1090,7 +1090,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Home & Tool Detective Work (Sources A & B)",
-                "instruction": "Inspect Source B (polished stone axehead) and Source C (flint sickle blade) in pairs."
+                "instruction": "Inspect Source B (polished stone axehead) and Source A (flint sickle blade) in pairs."
               },
               {
                 "time": "42–50m",
@@ -1110,7 +1110,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & Sources C–D",
-                "instruction": "Read Act 3 (the 1850 storm uncovering Skara Brae in Orkney) and examine Source A (Skara Brae stone beds and hearth)."
+                "instruction": "Read Act 3 (the 1850 storm uncovering Skara Brae in Orkney) and examine Source C (Skara Brae stone beds and hearth)."
               },
               {
                 "time": "22–42m",
@@ -1247,24 +1247,24 @@ window.UNIT_DATA = {
             {
               "id": "ks2_stone_to_iron_age_l2_src_a",
               "letter": "A",
-              "source_letter": "A",
+              "source_letter": "C",
               "type": "artefact",
-              "src": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
-              "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
-              "title": "Source A: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
-              "caption": "Inside a Neolithic stone house at Skara Brae in Orkney, showing the square central fireplace, stone box beds, and flat flagstone walls.",
-              "author": "Neolithic Builders of Skara Brae, Orkney",
-              "date": "c. 3100–2500 BC (Uncovered 1850)",
-              "context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs.",
-              "source_context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
-              "question_badge": "Cause & Consequence",
-              "question": "Look at the thick stacked walls and bare seaside grass in Source A. Why did villagers build with stone, not wood?",
-              "model_answer": "Almost no trees grew on windy Orkney beside the sea. Villagers stacked flat beach flagstones into thick walls and beds that lasted.",
-              "provenance": "Interior of a preserved Neolithic stone house at Skara Brae, Orkney, Scotland (c. 3100–2500 BC).",
-              "text": "Artefact note: Because windy Orkney had almost no trees, villagers stacked flat beach stones to build cosy indoor beds, shelves, and fireplaces that never rotted.",
+              "src": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
+              "image": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
+              "title": "Source A: Curved Neolithic Flint Sickle Blade for Cutting Crops (c. 3000 BC)",
+              "caption": "A curved Neolithic flint sickle blade chipped along its inner edge to slice ripe stalks of wheat and barley.",
+              "author": "Neolithic Farmer-Toolmaker",
+              "date": "c. 3500–2500 BC",
+              "context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source A.",
+              "source_context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source A. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Source A shows only the curved flint blade. What missing wooden part do experts need to guess how farmers held it?",
+              "model_answer": "The wooden handle rotted away long ago, leaving only hard flint. Experts study shiny polish along the blade to see how farmers cut wheat.",
+              "provenance": "Curved Neolithic flint sickle blade from Britain (c. 3500–2500 BC).",
+              "text": "Artefact note: Slotted into a wooden handle like a curved claw, this sharp flint blade still gleams with a shiny polish from slicing thousands of wheat stalks!",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sA.mp3",
-              "studio_voice_label": "Stone Box Beds",
-              "image_alt": "Excavated Neolithic stone house at Skara Brae beside the sea, showing stacked flagstone walls, stone hearth slabs, and a box bed."
+              "studio_voice_label": "Curved Neolithic Flint Sickle Bl…",
+              "image_alt": "Three views of a curved grey Neolithic flint sickle blade above a black-and-white centimetre scale bar."
             }
           ]
         },
@@ -1278,41 +1278,6 @@ window.UNIT_DATA = {
           "caption": "Huge standing boulders guarding the entrance chambers of West Kennet Long Barrow in Wiltshire, built around 3650 BC.",
           "image_caption": "Huge standing boulders guarding the entrance chambers of West Kennet Long Barrow in Wiltshire, built around 3650 BC.",
           "isReversed": true,
-          "sources": [
-            {
-              "id": "ks2_stone_to_iron_age_l2_src_c",
-              "letter": "C",
-              "source_letter": "C",
-              "type": "artefact",
-              "src": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
-              "image": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
-              "title": "Source C: Curved Neolithic Flint Sickle Blade for Cutting Crops (c. 3000 BC)",
-              "caption": "A curved Neolithic flint sickle blade chipped along its inner edge to slice ripe stalks of wheat and barley.",
-              "author": "Neolithic Farmer-Toolmaker",
-              "date": "c. 3500–2500 BC",
-              "context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C.",
-              "source_context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Source C shows only the curved flint blade. What missing wooden part do experts need to guess how farmers held it?",
-              "model_answer": "The wooden handle rotted away long ago, leaving only hard flint. Experts study shiny polish along the blade to see how farmers cut wheat.",
-              "provenance": "Curved Neolithic flint sickle blade from Britain (c. 3500–2500 BC).",
-              "text": "Artefact note: Slotted into a wooden handle like a curved claw, this sharp flint blade still gleams with a shiny polish from slicing thousands of wheat stalks!",
-              "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sC.mp3",
-              "studio_voice_label": "Curved Neolithic Flint Sickle Bl…",
-              "image_alt": "Three views of a curved grey Neolithic flint sickle blade above a black-and-white centimetre scale bar."
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "c. 3100–2500 BC: The Storm That Uncovered Skara Brae in Orkney",
-          "text": "<span class=\"para-ref\">[2.5]</span> In winter 1850, a fierce storm blew sand dunes off Orkney [ORK-nee] in northern Scotland. Underneath lay **Skara Brae** [SKA-ruh BRAY], a stone village built around **3100 BC**. Few trees grew on windy Orkney, so villagers stacked flat flagstones into eight snug homes linked by roofed passages.<br><br><span class=\"para-ref\">[2.6]</span> Inside each house, **stone box beds** were once stuffed with soft heather and sheepskins. Families cooked over a central hearth, displayed treasures on a stone dresser, and even built indoor stone drains.",
-          "content": "<span class=\"para-ref\">[2.5]</span> In winter 1850, a fierce storm blew sand dunes off Orkney [ORK-nee] in northern Scotland. Underneath lay **Skara Brae** [SKA-ruh BRAY], a stone village built around **3100 BC**. Few trees grew on windy Orkney, so villagers stacked flat flagstones into eight snug homes linked by roofed passages.<br><br><span class=\"para-ref\">[2.6]</span> Inside each house, **stone box beds** were once stuffed with soft heather and sheepskins. Families cooked over a central hearth, displayed treasures on a stone dresser, and even built indoor stone drains.",
-          "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_orkney_village.jpg",
-          "image_alt": "Sunken Neolithic flagstone houses and covered passages overlooking the bay at Skara Brae in Orkney, Scotland",
-          "caption": "The 5,000-year-old Neolithic village of Skara Brae on Orkney in Scotland, uncovered when a winter storm blew away sand dunes in 1850.",
-          "image_caption": "The 5,000-year-old Neolithic village of Skara Brae on Orkney in Scotland, uncovered when a winter storm blew away sand dunes in 1850.",
-          "isReversed": false,
           "sources": [
             {
               "id": "ks2_stone_to_iron_age_l2_src_b",
@@ -1337,30 +1302,65 @@ window.UNIT_DATA = {
               "image_alt": "Smooth dark Neolithic polished stone axehead resting on a white table with slight wear marks along its curved blade."
             }
           ]
+        },
+        {
+          "act": 3,
+          "title": "c. 3100–2500 BC: The Storm That Uncovered Skara Brae in Orkney",
+          "text": "<span class=\"para-ref\">[2.5]</span> In winter 1850, a fierce storm blew sand dunes off Orkney [ORK-nee] in northern Scotland. Underneath lay **Skara Brae** [SKA-ruh BRAY], a stone village built around **3100 BC**. Few trees grew on windy Orkney, so villagers stacked flat flagstones into eight snug homes linked by roofed passages.<br><br><span class=\"para-ref\">[2.6]</span> Inside each house, **stone box beds** were once stuffed with soft heather and sheepskins. Families cooked over a central hearth, displayed treasures on a stone dresser, and even built indoor stone drains.",
+          "content": "<span class=\"para-ref\">[2.5]</span> In winter 1850, a fierce storm blew sand dunes off Orkney [ORK-nee] in northern Scotland. Underneath lay **Skara Brae** [SKA-ruh BRAY], a stone village built around **3100 BC**. Few trees grew on windy Orkney, so villagers stacked flat flagstones into eight snug homes linked by roofed passages.<br><br><span class=\"para-ref\">[2.6]</span> Inside each house, **stone box beds** were once stuffed with soft heather and sheepskins. Families cooked over a central hearth, displayed treasures on a stone dresser, and even built indoor stone drains.",
+          "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_orkney_village.jpg",
+          "image_alt": "Sunken Neolithic flagstone houses and covered passages overlooking the bay at Skara Brae in Orkney, Scotland",
+          "caption": "The 5,000-year-old Neolithic village of Skara Brae on Orkney in Scotland, uncovered when a winter storm blew away sand dunes in 1850.",
+          "image_caption": "The 5,000-year-old Neolithic village of Skara Brae on Orkney in Scotland, uncovered when a winter storm blew away sand dunes in 1850.",
+          "isReversed": false,
+          "sources": [
+            {
+              "id": "ks2_stone_to_iron_age_l2_src_c",
+              "letter": "C",
+              "source_letter": "A",
+              "type": "artefact",
+              "src": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
+              "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
+              "title": "Source C: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
+              "caption": "Inside a Neolithic stone house at Skara Brae in Orkney, showing the square central fireplace, stone box beds, and flat flagstone walls.",
+              "author": "Neolithic Builders of Skara Brae, Orkney",
+              "date": "c. 3100–2500 BC (Uncovered 1850)",
+              "context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs.",
+              "source_context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the thick stacked walls and bare seaside grass in Source C. Why did villagers build with stone, not wood?",
+              "model_answer": "Almost no trees grew on windy Orkney beside the sea. Villagers stacked flat beach flagstones into thick walls and beds that lasted.",
+              "provenance": "Interior of a preserved Neolithic stone house at Skara Brae, Orkney, Scotland (c. 3100–2500 BC).",
+              "text": "Artefact note: Because windy Orkney had almost no trees, villagers stacked flat beach stones to build cosy indoor beds, shelves, and fireplaces that never rotted.",
+              "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sC.mp3",
+              "studio_voice_label": "Stone Box Beds",
+              "image_alt": "Excavated Neolithic stone house at Skara Brae beside the sea, showing stacked flagstone walls, stone hearth slabs, and a box bed."
+            }
+          ]
         }
       ],
       "sources": [
         {
           "id": "ks2_stone_to_iron_age_l2_src_a",
           "letter": "A",
-          "source_letter": "A",
+          "source_letter": "C",
           "type": "artefact",
-          "src": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
-          "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
-          "title": "Source A: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
-          "caption": "Inside a Neolithic stone house at Skara Brae in Orkney, showing the square central fireplace, stone box beds, and flat flagstone walls.",
-          "author": "Neolithic Builders of Skara Brae, Orkney",
-          "date": "c. 3100–2500 BC (Uncovered 1850)",
-          "context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs.",
-          "source_context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
-          "question_badge": "Cause & Consequence",
-          "question": "Look at the thick stacked walls and bare seaside grass in Source A. Why did villagers build with stone, not wood?",
-          "model_answer": "Almost no trees grew on windy Orkney beside the sea. Villagers stacked flat beach flagstones into thick walls and beds that lasted.",
-          "provenance": "Interior of a preserved Neolithic stone house at Skara Brae, Orkney, Scotland (c. 3100–2500 BC).",
-          "text": "Artefact note: Because windy Orkney had almost no trees, villagers stacked flat beach stones to build cosy indoor beds, shelves, and fireplaces that never rotted.",
+          "src": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
+          "image": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
+          "title": "Source A: Curved Neolithic Flint Sickle Blade for Cutting Crops (c. 3000 BC)",
+          "caption": "A curved Neolithic flint sickle blade chipped along its inner edge to slice ripe stalks of wheat and barley.",
+          "author": "Neolithic Farmer-Toolmaker",
+          "date": "c. 3500–2500 BC",
+          "context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source A.",
+          "source_context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source A. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Source A shows only the curved flint blade. What missing wooden part do experts need to guess how farmers held it?",
+          "model_answer": "The wooden handle rotted away long ago, leaving only hard flint. Experts study shiny polish along the blade to see how farmers cut wheat.",
+          "provenance": "Curved Neolithic flint sickle blade from Britain (c. 3500–2500 BC).",
+          "text": "Artefact note: Slotted into a wooden handle like a curved claw, this sharp flint blade still gleams with a shiny polish from slicing thousands of wheat stalks!",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sA.mp3",
-          "studio_voice_label": "Stone Box Beds",
-          "image_alt": "Excavated Neolithic stone house at Skara Brae beside the sea, showing stacked flagstone walls, stone hearth slabs, and a box bed."
+          "studio_voice_label": "Curved Neolithic Flint Sickle Bl…",
+          "image_alt": "Three views of a curved grey Neolithic flint sickle blade above a black-and-white centimetre scale bar."
         },
         {
           "id": "ks2_stone_to_iron_age_l2_src_b",
@@ -1387,24 +1387,24 @@ window.UNIT_DATA = {
         {
           "id": "ks2_stone_to_iron_age_l2_src_c",
           "letter": "C",
-          "source_letter": "C",
+          "source_letter": "A",
           "type": "artefact",
-          "src": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
-          "image": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
-          "title": "Source C: Curved Neolithic Flint Sickle Blade for Cutting Crops (c. 3000 BC)",
-          "caption": "A curved Neolithic flint sickle blade chipped along its inner edge to slice ripe stalks of wheat and barley.",
-          "author": "Neolithic Farmer-Toolmaker",
-          "date": "c. 3500–2500 BC",
-          "context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C.",
-          "source_context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
-          "question_badge": "Reliability & Provenance",
-          "question": "Source C shows only the curved flint blade. What missing wooden part do experts need to guess how farmers held it?",
-          "model_answer": "The wooden handle rotted away long ago, leaving only hard flint. Experts study shiny polish along the blade to see how farmers cut wheat.",
-          "provenance": "Curved Neolithic flint sickle blade from Britain (c. 3500–2500 BC).",
-          "text": "Artefact note: Slotted into a wooden handle like a curved claw, this sharp flint blade still gleams with a shiny polish from slicing thousands of wheat stalks!",
+          "src": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
+          "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_beds_hearth.jpg",
+          "title": "Source C: Stone Box Beds, Central Hearth & Flagstone Walls at Skara Brae (c. 3100 BC)",
+          "caption": "Inside a Neolithic stone house at Skara Brae in Orkney, showing the square central fireplace, stone box beds, and flat flagstone walls.",
+          "author": "Neolithic Builders of Skara Brae, Orkney",
+          "date": "c. 3100–2500 BC (Uncovered 1850)",
+          "context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs.",
+          "source_context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the thick stacked walls and bare seaside grass in Source C. Why did villagers build with stone, not wood?",
+          "model_answer": "Almost no trees grew on windy Orkney beside the sea. Villagers stacked flat beach flagstones into thick walls and beds that lasted.",
+          "provenance": "Interior of a preserved Neolithic stone house at Skara Brae, Orkney, Scotland (c. 3100–2500 BC).",
+          "text": "Artefact note: Because windy Orkney had almost no trees, villagers stacked flat beach stones to build cosy indoor beds, shelves, and fireplaces that never rotted.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sC.mp3",
-          "studio_voice_label": "Curved Neolithic Flint Sickle Bl…",
-          "image_alt": "Three views of a curved grey Neolithic flint sickle blade above a black-and-white centimetre scale bar."
+          "studio_voice_label": "Stone Box Beds",
+          "image_alt": "Excavated Neolithic stone house at Skara Brae beside the sea, showing stacked flagstone walls, stone hearth slabs, and a box bed."
         }
       ],
       "causal_domino_spine": {
@@ -3986,7 +3986,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Primary Artefact Detective Work",
-                "instruction": "Inspect Source A (hafted Must Farm bronze axes) and Source B (woven willow eel trap)."
+                "instruction": "Inspect Source A (bronze axes and spearhead from Flag Fen) and Source B (woven willow eel trap)."
               },
               {
                 "time": "42–50m",
@@ -4149,14 +4149,14 @@ window.UNIT_DATA = {
               "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
               "title": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
               "caption": "Four bare bronze blades from the Flag Fen Basin: three changing axe styles and a socketed spearhead from different centuries.",
-              "author": "Late Bronze Age Smiths & Carpenters at Must Farm",
-              "date": "c. 900 BC",
-              "context": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes.",
+              "author": "Bronze Age Metalsmiths (Flag Fen Basin)",
+              "date": "c. 2000–800 BC",
+              "context": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep hollow sockets.",
               "source_context": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep Late Bronze Age sockets. **Hinge Question:** Why are the wooden handles missing from these four ancient bronze blades?",
               "question_badge": "Change & Continuity",
               "question": "Spot the side loop on axe 4 in Source A. Why did smiths switch to hollow sockets?",
               "model_answer": "A hollow socket let a wooden handle slip deep inside the metal head. The side loop let leather cords tie it tightly.",
-              "text": "Artefact note: Thick river mud kept the carved ash and oak handles still slotted tightly inside these shiny bronze axe blades for 3,000 years!",
+              "text": "Artefact note: Found at Flag Fen, these four bare bronze axe heads and spearhead have lost their wooden handles, showing flat blades alongside a hollow socket and side loop.",
               "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
               "studio_voice_label": "Bronze Age Axes and Spearhead fr…",
@@ -4245,14 +4245,14 @@ window.UNIT_DATA = {
           "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
           "title": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
           "caption": "Four bare bronze blades from the Flag Fen Basin: three changing axe styles and a socketed spearhead from different centuries.",
-          "author": "Late Bronze Age Smiths & Carpenters at Must Farm",
-          "date": "c. 900 BC",
-          "context": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes.",
+          "author": "Bronze Age Metalsmiths (Flag Fen Basin)",
+          "date": "c. 2000–800 BC",
+          "context": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep hollow sockets.",
           "source_context": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep Late Bronze Age sockets. **Hinge Question:** Why are the wooden handles missing from these four ancient bronze blades?",
           "question_badge": "Change & Continuity",
           "question": "Spot the side loop on axe 4 in Source A. Why did smiths switch to hollow sockets?",
           "model_answer": "A hollow socket let a wooden handle slip deep inside the metal head. The side loop let leather cords tie it tightly.",
-          "text": "Artefact note: Thick river mud kept the carved ash and oak handles still slotted tightly inside these shiny bronze axe blades for 3,000 years!",
+          "text": "Artefact note: Found at Flag Fen, these four bare bronze axe heads and spearhead have lost their wooden handles, showing flat blades alongside a hollow socket and side loop.",
           "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
           "studio_voice_label": "Bronze Age Axes and Spearhead fr…",
@@ -4879,6 +4879,7 @@ window.UNIT_DATA = {
         ],
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Sealed in wet river mud around 900 BC, Must Farm preserved stilt roundhouses, charred porridge, woven cloth, and Britain's oldest complete wooden wheel."
       },
+      "banner_image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
       "banner_caption": "A reconstructed Bronze Age family home at Flag Fen in Cambridgeshire, built with woven wattle-and-daub walls, stacked logs, and a thick turf-and-thatch roof.",
       "banner": {
         "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
@@ -5196,7 +5197,7 @@ window.UNIT_DATA = {
               "question_badge": "Reliability & Provenance",
               "question": "Look at the thin bronze and wide horns on Source B. Why could warriors not fight wearing it?",
               "model_answer": "Heavy iron swords would smash the thin bronze, and wide horns could easily be grabbed. Found in the River Thames, it was for parades or offerings.",
-              "text": "Artefact note: Made from thin shiny bronze with two pointed horns and bright red glass dots, this fancy helmet was placed into the River Thames as a sacred gift.",
+              "text": "Artefact note: Made from thin shiny bronze with two pointed horns and three patterned studs that once held red glass, this fancy helmet was placed into the River Thames as a sacred gift.",
               "provenance": "The Waterloo Bridge Iron Age bronze horned helmet from the River Thames, London (c. 150–50 BC).",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sB.mp3",
               "studio_voice_label": "The Waterloo Bridge Bronze Horne…",
@@ -5279,7 +5280,7 @@ window.UNIT_DATA = {
           "question_badge": "Reliability & Provenance",
           "question": "Look at the thin bronze and wide horns on Source B. Why could warriors not fight wearing it?",
           "model_answer": "Heavy iron swords would smash the thin bronze, and wide horns could easily be grabbed. Found in the River Thames, it was for parades or offerings.",
-          "text": "Artefact note: Made from thin shiny bronze with two pointed horns and bright red glass dots, this fancy helmet was placed into the River Thames as a sacred gift.",
+          "text": "Artefact note: Made from thin shiny bronze with two pointed horns and three patterned studs that once held red glass, this fancy helmet was placed into the River Thames as a sacred gift.",
           "provenance": "The Waterloo Bridge Iron Age bronze horned helmet from the River Thames, London (c. 150–50 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sB.mp3",
           "studio_voice_label": "The Waterloo Bridge Bronze Horne…",
@@ -5905,6 +5906,7 @@ window.UNIT_DATA = {
         ],
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Tough iron ploughs, thatched roundhouses, giant hillforts like Maiden Castle, and gold torcs shaped Celtic Britain until Rome invaded in AD 43."
       },
+      "banner_image": "/units/ks2_stone_to_iron_age/assets/butser_iron_age_roundhouse_village.jpg",
       "banner_caption": "Reconstructed Iron Age roundhouses with steep cone-shaped thatched roofs behind woven hazel fences and a timber gateway at Butser Ancient Farm in Hampshire.",
       "banner": {
         "image": "/units/ks2_stone_to_iron_age/assets/butser_iron_age_roundhouse_village.jpg",

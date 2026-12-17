@@ -1091,7 +1091,7 @@ window.UNIT_DATA = {
               {
                 "time": "42–50m",
                 "label": "Class Hinge Check",
-                "instruction": "Discuss the Hinge Question: \"Look at the people standing beside the stones in Source A — why couldn’t workers simply carry these blocks?\""
+                "instruction": "Discuss the Hinge Question: \"Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?\""
               }
             ]
           },
@@ -2063,9 +2063,9 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
-          "Source B": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?",
-          "Source C": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?"
+          "Source A": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?",
+          "Source B": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?",
+          "Source C": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -2085,7 +2085,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Archaeological Detective Work (Sources C & D)",
-                "instruction": "Inspect Source C (30-square Senet game board) to reconstruct everyday family life."
+                "instruction": "Inspect Source B (30-square Senet game board) to reconstruct everyday family life."
               },
               {
                 "time": "42–50m",
@@ -2105,7 +2105,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & Sources A–B",
-                "instruction": "Read Act 3 (700+ hieroglyphs, papyrus scrolls, and the Rosetta Stone cracked by Champollion in 1822) and examine Sources A and B."
+                "instruction": "Read Act 3 (700+ hieroglyphs, papyrus scrolls, and the Rosetta Stone cracked by Champollion in 1822) and examine Sources C and A."
               },
               {
                 "time": "22–42m",
@@ -2242,24 +2242,24 @@ window.UNIT_DATA = {
             {
               "id": "ks2_ancient_egypt_l3_src_a",
               "letter": "A",
-              "source_letter": "A",
-              "type": "artefact",
-              "src": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
-              "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
-              "title": "Source A: The Rosetta Stone Carved in Three Scripts (Carved 196 BC, Discovered AD 1799)",
-              "caption": "Broken dark grey Rosetta Stone carved with the same royal law three times: hieroglyphs at the top, everyday Egyptian Demotic in the middle, and Ancient Greek at the bottom.",
-              "author": "Egyptian Temple Priests of Memphis (for King Ptolemy V)",
-              "date": "196 BC (unearthed at Rashid/Rosetta in AD 1799)",
-              "context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822!",
-              "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
-              "question_badge": "Source Inference",
-              "question": "Look closely at the three bands of writing on Source A. Why would Egyptian priests carve the exact same royal rule in sacred picture signs, everyday writing, AND Ancient Greek?",
-              "model_answer": "Carving three scripts meant temple priests, ordinary Egyptians, and Greek-speaking rulers could all read and respect the same royal decree. Centuries later, those matching bands gave scholars like Champollion a code-key by matching known Greek names to oval hieroglyph cartouches.",
-              "provenance": "The Rosetta Stone, dark granodiorite stele inscribed in hieroglyphic, Demotic, and Ancient Greek scripts (196 BC, British Museum, London).",
-              "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
+              "source_letter": "B",
+              "type": "written",
+              "src": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
+              "image": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
+              "title": "Source A: Ancient Egyptian Medical Papyrus Scroll Written in Red and Black Ink (c. 1600 BC)",
+              "caption": "Pressed golden-brown papyrus scroll covered in neat rows of Egyptian ink writing, using bright red ink for headings and black ink for instructions.",
+              "author": "Trained Egyptian Medical Scribe",
+              "date": "c. 1600 BC (copying even older Old Kingdom notes)",
+              "context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink.",
+              "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?",
+              "question_badge": "Author’s Purpose",
+              "question": "Look at the neat columns of black writing broken up by bright red lines on Source A. Why did Egyptian medical scribes switch between black and red ink on a working guide?",
+              "model_answer": "Switching to bright red ink marked new injuries and key headings so a busy doctor could spot the right treatment instantly without scanning every black line. The neat columns show scribes were highly trained organisers, not just temple artists.",
+              "provenance": "Columns of black and red ink script on the Edwin Smith surgical papyrus scroll (c. 1600 BC, New York Academy of Medicine).",
+              "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
-              "studio_voice_label": "The Rosetta Stone Carved in Thre…",
-              "hinge_question": "Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
+              "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
+              "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?"
             }
           ],
           "concept_widget": {
@@ -2307,24 +2307,24 @@ window.UNIT_DATA = {
             {
               "id": "ks2_ancient_egypt_l3_src_b",
               "letter": "B",
-              "source_letter": "B",
-              "type": "written",
-              "src": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
-              "image": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
-              "title": "Source B: Ancient Egyptian Medical Papyrus Scroll Written in Red and Black Ink (c. 1600 BC)",
-              "caption": "Pressed golden-brown papyrus scroll covered in neat rows of Egyptian ink writing, using bright red ink for headings and black ink for instructions.",
-              "author": "Trained Egyptian Medical Scribe",
-              "date": "c. 1600 BC (copying even older Old Kingdom notes)",
-              "context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink.",
-              "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?",
-              "question_badge": "Author’s Purpose",
-              "question": "Look at the neat columns of black writing broken up by bright red lines on Source B. Why did Egyptian medical scribes switch between black and red ink on a working guide?",
-              "model_answer": "Switching to bright red ink marked new injuries and key headings so a busy doctor could spot the right treatment instantly without scanning every black line. The neat columns show scribes were highly trained organisers, not just temple artists.",
-              "provenance": "Columns of black and red ink script on the Edwin Smith surgical papyrus scroll (c. 1600 BC, New York Academy of Medicine).",
-              "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
+              "source_letter": "C",
+              "type": "artefact",
+              "src": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
+              "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
+              "title": "Source B: Glazed Blue Faience Senet Game Board and Playing Pieces (c. 1390 BC)",
+              "caption": "A bright blue-green glazed clay Senet board with thirty squares, a sliding drawer, and carved playing counters made around 1390 BC.",
+              "author": "Egyptian Royal Workshop Glaze Craftworker",
+              "date": "c. 1390 BC (New Kingdom)",
+              "context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares!",
+              "source_context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Notice the gleaming turquoise glaze, sliding drawer for counters, and carved symbols on the final squares of Source B. What can we work out about the person who owned this Senet board?",
+              "model_answer": "A shiny glazed faience box with a built-in drawer and matching counters belonged to a wealthy or royal family, not a poor farmer. The special signs on the last squares show Senet was a game of skill and luck — and even linked to a soul's journey to the afterlife.",
+              "provenance": "Blue glazed composition (faience) 30-square Senet game board with drawer and playing pieces (New Kingdom, Brooklyn Museum).",
+              "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
-              "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
-              "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?"
+              "studio_voice_label": "Glazed Blue Faience Senet Game B…",
+              "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?"
             }
           ]
         },
@@ -2342,24 +2342,24 @@ window.UNIT_DATA = {
             {
               "id": "ks2_ancient_egypt_l3_src_c",
               "letter": "C",
-              "source_letter": "C",
+              "source_letter": "A",
               "type": "artefact",
-              "src": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
-              "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
-              "title": "Source C: Glazed Blue Faience Senet Game Board and Playing Pieces (c. 1390 BC)",
-              "caption": "A bright blue-green glazed clay Senet board with thirty squares, a sliding drawer, and carved playing counters made around 1390 BC.",
-              "author": "Egyptian Royal Workshop Glaze Craftworker",
-              "date": "c. 1390 BC (New Kingdom)",
-              "context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares!",
-              "source_context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Notice the gleaming turquoise glaze, sliding drawer for counters, and carved symbols on the final squares of Source C. What can we work out about the person who owned this Senet board?",
-              "model_answer": "A shiny glazed faience box with a built-in drawer and matching counters belonged to a wealthy or royal family, not a poor farmer. The special signs on the last squares show Senet was a game of skill and luck — and even linked to a soul's journey to the afterlife.",
-              "provenance": "Blue glazed composition (faience) 30-square Senet game board with drawer and playing pieces (New Kingdom, Brooklyn Museum).",
-              "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
+              "src": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+              "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+              "title": "Source C: The Rosetta Stone Carved in Three Scripts (Carved 196 BC, Discovered AD 1799)",
+              "caption": "Broken dark grey Rosetta Stone carved with the same royal law three times: hieroglyphs at the top, everyday Egyptian Demotic in the middle, and Ancient Greek at the bottom.",
+              "author": "Egyptian Temple Priests of Memphis (for King Ptolemy V)",
+              "date": "196 BC (unearthed at Rashid/Rosetta in AD 1799)",
+              "context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822!",
+              "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+              "question_badge": "Source Inference",
+              "question": "Look closely at the three bands of writing on Source C. Why would Egyptian priests carve the exact same royal rule in sacred picture signs, everyday writing, AND Ancient Greek?",
+              "model_answer": "Carving three scripts meant temple priests, ordinary Egyptians, and Greek-speaking rulers could all read and respect the same royal decree. Centuries later, those matching bands gave scholars like Champollion a code-key by matching known Greek names to oval hieroglyph cartouches.",
+              "provenance": "The Rosetta Stone, dark granodiorite stele inscribed in hieroglyphic, Demotic, and Ancient Greek scripts (196 BC, British Museum, London).",
+              "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
-              "studio_voice_label": "Glazed Blue Faience Senet Game B…",
-              "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?"
+              "studio_voice_label": "The Rosetta Stone Carved in Thre…",
+              "hinge_question": "Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
             }
           ]
         }
@@ -2368,68 +2368,68 @@ window.UNIT_DATA = {
         {
           "id": "ks2_ancient_egypt_l3_src_a",
           "letter": "A",
-          "source_letter": "A",
-          "type": "artefact",
-          "src": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
-          "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
-          "title": "Source A: The Rosetta Stone Carved in Three Scripts (Carved 196 BC, Discovered AD 1799)",
-          "caption": "Broken dark grey Rosetta Stone carved with the same royal law three times: hieroglyphs at the top, everyday Egyptian Demotic in the middle, and Ancient Greek at the bottom.",
-          "author": "Egyptian Temple Priests of Memphis (for King Ptolemy V)",
-          "date": "196 BC (unearthed at Rashid/Rosetta in AD 1799)",
-          "context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822!",
-          "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
-          "question_badge": "Source Inference",
-          "question": "Look closely at the three bands of writing on Source A. Why would Egyptian priests carve the exact same royal rule in sacred picture signs, everyday writing, AND Ancient Greek?",
-          "model_answer": "Carving three scripts meant temple priests, ordinary Egyptians, and Greek-speaking rulers could all read and respect the same royal decree. Centuries later, those matching bands gave scholars like Champollion a code-key by matching known Greek names to oval hieroglyph cartouches.",
-          "provenance": "The Rosetta Stone, dark granodiorite stele inscribed in hieroglyphic, Demotic, and Ancient Greek scripts (196 BC, British Museum, London).",
-          "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
-          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
-          "studio_voice_label": "The Rosetta Stone Carved in Thre…",
-          "hinge_question": "Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
-        },
-        {
-          "id": "ks2_ancient_egypt_l3_src_b",
-          "letter": "B",
           "source_letter": "B",
           "type": "written",
           "src": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
           "image": "/units/ks2_ancient_egypt/assets/edwin_smith_papyrus_scroll.jpg",
-          "title": "Source B: Ancient Egyptian Medical Papyrus Scroll Written in Red and Black Ink (c. 1600 BC)",
+          "title": "Source A: Ancient Egyptian Medical Papyrus Scroll Written in Red and Black Ink (c. 1600 BC)",
           "caption": "Pressed golden-brown papyrus scroll covered in neat rows of Egyptian ink writing, using bright red ink for headings and black ink for instructions.",
           "author": "Trained Egyptian Medical Scribe",
           "date": "c. 1600 BC (copying even older Old Kingdom notes)",
           "context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink.",
-          "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?",
+          "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?",
           "question_badge": "Author’s Purpose",
-          "question": "Look at the neat columns of black writing broken up by bright red lines on Source B. Why did Egyptian medical scribes switch between black and red ink on a working guide?",
+          "question": "Look at the neat columns of black writing broken up by bright red lines on Source A. Why did Egyptian medical scribes switch between black and red ink on a working guide?",
           "model_answer": "Switching to bright red ink marked new injuries and key headings so a busy doctor could spot the right treatment instantly without scanning every black line. The neat columns show scribes were highly trained organisers, not just temple artists.",
           "provenance": "Columns of black and red ink script on the Edwin Smith surgical papyrus scroll (c. 1600 BC, New York Academy of Medicine).",
           "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
-          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
+          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
           "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
-          "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?"
+          "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source A for over 3,500 years when paper from wetter countries rotted away?"
         },
         {
-          "id": "ks2_ancient_egypt_l3_src_c",
-          "letter": "C",
+          "id": "ks2_ancient_egypt_l3_src_b",
+          "letter": "B",
           "source_letter": "C",
           "type": "artefact",
           "src": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
           "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
-          "title": "Source C: Glazed Blue Faience Senet Game Board and Playing Pieces (c. 1390 BC)",
+          "title": "Source B: Glazed Blue Faience Senet Game Board and Playing Pieces (c. 1390 BC)",
           "caption": "A bright blue-green glazed clay Senet board with thirty squares, a sliding drawer, and carved playing counters made around 1390 BC.",
           "author": "Egyptian Royal Workshop Glaze Craftworker",
           "date": "c. 1390 BC (New Kingdom)",
           "context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares!",
-          "source_context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?",
+          "source_context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?",
           "question_badge": "Reliability & Provenance",
-          "question": "Notice the gleaming turquoise glaze, sliding drawer for counters, and carved symbols on the final squares of Source C. What can we work out about the person who owned this Senet board?",
+          "question": "Notice the gleaming turquoise glaze, sliding drawer for counters, and carved symbols on the final squares of Source B. What can we work out about the person who owned this Senet board?",
           "model_answer": "A shiny glazed faience box with a built-in drawer and matching counters belonged to a wealthy or royal family, not a poor farmer. The special signs on the last squares show Senet was a game of skill and luck — and even linked to a soul's journey to the afterlife.",
           "provenance": "Blue glazed composition (faience) 30-square Senet game board with drawer and playing pieces (New Kingdom, Brooklyn Museum).",
           "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
-          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
+          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
           "studio_voice_label": "Glazed Blue Faience Senet Game B…",
-          "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?"
+          "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source B came from wealthy tombs?"
+        },
+        {
+          "id": "ks2_ancient_egypt_l3_src_c",
+          "letter": "C",
+          "source_letter": "A",
+          "type": "artefact",
+          "src": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+          "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+          "title": "Source C: The Rosetta Stone Carved in Three Scripts (Carved 196 BC, Discovered AD 1799)",
+          "caption": "Broken dark grey Rosetta Stone carved with the same royal law three times: hieroglyphs at the top, everyday Egyptian Demotic in the middle, and Ancient Greek at the bottom.",
+          "author": "Egyptian Temple Priests of Memphis (for King Ptolemy V)",
+          "date": "196 BC (unearthed at Rashid/Rosetta in AD 1799)",
+          "context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822!",
+          "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the three bands of writing on Source C. Why would Egyptian priests carve the exact same royal rule in sacred picture signs, everyday writing, AND Ancient Greek?",
+          "model_answer": "Carving three scripts meant temple priests, ordinary Egyptians, and Greek-speaking rulers could all read and respect the same royal decree. Centuries later, those matching bands gave scholars like Champollion a code-key by matching known Greek names to oval hieroglyph cartouches.",
+          "provenance": "The Rosetta Stone, dark granodiorite stele inscribed in hieroglyphic, Demotic, and Ancient Greek scripts (196 BC, British Museum, London).",
+          "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
+          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
+          "studio_voice_label": "The Rosetta Stone Carved in Thre…",
+          "hinge_question": "Look at the broken top corners of Source C — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
         }
       ],
       "causal_domino_spine": {
@@ -3137,7 +3137,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Tomb Detective Work (Sources A & B)",
-                "instruction": "Inspect Source A (black jackal Anubis shrine) and Source B (four limestone Canopic jars) in pairs."
+                "instruction": "Inspect Source A (bronze and gold-leaf Anubis statue) and Source B (limestone Canopic jar of Imsety) in pairs."
               },
               {
                 "time": "42–50m",
@@ -3306,7 +3306,7 @@ window.UNIT_DATA = {
               "question_badge": "Source Inference",
               "question": "Compare the tall, gold-trimmed jackal god Anubis with the tiny kneeling person raising both hands in Source A. What does this size difference tell us about how Egyptians felt toward the god of the dead?",
               "model_answer": "Carving Anubis towering over the small kneeling worshipper shows deep awe and respect for the guardian of tombs and mummification. The worshipper's raised palms suggest praying for safe passage through the Weighing of the Heart.",
-              "provenance": "Painted and gilded wooden jackal statue of Anubis mounted on a portable shrine pole tomb chest (New Kingdom, Egypt).",
+              "provenance": "Cast bronze statue with traces of gold leaf showing Anubis facing a kneeling worshipper (Walters Art Museum, Walters 54.400).",
               "text": "Artefact note: Cast in dark bronze with gleaming touches of gold leaf on his wig and kilt, tall prick-eared Anubis strides forward on a hieroglyph-carved base towards two cobras and a tiny kneeling worshipper.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sA.mp3",
               "studio_voice_label": "Bronze & Gold-Leaf Statue of Anu…",
@@ -3341,7 +3341,7 @@ window.UNIT_DATA = {
               "question_badge": "Author’s Purpose",
               "question": "Look closely at the calm human face carved onto the heavy stone lid of Source B. Why did embalmers seal organs inside stone jars topped with guardian gods instead of throwing them away?",
               "model_answer": "Egyptians believed a person needed their preserved liver, lungs, stomach, and intestines in the afterlife, so priests dried them in natron salt and sealed each inside a stone jar guarded by one of Horus's four sons like Imsety. Only the heart stayed inside the chest so Anubis could weigh it.",
-              "provenance": "Set of four carved limestone Canopic jars with stoppers depicting Imsety, Hapy, Duamutef, and Qebehsenuef (Ancient Egypt).",
+              "provenance": "Carved limestone Canopic jar with human-headed stopper depicting Imsety (Ancient Egypt).",
               "text": "Artefact note: Fine tool marks still show down the tall, hollowed cream-white limestone body of this tomb jar, topped by a snug stone lid carved with the calm human face of guardian Imsety.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sB.mp3",
               "studio_voice_label": "Carved Limestone Canopic Jar wit…",
@@ -3376,7 +3376,7 @@ window.UNIT_DATA = {
               "question_badge": "Source Inference",
               "question": "Notice how Source C is shaped like a tiny wrapped mummy covered in two neat columns of hieroglyphs. Why did rich Egyptians bury hundreds of these inscribed figures inside their tombs?",
               "model_answer": "The black hieroglyphs are a magic spell commanding the shabti to wake up in the afterlife, answer 'Here I am!', and plough fields in the Field of Reeds. Burying hundreds of them meant wealthy owners hoped never to do hard farm labour in paradise.",
-              "provenance": "Blue glazed faience shabti funerary servant figurines inscribed with hieroglyphic spells (New Kingdom / Third Intermediate Period).",
+              "provenance": "Blue glazed faience shabti funerary servant figurine inscribed with hieroglyphic spells (New Kingdom / Third Intermediate Period).",
               "text": "Artefact note: Shaped like a tiny wrapped mummy in shiny turquoise glaze, this hand-sized clay figure wears a black-striped wig, crosses both arms over its chest, and carries two columns of ink hieroglyphs.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sC.mp3",
               "studio_voice_label": "Bright Blue Glazed Faience Shabt…",
@@ -3431,7 +3431,7 @@ window.UNIT_DATA = {
           "question_badge": "Source Inference",
           "question": "Compare the tall, gold-trimmed jackal god Anubis with the tiny kneeling person raising both hands in Source A. What does this size difference tell us about how Egyptians felt toward the god of the dead?",
           "model_answer": "Carving Anubis towering over the small kneeling worshipper shows deep awe and respect for the guardian of tombs and mummification. The worshipper's raised palms suggest praying for safe passage through the Weighing of the Heart.",
-          "provenance": "Painted and gilded wooden jackal statue of Anubis mounted on a portable shrine pole tomb chest (New Kingdom, Egypt).",
+          "provenance": "Cast bronze statue with traces of gold leaf showing Anubis facing a kneeling worshipper (Walters Art Museum, Walters 54.400).",
           "text": "Artefact note: Cast in dark bronze with gleaming touches of gold leaf on his wig and kilt, tall prick-eared Anubis strides forward on a hieroglyph-carved base towards two cobras and a tiny kneeling worshipper.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sA.mp3",
           "studio_voice_label": "Bronze & Gold-Leaf Statue of Anu…",
@@ -3453,7 +3453,7 @@ window.UNIT_DATA = {
           "question_badge": "Author’s Purpose",
           "question": "Look closely at the calm human face carved onto the heavy stone lid of Source B. Why did embalmers seal organs inside stone jars topped with guardian gods instead of throwing them away?",
           "model_answer": "Egyptians believed a person needed their preserved liver, lungs, stomach, and intestines in the afterlife, so priests dried them in natron salt and sealed each inside a stone jar guarded by one of Horus's four sons like Imsety. Only the heart stayed inside the chest so Anubis could weigh it.",
-          "provenance": "Set of four carved limestone Canopic jars with stoppers depicting Imsety, Hapy, Duamutef, and Qebehsenuef (Ancient Egypt).",
+          "provenance": "Carved limestone Canopic jar with human-headed stopper depicting Imsety (Ancient Egypt).",
           "text": "Artefact note: Fine tool marks still show down the tall, hollowed cream-white limestone body of this tomb jar, topped by a snug stone lid carved with the calm human face of guardian Imsety.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sB.mp3",
           "studio_voice_label": "Carved Limestone Canopic Jar wit…",
@@ -3475,7 +3475,7 @@ window.UNIT_DATA = {
           "question_badge": "Source Inference",
           "question": "Notice how Source C is shaped like a tiny wrapped mummy covered in two neat columns of hieroglyphs. Why did rich Egyptians bury hundreds of these inscribed figures inside their tombs?",
           "model_answer": "The black hieroglyphs are a magic spell commanding the shabti to wake up in the afterlife, answer 'Here I am!', and plough fields in the Field of Reeds. Burying hundreds of them meant wealthy owners hoped never to do hard farm labour in paradise.",
-          "provenance": "Blue glazed faience shabti funerary servant figurines inscribed with hieroglyphic spells (New Kingdom / Third Intermediate Period).",
+          "provenance": "Blue glazed faience shabti funerary servant figurine inscribed with hieroglyphic spells (New Kingdom / Third Intermediate Period).",
           "text": "Artefact note: Shaped like a tiny wrapped mummy in shiny turquoise glaze, this hand-sized clay figure wears a black-striped wig, crosses both arms over its chest, and carries two columns of ink hieroglyphs.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sC.mp3",
           "studio_voice_label": "Bright Blue Glazed Faience Shabt…",
@@ -4136,7 +4136,7 @@ window.UNIT_DATA = {
         "objectives": [
           {
             "objective": "Explain how female Pharaoh Hatshepsut showed royal power and enriched Egypt through peaceful trade with Punt.",
-            "primer": "Examine Hatshepsut's granite sphinx, royal false beard, Red Sea ships to Punt for frankincense trees, and Deir el-Bahari temple.",
+            "primer": "Examine Hatshepsut's seated limestone statue (striped headcloth, brow cobra, and pleated kilt), Red Sea ships to Punt for frankincense trees, and Deir el-Bahari temple.",
             "question": "Why did Hatshepsut celebrate bringing living frankincense trees from Punt just as proudly as a battle victory?"
           },
           {
@@ -4173,12 +4173,12 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Royal Portrait Detective Work (Sources A & B)",
-                "instruction": "Compare Source A (Hatshepsut's granite sphinx) with Source B (Thutmose's painted limestone bust of Queen Nefertiti) in pairs."
+                "instruction": "Compare Source A (Hatshepsut's seated limestone statue) with Source B (Thutmose's painted limestone bust of Queen Nefertiti) in pairs."
               },
               {
                 "time": "42–50m",
                 "label": "Class Hinge Check",
-                "instruction": "Discuss the Hinge Question: \"Why did female Pharaoh Hatshepsut ask sculptors to carve her wearing the traditional royal false beard and lion body?\""
+                "instruction": "Discuss the Hinge Question: \"Why did female Pharaoh Hatshepsut ask sculptors to carve her wearing the striped royal headcloth, brow cobra, and pleated kilt of a king?\""
               }
             ]
           },
@@ -4338,12 +4338,12 @@ window.UNIT_DATA = {
               "caption": "Pale limestone statue showing female Pharaoh Hatshepsut seated calmly on a hieroglyph-carved throne wearing the striped nemes headcloth, brow cobra, and pleated kilt of an Egyptian king.",
               "author": "Royal Sculptors at Deir el-Bahari, Thebes",
               "date": "c. 1479–1458 BC",
-              "context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard!",
+              "context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king!",
               "source_context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king! **Hinge Question:** Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
               "question_badge": "Author’s Purpose",
               "question": "Look closely at what Hatshepsut is wearing in Source A — the striped royal headcloth, brow cobra, and pleated kilt usually worn by male kings. Why did a female pharaoh choose to be sculpted in a king's clothes?",
               "model_answer": "Egyptians were used to male rulers, so wearing the striped headcloth, cobra, and royal kilt sent a clear public message that Hatshepsut held full pharaoh power, not just the role of a queen. Notice the sculptor still kept her calm female features while claiming a king's authority.",
-              "provenance": "Carved red granite sphinx of Pharaoh Hatshepsut from Deir el-Bahari, Thebes (c. 1479–1458 BC, Metropolitan Museum of Art).",
+              "provenance": "Seated limestone statue of Female Pharaoh Hatshepsut from Deir el-Bahari, Thebes (c. 1479–1458 BC, Metropolitan Museum of Art, 29.3.2).",
               "text": "Artefact note: Seated calmly on a solid stone throne carved with royal hieroglyphs beside her legs, female ruler Hatshepsut wears the wide striped headcloth, brow cobra, and pleated kilt usually reserved for Egypt's male kings.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sA.mp3",
               "studio_voice_label": "Seated Limestone Statue of Femal…",
@@ -4434,12 +4434,12 @@ window.UNIT_DATA = {
           "caption": "Pale limestone statue showing female Pharaoh Hatshepsut seated calmly on a hieroglyph-carved throne wearing the striped nemes headcloth, brow cobra, and pleated kilt of an Egyptian king.",
           "author": "Royal Sculptors at Deir el-Bahari, Thebes",
           "date": "c. 1479–1458 BC",
-          "context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard!",
+          "context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king!",
           "source_context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king! **Hinge Question:** Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
           "question_badge": "Author’s Purpose",
           "question": "Look closely at what Hatshepsut is wearing in Source A — the striped royal headcloth, brow cobra, and pleated kilt usually worn by male kings. Why did a female pharaoh choose to be sculpted in a king's clothes?",
           "model_answer": "Egyptians were used to male rulers, so wearing the striped headcloth, cobra, and royal kilt sent a clear public message that Hatshepsut held full pharaoh power, not just the role of a queen. Notice the sculptor still kept her calm female features while claiming a king's authority.",
-          "provenance": "Carved red granite sphinx of Pharaoh Hatshepsut from Deir el-Bahari, Thebes (c. 1479–1458 BC, Metropolitan Museum of Art).",
+          "provenance": "Seated limestone statue of Female Pharaoh Hatshepsut from Deir el-Bahari, Thebes (c. 1479–1458 BC, Metropolitan Museum of Art, 29.3.2).",
           "text": "Artefact note: Seated calmly on a solid stone throne carved with royal hieroglyphs beside her legs, female ruler Hatshepsut wears the wide striped headcloth, brow cobra, and pleated kilt usually reserved for Egypt's male kings.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sA.mp3",
           "studio_voice_label": "Seated Limestone Statue of Femal…",
@@ -5152,9 +5152,9 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
-          "Source B": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
-          "Source C": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
+          "Source A": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
+          "Source B": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source B) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+          "Source C": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -5173,13 +5173,13 @@ window.UNIT_DATA = {
               },
               {
                 "time": "25–42m",
-                "label": "Primary Evidence Detective Work (Source C)",
-                "instruction": "Inspect Source C (Queen Cleopatra VII's stamped silver coin) in pairs and compare self-made royal portraits with biased Roman stories."
+                "label": "Primary Evidence Detective Work (Source B)",
+                "instruction": "Inspect Source B (Queen Cleopatra VII's stamped silver coin) in pairs and compare self-made royal portraits with biased Roman stories."
               },
               {
                 "time": "42–50m",
                 "label": "Class Discussion Check",
-                "instruction": "Discuss the Quick Check question: \"Why is a coin minted by Cleopatra VII herself (Source C) fairer evidence of how she ruled than stories written by her Roman enemies?\""
+                "instruction": "Discuss the Quick Check question: \"Why is a coin minted by Cleopatra VII herself (Source B) fairer evidence of how she ruled than stories written by her Roman enemies?\""
               }
             ]
           },
@@ -5194,7 +5194,7 @@ window.UNIT_DATA = {
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & KV62 Sources (Sources A & B)",
-                "instruction": "Read Act 3 (November 1922 discovery of KV62 by Hussein Abdel Rassoul, Egyptian excavators, and Howard Carter) and examine Sources A and B."
+                "instruction": "Read Act 3 (November 1922 discovery of KV62 by Hussein Abdel Rassoul, Egyptian excavators, and Howard Carter) and examine Sources C and A."
               },
               {
                 "time": "22–42m",
@@ -5330,24 +5330,24 @@ window.UNIT_DATA = {
             {
               "id": "ks2_ancient_egypt_l6_src_a",
               "letter": "A",
-              "source_letter": "A",
+              "source_letter": "B",
               "type": "artefact",
-              "src": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-              "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-              "title": "Source A: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
-              "caption": "Photographer Harry Burton’s 1923 photo showing Howard Carter kneeling carefully beside the opened gold-covered shrine doors inside tomb KV62.",
-              "author": "Harry Burton (Expedition Photographer in Tomb KV62)",
-              "date": "AD 1923 (following the November 1922 discovery)",
-              "context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it.",
-              "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
-              "question_badge": "Source Inference",
-              "question": "Look closely at the four men steadying padded wooden beams beneath the curved golden roof in Source A. Why didn't Howard Carter and his Egyptian team simply lift the treasures straight out of the tomb?",
-              "model_answer": "Inside the cramped rock chamber, 3,200-year-old gilded wood could crumble at a single careless knock, so Egyptian specialists and Carter braced every panel with padded beams and photographed each layer carefully. Taking ten patient years protected over 5,000 fragile clues.",
-              "provenance": "Archival glass-plate expedition photograph by Harry Burton inside tomb KV62, Valley of the Kings (1923).",
-              "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
+              "src": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
+              "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
+              "title": "Source A: Tutankhamun’s Gilded Wooden Throne from Tomb KV62 (c. 1330 BC)",
+              "caption": "Tutankhamun’s wooden throne covered in sheet gold, silver, and coloured glass, guarded by winged cobras and carved lion heads.",
+              "author": "Royal Palace Goldsmiths of Tutankhamun",
+              "date": "c. 1332–1323 BC",
+              "context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams!",
+              "source_context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the gentle scene on Source A — Queen Ankhesenamun touching Tutankhamun's shoulder while golden sunbeams shine down from above. What does this tender backrest show that giant battle carvings hide?",
+              "model_answer": "Instead of a fierce warrior crushing enemies, the throne shows a young royal couple sharing a quiet, affectionate moment blessed by the sun's rays. Because Tutankhamun's small tomb was hidden under later rubble, everyday human details like this survived for over 3,000 years.",
+              "provenance": "Gilded and inlaid wooden throne of Pharaoh Tutankhamun from tomb KV62, Valley of the Kings (c. 1332–1323 BC, Cairo).",
+              "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
-              "studio_voice_label": "1923 Photograph of Howard Carter…",
-              "hinge_question": "Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
+              "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
+              "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
             }
           ]
         },
@@ -5363,24 +5363,24 @@ window.UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_ancient_egypt_l6_src_c",
-              "letter": "C",
+              "id": "ks2_ancient_egypt_l6_src_b",
+              "letter": "B",
               "source_letter": "D",
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
               "image": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
-              "title": "Source C: Silver Coin Stamped with Queen Cleopatra VII’s Portrait & Greek Title (c. 37–32 BC)",
-              "caption": "An ancient silver coin stamped with Queen Cleopatra VII’s portrait, royal headband, and Greek letters naming her queen.",
+              "title": "Source B: Silver Coin Stamped with Queen Cleopatra VII’s Portrait (c. 37–32 BC)",
+              "caption": "An ancient silver coin stamped with Queen Cleopatra VII’s portrait wearing her wavy hair in a neat braided bun and broad royal headband.",
               "author": "Royal Mint Official under Queen Cleopatra VII",
               "date": "c. 37–32 BC",
-              "context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores!",
-              "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+              "context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source B) show a wise, determined queen running fleets and grain stores!",
+              "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source B) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
               "question_badge": "Reliability & Provenance",
-              "question": "Look at Queen Cleopatra's firm chin, strong nose, and Greek royal headband stamped into solid silver on Source C. Why did Cleopatra choose to show herself looking serious and determined rather than glamorous?",
+              "question": "Look at Queen Cleopatra's firm chin, strong nose, and Greek royal headband stamped into solid silver on Source B. Why did Cleopatra choose to show herself looking serious and determined rather than glamorous?",
               "model_answer": "A ruler's coin travelled across busy markets and harbours, so Cleopatra wanted merchants and soldiers to see a powerful, capable Greek-Egyptian monarch like her royal ancestors. Comparing her own coin against hostile Roman tales helps historians spot Roman bias.",
-              "provenance": "Silver tetradrachm coin bearing the diademed portrait and Greek inscription of Queen Cleopatra VII (c. 37–32 BC).",
+              "provenance": "Obverse of a silver tetradrachm coin bearing the diademed portrait of Queen Cleopatra VII (c. 37–32 BC).",
               "text": "Artefact note: Struck into solid silver inside a dotted border, Queen Cleopatra VII faces right wearing her wavy hair in a neat braided bun bound with the broad cloth headband of Greek monarchs.",
-              "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
+              "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
               "studio_voice_label": "Silver Coin Stamped with Queen C…",
               "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
             }
@@ -5398,26 +5398,26 @@ window.UNIT_DATA = {
           "isReversed": false,
           "sources": [
             {
-              "id": "ks2_ancient_egypt_l6_src_b",
-              "letter": "B",
-              "source_letter": "B",
+              "id": "ks2_ancient_egypt_l6_src_c",
+              "letter": "C",
+              "source_letter": "A",
               "type": "artefact",
-              "src": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
-              "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
-              "title": "Source B: Tutankhamun’s Gilded Wooden Throne from Tomb KV62 (c. 1330 BC)",
-              "caption": "Tutankhamun’s wooden throne covered in sheet gold, silver, and coloured glass, guarded by winged cobras and carved lion heads.",
-              "author": "Royal Palace Goldsmiths of Tutankhamun",
-              "date": "c. 1332–1323 BC",
-              "context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams!",
-              "source_context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
-              "question_badge": "Cause & Consequence",
-              "question": "Look at the gentle scene on Source B — Queen Ankhesenamun touching Tutankhamun's shoulder while golden sunbeams shine down from above. What does this tender backrest show that giant battle carvings hide?",
-              "model_answer": "Instead of a fierce warrior crushing enemies, the throne shows a young royal couple sharing a quiet, affectionate moment blessed by the sun's rays. Because Tutankhamun's small tomb was hidden under later rubble, everyday human details like this survived for over 3,000 years.",
-              "provenance": "Gilded and inlaid wooden throne of Pharaoh Tutankhamun from tomb KV62, Valley of the Kings (c. 1332–1323 BC, Cairo).",
-              "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
-              "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
-              "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
-              "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
+              "src": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+              "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+              "title": "Source C: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
+              "caption": "Photographer Harry Burton’s 1923 photo showing Egyptian specialists, a colleague, and Howard Carter standing inside tomb KV62 steadying padded wooden beams beneath the curved golden shrine roof.",
+              "author": "Harry Burton (Expedition Photographer in Tomb KV62)",
+              "date": "AD 1923 (following the November 1922 discovery)",
+              "context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it.",
+              "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
+              "question_badge": "Source Inference",
+              "question": "Look closely at the four men steadying padded wooden beams beneath the curved golden roof in Source C. Why didn't Howard Carter and his Egyptian team simply lift the treasures straight out of the tomb?",
+              "model_answer": "Inside the cramped rock chamber, 3,200-year-old gilded wood could crumble at a single careless knock, so Egyptian specialists and Carter braced every panel with padded beams and photographed each layer carefully. Taking ten patient years protected over 5,000 fragile clues.",
+              "provenance": "Archival glass-plate expedition photograph by Harry Burton inside tomb KV62, Valley of the Kings (1923).",
+              "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
+              "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
+              "studio_voice_label": "1923 Photograph of Howard Carter…",
+              "hinge_question": "Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
             }
           ]
         }
@@ -5426,68 +5426,68 @@ window.UNIT_DATA = {
         {
           "id": "ks2_ancient_egypt_l6_src_a",
           "letter": "A",
-          "source_letter": "A",
-          "type": "artefact",
-          "src": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-          "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-          "title": "Source A: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
-          "caption": "Photographer Harry Burton’s 1923 photo showing Howard Carter kneeling carefully beside the opened gold-covered shrine doors inside tomb KV62.",
-          "author": "Harry Burton (Expedition Photographer in Tomb KV62)",
-          "date": "AD 1923 (following the November 1922 discovery)",
-          "context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it.",
-          "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
-          "question_badge": "Source Inference",
-          "question": "Look closely at the four men steadying padded wooden beams beneath the curved golden roof in Source A. Why didn't Howard Carter and his Egyptian team simply lift the treasures straight out of the tomb?",
-          "model_answer": "Inside the cramped rock chamber, 3,200-year-old gilded wood could crumble at a single careless knock, so Egyptian specialists and Carter braced every panel with padded beams and photographed each layer carefully. Taking ten patient years protected over 5,000 fragile clues.",
-          "provenance": "Archival glass-plate expedition photograph by Harry Burton inside tomb KV62, Valley of the Kings (1923).",
-          "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
-          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
-          "studio_voice_label": "1923 Photograph of Howard Carter…",
-          "hinge_question": "Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
-        },
-        {
-          "id": "ks2_ancient_egypt_l6_src_b",
-          "letter": "B",
           "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
           "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
-          "title": "Source B: Tutankhamun’s Gilded Wooden Throne from Tomb KV62 (c. 1330 BC)",
+          "title": "Source A: Tutankhamun’s Gilded Wooden Throne from Tomb KV62 (c. 1330 BC)",
           "caption": "Tutankhamun’s wooden throne covered in sheet gold, silver, and coloured glass, guarded by winged cobras and carved lion heads.",
           "author": "Royal Palace Goldsmiths of Tutankhamun",
           "date": "c. 1332–1323 BC",
           "context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams!",
           "source_context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
           "question_badge": "Cause & Consequence",
-          "question": "Look at the gentle scene on Source B — Queen Ankhesenamun touching Tutankhamun's shoulder while golden sunbeams shine down from above. What does this tender backrest show that giant battle carvings hide?",
+          "question": "Look at the gentle scene on Source A — Queen Ankhesenamun touching Tutankhamun's shoulder while golden sunbeams shine down from above. What does this tender backrest show that giant battle carvings hide?",
           "model_answer": "Instead of a fierce warrior crushing enemies, the throne shows a young royal couple sharing a quiet, affectionate moment blessed by the sun's rays. Because Tutankhamun's small tomb was hidden under later rubble, everyday human details like this survived for over 3,000 years.",
           "provenance": "Gilded and inlaid wooden throne of Pharaoh Tutankhamun from tomb KV62, Valley of the Kings (c. 1332–1323 BC, Cairo).",
           "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
-          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
+          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
           "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
           "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
         },
         {
-          "id": "ks2_ancient_egypt_l6_src_c",
-          "letter": "C",
+          "id": "ks2_ancient_egypt_l6_src_b",
+          "letter": "B",
           "source_letter": "D",
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
           "image": "/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg",
-          "title": "Source C: Silver Coin Stamped with Queen Cleopatra VII’s Portrait & Greek Title (c. 37–32 BC)",
-          "caption": "An ancient silver coin stamped with Queen Cleopatra VII’s portrait, royal headband, and Greek letters naming her queen.",
+          "title": "Source B: Silver Coin Stamped with Queen Cleopatra VII’s Portrait (c. 37–32 BC)",
+          "caption": "An ancient silver coin stamped with Queen Cleopatra VII’s portrait wearing her wavy hair in a neat braided bun and broad royal headband.",
           "author": "Royal Mint Official under Queen Cleopatra VII",
           "date": "c. 37–32 BC",
-          "context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores!",
-          "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+          "context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source B) show a wise, determined queen running fleets and grain stores!",
+          "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source B) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
           "question_badge": "Reliability & Provenance",
-          "question": "Look at Queen Cleopatra's firm chin, strong nose, and Greek royal headband stamped into solid silver on Source C. Why did Cleopatra choose to show herself looking serious and determined rather than glamorous?",
+          "question": "Look at Queen Cleopatra's firm chin, strong nose, and Greek royal headband stamped into solid silver on Source B. Why did Cleopatra choose to show herself looking serious and determined rather than glamorous?",
           "model_answer": "A ruler's coin travelled across busy markets and harbours, so Cleopatra wanted merchants and soldiers to see a powerful, capable Greek-Egyptian monarch like her royal ancestors. Comparing her own coin against hostile Roman tales helps historians spot Roman bias.",
-          "provenance": "Silver tetradrachm coin bearing the diademed portrait and Greek inscription of Queen Cleopatra VII (c. 37–32 BC).",
+          "provenance": "Obverse of a silver tetradrachm coin bearing the diademed portrait of Queen Cleopatra VII (c. 37–32 BC).",
           "text": "Artefact note: Struck into solid silver inside a dotted border, Queen Cleopatra VII faces right wearing her wavy hair in a neat braided bun bound with the broad cloth headband of Greek monarchs.",
-          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
+          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
           "studio_voice_label": "Silver Coin Stamped with Queen C…",
           "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
+        },
+        {
+          "id": "ks2_ancient_egypt_l6_src_c",
+          "letter": "C",
+          "source_letter": "A",
+          "type": "artefact",
+          "src": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+          "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+          "title": "Source C: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
+          "caption": "Photographer Harry Burton’s 1923 photo showing Egyptian specialists, a colleague, and Howard Carter standing inside tomb KV62 steadying padded wooden beams beneath the curved golden shrine roof.",
+          "author": "Harry Burton (Expedition Photographer in Tomb KV62)",
+          "date": "AD 1923 (following the November 1922 discovery)",
+          "context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it.",
+          "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the four men steadying padded wooden beams beneath the curved golden roof in Source C. Why didn't Howard Carter and his Egyptian team simply lift the treasures straight out of the tomb?",
+          "model_answer": "Inside the cramped rock chamber, 3,200-year-old gilded wood could crumble at a single careless knock, so Egyptian specialists and Carter braced every panel with padded beams and photographed each layer carefully. Taking ten patient years protected over 5,000 fragile clues.",
+          "provenance": "Archival glass-plate expedition photograph by Harry Burton inside tomb KV62, Valley of the Kings (1923).",
+          "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
+          "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
+          "studio_voice_label": "1923 Photograph of Howard Carter…",
+          "hinge_question": "Look at who is doing the delicate hands-on work in Source C — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
         }
       ],
       "causal_domino_spine": {

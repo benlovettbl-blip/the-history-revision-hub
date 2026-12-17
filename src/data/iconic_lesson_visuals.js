@@ -234,7 +234,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_4: {
       cardImage: '/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg',
       heroCameo: '/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg',
-      cameoAlt: 'Black and Gold Jackal Shrine Statue of Anubis',
+      cameoAlt: 'Bronze and Gold-Leaf Statue of Anubis Facing a Kneeling Worshipper',
     },
     lesson_5: {
       cardImage: '/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg',

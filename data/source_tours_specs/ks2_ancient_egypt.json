@@ -111,7 +111,7 @@
           "scale": 2.1,
           "originX": 43,
           "originY": 78,
-          "text": "His pointed clay bucket dips into a fish-filled canal beside bright blue lotus flowers and fruit trees."
+          "text": "His pointed clay bucket dips into a lotus-filled canal beside bright blue flowers and fruit trees."
         },
         {
           "id": "b3",
@@ -290,7 +290,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_ancient_egypt_l3_src_c"
+        "ks2_ancient_egypt_l3_src_b"
       ],
       "matchImageSubstrings": [
         "egypt_l3_srcc_senet_board_amenhotep_iii"
@@ -656,7 +656,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_ancient_egypt_l6_src_b"
+        "ks2_ancient_egypt_l6_src_a"
       ],
       "matchImageSubstrings": [
         "tutankhamun_golden_throne"
