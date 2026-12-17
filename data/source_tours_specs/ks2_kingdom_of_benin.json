@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l1_src_a"
+        "ks2_kingdom_of_benin_l1_src_b"
       ],
       "matchImageSubstrings": [
         "benin_terracotta_head_early"
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l4_src_a"
+        "ks2_kingdom_of_benin_l4_src_b"
       ],
       "matchImageSubstrings": [
         "queen_mother_idia_ivory_mask_bm"
@@ -575,7 +575,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_kingdom_of_benin_l5_src_a"
+        "ks2_kingdom_of_benin_l5_src_b"
       ],
       "matchImageSubstrings": [
         "benin_portuguese_merchant_manilla_plaque"

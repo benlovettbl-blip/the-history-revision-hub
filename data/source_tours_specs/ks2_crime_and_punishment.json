@@ -87,7 +87,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_l1_src_b"
+        "ks2_crime_and_punishment_l1_src_a"
       ],
       "matchImageSubstrings": [
         "roman_bronze_steelyard_scales"
@@ -210,7 +210,7 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_l2_src_a"
+        "ks2_crime_and_punishment_l2_src_b"
       ],
       "matchImageSubstrings": [
         "anglo_saxon_law_code_manuscript"
@@ -333,7 +333,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_l3_src_a"
+        "ks2_crime_and_punishment_l3_src_c"
       ],
       "matchImageSubstrings": [
         "durham_cathedral_sanctuary_knocker"

@@ -168,7 +168,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_maya_civilisation_l2_src_b"
+        "ks2_maya_civilisation_l2_src_a"
       ],
       "matchImageSubstrings": [
         "maya_enthroned_ruler_painted_relief.jpg"

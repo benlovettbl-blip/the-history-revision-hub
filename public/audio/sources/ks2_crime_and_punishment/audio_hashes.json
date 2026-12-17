@@ -16,11 +16,11 @@
       "updatedAt": "2026-11-27T09:28:05.874Z"
     },
     "lesson_5_sC": {
-      "hash": "9ef11d19dc000406",
-      "bytes": 60428,
+      "hash": "75b2f33d77312457",
+      "bytes": 65664,
       "voiceKey": "female_historian",
       "badge": "Transported Tasmanian Convict Bi…",
-      "updatedAt": "2026-11-27T09:28:06.363Z"
+      "updatedAt": "2026-12-17T18:20:52.693Z"
     },
     "lesson_6_sA": {
       "hash": "ddb0351aa079a82c",
@@ -35,34 +35,6 @@
       "voiceKey": "female_historian",
       "badge": "Modern Forensic DNA Micropipette…",
       "updatedAt": "2026-11-27T09:28:07.840Z"
-    },
-    "lesson_1_sB": {
-      "hash": "96317941032131ff",
-      "bytes": 68684,
-      "voiceKey": "male_historian",
-      "badge": "Roman Bronze Steelyard Balance B…",
-      "updatedAt": "2026-11-27T09:28:08.698Z"
-    },
-    "lesson_2_sA": {
-      "hash": "bd4a30364a7a6b4e",
-      "bytes": 73196,
-      "voiceKey": "male_historian",
-      "badge": "Old English Royal Law Code in Te…",
-      "updatedAt": "2026-11-27T09:28:09.177Z"
-    },
-    "lesson_2_sB": {
-      "hash": "f83e2995921253e2",
-      "bytes": 57356,
-      "voiceKey": "male_historian",
-      "badge": "Medieval Illumination of Soundin…",
-      "updatedAt": "2026-11-27T09:28:09.610Z"
-    },
-    "lesson_3_sB": {
-      "hash": "b12c4ac0f781c0cc",
-      "bytes": 62444,
-      "voiceKey": "male_historian",
-      "badge": "Original 1215 Sheepskin Exemplar…",
-      "updatedAt": "2026-11-27T09:28:10.032Z"
     },
     "lesson_4_sA": {
       "hash": "8b427c777a3cfba9",
@@ -86,46 +58,74 @@
       "updatedAt": "2026-11-27T09:28:11.343Z"
     },
     "lesson_6_sB": {
-      "hash": "a689687d2dd34040",
-      "bytes": 60716,
+      "hash": "9ba4c313965b92a7",
+      "bytes": 61056,
       "voiceKey": "male_historian",
       "badge": "Broadside Engraving of Prisoners…",
-      "updatedAt": "2026-11-27T09:28:11.798Z"
+      "updatedAt": "2026-12-17T18:20:52.693Z"
     },
     "lesson_1_sA": {
+      "hash": "96317941032131ff",
+      "bytes": 68684,
+      "voiceKey": "male_historian",
+      "badge": "Roman Bronze Steelyard Balance B…",
+      "updatedAt": "2026-11-27T09:28:08.698Z"
+    },
+    "lesson_1_sB": {
+      "hash": "b9f94039a14c2eda",
+      "bytes": 68688,
+      "voiceKey": "female_historian",
+      "badge": "Roman Legionary Amphitheatre at…",
+      "updatedAt": "2026-12-17T18:20:52.693Z"
+    },
+    "lesson_1_sC": {
       "hash": "09fdadda56b9daa6",
       "bytes": 79628,
       "voiceKey": "female_historian",
       "badge": "Folded Roman Lead Curse Tablet F…",
       "updatedAt": "2026-11-27T09:28:13.494Z"
     },
-    "lesson_1_sC": {
-      "hash": "9c1f8764fedaf05a",
-      "bytes": 71468,
-      "voiceKey": "female_historian",
-      "badge": "Roman Legionary Amphitheatre at…",
-      "updatedAt": "2026-11-27T09:28:13.971Z"
+    "lesson_2_sA": {
+      "hash": "b020439d8fa6ed8f",
+      "bytes": 63648,
+      "voiceKey": "male_historian",
+      "badge": "Medieval Illumination of Soundin…",
+      "updatedAt": "2026-12-17T18:20:52.693Z"
+    },
+    "lesson_2_sB": {
+      "hash": "bd4a30364a7a6b4e",
+      "bytes": 73196,
+      "voiceKey": "male_historian",
+      "badge": "Old English Royal Law Code in Te…",
+      "updatedAt": "2026-11-27T09:28:09.177Z"
     },
     "lesson_2_sC": {
-      "hash": "0a2b6611468e41d6",
-      "bytes": 69068,
+      "hash": "a80f23ad4f4139de",
+      "bytes": 67968,
       "voiceKey": "female_historian",
       "badge": "Woodcut of the Cold-Water Ordeal…",
-      "updatedAt": "2026-11-27T09:28:15.007Z"
+      "updatedAt": "2026-12-17T18:20:52.693Z"
     },
     "lesson_3_sA": {
-      "hash": "8428c5550913e631",
-      "bytes": 74924,
-      "voiceKey": "female_historian",
-      "badge": "Bronze Lion-Head Sanctuary Knock…",
-      "updatedAt": "2026-11-27T09:28:16.056Z"
-    },
-    "lesson_3_sC": {
       "hash": "a4dd54ba03997ac4",
       "bytes": 63116,
       "voiceKey": "female_historian",
       "badge": "Engraving of a Prisoner Standing…",
       "updatedAt": "2026-11-27T09:28:16.507Z"
+    },
+    "lesson_3_sB": {
+      "hash": "b12c4ac0f781c0cc",
+      "bytes": 62444,
+      "voiceKey": "male_historian",
+      "badge": "Original 1215 Sheepskin Exemplar…",
+      "updatedAt": "2026-11-27T09:28:10.032Z"
+    },
+    "lesson_3_sC": {
+      "hash": "8428c5550913e631",
+      "bytes": 74924,
+      "voiceKey": "female_historian",
+      "badge": "Bronze Lion-Head Sanctuary Knock…",
+      "updatedAt": "2026-11-27T09:28:16.056Z"
     }
   }
 }

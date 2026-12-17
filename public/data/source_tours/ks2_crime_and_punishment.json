@@ -343,7 +343,7 @@
       },
       "ctaLabel": "Audio Tour (0:26)",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_l1_src_b"
+        "ks2_crime_and_punishment_l1_src_a"
       ],
       "matchImageSubstrings": [
         "roman_bronze_steelyard_scales"
@@ -484,7 +484,7 @@
       },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_l2_src_a"
+        "ks2_crime_and_punishment_l2_src_b"
       ],
       "matchImageSubstrings": [
         "anglo_saxon_law_code_manuscript"
@@ -625,7 +625,7 @@
       },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_l3_src_a"
+        "ks2_crime_and_punishment_l3_src_c"
       ],
       "matchImageSubstrings": [
         "durham_cathedral_sanctuary_knocker"

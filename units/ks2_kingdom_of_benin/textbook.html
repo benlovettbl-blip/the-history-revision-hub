@@ -62,6 +62,9 @@
       align-items: center;
       letter-spacing: 0.005em;
     }
+    .tb-page em, .tb-page i {
+      font-style: normal;
+    }
 
     .screen-toolbar {
       width: 100%;
@@ -509,6 +512,39 @@
     .pause-q {
       font-weight: 500;
       color: #1e293b;
+    }
+    .left-callout-box {
+      font-size: 9.8pt;
+      line-height: 1.32;
+      color: #1e293b;
+      background: var(--tb-tint);
+      border: 1.2px solid var(--tb-tint-border);
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 1.7mm 2.8mm;
+      flex-shrink: 0;
+    }
+    .left-callout-badge {
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-right: 0.8mm;
+    }
+    .right-voice-box {
+      font-size: 9.8pt;
+      line-height: 1.32;
+      font-style: normal;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1.2px solid #fcd34d;
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 1.8mm 2.8mm;
+      flex-shrink: 0;
+    }
+    .right-voice-badge {
+      font-weight: 700;
+      color: #92400e;
+      margin-right: 0.8mm;
     }
 
     .lead-feature {
@@ -2097,6 +2133,48 @@
       padding: 0.65mm 1.25mm;
     }
     
+
+      .unit-ks2_ww2 .cover-title-block h1 { font-size: 22pt; }
+      .unit-ks2_ww2 .cover-subtitle { font-size: 11.4pt; }
+      .unit-ks2_ww2 .cover-hero-figure { overflow: hidden; }
+      .unit-ks2_ww2 .cover-hero-figure img { height: 55mm; transform: scale(1.04); transform-origin: center 55%; }
+      .unit-ks2_ww2 .cover-hero-cap { padding: 1.5mm 3mm; font-size: 9pt; }
+      .unit-ks2_ww2 .cover-enquiry-box { padding: 2mm 3.2mm; }
+      .unit-ks2_ww2 .cover-enquiry-label { font-size: 9.2pt; }
+      .unit-ks2_ww2 .cover-enquiry-text { font-size: 9.8pt; line-height: 1.3; }
+      .unit-ks2_ww2 .cover-toc-wrap { gap: 1.3mm; }
+      .unit-ks2_ww2 .toc-grid { grid-template-columns: repeat(3, 1fr); gap: 1.7mm; }
+      .unit-ks2_ww2 .toc-card { padding: 1.45mm 2.1mm; border-left-width: 3.5px; }
+      .unit-ks2_ww2 .toc-num { font-size: 8.2pt; }
+      .unit-ks2_ww2 .toc-pages { font-size: 8pt; padding: 0.5px 5px; }
+      .unit-ks2_ww2 .toc-title { font-size: 8.7pt; line-height: 1.18; }
+      .unit-ks2_ww2 .toc-date { font-size: 7.8pt; margin-top: 0.3mm; }
+      .unit-ks2_ww2 .toc-card-ref { background: var(--tb-tint); border-left-color: var(--tb-primary); }
+      .unit-ks2_ww2 .cover-ref-strip { padding: 1.4mm 2.8mm; font-size: 8.4pt; }
+      .unit-ks2_ww2 .part-block-lead { gap: 2.4mm; justify-content: space-between; }
+      .unit-ks2_ww2 .lead-feature, .unit-ks2_ww2 .lead-native-wrap { margin: 0; }
+      .unit-ks2_ww2 .lead-native-wrap .d3-map-svg-wrap { height: 73mm; }
+      .unit-ks2_ww2 .lead-img-wrap { height: 88mm; }
+      .unit-ks2_ww2 .lead-img-wrap.lead-img-contain { height: 82mm; }
+      .unit-ks2_ww2 .words-spot-strip { gap: 1.4mm; padding: 1.3mm 2mm; }
+      .unit-ks2_ww2 .words-spot-hdr { font-size: 8.3pt; }
+      .unit-ks2_ww2 .words-spot-ref { font-size: 7.7pt; }
+      .unit-ks2_ww2 .words-spot-list { gap: 1mm; font-size: 8.2pt; }
+      .unit-ks2_ww2 .spot-pill { padding: 0.7mm 1.5mm; }
+      .unit-ks2_ww2 .has-two-photos .recto-body { justify-content: space-between; gap: 2.8mm; }
+      .unit-ks2_ww2 .big-q-bridge { margin-top: 0; }
+      .unit-ks2_ww2 .split-row { align-items: center; }
+      .unit-ks2_ww2 .split-row-portrait { grid-template-columns: 112.5mm 68mm; }
+      .unit-ks2_ww2 .split-row-portrait-left { grid-template-columns: 68mm 112.5mm; }
+      .unit-ks2_ww2 .has-two-photos .portrait-media .side-img-wrap { height: 65mm; }
+      .unit-ks2_ww2 .has-two-photos .landscape-media .side-img-wrap { height: 63mm; }
+      .unit-ks2_ww2 .has-two-photos .showcase-tall .showcase-img-wrap { height: 64mm; }
+      .unit-ks2_ww2 #page-9 .split-row-img-left .side-img-wrap img {
+        object-position: 100% 38%;
+        transform: scale(1.22);
+        transform-origin: right center;
+      }
+    
   </style>
 </head>
 <body class="unit-ks2_kingdom_of_benin">
@@ -2123,7 +2201,7 @@
       </div>
 
       <figure class="cover-hero-figure">
-        <img src="/units/ks2_kingdom_of_benin/assets/banner_unit_hero.jpg" alt="Sixteenth-century royal Benin cast brass court plaque showing two Edo chiefs wearing stacked coral-bead collars and leopard-tooth necklaces (British Museum, CC0)." style="object-position: center 35%;" />
+        <img src="/units/ks2_kingdom_of_benin/assets/banner_unit_hero.jpg" alt="Sixteenth-century royal Benin cast brass court plaque showing two Edo chiefs wearing stacked coral-bead collars and leopard-tooth necklaces (British Museum, CC0)." style="object-position: center 25%;" />
         <figcaption class="cover-hero-cap">Sixteenth-century royal Benin cast brass court plaque showing two Edo chiefs wearing stacked coral-bead collars and leopard-tooth necklaces (British Museum, CC0).</figcaption>
       </figure>
 
@@ -2309,6 +2387,7 @@
           </div>
           <figcaption class="plate-caption">Reference Map: The Kingdom of Benin (Edo) in modern southern Nigeria — surrounded by 16,000 km of Iya earthworks between Ife and the Niger Delta.</figcaption>
         </figure></div>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2424,6 +2503,7 @@
         </div>
         <figcaption class="plate-caption">Masterpiece copper-alloy royal head from sacred Ife (12th–15th century) — spiritual neighbour tied to the founding of Benin’s Oba dynasty.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2539,6 +2619,7 @@
         </div>
         <figcaption class="plate-caption">Natural golden beeswax — carved with bone knives by Igun Street artists to form every fine bead and feather before casting.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2654,6 +2735,7 @@
         </div>
         <figcaption class="plate-caption">Benin cast brass plaque of two coiled mudfish (MAA Cambridge) — linking the Oba’s earthly kingdom to sea-god Olokun.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2769,6 +2851,7 @@
         </div>
         <figcaption class="plate-caption">Benin cast brass plaque of a bearded 16th-century Portuguese visitor (MARKK Hamburg) — sculpted through Edo artists’ sharp eyes.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2884,6 +2967,7 @@
         </div>
         <figcaption class="plate-caption">1897 illustration by C. J. Staniland showing British Naval Brigade troops advancing on Benin City during the February 1897 expedition.</figcaption>
       </figure>
+      
     </section>
 
     <div class="words-spot-strip">
@@ -2964,7 +3048,7 @@
     </div>
   </div>
 
-  <!-- PAGE 14: HOW BRITAIN CHANGED + 6 QUICK PARTNER CHECKS -->
+  
   <div class="tb-page page-verso ref-page" data-page="14" id="page-14">
     <div class="tb-head">
       <span>The Big Picture • Earthworks to Restitution</span>
@@ -3093,7 +3177,6 @@
     </div>
   </div>
 
-  <!-- PAGE 15: PICTURE WORD BANK (12 DUAL-CODED CARDS) -->
   <div class="tb-page page-recto ref-page" data-page="15" id="page-15">
     <div class="tb-head">
       <span>Illustrated Glossary</span>
