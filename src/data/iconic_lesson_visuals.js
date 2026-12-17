@@ -2967,7 +2967,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_7: {
       cardImage: "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
       heroCameo: "/images/aqa_norman_england/l07_ox_plough_ms.jpg",
-      cameoAlt: "Eleventh-century Anglo-Saxon illuminated calendar illustration of ox-team ploughing on a rural manor",
+      cameoAlt: "Illuminated calendar miniature of two oxen pulling a wheeled wooden plough steered by a peasant ploughman",
     },
     lesson_8: {
       cardImage: "/images/aqa_norman_england/l08_wareham_burh.jpg",
@@ -2977,7 +2977,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_9: {
       cardImage: "/images/aqa_norman_england/l09_bayeux_odo_blessing.jpg",
       heroCameo: "/images/aqa_norman_england/ki_archbishop_lanfranc.jpg",
-      cameoAlt: "Manuscript portrait of Archbishop Lanfranc of Canterbury holding pastoral crozier and gospel",
+      cameoAlt: "1072 Accord of Winchester Latin parchment charter signed with crosses by King William I and Archbishop Lanfranc",
     },
     lesson_10: {
       cardImage: "/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg",
@@ -2987,7 +2987,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_11: {
       cardImage: "/images/aqa_norman_england/l04_rufus_stone.jpg",
       heroCameo: "/images/aqa_norman_england/ki_william_rufus.jpg",
-      cameoAlt: "Silver penny of King William II Rufus displaying the royal portrait with sword and diadem",
+      cameoAlt: "Thirteenth-century illuminated manuscript sheet by Matthew Paris depicting four Norman kings including William II Rufus",
     },
     lesson_12: {
       cardImage: "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",

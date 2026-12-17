@@ -507,7 +507,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l2_src_d"
+        "aqa_elizabethan_england_l2_src_b"
       ],
       "matchImageSubstrings": [
         "l02_saxton_map_1579.jpg"
@@ -597,7 +597,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l3_src_b"
+        "aqa_elizabethan_england_l3_src_d"
       ],
       "matchImageSubstrings": [
         "l03_ditchley_portrait_elizabeth.jpg"
@@ -777,7 +777,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l5_src_b"
+        "aqa_elizabethan_england_l5_src_d"
       ],
       "matchImageSubstrings": [
         "l05_tudor_schoolroom_woodcut.jpg"
@@ -823,7 +823,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l5_src_d"
+        "aqa_elizabethan_england_l5_src_b"
       ],
       "matchImageSubstrings": [
         "elizabeth_ermine_portrait.jpg"
@@ -1003,7 +1003,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l7_src_b"
+        "aqa_elizabethan_england_l7_src_a"
       ],
       "matchImageSubstrings": [
         "l07_harman_vagabonds_1567.jpg"
@@ -1013,12 +1013,12 @@
       "image": "/images/aqa_elizabethan_england/l07_harman_vagabonds_1567.jpg",
       "audio": "/audio/source_tours/aqaeliz_l07_src_b.mp3",
       "credit": "Thomas Harman, A Caueat or Warening for Commen Cursetors (London, 1567) • Public Domain",
-      "durationSec": 35.6,
+      "durationSec": 31.4,
       "beats": [
         {
           "id": "b1",
           "label": "1. Sensational Blackletter Title",
-          "startSec": 0,
+          "startSec": 0.0,
           "scale": 2,
           "originX": 50,
           "originY": 22,
@@ -1026,17 +1026,17 @@
         },
         {
           "id": "b2",
-          "label": "2. Parish Constables & Carts",
-          "startSec": 12.2,
+          "label": "2. Cart, Dog & Forked Staves",
+          "startSec": 9.8,
           "scale": 2,
-          "originX": 62,
-          "originY": 62,
-          "subtitle": "Look below the farm wagon at armed parish officers carrying pitched staves behind shirtless ragged figures forced down country lanes."
+          "originX": 66,
+          "originY": 64,
+          "subtitle": "Look beside the spoked wagon wheel at two ragged men in patched doublets confronted by a man with a tall forked staff, while a small hound pads beneath the cart."
         },
         {
           "id": "b3",
           "label": "3. Moral Panic Before 1601",
-          "startSec": 22.7,
+          "startSec": 19.8,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
@@ -1049,7 +1049,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l7_src_d"
+        "aqa_elizabethan_england_l7_src_b"
       ],
       "matchImageSubstrings": [
         "l07_spenser_shepherds_1579.jpg"
@@ -1139,7 +1139,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l8_src_b"
+        "aqa_elizabethan_england_l8_src_c"
       ],
       "matchImageSubstrings": [
         "l08_drake_nova_albion.jpg"
@@ -1185,7 +1185,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l8_src_d"
+        "aqa_elizabethan_england_l8_src_e"
       ],
       "matchImageSubstrings": [
         "l08_east_india_company_charter.jpg"
@@ -1275,7 +1275,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l9_src_b"
+        "aqa_elizabethan_england_l9_src_c"
       ],
       "matchImageSubstrings": [
         "l09_pope_pius_v.jpg"
@@ -1411,7 +1411,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l10_src_a"
+        "aqa_elizabethan_england_l10_src_b"
       ],
       "matchImageSubstrings": [
         "l10_latimer_preaching_woodcut.jpg"
@@ -1501,7 +1501,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l11_src_b"
+        "aqa_elizabethan_england_l11_src_c"
       ],
       "matchImageSubstrings": [
         "l11_anthony_babington.jpg"
@@ -1547,7 +1547,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l11_src_e"
+        "aqa_elizabethan_england_l11_src_b"
       ],
       "matchImageSubstrings": [
         "ki_walsingham.jpg"
@@ -1637,7 +1637,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l12_src_b"
+        "aqa_elizabethan_england_l12_src_d"
       ],
       "matchImageSubstrings": [
         "l12_elizabeth_tilbury_speech.jpg"
@@ -1683,7 +1683,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l12_src_d"
+        "aqa_elizabethan_england_l12_src_c"
       ],
       "matchImageSubstrings": [
         "l12_pine_armada_crescent.jpg"
@@ -1773,7 +1773,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l13_src_b"
+        "aqa_elizabethan_england_l13_src_a"
       ],
       "matchImageSubstrings": [
         "he_2028_kenilworth_castle_plan.jpg"
@@ -1819,7 +1819,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l13_src_c"
+        "aqa_elizabethan_england_l13_src_b"
       ],
       "matchImageSubstrings": [
         "l11_medina_sidonia_armada.jpg"
