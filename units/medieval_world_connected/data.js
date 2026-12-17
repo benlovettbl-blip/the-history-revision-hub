@@ -133,50 +133,7 @@ const UNIT_DATA = {
           "theme_heading": "Baghdad After 900: Divided Power, Enduring Learning (c. 900–1055)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Over a hundred paper booksellers lined one shady street in <strong>Baghdad</strong>, calling out prices for star charts and poetry. Once the heart of the giant Abbasid <strong>caliphate</strong>, Baghdad lost control of distant lands after 900. Distant governors kept tax silver at home.</p><p class=\"prose-p\">Even after regional <strong>Buyid commanders</strong> seized army power in <strong>945</strong>, Baghdad’s study halls never fell silent. Rival rulers still competed to fund new books, so doctors and poets kept teaching in the city.</p>",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "l1_baghdad_cairo_cordoba_src_a",
-              "letter": "A",
-              "title": "Source A (Treatise): Al-Biruni Explains How Scientists Should Study Other Cultures (c. 1030)",
-              "text": "“I have translated into Arabic two Indian books, one on the beginnings of things and one on the freedom of the soul, so I can describe their ideas fairly. I do not fight them with anger, for only clear facts and calm proof belong in true learning.”",
-              "citation": "Adapted for KS3 from Al-Biruni, Kitab al-Hind (Book of India), c. 1030 (trans. E. C. Sachau).",
-              "question_badge": "Source Inference",
-              "question": "What does Source A reveal about how scholars across Dar al-Islam treated ideas from outside their own faith?",
-              "model_answer": "Al-Biruni translated Indian texts directly into Arabic and judged ideas by evidence rather than anger, showing open curiosity across cultural borders.",
-              "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
-              "context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sA.mp3",
-              "teacher_notes": {
-                "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
-                "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
-              },
-              "studio_voice_label": "Al-Biruni Explains How Scientist…"
-            }
-          ],
-          "source": {
-            "id": "l1_baghdad_cairo_cordoba_src_a",
-            "letter": "A",
-            "title": "Source A (Treatise): Al-Biruni Explains How Scientists Should Study Other Cultures (c. 1030)",
-            "text": "“I have translated into Arabic two Indian books, one on the beginnings of things and one on the freedom of the soul, so I can describe their ideas fairly. I do not fight them with anger, for only clear facts and calm proof belong in true learning.”",
-            "citation": "Adapted for KS3 from Al-Biruni, Kitab al-Hind (Book of India), c. 1030 (trans. E. C. Sachau).",
-            "question_badge": "Source Inference",
-            "question": "What does Source A reveal about how scholars across Dar al-Islam treated ideas from outside their own faith?",
-            "model_answer": "Al-Biruni translated Indian texts directly into Arabic and judged ideas by evidence rather than anger, showing open curiosity across cultural borders.",
-            "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
-            "context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sA.mp3",
-            "teacher_notes": {
-              "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
-              "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
-            },
-            "studio_voice_label": "Al-Biruni Explains How Scientist…"
-          },
+          "sources": [],
           "image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
           "image_alt": "Thirteenth-century manuscript illustration of scholars seated below shelves of stacked books in a Baghdad or Basra library",
           "caption": "Scholars seated beneath shelves of bound books in a thirteenth-century Iraqi manuscript of al-Hariri’s Maqamat (BnF MS Arabe 5847, Public Domain).",
@@ -275,48 +232,30 @@ const UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "l1_baghdad_cairo_cordoba_src_b",
-              "letter": "B",
-              "title": "Source B (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
+              "id": "l1_baghdad_cairo_cordoba_src_a",
+              "letter": "A",
+              "title": "Source A (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
               "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
               "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
               "question_badge": "City Comparison",
-              "question": "How does Source B show Cairo overtaking Baghdad in luxury crafts soon after 969?",
+              "question": "How does Source A show Cairo overtaking Baghdad in luxury crafts soon after 969?",
               "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
               "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
               "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
               "type": "visual",
               "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
               "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-              "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
+              "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sA.mp3",
               "teacher_notes": {
                 "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
                 "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
               },
-              "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
+              "studio_voice_label": "Fatimid Lustreware Bowl with Eag…",
+              "target_stage": 2,
+              "evidential_move": "Demonstrates Fatimid Cairo’s Signed Luxury Craftsmanship",
+              "story_bridge": "Matching Stage 2’s portrait of Nile workshops after 969, this metallic gold-shine eagle bowl signed by Muslim ibn al-Dahhan showcases Fatimid Cairo’s artistic lead."
             }
           ],
-          "source": {
-            "id": "l1_baghdad_cairo_cordoba_src_b",
-            "letter": "B",
-            "title": "Source B (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
-            "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
-            "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
-            "question_badge": "City Comparison",
-            "question": "How does Source B show Cairo overtaking Baghdad in luxury crafts soon after 969?",
-            "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
-            "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
-            "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-            "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
-            "teacher_notes": {
-              "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
-              "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
-            },
-            "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
-          },
           "image": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
           "image_alt": "Courtyard and arches of Al-Azhar Mosque in Cairo, originally founded by the Fatimid dynasty in 970",
           "caption": "Al-Azhar Mosque in Cairo, founded shortly after the Fatimid conquest of Egypt in 969 as a centre of worship and scholarship (CC BY-SA 4.0).",
@@ -330,49 +269,56 @@ const UNIT_DATA = {
           "isReversed": false,
           "sources": [
             {
-              "id": "l1_baghdad_cairo_cordoba_src_c",
-              "letter": "C",
-              "title": "Source C (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
+              "id": "l1_baghdad_cairo_cordoba_src_b",
+              "letter": "B",
+              "title": "Source B (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
               "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
               "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
               "question_badge": "Using Sources Carefully",
-              "question": "Why must historians praise Lubna’s achievements in Source C without inventing extra claims about her life?",
+              "question": "Why must historians praise Lubna’s achievements in Source B without inventing extra claims about her life?",
               "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
               "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
               "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
               "type": "written",
               "src": "",
               "image": "",
-              "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
+              "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
               "teacher_notes": {
                 "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
                 "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
               },
-              "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
+              "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…",
+              "target_stage": 3,
+              "evidential_move": "Documents Lubna’s Scholarship Inside Córdoba’s Palace",
+              "story_bridge": "Backing up Stage 3’s account of Caliph al-Hakam II’s royal library, Ibn Bashkuwal’s biographical entry records Lubna’s mastery of poetry, mathematics, and palace writing."
+            },
+            {
+              "id": "l1_baghdad_cairo_cordoba_src_c",
+              "letter": "C",
+              "title": "Source C (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
+              "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
+              "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
+              "question_badge": "Material Culture",
+              "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
+              "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
+              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+              "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
+              "type": "visual",
+              "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+              "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+              "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
+              "teacher_notes": {
+                "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
+                "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
+              },
+              "studio_voice_label": "Islamic Cylindrical Ivory Box (P…",
+              "target_stage": 3,
+              "evidential_move": "Evidences Córdoba’s Wealth and African Ivory Links",
+              "story_bridge": "Highlighting Stage 3’s thriving Al-Andalus capital alongside Lubna’s library, this carved African elephant-tusk pyxis proves royal Córdoba’s luxury depended on trans-Saharan trade."
             }
           ],
-          "source": {
-            "id": "l1_baghdad_cairo_cordoba_src_c",
-            "letter": "C",
-            "title": "Source C (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
-            "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
-            "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
-            "question_badge": "Using Sources Carefully",
-            "question": "Why must historians praise Lubna’s achievements in Source C without inventing extra claims about her life?",
-            "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
-            "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-            "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
-              "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
-            },
-            "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Warm evening oil lamps lit paved stone streets and warm baths in <strong>Córdoba</strong> while most towns in northern <strong>Europe</strong> held timber huts. In <strong>929</strong>, rulers in Spanish <strong>Al-Andalus</strong> turned this city into a proud western rival to Baghdad.</p><p class=\"prose-p\">Caliph al-Hakam II bought rare books from Baghdad and Cairo for his royal library. On his staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around <strong>984</strong>. Arabic records praised her writing, poetry, and maths.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Warm evening oil lamps lit paved stone streets and warm baths in <strong>Córdoba</strong> while most towns in northern <strong>Europe</strong> held timber huts. In <strong>929</strong>, rulers in Spanish <strong>Al-Andalus</strong> turned this city into a proud western rival to Baghdad.</p><p class=\"prose-p\">Caliph al-Hakam II bought rare books from Baghdad and Cairo for his royal library. On his staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around <strong>984</strong>. Arabic records praised her writing, poetry, and maths.</p>",
+          "pair_bridge": "Lubna’s scholar biography vs carved African ivory"
         },
         {
           "act": 4,
@@ -384,46 +330,28 @@ const UNIT_DATA = {
             {
               "id": "l1_baghdad_cairo_cordoba_src_d",
               "letter": "D",
-              "title": "Source D (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
-              "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
-              "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
-              "question_badge": "Material Culture",
-              "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
-              "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
-              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
-              "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
-              "type": "visual",
-              "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-              "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+              "title": "Source D (Treatise): Al-Biruni Explains How Scientists Should Study Other Cultures (c. 1030)",
+              "text": "“I have translated into Arabic two Indian books, one on the beginnings of things and one on the freedom of the soul, so I can describe their ideas fairly. I do not fight them with anger, for only clear facts and calm proof belong in true learning.”",
+              "citation": "Adapted for KS3 from Al-Biruni, Kitab al-Hind (Book of India), c. 1030 (trans. E. C. Sachau).",
+              "question_badge": "Source Inference",
+              "question": "What does Source D reveal about how scholars across Dar al-Islam treated ideas from outside their own faith?",
+              "model_answer": "Al-Biruni translated Indian texts directly into Arabic and judged ideas by evidence rather than anger, showing open curiosity across cultural borders.",
+              "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
+              "context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
+              "type": "written",
+              "src": "",
+              "image": "",
               "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
               "teacher_notes": {
-                "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
-                "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
+                "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
+                "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
               },
-              "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
+              "studio_voice_label": "Al-Biruni Explains How Scientist…",
+              "target_stage": 4,
+              "evidential_move": "Models Evidence-Led Cross-Cultural Scientific Translation",
+              "story_bridge": "Confirming Stage 4’s account of Al-Biruni travelling to northern India around 1030, this treatise shows how scholars translated Sanskrit books calmly to compare scientific truth."
             }
           ],
-          "source": {
-            "id": "l1_baghdad_cairo_cordoba_src_d",
-            "letter": "D",
-            "title": "Source D (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
-            "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
-            "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
-            "question_badge": "Material Culture",
-            "question": "What does a carved ivory pyxis prove about both Córdoba’s wealth and its links with Africa?",
-            "model_answer": "Because elephant ivory came from African trade routes and the carving shows living creatures, it proves Córdoba was rich, globally connected, and not strictly banned from animal art.",
-            "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
-            "context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-            "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
-            "teacher_notes": {
-              "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
-              "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
-            },
-            "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
-          },
           "image": "/images/medieval_world_connected/l01_b4_astrolabe_met.jpg",
           "image_alt": "Brass Islamic planispheric astrolabe engraved with Arabic star pointers and degree scales (Metropolitan Museum of Art, CC0)",
           "caption": "Brass Islamic planispheric astrolabe: portable pocket computers used across Baghdad, Cairo, and Al-Andalus to measure stars, time, and prayer direction (Met, CC0).",
@@ -455,30 +383,12 @@ const UNIT_DATA = {
                 "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
                 "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
               },
-              "studio_voice_label": "Cairo Genizah Paper Document fro…"
+              "studio_voice_label": "Cairo Genizah Paper Document fro…",
+              "target_stage": 5,
+              "evidential_move": "Reveals Everyday Interfaith Trade Across Rival Seas",
+              "story_bridge": "Completing Stage 5’s story of long-distance trust, this Cairo Genizah paper letter records Jewish, Muslim, and Mediterranean partners sharing ships, customs checks, and silver."
             }
           ],
-          "source": {
-            "id": "l1_baghdad_cairo_cordoba_src_e",
-            "letter": "E",
-            "title": "Source E (Merchant Letter): Cairo Genizah Paper Document from Fustat (c. 1060)",
-            "text": "“I have sent you the flax bales on the ship of Ibn al-Iskandarani from Palermo. Please greet our Muslim neighbour who checked the customs seal, and hold the silver until the caravan arrives from Jerusalem.”",
-            "citation": "Representative translation grounded in Cairo Genizah merchant correspondence to Nahray ibn Nissim (Cambridge University Library, T-S 10J20.13 / T-S 8J5.5, Public Domain image).",
-            "question_badge": "Everyday Evidence",
-            "question": "What does Source E show about daily relations between Jewish and Muslim people in eleventh-century Egypt?",
-            "model_answer": "It shows routine business trust, with Jewish merchants shipping goods on Muslim-owned vessels and relying on Muslim neighbours at port customs.",
-            "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
-            "context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
-            "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sE.mp3",
-            "teacher_notes": {
-              "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
-              "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
-            },
-            "studio_voice_label": "Cairo Genizah Paper Document fro…"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Sending silk or pepper across winter storms meant trusting distant partners across rival seas. Inside a Cairo synagogue, Jewish families tucked worn letters bearing God’s name into a sealed wall room called the <strong>Cairo Genizah</strong>.</p><p class=\"prose-p\">Around <strong>1060</strong>, trader <strong>Nahray ibn Nissim</strong> saved ink letters sent from Sicily and Jerusalem. They show Jewish, Muslim, and Christian partners lending money and sharing Muslim ships across <strong>Dar al-Islam</strong>. Rival thrones split the map, yet shared faith, trade, and books kept all three cities joined.</p>"
         }
       ],
@@ -486,70 +396,55 @@ const UNIT_DATA = {
         {
           "id": "l1_baghdad_cairo_cordoba_src_a",
           "letter": "A",
-          "title": "Source A (Treatise): Al-Biruni Explains How Scientists Should Study Other Cultures (c. 1030)",
-          "text": "“I have translated into Arabic two Indian books, one on the beginnings of things and one on the freedom of the soul, so I can describe their ideas fairly. I do not fight them with anger, for only clear facts and calm proof belong in true learning.”",
-          "citation": "Adapted for KS3 from Al-Biruni, Kitab al-Hind (Book of India), c. 1030 (trans. E. C. Sachau).",
-          "question_badge": "Source Inference",
-          "question": "What does Source A reveal about how scholars across Dar al-Islam treated ideas from outside their own faith?",
-          "model_answer": "Al-Biruni translated Indian texts directly into Arabic and judged ideas by evidence rather than anger, showing open curiosity across cultural borders.",
-          "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
-          "context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
-          "type": "written",
-          "src": "",
-          "image": "",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sA.mp3",
-          "teacher_notes": {
-            "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
-            "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
-          },
-          "studio_voice_label": "Al-Biruni Explains How Scientist…"
-        },
-        {
-          "id": "l1_baghdad_cairo_cordoba_src_b",
-          "letter": "B",
-          "title": "Source B (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
+          "title": "Source A (Signed Ceramic): Fatimid Lustreware Bowl with Eagle (c. 1000)",
           "text": "Glazed pottery bowl painted in metallic gold-shine lustre by master potter Muslim ibn al-Dahhan in Fatimid Cairo around the year 1000, showing a spreading eagle.",
           "citation": "Bowl with Eagle, signed by Muslim ibn al-Dahhan, Egypt, c. 1000 CE (Metropolitan Museum of Art, Acc. No. 63.178.1, CC0).",
           "question_badge": "City Comparison",
-          "question": "How does Source B show Cairo overtaking Baghdad in luxury crafts soon after 969?",
+          "question": "How does Source A show Cairo overtaking Baghdad in luxury crafts soon after 969?",
           "model_answer": "Master potters moved to Fatimid Cairo and proudly signed elite gold-lustre wares like this bowl, proving wealth and craft talent flowed to Egypt’s new capital.",
           "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
           "context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches.",
           "type": "visual",
           "src": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
           "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sA.mp3",
           "teacher_notes": {
             "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
             "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
           },
-          "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
+          "studio_voice_label": "Fatimid Lustreware Bowl with Eag…",
+          "target_stage": 2,
+          "evidential_move": "Demonstrates Fatimid Cairo’s Signed Luxury Craftsmanship",
+          "story_bridge": "Matching Stage 2’s portrait of Nile workshops after 969, this metallic gold-shine eagle bowl signed by Muslim ibn al-Dahhan showcases Fatimid Cairo’s artistic lead."
         },
         {
-          "id": "l1_baghdad_cairo_cordoba_src_c",
-          "letter": "C",
-          "title": "Source C (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
+          "id": "l1_baghdad_cairo_cordoba_src_b",
+          "letter": "B",
+          "title": "Source B (Biographical Entry): Ibn Bashkuwal on Lubna of Córdoba (d. c. 984)",
           "text": "“She excelled in writing, grammar, and poetry. Her knowledge of mathematics was also immense and she was proficient in other sciences as well. There were none in the Umayyad palace as noble as her.”",
           "citation": "Ibn Bashkuwal, Kitab al-Sila, Vol. 2: 324 (12th-century Andalusi biographical dictionary preserving tenth-century palace records).",
           "question_badge": "Using Sources Carefully",
-          "question": "Why must historians praise Lubna’s achievements in Source C without inventing extra claims about her life?",
+          "question": "Why must historians praise Lubna’s achievements in Source B without inventing extra claims about her life?",
           "model_answer": "Ibn Bashkuwal’s short entry proves Lubna was an admired mathematician and palace writer, yet modern tales claiming she taught street children or owned 600,000 books are unverified.",
           "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
           "context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II.",
           "type": "written",
           "src": "",
           "image": "",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3",
           "teacher_notes": {
             "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
             "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
           },
-          "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
+          "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…",
+          "target_stage": 3,
+          "evidential_move": "Documents Lubna’s Scholarship Inside Córdoba’s Palace",
+          "story_bridge": "Backing up Stage 3’s account of Caliph al-Hakam II’s royal library, Ibn Bashkuwal’s biographical entry records Lubna’s mastery of poetry, mathematics, and palace writing."
         },
         {
-          "id": "l1_baghdad_cairo_cordoba_src_d",
-          "letter": "D",
-          "title": "Source D (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
+          "id": "l1_baghdad_cairo_cordoba_src_c",
+          "letter": "C",
+          "title": "Source C (Carved Ivory Artefact): Islamic Cylindrical Ivory Box (Pyxis), 10th–11th Century",
           "text": "Carved from African elephant tusk with hunters, animals, and curling Arabic foliage; luxury ivory boxes from Umayyad Córdoba carried inscriptions blessing royal princes inside Madinat al-Zahra palace.",
           "citation": "Pyxis of al-Mughira, carved elephant ivory box made at Madinat al-Zahra, 968 CE (Musée du Louvre, OA 4068, Public Domain).",
           "question_badge": "Material Culture",
@@ -560,12 +455,39 @@ const UNIT_DATA = {
           "type": "visual",
           "src": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
           "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3",
           "teacher_notes": {
             "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
             "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
           },
-          "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
+          "studio_voice_label": "Islamic Cylindrical Ivory Box (P…",
+          "target_stage": 3,
+          "evidential_move": "Evidences Córdoba’s Wealth and African Ivory Links",
+          "story_bridge": "Highlighting Stage 3’s thriving Al-Andalus capital alongside Lubna’s library, this carved African elephant-tusk pyxis proves royal Córdoba’s luxury depended on trans-Saharan trade."
+        },
+        {
+          "id": "l1_baghdad_cairo_cordoba_src_d",
+          "letter": "D",
+          "title": "Source D (Treatise): Al-Biruni Explains How Scientists Should Study Other Cultures (c. 1030)",
+          "text": "“I have translated into Arabic two Indian books, one on the beginnings of things and one on the freedom of the soul, so I can describe their ideas fairly. I do not fight them with anger, for only clear facts and calm proof belong in true learning.”",
+          "citation": "Adapted for KS3 from Al-Biruni, Kitab al-Hind (Book of India), c. 1030 (trans. E. C. Sachau).",
+          "question_badge": "Source Inference",
+          "question": "What does Source D reveal about how scholars across Dar al-Islam treated ideas from outside their own faith?",
+          "model_answer": "Al-Biruni translated Indian texts directly into Arabic and judged ideas by evidence rather than anger, showing open curiosity across cultural borders.",
+          "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
+          "context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side.",
+          "type": "written",
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3",
+          "teacher_notes": {
+            "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
+            "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
+          },
+          "studio_voice_label": "Al-Biruni Explains How Scientist…",
+          "target_stage": 4,
+          "evidential_move": "Models Evidence-Led Cross-Cultural Scientific Translation",
+          "story_bridge": "Confirming Stage 4’s account of Al-Biruni travelling to northern India around 1030, this treatise shows how scholars translated Sanskrit books calmly to compare scientific truth."
         },
         {
           "id": "l1_baghdad_cairo_cordoba_src_e",
@@ -586,7 +508,10 @@ const UNIT_DATA = {
             "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
             "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
           },
-          "studio_voice_label": "Cairo Genizah Paper Document fro…"
+          "studio_voice_label": "Cairo Genizah Paper Document fro…",
+          "target_stage": 5,
+          "evidential_move": "Reveals Everyday Interfaith Trade Across Rival Seas",
+          "story_bridge": "Completing Stage 5’s story of long-distance trust, this Cairo Genizah paper letter records Jewish, Muslim, and Mediterranean partners sharing ships, customs checks, and silver."
         }
       ],
       "comprehension": [
@@ -626,7 +551,7 @@ const UNIT_DATA = {
           },
           {
             "objective": "Explain how cheap rag paper and Arabic connected science from Al-Biruni in Central Asia to Spain.",
-            "primer": "Pair Source A (Al-Biruni) and Source C (Lubna of Córdoba) to model careful source discipline.",
+            "primer": "Pair Source D (Al-Biruni) and Source B (Lubna of Córdoba) to model careful source discipline.",
             "question": "Why must historians stick closely to what Ibn Bashkuwal actually wrote about Lubna rather than inventing extra tales?"
           },
           {
@@ -1608,49 +1533,7 @@ const UNIT_DATA = {
           "theme_heading": "The Myth of One Silk Road: Relays, White Silk & Horses (c. 900–1200)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Camels groaned beside oasis wells, shifting heavy bales one short stage at a time. Merchants rarely marched straight from China to Rome. Instead, traders moved packs through <strong>relay trade</strong> hops between walled <strong>caravanserai</strong> inns. Centuries later, a German writer coined “The Silk Road” in <strong>1877</strong>.</p><p class=\"prose-p\">Letters dug from oases prove silk was never the whole story. Plain bolts of <strong>white silk</strong> worked like cash when metal coins ran short. Traders swapped war horses, jade, spices, paper, and captives.</p>",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "l2_silk_roads_indian_ocean_src_a",
-              "letter": "A",
-              "title": "Source A (World Map): Muhammad al-Idrisi’s World Map / Tabula Rogeriana (1154)",
-              "text": "Drawn by Andalusi Muslim geographer Muhammad al-Idrisi for Norman Christian King Roger II of Sicily in 1154, dividing the known Afro-Eurasian world into seven climate bands and charting Indian Ocean islands.",
-              "citation": "Modern North-up reconstruction (Konrad Miller, 1929, Public Domain) of Muhammad al-Idrisi’s 1154 Tabula Rogeriana (original BnF MS Arabe 2221 oriented South-at-top).",
-              "question_badge": "Cross-Cultural Patronage",
-              "question": "What does Source A prove about both scientific cooperation and maritime geography in 1154?",
-              "model_answer": "It proves a Christian king in Sicily funded a Muslim scholar to map connected coastlines from West Africa and Europe all the way to India and China.",
-              "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers.",
-              "context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers.",
-              "type": "visual",
-              "src": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
-              "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
-              "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sA.mp3",
-              "teacher_notes": {
-                "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers. **Class Discussion:** How does placing South at the top change what looks like the “centre” of the world?",
-                "discussion_question": "How does placing South at the top change what looks like the “centre” of the world?"
-              },
-              "studio_voice_label": "Muhammad al-Idrisi’s World Map /…"
-            }
-          ],
-          "source": {
-            "id": "l2_silk_roads_indian_ocean_src_a",
-            "letter": "A",
-            "title": "Source A (World Map): Muhammad al-Idrisi’s World Map / Tabula Rogeriana (1154)",
-            "text": "Drawn by Andalusi Muslim geographer Muhammad al-Idrisi for Norman Christian King Roger II of Sicily in 1154, dividing the known Afro-Eurasian world into seven climate bands and charting Indian Ocean islands.",
-            "citation": "Modern North-up reconstruction (Konrad Miller, 1929, Public Domain) of Muhammad al-Idrisi’s 1154 Tabula Rogeriana (original BnF MS Arabe 2221 oriented South-at-top).",
-            "question_badge": "Cross-Cultural Patronage",
-            "question": "What does Source A prove about both scientific cooperation and maritime geography in 1154?",
-            "model_answer": "It proves a Christian king in Sicily funded a Muslim scholar to map connected coastlines from West Africa and Europe all the way to India and China.",
-            "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers.",
-            "context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
-            "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sA.mp3",
-            "teacher_notes": {
-              "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers. **Class Discussion:** How does placing South at the top change what looks like the “centre” of the world?",
-              "discussion_question": "How does placing South at the top change what looks like the “centre” of the world?"
-            }
-          },
+          "sources": [],
           "image": "/images/medieval_world_connected/l02_b2_camel_traveller_hariri.jpg",
           "image_alt": "Thirteenth-century manuscript painting of an Arab traveller riding a saddled camel across desert plants",
           "caption": "A camel rider crossing arid terrain in al-Hariri’s 1237 Maqamat manuscript (BnF MS Arabe 5847, Public Domain).",
@@ -1749,6 +1632,30 @@ const UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
+              "id": "l2_silk_roads_indian_ocean_src_a",
+              "letter": "A",
+              "title": "Source A (World Map): Muhammad al-Idrisi’s World Map / Tabula Rogeriana (1154)",
+              "text": "Drawn by Andalusi Muslim geographer Muhammad al-Idrisi for Norman Christian King Roger II of Sicily in 1154, dividing the known Afro-Eurasian world into seven climate bands and charting Indian Ocean islands.",
+              "citation": "Modern North-up reconstruction (Konrad Miller, 1929, Public Domain) of Muhammad al-Idrisi’s 1154 Tabula Rogeriana (original BnF MS Arabe 2221 oriented South-at-top).",
+              "question_badge": "Cross-Cultural Patronage",
+              "question": "What does Source A prove about both scientific cooperation and maritime geography in 1154?",
+              "model_answer": "It proves a Christian king in Sicily funded a Muslim scholar to map connected coastlines from West Africa and Europe all the way to India and China.",
+              "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers.",
+              "context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers.",
+              "type": "visual",
+              "src": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+              "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+              "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers. **Class Discussion:** How does placing South at the top change what looks like the “centre” of the world?",
+                "discussion_question": "How does placing South at the top change what looks like the “centre” of the world?"
+              },
+              "studio_voice_label": "Muhammad al-Idrisi’s World Map /…",
+              "target_stage": 2,
+              "evidential_move": "Maps Connected Afro-Eurasian Seas Across Faiths",
+              "story_bridge": "Matching Stage 2’s 1154 Mediterranean breakthrough, Andalusi geographer al-Idrisi’s world map for Sicily’s Norman king charts Indian Ocean islands and sea trade routes."
+            },
+            {
               "id": "l2_silk_roads_indian_ocean_src_b",
               "letter": "B",
               "title": "Source B (Maritime Official Record): Zhao Rugua on Song Sea Trade (1225)",
@@ -1767,30 +1674,14 @@ const UNIT_DATA = {
                 "source_context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty. **Class Discussion:** Why could wooden ships carry far heavier trade goods than overland camel trains?",
                 "discussion_question": "Why could wooden ships carry far heavier trade goods than overland camel trains?"
               },
-              "studio_voice_label": "Zhao Rugua on Song Sea Trade (1225)"
+              "studio_voice_label": "Zhao Rugua on Song Sea Trade (1225)",
+              "target_stage": 2,
+              "evidential_move": "Catalogues Monsoon Cargo Reaching Song Harbours",
+              "story_bridge": "Confirming Stage 2’s 1225 Song port record, customs official Zhao Rugua proves great monsoon ships carried Arab frankincense and African ivory straight to China."
             }
           ],
-          "source": {
-            "id": "l2_silk_roads_indian_ocean_src_b",
-            "letter": "B",
-            "title": "Source B (Maritime Official Record): Zhao Rugua on Song Sea Trade (1225)",
-            "text": "“From the lands of the Arabs and the Somali coast come frankincense, ambergris, ivory, and pearls, brought in great merchant ships catching the seasonal monsoon winds to our harbours at Quanzhou.”",
-            "citation": "Adapted for KS3 from Zhao Rugua, Zhu Fan Zhi (Record of Foreign Peoples), Southern Song customs office, 1225.",
-            "question_badge": "Challenging Stereotypes",
-            "question": "How does Source B weaken the claim that medieval Asian trade happened only on camel caravans?",
-            "model_answer": "Zhao Rugua’s 1225 customs record proves large fleets used seasonal monsoon winds to ship African and Arab goods directly into Chinese ports by sea.",
-            "source_context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty.",
-            "context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sB.mp3",
-            "teacher_notes": {
-              "source_context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty. **Class Discussion:** Why could wooden ships carry far heavier trade goods than overland camel trains?",
-              "discussion_question": "Why could wooden ships carry far heavier trade goods than overland camel trains?"
-            }
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Mountain passes slowed desert camels. Wooden ships, however, hauled tons of heavy cargo cheaply across open seas. Catching steady <strong>monsoon winds</strong>, Arab dhows and Chinese junks linked African ivory ports to Indian pepper towns and busy Chinese harbours.</p><p class=\"prose-p\">By <strong>1154</strong>, Andalusi scholar <strong>Muhammad al-Idrisi</strong> drew a famous South-up world map for King Roger II of Sicily. Seven decades later in <strong>1225</strong>, Song port official <strong>Zhao Rugua</strong> listed African pearls and frankincense reaching China.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Mountain passes slowed desert camels. Wooden ships, however, hauled tons of heavy cargo cheaply across open seas. Catching steady <strong>monsoon winds</strong>, Arab dhows and Chinese junks linked African ivory ports to Indian pepper towns and busy Chinese harbours.</p><p class=\"prose-p\">By <strong>1154</strong>, Andalusi scholar <strong>Muhammad al-Idrisi</strong> drew a famous South-up world map for King Roger II of Sicily. Seven decades later in <strong>1225</strong>, Song port official <strong>Zhao Rugua</strong> listed African pearls and frankincense reaching China.</p>",
+          "pair_bridge": "Al-Idrisi’s sea map vs Song customs cargo list"
         },
         {
           "act": 3,
@@ -1818,29 +1709,12 @@ const UNIT_DATA = {
                 "source_context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica. **Class Discussion:** How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?",
                 "discussion_question": "How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?"
               },
-              "studio_voice_label": "Yuan Dynasty Safe-Conduct Pass (…"
+              "studio_voice_label": "Yuan Dynasty Safe-Conduct Pass (…",
+              "target_stage": 3,
+              "evidential_move": "Proves State-Enforced Security Along Mongol Roads",
+              "story_bridge": "Illustrating Stage 3’s Pax Mongolica relay system, this silver-inlaid iron paiza tablet commanded local post stations to feed and protect imperial riders."
             }
           ],
-          "source": {
-            "id": "l2_silk_roads_indian_ocean_src_c",
-            "letter": "C",
-            "title": "Source C (Imperial Passport): Yuan Dynasty Safe-Conduct Pass (Paiza), Late 13th Century",
-            "text": "Iron passport tablet inlaid in silver with angular Mongol Phakpa script reading: “By the strength of Eternal Heaven, an edict of the Emperor. He who has not respect shall be guilty.”",
-            "citation": "Yuan Dynasty Safe-Conduct Pass (Paiza) in Phakpa Script, late 13th century (Metropolitan Museum of Art, Acc. No. 1993.256, CC0).",
-            "question_badge": "Material Culture",
-            "question": "How does Source C explain why travellers like Rabban Bar Sauma and Marco Polo could cross Asia safely?",
-            "model_answer": "Carrying a silver-inlaid paiza threatened severe Mongol imperial punishment against bandits, guaranteeing official horses, food, and safe passage.",
-            "source_context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica.",
-            "context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l02_src_c_mongol_paiza_met.jpg",
-            "image": "/images/medieval_world_connected/l02_src_c_mongol_paiza_met.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica. **Class Discussion:** How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?",
-              "discussion_question": "How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?"
-            }
-          },
           "image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
           "image_alt": "Manuscript painting depicting Hulagu Khan’s Mongol forces besieging Baghdad in 1258",
           "caption": "Hulagu Khan’s Mongol siege of Baghdad in 1258, from a Mughal copy of Rashid al-Din’s Jami al-Tawarikh (Public Domain / CC BY 3.0).",
@@ -1872,29 +1746,12 @@ const UNIT_DATA = {
                 "source_context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220. **Class Discussion:** Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?",
                 "discussion_question": "Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?"
               },
-              "studio_voice_label": "Rabban Bar Sauma Meets King Edwa…"
+              "studio_voice_label": "Rabban Bar Sauma Meets King Edwa…",
+              "target_stage": 4,
+              "evidential_move": "Inverts European Assumptions About Medieval East-West Travel",
+              "story_bridge": "Bringing Stage 4’s reverse journey to life, Uyghur monk Rabban Bar Sauma’s 1288 travel diary records King Edward I receiving Mongol gifts in Gascony."
             }
           ],
-          "source": {
-            "id": "l2_silk_roads_indian_ocean_src_d",
-            "letter": "D",
-            "title": "Source D (Travel Diary): Rabban Bar Sauma Meets King Edward I in Bordeaux (1288)",
-            "text": "“Then Rabban Sauma went before the King of England in Gascony. And the King received him joyfully, took gifts from the Mongol Khan, and asked him to celebrate the Christian liturgy before his knights.”",
-            "citation": "Adapted for KS3 from The History of the Life and Travels of Rabban Sawma (Syriac translation of his 1287–88 Persian diary, trans. E. A. Wallis Budge).",
-            "question_badge": "Inverting Eurocentrism",
-            "question": "What surprises many readers when comparing Source D with Marco Polo’s travels?",
-            "model_answer": "It reverses the usual story by showing an Asian-born Christian diplomat inspecting Western Europe and negotiating with England’s King Edward I as an envoy from Mongol Iran.",
-            "source_context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220.",
-            "context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sD.mp3",
-            "teacher_notes": {
-              "source_context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220. **Class Discussion:** Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?",
-              "discussion_question": "Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?"
-            }
-          },
           "image": "/images/medieval_world_connected/l02_b4_longquan_celadon_met.jpg",
           "image_alt": "Pale green Yuan-dynasty Longquan celadon porcelain dish made in southern China (Metropolitan Museum of Art, CC0)",
           "caption": "Yuan-dynasty Longquan celadon dish from China: high-fired greenware exported across Mongol sea lanes to Cairo, Europe, and East Africa (Met, CC0).",
@@ -1926,29 +1783,12 @@ const UNIT_DATA = {
                 "source_context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals. **Class Discussion:** Why does the label “Dark Ages” hide this long chain of shared scientific work?",
                 "discussion_question": "Why does the label “Dark Ages” hide this long chain of shared scientific work?"
               },
-              "studio_voice_label": "Arabic Dioscorides Medical Folio…"
+              "studio_voice_label": "Arabic Dioscorides Medical Folio…",
+              "target_stage": 5,
+              "evidential_move": "Traces Greek Medicine Copied Onto Arabic Paper",
+              "story_bridge": "Confirming Stage 5’s account of travelling ideas, this 1224 Baghdad manuscript preserves ancient Greek plant remedies copied onto rag paper for Islamic hospitals."
             }
           ],
-          "source": {
-            "id": "l2_silk_roads_indian_ocean_src_e",
-            "letter": "E",
-            "title": "Source E (Scientific Manuscript): Arabic Dioscorides Medical Folio (1224)",
-            "text": "Illuminated Arabic pharmacological manuscript page copied by scribe Abd Allah ibn al-Fadl in 1224, showing workers treading grapes to prepare medicinal wine remedies from Greek doctor Dioscorides.",
-            "citation": "Folio from an Arabic translation of Dioscorides’ De Materia Medica, 1224 CE (Metropolitan Museum of Art, Acc. No. 57.51.21, CC0).",
-            "question_badge": "Knowledge Transfer",
-            "question": "What does Source E reveal about how medical knowledge crossed cultures before 1350?",
-            "model_answer": "Muslim scholars preserved, translated, illustrated, and tested ancient Greek plant medicine in Arabic workshops centuries before Western Europe recovered many of those texts.",
-            "source_context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals.",
-            "context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l02_src_e_dioscorides_1224_met.jpg",
-            "image": "/images/medieval_world_connected/l02_src_e_dioscorides_1224_met.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sE.mp3",
-            "teacher_notes": {
-              "source_context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals. **Class Discussion:** Why does the label “Dark Ages” hide this long chain of shared scientific work?",
-              "discussion_question": "Why does the label “Dark Ages” hide this long chain of shared scientific work?"
-            }
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Ideas travelled as briskly as silver down those dusty roads. In <strong>1224</strong>, Baghdad scribes copied Greek plant cures by <strong>Dioscorides</strong>. Meanwhile, Chinese <strong>gunpowder</strong>, printing, and magnetic compasses drifted steadily west toward Europe.</p><p class=\"prose-p\">Deadly cargo slipped aboard beside the grain. In the <strong>1340s</strong>, plague swept out of Central Asia along Mongol caravan routes and Genoese grain ships. Reaching Cairo, Paris, and England by <strong>1348</strong>, those close links carried peril alongside wealth.</p>"
         }
       ],
@@ -1972,7 +1812,10 @@ const UNIT_DATA = {
             "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers. **Class Discussion:** How does placing South at the top change what looks like the “centre” of the world?",
             "discussion_question": "How does placing South at the top change what looks like the “centre” of the world?"
           },
-          "studio_voice_label": "Muhammad al-Idrisi’s World Map /…"
+          "studio_voice_label": "Muhammad al-Idrisi’s World Map /…",
+          "target_stage": 2,
+          "evidential_move": "Maps Connected Afro-Eurasian Seas Across Faiths",
+          "story_bridge": "Matching Stage 2’s 1154 Mediterranean breakthrough, Andalusi geographer al-Idrisi’s world map for Sicily’s Norman king charts Indian Ocean islands and sea trade routes."
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_b",
@@ -1993,7 +1836,10 @@ const UNIT_DATA = {
             "source_context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty. **Class Discussion:** Why could wooden ships carry far heavier trade goods than overland camel trains?",
             "discussion_question": "Why could wooden ships carry far heavier trade goods than overland camel trains?"
           },
-          "studio_voice_label": "Zhao Rugua on Song Sea Trade (1225)"
+          "studio_voice_label": "Zhao Rugua on Song Sea Trade (1225)",
+          "target_stage": 2,
+          "evidential_move": "Catalogues Monsoon Cargo Reaching Song Harbours",
+          "story_bridge": "Confirming Stage 2’s 1225 Song port record, customs official Zhao Rugua proves great monsoon ships carried Arab frankincense and African ivory straight to China."
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_c",
@@ -2014,7 +1860,10 @@ const UNIT_DATA = {
             "source_context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica. **Class Discussion:** How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?",
             "discussion_question": "How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?"
           },
-          "studio_voice_label": "Yuan Dynasty Safe-Conduct Pass (…"
+          "studio_voice_label": "Yuan Dynasty Safe-Conduct Pass (…",
+          "target_stage": 3,
+          "evidential_move": "Proves State-Enforced Security Along Mongol Roads",
+          "story_bridge": "Illustrating Stage 3’s Pax Mongolica relay system, this silver-inlaid iron paiza tablet commanded local post stations to feed and protect imperial riders."
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_d",
@@ -2035,7 +1884,10 @@ const UNIT_DATA = {
             "source_context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220. **Class Discussion:** Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?",
             "discussion_question": "Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?"
           },
-          "studio_voice_label": "Rabban Bar Sauma Meets King Edwa…"
+          "studio_voice_label": "Rabban Bar Sauma Meets King Edwa…",
+          "target_stage": 4,
+          "evidential_move": "Inverts European Assumptions About Medieval East-West Travel",
+          "story_bridge": "Bringing Stage 4’s reverse journey to life, Uyghur monk Rabban Bar Sauma’s 1288 travel diary records King Edward I receiving Mongol gifts in Gascony."
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_e",
@@ -2056,7 +1908,10 @@ const UNIT_DATA = {
             "source_context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals. **Class Discussion:** Why does the label “Dark Ages” hide this long chain of shared scientific work?",
             "discussion_question": "Why does the label “Dark Ages” hide this long chain of shared scientific work?"
           },
-          "studio_voice_label": "Arabic Dioscorides Medical Folio…"
+          "studio_voice_label": "Arabic Dioscorides Medical Folio…",
+          "target_stage": 5,
+          "evidential_move": "Traces Greek Medicine Copied Onto Arabic Paper",
+          "story_bridge": "Confirming Stage 5’s account of travelling ideas, this 1224 Baghdad manuscript preserves ancient Greek plant remedies copied onto rag paper for Islamic hospitals."
         }
       ],
       "comprehension": [
@@ -3124,30 +2979,12 @@ const UNIT_DATA = {
                 "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
                 "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
               },
-              "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
+              "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…",
+              "target_stage": 1,
+              "evidential_move": "Contrasts Imperial Expectations With Mass Western Arrivals",
+              "story_bridge": "Echoing Stage 1’s contrast between Alexios’s modest request for knights and what arrived, his daughter Anna Komnene recalls Constantinople’s alarm as vast Western armies marched east."
             }
           ],
-          "source": {
-            "id": "l3_first_crusade_1095_1099_src_a",
-            "letter": "A",
-            "title": "Source A (Byzantine Portrait & History): Alexios I & Anna Komnene’s Alexiad (1097 / c. 1148)",
-            "text": "“For it was a matter greater and more terrible than famine which was then reported. Forsooth, the whole West, and as much of the land of barbarian peoples as lies beyond the Adriatic Sea up to the Pillars of Hercules—all this, changing its seat, was bursting forth into Asia in a solid mass, with all its belongings.”",
-            "citation": "Anna Komnene (1083–1153), The Alexiad, Book X, Ch. V (trans. Elizabeth A. S. Dawes, 1928); paired with 12th-century Vatican portrait of Emperor Alexios I Komnenos (Vat.gr.666, Public Domain).",
-            "question_badge": "Byzantine Lens",
-            "question": "What emotions does Byzantine princess Anna Komnene express in Source A about the Western crusaders?",
-            "model_answer": "Rather than welcoming fellow Christians joyfully, Anna describes the vast Western migration as frightening and “barbaric,” showing deep Byzantine suspicion of Frankish intentions.",
-            "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-            "context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
-            "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sA.mp3",
-            "teacher_notes": {
-              "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
-              "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
-            },
-            "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
-          },
           "image": "/images/medieval_world_connected/l03_b1_constantinople_hagia_sophia.jpg",
           "image_alt": "Byzantine mosaic in Hagia Sophia showing Emperors Constantine and Justinian flanking the Virgin and Child in Constantinople",
           "caption": "Hagia Sophia in Constantinople: imperial heart of the Greek-speaking Byzantine Empire whose Emperor Alexios I sought limited Western knightly aid in 1095 (CC BY-SA 4.0).",
@@ -3264,30 +3101,12 @@ const UNIT_DATA = {
                 "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
                 "discussion_question": "Why must historians always check the exact date a speech was written down?"
               },
-              "studio_voice_label": "Pope Urban II at Clermont (1095)"
+              "studio_voice_label": "Pope Urban II at Clermont (1095)",
+              "target_stage": 2,
+              "evidential_move": "Tests Post-1099 Hindsight Across Crusade Chronicles",
+              "story_bridge": "Matching Stage 2’s November 1095 appeal at Clermont, comparing Fulcher and Robert the Monk shows how later writers sharpened Jerusalem’s role after 1099."
             }
           ],
-          "source": {
-            "id": "l3_first_crusade_1095_1099_src_b",
-            "letter": "B",
-            "title": "Source B (Chronicle): Pope Urban II at Clermont (1095) — Two Differing Latin Versions",
-            "text": "Fulcher of Chartres (1101): “Aid your brothers living in the east... Christ commands it!”\nRobert the Monk (c. 1107, after 1099): “Enter upon the road to the Holy Sepulchre; wrest that land from the wicked race!” The crowd shouted: “God wills it!”",
-            "citation": "Adapted for KS3 from Fulcher of Chartres and Robert the Monk’s accounts of Clermont (1095).",
-            "question_badge": "Hindsight Check",
-            "question": "Why did Robert the Monk (writing after Jerusalem fell in 1099) mention Jerusalem much more sharply than Fulcher?",
-            "model_answer": "Writers composing chronicles after 1099 read the capture of Jerusalem backwards into Urban II’s 1095 speech, whereas earlier records stress aiding eastern Christians first.",
-            "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
-            "context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sB.mp3",
-            "teacher_notes": {
-              "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
-              "discussion_question": "Why must historians always check the exact date a speech was written down?"
-            },
-            "studio_voice_label": "Pope Urban II at Clermont (1095)"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Standing in crisp autumn air at <strong>Clermont</strong> in <strong>November 1095</strong>, <strong>Pope Urban II</strong> spoke to bishops and nobles. He told warring lords to stop robbing churches at home and take the cross to march east.</p><p class=\"prose-p\">Urban promised warriors total <strong>forgiveness of sins</strong> if they died on the march, easing their fear of Hell. Families mortgaged whole farms just to buy horses and armour. Younger noble sons joined too, chasing fame, land, and loot.</p>"
         },
         {
@@ -3316,30 +3135,12 @@ const UNIT_DATA = {
                 "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism. **Class Discussion:** Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?",
                 "discussion_question": "Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?"
               },
-              "studio_voice_label": "Solomon bar Simson on Mainz Resi…"
+              "studio_voice_label": "Solomon bar Simson on Mainz Resi…",
+              "target_stage": 3,
+              "evidential_move": "Preserves Jewish Self-Defence During Rhineland Pogroms",
+              "story_bridge": "Backing up Stage 3’s account of May 1096 mob violence along the Rhine, Solomon bar Simson’s Hebrew chronicle honours Mainz’s Jewish defenders at the bishop’s gate."
             }
           ],
-          "source": {
-            "id": "l3_first_crusade_1095_1099_src_c",
-            "letter": "C",
-            "title": "Source C (Hebrew Narrative): Solomon bar Simson on Mainz Resistance (May 1096)",
-            "text": "“Emico the wicked, the enemy of the Jews, came with his whole army against the city gate... Each Jew in the inner court of the bishop girded on his weapons, and all moved towards the palace gate to fight the crusaders and the citizens.”",
-            "citation": "Chronicle of Solomon bar Simson, mid-12th century (recounting 27 May 1096 at Mainz, trans. J. R. Marcus).",
-            "question_badge": "Agency & Dignity",
-            "question": "What does Source C show about both local bishops and the Jewish community at Mainz in May 1096?",
-            "model_answer": "It shows the bishop initially sheltered Jewish families inside his palace court while Jewish defenders led by Kalonymos bravely took up arms to protect their neighbours.",
-            "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism.",
-            "context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism. **Class Discussion:** Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?",
-              "discussion_question": "Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?"
-            },
-            "studio_voice_label": "Solomon bar Simson on Mainz Resi…"
-          },
           "image": "/images/medieval_world_connected/l03_b3_worms_medieval_synagogue.jpg",
           "image_alt": "Restored stone walls of the medieval synagogue in Worms on the Rhine, first built in 1034 and rebuilt after 1096",
           "caption": "Medieval Worms Synagogue stone walls on the Rhine: Jewish communities at Worms and Mainz faced brutal crusader mob attacks in May 1096 (CC BY-SA 3.0).",
@@ -3351,6 +3152,18 @@ const UNIT_DATA = {
           "theme_heading": "Mutual Shock: Franks, Byzantines & Antioch (1097–1098)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Vast hosts of Western Franks, whom Arab writers called <strong>al-Ifranj</strong>, camped beneath Constantinople’s walls in <strong>1097</strong>. Byzantine princess <strong>Anna Komnene</strong> watched in shock as Europe moved east. Alexios made their lords swear to hand back captured cities.</p><p class=\"prose-p\">Starving armies survived famine and siege at <strong>Antioch</strong> in <strong>1098</strong>. Norman duke Bohemond then broke his sworn oath. He kept Antioch for his <strong>Frankish</strong> followers, breaking Byzantine trust forever.</p>",
           "isReversed": true,
+          "sources": [],
+          "image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
+          "image_alt": "Medieval illuminated manuscript painting showing armoured Crusaders boarding ships bound for the eastern Mediterranean",
+          "caption": "Medieval knights embarking for Outremer in a French chronicle miniature (Public Domain).",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Vast hosts of Western Franks, whom Arab writers called <strong>al-Ifranj</strong>, camped beneath Constantinople’s walls in <strong>1097</strong>. Byzantine princess <strong>Anna Komnene</strong> watched in shock as Europe moved east. Alexios made their lords swear to hand back captured cities.</p><p class=\"prose-p\">Starving armies survived famine and siege at <strong>Antioch</strong> in <strong>1098</strong>. Norman duke Bohemond then broke his sworn oath. He kept Antioch for his <strong>Frankish</strong> followers, breaking Byzantine trust forever.</p>"
+        },
+        {
+          "act": 5,
+          "title": "July 1099: The Sack of Jerusalem & Slow Muslim Response",
+          "theme_heading": "July 1099: The Sack of Jerusalem & Slow Muslim Response",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Wooden siege towers rolled against Jerusalem’s walls on <strong>15 July 1099</strong> as crusaders fought inside. Later writers clashed wildly. Latin tales claimed blood reached horses’ knees, while Arab scholar Ibn al-Athir repeated a toll of over 70,000 dead in al-Aqsa Mosque.</p><p class=\"prose-p\">Yet a real <strong>1100 Cairo Genizah letter</strong> proves Jewish captives were ransomed at Ascalon. Back in Damascus, preacher <strong>al-Sulami</strong> urged split Muslim princes to unite in <strong>jihad</strong>. Taking Jerusalem ended one campaign. Holding that narrow coast had only just begun.</p>",
+          "isReversed": false,
           "sources": [
             {
               "id": "l3_first_crusade_1095_1099_src_d",
@@ -3371,42 +3184,11 @@ const UNIT_DATA = {
                 "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers. **Class Discussion:** Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?",
                 "discussion_question": "Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?"
               },
-              "studio_voice_label": "Karaite Elders of Ascalon to Cai…"
-            }
-          ],
-          "source": {
-            "id": "l3_first_crusade_1095_1099_src_d",
-            "letter": "D",
-            "title": "Source D (Contemporary Letter): Karaite Elders of Ascalon to Cairo (Summer 1100)",
-            "text": "“Were the situation widely known to the public, that the usual custom is that the ransom of three Jewish prisoners costs one hundred dinars, then this whole sum would have been spent only on the ransoming of a very few! Some captives escaped and women were spared mistreatment.”",
-            "citation": "Letter of the Karaite Elders of Ascalon to Fustat, Summer 1100 CE (Cambridge University Library, Cairo Genizah T-S 20.113); image of medieval Jerusalem stone walls (Public Domain).",
-            "question_badge": "Cross-Referencing",
-            "question": "How does Source D help historians check Ibn al-Athir’s later claim that 70,000 died in Jerusalem?",
-            "model_answer": "Written just one year after 1099, this fundraising letter proves large groups of captives survived and were ransomed at Ascalon, showing the sack was brutal yet not total annihilation.",
-            "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers.",
-            "context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
-            "image": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sD.mp3",
-            "teacher_notes": {
-              "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers. **Class Discussion:** Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?",
-              "discussion_question": "Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?"
+              "studio_voice_label": "Karaite Elders of Ascalon to Cai…",
+              "target_stage": 5,
+              "evidential_move": "Cross-Checks Medieval Chronicle Casualty Claims Using Letters",
+              "story_bridge": "Supporting Stage 5’s caution over inflated Jerusalem death tolls, this real 1100 Cairo Genizah letter documents Jewish survivors ransomed safely in nearby Ascalon."
             },
-            "studio_voice_label": "Karaite Elders of Ascalon to Cai…"
-          },
-          "image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
-          "image_alt": "Medieval illuminated manuscript painting showing armoured Crusaders boarding ships bound for the eastern Mediterranean",
-          "caption": "Medieval knights embarking for Outremer in a French chronicle miniature (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Vast hosts of Western Franks, whom Arab writers called <strong>al-Ifranj</strong>, camped beneath Constantinople’s walls in <strong>1097</strong>. Byzantine princess <strong>Anna Komnene</strong> watched in shock as Europe moved east. Alexios made their lords swear to hand back captured cities.</p><p class=\"prose-p\">Starving armies survived famine and siege at <strong>Antioch</strong> in <strong>1098</strong>. Norman duke Bohemond then broke his sworn oath. He kept Antioch for his <strong>Frankish</strong> followers, breaking Byzantine trust forever.</p>"
-        },
-        {
-          "act": 5,
-          "title": "July 1099: The Sack of Jerusalem & Slow Muslim Response",
-          "theme_heading": "July 1099: The Sack of Jerusalem & Slow Muslim Response",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Wooden siege towers rolled against Jerusalem’s walls on <strong>15 July 1099</strong> as crusaders fought inside. Later writers clashed wildly. Latin tales claimed blood reached horses’ knees, while Arab scholar Ibn al-Athir repeated a toll of over 70,000 dead in al-Aqsa Mosque.</p><p class=\"prose-p\">Yet a real <strong>1100 Cairo Genizah letter</strong> proves Jewish captives were ransomed at Ascalon. Back in Damascus, preacher <strong>al-Sulami</strong> urged split Muslim princes to unite in <strong>jihad</strong>. Taking Jerusalem ended one campaign. Holding that narrow coast had only just begun.</p>",
-          "isReversed": false,
-          "sources": [
             {
               "id": "l3_first_crusade_1095_1099_src_e",
               "letter": "E",
@@ -3426,31 +3208,14 @@ const UNIT_DATA = {
                 "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories. **Class Discussion:** Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?",
                 "discussion_question": "Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?"
               },
-              "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)"
+              "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)",
+              "target_stage": 5,
+              "evidential_move": "Diagnoses Muslim Disunity Behind Frankish Conquests",
+              "story_bridge": "Closing Stage 5’s assessment of 1099, Damascene preacher al-Sulami explains why quarrelling Muslim rulers lost Jerusalem and urges shared defence."
             }
           ],
-          "source": {
-            "id": "l3_first_crusade_1095_1099_src_e",
-            "letter": "E",
-            "title": "Source E (Damascene Legal Sermon): Ali ibn Tahir al-Sulami, Kitab al-Jihad (c. 1105)",
-            "text": "“A band of the Franks swooped down upon this land while its princes were quarrelling among themselves, leaving its roads unguarded. Only when rulers stop fighting Muslim neighbours and unite in rightful defence can peace return.”",
-            "citation": "Adapted for KS3 from Ali ibn Tahir al-Sulami, Kitab al-Jihad (Damascus, early 12th century, ed. Carole Hillenbrand).",
-            "question_badge": "Islamic Perspective",
-            "question": "According to Source E, why were Frankish armies able to seize Antioch and Jerusalem by 1099?",
-            "model_answer": "Al-Sulami blamed Muslim rulers’ own bitter divisions and political rivalries—showing there was no instant, united Muslim counter-attack in 1099.",
-            "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories.",
-            "context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sE.mp3",
-            "teacher_notes": {
-              "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories. **Class Discussion:** Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?",
-              "discussion_question": "Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?"
-            },
-            "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)"
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Wooden siege towers rolled against Jerusalem’s walls on <strong>15 July 1099</strong> as crusaders fought inside. Later writers clashed wildly. Latin tales claimed blood reached horses’ knees, while Arab scholar Ibn al-Athir repeated a toll of over 70,000 dead in al-Aqsa Mosque.</p><p class=\"prose-p\">Yet a real <strong>1100 Cairo Genizah letter</strong> proves Jewish captives were ransomed at Ascalon. Back in Damascus, preacher <strong>al-Sulami</strong> urged split Muslim princes to unite in <strong>jihad</strong>. Taking Jerusalem ended one campaign. Holding that narrow coast had only just begun.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Wooden siege towers rolled against Jerusalem’s walls on <strong>15 July 1099</strong> as crusaders fought inside. Later writers clashed wildly. Latin tales claimed blood reached horses’ knees, while Arab scholar Ibn al-Athir repeated a toll of over 70,000 dead in al-Aqsa Mosque.</p><p class=\"prose-p\">Yet a real <strong>1100 Cairo Genizah letter</strong> proves Jewish captives were ransomed at Ascalon. Back in Damascus, preacher <strong>al-Sulami</strong> urged split Muslim princes to unite in <strong>jihad</strong>. Taking Jerusalem ended one campaign. Holding that narrow coast had only just begun.</p>",
+          "pair_bridge": "Contemporary ransom letter vs Damascene unity sermon"
         }
       ],
       "sources": [
@@ -3473,7 +3238,10 @@ const UNIT_DATA = {
             "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
             "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
           },
-          "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
+          "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Imperial Expectations With Mass Western Arrivals",
+          "story_bridge": "Echoing Stage 1’s contrast between Alexios’s modest request for knights and what arrived, his daughter Anna Komnene recalls Constantinople’s alarm as vast Western armies marched east."
         },
         {
           "id": "l3_first_crusade_1095_1099_src_b",
@@ -3494,7 +3262,10 @@ const UNIT_DATA = {
             "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
             "discussion_question": "Why must historians always check the exact date a speech was written down?"
           },
-          "studio_voice_label": "Pope Urban II at Clermont (1095)"
+          "studio_voice_label": "Pope Urban II at Clermont (1095)",
+          "target_stage": 2,
+          "evidential_move": "Tests Post-1099 Hindsight Across Crusade Chronicles",
+          "story_bridge": "Matching Stage 2’s November 1095 appeal at Clermont, comparing Fulcher and Robert the Monk shows how later writers sharpened Jerusalem’s role after 1099."
         },
         {
           "id": "l3_first_crusade_1095_1099_src_c",
@@ -3515,7 +3286,10 @@ const UNIT_DATA = {
             "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism. **Class Discussion:** Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?",
             "discussion_question": "Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?"
           },
-          "studio_voice_label": "Solomon bar Simson on Mainz Resi…"
+          "studio_voice_label": "Solomon bar Simson on Mainz Resi…",
+          "target_stage": 3,
+          "evidential_move": "Preserves Jewish Self-Defence During Rhineland Pogroms",
+          "story_bridge": "Backing up Stage 3’s account of May 1096 mob violence along the Rhine, Solomon bar Simson’s Hebrew chronicle honours Mainz’s Jewish defenders at the bishop’s gate."
         },
         {
           "id": "l3_first_crusade_1095_1099_src_d",
@@ -3536,7 +3310,10 @@ const UNIT_DATA = {
             "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers. **Class Discussion:** Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?",
             "discussion_question": "Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?"
           },
-          "studio_voice_label": "Karaite Elders of Ascalon to Cai…"
+          "studio_voice_label": "Karaite Elders of Ascalon to Cai…",
+          "target_stage": 5,
+          "evidential_move": "Cross-Checks Medieval Chronicle Casualty Claims Using Letters",
+          "story_bridge": "Supporting Stage 5’s caution over inflated Jerusalem death tolls, this real 1100 Cairo Genizah letter documents Jewish survivors ransomed safely in nearby Ascalon."
         },
         {
           "id": "l3_first_crusade_1095_1099_src_e",
@@ -3557,7 +3334,10 @@ const UNIT_DATA = {
             "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories. **Class Discussion:** Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?",
             "discussion_question": "Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?"
           },
-          "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)"
+          "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)",
+          "target_stage": 5,
+          "evidential_move": "Diagnoses Muslim Disunity Behind Frankish Conquests",
+          "story_bridge": "Closing Stage 5’s assessment of 1099, Damascene preacher al-Sulami explains why quarrelling Muslim rulers lost Jerusalem and urges shared defence."
         }
       ],
       "comprehension": [
@@ -4572,49 +4352,7 @@ const UNIT_DATA = {
           "theme_heading": "Governing Outremer: Queen Melisende & Blended Courts (1099–1161)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Too few European knights stayed east after 1099 to plough fields or fill coastal towns. Called <strong>Outremer</strong> in Old French, the four coastal states could not run alone. Local Muslim, Jewish, and Eastern Christian residents kept farms and markets alive.</p><p class=\"prose-p\">Half Frankish and half Armenian, <strong>Queen Melisende</strong> ruled Jerusalem wisely from <strong>1131 to 1153</strong>. Her prized prayer book, the <strong>Melisende Psalter</strong>, blended Latin script, bright Greek icons, and carved Islamic ivory on its cover.</p>",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "l4_crusader_states_coexistence_src_a",
-              "letter": "A",
-              "title": "Source A (Noble Memoirs): Usama ibn Munqidh on Frankish Friends & Medicine (12th Century)",
-              "text": "“Among the Franks are some who have settled among us and mixed with Muslims; they are much better than newcomers. My friend, a knight, asked me to send my son to Europe to learn chivalry—though I politely declined. Another time I saw a Frankish doctor heal infected cuts cleanly using strong vinegar.”",
-              "citation": "Adapted for KS3 from Usama ibn Munqidh, Kitab al-I’tibar (Book of Contemplation), trans. Paul M. Cobb.",
-              "question_badge": "Challenging Caricatures",
-              "question": "What does Source A show about everyday relations between Muslim nobles and long-settled Franks?",
-              "model_answer": "Usama shows personal friendships, respect for medical skill, and cultural curiosity alongside careful boundaries, disproving the idea of constant blind hatred.",
-              "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt.",
-              "context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt.",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sA.mp3",
-              "teacher_notes": {
-                "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt. **Class Discussion:** Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?",
-                "discussion_question": "Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?"
-              },
-              "studio_voice_label": "Usama ibn Munqidh on Frankish Fr…"
-            }
-          ],
-          "source": {
-            "id": "l4_crusader_states_coexistence_src_a",
-            "letter": "A",
-            "title": "Source A (Noble Memoirs): Usama ibn Munqidh on Frankish Friends & Medicine (12th Century)",
-            "text": "“Among the Franks are some who have settled among us and mixed with Muslims; they are much better than newcomers. My friend, a knight, asked me to send my son to Europe to learn chivalry—though I politely declined. Another time I saw a Frankish doctor heal infected cuts cleanly using strong vinegar.”",
-            "citation": "Adapted for KS3 from Usama ibn Munqidh, Kitab al-I’tibar (Book of Contemplation), trans. Paul M. Cobb.",
-            "question_badge": "Challenging Caricatures",
-            "question": "What does Source A show about everyday relations between Muslim nobles and long-settled Franks?",
-            "model_answer": "Usama shows personal friendships, respect for medical skill, and cultural curiosity alongside careful boundaries, disproving the idea of constant blind hatred.",
-            "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt.",
-            "context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sA.mp3",
-            "teacher_notes": {
-              "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt. **Class Discussion:** Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?",
-              "discussion_question": "Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?"
-            }
-          },
+          "sources": [],
           "image": "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
           "image_alt": "Illuminated page from the Psalter of Queen Melisende showing Byzantine artistic style and Greek script (British Library Egerton MS 1139, CC0)",
           "caption": "Page from the Melisende Psalter (c. 1131–1143): painted in Jerusalem in Byzantine style for Queen Melisende (British Library Egerton MS 1139, Public Domain / CC0).",
@@ -4713,6 +4451,30 @@ const UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
+              "id": "l4_crusader_states_coexistence_src_a",
+              "letter": "A",
+              "title": "Source A (Noble Memoirs): Usama ibn Munqidh on Frankish Friends & Medicine (12th Century)",
+              "text": "“Among the Franks are some who have settled among us and mixed with Muslims; they are much better than newcomers. My friend, a knight, asked me to send my son to Europe to learn chivalry—though I politely declined. Another time I saw a Frankish doctor heal infected cuts cleanly using strong vinegar.”",
+              "citation": "Adapted for KS3 from Usama ibn Munqidh, Kitab al-I’tibar (Book of Contemplation), trans. Paul M. Cobb.",
+              "question_badge": "Challenging Caricatures",
+              "question": "What does Source A show about everyday relations between Muslim nobles and long-settled Franks?",
+              "model_answer": "Usama shows personal friendships, respect for medical skill, and cultural curiosity alongside careful boundaries, disproving the idea of constant blind hatred.",
+              "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt.",
+              "context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt.",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt. **Class Discussion:** Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?",
+                "discussion_question": "Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?"
+              },
+              "studio_voice_label": "Usama ibn Munqidh on Frankish Fr…",
+              "target_stage": 2,
+              "evidential_move": "Complicates Crusade Stereotypes With Friendly Border Ties",
+              "story_bridge": "Matching Stage 2’s borderland friendships, Syrian noble Usama ibn Munqidh praises settled Frankish neighbours and describes a Frankish doctor cleaning wounds with strong vinegar."
+            },
+            {
               "id": "l4_crusader_states_coexistence_src_b",
               "letter": "B",
               "title": "Source B (Reluctant Witness): Ibn Jubayr’s Travelogue in Crusader Acre (1184)",
@@ -4731,30 +4493,14 @@ const UNIT_DATA = {
                 "source_context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184. **Class Discussion:** Why did Frankish ports keep their tax accounts in Arabic rather than Latin?",
                 "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
               },
-              "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…"
+              "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…",
+              "target_stage": 2,
+              "evidential_move": "Verifies Peaceful Outremer Trade Through Hostile Eyes",
+              "story_bridge": "Confirming Stage 2’s 1184 journey through Acre and Tyre, reluctant witness Ibn Jubayr admits Muslim caravans passed safely and Christian clerks kept Arabic accounts."
             }
           ],
-          "source": {
-            "id": "l4_crusader_states_coexistence_src_b",
-            "letter": "B",
-            "title": "Source B (Reluctant Witness): Ibn Jubayr’s Travelogue in Crusader Acre (1184)",
-            "text": "“One of the most astonishing things is that Muslim caravans pass safely into Frankish lands while soldiers fight elsewhere. The Muslim villagers near Tyre groan at the unfairness of some landlords of their own faith, and praise the fair treatment of the Frankish lord—and Christian customs clerks at Acre write their accounts in Arabic.”",
-            "citation": "Adapted for KS3 from Ibn Jubayr, Rihla (Travels), 1184 (Leiden University Library MS OR.320).",
-            "question_badge": "Reading Against the Grain",
-            "question": "Why do historians trust Ibn Jubayr’s praise of Acre’s trade and fair rents even though he hated the Crusaders?",
-            "model_answer": "Because Ibn Jubayr was deeply hostile to Christian rule, his reluctant admission that Muslim merchants and villagers thrived under Frankish tax rules carries powerful credibility.",
-            "source_context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184.",
-            "context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sB.mp3",
-            "teacher_notes": {
-              "source_context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184. **Class Discussion:** Why did Frankish ports keep their tax accounts in Arabic rather than Latin?",
-              "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
-            }
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Border raids never stopped neighbours from hunting, trading, or sharing cures. Syrian noble <strong>Usama ibn Munqidh</strong> battled Frankish knights for years. Still, he hunted beside Christian friends and praised a Frankish doctor who cleaned cuts with strong vinegar.</p><p class=\"prose-p\">In <strong>1184</strong>, Muslim traveller <strong>Ibn Jubayr</strong> passed through Crusader Acre and Tyre. Though hating Frankish rule, he saw Muslim caravans cross roads safely. Christian clerks kept port accounts in <strong>Arabic</strong>, and villagers praised fair Frankish rents.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Border raids never stopped neighbours from hunting, trading, or sharing cures. Syrian noble <strong>Usama ibn Munqidh</strong> battled Frankish knights for years. Still, he hunted beside Christian friends and praised a Frankish doctor who cleaned cuts with strong vinegar.</p><p class=\"prose-p\">In <strong>1184</strong>, Muslim traveller <strong>Ibn Jubayr</strong> passed through Crusader Acre and Tyre. Though hating Frankish rule, he saw Muslim caravans cross roads safely. Christian clerks kept port accounts in <strong>Arabic</strong>, and villagers praised fair Frankish rents.</p>",
+          "pair_bridge": "Syrian nobleman’s memoirs vs reluctant Granada traveller"
         },
         {
           "act": 3,
@@ -4762,6 +4508,18 @@ const UNIT_DATA = {
           "theme_heading": "Saladin’s Rise, Hattin & Jerusalem (1169–1187)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>",
           "isReversed": false,
+          "sources": [],
+          "image": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
+          "image_alt": "Medieval chronicle painting by Matthew Paris showing Saladin seizing the True Cross from King Guy at Hattin in 1187",
+          "caption": "Matthew Paris’s thirteenth-century English manuscript depicts Saladin capturing the True Cross at Hattin on 4 July 1187 (Public Domain).",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>"
+        },
+        {
+          "act": 4,
+          "title": "Richard I & Saladin: Brutality, Letters & The 1192 Truce",
+          "theme_heading": "Richard I & Saladin: Brutality, Letters & The 1192 Truce",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Later storybooks pictured England’s <strong>King Richard I</strong> charging straight at <strong>Saladin</strong> in shining armour. In truth, the two famous enemies <strong>never met face to face</strong>. Taking Acre in August 1191, Richard killed roughly 2,700 Muslim prisoners.</p><p class=\"prose-p\">Yet brutal war sat beside polite talks. When fever shook Richard’s tent, Saladin sent cool mountain snow and fresh fruit with messengers. Both signed the <strong>September 1192</strong> Jaffa <strong>hudna</strong> truce, opening Jerusalem to peaceful Christian pilgrims.</p>",
+          "isReversed": true,
           "sources": [
             {
               "id": "l4_crusader_states_coexistence_src_c",
@@ -4782,41 +4540,11 @@ const UNIT_DATA = {
                 "source_context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters. **Class Discussion:** Why did these letters eventually lead to a shared truce (hudna) rather than total victory?",
                 "discussion_question": "Why did these letters eventually lead to a shared truce (hudna) rather than total victory?"
               },
-              "studio_voice_label": "Richard I & Saladin Reported by…"
-            }
-          ],
-          "source": {
-            "id": "l4_crusader_states_coexistence_src_c",
-            "letter": "C",
-            "title": "Source C (Diplomatic Letters): Richard I & Saladin Reported by Baha al-Din (Oct 1191)",
-            "text": "Richard I (17 Oct 1191): “The Muslims and the Franks are bleeding to death; the land is ruined... The points at issue are Jerusalem, the Cross, and the land.”\nSaladin’s Reply: “Jerusalem is as much ours as yours. Indeed it is even more sacred to us than it is to you, for it is the place whence our Prophet made his night journey to Heaven.”",
-            "citation": "Baha al-Din ibn Shaddad (Saladin’s army judge), Rare and Excellent History of Saladin (trans. C. W. Wilson / D. S. Richards).",
-            "question_badge": "Diplomacy & Religion",
-            "question": "What does Source C reveal about both leaders’ real goals during the Third Crusade?",
-            "model_answer": "Both rulers exhausted their armies and negotiated earnestly—yet neither could easily surrender Jerusalem because the city held deep sacred value for both Christians and Muslims.",
-            "source_context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters.",
-            "context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters. **Class Discussion:** Why did these letters eventually lead to a shared truce (hudna) rather than total victory?",
-              "discussion_question": "Why did these letters eventually lead to a shared truce (hudna) rather than total victory?"
-            }
-          },
-          "image": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
-          "image_alt": "Medieval chronicle painting by Matthew Paris showing Saladin seizing the True Cross from King Guy at Hattin in 1187",
-          "caption": "Matthew Paris’s thirteenth-century English manuscript depicts Saladin capturing the True Cross at Hattin on 4 July 1187 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>"
-        },
-        {
-          "act": 4,
-          "title": "Richard I & Saladin: Brutality, Letters & The 1192 Truce",
-          "theme_heading": "Richard I & Saladin: Brutality, Letters & The 1192 Truce",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Later storybooks pictured England’s <strong>King Richard I</strong> charging straight at <strong>Saladin</strong> in shining armour. In truth, the two famous enemies <strong>never met face to face</strong>. Taking Acre in August 1191, Richard killed roughly 2,700 Muslim prisoners.</p><p class=\"prose-p\">Yet brutal war sat beside polite talks. When fever shook Richard’s tent, Saladin sent cool mountain snow and fresh fruit with messengers. Both signed the <strong>September 1192</strong> Jaffa <strong>hudna</strong> truce, opening Jerusalem to peaceful Christian pilgrims.</p>",
-          "isReversed": true,
-          "sources": [
+              "studio_voice_label": "Richard I & Saladin Reported by…",
+              "target_stage": 4,
+              "evidential_move": "Records Real Wartime Diplomacy Over Jerusalem",
+              "story_bridge": "Backing up Stage 4’s account of envoy diplomacy during brutal siege fighting, Saladin’s adviser Baha al-Din preserves the letters exchanged with Richard I in October 1191."
+            },
             {
               "id": "l4_crusader_states_coexistence_src_d",
               "letter": "D",
@@ -4836,33 +4564,17 @@ const UNIT_DATA = {
                 "source_context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C. **Class Discussion:** What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?",
                 "discussion_question": "What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?"
               },
-              "studio_voice_label": "Luttrell Psalter Duel of Richard…"
+              "studio_voice_label": "Luttrell Psalter Duel of Richard…",
+              "target_stage": 4,
+              "evidential_move": "Exposes Later Storybook Myths Over Face-to-Face Combat",
+              "story_bridge": "Directly exposing the later storybook myth dismissed in Stage 4, this 1330s English manuscript invents a mounted joust between two kings who never actually met."
             }
           ],
-          "source": {
-            "id": "l4_crusader_states_coexistence_src_d",
-            "letter": "D",
-            "title": "Source D (Later English Myth-Making): Luttrell Psalter Duel of Richard I & Saladin (c. 1325–1340)",
-            "text": "Fourteenth-century English manuscript painting inventing a dramatic mounted joust between King Richard I (left, carrying the royal lion shield) and Saladin (right, painted with dark-blue skin).",
-            "citation": "Luttrell Psalter, Lincolnshire, England, c. 1325–1340 (British Library Add MS 42130, Public Domain scan).",
-            "question_badge": "Detecting Historical Myth",
-            "question": "Why is Source D famous for misleading modern students if they treat it as factual evidence?",
-            "model_answer": "Painted 135 years later in England, it invents a joust that never happened (Richard and Saladin never met) and uses racialised blue skin to stereotype Muslim warriors.",
-            "source_context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C.",
-            "context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
-            "image": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sD.mp3",
-            "teacher_notes": {
-              "source_context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C. **Class Discussion:** What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?",
-              "discussion_question": "What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?"
-            }
-          },
           "image": "/images/medieval_world_connected/l04_b4_siege_of_acre_ms.jpg",
           "image_alt": "Medieval French illumination of Crusader forces assaulting the coastal city walls of Acre in 1191",
           "caption": "Fourteenth-century French illumination of the Siege of Acre (1191), where Richard I and Saladin fought ruthlessly while exchanging envoys (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Later storybooks pictured England’s <strong>King Richard I</strong> charging straight at <strong>Saladin</strong> in shining armour. In truth, the two famous enemies <strong>never met face to face</strong>. Taking Acre in August 1191, Richard killed roughly 2,700 Muslim prisoners.</p><p class=\"prose-p\">Yet brutal war sat beside polite talks. When fever shook Richard’s tent, Saladin sent cool mountain snow and fresh fruit with messengers. Both signed the <strong>September 1192</strong> Jaffa <strong>hudna</strong> truce, opening Jerusalem to peaceful Christian pilgrims.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Later storybooks pictured England’s <strong>King Richard I</strong> charging straight at <strong>Saladin</strong> in shining armour. In truth, the two famous enemies <strong>never met face to face</strong>. Taking Acre in August 1191, Richard killed roughly 2,700 Muslim prisoners.</p><p class=\"prose-p\">Yet brutal war sat beside polite talks. When fever shook Richard’s tent, Saladin sent cool mountain snow and fresh fruit with messengers. Both signed the <strong>September 1192</strong> Jaffa <strong>hudna</strong> truce, opening Jerusalem to peaceful Christian pilgrims.</p>",
+          "pair_bridge": "1191 eyewitness letters vs 1330s storybook duel"
         },
         {
           "act": 5,
@@ -4890,29 +4602,12 @@ const UNIT_DATA = {
                 "source_context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291). **Class Discussion:** How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?",
                 "discussion_question": "How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?"
               },
-              "studio_voice_label": "Gold Dinar of Sultan Shajar al-D…"
+              "studio_voice_label": "Gold Dinar of Sultan Shajar al-D…",
+              "target_stage": 5,
+              "evidential_move": "Proves Female Sovereign Authority in Mamluk Cairo",
+              "story_bridge": "Confirming Stage 5’s dramatic 1250 victory over King Louis IX, this Cairo gold dinar proclaims formerly enslaved Shajar al-Durr as Queen of the Muslims."
             }
           ],
-          "source": {
-            "id": "l4_crusader_states_coexistence_src_e",
-            "letter": "E",
-            "title": "Source E (Royal Coinage): Gold Dinar of Sultan Shajar al-Durr, Cairo Mint (1250 CE)",
-            "text": "Gold dinar struck in Cairo in 648 AH (1250 CE) inscribed in bold Arabic calligraphy: “Malikat al-Muslimin” (“Queen of the Muslims”) and “Mother of King al-Mansur Khalil”.",
-            "citation": "Gold dinar of Shajar al-Durr, Cairo Mint, 1250 CE (Public Domain archival photograph); paired with Ibn Wasil’s Mamluk chronicle.",
-            "question_badge": "Material Evidence",
-            "question": "What does Shajar al-Durr’s 1250 coin prove about power in medieval Cairo after defeating Louis IX?",
-            "model_answer": "Issuing gold coins in her own name proves a formerly enslaved woman briefly held supreme sovereign authority in Egypt, bridging Ayyubid rule into the Mamluk Sultanate.",
-            "source_context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291).",
-            "context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291).",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
-            "image": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sE.mp3",
-            "teacher_notes": {
-              "source_context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291). **Class Discussion:** How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?",
-              "discussion_question": "How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?"
-            }
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> French <strong>King Louis IX</strong> sailed into Egypt in <strong>1250</strong> just as Cairo’s Sultan lay dying. His formerly enslaved widow <strong>Shajar al-Durr</strong> hid his death and sent out secret orders. She rallied freed <strong>Mamluk</strong> horse troops to defeat and ransom Louis.</p><p class=\"prose-p\">Gold coins struck that spring named Shajar al-Durr “Queen of the Muslims”. Her strong Mamluk state later halted Mongol armies and stormed <strong>Acre in 1291</strong>. Nearly two centuries of Outremer rule faded quietly as coastal ports stayed busy.</p>"
         }
       ],
@@ -4936,7 +4631,10 @@ const UNIT_DATA = {
             "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt. **Class Discussion:** Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?",
             "discussion_question": "Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?"
           },
-          "studio_voice_label": "Usama ibn Munqidh on Frankish Fr…"
+          "studio_voice_label": "Usama ibn Munqidh on Frankish Fr…",
+          "target_stage": 2,
+          "evidential_move": "Complicates Crusade Stereotypes With Friendly Border Ties",
+          "story_bridge": "Matching Stage 2’s borderland friendships, Syrian noble Usama ibn Munqidh praises settled Frankish neighbours and describes a Frankish doctor cleaning wounds with strong vinegar."
         },
         {
           "id": "l4_crusader_states_coexistence_src_b",
@@ -4957,7 +4655,10 @@ const UNIT_DATA = {
             "source_context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184. **Class Discussion:** Why did Frankish ports keep their tax accounts in Arabic rather than Latin?",
             "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
           },
-          "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…"
+          "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…",
+          "target_stage": 2,
+          "evidential_move": "Verifies Peaceful Outremer Trade Through Hostile Eyes",
+          "story_bridge": "Confirming Stage 2’s 1184 journey through Acre and Tyre, reluctant witness Ibn Jubayr admits Muslim caravans passed safely and Christian clerks kept Arabic accounts."
         },
         {
           "id": "l4_crusader_states_coexistence_src_c",
@@ -4978,7 +4679,10 @@ const UNIT_DATA = {
             "source_context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters. **Class Discussion:** Why did these letters eventually lead to a shared truce (hudna) rather than total victory?",
             "discussion_question": "Why did these letters eventually lead to a shared truce (hudna) rather than total victory?"
           },
-          "studio_voice_label": "Richard I & Saladin Reported by…"
+          "studio_voice_label": "Richard I & Saladin Reported by…",
+          "target_stage": 4,
+          "evidential_move": "Records Real Wartime Diplomacy Over Jerusalem",
+          "story_bridge": "Backing up Stage 4’s account of envoy diplomacy during brutal siege fighting, Saladin’s adviser Baha al-Din preserves the letters exchanged with Richard I in October 1191."
         },
         {
           "id": "l4_crusader_states_coexistence_src_d",
@@ -4999,7 +4703,10 @@ const UNIT_DATA = {
             "source_context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C. **Class Discussion:** What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?",
             "discussion_question": "What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?"
           },
-          "studio_voice_label": "Luttrell Psalter Duel of Richard…"
+          "studio_voice_label": "Luttrell Psalter Duel of Richard…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Later Storybook Myths Over Face-to-Face Combat",
+          "story_bridge": "Directly exposing the later storybook myth dismissed in Stage 4, this 1330s English manuscript invents a mounted joust between two kings who never actually met."
         },
         {
           "id": "l4_crusader_states_coexistence_src_e",
@@ -5020,7 +4727,10 @@ const UNIT_DATA = {
             "source_context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291). **Class Discussion:** How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?",
             "discussion_question": "How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?"
           },
-          "studio_voice_label": "Gold Dinar of Sultan Shajar al-D…"
+          "studio_voice_label": "Gold Dinar of Sultan Shajar al-D…",
+          "target_stage": 5,
+          "evidential_move": "Proves Female Sovereign Authority in Mamluk Cairo",
+          "story_bridge": "Confirming Stage 5’s dramatic 1250 victory over King Louis IX, this Cairo gold dinar proclaims formerly enslaved Shajar al-Durr as Queen of the Muslims."
         }
       ],
       "comprehension": [
@@ -6097,30 +5807,12 @@ const UNIT_DATA = {
                 "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
                 "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
               },
-              "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
+              "studio_voice_label": "The Sunjata Oral Tradition of Ma…",
+              "target_stage": 1,
+              "evidential_move": "Preserves Mali’s Founding Charter Through Griot Memory",
+              "story_bridge": "Echoing Stage 1’s storytellers keeping Mali’s founding history alive, this Sunjata griot epic records how clan leaders forged constitutional order under the first Mansa."
             }
           ],
-          "source": {
-            "id": "l5_mansa_musa_mali_timbuktu_src_a",
-            "letter": "A",
-            "title": "Source A (Living Oral Epic): The Sunjata Oral Tradition of Manden (c. 1235–Present)",
-            "text": "“Listen to the word of the griots! When Sundiata defeated Sumanguru, the twelve kings of the bright savanna laid their spears before him at Kurukan Fuga. Each clan received its duty—hunters, smiths, griots, and farmers—so Manden should stand in order and peace.”",
-            "citation": "Representative summary of the Sunjata Oral Epic (Mande jeli/griot tradition, corroborated by Ibn Khaldun’s 14th-century North African chronicle).",
-            "question_badge": "Oral Historiography",
-            "question": "Why do historians treat griot oral epics like Source A as serious historical evidence alongside Arabic books?",
-            "model_answer": "Trained griots preserved accurate dynastic lists, alliances, and laws for centuries, and Arab historian Ibn Khaldun independently confirmed Sundiata’s founding of Mali in the 1300s.",
-            "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
-            "context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sA.mp3",
-            "teacher_notes": {
-              "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
-              "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
-            },
-            "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Mali’s story began nearly a century before Mansa Musa rode north. Around <strong>1235</strong>, prince <strong>Sundiata Keita</strong> united farming clans in the <strong>Manden</strong> homeland beside the upper Niger River to overthrow rival Susu lords.</p><p class=\"prose-p\">Sundiata built a lasting partnership. Local village chiefs kept daily power while sending grain, horses, and tribute up to the supreme emperor, the <strong>Mansa</strong>. For eight centuries, trained storytellers called <strong>griots</strong> or <em>jeli</em> have sung Sundiata’s deeds aloud.</p>",
           "image": "/images/medieval_world_connected/maps/mwc_map_l5_mali_timbuktu_sahara.svg",
           "image_alt": "KS3 historical GIS map of West and North Africa showing Niani, Bure and Bambuk goldfields, Djenné, Timbuktu, Taghaza salt mines, Cairo, and Mecca along Mansa Musa’s 1324–25 Hajj route.",
@@ -6237,30 +5929,12 @@ const UNIT_DATA = {
                 "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa. **Class Discussion:** How can a source be reliable on law and trade yet biased on social customs?",
                 "discussion_question": "How can a source be reliable on law and trade yet biased on social customs?"
               },
-              "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…"
+              "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…",
+              "target_stage": 2,
+              "evidential_move": "Balances Judicial Praise Against Outsider Cultural Bias",
+              "story_bridge": "Confirming Stage 2’s 1352 visit, North African judge Ibn Battuta praises complete road security in Mali while revealing his own cultural disapproval of local dress."
             }
           ],
-          "source": {
-            "id": "l5_mansa_musa_mali_timbuktu_src_b",
-            "letter": "B",
-            "title": "Source B (Maghribi Travelogue): Ibn Battuta’s Praise & Bias in Mali (1352–1353)",
-            "text": "“Among the good qualities of these people: they are seldom unjust, and have a greater abhorrence of injustice than any other people. Their Sultan shows no mercy to anyone guilty of it. There is complete security in their country; neither traveller nor resident has anything to fear from robbers.” (Yet elsewhere Ibn Battuta complained sharply that Malian women walked unveiled and spoke openly with male friends.)",
-            "citation": "Ibn Battuta, Rihla (Travels in Mali under Mansa Sulayman, 1352–1353, trans. S. Hamdun & N. King).",
-            "question_badge": "Evaluating Bias",
-            "question": "What does Source B reveal about both Mali’s justice system and Ibn Battuta’s own cultural assumptions?",
-            "model_answer": "Ibn Battuta strongly praised Mali’s strict law and total travel safety, while his complaints about women’s social freedom expose his own conservative North African expectations rather than a flaw in Mali.",
-            "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa.",
-            "context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sB.mp3",
-            "teacher_notes": {
-              "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa. **Class Discussion:** How can a source be reliable on law and trade yet biased on social customs?",
-              "discussion_question": "How can a source be reliable on law and trade yet biased on social customs?"
-            },
-            "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…"
-          },
           "image": "/images/medieval_world_connected/l05_b2_djenne_equestrian_met.jpg",
           "image_alt": "Copper-alloy miniature sculpture of a West African horseman from the Inland Niger Delta, Mali, 12th–16th century (Metropolitan Museum of Art, CC0)",
           "caption": "Copper-alloy horseman from Mali’s Inland Niger Delta (12th–16th century): evidence of skilled metallurgy and royal cavalry power (Met, Acc. No. 1999.47.89, CC0).",
@@ -6292,30 +5966,12 @@ const UNIT_DATA = {
                 "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
                 "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
               },
-              "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
+              "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…",
+              "target_stage": 3,
+              "evidential_move": "Tests Modern Wealth Claims Against Cairo Records",
+              "story_bridge": "Matching Stage 3’s 1324 Hajj diplomacy, Cairo scholar al-Umari records Mansa Musa refusing to kiss the ground while showing he later borrowed silver for his return."
             }
           ],
-          "source": {
-            "id": "l5_mansa_musa_mali_timbuktu_src_c",
-            "letter": "C",
-            "title": "Source C (Mamluk Encyclopaedia): Al-Umari on Mansa Musa in Cairo (1337–1338)",
-            "text": "“Mansa Musa flooded Cairo with his gifts... The people of Cairo made incalculable profits out of him and his caravan. When the Sultan’s officer told him to kiss the ground, he refused: ‘I came for the Pilgrimage and nothing else.’ Later, so much gold circulated that gold’s value against silver stayed low for roughly twelve years—yet on his return journey Musa had to borrow heavily from Cairo merchants.”",
-            "citation": "Adapted for KS3 from Ibn Fadlallah al-Umari, Masalik al-Absar (Cairo, 1337–1338, compiling 1324 eyewitness accounts).",
-            "question_badge": "Source Check",
-            "question": "How does Source C both confirm Mansa Musa’s huge generosity and disprove exaggerated internet headlines?",
-            "model_answer": "Al-Umari confirms Musa refused to bow to Cairo’s Sultan and shifted Cairo’s gold-silver exchange rate, yet proves he ran short of money on the return journey rather than ruling as a modern “$400B” figure.",
-            "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
-            "context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
-              "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
-            },
-            "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Gold dust shimmered across Cairo when <strong>Mansa Musa</strong>, Mali’s king from roughly <strong>1312 to 1337</strong>, arrived on his <strong>1324–1325 Hajj</strong>. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
         },
         {
@@ -6344,42 +6000,11 @@ const UNIT_DATA = {
                 "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai. **Class Discussion:** Why were these books kept safe inside private family libraries rather than one single palace?",
                 "discussion_question": "Why were these books kept safe inside private family libraries rather than one single palace?"
               },
-              "studio_voice_label": "Maghrebi-Script Qur’an Folio"
-            }
-          ],
-          "source": {
-            "id": "l5_mansa_musa_mali_timbuktu_src_d",
-            "letter": "D",
-            "title": "Source D (Timbuktu Library): Maghrebi-Script Qur’an Folio, Mamma Haidara Library",
-            "text": "Parchment and paper manuscript leaf in West African Maghrebi calligraphy preserved in Timbuktu’s private Mamma Haidara family library—part of 400,000–500,000 Timbuktu manuscripts spanning the 11th to 20th centuries.",
-            "citation": "Folio from Mamma Haidara Memorial Library, Timbuktu, Mali (34119, Public Domain archival scan).",
-            "question_badge": "Myth-Busting",
-            "question": "How does Source D dismantle the myth that medieval West Africa had no written book culture?",
-            "model_answer": "Hundreds of thousands of preserved family manuscripts in law, astronomy, and faith prove West African scholars copied, collected, and debated books centuries before European arrival.",
-            "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai.",
-            "context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l05_src_d_mamma_haidara_ms.jpg",
-            "image": "/images/medieval_world_connected/l05_src_d_mamma_haidara_ms.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sD.mp3",
-            "teacher_notes": {
-              "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai. **Class Discussion:** Why were these books kept safe inside private family libraries rather than one single palace?",
-              "discussion_question": "Why were these books kept safe inside private family libraries rather than one single palace?"
+              "studio_voice_label": "Maghrebi-Script Qur’an Folio",
+              "target_stage": 4,
+              "evidential_move": "Proves Indigenous West African Manuscript Scholarship",
+              "story_bridge": "Backing up Stage 4’s focus on family libraries in Timbuktu, this Maghrebi-script manuscript leaf represents hundreds of thousands of legal and scholarly books preserved locally."
             },
-            "studio_voice_label": "Maghrebi-Script Qur’an Folio"
-          },
-          "image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
-          "image_alt": "Sun-dried earthen mudbrick walls and timber poles of Djinguereber Mosque in Timbuktu, Mali",
-          "caption": "Djinguereber Mosque in Timbuktu, founded under Mansa Musa (c. 1325–1327) using indigenous West African banco earthen architecture (CC BY-SA 4.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Earthen walls lasted centuries under the desert sun when raised by skilled local hands. Modern digs prove West Africans built sturdy <strong>banco</strong> clay walls long before Spanish poet <strong>Abu Ishaq al-Saheli</strong> visited. Al-Saheli ran only one royal hall.</p><p class=\"prose-p\">Under Musa, Timbuktu masons raised the grand <strong>Djinguereber Mosque</strong> around 1325–27 from earth and timber. Town families kept rich libraries of <strong>books and scrolls</strong> on law and stars, dating from the <strong>11th century</strong>.</p>"
-        },
-        {
-          "act": 5,
-          "title": "Mali Through Inside & Outside Eyes (13th–14th Century)",
-          "theme_heading": "Mali Through Inside & Outside Eyes (13th–14th Century)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Not every village inside Mali followed Islam. Fired clay riders dug from <strong>Djenné</strong> and the Niger River show local rituals and faiths thriving beside Muslim courts.</p><p class=\"prose-p\">Across the sea, Europe’s gold coins relied heavily on Malian trade. Around <strong>1375</strong>, Majorcan mapmaker <strong>Abraham Cresques</strong> painted Mansa Musa holding a gold orb on the <strong>Catalan Atlas</strong>. He called Musa “the richest and most noble king in all the land”. Desert trade linked Niger villages to Cairo and Europe alike.</p>",
-          "isReversed": false,
-          "sources": [
             {
               "id": "l5_mansa_musa_mali_timbuktu_src_e",
               "letter": "E",
@@ -6399,30 +6024,25 @@ const UNIT_DATA = {
                 "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains. **Class Discussion:** Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?",
                 "discussion_question": "Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?"
               },
-              "studio_voice_label": "The Great Mosque of Djenné"
+              "studio_voice_label": "The Great Mosque of Djenné",
+              "target_stage": 4,
+              "evidential_move": "Refutes Foreign-Architect Myths With Local Building Traditions",
+              "story_bridge": "Confirming Stage 4’s architectural evidence against the al-Saheli myth, Djenné’s Great Mosque displays centuries-old West African banco mudbrick craftsmanship reinforced by wooden beams."
             }
           ],
-          "source": {
-            "id": "l5_mansa_musa_mali_timbuktu_src_e",
-            "letter": "E",
-            "title": "Source E (Earthen Architecture): The Great Mosque of Djenné (Sudano-Sahelian Tradition)",
-            "text": "Monumental sun-dried banco mudbrick mosque rebuilt annually by community masons in Djenné, using wooden toron beams as permanent scaffolding—part of the West African earthen architecture seen across Timbuktu.",
-            "citation": "Great Mosque of Djenné, Mali (1907 reconstruction on historic site using medieval Sudano-Sahelian banco methods, CC BY-SA 3.0).",
-            "question_badge": "Architectural Evidence",
-            "question": "Why do modern historians reject the old claim that Spanish poet al-Saheli “invented” West African mudbrick mosques?",
-            "model_answer": "Archaeology at Jenné-jeno proves West Africans mastered banco mudbrick engineering long before the 1300s; al-Saheli merely helped organise one royal audience hall.",
-            "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains.",
-            "context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l05_src_f_great_mosque_djenne.jpg",
-            "image": "/images/medieval_world_connected/l05_src_f_great_mosque_djenne.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sE.mp3",
-            "teacher_notes": {
-              "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains. **Class Discussion:** Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?",
-              "discussion_question": "Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?"
-            },
-            "studio_voice_label": "The Great Mosque of Djenné"
-          },
+          "image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+          "image_alt": "Sun-dried earthen mudbrick walls and timber poles of Djinguereber Mosque in Timbuktu, Mali",
+          "caption": "Djinguereber Mosque in Timbuktu, founded under Mansa Musa (c. 1325–1327) using indigenous West African banco earthen architecture (CC BY-SA 4.0).",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Earthen walls lasted centuries under the desert sun when raised by skilled local hands. Modern digs prove West Africans built sturdy <strong>banco</strong> clay walls long before Spanish poet <strong>Abu Ishaq al-Saheli</strong> visited. Al-Saheli ran only one royal hall.</p><p class=\"prose-p\">Under Musa, Timbuktu masons raised the grand <strong>Djinguereber Mosque</strong> around 1325–27 from earth and timber. Town families kept rich libraries of <strong>books and scrolls</strong> on law and stars, dating from the <strong>11th century</strong>.</p>",
+          "pair_bridge": "Timbuktu manuscript leaf vs banco mosque architecture"
+        },
+        {
+          "act": 5,
+          "title": "Mali Through Inside & Outside Eyes (13th–14th Century)",
+          "theme_heading": "Mali Through Inside & Outside Eyes (13th–14th Century)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Not every village inside Mali followed Islam. Fired clay riders dug from <strong>Djenné</strong> and the Niger River show local rituals and faiths thriving beside Muslim courts.</p><p class=\"prose-p\">Across the sea, Europe’s gold coins relied heavily on Malian trade. Around <strong>1375</strong>, Majorcan mapmaker <strong>Abraham Cresques</strong> painted Mansa Musa holding a gold orb on the <strong>Catalan Atlas</strong>. He called Musa “the richest and most noble king in all the land”. Desert trade linked Niger villages to Cairo and Europe alike.</p>",
+          "isReversed": false,
+          "sources": [],
           "image": "/images/medieval_world_connected/l05_b5_djenne_terracotta_met.jpg",
           "image_alt": "Thirteenth-century terracotta seated figure with scarification from the Inland Niger Delta, Djenné region, Mali (Metropolitan Museum of Art, CC0)",
           "caption": "Middle Niger terracotta seated figure (13th century, Djenné region, Mali), showing high West African sculpture outside Islamic mosques (Met, Acc. No. 1981.218, CC0).",
@@ -6449,7 +6069,10 @@ const UNIT_DATA = {
             "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
             "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
           },
-          "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
+          "studio_voice_label": "The Sunjata Oral Tradition of Ma…",
+          "target_stage": 1,
+          "evidential_move": "Preserves Mali’s Founding Charter Through Griot Memory",
+          "story_bridge": "Echoing Stage 1’s storytellers keeping Mali’s founding history alive, this Sunjata griot epic records how clan leaders forged constitutional order under the first Mansa."
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_b",
@@ -6470,7 +6093,10 @@ const UNIT_DATA = {
             "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa. **Class Discussion:** How can a source be reliable on law and trade yet biased on social customs?",
             "discussion_question": "How can a source be reliable on law and trade yet biased on social customs?"
           },
-          "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…"
+          "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…",
+          "target_stage": 2,
+          "evidential_move": "Balances Judicial Praise Against Outsider Cultural Bias",
+          "story_bridge": "Confirming Stage 2’s 1352 visit, North African judge Ibn Battuta praises complete road security in Mali while revealing his own cultural disapproval of local dress."
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_c",
@@ -6491,7 +6117,10 @@ const UNIT_DATA = {
             "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
             "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
           },
-          "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
+          "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…",
+          "target_stage": 3,
+          "evidential_move": "Tests Modern Wealth Claims Against Cairo Records",
+          "story_bridge": "Matching Stage 3’s 1324 Hajj diplomacy, Cairo scholar al-Umari records Mansa Musa refusing to kiss the ground while showing he later borrowed silver for his return."
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_d",
@@ -6512,7 +6141,10 @@ const UNIT_DATA = {
             "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai. **Class Discussion:** Why were these books kept safe inside private family libraries rather than one single palace?",
             "discussion_question": "Why were these books kept safe inside private family libraries rather than one single palace?"
           },
-          "studio_voice_label": "Maghrebi-Script Qur’an Folio"
+          "studio_voice_label": "Maghrebi-Script Qur’an Folio",
+          "target_stage": 4,
+          "evidential_move": "Proves Indigenous West African Manuscript Scholarship",
+          "story_bridge": "Backing up Stage 4’s focus on family libraries in Timbuktu, this Maghrebi-script manuscript leaf represents hundreds of thousands of legal and scholarly books preserved locally."
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_e",
@@ -6533,7 +6165,10 @@ const UNIT_DATA = {
             "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains. **Class Discussion:** Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?",
             "discussion_question": "Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?"
           },
-          "studio_voice_label": "The Great Mosque of Djenné"
+          "studio_voice_label": "The Great Mosque of Djenné",
+          "target_stage": 4,
+          "evidential_move": "Refutes Foreign-Architect Myths With Local Building Traditions",
+          "story_bridge": "Confirming Stage 4’s architectural evidence against the al-Saheli myth, Djenné’s Great Mosque displays centuries-old West African banco mudbrick craftsmanship reinforced by wooden beams."
         }
       ],
       "comprehension": [
@@ -7591,30 +7226,12 @@ const UNIT_DATA = {
                 "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally. **Class Discussion:** Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?",
                 "discussion_question": "Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?"
               },
-              "studio_voice_label": "Great Zimbabwe Great Enclosure &…"
+              "studio_voice_label": "Great Zimbabwe Great Enclosure &…",
+              "target_stage": 1,
+              "evidential_move": "Combines Dry-Stone Ruins With Asian Porcelain Shards",
+              "story_bridge": "Matching Stage 1’s mortarless Shona walls, Great Zimbabwe’s eleven-metre granite ruins and excavated Chinese celadon bowls prove southern Africa anchored wider Indian Ocean trade."
             }
           ],
-          "source": {
-            "id": "l6_connected_worlds_before_1500_src_a",
-            "letter": "A",
-            "title": "Source A (Archaeology): Great Zimbabwe Great Enclosure & Carved Soapstone Birds (13th–15th C.)",
-            "text": "Dry-stone granite enclosure walls standing up to 11 metres tall and 5 metres thick without mortar in Masvingo, paired with excavated green Longquan Chinese celadon porcelain and Indian glass beads.",
-            "citation": "Western Entrance to the Great Enclosure, Great Zimbabwe (CC BY-SA 2.0); paired with archaeological finds studied by Shadreck Chirikure.",
-            "question_badge": "Archaeological Proof",
-            "question": "How do Great Zimbabwe’s granite walls and Chinese celadon shards defeat colonial myths of African isolation?",
-            "model_answer": "Mortar-free granite engineering for up to 18,000 residents proves advanced local Shona skill, while excavated Chinese porcelain and Indian beads prove inland southern Africa joined Indian Ocean trade.",
-            "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally.",
-            "context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l06_src_a_great_zimbabwe_wall.jpg",
-            "image": "/images/medieval_world_connected/l06_src_a_great_zimbabwe_wall.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sA.mp3",
-            "teacher_notes": {
-              "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally. **Class Discussion:** Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?",
-              "discussion_question": "Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?"
-            },
-            "studio_voice_label": "Great Zimbabwe Great Enclosure &…"
-          },
           "stage_hook_map": {
             "id": "mwc-l6-songhai-benin-great-zimbabwe-map",
             "image": "/images/medieval_world_connected/maps/mwc_map_l6_songhai_benin_great_zimbabwe.svg",
@@ -7728,30 +7345,12 @@ const UNIT_DATA = {
                 "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world. **Class Discussion:** How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?",
                 "discussion_question": "How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?"
               },
-              "studio_voice_label": "Medieval Kilwa Sultanate Coins (…"
+              "studio_voice_label": "Medieval Kilwa Sultanate Coins (…",
+              "target_stage": 2,
+              "evidential_move": "Proves Swahili Rulers Minted Sovereign Ocean Currency",
+              "story_bridge": "Supporting Stage 2’s account of Sultan al-Hasan’s cliffside port, these gold and copper Kilwa coins confirm independent Swahili rulers minted currency along monsoon sea routes."
             }
           ],
-          "source": {
-            "id": "l6_connected_worlds_before_1500_src_b",
-            "letter": "B",
-            "title": "Source B (Swahili Coinage): Medieval Kilwa Sultanate Coins (c. 12th–14th Century)",
-            "text": "Coins struck by the Sultans of Kilwa along Tanzania’s Swahili Coast—including Arabic inscriptions reading “Trusts in the Master of Bounties” and gold issues of Sultan al-Hasan ibn Sulaiman (c. 1310–33).",
-            "citation": "Medieval Kilwa coins displayed in Tanzania (Pesa ya sarafu, CC BY-SA 4.0); paired with gold/copper coin inscriptions of Kilwa Sultans.",
-            "question_badge": "Monetary Sovereignty",
-            "question": "What does minting local gold and copper Arabic-inscribed coins prove about Kilwa’s rulers?",
-            "model_answer": "Minting royal currency shows independent political power, strong urban commerce linking Zimbabwe gold to monsoon ships, and deep ties across the Islamic Indian Ocean.",
-            "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world.",
-            "context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
-            "image": "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sB.mp3",
-            "teacher_notes": {
-              "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world. **Class Discussion:** How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?",
-              "discussion_question": "How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?"
-            },
-            "studio_voice_label": "Medieval Kilwa Sultanate Coins (…"
-          },
           "image": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
           "image_alt": "Coral-rock cove and wooden dugout canoe beside medieval Kilwa Kisiwani on Tanzania’s Swahili Coast",
           "caption": "Coral-rock cove and dugout canoe at Kilwa Kisiwani on Tanzania’s Swahili Coast: monsoon port linking southern African gold to Arabian, Indian, and Chinese ships (CC BY-SA 3.0)."
@@ -7783,30 +7382,12 @@ const UNIT_DATA = {
                 "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
                 "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
               },
-              "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
+              "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…",
+              "target_stage": 3,
+              "evidential_move": "Cross-Checks Timbuktu Chronicles With Cairo Eyewitnesses",
+              "story_bridge": "Backing up Stage 3’s account of Askia Muhammad’s rule after 1493, Cairo eyewitness reports and Timbuktu chronicles confirm his 300,000-coin pilgrimage and fair market weights."
             }
           ],
-          "source": {
-            "id": "l6_connected_worlds_before_1500_src_c",
-            "letter": "C",
-            "title": "Source C (Mamluk & Timbuktu Records): Askia Muhammad’s Hajj & Songhai Weights (1493–1500)",
-            "text": "Cairo eyewitnesses recorded Askia Muhammad arriving with “an escort of 500 cavalry and 1,000 infantry, carrying 300,000 pieces of gold”; later Timbuktu chronicle Tarikh al-Sudan describes him fixing honest market weights and market inspectors from 1493.",
-            "citation": "Mamluk Cairo reports and Tarikh al-Sudan (compiled c. 1655 from earlier Songhai records, trans. J. O. Hunwick).",
-            "question_badge": "Source Criticism",
-            "question": "Why must historians check c. 1655 Timbuktu chronicles against contemporary 1490s Cairo accounts?",
-            "model_answer": "Cairo eyewitness reports verify Askia’s huge late-1490s pilgrimage firsthand, helping historians test later 17th-century Songhai chronicles that sometimes polished golden-age memories.",
-            "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage.",
-            "context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3",
-            "teacher_notes": {
-              "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
-              "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
-            },
-            "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
-          },
           "image": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
           "image_alt": "Arabic manuscript folio from Timbuktu’s Tarikh al-Fattash chronicle",
           "caption": "Page from Timbuktu’s Tarikh al-Fattash chronicle preserving medieval Songhai and Mali traditions (Mamma Haidara Library, Public Domain)."
@@ -7838,30 +7419,12 @@ const UNIT_DATA = {
                 "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
                 "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
               },
-              "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
+              "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…",
+              "target_stage": 4,
+              "evidential_move": "Reverses Colonial Assumptions of Early European Dominance",
+              "story_bridge": "Proving Stage 4’s “trade of equals”, Portugal’s own royal chronicle records confident Oba Ozolua sending a Benin noble from Gwato to inspect Lisbon in 1485."
             }
           ],
-          "source": {
-            "id": "l6_connected_worlds_before_1500_src_d",
-            "letter": "D",
-            "title": "Source D (Portuguese Royal Chronicle): Oba Ozolua’s Benin Embassy to Lisbon (c. 1485–1486)",
-            "text": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
-            "citation": "Late-15th-century Portuguese royal chronicle reporting Oba Ozolua’s diplomatic envoy to King João II (c. 1485–1486).",
-            "question_badge": "Trade of Equals",
-            "question": "How does Source D reverse the outdated assumption that Europeans took immediate control of Benin in 1485?",
-            "model_answer": "It shows Oba Ozolua actively regulating coastal trade from Ughoton and sending his own diplomat to Lisbon out of strategic curiosity rather than submission.",
-            "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-            "context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged.",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3",
-            "teacher_notes": {
-              "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
-              "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
-            },
-            "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
-          },
           "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
           "image_alt": "Early-period lost-wax brass commemorative head of an Oba from Benin, Metropolitan Museum of Art",
           "caption": "Early-period lost-wax brass commemorative head of an Oba (Benin, early 15th–mid-16th century): thin-walled indigenous mastery predating heavy European brass imports (Met 1979.206.86, CC0)."
@@ -7893,30 +7456,12 @@ const UNIT_DATA = {
                 "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498. **Class Discussion:** Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?",
                 "discussion_question": "Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?"
               },
-              "studio_voice_label": "Fra Mauro’s Mappa Mundi"
+              "studio_voice_label": "Fra Mauro’s Mappa Mundi",
+              "target_stage": 5,
+              "evidential_move": "Demonstrates Non-Eurocentric World Geography Before 1492",
+              "story_bridge": "Confirming Stage 5’s portrait of Europe on the edge before 1498, Fra Mauro’s South-up Venetian map omits Jerusalem from the centre and charts open African sea lanes."
             }
-          ],
-          "source": {
-            "id": "l6_connected_worlds_before_1500_src_e",
-            "letter": "E",
-            "title": "Source E (Venetian World Map): Fra Mauro’s Mappa Mundi (c. 1450–1459)",
-            "text": "Giant circular Venetian map oriented South-at-top with ~3,000 notes; deliberately leaves Jerusalem off the centre and draws a clear ocean passage around southern Africa connecting the Atlantic and Indian Oceans.",
-            "citation": "Carlo Naya facsimile of Fra Mauro’s Mappa Mundi (Venice, c. 1450–1459, Biblioteca Nazionale Marciana, Public Domain).",
-            "question_badge": "Shifting Worldviews",
-            "question": "Why was Fra Mauro’s 1450s map a turning point for Western Europe’s view of Africa and Asia?",
-            "model_answer": "Instead of placing Jerusalem at the centre like the 1265 London Psalter Map, Fra Mauro gathered sailors’ tales to prove European ships could round Africa and reach Asia’s far richer markets.",
-            "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498.",
-            "context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498.",
-            "type": "visual",
-            "src": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
-            "image": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
-            "studio_audio": "/audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sE.mp3",
-            "teacher_notes": {
-              "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498. **Class Discussion:** Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?",
-              "discussion_question": "Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?"
-            },
-            "studio_voice_label": "Fra Mauro’s Mappa Mundi"
-          }
+          ]
         }
       ],
       "sources": [
@@ -7939,7 +7484,10 @@ const UNIT_DATA = {
             "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally. **Class Discussion:** Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?",
             "discussion_question": "Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?"
           },
-          "studio_voice_label": "Great Zimbabwe Great Enclosure &…"
+          "studio_voice_label": "Great Zimbabwe Great Enclosure &…",
+          "target_stage": 1,
+          "evidential_move": "Combines Dry-Stone Ruins With Asian Porcelain Shards",
+          "story_bridge": "Matching Stage 1’s mortarless Shona walls, Great Zimbabwe’s eleven-metre granite ruins and excavated Chinese celadon bowls prove southern Africa anchored wider Indian Ocean trade."
         },
         {
           "id": "l6_connected_worlds_before_1500_src_b",
@@ -7960,7 +7508,10 @@ const UNIT_DATA = {
             "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world. **Class Discussion:** How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?",
             "discussion_question": "How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?"
           },
-          "studio_voice_label": "Medieval Kilwa Sultanate Coins (…"
+          "studio_voice_label": "Medieval Kilwa Sultanate Coins (…",
+          "target_stage": 2,
+          "evidential_move": "Proves Swahili Rulers Minted Sovereign Ocean Currency",
+          "story_bridge": "Supporting Stage 2’s account of Sultan al-Hasan’s cliffside port, these gold and copper Kilwa coins confirm independent Swahili rulers minted currency along monsoon sea routes."
         },
         {
           "id": "l6_connected_worlds_before_1500_src_c",
@@ -7981,7 +7532,10 @@ const UNIT_DATA = {
             "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
             "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
           },
-          "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
+          "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…",
+          "target_stage": 3,
+          "evidential_move": "Cross-Checks Timbuktu Chronicles With Cairo Eyewitnesses",
+          "story_bridge": "Backing up Stage 3’s account of Askia Muhammad’s rule after 1493, Cairo eyewitness reports and Timbuktu chronicles confirm his 300,000-coin pilgrimage and fair market weights."
         },
         {
           "id": "l6_connected_worlds_before_1500_src_d",
@@ -8002,7 +7556,10 @@ const UNIT_DATA = {
             "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
             "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
           },
-          "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
+          "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…",
+          "target_stage": 4,
+          "evidential_move": "Reverses Colonial Assumptions of Early European Dominance",
+          "story_bridge": "Proving Stage 4’s “trade of equals”, Portugal’s own royal chronicle records confident Oba Ozolua sending a Benin noble from Gwato to inspect Lisbon in 1485."
         },
         {
           "id": "l6_connected_worlds_before_1500_src_e",
@@ -8023,7 +7580,10 @@ const UNIT_DATA = {
             "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498. **Class Discussion:** Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?",
             "discussion_question": "Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?"
           },
-          "studio_voice_label": "Fra Mauro’s Mappa Mundi"
+          "studio_voice_label": "Fra Mauro’s Mappa Mundi",
+          "target_stage": 5,
+          "evidential_move": "Demonstrates Non-Eurocentric World Geography Before 1492",
+          "story_bridge": "Confirming Stage 5’s portrait of Europe on the edge before 1498, Fra Mauro’s South-up Venetian map omits Jerusalem from the centre and charts open African sea lanes."
         }
       ],
       "comprehension": [

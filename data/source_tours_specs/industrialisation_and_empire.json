@@ -117,7 +117,7 @@
         {
           "id": "b3",
           "label": "3. Stirring the Puddle",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 73,
           "text": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle pig iron turned into tough wrought iron."
@@ -149,7 +149,7 @@
         {
           "id": "b2",
           "label": "2. Water and Steam",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 46,
           "text": "Notice the river arches below and the tall brick chimney above. When summer droughts slowed the waterwheel, coal-fired steam kept every machine turning."
@@ -231,7 +231,7 @@
         {
           "id": "b2",
           "label": "2. Barefoot on Oily Boards",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 61,
           "originY": 60,
           "text": "Beside her, a ragged, barefoot factory boy hugs his friend while leather drive-belts overhead keep the heavy mule carriage clattering back and forth."
@@ -353,7 +353,7 @@
         {
           "id": "b2",
           "label": "2. Three Deadly Children",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 64,
           "text": "Beside floating animal carcasses, he presents three skeletal children named along the bottom border: Diphtheria, Scrofula, and waterborne Cholera."
@@ -385,7 +385,7 @@
         {
           "id": "b1",
           "label": "1. Banners for the Vote",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 55,
           "originY": 34,
           "text": "Sixteen August 1819. Sixty thousand working men, women, and children dressed in their Sunday best gather peacefully around banners demanding Universal Suffrage."
@@ -393,7 +393,7 @@
         {
           "id": "b2",
           "label": "2. Drawn Sabres",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 64,
           "text": "Suddenly, local magistrates panic. Below the platform, mounted Manchester Yeomanry slash with drawn sabres straight through the unarmed crowd to arrest speaker Henry Hunt."
@@ -401,7 +401,7 @@
         {
           "id": "b3",
           "label": "3. Why “Peterloo”?",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 24,
           "originY": 78,
           "text": "Around eighteen people died and hundreds were wounded. Outraged journalists nicknamed St Peter’s Field Peterloo, mocking Waterloo generals who attacked their own citizens."
@@ -453,7 +453,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "iae_l4_src_c"
+        "iae_l4_src_d"
       ],
       "matchImageSubstrings": [
         "captain_swing_letter.jpg"
@@ -678,7 +678,7 @@
         {
           "id": "b1",
           "label": "1. Viaduct Overhead",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 22,
           "text": "Look high across the upper arches. A giant brick railway viaduct slices past crowded rooftops while steam locomotives pour pale smoke over Victorian London."

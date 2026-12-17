@@ -818,7 +818,7 @@
     "bayeux_scene23": {
       "mode": "source_tour",
       "matchSourceIds": [
-        "medieval_england_l1_src_a"
+        "medieval_england_l1_src_b"
       ],
       "matchImageSubstrings": [
         "source_a_bayeux_harold_oath.jpg"
@@ -928,7 +928,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "medieval_england_l3_src_e"
+        "medieval_england_l3_src_d"
       ],
       "matchImageSubstrings": [
         "med7_l3_s4_becket_murder_harley_5102.jpg"
@@ -978,7 +978,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "medieval_england_l4_src_d"
+        "medieval_england_l4_src_c"
       ],
       "matchImageSubstrings": [
         "med7_l4_s3_magna_carta_1215_cotton_augustus.jpg"

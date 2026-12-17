@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "l1_baghdad_cairo_cordoba_sB": {
-      "hash": "cb529256b75abc82",
-      "bytes": 56396,
-      "voiceKey": "female_historian",
-      "badge": "Fatimid Lustreware Bowl with Eag…",
-      "updatedAt": "2026-12-12T22:01:29.709Z"
-    },
-    "l1_baghdad_cairo_cordoba_sD": {
-      "hash": "ffe74cdf6262a2fb",
-      "bytes": 68876,
-      "voiceKey": "male_historian",
-      "badge": "Islamic Cylindrical Ivory Box (P…",
-      "updatedAt": "2026-12-12T22:01:17.059Z"
-    },
     "l2_silk_roads_indian_ocean_sB": {
       "hash": "9c175287b7ffceba",
       "bytes": 62540,
@@ -134,27 +120,6 @@
       "badge": "Oba Ozolua’s Benin Embassy to Li…",
       "updatedAt": "2026-12-12T22:01:27.459Z"
     },
-    "l1_baghdad_cairo_cordoba_sA": {
-      "hash": "e43552166c02da43",
-      "bytes": 86348,
-      "voiceKey": "female_historian",
-      "badge": "Al-Biruni Explains How Scientist…",
-      "updatedAt": "2026-12-12T22:01:28.949Z"
-    },
-    "l1_baghdad_cairo_cordoba_sC": {
-      "hash": "4c3b85c1ba711435",
-      "bytes": 61580,
-      "voiceKey": "male_historian",
-      "badge": "Ibn Bashkuwal on Lubna of Córdob…",
-      "updatedAt": "2026-12-12T22:01:17.404Z"
-    },
-    "l1_baghdad_cairo_cordoba_sE": {
-      "hash": "84cc23b16b5fd5f4",
-      "bytes": 59564,
-      "voiceKey": "female_historian",
-      "badge": "Cairo Genizah Paper Document fro…",
-      "updatedAt": "2026-12-12T22:01:29.364Z"
-    },
     "l2_silk_roads_indian_ocean_sA": {
       "hash": "5824f492ebe628d1",
       "bytes": 71276,
@@ -210,6 +175,41 @@
       "voiceKey": "female_historian",
       "badge": "Gold Dinar of Sultan Shajar al-D…",
       "updatedAt": "2026-12-12T22:01:37.347Z"
+    },
+    "l1_baghdad_cairo_cordoba_sA": {
+      "hash": "cb529256b75abc82",
+      "bytes": 56396,
+      "voiceKey": "female_historian",
+      "badge": "Fatimid Lustreware Bowl with Eag…",
+      "updatedAt": "2026-12-12T22:01:29.709Z"
+    },
+    "l1_baghdad_cairo_cordoba_sB": {
+      "hash": "4c3b85c1ba711435",
+      "bytes": 61580,
+      "voiceKey": "male_historian",
+      "badge": "Ibn Bashkuwal on Lubna of Córdob…",
+      "updatedAt": "2026-12-12T22:01:17.404Z"
+    },
+    "l1_baghdad_cairo_cordoba_sC": {
+      "hash": "ffe74cdf6262a2fb",
+      "bytes": 68876,
+      "voiceKey": "male_historian",
+      "badge": "Islamic Cylindrical Ivory Box (P…",
+      "updatedAt": "2026-12-12T22:01:17.059Z"
+    },
+    "l1_baghdad_cairo_cordoba_sD": {
+      "hash": "e43552166c02da43",
+      "bytes": 86348,
+      "voiceKey": "female_historian",
+      "badge": "Al-Biruni Explains How Scientist…",
+      "updatedAt": "2026-12-12T22:01:28.949Z"
+    },
+    "l1_baghdad_cairo_cordoba_sE": {
+      "hash": "84cc23b16b5fd5f4",
+      "bytes": 59564,
+      "voiceKey": "female_historian",
+      "badge": "Cairo Genizah Paper Document fro…",
+      "updatedAt": "2026-12-12T22:01:29.364Z"
     }
   }
 }

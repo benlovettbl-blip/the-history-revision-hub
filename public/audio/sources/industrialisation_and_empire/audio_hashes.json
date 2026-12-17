@@ -22,20 +22,6 @@
       "badge": "Evidence of Elizabeth Bentley to…",
       "updatedAt": "2026-12-06T07:25:16.963Z"
     },
-    "lesson_4_sB": {
-      "hash": "3d1a36bd85df3b12",
-      "bytes": 84428,
-      "voiceKey": "male_historian",
-      "badge": "George Cruikshank (1819)",
-      "updatedAt": "2026-11-23T23:07:27.541Z"
-    },
-    "lesson_4_sD": {
-      "hash": "912310a500945c5b",
-      "bytes": 158540,
-      "voiceKey": "female_historian",
-      "badge": "Address of the Manchester Female…",
-      "updatedAt": "2026-12-06T07:25:31.762Z"
-    },
     "lesson_1_sE": {
       "hash": "fc2c5cfb5e317df1",
       "bytes": 120140,
@@ -50,6 +36,20 @@
       "badge": "The Factory Act 1833",
       "updatedAt": "2026-11-23T23:11:16.081Z"
     },
+    "lesson_3_sB": {
+      "hash": "2bd16d9ffd3830f8",
+      "bytes": 149036,
+      "voiceKey": "male_historian",
+      "badge": "\"A Sanitary Remonstrance\" by 54…",
+      "updatedAt": "2026-12-06T07:25:17.535Z"
+    },
+    "lesson_3_sC": {
+      "hash": "9d1488027c51743a",
+      "bytes": 120908,
+      "voiceKey": "male_historian",
+      "badge": "Edwin Chadwick (1842)",
+      "updatedAt": "2026-11-23T23:07:27.169Z"
+    },
     "lesson_4_sA": {
       "hash": "4f951aeca3757521",
       "bytes": 150572,
@@ -57,7 +57,21 @@
       "badge": "Declaration of General Ned Ludd…",
       "updatedAt": "2026-11-23T23:11:17.374Z"
     },
+    "lesson_4_sB": {
+      "hash": "3d1a36bd85df3b12",
+      "bytes": 84428,
+      "voiceKey": "male_historian",
+      "badge": "George Cruikshank (1819)",
+      "updatedAt": "2026-11-23T23:07:27.541Z"
+    },
     "lesson_4_sC": {
+      "hash": "912310a500945c5b",
+      "bytes": 158540,
+      "voiceKey": "female_historian",
+      "badge": "Address of the Manchester Female…",
+      "updatedAt": "2026-12-06T07:25:31.762Z"
+    },
+    "lesson_4_sD": {
       "hash": "7c1d16e2e1000c75",
       "bytes": 53132,
       "voiceKey": "female_historian",
@@ -71,33 +85,19 @@
       "badge": "George Loveless (1834)",
       "updatedAt": "2026-11-23T23:11:18.287Z"
     },
-    "lesson_3_sB": {
-      "hash": "2bd16d9ffd3830f8",
-      "bytes": 149036,
-      "voiceKey": "male_historian",
-      "badge": "\"A Sanitary Remonstrance\" by 54…",
-      "updatedAt": "2026-12-06T07:25:17.535Z"
-    },
-    "lesson_3_sD": {
-      "hash": "9d1488027c51743a",
-      "bytes": 120908,
-      "voiceKey": "male_historian",
-      "badge": "Edwin Chadwick (1842)",
-      "updatedAt": "2026-11-23T23:07:27.169Z"
-    },
     "lesson_5_sB": {
-      "hash": "6828541da4103c74",
-      "bytes": 141740,
-      "voiceKey": "female_historian",
-      "badge": "William Cuffay’s Speech from the…",
-      "updatedAt": "2026-12-06T07:25:33.279Z"
-    },
-    "lesson_5_sD": {
       "hash": "d22192020a39859a",
       "bytes": 165836,
       "voiceKey": "female_historian",
       "badge": "Address of the Female Political…",
       "updatedAt": "2026-12-06T07:25:32.466Z"
+    },
+    "lesson_5_sD": {
+      "hash": "6828541da4103c74",
+      "bytes": 141740,
+      "voiceKey": "female_historian",
+      "badge": "William Cuffay’s Speech from the…",
+      "updatedAt": "2026-12-06T07:25:33.279Z"
     }
   }
 }

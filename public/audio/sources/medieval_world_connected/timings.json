@@ -1,65 +1,4 @@
 {
-  "l1_baghdad_cairo_cordoba_sA": {
-    "dur": 21.48,
-    "sentences": [
-      [
-        0.08,
-        13.34
-      ],
-      [
-        14.03,
-        21.12
-      ]
-    ]
-  },
-  "l1_baghdad_cairo_cordoba_sB": {
-    "dur": 13.98,
-    "sentences": [
-      [
-        0.08,
-        13.65
-      ]
-    ]
-  },
-  "l1_baghdad_cairo_cordoba_sC": {
-    "dur": 15.27,
-    "sentences": [
-      [
-        0.19,
-        3.71
-      ],
-      [
-        4.64,
-        10.17
-      ],
-      [
-        11.23,
-        14.98
-      ]
-    ]
-  },
-  "l1_baghdad_cairo_cordoba_sD": {
-    "dur": 17.09,
-    "sentences": [
-      [
-        0.27,
-        16.78
-      ]
-    ]
-  },
-  "l1_baghdad_cairo_cordoba_sE": {
-    "dur": 14.78,
-    "sentences": [
-      [
-        0.22,
-        6.1
-      ],
-      [
-        6.9,
-        14.48
-      ]
-    ]
-  },
   "l2_silk_roads_indian_ocean_sA": {
     "dur": 17.69,
     "sentences": [
@@ -382,6 +321,67 @@
       [
         0.08,
         19.36
+      ]
+    ]
+  },
+  "l1_baghdad_cairo_cordoba_sA": {
+    "dur": 13.98,
+    "sentences": [
+      [
+        0.08,
+        13.65
+      ]
+    ]
+  },
+  "l1_baghdad_cairo_cordoba_sB": {
+    "dur": 15.27,
+    "sentences": [
+      [
+        0.19,
+        3.71
+      ],
+      [
+        4.64,
+        10.17
+      ],
+      [
+        11.23,
+        14.98
+      ]
+    ]
+  },
+  "l1_baghdad_cairo_cordoba_sC": {
+    "dur": 17.09,
+    "sentences": [
+      [
+        0.27,
+        16.78
+      ]
+    ]
+  },
+  "l1_baghdad_cairo_cordoba_sD": {
+    "dur": 21.48,
+    "sentences": [
+      [
+        0.08,
+        13.34
+      ],
+      [
+        14.03,
+        21.12
+      ]
+    ]
+  },
+  "l1_baghdad_cairo_cordoba_sE": {
+    "dur": 14.78,
+    "sentences": [
+      [
+        0.22,
+        6.1
+      ],
+      [
+        6.9,
+        14.48
       ]
     ]
   }

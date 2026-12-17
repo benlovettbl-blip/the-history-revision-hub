@@ -704,29 +704,12 @@ export default {
                 "hinge_question": "How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
                 "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Hinge Question:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
               },
-              "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship."
+              "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
+              "target_stage": 1,
+              "evidential_move": "Proves Harold II’s Rapid Royal Coin Authority",
+              "story_bridge": "Backing up Stage 1’s rapid coronation by the Witan, this silver penny minted in London shows Harold Godwinson stamping his royal authority across England immediately."
             }
           ],
-          "source": {
-            "id": "medieval_england_l1_src_a",
-            "letter": "A",
-            "type": "visual",
-            "src": "/images/medieval_england/source_c_harold_godwinson_penny.jpg",
-            "image": "/images/medieval_england/source_c_harold_godwinson_penny.jpg",
-            "title": "Source A: Silver Penny of Harold II Godwinson Minted at London (1066)",
-            "caption": "Obverse of a silver penny of King Harold II (Yorkshire Museum YORYM 2000.1348), proclaiming his sovereign legitimacy as King of the English (PAX reverse).",
-            "author": "Royal Mint of London under King Harold II",
-            "date": "January–October 1066",
-            "question_badge": "MATERIAL CULTURE & LEGITIMACY",
-            "question": "How does this silver penny demonstrate King Harold Godwinson's administrative control and legitimacy across England in 1066?",
-            "model_answer": "The coin shows Harold crowned with the royal sceptre and the title 'Rex Anglorum', with 'PAX' (peace) on the reverse. Minting high-purity silver across nationwide royal mints within weeks proves that the Witan's election gave Harold immediate, highly organised administrative authority.",
-            "context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
-            "teacher_notes": {
-              "hinge_question": "How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
-              "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Hinge Question:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
-            },
-            "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship."
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 5 January 1066, England’s pious King **Edward the Confessor** died at Westminster after reigning for twenty-four years. Because he died childless with no direct heir, rival claimants immediately prepared to fight over the throne.</p><p class=\"prose-p\">In Anglo-Saxon England, a council of earls and bishops called the **Witan** held the constitutional right to elect the monarch. Hours after Edward’s burial in **Westminster Abbey**, the Witan made a swift choice. They crowned England’s wealthiest nobleman, **Harold Godwinson**, Earl of Wessex, as King Harold II.</p>",
           "concept_widget": {
             "layout": "matrix",
@@ -820,29 +803,12 @@ export default {
                 "hinge_question": "Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
                 "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Hinge Question:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
               },
-              "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death."
+              "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
+              "target_stage": 2,
+              "evidential_move": "Presents Norman Justification Over Harold’s Relic Oath",
+              "story_bridge": "Supporting Duke William’s claim in Stage 2, Bayeux Tapestry Scene 23 portrays Harold swearing a sacred oath over holy relics to back William’s throne bid."
             }
           ],
-          "source": {
-            "id": "medieval_england_l1_src_b",
-            "letter": "B",
-            "type": "visual",
-            "src": "/images/medieval_england/source_a_bayeux_harold_oath.jpg",
-            "image": "/images/medieval_england/source_a_bayeux_harold_oath.jpg",
-            "title": "Source B: Harold Swearing the Sacred Oath to William (Bayeux Tapestry Scene 23, c. 1070s)",
-            "caption": "The Bayeux Tapestry: Harold Godwinson touching two reliquaries to swear allegiance to Duke William of Normandy at Bayeux (Musée de la Tapisserie de Bayeux).",
-            "author": "Anglo-Saxon embroiderers commissioned by Bishop Odo of Bayeux",
-            "date": "c. 1070s",
-            "question_badge": "PROVENANCE & MOTIVE",
-            "question": "How does the creator of the Bayeux Tapestry use this scene to justify Duke William's invasion of England in 1066?",
-            "model_answer": "The embroidery depicts Harold swearing on sacred relics, framing his subsequent coronation as perjury. Commissioned by William's half-brother Odo, the scene provides divine legal justification for the Norman invasion by presenting William as the rightful avenger of a broken holy oath.",
-            "context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
-            "teacher_notes": {
-              "hinge_question": "Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
-              "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Hinge Question:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
-            },
-            "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death."
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery omen as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted Harold had sworn an oath on **holy relics** in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking warrior **Harald Hardrada** of Norway claimed the crown under an older royal pact. Facing two threats, Harold mobilised England’s armies at once.</p>"
         },
         {
@@ -871,32 +837,12 @@ export default {
               },
               "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
               "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
-              "studio_voice_label": "The Anglo-Saxon Chronicle (Manus…"
+              "studio_voice_label": "The Anglo-Saxon Chronicle (Manus…",
+              "target_stage": 3,
+              "evidential_move": "Records Heavy English Losses at Stamford Bridge",
+              "story_bridge": "Matching Stage 3’s account of the fierce Yorkshire clash, the Anglo-Saxon Chronicle reveals how victory over Hardrada’s Norse army drained Harold’s finest warriors."
             }
           ],
-          "source": {
-            "id": "medieval_england_l1_src_c",
-            "letter": "C",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "title": "Source C: The Anglo-Saxon Chronicle (Manuscript D) on the Battle of Stamford Bridge (September 1066)",
-            "caption": "Extract from the contemporary Anglo-Saxon Chronicle describing King Harold’s lightning march to Yorkshire and the slaughter of Harald Hardrada’s invading Norse army (British Library Cotton MS Tiberius B. IV).",
-            "author": "Contemporary Anglo-Saxon Monastic Chronicler",
-            "date": "1066",
-            "content": "Then came Harold king of the English upon them unawares beyond the bridge, and they joined battle together, and fought very stubbornly long into the day. There was Harald king of Norway slain, and Earl Tostig, and numberless men with them... The English had possession of the field of slaughter, and the king gave peace to Olaf the king of Norway’s son, and their bishop, and all those who were left in the ships.",
-            "question_badge": "MILITARY SACRIFICE & TACTICAL ATTRITION",
-            "question": "Using the chronicler's phrases 'fought very stubbornly long into the day' and 'the field of slaughter', how can we infer that Harold's total victory at Stamford Bridge also weakened his army before Hastings?",
-            "model_answer": "Although the English surprised the Norse army, killed Harald Hardrada and Earl Tostig, and spared only those left in the ships, the phrase 'fought very stubbornly long into the day' shows the battle was bitterly contested. Winning possession of 'the field of slaughter' cost Harold many veteran housecarls right before he had to force-march south to face William in Sussex.",
-            "context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
-            "teacher_notes": {
-              "hinge_question": "Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
-              "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Hinge Question:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
-            },
-            "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
-            "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
-            "studio_voice_label": "The Anglo-Saxon Chronicle (Manus…"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In September 1066, Viking king **Harald Hardrada** landed **300 longships** along the Yorkshire coast. Moving fast, King Harold marched his English army **190 miles** north from London in just four days. On 25 September, he caught the unarmoured Vikings resting in warm sunshine at **Stamford Bridge**.</p><p class=\"prose-p\">After fierce fighting, Hardrada fell with an arrow through the throat, and only 24 longships were needed to carry the survivors home. Yet heavy losses in Yorkshire weakened Harold’s best warriors. Worse still, southern shores lay unguarded when Duke William landed unopposed at **Pevensey Bay** days later.</p>",
           "image": "/images/medieval_england/maps/med7_map_l1_1066_invasions_stamford_hastings.svg",
           "image_alt": "KS3 Year 7 historical GIS map of the 1066 invasions, Stamford Bridge, and the Battle of Hastings showing unpartitioned Britain and Ireland, Harald Hardrada’s Viking fleet from Norway, King Harold’s forced marches, and Duke William’s crossing from Normandy to Pevensey Bay and Senlac Hill",
@@ -1052,6 +998,13 @@ export default {
           "image_alt": "Bayeux Tapestry Scene 52 embroidery showing Norman mail-clad cavalry knights on warhorses charging with couched lances and kite shields against the tightly locked Anglo-Saxon shield wall and battleaxe housecarls",
           "caption": "Bayeux Tapestry Scene 52 (c. 1070s, Musée de la Tapisserie de Bayeux): Mail-clad Norman cavalry knights charge uphill with lances and kite shields into King Harold’s tightly locked Anglo-Saxon shield wall and two-handed battleaxes on Senlac Hill (14 October 1066).",
           "isReversed": true,
+          "sources": [],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Without resting his exhausted troops in London, Harold force-marched his mud-splattered army 250 miles south to Sussex. On the morning of 14 October 1066, he formed a dense, interlocking **shield wall** across **Senlac Hill** near Hastings. Foot soldiers locked their round wooden shields shoulder to shoulder along the steep ridge.</p><p class=\"prose-p\">Elite bodyguards called **housecarls** swung heavy two-handed battleaxes in the front rank alongside peasant fighters of the **fyrd**. For five grim hours the Saxon line held firm. Norman horsemen lost speed charging uphill, and overlapping wooden shields blocked volleys of arrows.</p>"
+        },
+        {
+          "act": 5,
+          "title": "The Feigned Retreat and Anglo-Saxon Defeat (October 1066)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> When troops panicked below **Senlac Hill**, Duke William pushed back his iron helmet to show his knights he still lived. Spotting Saxons chasing fleeing riders, William ordered clever **feigned retreats**. Norman horsemen charged uphill and pretended to flee, luring fyrd fighters down onto flat ground.</p><p class=\"prose-p\">Each time Saxons left the ridge, Norman cavalry wheeled round to surround and cut them down. As dusk fell, King Harold was killed, traditionally **struck in the eye** with an arrow. Crowned on Christmas Day 1066 at Westminster, William now ruled a conquered kingdom.</p>",
           "sources": [
             {
               "id": "medieval_england_l1_src_d",
@@ -1074,39 +1027,11 @@ export default {
               "text": "“Receiving the fatal arrow from a distance, he yielded to death. One of the soldiers with a sword gashed his thigh, as he lay prostrate; for which shameful and cowardly action, he was branded with ignominy by William, and dismissed from the army. He sent the body of Harold to his mother, who begged it, unransomed; though she proffered large sums by her messengers. She buried it, when thus obtained, at Waltham; a church which he had built at his own expense, in honour of the Holy Cross, and had endowed for canons.”",
               "citation": "William of Malmesbury, Gesta Regum Anglorum (c. 1125), trans. J. A. Giles (London: Henry G. Bohn, 1847), p. 277; Internet Archive (Public Domain).",
               "studio_audio": "/audio/sources/medieval_england/lesson_1_sD.mp3",
-              "studio_voice_label": "William of Malmesbury on Gytha B…"
-            }
-          ],
-          "source": {
-            "id": "medieval_england_l1_src_d",
-            "letter": "D",
-            "type": "written",
-            "title": "Source D (Battlefield Aftermath): William of Malmesbury on Gytha Begging for Harold’s Body (c. 1125)",
-            "caption": "Twelfth-century chronicler William of Malmesbury recording the mutilation of King Harold’s corpse and his mother Gytha’s desperate appeal to bury her son at Waltham Abbey.",
-            "author": "William of Malmesbury (Anglo-Norman Chronicler)",
-            "date": "c. 1125",
-            "question_badge": "Perspective & Voice",
-            "question": "What does William of Malmesbury’s account of King Harold’s body and his mother Gytha reveal about the human reality of 1066?",
-            "model_answer": "It exposes both the brutal violence of hand-to-hand fighting—including a knight slashing Harold’s dead body—and the deep grief of Anglo-Saxon women left to beg for their dead relatives. Even a wealthy noblewoman like Gytha had to plead with the conqueror to bury her son.",
-            "context": "After the bloody shield-wall fighting at Hastings on 14 October 1066, King Harold’s mother Gytha sent messengers offering Harold’s weight in gold to recover his mutilated body for Christian burial.",
-            "teacher_notes": {
-              "source_context": "Replacing a third Bayeux Tapestry plate with William of Malmesbury introduces Gytha Thorkelsdóttir’s grief and shows that Norman and English chroniclers remembered the aftermath of Hastings very differently from triumphant embroidery. **Class Discussion:** Why did Duke William punish the soldier who slashed Harold’s body, yet still keep a firm grip on how Harold was buried?",
-              "hinge_question": "Why did Duke William punish the soldier who slashed Harold’s body, yet still keep a firm grip on how Harold was buried?"
+              "studio_voice_label": "William of Malmesbury on Gytha B…",
+              "target_stage": 5,
+              "evidential_move": "Reveals Battlefield Brutality and Gytha’s Burial Plea",
+              "story_bridge": "Following Stage 5’s account of Harold’s death, William of Malmesbury records how the king’s grieving mother Gytha begged William to return her son’s mutilated corpse."
             },
-            "source_context": "Replacing a third Bayeux Tapestry plate with William of Malmesbury introduces Gytha Thorkelsdóttir’s grief and shows that Norman and English chroniclers remembered the aftermath of Hastings very differently from triumphant embroidery.",
-            "content": "“Receiving the fatal arrow from a distance, he yielded to death. One of the soldiers with a sword gashed his thigh, as he lay prostrate; for which shameful and cowardly action, he was branded with ignominy by William, and dismissed from the army. He sent the body of Harold to his mother, who begged it, unransomed; though she proffered large sums by her messengers. She buried it, when thus obtained, at Waltham; a church which he had built at his own expense, in honour of the Holy Cross, and had endowed for canons.”",
-            "text": "“Receiving the fatal arrow from a distance, he yielded to death. One of the soldiers with a sword gashed his thigh, as he lay prostrate; for which shameful and cowardly action, he was branded with ignominy by William, and dismissed from the army. He sent the body of Harold to his mother, who begged it, unransomed; though she proffered large sums by her messengers. She buried it, when thus obtained, at Waltham; a church which he had built at his own expense, in honour of the Holy Cross, and had endowed for canons.”",
-            "citation": "William of Malmesbury, Gesta Regum Anglorum (c. 1125), trans. J. A. Giles (London: Henry G. Bohn, 1847), p. 277; Internet Archive (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_1_sD.mp3",
-            "studio_voice_label": "William of Malmesbury on Gytha B…"
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Without resting his exhausted troops in London, Harold force-marched his mud-splattered army 250 miles south to Sussex. On the morning of 14 October 1066, he formed a dense, interlocking **shield wall** across **Senlac Hill** near Hastings. Foot soldiers locked their round wooden shields shoulder to shoulder along the steep ridge.</p><p class=\"prose-p\">Elite bodyguards called **housecarls** swung heavy two-handed battleaxes in the front rank alongside peasant fighters of the **fyrd**. For five grim hours the Saxon line held firm. Norman horsemen lost speed charging uphill, and overlapping wooden shields blocked volleys of arrows.</p>"
-        },
-        {
-          "act": 5,
-          "title": "The Feigned Retreat and Anglo-Saxon Defeat (October 1066)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> When troops panicked below **Senlac Hill**, Duke William pushed back his iron helmet to show his knights he still lived. Spotting Saxons chasing fleeing riders, William ordered clever **feigned retreats**. Norman horsemen charged uphill and pretended to flee, luring fyrd fighters down onto flat ground.</p><p class=\"prose-p\">Each time Saxons left the ridge, Norman cavalry wheeled round to surround and cut them down. As dusk fell, King Harold was killed, traditionally **struck in the eye** with an arrow. Crowned on Christmas Day 1066 at Westminster, William now ruled a conquered kingdom.</p>",
-          "sources": [
             {
               "id": "medieval_england_l1_src_e",
               "letter": "E",
@@ -1126,34 +1051,17 @@ export default {
                 "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
               },
               "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
-              "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe"
+              "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe",
+              "target_stage": 5,
+              "evidential_move": "Depicts King Harold’s Fatal Fall at Hastings",
+              "story_bridge": "Visualising the decisive collapse at dusk in Stage 5, Bayeux Scene 57 stitches the famous Latin caption declaring King Harold slain beside an arrow-struck warrior."
             }
           ],
-          "source": {
-            "id": "medieval_england_l1_src_e",
-            "letter": "E",
-            "type": "visual",
-            "src": "/images/ks3_med7/med7_l1_s4_bayeux_harold_death_scene57.jpg",
-            "image": "/images/ks3_med7/med7_l1_s4_bayeux_harold_death_scene57.jpg",
-            "title": "Source E: The Death of King Harold at Hastings (Bayeux Tapestry Scene 57, c. 1070s)",
-            "caption": "The Bayeux Tapestry Scene 57 (Hic Harold Rex Interfectus Est — \"Here King Harold Has Been Slain\", c. 1070s, Musée de la Tapisserie de Bayeux): Depicting the fatal arrow-in-the-eye tradition and sword blow that killed King Harold II on Senlac Hill.",
-            "author": "Anglo-Saxon embroiderers commissioned by Bishop Odo of Bayeux",
-            "date": "c. 1070s",
-            "question_badge": "DECISIVE TURNING POINT",
-            "question": "How do the Latin inscription ('HAROLD REX INTERFECTVS EST') and the two figures beneath it — one pulling an arrow from his eye and another struck down by a mounted knight — help explain why English resistance collapsed at Hastings?",
-            "model_answer": "The inscription 'HAROLD REX INTERFECTVS EST' ('King Harold is slain') highlights the king's death beside two dramatic scenes of fatal wounds: an arrow to the eye and a Norman cavalry sword blow. Because Anglo-Saxon command depended on the king's presence, his fall shattered the shield wall's morale, causing the fyrd levies to flee while only his royal housecarls fought on to the end.",
-            "context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
-            "teacher_notes": {
-              "hinge_question": "If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?",
-              "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
-            },
-            "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
-            "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> When troops panicked below **Senlac Hill**, Duke William pushed back his iron helmet to show his knights he still lived. Spotting Saxons chasing fleeing riders, William ordered clever **feigned retreats**. Norman horsemen charged uphill and pretended to flee, luring fyrd fighters down onto flat ground.</p><p class=\"prose-p\">Each time Saxons left the ridge, Norman cavalry wheeled round to surround and cut them down. As dusk fell, King Harold was killed, traditionally **struck in the eye** with an arrow. Crowned on Christmas Day 1066 at Westminster, William now ruled a conquered kingdom.</p>",
           "image": "/images/ks3_med7/med7_l1_b4_battle_abbey_gatehouse_hastings.jpg",
           "image_alt": "Crenellated fourteenth-century stone gatehouse of Battle Abbey rising above the medieval courtyard at Battle near Hastings in East Sussex",
-          "caption": "The fortified stone gatehouse of Battle Abbey at Battle near Hastings, East Sussex: Founded by William the Conqueror on the Senlac Hill ridge where Norman feigned retreats broke the Saxon shield wall and King Harold fell on 14 October 1066."
+          "caption": "The fortified stone gatehouse of Battle Abbey at Battle near Hastings, East Sussex: Founded by William the Conqueror on the Senlac Hill ridge where Norman feigned retreats broke the Saxon shield wall and King Harold fell on 14 October 1066.",
+          "pair_bridge": "Bayeux death tapestry vs Gytha’s burial plea"
         }
       ],
       "tasks": [
@@ -1684,7 +1592,10 @@ export default {
             "hinge_question": "How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
             "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Hinge Question:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
           },
-          "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship."
+          "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
+          "target_stage": 1,
+          "evidential_move": "Proves Harold II’s Rapid Royal Coin Authority",
+          "story_bridge": "Backing up Stage 1’s rapid coronation by the Witan, this silver penny minted in London shows Harold Godwinson stamping his royal authority across England immediately."
         },
         {
           "id": "medieval_england_l1_src_b",
@@ -1704,7 +1615,10 @@ export default {
             "hinge_question": "Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
             "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Hinge Question:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
           },
-          "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death."
+          "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
+          "target_stage": 2,
+          "evidential_move": "Presents Norman Justification Over Harold’s Relic Oath",
+          "story_bridge": "Supporting Duke William’s claim in Stage 2, Bayeux Tapestry Scene 23 portrays Harold swearing a sacred oath over holy relics to back William’s throne bid."
         },
         {
           "id": "medieval_england_l1_src_c",
@@ -1727,7 +1641,10 @@ export default {
           },
           "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
           "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle (Manus…"
+          "studio_voice_label": "The Anglo-Saxon Chronicle (Manus…",
+          "target_stage": 3,
+          "evidential_move": "Records Heavy English Losses at Stamford Bridge",
+          "story_bridge": "Matching Stage 3’s account of the fierce Yorkshire clash, the Anglo-Saxon Chronicle reveals how victory over Hardrada’s Norse army drained Harold’s finest warriors."
         },
         {
           "id": "medieval_england_l1_src_d",
@@ -1750,7 +1667,10 @@ export default {
           "text": "“Receiving the fatal arrow from a distance, he yielded to death. One of the soldiers with a sword gashed his thigh, as he lay prostrate; for which shameful and cowardly action, he was branded with ignominy by William, and dismissed from the army. He sent the body of Harold to his mother, who begged it, unransomed; though she proffered large sums by her messengers. She buried it, when thus obtained, at Waltham; a church which he had built at his own expense, in honour of the Holy Cross, and had endowed for canons.”",
           "citation": "William of Malmesbury, Gesta Regum Anglorum (c. 1125), trans. J. A. Giles (London: Henry G. Bohn, 1847), p. 277; Internet Archive (Public Domain).",
           "studio_audio": "/audio/sources/medieval_england/lesson_1_sD.mp3",
-          "studio_voice_label": "William of Malmesbury on Gytha B…"
+          "studio_voice_label": "William of Malmesbury on Gytha B…",
+          "target_stage": 5,
+          "evidential_move": "Reveals Battlefield Brutality and Gytha’s Burial Plea",
+          "story_bridge": "Following Stage 5’s account of Harold’s death, William of Malmesbury records how the king’s grieving mother Gytha begged William to return her son’s mutilated corpse."
         },
         {
           "id": "medieval_england_l1_src_e",
@@ -1771,7 +1691,10 @@ export default {
             "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
           },
           "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
-          "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe"
+          "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe",
+          "target_stage": 5,
+          "evidential_move": "Depicts King Harold’s Fatal Fall at Hastings",
+          "story_bridge": "Visualising the decisive collapse at dusk in Stage 5, Bayeux Scene 57 stitches the famous Latin caption declaring King Harold slain beside an arrow-struck warrior."
         }
       ],
       "quiz": [
@@ -2727,30 +2650,13 @@ export default {
                 "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
                 "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
               },
-              "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance."
+              "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
+              "target_stage": 1,
+              "evidential_move": "Diagrams How Timber Earthworks Controlled English Roads",
+              "story_bridge": "Matching Stage 1’s account of fast timber strongholds, this earthwork plan of Berkhamsted Castle shows the steep motte mound and ditched bailey that sheltered Norman horsemen."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced grave danger across England. He needed strongholds to let fewer than **10,000 soldiers** control two million hostile Anglo-Saxons. Using forced Saxon labour, Norman builders raised over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, called a **motte**, rose up to ten metres high beneath a wooden watchtower overlooking roads and rivers. Below the mound, a ditched and fenced courtyard called a **bailey** sheltered horsemen ready to crush local unrest.</p>",
-          "source": {
-            "id": "medieval_england_l2_src_a",
-            "letter": "A",
-            "type": "visual",
-            "src": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
-            "image": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
-            "title": "Source A: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
-            "caption": "Earthwork plan and ditch profile of Berkhamsted Castle, Hertfordshire (Historic England / RCHME), founded by William immediately following Hastings to encircle London.",
-            "author": "Norman military engineers under Robert, Count of Mortain",
-            "date": "c. 1066–1070",
-            "question_badge": "MILITARY ARCHITECTURE & CONTROL",
-            "question": "How did the design of motte-and-bailey castles like Berkhamsted enable small Norman garrisons to dominate hostile populations?",
-            "model_answer": "The elevated earthen motte provided an unassailable defensive strongpoint with 360-degree surveillance over surrounding river valleys and roads. Its concentric ditch and palisaded bailey could shelter mounted cavalry, allowing a tiny force of 30 knights to strike against local rebellions.",
-            "context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
-            "teacher_notes": {
-              "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
-              "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
-            },
-            "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance."
-          }
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced grave danger across England. He needed strongholds to let fewer than **10,000 soldiers** control two million hostile Anglo-Saxons. Using forced Saxon labour, Norman builders raised over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, called a **motte**, rose up to ten metres high beneath a wooden watchtower overlooking roads and rivers. Below the mound, a ditched and fenced courtyard called a **bailey** sheltered horsemen ready to crush local unrest.</p>"
         },
         {
           "id": "block_2",
@@ -2782,7 +2688,38 @@ export default {
               "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
               "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain).",
               "studio_audio": "/audio/sources/medieval_england/lesson_2_sB.mp3",
-              "studio_voice_label": "Orderic Vitalis on the Harrying…"
+              "studio_voice_label": "Orderic Vitalis on the Harrying…",
+              "target_stage": 2,
+              "evidential_move": "Condemns William’s Deliberate Winter Famine in Yorkshire",
+              "story_bridge": "Directly cited in Stage 2, Anglo-Norman monk Orderic Vitalis puts a dramatic deathbed confession in William’s mouth over burning northern crops and starving families."
+            },
+            {
+              "id": "medieval_england_l2_src_c",
+              "letter": "C",
+              "type": "written",
+              "src": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
+              "image": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
+              "title": "Source C: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
+              "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
+              "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
+              "caption": "Opening folio (f. 1r) of the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636), beginning with an illuminated 'B' ('Brittene igland...') and bearing Archbishop William Laud's 1638 ownership inscription at the foot.",
+              "author": "Anglo-Saxon monastic scribe at Peterborough Abbey",
+              "date": "c. 1121",
+              "question_badge": "SYSTEMATIC ATROCITY & FEUDAL TERROR",
+              "question": "From the chronicler's complaint that William let his lands 'on the hardest terms' and 'took no notice' when rich and poor protested, how can we tell that Norman rule relied on financial pressure and fear as well as castles?",
+              "model_answer": "The chronicler shows that William combined physical intimidation — building castles and 'sorely oppressing' ordinary people — with ruthless taxation, letting reeves extort money from the poor. Because he ignored complaints from both 'rich' and 'poor', subjects learned they had to obey the king's will completely just to keep their lands, goods, or lives.",
+              "context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
+              "teacher_notes": {
+                "hinge_question": "Did William view the Harrying of the North as military necessity or personal vengeance?",
+                "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths."
+              },
+              "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
+              "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
+              "studio_voice_label": "The Peterborough Chronicle on th…",
+              "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud",
+              "target_stage": 2,
+              "evidential_move": "Details Castle Building and Crushing Royal Extortion",
+              "story_bridge": "Broadening Stage 2’s view of Norman repression beyond Yorkshire, the native Peterborough Chronicle links William’s castle blitz with relentless gold taxes and poor villagers’ fear."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber castles alone could not stop northern defiance against Norman rule. In 1069, English rebels and Danish allies captured **York** and slaughtered its entire Norman garrison. Marching north in winter 1069–1070, King William ordered the brutal **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Avoiding open battle, Norman troops burned barns and crops, killed farm animals, smashed ploughs, and salted the soil. Chronicler **Orderic Vitalis** wrote that over **100,000 civilians** starved to death in the deliberate winter famine. Hunger broke northern resistance for generations.</p>",
@@ -2927,29 +2864,7 @@ export default {
               }
             ]
           },
-          "source": {
-            "id": "medieval_england_l2_src_b",
-            "letter": "B",
-            "type": "written",
-            "title": "Source B (Chronicle Account): Orderic Vitalis on the Harrying of the North (c. 1115–1141)",
-            "caption": "Anglo-Norman monk Orderic Vitalis imagining King William’s deathbed confession over the scorched-earth Harrying of the North (1069–1070).",
-            "author": "Orderic Vitalis (Anglo-Norman Chronicler)",
-            "date": "c. 1115–1141",
-            "question_badge": "Reliability & Provenance",
-            "question": "Why did William the Conqueror destroy farm tools, grain, and cattle in northern England, and why must historians read Orderic’s \"confession\" carefully?",
-            "model_answer": "William burned crops, tools, and livestock to cause winter famine and permanently crush northern rebellion. However, because Orderic Vitalis wrote decades later and hated the cruelty of the Harrying, he likely invented the exact deathbed speech to express moral shock rather than quoting William word for word.",
-            "context": "Orderic Vitalis was born in Shropshire to a Norman father and an English mother. Writing a generation after the Harrying of the North, he put this dramatic deathbed confession into William the Conqueror’s mouth to condemn the deliberate starvation of northern families; \"chattels\" meant personal tools, stores, and livestock.",
-            "teacher_notes": {
-              "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
-              "hinge_question": "Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?"
-            },
-            "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing.",
-            "content": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
-            "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
-            "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_2_sB.mp3",
-            "studio_voice_label": "Orderic Vitalis on the Harrying…"
-          }
+          "pair_bridge": "Orderic’s moral confession vs Peterborough’s tax chronicle"
         },
         {
           "id": "block_3",
@@ -2960,59 +2875,8 @@ export default {
           "image_alt": "Towering twelfth-century four-storey grey limestone Norman Great Keep of Portchester Castle rising inside third-century Roman flint curtain walls beside Portsmouth Harbour",
           "caption": "The four-storey twelfth-century Norman limestone Great Keep at Portchester Castle, Hampshire: Built inside massive Roman shore-fort walls overlooking Portsmouth Harbour to secure royal supply lines to Normandy and project permanent Norman authority.",
           "theme_heading": "Stone Keeps and Portchester Castle (1070–1100)",
-          "sources": [
-            {
-              "id": "medieval_england_l2_src_c",
-              "letter": "C",
-              "type": "written",
-              "src": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-              "image": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-              "title": "Source C: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
-              "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
-              "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
-              "caption": "Opening folio (f. 1r) of the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636), beginning with an illuminated 'B' ('Brittene igland...') and bearing Archbishop William Laud's 1638 ownership inscription at the foot.",
-              "author": "Anglo-Saxon monastic scribe at Peterborough Abbey",
-              "date": "c. 1121",
-              "question_badge": "SYSTEMATIC ATROCITY & FEUDAL TERROR",
-              "question": "From the chronicler's complaint that William let his lands 'on the hardest terms' and 'took no notice' when rich and poor protested, how can we tell that Norman rule relied on financial pressure and fear as well as castles?",
-              "model_answer": "The chronicler shows that William combined physical intimidation — building castles and 'sorely oppressing' ordinary people — with ruthless taxation, letting reeves extort money from the poor. Because he ignored complaints from both 'rich' and 'poor', subjects learned they had to obey the king's will completely just to keep their lands, goods, or lives.",
-              "context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
-              "teacher_notes": {
-                "hinge_question": "Did William view the Harrying of the North as military necessity or personal vengeance?",
-                "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths."
-              },
-              "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
-              "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
-              "studio_voice_label": "The Peterborough Chronicle on th…",
-              "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud"
-            }
-          ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>",
-          "source": {
-            "id": "medieval_england_l2_src_c",
-            "letter": "C",
-            "type": "written",
-            "src": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-            "image": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-            "title": "Source C: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
-            "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
-            "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
-            "caption": "Opening folio (f. 1r) of the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636), beginning with an illuminated 'B' ('Brittene igland...') and bearing Archbishop William Laud's 1638 ownership inscription at the foot.",
-            "author": "Anglo-Saxon monastic scribe at Peterborough Abbey",
-            "date": "c. 1121",
-            "question_badge": "SYSTEMATIC ATROCITY & FEUDAL TERROR",
-            "question": "From the chronicler's complaint that William let his lands 'on the hardest terms' and 'took no notice' when rich and poor protested, how can we tell that Norman rule relied on financial pressure and fear as well as castles?",
-            "model_answer": "The chronicler shows that William combined physical intimidation — building castles and 'sorely oppressing' ordinary people — with ruthless taxation, letting reeves extort money from the poor. Because he ignored complaints from both 'rich' and 'poor', subjects learned they had to obey the king's will completely just to keep their lands, goods, or lives.",
-            "context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
-            "teacher_notes": {
-              "hinge_question": "Did William view the Harrying of the North as military necessity or personal vengeance?",
-              "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths."
-            },
-            "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
-            "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
-            "studio_voice_label": "The Peterborough Chronicle on th…",
-            "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud"
-          }
+          "sources": [],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>"
         },
         {
           "id": "block_4",
@@ -3042,32 +2906,14 @@ export default {
                 "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire."
               },
               "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
-              "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals"
+              "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals",
+              "target_stage": 4,
+              "evidential_move": "Quantifies Royal Taxes From 1066 to 1086",
+              "story_bridge": "Illustrating Stage 4’s nationwide 1086 tax audit, this Great Domesday Book transcript compares pre-Conquest values against 1086 ploughs, villagers, mills, and woodland."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
-          "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg",
-          "source": {
-            "id": "medieval_england_l2_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/medieval_england/source_b_great_domesday_book.jpg",
-            "image": "/images/medieval_england/source_b_great_domesday_book.jpg",
-            "title": "Source D: Great Domesday Book Folio: Survey of the King's Manors (1086)",
-            "caption": "18th-century printed record-type transcript of Great Domesday Book (Surrey entries for Croydon and Cheam, originally The National Archives E 31/2/2), listing Archbishop Lanfranc's hides, ploughs, villeins, church, mill, woodland, and 'T.R.E.' vs 'Modo' tax values.",
-            "author": "Royal Commissioners and Scribes of William the Conqueror",
-            "date": "1086",
-            "question_badge": "ADMINISTRATIVE SURVEILLANCE & REVENUE",
-            "question": "Looking at the repeated comparisons between 'T.R.E.' (King Edward's time) and 'Modo' (1086), along with the exact counts of ploughs, villagers, mills, and woodland on Archbishop Lanfranc's estates, how did Domesday cement Norman control?",
-            "model_answer": "By recording every asset — from 48 villeins, a mill worth 5 shillings, and woodland for 200 pigs at Croydon to rising valuations like 12 pounds 'T.R.E.' jumping to 27 pounds 'Modo' — royal clerks left no taxable resource uncounted. Listing Archbishop Lanfranc as tenant-in-chief also proved on paper that English land now belonged to Norman lords held directly from the king.",
-            "context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record.",
-            "teacher_notes": {
-              "hinge_question": "Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?",
-              "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire."
-            },
-            "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
-            "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals"
-          }
+          "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg"
         },
         {
           "id": "block_5",
@@ -3097,7 +2943,10 @@ export default {
               "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
               "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain).",
               "studio_audio": "/audio/sources/medieval_england/lesson_2_sE.mp3",
-              "studio_voice_label": "The Land Rights of Asa of Yorksh…"
+              "studio_voice_label": "The Land Rights of Asa of Yorksh…",
+              "target_stage": 5,
+              "evidential_move": "Exposes Norman Seizure of English Women’s Land",
+              "story_bridge": "Proving Stage 5’s massive transfer of farmland to Norman barons, this Yorkshire Domesday entry shows how William Malet seized independent Anglo-Saxon landholder Asa’s estate."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
@@ -3136,29 +2985,6 @@ export default {
               }
             ],
             "discussion_prompt": "Why did owning all English land make William far safer than wooden castles alone?"
-          },
-          "source": {
-            "id": "medieval_england_l2_src_e",
-            "letter": "E",
-            "type": "written",
-            "title": "Source E (Domesday Legal Plea): The Land Rights of Asa of Yorkshire (1086)",
-            "caption": "Entry in the 1086 Yorkshire Domesday Book recording how Anglo-Saxon landholder Asa kept independent ownership of her estate from her husband—before Norman lord William Malet seized it.",
-            "author": "Domesday Book Jurors (Yorkshire Folios)",
-            "date": "1086",
-            "question_badge": "Source Inference",
-            "question": "What does Asa’s Domesday entry reveal about both Anglo-Saxon women’s rights and how the Norman Conquest changed land ownership?",
-            "model_answer": "It shows that before 1066 an Anglo-Saxon woman like Asa could hold and keep her own land completely free from her husband’s control. Yet despite her strong legal claim, a powerful Norman lord seized all of her land after the Conquest.",
-            "context": "Before 1066, Anglo-Saxon women could own, manage, and keep land independently of their husbands. After the Norman Conquest, new Norman lords took over almost every English estate, leaving local jurors to record what had been seized in Domesday Book.",
-            "teacher_notes": {
-              "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?",
-              "hinge_question": "How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
-            },
-            "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft.",
-            "content": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
-            "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
-            "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_2_sE.mp3",
-            "studio_voice_label": "The Land Rights of Asa of Yorksh…"
           }
         }
       ],
@@ -3728,7 +3554,10 @@ export default {
             "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
             "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
           },
-          "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance."
+          "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
+          "target_stage": 1,
+          "evidential_move": "Diagrams How Timber Earthworks Controlled English Roads",
+          "story_bridge": "Matching Stage 1’s account of fast timber strongholds, this earthwork plan of Berkhamsted Castle shows the steep motte mound and ditched bailey that sheltered Norman horsemen."
         },
         {
           "id": "medieval_england_l2_src_b",
@@ -3751,7 +3580,10 @@ export default {
           "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
           "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain).",
           "studio_audio": "/audio/sources/medieval_england/lesson_2_sB.mp3",
-          "studio_voice_label": "Orderic Vitalis on the Harrying…"
+          "studio_voice_label": "Orderic Vitalis on the Harrying…",
+          "target_stage": 2,
+          "evidential_move": "Condemns William’s Deliberate Winter Famine in Yorkshire",
+          "story_bridge": "Directly cited in Stage 2, Anglo-Norman monk Orderic Vitalis puts a dramatic deathbed confession in William’s mouth over burning northern crops and starving families."
         },
         {
           "id": "medieval_england_l2_src_c",
@@ -3776,7 +3608,10 @@ export default {
           "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
           "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
           "studio_voice_label": "The Peterborough Chronicle on th…",
-          "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud"
+          "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud",
+          "target_stage": 2,
+          "evidential_move": "Details Castle Building and Crushing Royal Extortion",
+          "story_bridge": "Broadening Stage 2’s view of Norman repression beyond Yorkshire, the native Peterborough Chronicle links William’s castle blitz with relentless gold taxes and poor villagers’ fear."
         },
         {
           "id": "medieval_england_l2_src_d",
@@ -3797,7 +3632,10 @@ export default {
             "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire."
           },
           "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
-          "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals"
+          "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals",
+          "target_stage": 4,
+          "evidential_move": "Quantifies Royal Taxes From 1066 to 1086",
+          "story_bridge": "Illustrating Stage 4’s nationwide 1086 tax audit, this Great Domesday Book transcript compares pre-Conquest values against 1086 ploughs, villagers, mills, and woodland."
         },
         {
           "id": "medieval_england_l2_src_e",
@@ -3820,7 +3658,10 @@ export default {
           "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
           "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain).",
           "studio_audio": "/audio/sources/medieval_england/lesson_2_sE.mp3",
-          "studio_voice_label": "The Land Rights of Asa of Yorksh…"
+          "studio_voice_label": "The Land Rights of Asa of Yorksh…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Norman Seizure of English Women’s Land",
+          "story_bridge": "Proving Stage 5’s massive transfer of farmland to Norman barons, this Yorkshire Domesday entry shows how William Malet seized independent Anglo-Saxon landholder Asa’s estate."
         }
       ],
       "quiz": [
@@ -4726,50 +4567,9 @@ export default {
           "image_alt": "Thirteenth-century illuminated manuscript miniature from The Becket Leaves (BL Loan MS 88 f. 2v) showing crowned Kings Henry II and Louis VII on horseback on the left confronting mitred Archbishop Thomas Becket on horseback on the right",
           "caption": "The Becket Leaves (c. 1220–1240, British Library Loan MS 88, f. 2v): Thirteenth-century illumination depicting crowned King Henry II (left) confronting his former friend and Chancellor, Archbishop Thomas Becket (right).",
           "theme_heading": "Worldly Chancellor to Archbishop (1154–1162)",
-          "sources": [
-            {
-              "id": "medieval_england_l3_src_a",
-              "letter": "A",
-              "type": "visual",
-              "src": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
-              "image": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
-              "title": "Source A: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
-              "caption": "Vellum illumination from the Becket Leaves (British Library Loan MS 88): Thomas Becket displays a sealed book beside clerical witnesses (left) while decrees are presented before two crowned kings, Henry II and Young King Henry (right).",
-              "author": "English Court Illuminator",
-              "date": "c. 1220–1240",
-              "question_badge": "SPIRITUAL PRESSURE & PAPAL WEAPONS",
-              "question": "How did Becket's use of excommunication in Source A challenge the foundational authority of the English Crown?",
-              "model_answer": "Excommunication spiritually cut off royal officials from the sacraments and Christian community, damning their souls and forbidding subjects from obeying them. By deploying this supreme papal weapon against Henry's loyal bishops and councillors, Becket proved spiritual authority claimed supremacy over temporal law.",
-              "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
-              "teacher_notes": {
-                "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
-                "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
-              },
-              "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry."
-            }
-          ],
+          "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, the energetic young **King Henry II** appointed his close hunting and drinking friend, **Thomas Becket**, as **Lord Chancellor** of England. Wearing fine silk robes, hosting lavish feasts, and enforcing royal orders ruthlessly, the London merchant’s son proved himself the king’s most trusted minister.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice inside England. After **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped an easy puppet would unite Church and Crown under royal control.</p>",
-          "image": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg",
-          "source": {
-            "id": "medieval_england_l3_src_a",
-            "letter": "A",
-            "type": "visual",
-            "src": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
-            "image": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
-            "title": "Source A: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
-            "caption": "Vellum illumination from the Becket Leaves (British Library Loan MS 88): Thomas Becket displays a sealed book beside clerical witnesses (left) while decrees are presented before two crowned kings, Henry II and Young King Henry (right).",
-            "author": "English Court Illuminator",
-            "date": "c. 1220–1240",
-            "question_badge": "SPIRITUAL PRESSURE & PAPAL WEAPONS",
-            "question": "How did Becket's use of excommunication in Source A challenge the foundational authority of the English Crown?",
-            "model_answer": "Excommunication spiritually cut off royal officials from the sacraments and Christian community, damning their souls and forbidding subjects from obeying them. By deploying this supreme papal weapon against Henry's loyal bishops and councillors, Becket proved spiritual authority claimed supremacy over temporal law.",
-            "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
-            "teacher_notes": {
-              "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
-              "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
-            },
-            "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry."
-          }
+          "image": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg"
         },
         {
           "id": "block_2",
@@ -4782,12 +4582,12 @@ export default {
           "theme_heading": "Becket’s Metamorphosis and Spiritual Allegiance (1162)",
           "sources": [
             {
-              "id": "medieval_england_l3_src_b",
-              "letter": "B",
+              "id": "medieval_england_l3_src_a",
+              "letter": "A",
               "type": "written",
               "src": "",
               "image": "",
-              "title": "Source B: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
+              "title": "Source A: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
               "caption": "Eyewitness chronicle by clerk Edward Grim describing Thomas Becket’s sudden transformation from flamboyant royal chancellor to austere, devout Archbishop of Canterbury in 1162.",
               "author": "Edward Grim, Clerk and Biographer of Becket",
               "date": "c. 1172–1177",
@@ -4801,34 +4601,14 @@ export default {
                 "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
               },
               "source_context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
-              "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
-              "studio_voice_label": "Edward Grim (1162)"
+              "studio_audio": "/audio/sources/medieval_england/lesson_3_sA.mp3",
+              "studio_voice_label": "Edward Grim (1162)",
+              "target_stage": 2,
+              "evidential_move": "Describes Becket’s Sudden Turn From Royal Luxury",
+              "story_bridge": "Confirming Stage 2’s shock resignation in 1162, eyewitness clerk Edward Grim records how Becket dropped his royal silk robes for austere devotion."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In June **1162**, Becket was **consecrated** as Archbishop and stunned the king by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside Canterbury’s cold stone cloisters, Becket knelt to wash the feet of **thirteen paupers** before praying in tears. Declaring supreme allegiance to God and the **Pope in Rome**, Henry’s old friend placed Catholic Church authority above the English Crown.</p>",
-          "source": {
-            "id": "medieval_england_l3_src_b",
-            "letter": "B",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "title": "Source B: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
-            "caption": "Eyewitness chronicle by clerk Edward Grim describing Thomas Becket’s sudden transformation from flamboyant royal chancellor to austere, devout Archbishop of Canterbury in 1162.",
-            "author": "Edward Grim, Clerk and Biographer of Becket",
-            "date": "c. 1172–1177",
-            "content": "Having stripped off the worldly garments of the court, he clothed himself in the hairshirt of a monk, which reached down to his knees... He who had formerly glittered in purple and gold now washed the feet of thirteen poor men daily, feeding them at his own table. He became an entirely new man, wholly devoted to God's Church, and refused any longer to subordinate the laws of Christ to the demands of any earthly king.",
-            "question_badge": "PSYCHOLOGICAL TURNING POINT & FAITH",
-            "question": "Why did Becket's sudden transformation in 1162 shatter King Henry II's political strategy?",
-            "model_answer": "Henry appointed his loyal, worldly Chancellor Becket expecting him to subserviently subordinate church courts to royal authority. Instead, Becket's ascetic metamorphosis turned him into a fanatical defender of papal supremacy, transforming an ally into an unyielding ideological rival.",
-            "context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
-            "teacher_notes": {
-              "hinge_question": "Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
-              "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
-            },
-            "source_context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
-            "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
-            "studio_voice_label": "Edward Grim (1162)"
-          }
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In June **1162**, Becket was **consecrated** as Archbishop and stunned the king by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside Canterbury’s cold stone cloisters, Becket knelt to wash the feet of **thirteen paupers** before praying in tears. Declaring supreme allegiance to God and the **Pope in Rome**, Henry’s old friend placed Catholic Church authority above the English Crown.</p>"
         },
         {
           "id": "block_3",
@@ -4838,12 +4618,12 @@ export default {
           "theme_heading": "The Constitutions of Clarendon and Criminous Clerks (1164)",
           "sources": [
             {
-              "id": "medieval_england_l3_src_c",
-              "letter": "C",
+              "id": "medieval_england_l3_src_b",
+              "letter": "B",
               "type": "written",
               "src": "",
               "image": "",
-              "title": "Source C: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
+              "title": "Source B: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
               "caption": "The landmark legal clause issued by King Henry II demanding that clergymen accused of murder, theft, or robbery face trial and physical punishment in the King’s secular courts.",
               "author": "Council of Clarendon under King Henry II",
               "date": "January 1164",
@@ -4857,8 +4637,11 @@ export default {
                 "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
               },
               "source_context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
-              "studio_audio": "/audio/sources/medieval_england/lesson_3_sC.mp3",
-              "studio_voice_label": "The Constitutions of Clarendon (…"
+              "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
+              "studio_voice_label": "The Constitutions of Clarendon (…",
+              "target_stage": 3,
+              "evidential_move": "Asserts Crown Jurisdiction Over Criminal Clergy",
+              "story_bridge": "Pinpointing the legal clash in Stage 3, Clause 3 of the 1164 Constitutions of Clarendon demands that defrocked priests face royal rather than Church punishment."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel ignited over separate Church courts governed by **Canon Law**. Those courts forbade shedding blood and punished violent crimes only with **defrocking** or a pilgrimage. Claiming **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry summoned the bishops and issued the **Constitutions of Clarendon**, demanding royal trials for defrocked priests. Becket furiously refused to seal the document and fled across the Channel into six years of exile in France.</p>",
@@ -4891,29 +4674,6 @@ export default {
             ],
             "outcome": "Becket refused to seal the Constitutions of Clarendon and fled into six years of exile in France.",
             "discussion_prompt": "Could Henry and Becket have compromised at Clarendon without one side losing its core authority?"
-          },
-          "source": {
-            "id": "medieval_england_l3_src_c",
-            "letter": "C",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "title": "Source C: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
-            "caption": "The landmark legal clause issued by King Henry II demanding that clergymen accused of murder, theft, or robbery face trial and physical punishment in the King’s secular courts.",
-            "author": "Council of Clarendon under King Henry II",
-            "date": "January 1164",
-            "content": "Clergy accused of any matter, when summoned by the King’s justice, shall come into his court to answer... And if the clerk shall have been convicted, or shall have confessed, the Church ought not to protect him further, but he shall be handed over to the secular court to suffer due punishment like any other layman.",
-            "question_badge": "LEGAL JURISDICTION & SOVEREIGNTY",
-            "question": "Why did Henry II view Clause 3 of the Constitutions of Clarendon as essential for royal justice in England?",
-            "model_answer": "Over one-sixth of England's population held clerical tonsures, claiming immunity from royal hanging or execution in corrupt church courts ('benefit of clergy'). Clause 3 asserted universal royal law, ending double standards and preventing convicted clerical murderers from escaping with light penances.",
-            "context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
-            "teacher_notes": {
-              "hinge_question": "Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
-              "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
-            },
-            "source_context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
-            "studio_audio": "/audio/sources/medieval_england/lesson_3_sC.mp3",
-            "studio_voice_label": "The Constitutions of Clarendon (…"
           }
         },
         {
@@ -4925,6 +4685,29 @@ export default {
           "caption": "Limoges champlevé enamel and gilt-copper reliquary châsse of Saint Thomas Becket (c. 1190–1200, British Museum / V&A): The lower panel depicts the four Norman knights striking down Becket beside Canterbury’s altar on 29 December 1170, while angels receive the martyr above.",
           "theme_heading": "Murder in Canterbury Cathedral (1170)",
           "sources": [
+            {
+              "id": "medieval_england_l3_src_c",
+              "letter": "C",
+              "type": "visual",
+              "src": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
+              "image": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
+              "title": "Source C: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
+              "caption": "Vellum illumination from the Becket Leaves (British Library Loan MS 88): Thomas Becket displays a sealed book beside clerical witnesses (left) while decrees are presented before two crowned kings, Henry II and Young King Henry (right).",
+              "author": "English Court Illuminator",
+              "date": "c. 1220–1240",
+              "question_badge": "SPIRITUAL PRESSURE & PAPAL WEAPONS",
+              "question": "How did Becket's use of excommunication in Source C challenge the foundational authority of the English Crown?",
+              "model_answer": "Excommunication spiritually cut off royal officials from the sacraments and Christian community, damning their souls and forbidding subjects from obeying them. By deploying this supreme papal weapon against Henry's loyal bishops and councillors, Becket proved spiritual authority claimed supremacy over temporal law.",
+              "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
+              "teacher_notes": {
+                "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
+                "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
+              },
+              "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
+              "target_stage": 4,
+              "evidential_move": "Shows Becket Wielding Papal Excommunication Against Henry",
+              "story_bridge": "Explaining what triggered Henry II’s Christmas rage in Stage 4, this manuscript shows Becket issuing excommunication decrees against bishops who backed the Crown."
+            },
             {
               "id": "medieval_england_l3_src_d",
               "letter": "D",
@@ -4944,32 +4727,15 @@ export default {
                 "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
               },
               "source_context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
-              "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross"
+              "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross",
+              "target_stage": 4,
+              "evidential_move": "Frames Becket’s Cathedral Killing as Holy Martyrdom",
+              "story_bridge": "Bringing the twilight assault of 29 December 1170 in Stage 4 to life, this illumination shows four armed knights striking Becket beside Canterbury’s altar."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from six years of exile in **France** in December 1170, Becket immediately **excommunicated** the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Treating that outburst as an order, four royal knights crossed the Channel and burst into **Canterbury Cathedral** at twilight on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield. Monk Edward Grim raised his arm in vain before the knights’ swords hacked Becket down.</p>",
           "image": "/images/ks3_med7/med7_l3_b3_becket_limoges_reliquary_chasse.jpg",
-          "source": {
-            "id": "medieval_england_l3_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/ks3_med7/med7_l3_s4_becket_murder_harley_5102.jpg",
-            "image": "/images/ks3_med7/med7_l3_s4_becket_murder_harley_5102.jpg",
-            "title": "Source D: The Murder of Thomas Becket in Canterbury Cathedral (Harley MS 5102, c. 1250)",
-            "caption": "Martyrdom of Archbishop Thomas Becket in Canterbury Cathedral (Psalter illumination, c. 1220, British Library Harley MS 5102, f. 32): Four mail-clad knights—Reginald FitzUrse, Hugh de Morville, William de Tracy, and Richard le Breton—strike kneeling Becket before the altar as wounded clerk Edward Grim raises the cross.",
-            "author": "English Monastic Illuminator",
-            "date": "c. 1250",
-            "question_badge": "MARTYRDOM & SACRILEGE",
-            "question": "How does the miniature in Source D frame the assassination of Thomas Becket as an act of holy martyrdom rather than political treason?",
-            "model_answer": "Source D portrays Becket kneeling prayerfully before the altar while four heavily armed knights slice through his skull. The composition emphasises sacrilegious brutality against an unarmed holy shepherd, instantly sanctifying Becket and forcing King Henry II into humiliating public penance.",
-            "context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
-            "teacher_notes": {
-              "hinge_question": "Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?",
-              "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
-            },
-            "source_context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
-            "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross"
-          }
+          "pair_bridge": "Excommunication decrees vs knights’ cathedral swords"
         },
         {
           "id": "block_5",
@@ -5002,33 +4768,13 @@ export default {
               "text": "“And so St. Thomas appeared to a leper, Gimpe, by name, in his sleep, who lived on the knight’s estate, about three miles from his house, and said ‘Gimpe, art thou asleep?’ The leper said ‘I was, until you awoke me. Who art thou?’ ‘I am Thomas, Archbishop of Canterbury; knowest thou Jordan, the son of Eisulf?’ And Gimpe replied ‘Very well, lord, as the best of men, who has done many good things to me.’ He was then ordered to go and warn Jordan of the evils that would befall him...”",
               "citation": "William of Canterbury, Miracula S. Thomae (c. 1172–1177), trans. Edwin A. Abbott, St. Thomas of Canterbury, Vol. II (London: A. & C. Black, 1898), p. 219; Internet Archive (Public Domain).",
               "studio_audio": "/audio/sources/medieval_england/lesson_3_sE.mp3",
-              "studio_voice_label": "William of Canterbury on Gimpe t…"
+              "studio_voice_label": "William of Canterbury on Gimpe t…",
+              "target_stage": 5,
+              "evidential_move": "Records Popular Miracle Stories Around Becket’s Tomb",
+              "story_bridge": "Showing the surge of pilgrim devotion behind Henry’s 1174 penance in Stage 5, Canterbury monks recorded St Thomas appearing in dreams to poor outcasts like Gimpe."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>",
-          "source": {
-            "id": "medieval_england_l3_src_e",
-            "letter": "E",
-            "type": "written",
-            "title": "Source E (Miracle Chronicle): William of Canterbury on Gimpe the Leper (c. 1172–1177)",
-            "caption": "Account from William of Canterbury’s collection of Becket’s miracles describing St Thomas appearing in a dream to Gimpe, a poor outcast leper.",
-            "author": "William of Canterbury (Miracula S. Thomae)",
-            "date": "c. 1172–1177",
-            "question_badge": "Perspective & Voice",
-            "question": "Why might a medieval monk record St Thomas Becket appearing to an outcast leper rather than directly to a wealthy knight?",
-            "model_answer": "Showing Becket speaking first to a poor leper sent a powerful message that the saint cared for the lowest outcasts in society, not just lords and kings. It also boosted Canterbury’s fame among ordinary pilgrims who believed Becket would hear their prayers.",
-            "context": "After Thomas Becket’s murder in December 1170, thousands of ordinary men, women, and sick people walked to Canterbury seeking healing. Monks collected over 700 miracle stories involving peasants, children, and social outcasts like Gimpe.",
-            "teacher_notes": {
-              "source_context": "Introducing the Miracula shifts Lesson 3 beyond the high-politics clash of Henry II and Becket to show why ordinary medieval laypeople flocked to Becket’s shrine. **Class Discussion:** Why did the sudden popularity of Becket’s shrine among ordinary people make it even harder for Henry II to defend his actions?",
-              "hinge_question": "Why did the sudden popularity of Becket’s shrine among ordinary people make it even harder for Henry II to defend his actions?"
-            },
-            "source_context": "Introducing the Miracula shifts Lesson 3 beyond the high-politics clash of Henry II and Becket to show why ordinary medieval laypeople flocked to Becket’s shrine.",
-            "content": "“And so St. Thomas appeared to a leper, Gimpe, by name, in his sleep, who lived on the knight’s estate, about three miles from his house, and said ‘Gimpe, art thou asleep?’ The leper said ‘I was, until you awoke me. Who art thou?’ ‘I am Thomas, Archbishop of Canterbury; knowest thou Jordan, the son of Eisulf?’ And Gimpe replied ‘Very well, lord, as the best of men, who has done many good things to me.’ He was then ordered to go and warn Jordan of the evils that would befall him...”",
-            "text": "“And so St. Thomas appeared to a leper, Gimpe, by name, in his sleep, who lived on the knight’s estate, about three miles from his house, and said ‘Gimpe, art thou asleep?’ The leper said ‘I was, until you awoke me. Who art thou?’ ‘I am Thomas, Archbishop of Canterbury; knowest thou Jordan, the son of Eisulf?’ And Gimpe replied ‘Very well, lord, as the best of men, who has done many good things to me.’ He was then ordered to go and warn Jordan of the evils that would befall him...”",
-            "citation": "William of Canterbury, Miracula S. Thomae (c. 1172–1177), trans. Edwin A. Abbott, St. Thomas of Canterbury, Vol. II (London: A. & C. Black, 1898), p. 219; Internet Archive (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_3_sE.mp3",
-            "studio_voice_label": "William of Canterbury on Gimpe t…"
-          }
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>"
         }
       ],
       "tasks": [
@@ -5202,9 +4948,9 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Introducing the Miracula shifts Lesson 3 beyond the high-politics clash of Henry II and Becket to show why ordinary medieval laypeople flocked to Becket’s shrine. **Class Discussion:** Why did the sudden popularity of Becket’s shrine among ordinary people make it even harder for Henry II to defend his actions?",
-          "Source B": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
-          "Source C": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
+          "Source C": "Introducing the Miracula shifts Lesson 3 beyond the high-politics clash of Henry II and Becket to show why ordinary medieval laypeople flocked to Becket’s shrine. **Class Discussion:** Why did the sudden popularity of Becket’s shrine among ordinary people make it even harder for Henry II to defend his actions?",
+          "Source A": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
+          "Source B": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
           "Source D": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?",
           "Source E": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
         },
@@ -5226,7 +4972,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source E (The Becket Leaves: Henry II Expelling Becket's Kin…) and Source B (Edward Grim, Life of St Thomas Becket on his Dramatic…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source E (The Becket Leaves: Henry II Expelling Becket's Kin…) and Source A (Edward Grim, Life of St Thomas Becket on his Dramatic…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -5246,7 +4992,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Murder in Canterbury Cathedral\" and \"Barefoot Royal Penance & Papal Compromise\") to complete the Verso spine, then interrogate Source C (The Constitutions of Clarendon (1164): Clause 3 on…), Source A (The Becket Leaves: Becket Excommunicating Royal…), Source D (The Murder of Thomas Becket in Canterbury Cathedral…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Murder in Canterbury Cathedral\" and \"Barefoot Royal Penance & Papal Compromise\") to complete the Verso spine, then interrogate Source B (The Constitutions of Clarendon (1164): Clause 3 on…), Source C (The Becket Leaves: Becket Excommunicating Royal…), Source D (The Murder of Thomas Becket in Canterbury Cathedral…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -5267,11 +5013,11 @@ export default {
         "misconceptions": [
           {
             "misconception": "Henry II and Thomas Becket quarrelled simply because two stubborn friends fell out personally.",
-            "correction": "At its core lay a fierce constitutional collision over who held supreme legal power in England: Henry's 1164 Constitutions of Clarendon (Source C) demanded royal trials for 'criminous clerks', while Becket defended papal Canon Law."
+            "correction": "At its core lay a fierce constitutional collision over who held supreme legal power in England: Henry's 1164 Constitutions of Clarendon (Source B) demanded royal trials for 'criminous clerks', while Becket defended papal Canon Law."
           },
           {
             "misconception": "King Henry II sent four knights with written orders to execute Thomas Becket in Canterbury Cathedral.",
-            "correction": "Henry flew into a furious Christmas rage in Normandy after Becket excommunicated bishops supporting the Crown (Source A); four knights took his outburst literally, and the resulting murder ruined Henry's own legal campaign."
+            "correction": "Henry flew into a furious Christmas rage in Normandy after Becket excommunicated bishops supporting the Crown (Source C); four knights took his outburst literally, and the resulting murder ruined Henry's own legal campaign."
           },
           {
             "misconception": "Medieval monarchs had total power and could ignore the Pope without serious consequences.",
@@ -5279,7 +5025,7 @@ export default {
           }
         ],
         "send_adaptation": "Pre-teach criminous clerk (a churchman accused of serious crime like murder) and Benefit of Clergy (claiming trial in a lenient Church court by reading a Latin psalm). Use the Becket Leaves illuminations (Sources E and A) alongside Studio Audio to track Becket's visual shift from silk-robed Chancellor to hairshirt-wearing Archbishop.",
-        "stretch_challenge": "Challenge higher-attaining pupils to argue from King Henry II's perspective using Clause 3 of the Constitutions of Clarendon (Source C): why would a modern lawyer actually sympathise with Henry's frustration over 'criminous clerks' escaping royal justice?"
+        "stretch_challenge": "Challenge higher-attaining pupils to argue from King Henry II's perspective using Clause 3 of the Constitutions of Clarendon (Source B): why would a modern lawyer actually sympathise with Henry's frustration over 'criminous clerks' escaping royal justice?"
       },
       "quick_quiz": [
         {
@@ -5603,30 +5349,10 @@ export default {
         {
           "id": "medieval_england_l3_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
-          "image": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
-          "title": "Source A: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
-          "caption": "Vellum illumination from the Becket Leaves (British Library Loan MS 88): Thomas Becket displays a sealed book beside clerical witnesses (left) while decrees are presented before two crowned kings, Henry II and Young King Henry (right).",
-          "author": "English Court Illuminator",
-          "date": "c. 1220–1240",
-          "question_badge": "SPIRITUAL PRESSURE & PAPAL WEAPONS",
-          "question": "How did Becket's use of excommunication in Source A challenge the foundational authority of the English Crown?",
-          "model_answer": "Excommunication spiritually cut off royal officials from the sacraments and Christian community, damning their souls and forbidding subjects from obeying them. By deploying this supreme papal weapon against Henry's loyal bishops and councillors, Becket proved spiritual authority claimed supremacy over temporal law.",
-          "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
-          "teacher_notes": {
-            "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
-            "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
-          },
-          "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry."
-        },
-        {
-          "id": "medieval_england_l3_src_b",
-          "letter": "B",
           "type": "written",
           "src": "",
           "image": "",
-          "title": "Source B: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
+          "title": "Source A: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
           "caption": "Eyewitness chronicle by clerk Edward Grim describing Thomas Becket’s sudden transformation from flamboyant royal chancellor to austere, devout Archbishop of Canterbury in 1162.",
           "author": "Edward Grim, Clerk and Biographer of Becket",
           "date": "c. 1172–1177",
@@ -5640,16 +5366,19 @@ export default {
             "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
           },
           "source_context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
-          "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
-          "studio_voice_label": "Edward Grim (1162)"
+          "studio_audio": "/audio/sources/medieval_england/lesson_3_sA.mp3",
+          "studio_voice_label": "Edward Grim (1162)",
+          "target_stage": 2,
+          "evidential_move": "Describes Becket’s Sudden Turn From Royal Luxury",
+          "story_bridge": "Confirming Stage 2’s shock resignation in 1162, eyewitness clerk Edward Grim records how Becket dropped his royal silk robes for austere devotion."
         },
         {
-          "id": "medieval_england_l3_src_c",
-          "letter": "C",
+          "id": "medieval_england_l3_src_b",
+          "letter": "B",
           "type": "written",
           "src": "",
           "image": "",
-          "title": "Source C: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
+          "title": "Source B: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
           "caption": "The landmark legal clause issued by King Henry II demanding that clergymen accused of murder, theft, or robbery face trial and physical punishment in the King’s secular courts.",
           "author": "Council of Clarendon under King Henry II",
           "date": "January 1164",
@@ -5663,8 +5392,34 @@ export default {
             "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
           },
           "source_context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
-          "studio_audio": "/audio/sources/medieval_england/lesson_3_sC.mp3",
-          "studio_voice_label": "The Constitutions of Clarendon (…"
+          "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
+          "studio_voice_label": "The Constitutions of Clarendon (…",
+          "target_stage": 3,
+          "evidential_move": "Asserts Crown Jurisdiction Over Criminal Clergy",
+          "story_bridge": "Pinpointing the legal clash in Stage 3, Clause 3 of the 1164 Constitutions of Clarendon demands that defrocked priests face royal rather than Church punishment."
+        },
+        {
+          "id": "medieval_england_l3_src_c",
+          "letter": "C",
+          "type": "visual",
+          "src": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
+          "image": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
+          "title": "Source C: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
+          "caption": "Vellum illumination from the Becket Leaves (British Library Loan MS 88): Thomas Becket displays a sealed book beside clerical witnesses (left) while decrees are presented before two crowned kings, Henry II and Young King Henry (right).",
+          "author": "English Court Illuminator",
+          "date": "c. 1220–1240",
+          "question_badge": "SPIRITUAL PRESSURE & PAPAL WEAPONS",
+          "question": "How did Becket's use of excommunication in Source C challenge the foundational authority of the English Crown?",
+          "model_answer": "Excommunication spiritually cut off royal officials from the sacraments and Christian community, damning their souls and forbidding subjects from obeying them. By deploying this supreme papal weapon against Henry's loyal bishops and councillors, Becket proved spiritual authority claimed supremacy over temporal law.",
+          "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
+          "teacher_notes": {
+            "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
+            "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
+          },
+          "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
+          "target_stage": 4,
+          "evidential_move": "Shows Becket Wielding Papal Excommunication Against Henry",
+          "story_bridge": "Explaining what triggered Henry II’s Christmas rage in Stage 4, this manuscript shows Becket issuing excommunication decrees against bishops who backed the Crown."
         },
         {
           "id": "medieval_england_l3_src_d",
@@ -5685,7 +5440,10 @@ export default {
             "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
           },
           "source_context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
-          "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross"
+          "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross",
+          "target_stage": 4,
+          "evidential_move": "Frames Becket’s Cathedral Killing as Holy Martyrdom",
+          "story_bridge": "Bringing the twilight assault of 29 December 1170 in Stage 4 to life, this illumination shows four armed knights striking Becket beside Canterbury’s altar."
         },
         {
           "id": "medieval_england_l3_src_e",
@@ -5708,7 +5466,10 @@ export default {
           "text": "“And so St. Thomas appeared to a leper, Gimpe, by name, in his sleep, who lived on the knight’s estate, about three miles from his house, and said ‘Gimpe, art thou asleep?’ The leper said ‘I was, until you awoke me. Who art thou?’ ‘I am Thomas, Archbishop of Canterbury; knowest thou Jordan, the son of Eisulf?’ And Gimpe replied ‘Very well, lord, as the best of men, who has done many good things to me.’ He was then ordered to go and warn Jordan of the evils that would befall him...”",
           "citation": "William of Canterbury, Miracula S. Thomae (c. 1172–1177), trans. Edwin A. Abbott, St. Thomas of Canterbury, Vol. II (London: A. & C. Black, 1898), p. 219; Internet Archive (Public Domain).",
           "studio_audio": "/audio/sources/medieval_england/lesson_3_sE.mp3",
-          "studio_voice_label": "William of Canterbury on Gimpe t…"
+          "studio_voice_label": "William of Canterbury on Gimpe t…",
+          "target_stage": 5,
+          "evidential_move": "Records Popular Miracle Stories Around Becket’s Tomb",
+          "story_bridge": "Showing the surge of pilgrim devotion behind Henry’s 1174 penance in Stage 5, Canterbury monks recorded St Thomas appearing in dreams to poor outcasts like Gimpe."
         }
       ],
       "quiz": [
@@ -6613,50 +6374,7 @@ export default {
           "image_alt": "Ruined circular limestone keep and chalk cliffs of Château Gaillard towering high above the green banks of the River Seine at Les Andelys in Normandy",
           "caption": "Ruins of Château Gaillard overlooking the River Seine at Les Andelys, Normandy: Built by Richard the Lionheart, its fall to King Philip II of France in March 1204 sealed King John’s loss of Normandy and earned him the humiliating nickname \"Softsword\".",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "medieval_england_l4_src_a",
-              "letter": "A",
-              "type": "visual",
-              "src": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-              "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-              "title": "Source A: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
-              "caption": "Original 15 June 1215 sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106): One of only four surviving 1215 exemplars sealed at Runnymede, recording Clauses 39 and 40 subjecting the English monarch to the law of the land.",
-              "author": "Baronial Draftsmen and Royal Chancery Clerks",
-              "date": "15 June 1215",
-              "question_badge": "RULE OF LAW & CONSTITUTIONAL LIMITS",
-              "question": "Why do Clauses 39 and 40 of Magna Carta represent a revolutionary shift in the medieval concept of royal sovereignty?",
-              "model_answer": "Clauses 39 and 40 established for the first time that the monarch is subject to the law, not above it. By guaranteeing due process and forbidding the sale or denial of justice, Magna Carta transformed arbitrary royal extortion into a constitutional principle binding future crowns.",
-              "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
-              "teacher_notes": {
-                "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
-                "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
-              },
-              "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
-              "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script"
-            }
-          ],
-          "source": {
-            "id": "medieval_england_l4_src_a",
-            "letter": "A",
-            "type": "visual",
-            "src": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-            "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-            "title": "Source A: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
-            "caption": "Original 15 June 1215 sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106): One of only four surviving 1215 exemplars sealed at Runnymede, recording Clauses 39 and 40 subjecting the English monarch to the law of the land.",
-            "author": "Baronial Draftsmen and Royal Chancery Clerks",
-            "date": "15 June 1215",
-            "question_badge": "RULE OF LAW & CONSTITUTIONAL LIMITS",
-            "question": "Why do Clauses 39 and 40 of Magna Carta represent a revolutionary shift in the medieval concept of royal sovereignty?",
-            "model_answer": "Clauses 39 and 40 established for the first time that the monarch is subject to the law, not above it. By guaranteeing due process and forbidding the sale or denial of justice, Magna Carta transformed arbitrary royal extortion into a constitutional principle binding future crowns.",
-            "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
-            "teacher_notes": {
-              "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
-              "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
-            },
-            "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
-            "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script"
-          },
+          "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In **1199**, suspicious **King John** inherited England’s throne from his famous crusading elder brother, **Richard the Lionheart**. Lacking Richard’s skill in battle, John suffered a humiliating blow in 1204 when **King Philip II of France** captured Normandy.</p><p class=\"prose-p\">Leading English barons lost their proud French estates and mocked their defeated ruler as **\"John Softsword\"**. John grew obsessed with raising money to finance an army to win Normandy back. For ten long years, he squeezed English nobles with ruthless feudal fines and inheritance taxes.</p>"
         },
         {
@@ -6665,10 +6383,10 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> John next quarrelled with Rome by rejecting **Pope Innocent III**’s choice for Archbishop of Canterbury, **Stephen Langton**. In 1208, the Pope placed England under the **Papal Interdict**. For five grim years, churches were locked, bells were silenced, and the dead were buried in unhallowed ditches.</p><p class=\"prose-p\">Unmoved even when excommunicated in 1209, John seized Church lands and kept over £100,000 in revenue. Only the threat of a French invasion in 1213 forced John to bow to the Pope and pay yearly tribute.</p>",
           "sources": [
             {
-              "id": "medieval_england_l4_src_b",
-              "letter": "B",
+              "id": "medieval_england_l4_src_a",
+              "letter": "A",
               "type": "written",
-              "title": "Source B (Chronicle Account): Roger of Wendover on the Papal Interdict of 1208",
+              "title": "Source A (Chronicle Account): Roger of Wendover on the Papal Interdict of 1208",
               "caption": "St Albans monk Roger of Wendover describing how Pope Innocent III’s 1208 Interdict closed churches across England during his clash with King John.",
               "author": "Roger of Wendover (St Albans Chronicler)",
               "date": "c. 1230 (describing 1208)",
@@ -6684,33 +6402,13 @@ export default {
               "content": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads and ditches without prayers or the attendance of priests. What need I say more? The bishops, William of London, Eustace of Ely, Mauger of Winchester, Jocelyn of Bath, and Giles of Hereford, left England privily, thinking it better to avoid the anger of the enraged king...”",
               "text": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads and ditches without prayers or the attendance of priests. What need I say more? The bishops, William of London, Eustace of Ely, Mauger of Winchester, Jocelyn of Bath, and Giles of Hereford, left England privily, thinking it better to avoid the anger of the enraged king...”",
               "citation": "Roger of Wendover, Flores Historiarum (c. 1230), trans. J. A. Giles, Vol. II (London: Henry G. Bohn, 1849), p. 246; Internet Archive (Public Domain).",
-              "studio_audio": "/audio/sources/medieval_england/lesson_4_sB.mp3",
-              "studio_voice_label": "Roger of Wendover on the Papal I…"
+              "studio_audio": "/audio/sources/medieval_england/lesson_4_sA.mp3",
+              "studio_voice_label": "Roger of Wendover on the Papal I…",
+              "target_stage": 2,
+              "evidential_move": "Captures Ordinary Terror During England’s Church Closure",
+              "story_bridge": "Matching Stage 2’s five-year Papal Interdict, monk Roger of Wendover describes locked churches, silent bells, and unblessed burials in roadside ditches across England."
             }
           ],
-          "source": {
-            "id": "medieval_england_l4_src_b",
-            "letter": "B",
-            "type": "written",
-            "title": "Source B (Chronicle Account): Roger of Wendover on the Papal Interdict of 1208",
-            "caption": "St Albans monk Roger of Wendover describing how Pope Innocent III’s 1208 Interdict closed churches across England during his clash with King John.",
-            "author": "Roger of Wendover (St Albans Chronicler)",
-            "date": "c. 1230 (describing 1208)",
-            "question_badge": "Author’s Purpose",
-            "question": "How did the quarrel between King John and Pope Innocent III frighten ordinary English villagers between 1208 and 1214?",
-            "model_answer": "Ordinary villagers feared for their loved ones’ souls because church services stopped and dead relatives had to be buried in roads and ditches without a priest or Christian prayers. This shows how a royal power struggle brought daily terror into ordinary parishes.",
-            "context": "When King John refused to accept Stephen Langton as Archbishop of Canterbury, Pope Innocent III placed England under an Interdict (1208–1214), shutting parish churches. Only baptism, confession, and the \"viaticum\" (Holy Communion for the dying) were allowed.",
-            "teacher_notes": {
-              "source_context": "Roger of Wendover was a hostile monastic critic of King John, giving pupils a rich chance to discuss both genuine parish trauma and clerical bias. **Class Discussion:** Why was shutting parish churches such a powerful weapon for a medieval Pope to use against an English king?",
-              "hinge_question": "Why was shutting parish churches such a powerful weapon for a medieval Pope to use against an English king?"
-            },
-            "source_context": "Roger of Wendover was a hostile monastic critic of King John, giving pupils a rich chance to discuss both genuine parish trauma and clerical bias.",
-            "content": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads and ditches without prayers or the attendance of priests. What need I say more? The bishops, William of London, Eustace of Ely, Mauger of Winchester, Jocelyn of Bath, and Giles of Hereford, left England privily, thinking it better to avoid the anger of the enraged king...”",
-            "text": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads and ditches without prayers or the attendance of priests. What need I say more? The bishops, William of London, Eustace of Ely, Mauger of Winchester, Jocelyn of Bath, and Giles of Hereford, left England privily, thinking it better to avoid the anger of the enraged king...”",
-            "citation": "Roger of Wendover, Flores Historiarum (c. 1230), trans. J. A. Giles, Vol. II (London: Henry G. Bohn, 1849), p. 246; Internet Archive (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_4_sB.mp3",
-            "studio_voice_label": "Roger of Wendover on the Papal I…"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> John next quarrelled with Rome by rejecting **Pope Innocent III**’s choice for Archbishop of Canterbury, **Stephen Langton**. In 1208, the Pope placed England under the **Papal Interdict**. For five grim years, churches were locked, bells were silenced, and the dead were buried in unhallowed ditches.</p><p class=\"prose-p\">Unmoved even when excommunicated in 1209, John seized Church lands and kept over £100,000 in revenue. Only the threat of a French invasion in 1213 forced John to bow to the Pope and pay yearly tribute.</p>",
           "image": "/images/ks3_med7/med7_l4_b1_king_john_crown_pandulf_1213.jpg",
           "image_alt": "Sixteenth-century woodcut titled King Iohn offering his Crowne to Pandulphus, Legate showing King John on his knees handing the royal crown of England to enthroned Papal Legate Pandulf before bishops and nobles",
@@ -6722,12 +6420,12 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> John’s plan to recapture **Normandy** collapsed in July 1214 when French royal troops crushed his allies at the **Battle of Bouvines** in Flanders. Returning to England broke and defeated, John still demanded **scutage** from barons who had stayed home. They resented paying that heavy ‘shield money’ military tax.</p><p class=\"prose-p\">Furious at endless taxes for lost foreign wars, northern and eastern lords rebelled openly. Led by **Robert Fitzwalter**, styled \"Marshal of the Army of God\", rebel barons renounced their loyalty oaths and captured **London** in May 1215.</p>",
           "sources": [
             {
-              "id": "medieval_england_l4_src_c",
-              "letter": "C",
+              "id": "medieval_england_l4_src_b",
+              "letter": "B",
               "type": "visual",
               "src": "/images/medieval_england/source_d_king_john_great_seal.jpg",
               "image": "/images/medieval_england/source_d_king_john_great_seal.jpg",
-              "title": "Source C: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
+              "title": "Source B: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
               "caption": "Great Seal of King John affixed to the Articles of the Barons (British Library Add. MS 4838), the preliminary draft agreement negotiated before Magna Carta at Runnymede.",
               "author": "Royal Chancery of King John",
               "date": "June 1215",
@@ -6739,29 +6437,12 @@ export default {
                 "hinge_question": "Can an agreement signed under military force ever be considered legally binding?",
                 "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?"
               },
-              "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties."
+              "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
+              "target_stage": 3,
+              "evidential_move": "Proves Rebel Barons Forced Written Royal Concessions",
+              "story_bridge": "Showing what barons won after seizing London in Stage 3, King John’s wax Great Seal validates the preliminary Articles of the Barons before Runnymede."
             }
           ],
-          "source": {
-            "id": "medieval_england_l4_src_c",
-            "letter": "C",
-            "type": "visual",
-            "src": "/images/medieval_england/source_d_king_john_great_seal.jpg",
-            "image": "/images/medieval_england/source_d_king_john_great_seal.jpg",
-            "title": "Source C: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
-            "caption": "Great Seal of King John affixed to the Articles of the Barons (British Library Add. MS 4838), the preliminary draft agreement negotiated before Magna Carta at Runnymede.",
-            "author": "Royal Chancery of King John",
-            "date": "June 1215",
-            "question_badge": "LEGAL VALIDATION & BARONIAL DURESS",
-            "question": "What does the attachment of King John's Great Seal to the baronial demands prove about the legal enforceability of the rebellion?",
-            "model_answer": "The Great Seal was the legal embodiment of the King's will. Affixing it to the Articles of the Barons proved that rebel barons had successfully cornered John militarily, compelling him to grant formal, binding statutory concessions under sovereign seal despite acting under severe duress.",
-            "context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
-            "teacher_notes": {
-              "hinge_question": "Can an agreement signed under military force ever be considered legally binding?",
-              "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?"
-            },
-            "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties."
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> John’s plan to recapture **Normandy** collapsed in July 1214 when French royal troops crushed his allies at the **Battle of Bouvines** in Flanders. Returning to England broke and defeated, John still demanded **scutage** from barons who had stayed home. They resented paying that heavy ‘shield money’ military tax.</p><p class=\"prose-p\">Furious at endless taxes for lost foreign wars, northern and eastern lords rebelled openly. Led by **Robert Fitzwalter**, styled \"Marshal of the Army of God\", rebel barons renounced their loyalty oaths and captured **London** in May 1215.</p>",
           "image": "/images/ks3_med7/med7_l4_b2_battle_of_bouvines_1214.jpg",
           "image_alt": "Horace Vernet oil painting of the Battle of Bouvines on 27 July 1214 showing French King Philip II Augustus in fleur-de-lis surcoat beside a crown-topped altar rallying armoured knights on horseback",
@@ -6776,6 +6457,30 @@ export default {
           "caption": "James William Edmund Doyle, John Signs the Great Charter (A Chronicle of England, 1864): Surrounded by armed rebel barons led by Robert Fitzwalter and Archbishop Stephen Langton at Runnymede on 15 June 1215, King John grants the 63 clauses of Magna Carta.",
           "isReversed": true,
           "sources": [
+            {
+              "id": "medieval_england_l4_src_c",
+              "letter": "C",
+              "type": "visual",
+              "src": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+              "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+              "title": "Source C: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
+              "caption": "Original 15 June 1215 sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106): One of only four surviving 1215 exemplars sealed at Runnymede, recording Clauses 39 and 40 subjecting the English monarch to the law of the land.",
+              "author": "Baronial Draftsmen and Royal Chancery Clerks",
+              "date": "15 June 1215",
+              "question_badge": "RULE OF LAW & CONSTITUTIONAL LIMITS",
+              "question": "Why do Clauses 39 and 40 of Magna Carta represent a revolutionary shift in the medieval concept of royal sovereignty?",
+              "model_answer": "Clauses 39 and 40 established for the first time that the monarch is subject to the law, not above it. By guaranteeing due process and forbidding the sale or denial of justice, Magna Carta transformed arbitrary royal extortion into a constitutional principle binding future crowns.",
+              "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
+              "teacher_notes": {
+                "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
+                "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
+              },
+              "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
+              "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script",
+              "target_stage": 4,
+              "evidential_move": "Places the English Monarch Under Lawful Judgement",
+              "story_bridge": "Preserving the landmark Runnymede promise cited in Stage 4, this 1215 sheepskin exemplar guarantees no free man is imprisoned without lawful judgement."
+            },
             {
               "id": "medieval_england_l4_src_d",
               "letter": "D",
@@ -6797,33 +6502,14 @@ export default {
               "text": "“A widow, after the death of her husband, shall forthwith and without difficulty have her marriage portion and inheritance; nor shall she give anything for her dower, or for her marriage portion, or for the inheritance which her husband and she held on the day of the death of that husband; and she may remain in the house of her husband for forty days after his death, within which time her dower shall be assigned to her.”",
               "citation": "Magna Carta (15 June 1215), Clause 7, trans. William Sharp McKechnie, Magna Carta: A Commentary (Glasgow: Maclehose, 1914), p. 215; Liberty Fund OLL (Public Domain).",
               "studio_audio": "/audio/sources/medieval_england/lesson_4_sD.mp3",
-              "studio_voice_label": "Magna Carta Clause 7 on Widows’…"
+              "studio_voice_label": "Magna Carta Clause 7 on Widows’…",
+              "target_stage": 4,
+              "evidential_move": "Curbs Royal Extortion of Wealthy Noble Widows",
+              "story_bridge": "Completing Stage 4’s picture of the 63 Runnymede clauses, Clause 7 stops King John from evicting noble widows or selling them into forced remarriages."
             }
           ],
-          "source": {
-            "id": "medieval_england_l4_src_d",
-            "letter": "D",
-            "type": "written",
-            "title": "Source D (Legal Charter): Magna Carta Clause 7 on Widows’ Rights (15 June 1215)",
-            "caption": "Clause 7 of Magna Carta (1215), protecting noble widows from royal eviction and extortion; a \"dower\" was the share of a dead husband’s estate meant to support his widow.",
-            "author": "Barons of England & King John (Magna Carta)",
-            "date": "15 June 1215",
-            "question_badge": "Source Inference",
-            "question": "Why did the authors of Magna Carta feel it was necessary to write specific rules protecting widows’ homes and property?",
-            "model_answer": "King John had been exploiting widows by evicting them, seizing their inheritance, or forcing them to pay huge bribes to avoid unwanted remarriages. Clause 7 shows Magna Carta was built around real grievances over property and royal greed—including abuses against women.",
-            "context": "King John routinely charged wealthy widows huge fines just to remain unmarried or keep their own homes—in 1212 Hawise of Aumale had to promise 5,000 marks to avoid a forced royal marriage. Clauses 7 and 8 of Magna Carta tried to curb this abuse.",
-            "teacher_notes": {
-              "source_context": "Lesson 4 previously had zero written sources; pairing Clause 7 with the Cotton MS parchment helps pupils see that Magna Carta addressed concrete abuses against medieval women as well as barons. **Class Discussion:** Which groups of medieval women were protected by Clause 7, and which women were still left out of Magna Carta?",
-              "hinge_question": "Which groups of medieval women were protected by Clause 7, and which women were still left out of Magna Carta?"
-            },
-            "source_context": "Lesson 4 previously had zero written sources; pairing Clause 7 with the Cotton MS parchment helps pupils see that Magna Carta addressed concrete abuses against medieval women as well as barons.",
-            "content": "“A widow, after the death of her husband, shall forthwith and without difficulty have her marriage portion and inheritance; nor shall she give anything for her dower, or for her marriage portion, or for the inheritance which her husband and she held on the day of the death of that husband; and she may remain in the house of her husband for forty days after his death, within which time her dower shall be assigned to her.”",
-            "text": "“A widow, after the death of her husband, shall forthwith and without difficulty have her marriage portion and inheritance; nor shall she give anything for her dower, or for her marriage portion, or for the inheritance which her husband and she held on the day of the death of that husband; and she may remain in the house of her husband for forty days after his death, within which time her dower shall be assigned to her.”",
-            "citation": "Magna Carta (15 June 1215), Clause 7, trans. William Sharp McKechnie, Magna Carta: A Commentary (Glasgow: Maclehose, 1914), p. 215; Liberty Fund OLL (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_4_sD.mp3",
-            "studio_voice_label": "Magna Carta Clause 7 on Widows’…"
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**, the ‘Great Charter’ of 63 clauses. Several rules banned unfair fines and protected wealthy widows from forced remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals or the law of the land. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**, the ‘Great Charter’ of 63 clauses. Several rules banned unfair fines and protected wealthy widows from forced remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals or the law of the land. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>",
+          "pair_bridge": "Free-man trial rights vs widows’ property protections"
         },
         {
           "act": 5,
@@ -6849,30 +6535,12 @@ export default {
                 "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
               },
               "source_context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
-              "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase"
+              "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase",
+              "target_stage": 5,
+              "evidential_move": "Evidences Ruthless Civil War After Magna Carta",
+              "story_bridge": "Proving Stage 5’s turn from Runnymede straight to civil war, Rochester Castle’s scarred Norman keep recalls John’s seven-week siege after the Pope annulled the charter."
             }
           ],
-          "source": {
-            "id": "medieval_england_l4_src_e",
-            "letter": "E",
-            "type": "visual",
-            "src": "/images/ks3_med7/med7_l4_s4_rochester_castle_keep_ruins.jpg",
-            "image": "/images/ks3_med7/med7_l4_s4_rochester_castle_keep_ruins.jpg",
-            "title": "Source E: Ruined Great Keep of Rochester Castle Undermined by King John (1215)",
-            "caption": "The Great Keep of Rochester Castle in Kent (north-west exterior view showing its square twelfth-century Norman turrets and forebuilding): besieged by King John in autumn 1215 after Pope Innocent III annulled Magna Carta, when royal sappers undermined the opposite south-east corner using the fat of forty pigs.",
-            "author": "Norman Military Builders / Destruction ordered by King John",
-            "date": "October–November 1215",
-            "question_badge": "MILITARY RETRIBUTION & FIRST BARONS WAR",
-            "question": "What does the siege and destruction of Rochester Castle reveal about King John's ruthlessness in crushing baronial resistance after Magna Carta?",
-            "model_answer": "Just months after sealing Magna Carta, John secured papal annulment and unleashed savage civil war. Mining Rochester's stone keep with pig fat demonstrated his relentless engineering capability and determination to annihilate rebel barons rather than honour constitutional restraints.",
-            "context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
-            "teacher_notes": {
-              "hinge_question": "Why did Magna Carta immediately plunge England into civil war rather than establishing peace?",
-              "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
-            },
-            "source_context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
-            "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase"
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded **Pope Innocent III** to annul **Magna Carta** as an illegal bargain forced at sword-point. Furious rebel barons invited **Prince Louis of France** to invade England and claim the crown in 1216.</p><p class=\"prose-p\">In October 1216, fast tides swallowed John’s treasure carts in the Wash days before the feverish king died. Wise regent **William Marshal** swiftly reissued the charter for nine-year-old **Henry III**, turning a failed peace deal into a lasting limit on royal power.</p>",
           "image": "/images/ks3_med7/med7_l4_b4_dover_castle_barons_war_1216.jpg",
           "image_alt": "Massive square twelfth-century ragstone Great Tower keep and corner turrets of Dover Castle standing beneath a clear blue sky in Kent",
@@ -6995,9 +6663,9 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Lesson 4 previously had zero written sources; pairing Clause 7 with the Cotton MS parchment helps pupils see that Magna Carta addressed concrete abuses against medieval women as well as barons. **Class Discussion:** Which groups of medieval women were protected by Clause 7, and which women were still left out of Magna Carta?",
-          "Source B": "Roger of Wendover was a hostile monastic critic of King John, giving pupils a rich chance to discuss both genuine parish trauma and clerical bias. **Class Discussion:** Why was shutting parish churches such a powerful weapon for a medieval Pope to use against an English king?",
-          "Source C": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?",
+          "Source C": "Lesson 4 previously had zero written sources; pairing Clause 7 with the Cotton MS parchment helps pupils see that Magna Carta addressed concrete abuses against medieval women as well as barons. **Class Discussion:** Which groups of medieval women were protected by Clause 7, and which women were still left out of Magna Carta?",
+          "Source A": "Roger of Wendover was a hostile monastic critic of King John, giving pupils a rich chance to discuss both genuine parish trauma and clerical bias. **Class Discussion:** Why was shutting parish churches such a powerful weapon for a medieval Pope to use against an English king?",
+          "Source B": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?",
           "Source D": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
           "Source E": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
         },
@@ -7019,7 +6687,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source D (Marble Tomb Effigy of King John: Worcester Cathedral…) and Source B (Contemporary Fresco Portrait of Pope Innocent III…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source D (Marble Tomb Effigy of King John: Worcester Cathedral…) and Source A (Contemporary Fresco Portrait of Pope Innocent III…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -7039,7 +6707,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Clauses of Runnymede\" and \"Civil War & The Myth of Liberty\") to complete the Verso spine, then interrogate Source C (The Great Seal of King John Appended to the Articles…), Source A (Magna Carta Parchment Exemplar: Clauses 39 and 40 (15…), Source E (Ruined Great Keep of Rochester Castle Undermined by…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"The Clauses of Runnymede\" and \"Civil War & The Myth of Liberty\") to complete the Verso spine, then interrogate Source B (The Great Seal of King John Appended to the Articles…), Source C (Magna Carta Parchment Exemplar: Clauses 39 and 40 (15…), Source E (Ruined Great Keep of Rochester Castle Undermined by…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -7060,11 +6728,11 @@ export default {
         "misconceptions": [
           {
             "misconception": "Magna Carta gave human rights, democracy, and freedom to every peasant in England in 1215.",
-            "correction": "Most of its 63 clauses protected wealthy feudal barons from extortionate scutage, and Clause 39 (Source A) applied strictly to 'free men'—excluding the unfree villeins and serfs who made up the majority of the population."
+            "correction": "Most of its 63 clauses protected wealthy feudal barons from extortionate scutage, and Clause 39 (Source C) applied strictly to 'free men'—excluding the unfree villeins and serfs who made up the majority of the population."
           },
           {
             "misconception": "King John signed Magna Carta with a pen and obeyed it peacefully for the rest of his reign.",
-            "correction": "Medieval kings affixed a wax Great Seal (Source C) rather than signing, and within weeks John persuaded Pope Innocent III to annul the charter—plunging England into the First Barons' War and the siege of Rochester Castle (Source E)."
+            "correction": "Medieval kings affixed a wax Great Seal (Source B) rather than signing, and within weeks John persuaded Pope Innocent III to annul the charter—plunging England into the First Barons' War and the siege of Rochester Castle (Source E)."
           },
           {
             "misconception": "Barons rebelled against King John simply because he had a cruel personality compared with Richard the Lionheart.",
@@ -7394,29 +7062,8 @@ export default {
         {
           "id": "medieval_england_l4_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-          "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-          "title": "Source A: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
-          "caption": "Original 15 June 1215 sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106): One of only four surviving 1215 exemplars sealed at Runnymede, recording Clauses 39 and 40 subjecting the English monarch to the law of the land.",
-          "author": "Baronial Draftsmen and Royal Chancery Clerks",
-          "date": "15 June 1215",
-          "question_badge": "RULE OF LAW & CONSTITUTIONAL LIMITS",
-          "question": "Why do Clauses 39 and 40 of Magna Carta represent a revolutionary shift in the medieval concept of royal sovereignty?",
-          "model_answer": "Clauses 39 and 40 established for the first time that the monarch is subject to the law, not above it. By guaranteeing due process and forbidding the sale or denial of justice, Magna Carta transformed arbitrary royal extortion into a constitutional principle binding future crowns.",
-          "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
-          "teacher_notes": {
-            "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
-            "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
-          },
-          "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
-          "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script"
-        },
-        {
-          "id": "medieval_england_l4_src_b",
-          "letter": "B",
           "type": "written",
-          "title": "Source B (Chronicle Account): Roger of Wendover on the Papal Interdict of 1208",
+          "title": "Source A (Chronicle Account): Roger of Wendover on the Papal Interdict of 1208",
           "caption": "St Albans monk Roger of Wendover describing how Pope Innocent III’s 1208 Interdict closed churches across England during his clash with King John.",
           "author": "Roger of Wendover (St Albans Chronicler)",
           "date": "c. 1230 (describing 1208)",
@@ -7432,16 +7079,19 @@ export default {
           "content": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads and ditches without prayers or the attendance of priests. What need I say more? The bishops, William of London, Eustace of Ely, Mauger of Winchester, Jocelyn of Bath, and Giles of Hereford, left England privily, thinking it better to avoid the anger of the enraged king...”",
           "text": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads and ditches without prayers or the attendance of priests. What need I say more? The bishops, William of London, Eustace of Ely, Mauger of Winchester, Jocelyn of Bath, and Giles of Hereford, left England privily, thinking it better to avoid the anger of the enraged king...”",
           "citation": "Roger of Wendover, Flores Historiarum (c. 1230), trans. J. A. Giles, Vol. II (London: Henry G. Bohn, 1849), p. 246; Internet Archive (Public Domain).",
-          "studio_audio": "/audio/sources/medieval_england/lesson_4_sB.mp3",
-          "studio_voice_label": "Roger of Wendover on the Papal I…"
+          "studio_audio": "/audio/sources/medieval_england/lesson_4_sA.mp3",
+          "studio_voice_label": "Roger of Wendover on the Papal I…",
+          "target_stage": 2,
+          "evidential_move": "Captures Ordinary Terror During England’s Church Closure",
+          "story_bridge": "Matching Stage 2’s five-year Papal Interdict, monk Roger of Wendover describes locked churches, silent bells, and unblessed burials in roadside ditches across England."
         },
         {
-          "id": "medieval_england_l4_src_c",
-          "letter": "C",
+          "id": "medieval_england_l4_src_b",
+          "letter": "B",
           "type": "visual",
           "src": "/images/medieval_england/source_d_king_john_great_seal.jpg",
           "image": "/images/medieval_england/source_d_king_john_great_seal.jpg",
-          "title": "Source C: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
+          "title": "Source B: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
           "caption": "Great Seal of King John affixed to the Articles of the Barons (British Library Add. MS 4838), the preliminary draft agreement negotiated before Magna Carta at Runnymede.",
           "author": "Royal Chancery of King John",
           "date": "June 1215",
@@ -7453,7 +7103,34 @@ export default {
             "hinge_question": "Can an agreement signed under military force ever be considered legally binding?",
             "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?"
           },
-          "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties."
+          "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
+          "target_stage": 3,
+          "evidential_move": "Proves Rebel Barons Forced Written Royal Concessions",
+          "story_bridge": "Showing what barons won after seizing London in Stage 3, King John’s wax Great Seal validates the preliminary Articles of the Barons before Runnymede."
+        },
+        {
+          "id": "medieval_england_l4_src_c",
+          "letter": "C",
+          "type": "visual",
+          "src": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+          "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+          "title": "Source C: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
+          "caption": "Original 15 June 1215 sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106): One of only four surviving 1215 exemplars sealed at Runnymede, recording Clauses 39 and 40 subjecting the English monarch to the law of the land.",
+          "author": "Baronial Draftsmen and Royal Chancery Clerks",
+          "date": "15 June 1215",
+          "question_badge": "RULE OF LAW & CONSTITUTIONAL LIMITS",
+          "question": "Why do Clauses 39 and 40 of Magna Carta represent a revolutionary shift in the medieval concept of royal sovereignty?",
+          "model_answer": "Clauses 39 and 40 established for the first time that the monarch is subject to the law, not above it. By guaranteeing due process and forbidding the sale or denial of justice, Magna Carta transformed arbitrary royal extortion into a constitutional principle binding future crowns.",
+          "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
+          "teacher_notes": {
+            "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
+            "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
+          },
+          "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
+          "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script",
+          "target_stage": 4,
+          "evidential_move": "Places the English Monarch Under Lawful Judgement",
+          "story_bridge": "Preserving the landmark Runnymede promise cited in Stage 4, this 1215 sheepskin exemplar guarantees no free man is imprisoned without lawful judgement."
         },
         {
           "id": "medieval_england_l4_src_d",
@@ -7476,7 +7153,10 @@ export default {
           "text": "“A widow, after the death of her husband, shall forthwith and without difficulty have her marriage portion and inheritance; nor shall she give anything for her dower, or for her marriage portion, or for the inheritance which her husband and she held on the day of the death of that husband; and she may remain in the house of her husband for forty days after his death, within which time her dower shall be assigned to her.”",
           "citation": "Magna Carta (15 June 1215), Clause 7, trans. William Sharp McKechnie, Magna Carta: A Commentary (Glasgow: Maclehose, 1914), p. 215; Liberty Fund OLL (Public Domain).",
           "studio_audio": "/audio/sources/medieval_england/lesson_4_sD.mp3",
-          "studio_voice_label": "Magna Carta Clause 7 on Widows’…"
+          "studio_voice_label": "Magna Carta Clause 7 on Widows’…",
+          "target_stage": 4,
+          "evidential_move": "Curbs Royal Extortion of Wealthy Noble Widows",
+          "story_bridge": "Completing Stage 4’s picture of the 63 Runnymede clauses, Clause 7 stops King John from evicting noble widows or selling them into forced remarriages."
         },
         {
           "id": "medieval_england_l4_src_e",
@@ -7497,7 +7177,10 @@ export default {
             "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
           },
           "source_context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
-          "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase"
+          "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase",
+          "target_stage": 5,
+          "evidential_move": "Evidences Ruthless Civil War After Magna Carta",
+          "story_bridge": "Proving Stage 5’s turn from Runnymede straight to civil war, Rochester Castle’s scarred Norman keep recalls John’s seven-week siege after the Pope annulled the charter."
         }
       ],
       "quiz": [
@@ -8420,33 +8103,7 @@ export default {
           "image_alt": "KS3 Year 7 two-panel historical GIS map of the Black Death (1348) and the Peasants’ Revolt (1381) showing European merchant trade routes into Melcombe Regis in Dorset and a zoomed Thames Estuary and London inset of Brentwood, Maidstone, Blackheath, Mile End, and Smithfield",
           "caption": "Reference Map: Arrival of the Black Death (1348) & The Peasants’ Revolt (1381)—charting merchant shipping lanes into Melcombe Regis, Dorset alongside a zoomed Thames Estuary and London inset of the Essex and Kent Poll Tax marches from Brentwood, Maidstone, and Blackheath to Smithfield.",
           "theme_heading": "Arrival of the Plague at Melcombe Regis (1348)",
-          "sources": [
-            {
-              "id": "medieval_england_l5_src_a",
-              "letter": "A",
-              "type": "written",
-              "src": "/images/upgraded/ks3-early/med_l5_s0_omne_bonum_plague_folio.jpg",
-              "image": "/images/upgraded/ks3-early/med_l5_s0_omne_bonum_plague_folio.jpg",
-              "title": "Source A: Chronicle of Henry Knighton on Plague Mortality and Labour Shortages (c. 1395)",
-              "caption": "Plague Victims Marked With Swollen Spots Blessed by a Bishop (James le Palmer, Omne Bonum, c. 1360–1375, British Library Royal MS 6 E VI, f. 301r): Contemporary fourteenth-century English visual evidence accompanying Henry Knighton’s chronicle of the 1348–1350 Black Death.",
-              "author": "Henry Knighton, Augustinian Canon of St Mary de Pratis, Leicester",
-              "date": "c. 1395",
-              "citation": "Henry Knighton, Chronicon Henrici Knighton (Leicester Abbey, c. 1395), British Library Cotton MS Tiberius C. VII.",
-              "content": "There was so great a scarcity of labour that many crops rotted in the fields for lack of harvesters, and cattle wandered untended through cornfields. In the autumn following, a reaper could not be hired for less than eightpence a day with his food, or a mower for less than twelvepence a day. Wherefore many crops perished in the fields for want of harvesters... But the labourers were so arrogant and obstinate that they took no heed of the King’s statute; if anyone wished to have them, he had to grant what they asked, and either lose his fruit and crops, or satisfy the lofty and covetous wishes of the workmen.",
-              "question_badge": "DEMOGRAPHIC CATASTROPHE & LABOUR CRISIS",
-              "question": "According to Henry Knighton in Source A, how did the Black Death fundamentally disrupt the balance of power between lords and peasants?",
-              "model_answer": "Knighton explains that catastrophic mortality killed nearly half the workforce, leaving crops rotting in fields. Surviving agricultural labourers could demand double or triple wages, forcing desperate landlords to abandon feudal labour duties and pay cash to keep their estates solvent.",
-              "context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
-              "teacher_notes": {
-                "hinge_question": "Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
-                "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
-              },
-              "source_context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
-              "image_alt": "Fourteenth-century English illuminated initial from James le Palmer’s Omne Bonum (BL Royal MS 6 E VI f. 301r, c. 1360–1375) showing four plague victims covered in red-spotted buboes standing before a mitred bishop",
-              "studio_audio": "/audio/sources/medieval_england/lesson_5_sA.mp3",
-              "studio_voice_label": "Chronicle of Henry Knighton on P…"
-            }
-          ],
+          "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In June **1348**, a merchant ship sailing from Gascony docked at the Dorset port of **Melcombe Regis** carrying plague-infected rats and fleas ashore. Victims suffered high fever and agonising black swellings (**buboes**) in the groin and armpits. Most sufferers died within **three to five days**.</p><p class=\"prose-p\">Remembered as the **Black Death**, the terrible disease spread rapidly along trade roads into crowded ports and quiet manor villages alike. By 1350, plague had killed nearly half of England’s people, leaving cottages empty and filling churchyards with mass burial trenches.</p>",
           "stage_hook_map": {
             "id": "med7-l5-black-death-peasants-revolt-map",
@@ -8587,31 +8244,6 @@ export default {
                 "hinge": "Was the 1381 Peasants’ Revolt a failure because Wat Tyler was killed, or a long-term victory because serfdom and the Poll Tax withered away?"
               }
             ]
-          },
-          "source": {
-            "id": "medieval_england_l5_src_a",
-            "letter": "A",
-            "type": "written",
-            "src": "/images/upgraded/ks3-early/med_l5_s0_omne_bonum_plague_folio.jpg",
-            "image": "/images/upgraded/ks3-early/med_l5_s0_omne_bonum_plague_folio.jpg",
-            "title": "Source A: Chronicle of Henry Knighton on Plague Mortality and Labour Shortages (c. 1395)",
-            "caption": "Plague Victims Marked With Swollen Spots Blessed by a Bishop (James le Palmer, Omne Bonum, c. 1360–1375, British Library Royal MS 6 E VI, f. 301r): Contemporary fourteenth-century English visual evidence accompanying Henry Knighton’s chronicle of the 1348–1350 Black Death.",
-            "author": "Henry Knighton, Augustinian Canon of St Mary de Pratis, Leicester",
-            "date": "c. 1395",
-            "citation": "Henry Knighton, Chronicon Henrici Knighton (Leicester Abbey, c. 1395), British Library Cotton MS Tiberius C. VII.",
-            "content": "There was so great a scarcity of labour that many crops rotted in the fields for lack of harvesters, and cattle wandered untended through cornfields. In the autumn following, a reaper could not be hired for less than eightpence a day with his food, or a mower for less than twelvepence a day. Wherefore many crops perished in the fields for want of harvesters... But the labourers were so arrogant and obstinate that they took no heed of the King’s statute; if anyone wished to have them, he had to grant what they asked, and either lose his fruit and crops, or satisfy the lofty and covetous wishes of the workmen.",
-            "question_badge": "DEMOGRAPHIC CATASTROPHE & LABOUR CRISIS",
-            "question": "According to Henry Knighton in Source A, how did the Black Death fundamentally disrupt the balance of power between lords and peasants?",
-            "model_answer": "Knighton explains that catastrophic mortality killed nearly half the workforce, leaving crops rotting in fields. Surviving agricultural labourers could demand double or triple wages, forcing desperate landlords to abandon feudal labour duties and pay cash to keep their estates solvent.",
-            "context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
-            "teacher_notes": {
-              "hinge_question": "Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
-              "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
-            },
-            "source_context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
-            "image_alt": "Fourteenth-century English illuminated initial from James le Palmer’s Omne Bonum (BL Royal MS 6 E VI f. 301r, c. 1360–1375) showing four plague victims covered in red-spotted buboes standing before a mitred bishop",
-            "studio_audio": "/audio/sources/medieval_england/lesson_5_sA.mp3",
-            "studio_voice_label": "Chronicle of Henry Knighton on P…"
           }
         },
         {
@@ -8624,48 +8256,36 @@ export default {
           "theme_heading": "Labour Shortage and the Economic Revolution (1349–1351)",
           "sources": [
             {
-              "id": "medieval_england_l5_src_b",
-              "letter": "B",
-              "type": "visual",
-              "src": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-              "image": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-              "title": "Source B: John Ball Preaching to Peasant Rebels at Blackheath (Froissart’s Chroniques, c. 1470–1475)",
-              "caption": "Illuminated miniature (British Library Royal MS 18 E. I, f. 165v): Radical priest John Ball preaching his famous egalitarian couplet: \"When Adam delved and Eve span, Who was then the gentleman?\"",
-              "author": "Flemish Illuminator for Jean Froissart’s Chroniques",
-              "date": "c. 1470–1475",
-              "question_badge": "RADICAL IDEOLOGY & SOCIAL EQUALITY",
-              "question": "What does John Ball's sermon in Source B reveal about the revolutionary religious ideology behind the Peasants' Revolt?",
-              "model_answer": "Ball used biblical authority to argue that God created humanity as natural equals without kings, lords, or serfdom. By asking who was the 'gentleman' in the Garden of Eden, Ball provided a divine justification for dismantling feudal social hierarchy and overthrowing oppressive landlords.",
-              "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
+              "id": "medieval_england_l5_src_a",
+              "letter": "A",
+              "type": "written",
+              "src": "/images/upgraded/ks3-early/med_l5_s0_omne_bonum_plague_folio.jpg",
+              "image": "/images/upgraded/ks3-early/med_l5_s0_omne_bonum_plague_folio.jpg",
+              "title": "Source A: Chronicle of Henry Knighton on Plague Mortality and Labour Shortages (c. 1395)",
+              "caption": "Plague Victims Marked With Swollen Spots Blessed by a Bishop (James le Palmer, Omne Bonum, c. 1360–1375, British Library Royal MS 6 E VI, f. 301r): Contemporary fourteenth-century English visual evidence accompanying Henry Knighton’s chronicle of the 1348–1350 Black Death.",
+              "author": "Henry Knighton, Augustinian Canon of St Mary de Pratis, Leicester",
+              "date": "c. 1395",
+              "citation": "Henry Knighton, Chronicon Henrici Knighton (Leicester Abbey, c. 1395), British Library Cotton MS Tiberius C. VII.",
+              "content": "There was so great a scarcity of labour that many crops rotted in the fields for lack of harvesters, and cattle wandered untended through cornfields. In the autumn following, a reaper could not be hired for less than eightpence a day with his food, or a mower for less than twelvepence a day. Wherefore many crops perished in the fields for want of harvesters... But the labourers were so arrogant and obstinate that they took no heed of the King’s statute; if anyone wished to have them, he had to grant what they asked, and either lose his fruit and crops, or satisfy the lofty and covetous wishes of the workmen.",
+              "question_badge": "DEMOGRAPHIC CATASTROPHE & LABOUR CRISIS",
+              "question": "According to Henry Knighton in Source A, how did the Black Death fundamentally disrupt the balance of power between lords and peasants?",
+              "model_answer": "Knighton explains that catastrophic mortality killed nearly half the workforce, leaving crops rotting in fields. Surviving agricultural labourers could demand double or triple wages, forcing desperate landlords to abandon feudal labour duties and pay cash to keep their estates solvent.",
+              "context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
               "teacher_notes": {
-                "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
-                "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
+                "hinge_question": "Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
+                "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
               },
-              "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King."
+              "source_context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
+              "image_alt": "Fourteenth-century English illuminated initial from James le Palmer’s Omne Bonum (BL Royal MS 6 E VI f. 301r, c. 1360–1375) showing four plague victims covered in red-spotted buboes standing before a mitred bishop",
+              "studio_audio": "/audio/sources/medieval_england/lesson_5_sA.mp3",
+              "studio_voice_label": "Chronicle of Henry Knighton on P…",
+              "target_stage": 2,
+              "evidential_move": "Links Plague Deaths to Rising Peasant Wages",
+              "story_bridge": "Backing up Stage 2’s account of scarce farmhands, chronicler Henry Knighton describes how massive plague mortality shifted bargaining power from landlords to surviving peasants."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Wiping out **between 35% and 50%** of England’s population transformed daily village life for survivors across every shire. Golden wheat rotted unharvested in manor fields because a **severe labour shortage** meant landlords were desperate for workers to harvest crops.</p><p class=\"prose-p\">Rival lords quietly offered higher pay to attract scarce farmhands, giving ordinary peasants real bargaining power. Unfree tied peasants, called **villeins**, demanded **double pay** and walked off harsh estates. Their defiance weakened **serfdom**, the old feudal law tying farm families to their lord’s land.</p>",
-          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
-          "source": {
-            "id": "medieval_england_l5_src_b",
-            "letter": "B",
-            "type": "visual",
-            "src": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-            "image": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-            "title": "Source B: John Ball Preaching to Peasant Rebels at Blackheath (Froissart’s Chroniques, c. 1470–1475)",
-            "caption": "Illuminated miniature (British Library Royal MS 18 E. I, f. 165v): Radical priest John Ball preaching his famous egalitarian couplet: \"When Adam delved and Eve span, Who was then the gentleman?\"",
-            "author": "Flemish Illuminator for Jean Froissart’s Chroniques",
-            "date": "c. 1470–1475",
-            "question_badge": "RADICAL IDEOLOGY & SOCIAL EQUALITY",
-            "question": "What does John Ball's sermon in Source B reveal about the revolutionary religious ideology behind the Peasants' Revolt?",
-            "model_answer": "Ball used biblical authority to argue that God created humanity as natural equals without kings, lords, or serfdom. By asking who was the 'gentleman' in the Garden of Eden, Ball provided a divine justification for dismantling feudal social hierarchy and overthrowing oppressive landlords.",
-            "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
-            "teacher_notes": {
-              "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
-              "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
-            },
-            "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King."
-          }
+          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg"
         },
         {
           "id": "block_3",
@@ -8675,12 +8295,12 @@ export default {
           "theme_heading": "The Statute of Labourers and Sumptuary Resistance (1351–1363)",
           "sources": [
             {
-              "id": "medieval_england_l5_src_c",
-              "letter": "C",
+              "id": "medieval_england_l5_src_b",
+              "letter": "B",
               "type": "written",
               "src": "",
               "image": "",
-              "title": "Source C: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
+              "title": "Source B: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
               "caption": "Statute enacted by the English Parliament attempting to freeze agricultural and artisan wages at pre-plague 1346 levels and punishing runaway serfs with branding and imprisonment.",
               "author": "King Edward III and the English Parliament",
               "date": "February 1351",
@@ -8694,8 +8314,11 @@ export default {
                 "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
               },
               "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
-              "studio_audio": "/audio/sources/medieval_england/lesson_5_sC.mp3",
-              "studio_voice_label": "The Statute of Labourers"
+              "studio_audio": "/audio/sources/medieval_england/lesson_5_sB.mp3",
+              "studio_voice_label": "The Statute of Labourers",
+              "target_stage": 3,
+              "evidential_move": "Enforces Pre-Plague Wage Caps and Branding",
+              "story_bridge": "Matching Stage 3’s account of Parliament’s backlash, the 1351 Statute of Labourers freezes peasant wages at 1346 rates and bans workers from leaving home manors."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Alarmed by rising wage bills, wealthy lords in Parliament struck back with the **1351 Statute of Labourers**. That strict royal law froze peasant wages strictly at **pre-plague levels** and banned farmhands from leaving their home villages.</p><p class=\"prose-p\">Defiant workers risked the stocks or being branded on the forehead with a hot iron letter **\"F\"** (for Falsity). Worse still, the **1363 Sumptuary Laws** set strict clothing rules. They banned commoners from wearing fur, silk, or fine dyed cloth above their rank, deepening rural anger.</p>",
@@ -8731,29 +8354,6 @@ export default {
               }
             ],
             "discussion_prompt": "Which single link in this chain turned quiet resentment into armed rebellion?"
-          },
-          "source": {
-            "id": "medieval_england_l5_src_c",
-            "letter": "C",
-            "type": "written",
-            "src": "",
-            "image": "",
-            "title": "Source C: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
-            "caption": "Statute enacted by the English Parliament attempting to freeze agricultural and artisan wages at pre-plague 1346 levels and punishing runaway serfs with branding and imprisonment.",
-            "author": "King Edward III and the English Parliament",
-            "date": "February 1351",
-            "content": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters, and great scarcity of servants, will not serve unless they may receive excessive wages... It is ordained, that every man and woman... shall be bounden to serve him which so shall him require, upon the wages accustomed... and if any workman or servant flee into another shire, he shall be taken and committed to gaol, and burned in the forehead with an iron formed to the letter F, in token of his falsity.",
-            "question_badge": "FEUDAL REPRESSION & HARSH LAWS",
-            "question": "Why did the 1351 Statute of Labourers create immense class bitterness that eventually exploded into the 1381 Peasants' Revolt?",
-            "model_answer": "Parliament was composed entirely of aristocratic and gentry landlords who used state legislation to artificially suppress wages and reassert serfdom. By criminalising peasants who sought fair market pay and branding runaway workers, the statute created three decades of seething resentment that boiled over in 1381.",
-            "context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
-            "teacher_notes": {
-              "hinge_question": "Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
-              "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
-            },
-            "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
-            "studio_audio": "/audio/sources/medieval_england/lesson_5_sC.mp3",
-            "studio_voice_label": "The Statute of Labourers"
           }
         },
         {
@@ -8765,6 +8365,41 @@ export default {
           "image_alt": "Fifteenth-century illuminated manuscript miniature from Jean Froissart’s Chroniques (BnF MS Fr. 2644 f. 172r) showing armed rebels with drawn swords seizing royal church and tax officials during the June 1381 Peasants’ Revolt",
           "caption": "Jean Froissart, Chroniques (15th century, Bibliothèque nationale de France MS Fr. 2644, f. 172r): Armed rebels confront royal ministers after the hated 1381 Poll Tax of twelve pence per head sparked uprising across Essex and Kent.",
           "theme_heading": "The Regressive Poll Taxes and Brentwood Spark (1377–1381)",
+          "sources": [
+            {
+              "id": "medieval_england_l5_src_c",
+              "letter": "C",
+              "type": "visual",
+              "src": "/images/medieval_england/source_c_john_ball_preaching.jpg",
+              "image": "/images/medieval_england/source_c_john_ball_preaching.jpg",
+              "title": "Source C: John Ball Preaching to Peasant Rebels at Blackheath (Froissart’s Chroniques, c. 1470–1475)",
+              "caption": "Illuminated miniature (British Library Royal MS 18 E. I, f. 165v): Radical priest John Ball preaching his famous egalitarian couplet: \"When Adam delved and Eve span, Who was then the gentleman?\"",
+              "author": "Flemish Illuminator for Jean Froissart’s Chroniques",
+              "date": "c. 1470–1475",
+              "question_badge": "RADICAL IDEOLOGY & SOCIAL EQUALITY",
+              "question": "What does John Ball's sermon in Source C reveal about the revolutionary religious ideology behind the Peasants' Revolt?",
+              "model_answer": "Ball used biblical authority to argue that God created humanity as natural equals without kings, lords, or serfdom. By asking who was the 'gentleman' in the Garden of Eden, Ball provided a divine justification for dismantling feudal social hierarchy and overthrowing oppressive landlords.",
+              "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
+              "teacher_notes": {
+                "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
+                "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
+              },
+              "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
+              "target_stage": 4,
+              "evidential_move": "Visualises Armed Rebels Rallying Behind John Ball",
+              "story_bridge": "Once the Brentwood tax clash in Stage 4 sparked open revolt, Kentish rebels freed priest John Ball, pictured here rallying armed peasants under banners."
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>"
+        },
+        {
+          "id": "block_5",
+          "decimal": "[5.5]",
+          "title": "Showdown at Smithfield and the End of Serfdom (1381)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers into London, burning tax rolls and storming the Tower. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\"</p><p class=\"prose-p\">On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler. During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly withered away.</p>",
+          "image_alt": "1784 copperplate portrait engraving by Richard Godfrey inscribed Sr William Walworth Knt showing Lord Mayor of London William Walworth in fur-trimmed civic robes and gold chain holding the dagger used against Wat Tyler at Smithfield",
+          "caption": "Sir William Walworth Holding the Smithfield Dagger (engraved by Richard Godfrey, 1 November 1784, after the Fishmongers’ Hall civic portrait): Depicting the Lord Mayor of London who fatally stabbed rebel leader Wat Tyler during King Richard II’s 15 June 1381 confrontation at Smithfield.",
+          "theme_heading": "Showdown at Smithfield and the End of Serfdom (1381)",
           "sources": [
             {
               "id": "medieval_england_l5_src_d",
@@ -8787,43 +8422,11 @@ export default {
               "text": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
               "citation": "Thomas Walsingham, Historia Anglicana, ed. Henry Thomas Riley, Vol. II (London: Longman, 1863), p. 32; C. E. Maurice (1875) (Public Domain).",
               "studio_audio": "/audio/sources/medieval_england/lesson_5_sD.mp3",
-              "studio_voice_label": "John Ball at Blackheath via Thom…"
-            }
-          ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
-          "source": {
-            "id": "medieval_england_l5_src_d",
-            "letter": "D",
-            "type": "written",
-            "title": "Source D (Rebel Sermon): John Ball at Blackheath via Thomas Walsingham (June 1381)",
-            "caption": "Radical priest John Ball’s famous Blackheath sermon during the June 1381 Peasants’ Revolt, recorded by hostile St Albans chronicler Thomas Walsingham (\"delved\" = dug; \"span\" = spun wool).",
-            "author": "John Ball (recorded by Thomas Walsingham)",
-            "date": "June 1381",
-            "question_badge": "Reliability & Provenance",
-            "question": "How did John Ball use the Bible story of Adam and Eve to challenge the feudal system, and why should we remember who wrote his words down?",
-            "model_answer": "Ball argued that in Eden both Adam and Eve worked and there were no idle lords, so serfdom was an unjust human invention rather than God’s will. Because monastic chronicler Thomas Walsingham hated the rebels, he may have sharpened Ball’s words to make them sound even more dangerous, yet the rhyme still proves radical ideas of equality existed in 1381.",
-            "context": "Freed from Maidstone prison by Kentish rebels in June 1381, radical preacher John Ball addressed thousands of peasants at Blackheath outside London. Using the Bible story of Adam and Eve, he attacked serfdom and argued that God had created all people equal.",
-            "teacher_notes": {
-              "source_context": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5. **Class Discussion:** Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?",
-              "hinge_question": "Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?"
+              "studio_voice_label": "John Ball at Blackheath via Thom…",
+              "target_stage": 5,
+              "evidential_move": "Preserves Rebel Equality Rhetoric Through Hostile Eyes",
+              "story_bridge": "Directly quoting the famous Blackheath couplet in Stage 5, hostile monk Thomas Walsingham records John Ball using Adam and Eve to attack serfdom."
             },
-            "source_context": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5.",
-            "content": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
-            "text": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
-            "citation": "Thomas Walsingham, Historia Anglicana, ed. Henry Thomas Riley, Vol. II (London: Longman, 1863), p. 32; C. E. Maurice (1875) (Public Domain).",
-            "studio_audio": "/audio/sources/medieval_england/lesson_5_sD.mp3",
-            "studio_voice_label": "John Ball at Blackheath via Thom…"
-          }
-        },
-        {
-          "id": "block_5",
-          "decimal": "[5.5]",
-          "title": "Showdown at Smithfield and the End of Serfdom (1381)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers into London, burning tax rolls and storming the Tower. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\"</p><p class=\"prose-p\">On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler. During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly withered away.</p>",
-          "image_alt": "1784 copperplate portrait engraving by Richard Godfrey inscribed Sr William Walworth Knt showing Lord Mayor of London William Walworth in fur-trimmed civic robes and gold chain holding the dagger used against Wat Tyler at Smithfield",
-          "caption": "Sir William Walworth Holding the Smithfield Dagger (engraved by Richard Godfrey, 1 November 1784, after the Fishmongers’ Hall civic portrait): Depicting the Lord Mayor of London who fatally stabbed rebel leader Wat Tyler during King Richard II’s 15 June 1381 confrontation at Smithfield.",
-          "theme_heading": "Showdown at Smithfield and the End of Serfdom (1381)",
-          "sources": [
             {
               "id": "medieval_england_l5_src_e",
               "letter": "E",
@@ -8843,32 +8446,15 @@ export default {
                 "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
               },
               "source_context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
-              "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers"
+              "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers",
+              "target_stage": 5,
+              "evidential_move": "Portrays Royal Victory Over Rebel Leader Tyler",
+              "story_bridge": "Illustrating Stage 5’s dramatic climax at Smithfield on 15 June 1381, this miniature shows Mayor Walworth stabbing Wat Tyler while young Richard II calms the crowd."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers into London, burning tax rolls and storming the Tower. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\"</p><p class=\"prose-p\">On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler. During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly withered away.</p>",
           "image": "/images/ks3_med7/med7_l5_b4_walworth_smithfield_dagger_1381.jpg",
-          "source": {
-            "id": "medieval_england_l5_src_e",
-            "letter": "E",
-            "type": "visual",
-            "src": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
-            "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
-            "title": "Source E: The Murder of Wat Tyler at Smithfield (Froissart’s Chroniques, c. 1470–1475)",
-            "caption": "The Death of Wat Tyler at Smithfield (Jean Froissart, Chroniques, c. 1475–1483, British Library Royal MS 18 E I, f. 175v): Dual narrative scene depicting Mayor William Walworth striking down Wat Tyler (left) as fourteen-year-old King Richard II rides out alone (right) to calm the rebel longbowmen.",
-            "author": "Flemish Illuminator for Froissart’s Chroniques",
-            "date": "c. 1470–1475",
-            "question_badge": "STATE REACTION & FEUDAL SURVIVAL",
-            "question": "How does the illumination in Source E reflect aristocratic relief and ideological bias against the lower-class rebels of 1381?",
-            "model_answer": "The illumination frames Tyler's murder as a righteous strike of civic defence by Lord Mayor Walworth, while Richard II bravely leads the bewildered crowd away. Once their charismatic leader was slain, the rebellion collapsed, allowing the Crown to execute over 1,500 rebels and reassert serfdom.",
-            "context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
-            "teacher_notes": {
-              "hinge_question": "Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?",
-              "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
-            },
-            "source_context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
-            "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers"
-          }
+          "pair_bridge": "Ball’s Blackheath sermon vs Smithfield confrontation"
         }
       ],
       "tasks": [
@@ -8963,8 +8549,8 @@ export default {
         ],
         "source_context": {
           "Source A": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
-          "Source B": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
-          "Source C": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
+          "Source C": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
+          "Source B": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
           "Source D": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5. **Class Discussion:** Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?",
           "Source E": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
         },
@@ -8986,7 +8572,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Chronicle of Henry Knighton on Plague Mortality and…) and Source C (The Statute of Labourers (25 Edw. III, 1351):…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Chronicle of Henry Knighton on Plague Mortality and…) and Source B (The Statute of Labourers (25 Edw. III, 1351):…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -9006,7 +8592,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Regressive Poll Taxes & Brentwood Spark\" and \"Showdown at Smithfield & The End of Serfdom\") to complete the Verso spine, then interrogate Source B (John Ball Preaching to Peasant Rebels at Blackheath…), Source D (John Ball at Blackheath via Thomas Walsingham…), Source E (The Murder of Wat Tyler at Smithfield (Froissart’s…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"The Regressive Poll Taxes & Brentwood Spark\" and \"Showdown at Smithfield & The End of Serfdom\") to complete the Verso spine, then interrogate Source C (John Ball Preaching to Peasant Rebels at Blackheath…), Source D (John Ball at Blackheath via Thomas Walsingham…), Source E (The Murder of Wat Tyler at Smithfield (Froissart’s…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -9023,7 +8609,7 @@ export default {
         },
         "curriculum_link": "KS3 Medieval Britain (1066–1509): Society, economy, and peasant agency — connecting demographic shock (1348 Black Death) to economic law and the 1381 Peasants' Revolt.",
         "hinge_question": "If the Black Death arrived in 1348 and surviving farm workers were able to demand double wages, why did it take thirty-three years for the Peasants' Revolt to explode in May 1381?",
-        "hinge_guidance": "Look for pupils tracing long-term frustration colliding with a sharp political trigger: after the 1348–50 plague halved the workforce, lords used the 1351 Statute of Labourers (Source C) and 1363 Sumptuary Laws to freeze wages and brand runaway serfs, building thirty years of resentment that finally ignited when John Bampton tried to enforce the flat 12-pence third Poll Tax at Brentwood in May 1381. Probe pupils who jump straight from plague deaths to Wat Tyler marching on London without explaining wage caps and Poll Taxes.",
+        "hinge_guidance": "Look for pupils tracing long-term frustration colliding with a sharp political trigger: after the 1348–50 plague halved the workforce, lords used the 1351 Statute of Labourers (Source B) and 1363 Sumptuary Laws to freeze wages and brand runaway serfs, building thirty years of resentment that finally ignited when John Bampton tried to enforce the flat 12-pence third Poll Tax at Brentwood in May 1381. Probe pupils who jump straight from plague deaths to Wat Tyler marching on London without explaining wage caps and Poll Taxes.",
         "misconceptions": [
           {
             "misconception": "The Black Death made surviving medieval peasants poorer because so many people died.",
@@ -9031,7 +8617,7 @@ export default {
           },
           {
             "misconception": "The 1381 rebels were an unorganised rabble of starving beggars rioting blindly.",
-            "correction": "Led by Wat Tyler and radical preacher John Ball ('When Adam delved and Eve span, who was then the gentleman?', Source B), rebels included literate village officials and artisans who targeted Poll Tax rolls and demanded an end to serfdom."
+            "correction": "Led by Wat Tyler and radical preacher John Ball ('When Adam delved and Eve span, who was then the gentleman?', Source C), rebels included literate village officials and artisans who targeted Poll Tax rolls and demanded an end to serfdom."
           },
           {
             "misconception": "Because Wat Tyler was stabbed at Smithfield and King Richard II broke his promises, the 1381 Peasants' Revolt achieved nothing.",
@@ -9395,35 +8981,18 @@ export default {
           "source_context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
           "image_alt": "Fourteenth-century English illuminated initial from James le Palmer’s Omne Bonum (BL Royal MS 6 E VI f. 301r, c. 1360–1375) showing four plague victims covered in red-spotted buboes standing before a mitred bishop",
           "studio_audio": "/audio/sources/medieval_england/lesson_5_sA.mp3",
-          "studio_voice_label": "Chronicle of Henry Knighton on P…"
+          "studio_voice_label": "Chronicle of Henry Knighton on P…",
+          "target_stage": 2,
+          "evidential_move": "Links Plague Deaths to Rising Peasant Wages",
+          "story_bridge": "Backing up Stage 2’s account of scarce farmhands, chronicler Henry Knighton describes how massive plague mortality shifted bargaining power from landlords to surviving peasants."
         },
         {
           "id": "medieval_england_l5_src_b",
           "letter": "B",
-          "type": "visual",
-          "src": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-          "image": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-          "title": "Source B: John Ball Preaching to Peasant Rebels at Blackheath (Froissart’s Chroniques, c. 1470–1475)",
-          "caption": "Illuminated miniature (British Library Royal MS 18 E. I, f. 165v): Radical priest John Ball preaching his famous egalitarian couplet: \"When Adam delved and Eve span, Who was then the gentleman?\"",
-          "author": "Flemish Illuminator for Jean Froissart’s Chroniques",
-          "date": "c. 1470–1475",
-          "question_badge": "RADICAL IDEOLOGY & SOCIAL EQUALITY",
-          "question": "What does John Ball's sermon in Source B reveal about the revolutionary religious ideology behind the Peasants' Revolt?",
-          "model_answer": "Ball used biblical authority to argue that God created humanity as natural equals without kings, lords, or serfdom. By asking who was the 'gentleman' in the Garden of Eden, Ball provided a divine justification for dismantling feudal social hierarchy and overthrowing oppressive landlords.",
-          "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
-          "teacher_notes": {
-            "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
-            "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
-          },
-          "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King."
-        },
-        {
-          "id": "medieval_england_l5_src_c",
-          "letter": "C",
           "type": "written",
           "src": "",
           "image": "",
-          "title": "Source C: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
+          "title": "Source B: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
           "caption": "Statute enacted by the English Parliament attempting to freeze agricultural and artisan wages at pre-plague 1346 levels and punishing runaway serfs with branding and imprisonment.",
           "author": "King Edward III and the English Parliament",
           "date": "February 1351",
@@ -9437,8 +9006,34 @@ export default {
             "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
           },
           "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
-          "studio_audio": "/audio/sources/medieval_england/lesson_5_sC.mp3",
-          "studio_voice_label": "The Statute of Labourers"
+          "studio_audio": "/audio/sources/medieval_england/lesson_5_sB.mp3",
+          "studio_voice_label": "The Statute of Labourers",
+          "target_stage": 3,
+          "evidential_move": "Enforces Pre-Plague Wage Caps and Branding",
+          "story_bridge": "Matching Stage 3’s account of Parliament’s backlash, the 1351 Statute of Labourers freezes peasant wages at 1346 rates and bans workers from leaving home manors."
+        },
+        {
+          "id": "medieval_england_l5_src_c",
+          "letter": "C",
+          "type": "visual",
+          "src": "/images/medieval_england/source_c_john_ball_preaching.jpg",
+          "image": "/images/medieval_england/source_c_john_ball_preaching.jpg",
+          "title": "Source C: John Ball Preaching to Peasant Rebels at Blackheath (Froissart’s Chroniques, c. 1470–1475)",
+          "caption": "Illuminated miniature (British Library Royal MS 18 E. I, f. 165v): Radical priest John Ball preaching his famous egalitarian couplet: \"When Adam delved and Eve span, Who was then the gentleman?\"",
+          "author": "Flemish Illuminator for Jean Froissart’s Chroniques",
+          "date": "c. 1470–1475",
+          "question_badge": "RADICAL IDEOLOGY & SOCIAL EQUALITY",
+          "question": "What does John Ball's sermon in Source C reveal about the revolutionary religious ideology behind the Peasants' Revolt?",
+          "model_answer": "Ball used biblical authority to argue that God created humanity as natural equals without kings, lords, or serfdom. By asking who was the 'gentleman' in the Garden of Eden, Ball provided a divine justification for dismantling feudal social hierarchy and overthrowing oppressive landlords.",
+          "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
+          "teacher_notes": {
+            "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
+            "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
+          },
+          "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
+          "target_stage": 4,
+          "evidential_move": "Visualises Armed Rebels Rallying Behind John Ball",
+          "story_bridge": "Once the Brentwood tax clash in Stage 4 sparked open revolt, Kentish rebels freed priest John Ball, pictured here rallying armed peasants under banners."
         },
         {
           "id": "medieval_england_l5_src_d",
@@ -9461,7 +9056,10 @@ export default {
           "text": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
           "citation": "Thomas Walsingham, Historia Anglicana, ed. Henry Thomas Riley, Vol. II (London: Longman, 1863), p. 32; C. E. Maurice (1875) (Public Domain).",
           "studio_audio": "/audio/sources/medieval_england/lesson_5_sD.mp3",
-          "studio_voice_label": "John Ball at Blackheath via Thom…"
+          "studio_voice_label": "John Ball at Blackheath via Thom…",
+          "target_stage": 5,
+          "evidential_move": "Preserves Rebel Equality Rhetoric Through Hostile Eyes",
+          "story_bridge": "Directly quoting the famous Blackheath couplet in Stage 5, hostile monk Thomas Walsingham records John Ball using Adam and Eve to attack serfdom."
         },
         {
           "id": "medieval_england_l5_src_e",
@@ -9482,7 +9080,10 @@ export default {
             "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
           },
           "source_context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
-          "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers"
+          "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers",
+          "target_stage": 5,
+          "evidential_move": "Portrays Royal Victory Over Rebel Leader Tyler",
+          "story_bridge": "Illustrating Stage 5’s dramatic climax at Smithfield on 15 June 1381, this miniature shows Mayor Walworth stabbing Wat Tyler while young Richard II calms the crowd."
         }
       ],
       "quiz": [

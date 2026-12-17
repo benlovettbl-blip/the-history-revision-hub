@@ -191,7 +191,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l1_baghdad_cairo_cordoba_src_e"
+        "l1_baghdad_cairo_cordoba_src_a"
       ],
       "matchImageSubstrings": [
         "l01_src_e_fatimid_eagle_bowl_met"
@@ -213,7 +213,7 @@
         {
           "id": "b2",
           "label": "2. Feathers to the Rim",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 48,
           "text": "Potters fired this clay twice in smoky kilns so metallic oxides bonded right into the white glaze, creating luxury dishes prized from Cairo to Italian cathedrals."
@@ -600,7 +600,7 @@
         {
           "id": "b3",
           "label": "3. Gold Held High",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 42,
           "text": "Seated at the centre is Mansa Musa of Mali, lifting a gleaming golden orb. Yet was his empire really famous only for gold — or for faith and learning too?"
