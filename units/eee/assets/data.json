@@ -1807,7 +1807,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In November 1558, twenty-five-year-old Elizabeth Tudor inherited an English Crown burdened by £300,000 of debt, religious strife, and steep foreign interest rates. Without a standing army or paid police force, the unmarried young queen faced perilous questions over her survival and authority.",
+      "prologue": "In late 1558, Elizabeth took a bankrupt throne in a land torn by deep religious splits. With no standing army and strong foes watching closely, keeping her crown seemed far from safe.",
       "specification_anchor": "Queen, government and religion, 1558–69: the situation on Elizabeth's accession; society and government in 1558, challenges of legitimacy, gender and marriage, Crown debt (£300,000), and threats from France and Scotland.",
       "learning_objectives": {
         "overarching": "The Situation on Elizabeth’s Accession, 1558",
@@ -1825,7 +1825,7 @@
         "caption": "Tudor West Front and Great Gatehouse of Hampton Court Palace: Royal Thames-side palace of the Tudor dynasty where Queen Elizabeth I presided over her Royal Court and Privy Council."
       },
       "card_image": "/images/eee/kt1/banner_l1_whitehall_palace_hollar.jpg",
-      "hero_image": "/images/eee/kt1/banner_l1_whitehall_palace_hollar.jpg",
+      "hero_image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
       "banner_position": "center 58%",
       "card_position": "center 15%",
       "guided_reading": [
@@ -2038,7 +2038,7 @@
           ]
         ]
       },
-      "banner_image": "/images/eee/kt1/banner_l1_whitehall_palace_hollar.jpg",
+      "banner_image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
       "banner_caption": "Tudor West Front and Great Gatehouse of Hampton Court Palace: Royal Thames-side palace of the Tudor dynasty where Queen Elizabeth I presided over her Royal Court and Privy Council.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -3139,8 +3139,8 @@
           "image": "/images/book_of_common_prayer_1559_authentic.png",
           "source": "/images/book_of_common_prayer_1559_authentic.png",
           "caption": "Printed title page of the Elizabethan Book of Common Prayer (1562 printing of the 1559 settlement text), combining the 1549 and 1552 communion words into a deliberately ambiguous compromise.",
-          "desc": "Frontispiece of the Elizabethan Book of Common Prayer, printed by Richard Grafton in London, 1559.",
-          "provenance": "British Library, London (C.25.m.7), 1559.",
+          "desc": "Frontispiece of the Elizabethan Book of Common Prayer, printed by Richard Jugge and John Cawood in London, 1562 (reprinting the 1559 settlement text).",
+          "provenance": "British Library, London (C.25.m.7), 1562 printing of the 1559 Elizabethan text.",
           "citation": "British Library, London.",
           "source_context": "The 1559 Book of Common Prayer was enforced by the Act of Uniformity. It combined words of administration from Edward VI's 1549 and 1552 prayer books so that communicants could interpret Christ's presence physically (transubstantiation) or symbolically (remembrance).",
           "context": "The 1559 Book of Common Prayer was enforced by the Act of Uniformity.",
@@ -3642,7 +3642,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In autumn 1558, England remained deeply split after twenty-five years of fierce swings between Rome and Protestant reform. As returning Geneva exiles pressed for plain worship while conservative northern lords defended the Latin Mass, Elizabeth risked civil war whichever side she chose.",
+      "prologue": "By early 1559, the new Queen had to settle a kingdom bitterly divided over faith and worship. Pushing bold reform risked revolt across England, yet keeping old ways would anger her closest allies.",
       "specification_anchor": "Queen, government and religion, 1558–69: the 'settlement' of religion, 1559; the Act of Supremacy ('Supreme Governor'), the Act of Uniformity, the 1559 Book of Common Prayer, Royal Injunctions, and the role of the Church of England in society.",
       "learning_objectives": {
         "overarching": "The 'Settlement' of Religion, 1559",
@@ -3869,7 +3869,7 @@
         "caption": "Tudor Interior of King’s College Chapel, Cambridge: Completed under the Tudors with soaring stone fan vaulting, stained glass, and carved oak rood screen, illustrating the sacred architectural heritage contested during Elizabeth I’s 1559 Religious Settlement."
       },
       "banner_position": "center 68%",
-      "banner_image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
+      "banner_image": "/images/eee/kt1/banner_l2_kings_college_chapel_tudor.jpg",
       "banner_caption": "Tudor Interior of King’s College Chapel, Cambridge: Completed under the Tudors with soaring stone fan vaulting, stained glass, and carved oak rood screen, illustrating the sacred architectural heritage contested during Elizabeth I’s 1559 Religious Settlement.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -5454,7 +5454,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "By the mid-1560s, Elizabeth's new Church settlement stood under fire from zealous Protestants returning from Geneva who condemned crucifixes and white surplices as ungodly. Balancing Puritan bishops in London against powerful Catholic nobles in the North left the Crown walking a perilous tightrope.",
+      "prologue": "By the mid-1560s, Elizabeth's new laws had shaped a single national Church, at least on paper. Yet unhappy believers at home and watchful crowns abroad soon put that fragile compromise under heavy strain.",
       "specification_anchor": "Queen, government and religion, 1558–69: challenges to the religious settlement; the Puritan challenge (crucifix and vestments controversies), the Catholic challenge at home (recusancy, the nobility), and foreign Catholic threats (Papacy, France, Spain and the Netherlands).",
       "learning_objectives": {
         "overarching": "Challenge to the Religious Settlement",
@@ -7381,7 +7381,7 @@
           "id": "eee_l4_source_b",
           "letter": "B",
           "title": "Source B: Hampton Court Palace, Venue of the 1568–69 Casket Letters Inquiry",
-          "src": "/images/eee/kt2/sir_francis_walsingham_npg.jpg",
+          "src": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
           "image": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
           "source": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
           "caption": "Hampton Court Palace, where Elizabeth’s Privy Council examined Regent Moray’s Casket Letters in December 1568 without pronouncing a formal verdict.",
@@ -7890,7 +7890,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In May 1568, twenty-five-year-old Catholic Mary Stuart stepped onto the Cumbrian coast after fleeing scandal and rebellion in Scotland. Carrying legitimate Tudor blood and a young son, the royal fugitive instantly became a dangerous rival around whom English Catholics could rally.",
+      "prologue": "In spring 1568, trouble north of the border drove Mary, Scotland's young ruler, south into England. Her flight left Elizabeth with no safe path: freeing her cousin risked revolt, yet holding a monarch broke royal rules.",
       "specification_anchor": "Queen, government and religion, 1558–69: the problem of Mary, Queen of Scots; her claim to the English throne, Darnley's murder and Mary's flight to England (1568), the York Inquiry and Casket Letters, and Elizabeth's house arrest dilemma.",
       "learning_objectives": {
         "overarching": "The Problem of Mary, Queen of Scots, 1568–69",
@@ -9381,9 +9381,9 @@
           "src": "/images/babington_cipher_postscript.jpg",
           "image": "/images/babington_cipher_postscript.jpg",
           "source": "/images/babington_cipher_postscript.jpg",
-          "caption": "The fatal cipher postscript drawn by code-breaker Thomas Phelippes, adding a gallows mark to Mary Stuart's intercepted letter to Babington asking for the names of the six assassins.",
+          "caption": "Composite archival sheet pairing Thomas Phelippes's forged cipher postscript (top strip, added to Mary Stuart's intercepted letter to trap Babington into naming the six assassins) with the cracked substitution-cipher alphabet key signed by Gilbert Curll and Anthony Babington on 1 September 1586 (bottom).",
           "desc": "Archival facsimile of the intercepted Babington cipher letter with Thomas Phelippes' decoded postscript.",
-          "provenance": "The National Archives, Kew (SP 53/19), July 1586.",
+          "provenance": "The National Archives, Kew (SP 53/18 & SP 12/193), July–September 1586.",
           "citation": "The National Archives, Kew.",
           "source_context": "On 17 July 1586, Mary Stuart replied to Babington's letter approving the assassination of Elizabeth. Thomas Phelippes intercepted the letter, deciphered the substitution cipher, and forged a postscript asking Babington to name the six men appointed for the execution. This document sealed Mary's fate at her trial at Fotheringhay Castle.",
           "context": "On 17 July 1586, Mary Stuart replied to Babington's letter approving the assassination of Elizabeth.",
@@ -9817,7 +9817,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In November 1569, northern earls marched 4,600 men into Durham Cathedral to celebrate Latin Mass and threaten Elizabeth's Protestant government. Over the next eighteen years, papal decrees and secret plots around Mary Stuart turned religious tension into an unrelenting battle for the throne.",
+      "prologue": "By late 1569, keeping a Scottish rival on English soil had turned quiet anger into armed danger. Soon restless lords and hidden plotters would test whether the Queen could survive years of treason at home.",
       "specification_anchor": "Challenges to Elizabeth at home and abroad, 1569–88: plots and revolts at home; the Revolt of the Northern Earls (1569–70), the Ridolfi Plot (1571), Throckmorton Plot (1583), Babington Plot (1586), Walsingham's spy network, and Mary's execution (1587).",
       "flashcards": [
         {
@@ -11685,7 +11685,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "Across the 1570s, Catholic King Philip II of Spain ruled Europe's richest empire, including the Netherlands directly across the Channel from English wool ports. As Elizabeth quietly aided Dutch rebels and English captains raided Spanish treasure ships, fragile peace slid toward open confrontation.",
+      "prologue": "While Elizabeth fought plots at home, rising tension with Europe's strongest Catholic realm began to cloud her reign. Clashes over faith, sea trade, and rebel lands slowly pushed two wary crowns from uneasy peace towards open conflict.",
       "specification_anchor": "Challenges to Elizabeth at home and abroad, 1569–88: relations with Spain; political, religious and commercial rivalry, the Dutch Revolt, English privateering in the New World, and Drake's circumnavigation (1577–80).",
       "learning_objectives": {
         "overarching": "Relations with Spain, 1569–1585",
@@ -11906,7 +11906,7 @@
         "alt": "Wide aerial panorama of the vast granite Royal Monastery and Palace of San Lorenzo de El Escorial surrounded by the wooded slopes of the Sierra de Guadarrama outside Madrid"
       },
       "banner_position": "center 52%",
-      "banner_image": "/images/eee/kt2/boazio_drake_west_indies_raid.jpg",
+      "banner_image": "/images/eee/kt2/el_escorial_monastery_spain_banner.jpg",
       "banner_caption": "San Lorenzo de El Escorial, Spain: Vast granite palace-monastery outside Madrid from which King Philip II directed the Catholic Counter-Reformation and governed Spain’s global empire.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -12920,7 +12920,7 @@
           "id": "eee_l7_source_a",
           "letter": "A",
           "title": "Source A: William Borough’s Chart of Drake’s Raid on Cadiz Harbour (April 1587)",
-          "src": "/images/eee/kt2/sir_francis_drake_hondius_1583.jpg",
+          "src": "/images/drake_cadiz_1587.jpg",
           "image": "/images/drake_cadiz_1587.jpg",
           "source": "/images/drake_cadiz_1587.jpg",
           "caption": "Contemporary 1587 tactical chart signed by Vice-Admiral William Borough mapping Drake’s daring entry into Cadiz Bay to burn 30 Spanish supply ships.",
@@ -13446,7 +13446,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In August 1585, advancing Spanish armies in the Low Countries pushed Elizabeth to sign the Treaty of Nonsuch and commit 7,400 English soldiers. Sending her favourite Robert Dudley across the Channel crossed Philip II's red line, igniting a conflict neither monarch could easily contain.",
+      "prologue": "By 1585, years of raids and indirect aid had broken down all trust between London and Madrid. Stepping into open battle meant risking scarce soldiers and ships against a far richer foe with no turning back.",
       "specification_anchor": "Challenges to Elizabeth at home and abroad, 1569–88: outbreak of war with Spain, 1585–88; the Treaty of Nonsuch and Leicester's expedition to the Netherlands, Drake's raid on Cadiz ('singeing the King of Spain's beard') and preparations for war.",
       "flashcards": [
         {
@@ -13686,7 +13686,7 @@
         "alt": "Early seventeenth-century maritime oil painting by Hendrick Cornelisz Vroom showing square-rigged Dutch Revolt warships ramming and firing cannon broadsides into Spanish galleys off the Flemish coast"
       },
       "banner_position": "center 50%",
-      "banner_image": "/images/eee/kt2/siege_of_antwerp_1585_banner.jpg",
+      "banner_image": "/images/eee/kt2/vroom_dutch_revolt_spanish_galleys_banner.jpg",
       "banner_caption": "Hendrick Cornelisz Vroom’s Dutch Ships Ramming Spanish Galleys off the Flemish Coast (1617), depicting the Dutch Revolt naval warfare that drew Elizabeth I into open conflict with Spain.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -15437,13 +15437,13 @@
           "desc": "Oil on panel Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey version).",
           "provenance": "Woburn Abbey Collection (Bedford Estates), English School (formerly attributed to George Gower), c. 1588.",
           "citation": "Woburn Abbey Collection, c. 1588.",
-          "source_context": "Painted immediately after the Armada's defeat, the portrait shows Elizabeth with her hand resting over North America on a terrestrial globe. The left window displays the calm English fleet; the right window shows Spanish galleons crashing onto rocky shores in a violent storm.",
-          "context": "Painted immediately after the Armada's defeat, the portrait shows Elizabeth with her hand resting over North America.",
+          "source_context": "Painted immediately after the Armada's defeat, the portrait shows Elizabeth with her hand resting over the Americas on a terrestrial globe. The left window displays blazing English fireships dispersing the Spanish crescent; the right window shows Spanish galleons crashing onto rocky shores in a violent storm.",
+          "context": "Painted immediately after the Armada's defeat, the portrait shows Elizabeth with her hand resting over the Americas on a terrestrial globe.",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
           "model_answer": "The artist intended to portray the Armada's destruction as providential divine judgement, visually demonstrating that God actively defended Elizabeth's Protestant realm and blessed England's global imperial destiny.",
           "teacher_notes": {
-            "source_context": "Painted immediately after the Armada's defeat, the portrait shows Elizabeth with her hand resting over North America on a terrestrial globe. The left window displays the calm English fleet; the right window shows Spanish galleons crashing onto rocky shores in a violent storm. **Class Discussion:** How do the visual symbols in the Armada Portrait (hand resting on the globe, sunlit calmness vs stormy shipwreck) celebrate English naval triumph?",
+            "source_context": "Painted immediately after the Armada's defeat, the portrait shows Elizabeth with her hand resting over the Americas on a terrestrial globe. The left window displays blazing English fireships dispersing the Spanish crescent; the right window shows Spanish galleons crashing onto rocky shores in a violent storm. **Class Discussion:** How do the visual symbols in the Armada Portrait (hand resting on the globe, fireships vs stormy shipwreck) celebrate English naval triumph?",
             "hinge_question": "How do the visual symbols in the Armada Portrait (hand resting on the globe, sunlit calmness vs stormy shipwreck) celebrate English naval triumph?"
           },
           "image_alt": "The Woburn Abbey Armada Portrait of Queen Elizabeth I (c. 1588) showing the Queen in pearl-studded gown with her right hand resting on North America on a globe, flanked by background windows contrasting English fireships with storm-wrecked Spanish galleons",
@@ -15499,14 +15499,14 @@
         {
           "id": "eee_l8_source_e",
           "letter": "E",
-          "title": "Source E: Queen Elizabeth in Triumphal Procession to St Paul's Cathedral (1588)",
+          "title": "Source E: Queen Elizabeth in Triumphal Procession to St Paul's Cathedral (19th-Century Historical Engraving)",
           "src": "/images/elizabeth_armada_thanksgiving_st_pauls.png",
           "image": "/images/elizabeth_armada_thanksgiving_st_pauls.png",
           "source": "/images/elizabeth_armada_thanksgiving_st_pauls.png",
-          "caption": "Queen Elizabeth I riding in an open chariot to St Paul's Cathedral in November 1588 to give public thanks for the deliverance of England from the Spanish Armada.",
-          "desc": "Contemporary print of Elizabeth I's thanksgiving procession to St Paul's Cathedral.",
-          "provenance": "Society of Antiquaries of London, 1588.",
-          "citation": "Society of Antiquaries of London.",
+          "caption": "Nineteenth-century historical wood-engraving depicting Queen Elizabeth I riding in an open chariot to St Paul's Cathedral in November 1588 to give public thanks for England's deliverance from the Spanish Armada.",
+          "desc": "Nineteenth-century Victorian colourised wood-engraving (signed 'TR') imagining Elizabeth I's November 1588 thanksgiving procession to St Paul's Cathedral.",
+          "provenance": "19th-century Victorian historical engraving (initialled 'TR'), depicting the November 1588 Armada Thanksgiving procession to St Paul's Cathedral.",
+          "citation": "Victorian Historical Print Collection (depicting November 1588).",
           "source_context": "In November 1588, Elizabeth led a massive victory celebration through the decorated streets of London to St Paul's Cathedral. Commemorative medals were struck bearing the Latin motto: 'Flavit Jehovah et dissipati sunt' ('God blew with his winds and they were scattered'), permanently enshrining the Protestant victory in national mythology.",
           "context": "In November 1588, Elizabeth led a massive victory celebration through the decorated streets of London.",
           "question_badge": "Cross-Referencing",
@@ -15942,7 +15942,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In May 1588, Philip II sent 130 warships carrying 30,000 men up the English Channel to join the Duke of Parma's Flanders army. Yet with no deep-water port for Parma's barges and agile English squadrons waiting, Spain's grand invasion plan carried dangerous flaws.",
+      "prologue": "By summer 1588, a vast Spanish fleet at last set sail after long delays to end Elizabeth's rule. Yet joining split forces under fire from nimble local warships left no room for error on either side.",
       "specification_anchor": "Challenges to Elizabeth at home and abroad, 1569–88: the Spanish Armada, 1588; Philip II's invasion strategy, key battles (Gravelines, fireships), tactical leadership of Drake and Howard, communications breakdown with Parma, and reasons for English victory.",
       "flashcards": [
         {
@@ -17251,8 +17251,8 @@
           "desc": "A wooden paddle hornbook used to teach reading and literacy to young children in Tudor dame and petty schools.",
           "provenance": "Museum of London (Accession A1248), Elizabethan wooden hornbook, late 16th century.",
           "citation": "Museum of London (Accession A1248).",
-          "source_context": "Painting depicting Elizabeth on royal progress through the shires. During summer months, Elizabeth travelled between aristocratic country estates, expecting wealthy nobles to bankrupt themselves staging banquets, pageants, hunting parties, and fireworks in her honour to demonstrate their loyalty and wealth.",
-          "context": "Painting depicting Elizabeth on royal progress through the shires.",
+          "source_context": "Hornbooks were wooden paddles holding a sheet of printed paper covered by transparent animal horn to protect it from sticky fingers. Every Elizabethan child began learning literacy through the alphabet and the Lord's Prayer.",
+          "context": "Authentic Elizabethan wooden paddle hornbook holding a printed alphabet and Lord's Prayer sheet beneath transparent horn.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "model_answer": "Source A demonstrates that early literacy was inextricably linked with religious instruction, teaching children the alphabet and phonics through memorising the Lord's Prayer on durable horn-protected boards.",
@@ -17316,7 +17316,7 @@
           "image": "/images/upgraded/gcse-med-eee/eee_bear_baiting_elizabethan.jpg",
           "source": "/images/elizabethan_bear_baiting_southwark.jpg",
           "caption": "Nineteenth-century engraving imagining an Elizabethan bear-baiting arena: a bear chained to a ground ring fights off attacking mastiffs before a crowd of spectators in Tudor dress behind a wooden fence.",
-          "desc": "An Elizabethan woodcut showing bear-baiting, a popular blood sport patronised by all classes including the Queen.",
+          "desc": "Nineteenth-century historical engraving (Charles Knight, c. 1845) illustrating Elizabethan bear-baiting, a popular blood sport patronised by all classes including the Queen.",
           "provenance": "Mid-19th-century historical wood-engraving (Charles Knight, Old England, c. 1845), illustrating Elizabethan bear-baiting.",
           "citation": "British Library, London.",
           "source_context": "Bear-baiting and bull-baiting were hugely popular commercial spectator sports in Elizabethan London, especially in Southwark's Beargarden beside the Thames. Crowds from labourers to courtiers—and even Queen Elizabeth herself when entertaining foreign ambassadors—watched mastiffs attack chained bears while spectators placed wagers.",
@@ -17826,7 +17826,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "Across Elizabethan England, expanding trade and Protestant Bible reading spurred new town grammar schools, yet most farm labourers' children still worked fields from age six. From hornbooks and classical lessons to crowded playhouses, growing cultural opportunity coexisted with sharp barriers of wealth, rank, and gender.",
+      "prologue": "Across Elizabeth's reign, fresh ideas and growing trade reshaped daily life far beyond royal palaces and battlefields. Yet as new hunger for study and leisure grew, strict lines of wealth and gender still kept most out.",
       "specification_anchor": "Elizabethan society in the Age of Exploration, 1558–88: education and leisure; grammar schools, petty schools, university education, social class disparities, sports, pastimes, and the development of Elizabethan theatre.",
       "flashcards": [
         {
@@ -18084,7 +18084,7 @@
         "caption": "Hardwick Hall, Derbyshire (built 1590–1597 for Bess of Hardwick, Countess of Shrewsbury, designed by Robert Smythson). Famous as “Hardwick Hall, more glass than wall”, its soaring mullioned windows and rooftop initials embodied rising Elizabethan noble wealth, classical taste, and renaissance culture."
       },
       "banner_position": "center 32%",
-      "banner_image": "/images/eee/kt3/l9_banner_visscher_southwark.jpg",
+      "banner_image": "/images/eee/kt3/eee_l9_banner_hardwick_hall.jpg",
       "banner_caption": "Hardwick Hall, Derbyshire (built 1590–1597 for Bess of Hardwick, Countess of Shrewsbury, designed by Robert Smythson). Famous as “Hardwick Hall, more glass than wall”, its soaring mullioned windows and rooftop initials embodied rising Elizabethan noble wealth, classical taste, and renaissance culture.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_1_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
@@ -19648,7 +19648,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "Between 1558 and 1588, England's population grew by nearly a million while wet harvests, inflation, and fenced pastures pushed families off village land. As rising food prices and roaming jobless crowds alarmed Tudor justices, parishes struggled to separate genuine need from feared disorder.",
+      "prologue": "While rich families enjoyed grand sports, hard years left jobless crowds wandering parish lanes for bread. Fearing theft and disorder, local magistrates had to judge who needed aid and who posed a threat.",
       "specification_anchor": "Elizabethan society in the Age of Exploration, 1558–88: the problem of the poor; causes of poverty and vagabondage (population growth, enclosure, sheep farming, bad harvests), distinguishing the deserving and idle poor, and the Poor Laws.",
       "flashcards": [
         {
@@ -19905,7 +19905,7 @@
         "caption": "Pieter Bruegel the Elder, The Harvesters (1565, Metropolitan Museum of Art). Depicting sixteenth-century seasonal grain reapers whose livelihood depended on bountiful summer harvests and labour-intensive arable farming before sheep enclosure."
       },
       "banner_position": "center 38%",
-      "banner_image": "/images/eee/kt3/l10_banner_saxton_england_1579.jpg",
+      "banner_image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
       "banner_caption": "Pieter Bruegel the Elder, The Harvesters (1565, Metropolitan Museum of Art). Depicting sixteenth-century seasonal grain reapers whose livelihood depended on bountiful summer harvests and labour-intensive arable farming before sheep enclosure.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
@@ -21030,8 +21030,8 @@
           "desc": "A contemporary engraving of the English flagship Ark Royal, exemplifying John Hawkins' race-built naval design.",
           "provenance": "British Museum (Department of Prints and Drawings), contemporary 16th-century naval engraving.",
           "citation": "British Museum, London.",
-          "source_context": "Portrait of Sir Francis Drake celebrating his triumphant circumnavigation. Drake used the latest navigational charts, compasses, and astrolabes, returning with incredible riches and claiming California (Nova Albion) for Elizabeth, proving that English seamen could navigate any ocean on earth.",
-          "context": "Portrait of Sir Francis Drake celebrating his triumphant circumnavigation.",
+          "source_context": "As Treasurer of the Royal Navy from 1577, Hawkins stripped away towering fore- and stern-castles, creating low-profile galleons that were faster, more manoeuvrable, and could sail closer to the wind than cumbersome Spanish floating fortresses.",
+          "context": "Contemporary 16th-century naval engraving of Sir John Hawkins' race-built English flagship Ark Royal.",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
           "model_answer": "Source B illustrates Hawkins' 'race-built' concept: cutting down high clumsy forecastles to lower wind resistance, increasing hull length, and equipping warships to fight with heavy broadside cannon rather than boarding.",
@@ -21578,7 +21578,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "At Elizabeth's accession, English merchant sailors rarely ventured beyond European waters while Spain and Portugal guarded oceanic trade routes. Armed with brass astrolabes, Mercator charts, and sleeker galleons, ambitious mariners now gambled on dangerous global voyages for profit and rival power.",
+      "prologue": "Early in Elizabeth's reign, English crews kept close to home shores while Spain and Portugal ruled the deep oceans. Daring to sail further out meant gambling scarce vessels and lives on rough seas with no guarantee of return.",
       "specification_anchor": "Elizabethan society in the Age of Exploration, 1558–88: exploration and voyages of discovery; navigational technology (astrolabe, compass, triangular caravel sails), new trade routes (Muscovy Company), and Drake's circumnavigation of the globe.",
       "flashcards": [
         {
@@ -21835,7 +21835,7 @@
         "caption": "Hendrick Cornelisz Vroom, Ocean-Going Galleons Setting Sail (1600, Rijksmuseum, Amsterdam). Illustrating the sleek, multi-masted hulls, combined square and lateen rigging, and low gun decks that enabled late sixteenth-century transoceanic voyages."
       },
       "banner_position": "center 35%",
-      "banner_image": "/images/eee/kt3/l11_banner_ortelius_world_map_1570.jpg",
+      "banner_image": "/images/eee/kt3/eee_l11_banner_vroom_galleons_1600.jpg",
       "banner_caption": "Hendrick Cornelisz Vroom, Ocean-Going Galleons Setting Sail (1600, Rijksmuseum, Amsterdam). Illustrating the sleek, multi-masted hulls, combined square and lateen rigging, and low gun decks that enabled late sixteenth-century transoceanic voyages.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -23530,46 +23530,46 @@
         {
           "id": "eee_l12_source_d",
           "letter": "D",
-          "title": "Source D: John White's Painting of an Algonquin Religious Feast and Dance at Secotan",
+          "title": "Source D: John White's Watercolour of an Algonquin Sacred Fire Prayer Ceremony (1585)",
           "src": "/images/john_white_ceremony_dance.jpg",
           "image": "/images/john_white_ceremony_dance.jpg",
           "source": "/images/john_white_ceremony_dance.jpg",
-          "caption": "Watercolour by John White depicting a ritual circle dance of Algonquin priests and dancers with carved posts surrounding the sacred ceremonial ground at Secotan.",
-          "desc": "Watercolour of an Algonquin ceremonial dance by John White, 1585.",
-          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.20), 1585.",
+          "caption": "Watercolour by John White (1585) depicting eleven seated Algonquin figures shaking red gourd rattles and chanting in a circle around a blazing wood fire during a ritual prayer ceremony.",
+          "desc": "Watercolour of eleven seated Algonquin figures holding gourd rattles in prayer around a sacred fire by John White, 1585.",
+          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.14), 1585.",
           "citation": "British Museum, London.",
-          "source_context": "John White attended an Algonquin religious festival at the village of Secotan in 1585. He depicted dancers holding gourds and chanting around carved wooden posts with human faces. Theodor de Bry later published engraved copies of White's drawings across Europe in Thomas Harriot's 'Brief and True Report'.",
-          "context": "John White attended an Algonquin religious festival at the village of Secotan in 1585.",
+          "source_context": "During the 1585 Roanoke expedition, artist John White painted Algonquin figures seated around a sacred fire holding red gourd rattles in prayer. Theodor de Bry later published engraved copies of White's drawings across Europe in Thomas Harriot's 'A Briefe and True Report'.",
+          "context": "John White painted this eyewitness watercolour of Algonquin community members chanting with gourd rattles around a sacred fire during the 1585 Roanoke expedition.",
           "question_badge": "Historical Evidence",
           "question_type": "Historical Evidence",
-          "model_answer": "White's painting is remarkably reliable because it was sketched directly from life before European disease and colonial warfare altered indigenous traditions, capturing genuine religious ceremony with meticulous artistic objectivity.",
+          "model_answer": "White's direct eyewitness painting captures eleven community members gathered in an orderly circle with ritual gourd rattles around a shared fire, showing structured religious traditions and communal solidarity before European colonial disruption.",
           "teacher_notes": {
-            "source_context": "John White attended an Algonquin religious festival at the village of Secotan in 1585. He depicted dancers holding gourds and chanting around carved wooden posts with human faces. Theodor de Bry later published engraved copies of White's drawings across Europe in Thomas Harriot's 'Brief and True Report'. **Class Discussion:** How reliable is John White's artwork as primary ethnographical evidence of pre-colonial Native American culture?",
+            "source_context": "During the 1585 Roanoke expedition, artist John White painted Algonquin figures seated around a sacred fire holding red gourd rattles in prayer. Theodor de Bry later published engraved copies of White's drawings across Europe in Thomas Harriot's 'A Briefe and True Report'. **Class Discussion:** How reliable is John White's eyewitness watercolour as historical evidence of pre-colonial Algonquin spiritual life?",
             "hinge_question": "How reliable is John White's artwork as primary ethnographical evidence of pre-colonial Native American culture?"
           },
-          "question": "What details in John White’s 1585 watercolour (Source D) reveal the spiritual and communal organisation of Algonquin society at Secotan?"
+          "question": "What details in John White’s 1585 watercolour of seated Algonquin figures praying with gourd rattles around a sacred fire (Source D) reveal the spiritual and communal organisation of Algonquin society?"
         },
         {
           "id": "eee_l12_source_e",
           "letter": "E",
-          "title": "Source E: John White Watercolour of an Algonquin Man and Woman Eating at Meat (1585)",
+          "title": "Source E: Theodor de Bry Engraving After John White: Algonquin Man and Woman Eating at Meat (1590)",
           "src": "/images/john_white_sitting_at_meat.jpg",
           "image": "/images/john_white_sitting_at_meat.jpg",
           "source": "/images/john_white_sitting_at_meat.jpg",
-          "caption": "Watercolour by John White showing an Algonquin couple seated on a reed mat eating a meal of boiled maize, fish, and tobacco.",
-          "desc": "Watercolour of Algonquin man and woman sitting at meat by John White, 1585.",
-          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.15), 1585.",
-          "citation": "British Museum, London.",
+          "caption": "Copperplate engraving by Theodor de Bry (1590, after John White's 1585 watercolour) showing an Algonquin couple seated on a woven mat sharing boiled maize, embellished by De Bry with foreground details of fish, maize ears, a gourd, shell, crab, and clay tobacco pipe.",
+          "desc": "Copperplate engraving by Theodor de Bry (signed 'T. B.', 1590) after John White's 1585 drawing of an Algonquin couple sitting at meat, published in Thomas Harriot's 'A Briefe and True Report'.",
+          "provenance": "Theodor de Bry, Plate XVI in Thomas Harriot, A Briefe and True Report of the New Found Land of Virginia (Frankfurt, 1590), engraved after John White's 1585 drawing.",
+          "citation": "Theodor de Bry / Thomas Harriot, A Briefe and True Report (1590).",
           "source_context": "Thomas Harriot and John White closely studied Algonquin agriculture. Harriot noted in his report that native farmers planted corn, pumpkins, beans, and tobacco that yielded three harvests a year with little labour, convincing English promoters that Virginia could sustain thousands of permanent European settlers.",
           "context": "Thomas Harriot and John White closely studied Algonquin agriculture.",
           "question_badge": "Propaganda & Symbolism",
           "question_type": "Propaganda & Symbolism",
-          "model_answer": "Source E corroborates promotional tracts by showing that indigenous people lived comfortably on native crops like maize and fish, persuading ordinary English families that Virginia was a fertile, plentiful paradise where they could thrive.",
+          "model_answer": "Source E reinforced promotional tracts by visually framing indigenous Virginians alongside abundant native crops, fish, and tobacco, persuading European readers and prospective English settlers that Virginia was a fertile, self-sustaining land.",
           "teacher_notes": {
             "source_context": "Thomas Harriot and John White closely studied Algonquin agriculture. Harriot noted in his report that native farmers planted corn, pumpkins, beans, and tobacco that yielded three harvests a year with little labour, convincing English promoters that Virginia could sustain thousands of permanent European settlers. **Class Discussion:** How does White's depiction of indigenous maize and dietary habits corroborate Thomas Harriot's written report on the agricultural potential of Virginia?",
             "hinge_question": "How does White's depiction of indigenous maize and dietary habits corroborate Thomas Harriot's written report on the agricultural potential of Virginia?"
           },
-          "question": "How did John White’s 1585 painting of plentiful Algonquin food in Source E support Raleigh’s arguments for settling Virginia?"
+          "question": "How did Theodor de Bry’s 1590 engraving after John White (Source E)—surrounding the seated couple with plentiful maize, fish, and tobacco—support Raleigh’s arguments for settling Virginia?"
         }
       ],
       "pair_share": {
@@ -24035,7 +24035,7 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In 1584, Walter Raleigh secured a royal patent to settle unclaimed North American land and sent scouts to Roanoke Island, returning with Manteo and Wanchese. Yet promising reports of fertile soil and friendly Indigenous hosts masked harsh survival challenges across the Atlantic.",
+      "prologue": "By 1584, daring sea voyages had led English backers to dream of building new towns on far shores. Yet keeping settlers alive across a rough ocean would test supplies, leadership, and nerve to the limit.",
       "specification_anchor": "Elizabethan society in the Age of Exploration, 1558–88: Raleigh and the colonisation of Virginia; economic and strategic motivations for American colonisation, the 1585 and 1587 Roanoke expeditions, and reasons for the failure of the first English colony.",
       "flashcards": [
         {
@@ -24292,7 +24292,7 @@
         "caption": "Barrier-Island Dunes and Shallow Atlantic Shoals of the Outer Banks (Cape Hatteras National Seashore, North Carolina). These shifting barrier sandbars sheltered Roanoke Island inside Pamlico Sound yet grounded heavy supply ships like the Tiger in June 1585."
       },
       "banner_position": "center 45%",
-      "banner_image": "/images/eee/kt3/l12_banner_debry_virginia_coast_1590.jpg",
+      "banner_image": "/images/eee/kt3/eee_l12_banner_outer_banks_hatteras_coast.jpg",
       "banner_caption": "Barrier-Island Dunes and Shallow Atlantic Shoals of the Outer Banks (Cape Hatteras National Seashore, North Carolina). These shifting barrier sandbars sheltered Roanoke Island inside Pamlico Sound yet grounded heavy supply ships like the Tiger in June 1585.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"

@@ -326,8 +326,8 @@
             "label": "Africa → India / Burma Front",
             "style": "solid",
             "color": "#9a3412",
-            "stageRef": "[5.2, 5.1]",
-            "hint": "Check [5.2]: West & East African divisions deploying alongside the Indian 14th Army.",
+            "stageRef": "[5.1–5.2]",
+            "hint": "Check [5.1–5.2]: West & East African divisions deploying alongside the Indian 14th Army.",
             "check": "81st & 82nd West African and East African soldiers fought alongside Indian troops to break Japanese forces in Burma (1944)."
           }
         ]

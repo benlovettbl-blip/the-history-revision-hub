@@ -4980,7 +4980,7 @@ export default {
           "accessNote": "Inspect Puck (1909) cartoon on Whiteboard or scan QR at home",
           "tourId": "gw1_l3_src",
           "qrLabel": "Naval Tour",
-          "caption": "L. M. Glackens, “No Limit” (Puck Magazine, 1909): admirals pile gold-draining dreadnought chips across a high-stakes table.",
+          "caption": "L. M. Glackens, “No Limit” (Puck Magazine, 1909): national and royal figures bet model warships and dreadnoughts directly across a high-stakes poker table.",
           "prompt": "After auditing Interpretations A and B, judge which side bore greater blame for turning North Sea rivalry into war readiness by 1914.",
           "lines": 4
         },

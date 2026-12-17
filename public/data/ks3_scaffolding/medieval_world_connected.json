@@ -110,7 +110,7 @@
         {
           "id": "bottomSource",
           "stageRef": "[2.2, 2.1]",
-          "hint": "Notice South is at the top of Al-Idrisi’s 1154 Sicily map—and combine Frankopan + Hansen.",
+          "hint": "Notice the upside-down German title—Al-Idrisi’s original 1154 Sicily map placed South at the top (flipped North-up in 1929)—and combine Frankopan + Hansen.",
           "check": "Al-Idrisi’s South-up map proves Europe was never the only centre; a museum should call it 'Afro-Eurasian Land & Monsoon Trade Networks' rather than 'The Silk Road'."
         }
       ]
