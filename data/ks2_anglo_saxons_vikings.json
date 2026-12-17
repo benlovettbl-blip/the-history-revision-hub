@@ -72,8 +72,8 @@
           }
         ],
         "source_context": {
-          "Source A": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from. **Hinge Question:** Why did early Anglo-Saxon families prefer building timber and thatch villages beside rivers instead of living inside crumbling Roman stone towns?",
-          "Source B": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source B prove that early Anglo-Saxon villagers were more than just rough warriors?",
+          "Source A": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source A prove that early Anglo-Saxon villagers were more than just rough warriors?",
+          "Source B": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from. **Hinge Question:** Why did early Anglo-Saxon families prefer building timber and thatch villages beside rivers instead of living inside crumbling Roman stone towns?",
           "Source C": "Shaped from hot melted glass with hollow \"claws\", these cups had tiny unsteady bases so warriors inside a cyning’s timber hall had to drink their honey mead in one big toast! **Hinge Question:** Why was sharing honey mead from fragile glass claw beakers so important to an Anglo-Saxon cyning (king)?"
         },
         "delivery_plan": {
@@ -94,7 +94,7 @@
               {
                 "time": "25–42m",
                 "label": "Archaeological Detective Work (Sources A & B)",
-                "instruction": "Compare Source A (West Stow weaving house & Bede’s AD 731 account) with Source B (gilt-bronze saucer brooch) in pairs."
+                "instruction": "Compare Source B (West Stow weaving house & Bede’s AD 731 account) with Source A (gilt-bronze saucer brooch) in pairs."
               },
               {
                 "time": "42–50m",
@@ -215,23 +215,22 @@
               "id": "ks2_anglo_saxons_vikings_l1_src_a",
               "letter": "A",
               "source_letter": "A",
-              "type": "hybrid",
-              "src": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
-              "image": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
-              "title": "Source A: Reconstructed Anglo-Saxon Village House at West Stow & Bede's Account of the Settlers (AD 731)",
-              "caption": "Reconstructed 5th–6th century Anglo-Saxon timber workshop house with a steep thatched roof at West Stow in Suffolk, paired with Bede’s AD 731 account.",
-              "author": "West Stow Archaeologists & Venerable Bede (AD 731)",
-              "date": "c. AD 450–600 site / AD 731 text",
-              "context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from.",
-              "source_context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from. **Hinge Question:** Why did early Anglo-Saxon families prefer building timber and thatch villages beside rivers instead of living inside crumbling Roman stone towns?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Look at the modern visitors beside this rebuilt plank house. Why must we be careful using a modern copy and Bede’s AD 731 book?",
-              "model_answer": "This house is a modern copy built from old post-holes, not a real 5th-century home. Bede also wrote his book in AD 731, long after the first settlers arrived.",
-              "text": "Venerable Bede (AD 731): \"Those who came over were of the three most powerful nations of Germany — Saxons, Angles, and Jutes. From the Jutes are descended the people of Kent [...] From the Angles [...] Mercians, all the race of the Northumbrians.\"<br><br><strong>In plain words:</strong> The monk Bede explains that three seafaring peoples — the Angles, Saxons, and Jutes — sailed across the North Sea to settle new kingdoms across Britain.",
-              "provenance": "Reconstructed Anglo-Saxon sunken-featured weaving house at West Stow, Suffolk, paired with Venerable Bede, History of the English Church and People of the English Nation, Book I, Chapter 15 (AD 731), translated by J. A. Giles (London: Henry G. Bohn, 1847 — Public Domain).",
+              "type": "artefact",
+              "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
+              "title": "Source A: Gilt-Bronze Anglo-Saxon Saucer Brooch (6th Century AD)",
+              "caption": "Broken crescent-shaped fragment of a round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
+              "author": "Early Anglo-Saxon Master Metalworker",
+              "date": "6th Century AD",
+              "context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold.",
+              "source_context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source A prove that early Anglo-Saxon villagers were more than just rough warriors?",
+              "question_badge": "Source Inference",
+              "question": "Look at the shiny gold spiral patterns on this brooch piece. What two jobs did it do for an Anglo-Saxon woman?",
+              "model_answer": "First, it pinned heavy woollen dresses tightly at the shoulder. Second, its shiny gold patterns showed off the wearer’s wealth and skilled craft.",
+              "text": "Artefact note: Photographed from both sides above a millimetre scale, this crescent-shaped bronze brooch fragment shows a smooth curved back on the left. On the right, bright gold coating gleams across a beaded rim, a raised four-sided frame, and deep spiral grooves.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sA.mp3",
-              "studio_voice_label": "Reconstructed Anglo-Saxon Villag…",
-              "image_alt": "Reconstructed Anglo-Saxon timber plank house at West Stow with a steep thatched roof, woven wattle fence by a low side extension, and modern visitors at the right."
+              "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…",
+              "image_alt": "Split photograph of a broken crescent-shaped gilt-bronze Anglo-Saxon saucer brooch fragment above a millimetre scale bar, showing the plain reverse on the left and gold spiral carvings on the right."
             }
           ]
         },
@@ -250,22 +249,23 @@
               "id": "ks2_anglo_saxons_vikings_l1_src_b",
               "letter": "B",
               "source_letter": "B",
-              "type": "artefact",
-              "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
-              "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
-              "title": "Source B: Gilt-Bronze Anglo-Saxon Saucer Brooch (6th Century AD)",
-              "caption": "Broken crescent-shaped fragment of a round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
-              "author": "Early Anglo-Saxon Master Metalworker",
-              "date": "6th Century AD",
-              "context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold.",
-              "source_context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source B prove that early Anglo-Saxon villagers were more than just rough warriors?",
-              "question_badge": "Source Inference",
-              "question": "Look at the shiny gold spiral patterns on this brooch piece. What two jobs did it do for an Anglo-Saxon woman?",
-              "model_answer": "First, it pinned heavy woollen dresses tightly at the shoulder. Second, its shiny gold patterns showed off the wearer’s wealth and skilled craft.",
-              "text": "Artefact note: Photographed from both sides above a millimetre scale, this crescent-shaped bronze brooch fragment shows a smooth curved back on the left. On the right, bright gold coating gleams across a beaded rim, a raised four-sided frame, and deep spiral grooves.",
+              "type": "hybrid",
+              "src": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
+              "image": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
+              "title": "Source B: Reconstructed Anglo-Saxon Village House at West Stow & Bede's Account of the Settlers (AD 731)",
+              "caption": "Reconstructed 5th–6th century Anglo-Saxon timber workshop house with a steep thatched roof at West Stow in Suffolk, paired with Bede’s AD 731 account.",
+              "author": "West Stow Archaeologists & Venerable Bede (AD 731)",
+              "date": "c. AD 450–600 site / AD 731 text",
+              "context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from.",
+              "source_context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from. **Hinge Question:** Why did early Anglo-Saxon families prefer building timber and thatch villages beside rivers instead of living inside crumbling Roman stone towns?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the modern visitors beside this rebuilt plank house. Why must we be careful using a modern copy and Bede’s AD 731 book?",
+              "model_answer": "This house is a modern copy built from old post-holes, not a real 5th-century home. Bede also wrote his book in AD 731, long after the first settlers arrived.",
+              "text": "Venerable Bede (AD 731): \"Those who came over were of the three most powerful nations of Germany — Saxons, Angles, and Jutes. From the Jutes are descended the people of Kent [...] From the Angles [...] Mercians, all the race of the Northumbrians.\"<br><br><strong>In plain words:</strong> The monk Bede explains that three seafaring peoples — the Angles, Saxons, and Jutes — sailed across the North Sea to settle new kingdoms across Britain.",
+              "provenance": "Reconstructed Anglo-Saxon sunken-featured weaving house at West Stow, Suffolk, paired with Venerable Bede, History of the English Church and People of the English Nation, Book I, Chapter 15 (AD 731), translated by J. A. Giles (London: Henry G. Bohn, 1847 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sB.mp3",
-              "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…",
-              "image_alt": "Split photograph of a broken crescent-shaped gilt-bronze Anglo-Saxon saucer brooch fragment above a millimetre scale bar, showing the plain reverse on the left and gold spiral carvings on the right."
+              "studio_voice_label": "Reconstructed Anglo-Saxon Villag…",
+              "image_alt": "Reconstructed Anglo-Saxon timber plank house at West Stow with a steep thatched roof, woven wattle fence by a low side extension, and modern visitors at the right."
             }
           ]
         },
@@ -283,7 +283,7 @@
             {
               "id": "ks2_anglo_saxons_vikings_l1_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_claw_beaker.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_claw_beaker.jpg",
@@ -309,10 +309,31 @@
           "id": "ks2_anglo_saxons_vikings_l1_src_a",
           "letter": "A",
           "source_letter": "A",
+          "type": "artefact",
+          "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
+          "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
+          "title": "Source A: Gilt-Bronze Anglo-Saxon Saucer Brooch (6th Century AD)",
+          "caption": "Broken crescent-shaped fragment of a round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
+          "author": "Early Anglo-Saxon Master Metalworker",
+          "date": "6th Century AD",
+          "context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold.",
+          "source_context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source A prove that early Anglo-Saxon villagers were more than just rough warriors?",
+          "question_badge": "Source Inference",
+          "question": "Look at the shiny gold spiral patterns on this brooch piece. What two jobs did it do for an Anglo-Saxon woman?",
+          "model_answer": "First, it pinned heavy woollen dresses tightly at the shoulder. Second, its shiny gold patterns showed off the wearer’s wealth and skilled craft.",
+          "text": "Artefact note: Photographed from both sides above a millimetre scale, this crescent-shaped bronze brooch fragment shows a smooth curved back on the left. On the right, bright gold coating gleams across a beaded rim, a raised four-sided frame, and deep spiral grooves.",
+          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sA.mp3",
+          "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…",
+          "image_alt": "Split photograph of a broken crescent-shaped gilt-bronze Anglo-Saxon saucer brooch fragment above a millimetre scale bar, showing the plain reverse on the left and gold spiral carvings on the right."
+        },
+        {
+          "id": "ks2_anglo_saxons_vikings_l1_src_b",
+          "letter": "B",
+          "source_letter": "B",
           "type": "hybrid",
           "src": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
           "image": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
-          "title": "Source A: Reconstructed Anglo-Saxon Village House at West Stow & Bede's Account of the Settlers (AD 731)",
+          "title": "Source B: Reconstructed Anglo-Saxon Village House at West Stow & Bede's Account of the Settlers (AD 731)",
           "caption": "Reconstructed 5th–6th century Anglo-Saxon timber workshop house with a steep thatched roof at West Stow in Suffolk, paired with Bede’s AD 731 account.",
           "author": "West Stow Archaeologists & Venerable Bede (AD 731)",
           "date": "c. AD 450–600 site / AD 731 text",
@@ -323,35 +344,14 @@
           "model_answer": "This house is a modern copy built from old post-holes, not a real 5th-century home. Bede also wrote his book in AD 731, long after the first settlers arrived.",
           "text": "Venerable Bede (AD 731): \"Those who came over were of the three most powerful nations of Germany — Saxons, Angles, and Jutes. From the Jutes are descended the people of Kent [...] From the Angles [...] Mercians, all the race of the Northumbrians.\"<br><br><strong>In plain words:</strong> The monk Bede explains that three seafaring peoples — the Angles, Saxons, and Jutes — sailed across the North Sea to settle new kingdoms across Britain.",
           "provenance": "Reconstructed Anglo-Saxon sunken-featured weaving house at West Stow, Suffolk, paired with Venerable Bede, History of the English Church and People of the English Nation, Book I, Chapter 15 (AD 731), translated by J. A. Giles (London: Henry G. Bohn, 1847 — Public Domain).",
-          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sA.mp3",
+          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sB.mp3",
           "studio_voice_label": "Reconstructed Anglo-Saxon Villag…",
           "image_alt": "Reconstructed Anglo-Saxon timber plank house at West Stow with a steep thatched roof, woven wattle fence by a low side extension, and modern visitors at the right."
         },
         {
-          "id": "ks2_anglo_saxons_vikings_l1_src_b",
-          "letter": "B",
-          "source_letter": "B",
-          "type": "artefact",
-          "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
-          "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
-          "title": "Source B: Gilt-Bronze Anglo-Saxon Saucer Brooch (6th Century AD)",
-          "caption": "Broken crescent-shaped fragment of a round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
-          "author": "Early Anglo-Saxon Master Metalworker",
-          "date": "6th Century AD",
-          "context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold.",
-          "source_context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source B prove that early Anglo-Saxon villagers were more than just rough warriors?",
-          "question_badge": "Source Inference",
-          "question": "Look at the shiny gold spiral patterns on this brooch piece. What two jobs did it do for an Anglo-Saxon woman?",
-          "model_answer": "First, it pinned heavy woollen dresses tightly at the shoulder. Second, its shiny gold patterns showed off the wearer’s wealth and skilled craft.",
-          "text": "Artefact note: Photographed from both sides above a millimetre scale, this crescent-shaped bronze brooch fragment shows a smooth curved back on the left. On the right, bright gold coating gleams across a beaded rim, a raised four-sided frame, and deep spiral grooves.",
-          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sB.mp3",
-          "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…",
-          "image_alt": "Split photograph of a broken crescent-shaped gilt-bronze Anglo-Saxon saucer brooch fragment above a millimetre scale bar, showing the plain reverse on the left and gold spiral carvings on the right."
-        },
-        {
           "id": "ks2_anglo_saxons_vikings_l1_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_claw_beaker.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_claw_beaker.jpg",
@@ -1032,8 +1032,8 @@
         ],
         "source_context": {
           "Source A": "Shattered into over 500 rusted pieces when the burial chamber roof collapsed at Sutton Hoo (c. AD 625), this royal helmet was pieced back together like a 3D jigsaw. **Hinge Question:** How does the Sutton Hoo helmet overturn the old myth that the centuries after Rome left were a \"Dark Age\" of clumsy craftsmanship?",
-          "Source B": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
-          "Source C": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?"
+          "Source B": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?",
+          "Source C": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -1073,7 +1073,7 @@
               {
                 "time": "08–22m",
                 "label": "Act 3 Reading & Sources C–D",
-                "instruction": "Read Act 3 (Abbess Hilda, vellum manuscripts, Lindisfarne Gospels, and Bede at Jarrow) and examine Source B (Lindisfarne carpet page) and Source C (Bewcastle Cross)."
+                "instruction": "Read Act 3 (Abbess Hilda, vellum manuscripts, Lindisfarne Gospels, and Bede at Jarrow) and examine Source C (Lindisfarne carpet page) and Source B (Bewcastle Cross)."
               },
               {
                 "time": "22–42m",
@@ -1244,24 +1244,23 @@
             {
               "id": "ks2_anglo_saxons_vikings_l2_src_b",
               "letter": "B",
-              "source_letter": "C",
-              "type": "hybrid",
-              "src": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
-              "image": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
-              "title": "Source B: Illuminated Carpet Page from the Lindisfarne Gospels (c. AD 715) & Bede on Monastic Learning (AD 731)",
-              "caption": "Painted cross-carpet page from the Lindisfarne Gospels (c. AD 715), created on Holy Island using calfskin vellum and bright mineral paints.",
-              "author": "Bishop Eadfrith of Lindisfarne & Venerable Bede (AD 731)",
-              "date": "c. AD 715–731",
-              "context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God.",
-              "source_context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
-              "question_badge": "Historical Significance",
-              "question": "Look at the tiny birds and bright cross patterns in Source B. How did monasteries change books, art, and learning in Britain?",
-              "model_answer": "Monks painted rich books like the Lindisfarne Gospels on calfskin vellum. Monasteries also built schools where people learned Latin reading and wrote history.",
-              "text": "Venerable Bede (AD 731): \"I have spent all the remainder of my life in this monastery [...] and amidst the daily care of singing in the church, I always took delight in learning, teaching, and writing.\"<br><br><strong>In plain words:</strong> Bede says he lived happily inside Jarrow Monastery from boyhood, spending every day singing in church, studying, teaching pupils, and writing history books.",
-              "provenance": "Cross-carpet folio from the Lindisfarne Gospels (British Library Cotton MS Nero D.IV, c. AD 715), paired with Venerable Bede, History of the English Church and People of the English Nation, Book V, Chapter 24 (AD 731), translated by J. A. Giles (1847 — Public Domain).",
+              "source_letter": "B",
+              "type": "visual",
+              "src": "/units/ks2_anglo_saxons_vikings/assets/bewcastle_anglo_saxon_cross.jpg",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/bewcastle_anglo_saxon_cross.jpg",
+              "title": "Source B: Carved Anglo-Saxon Stone High Cross at Bewcastle, Cumbria (Late 7th–Early 8th Century AD)",
+              "caption": "Standing over four metres tall in a Cumbria churchyard, the sandstone Bewcastle Cross combines Christian figures, vine scrolls, a sundial, and Old English runes.",
+              "author": "Northumbrian Master Stone-Sculptors",
+              "date": "c. AD 680–720",
+              "context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes!",
+              "source_context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?",
+              "question_badge": "Change & Continuity",
+              "question": "Look at the carved stone figures and straight runes in Source B. Why put Christian scenes and Old English runes together?",
+              "model_answer": "Most villagers could not read Latin books inside monasteries. Carving Christian stories beside familiar Old English runes helped local people understand the new faith.",
+              "text": "Artefact note: Rising over four metres tall beside a Cumbria stone church and smaller gravestones, this weathered sandstone shaft stands outdoors in all weathers. Three deep arched niches hold carved robed figures separated by rectangular panels of straight-lined Old English runes.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sB.mp3",
-              "studio_voice_label": "Illuminated Carpet Page from the…",
-              "image_alt": "Illuminated cross-carpet page from the Lindisfarne Gospels painted on vellum with bright geometric knotwork, a central cross, and borders of intertwined birds and corner beasts."
+              "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…",
+              "image_alt": "Black-and-white photograph of the tall weathered sandstone Bewcastle Cross shaft in a Cumbria churchyard, showing three arched niches with carved figures and rectangular panels of Old English runes."
             }
           ]
         },
@@ -1279,23 +1278,24 @@
             {
               "id": "ks2_anglo_saxons_vikings_l2_src_c",
               "letter": "C",
-              "source_letter": "D",
-              "type": "visual",
-              "src": "/units/ks2_anglo_saxons_vikings/assets/bewcastle_anglo_saxon_cross.jpg",
-              "image": "/units/ks2_anglo_saxons_vikings/assets/bewcastle_anglo_saxon_cross.jpg",
-              "title": "Source C: Carved Anglo-Saxon Stone High Cross at Bewcastle, Cumbria (Late 7th–Early 8th Century AD)",
-              "caption": "Standing over four metres tall in a Cumbria churchyard, the sandstone Bewcastle Cross combines Christian figures, vine scrolls, a sundial, and Old English runes.",
-              "author": "Northumbrian Master Stone-Sculptors",
-              "date": "c. AD 680–720",
-              "context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes!",
-              "source_context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?",
-              "question_badge": "Change & Continuity",
-              "question": "Look at the carved stone figures and straight runes in Source C. Why put Christian scenes and Old English runes together?",
-              "model_answer": "Most villagers could not read Latin books inside monasteries. Carving Christian stories beside familiar Old English runes helped local people understand the new faith.",
-              "text": "Artefact note: Rising over four metres tall beside a Cumbria stone church and smaller gravestones, this weathered sandstone shaft stands outdoors in all weathers. Three deep arched niches hold carved robed figures separated by rectangular panels of straight-lined Old English runes.",
+              "source_letter": "C",
+              "type": "hybrid",
+              "src": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
+              "image": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
+              "title": "Source C: Illuminated Carpet Page from the Lindisfarne Gospels (c. AD 715) & Bede on Monastic Learning (AD 731)",
+              "caption": "Painted cross-carpet page from the Lindisfarne Gospels (c. AD 715), created on Holy Island using calfskin vellum and bright mineral paints.",
+              "author": "Bishop Eadfrith of Lindisfarne & Venerable Bede (AD 731)",
+              "date": "c. AD 715–731",
+              "context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God.",
+              "source_context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
+              "question_badge": "Historical Significance",
+              "question": "Look at the tiny birds and bright cross patterns in Source C. How did monasteries change books, art, and learning in Britain?",
+              "model_answer": "Monks painted rich books like the Lindisfarne Gospels on calfskin vellum. Monasteries also built schools where people learned Latin reading and wrote history.",
+              "text": "Venerable Bede (AD 731): \"I have spent all the remainder of my life in this monastery [...] and amidst the daily care of singing in the church, I always took delight in learning, teaching, and writing.\"<br><br><strong>In plain words:</strong> Bede says he lived happily inside Jarrow Monastery from boyhood, spending every day singing in church, studying, teaching pupils, and writing history books.",
+              "provenance": "Cross-carpet folio from the Lindisfarne Gospels (British Library Cotton MS Nero D.IV, c. AD 715), paired with Venerable Bede, History of the English Church and People of the English Nation, Book V, Chapter 24 (AD 731), translated by J. A. Giles (1847 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sC.mp3",
-              "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…",
-              "image_alt": "Black-and-white photograph of the tall weathered sandstone Bewcastle Cross shaft in a Cumbria churchyard, showing three arched niches with carved figures and rectangular panels of Old English runes."
+              "studio_voice_label": "Illuminated Carpet Page from the…",
+              "image_alt": "Illuminated cross-carpet page from the Lindisfarne Gospels painted on vellum with bright geometric knotwork, a central cross, and borders of intertwined birds and corner beasts."
             }
           ]
         }
@@ -1325,45 +1325,45 @@
         {
           "id": "ks2_anglo_saxons_vikings_l2_src_b",
           "letter": "B",
-          "source_letter": "C",
-          "type": "hybrid",
-          "src": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
-          "image": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
-          "title": "Source B: Illuminated Carpet Page from the Lindisfarne Gospels (c. AD 715) & Bede on Monastic Learning (AD 731)",
-          "caption": "Painted cross-carpet page from the Lindisfarne Gospels (c. AD 715), created on Holy Island using calfskin vellum and bright mineral paints.",
-          "author": "Bishop Eadfrith of Lindisfarne & Venerable Bede (AD 731)",
-          "date": "c. AD 715–731",
-          "context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God.",
-          "source_context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
-          "question_badge": "Historical Significance",
-          "question": "Look at the tiny birds and bright cross patterns in Source B. How did monasteries change books, art, and learning in Britain?",
-          "model_answer": "Monks painted rich books like the Lindisfarne Gospels on calfskin vellum. Monasteries also built schools where people learned Latin reading and wrote history.",
-          "text": "Venerable Bede (AD 731): \"I have spent all the remainder of my life in this monastery [...] and amidst the daily care of singing in the church, I always took delight in learning, teaching, and writing.\"<br><br><strong>In plain words:</strong> Bede says he lived happily inside Jarrow Monastery from boyhood, spending every day singing in church, studying, teaching pupils, and writing history books.",
-          "provenance": "Cross-carpet folio from the Lindisfarne Gospels (British Library Cotton MS Nero D.IV, c. AD 715), paired with Venerable Bede, History of the English Church and People of the English Nation, Book V, Chapter 24 (AD 731), translated by J. A. Giles (1847 — Public Domain).",
-          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sB.mp3",
-          "studio_voice_label": "Illuminated Carpet Page from the…",
-          "image_alt": "Illuminated cross-carpet page from the Lindisfarne Gospels painted on vellum with bright geometric knotwork, a central cross, and borders of intertwined birds and corner beasts."
-        },
-        {
-          "id": "ks2_anglo_saxons_vikings_l2_src_c",
-          "letter": "C",
-          "source_letter": "D",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_anglo_saxons_vikings/assets/bewcastle_anglo_saxon_cross.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/bewcastle_anglo_saxon_cross.jpg",
-          "title": "Source C: Carved Anglo-Saxon Stone High Cross at Bewcastle, Cumbria (Late 7th–Early 8th Century AD)",
+          "title": "Source B: Carved Anglo-Saxon Stone High Cross at Bewcastle, Cumbria (Late 7th–Early 8th Century AD)",
           "caption": "Standing over four metres tall in a Cumbria churchyard, the sandstone Bewcastle Cross combines Christian figures, vine scrolls, a sundial, and Old English runes.",
           "author": "Northumbrian Master Stone-Sculptors",
           "date": "c. AD 680–720",
           "context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes!",
           "source_context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?",
           "question_badge": "Change & Continuity",
-          "question": "Look at the carved stone figures and straight runes in Source C. Why put Christian scenes and Old English runes together?",
+          "question": "Look at the carved stone figures and straight runes in Source B. Why put Christian scenes and Old English runes together?",
           "model_answer": "Most villagers could not read Latin books inside monasteries. Carving Christian stories beside familiar Old English runes helped local people understand the new faith.",
           "text": "Artefact note: Rising over four metres tall beside a Cumbria stone church and smaller gravestones, this weathered sandstone shaft stands outdoors in all weathers. Three deep arched niches hold carved robed figures separated by rectangular panels of straight-lined Old English runes.",
-          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sC.mp3",
+          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sB.mp3",
           "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…",
           "image_alt": "Black-and-white photograph of the tall weathered sandstone Bewcastle Cross shaft in a Cumbria churchyard, showing three arched niches with carved figures and rectangular panels of Old English runes."
+        },
+        {
+          "id": "ks2_anglo_saxons_vikings_l2_src_c",
+          "letter": "C",
+          "source_letter": "C",
+          "type": "hybrid",
+          "src": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
+          "image": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
+          "title": "Source C: Illuminated Carpet Page from the Lindisfarne Gospels (c. AD 715) & Bede on Monastic Learning (AD 731)",
+          "caption": "Painted cross-carpet page from the Lindisfarne Gospels (c. AD 715), created on Holy Island using calfskin vellum and bright mineral paints.",
+          "author": "Bishop Eadfrith of Lindisfarne & Venerable Bede (AD 731)",
+          "date": "c. AD 715–731",
+          "context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God.",
+          "source_context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
+          "question_badge": "Historical Significance",
+          "question": "Look at the tiny birds and bright cross patterns in Source C. How did monasteries change books, art, and learning in Britain?",
+          "model_answer": "Monks painted rich books like the Lindisfarne Gospels on calfskin vellum. Monasteries also built schools where people learned Latin reading and wrote history.",
+          "text": "Venerable Bede (AD 731): \"I have spent all the remainder of my life in this monastery [...] and amidst the daily care of singing in the church, I always took delight in learning, teaching, and writing.\"<br><br><strong>In plain words:</strong> Bede says he lived happily inside Jarrow Monastery from boyhood, spending every day singing in church, studying, teaching pupils, and writing history books.",
+          "provenance": "Cross-carpet folio from the Lindisfarne Gospels (British Library Cotton MS Nero D.IV, c. AD 715), paired with Venerable Bede, History of the English Church and People of the English Nation, Book V, Chapter 24 (AD 731), translated by J. A. Giles (1847 — Public Domain).",
+          "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sC.mp3",
+          "studio_voice_label": "Illuminated Carpet Page from the…",
+          "image_alt": "Illuminated cross-carpet page from the Lindisfarne Gospels painted on vellum with bright geometric knotwork, a central cross, and borders of intertwined birds and corner beasts."
         }
       ],
       "causal_domino_spine": {
@@ -1972,7 +1972,8 @@
           "block_index": 3,
           "teacher_guidance": "Visits the Northumbrian cliff-top monastery at Whitby where Abbess Hilda led monks and nuns and hosted the landmark Synod of AD 664."
         }
-      ]
+      ],
+      "banner_image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_gold_buckle.jpg"
     },
     {
       "id": "lesson_3",
@@ -2951,7 +2952,8 @@
           "block_index": 2,
           "teacher_guidance": "Neil Oliver investigates overlapping clinker-built oak hulls, shallow draughts, and navigation techniques that enabled rapid Viking sea crossings and river raids."
         }
-      ]
+      ],
+      "banner_image": "/units/ks2_anglo_saxons_vikings/assets/viking_coastal_shield_wall.jpg"
     },
     {
       "id": "lesson_4",
@@ -3181,7 +3183,7 @@
               "provenance": "The Alfred Jewel (Ashmolean Museum, Oxford, AN1836 p.135.371; Public Domain illustration, fresh direct translation from the original Old English inscription and Preface).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sA.mp3",
               "studio_voice_label": "The Gold",
-              "image_alt": "Black-and-white line drawing of the teardrop-shaped Alfred Jewel showing its hollow top socket, Old English inscription along the rim, and central figure holding two flowered rods."
+              "image_alt": "Black-and-white line engraving of the back and side of the teardrop-shaped Alfred Jewel showing its hollow top socket, engraved scrolling foliage backplate, and Old English inscription along the rim."
             }
           ]
         },
@@ -3212,7 +3214,7 @@
               "question_badge": "Historical Significance",
               "question": "Read the four lines of letters stamped on this silver coin. Why was putting the king’s name on everyday pennies so clever?",
               "model_answer": "The coin reads \"Alfred, King of the Saxons\" in Latin. Every trader and farmer holding a penny was reminded who ruled and kept peace.",
-              "text": "Coin inscription (c. AD 886–899): \"AELFRED REX ANGLO[RUM]\" — \"Alfred, King of the English.\"<br><br><strong>In plain words:</strong> Instead of calling himself only King of Wessex, Alfred stamped his everyday silver pennies \"King of the English\" to unite Anglo-Saxons together.",
+              "text": "Coin inscription (AD 871–899): \"+ AELFRED REX SAXONUM\" — \"Alfred, King of the Saxons.\"<br><br><strong>In plain words:</strong> Rather than calling himself only King of Wessex, King Alfred stamped \"Alfred, King of the Saxons\" onto everyday silver pennies across his kingdom.",
               "provenance": "Silver coin of King Alfred the Great, reigned AD 871–899 (Public Domain photograph by PHGCOM; fresh direct translation from the Latin legend).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sB.mp3",
               "studio_voice_label": "Silver Penny Coin of King Alfred…",
@@ -3307,7 +3309,7 @@
           "provenance": "The Alfred Jewel (Ashmolean Museum, Oxford, AN1836 p.135.371; Public Domain illustration, fresh direct translation from the original Old English inscription and Preface).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sA.mp3",
           "studio_voice_label": "The Gold",
-          "image_alt": "Black-and-white line drawing of the teardrop-shaped Alfred Jewel showing its hollow top socket, Old English inscription along the rim, and central figure holding two flowered rods."
+          "image_alt": "Black-and-white line engraving of the back and side of the teardrop-shaped Alfred Jewel showing its hollow top socket, engraved scrolling foliage backplate, and Old English inscription along the rim."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l4_src_b",
@@ -3325,7 +3327,7 @@
           "question_badge": "Historical Significance",
           "question": "Read the four lines of letters stamped on this silver coin. Why was putting the king’s name on everyday pennies so clever?",
           "model_answer": "The coin reads \"Alfred, King of the Saxons\" in Latin. Every trader and farmer holding a penny was reminded who ruled and kept peace.",
-          "text": "Coin inscription (c. AD 886–899): \"AELFRED REX ANGLO[RUM]\" — \"Alfred, King of the English.\"<br><br><strong>In plain words:</strong> Instead of calling himself only King of Wessex, Alfred stamped his everyday silver pennies \"King of the English\" to unite Anglo-Saxons together.",
+          "text": "Coin inscription (AD 871–899): \"+ AELFRED REX SAXONUM\" — \"Alfred, King of the Saxons.\"<br><br><strong>In plain words:</strong> Rather than calling himself only King of Wessex, King Alfred stamped \"Alfred, King of the Saxons\" onto everyday silver pennies across his kingdom.",
           "provenance": "Silver coin of King Alfred the Great, reigned AD 871–899 (Public Domain photograph by PHGCOM; fresh direct translation from the Latin legend).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sB.mp3",
           "studio_voice_label": "Silver Penny Coin of King Alfred…",
@@ -3969,7 +3971,8 @@
           "block_index": 2,
           "teacher_guidance": "Neil Oliver traces the Great Heathen Army's winter camp at Repton and explains how England was partitioned along the Danelaw frontier."
         }
-      ]
+      ],
+      "banner_image": "/units/ks2_anglo_saxons_vikings/assets/viking_palisade_shield_wall.jpg"
     },
     {
       "id": "lesson_5",
@@ -4216,7 +4219,7 @@
             {
               "id": "ks2_anglo_saxons_vikings_l5_src_b",
               "letter": "B",
-              "source_letter": "C",
+              "source_letter": "B",
               "type": "artefact",
               "src": "/units/ks2_anglo_saxons_vikings/assets/viking_gaming_pieces_bone.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/viking_gaming_pieces_bone.jpg",
@@ -4275,7 +4278,7 @@
             {
               "id": "ks2_anglo_saxons_vikings_l5_src_c",
               "letter": "C",
-              "source_letter": "D",
+              "source_letter": "C",
               "type": "visual",
               "src": "/units/ks2_anglo_saxons_vikings/assets/gosforth_viking_cross_cumbria.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/gosforth_viking_cross_cumbria.jpg",
@@ -4322,7 +4325,7 @@
         {
           "id": "ks2_anglo_saxons_vikings_l5_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_anglo_saxons_vikings/assets/viking_gaming_pieces_bone.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/viking_gaming_pieces_bone.jpg",
@@ -4343,7 +4346,7 @@
         {
           "id": "ks2_anglo_saxons_vikings_l5_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_anglo_saxons_vikings/assets/gosforth_viking_cross_cumbria.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/gosforth_viking_cross_cumbria.jpg",
@@ -4974,7 +4977,8 @@
           "block_index": 2,
           "teacher_guidance": "Neil Oliver examines archaeological evidence of long-distance Viking merchant networks linking northern Europe with Byzantium and silver markets in the Islamic world."
         }
-      ]
+      ],
+      "banner_image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg"
     },
     {
       "id": "lesson_6",
@@ -5959,7 +5963,8 @@
           "block_index": 3,
           "teacher_guidance": "Concise animated summary explaining how Harold's forced march from Stamford Bridge and Norman feigned retreats broke the Anglo-Saxon shield wall."
         }
-      ]
+      ],
+      "banner_image": "/units/ks2_anglo_saxons_vikings/assets/hastings_1066_shield_wall.jpg"
     }
   ],
   "key_individuals": [

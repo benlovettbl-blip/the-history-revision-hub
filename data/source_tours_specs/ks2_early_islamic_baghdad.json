@@ -108,7 +108,7 @@
         {
           "id": "b2",
           "label": "2. Baked Bricks Instead of Stone",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 49,
           "text": "Follow the arched causeway crossing the old moat. With scarce stone near the Tigris, builders baked tough clay bricks."
@@ -290,7 +290,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_early_islamic_baghdad_l3_src_c"
+        "ks2_early_islamic_baghdad_l3_src_b"
       ],
       "matchImageSubstrings": [
         "dioscorides_herbal_pharmacy_baghdad"
@@ -360,7 +360,7 @@
         {
           "id": "b3",
           "label": "3. Reaching Distant Lands",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 83,
           "originY": 60,
           "text": "Camel caravans linked Asia’s overland trails to ocean ports. How far west did Baghdad’s trade goods actually travel?"
@@ -384,7 +384,7 @@
         {
           "id": "b1",
           "label": "1. Stamped Pure Silver",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 49,
           "text": "Meet the silver dirham, Baghdad’s everyday trade coin. Bold, straight-edged Arabic letters cross its flat silver centre."
@@ -412,7 +412,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_early_islamic_baghdad_l4_src_a"
+        "ks2_early_islamic_baghdad_l4_src_b"
       ],
       "matchImageSubstrings": [
         "wasiti_indian_ocean_dhow_ship"
@@ -429,7 +429,7 @@
           "scale": 2.15,
           "originX": 48,
           "originY": 56,
-          "text": "Count the six bearded merchants in colourful turbans peeking from the cabin windows of this AD 1237 Baghdad painting!"
+          "text": "Count the six turbaned merchants peeking from the cabin windows of this AD 1237 Baghdad painting!"
         },
         {
           "id": "b2",
@@ -474,7 +474,7 @@
         {
           "id": "b2",
           "label": "2. Cool Shaded Walkways",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 79,
           "originY": 64,
           "text": "Around the open square run double-decker arched walkways that trapped cool breezes during baking summer afternoons."
@@ -522,7 +522,7 @@
         {
           "id": "b3",
           "label": "3. Glowing Gold and Enamel",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 55,
           "originY": 62,
           "text": "Inside sat a small cup of water and olive oil. When lit, a floating wick made the gold patterns glow."
@@ -548,7 +548,7 @@
         {
           "id": "b1",
           "label": "1. Turquoise Against Dark Brown",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 30,
           "text": "Ready for a medieval game? Sixteen glossy turquoise clay pieces face sixteen brown ones in shatranj, an ancestor of chess."

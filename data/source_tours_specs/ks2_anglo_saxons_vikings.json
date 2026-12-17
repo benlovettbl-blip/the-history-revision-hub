@@ -19,7 +19,7 @@
         {
           "id": "b1",
           "label": "1. Oak Plank Walls",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 58,
           "text": "Step into a Suffolk clearing fifteen hundred years ago! Split oak planks form sturdy walls with no glass windows."
@@ -27,7 +27,7 @@
         {
           "id": "b2",
           "label": "2. Steep Reed Thatch",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 31,
           "originY": 48,
           "text": "Look at those steep roofs of bundled river reeds. Rainwater slid straight off before soaking the smoky room inside."
@@ -173,7 +173,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "ks2_anglo_saxons_vikings_l2_src_b"
+        "ks2_anglo_saxons_vikings_l2_src_c"
       ],
       "matchImageSubstrings": [
         "asv_l2_src2_lindisfarne_gospels_carpet"
@@ -236,7 +236,7 @@
         {
           "id": "b2",
           "label": "2. Locked Round Shields",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 52,
           "text": "Look how these warriors lock painted wooden shields edge to edge. Iron bosses in the middle bat enemy spears aside."
@@ -320,7 +320,7 @@
         {
           "id": "b2",
           "label": "2. Pointed Timber Walls",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 32,
           "text": "Look past the raised spears and axes to that tall row of pointed tree trunks forming a fort wall."
@@ -396,7 +396,7 @@
         {
           "id": "b1",
           "label": "1. Stamped With Alfred’s Name",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 38,
           "text": "Look at the raised letters across the top two lines of this silver coin! They spell AELFRED — King Alfred himself."
@@ -412,7 +412,7 @@
         {
           "id": "b3",
           "label": "3. Ring of Silver Dots",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 75,
           "originY": 46,
           "text": "Spot the neat circle of silver dots near the rim? Nobody could secretly snip silver off the edge!"
@@ -445,7 +445,7 @@
         {
           "id": "b2",
           "label": "2. Slanted Oak Timbers",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 58,
           "text": "Look at the sturdy slanted timbers propping up whitewashed walls. One small window let daylight into the workshop inside."
@@ -570,7 +570,7 @@
         {
           "id": "b2",
           "label": "2. Clashing Ash Spears",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 54,
           "text": "Right in the middle, long wooden spears crash against chainmail and helmets as two armies wrestle for the hilltop."
@@ -619,7 +619,7 @@
         {
           "id": "b3",
           "label": "3. Forging One England",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 46,
           "text": "Saint Cuthbert raises one hand in blessing beside a tiled church. Athelstan united Saxon and Viking lands into one England."
@@ -665,9 +665,13 @@
           "scale": 2.1,
           "originX": 85,
           "originY": 40,
-          "text": "Yet look right: five onlookers spin round and throw up their hands, staring toward Halley’s Comet blazing overhead!"
+          "text": "Yet look right: five onlookers spin round and throw up their hands in alarm, right before the next panel stitches Halley’s Comet overhead!"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the crowned king in the centre with the crowd on the right.",
+        "question": "Norman winners paid for this embroidery years later. Why did they stitch anxious onlookers beside Harold’s coronation, right before Halley’s Comet appears in the next scene?"
+      }
     }
   ]
 }

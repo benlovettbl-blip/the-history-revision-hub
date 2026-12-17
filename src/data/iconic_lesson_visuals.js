@@ -271,7 +271,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_5: {
       cardImage: '/units/ks2_ancient_greece/assets/death_of_socrates_david_painting.jpg',
       heroCameo: '/units/ks2_ancient_greece/assets/hippocrates_inscribed_bust.jpg',
-      cameoAlt: 'Inscribed Marble Bust of Physician Hippocrates of Kos',
+      cameoAlt: 'Inscribed Bronze Bust of Physician Hippocrates of Kos',
     },
     lesson_6: {
       cardImage: '/units/ks2_ancient_greece/assets/alexander_mosaic_bucephalus.jpg',

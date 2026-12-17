@@ -418,7 +418,7 @@
         "question": "This helmet covered almost the whole head in solid bronze. What did a Greek soldier gain, and what did he risk losing?"
       },
       "matchSourceIds": [
-        "ks2_ancient_greece_l2_src_c"
+        "ks2_ancient_greece_l2_src_b"
       ],
       "matchImageSubstrings": [
         "bronze_corinthian_hoplite_helmet"
@@ -513,7 +513,7 @@
         "question": "Greek families poured wine and olive oil from jars like this at feasts. How did painted pots keep myths alive?"
       },
       "matchSourceIds": [
-        "ks2_ancient_greece_l3_src_c"
+        "ks2_ancient_greece_l3_src_b"
       ],
       "matchImageSubstrings": [
         "heracles_hydra_black_figure_vase"
@@ -933,7 +933,7 @@
         "question": "Rich owners paid for expensive bronze statues of winning horses, yet who took the real physical danger on the racetrack?"
       },
       "matchSourceIds": [
-        "ks2_ancient_greece_l6_src_c"
+        "ks2_ancient_greece_l6_src_b"
       ],
       "matchImageSubstrings": [
         "artemision_bronze_racehorse_jockey"

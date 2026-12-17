@@ -568,7 +568,7 @@
         "question": "Why was it so important for Baghdad’s hospitals to write down exact medicine measurements instead of letting sellers guess?"
       },
       "matchSourceIds": [
-        "ks2_early_islamic_baghdad_l3_src_c"
+        "ks2_early_islamic_baghdad_l3_src_b"
       ],
       "matchImageSubstrings": [
         "dioscorides_herbal_pharmacy_baghdad"
@@ -708,7 +708,7 @@
         "question": "What does a Baghdad painting of ocean merchants and stitched wooden ships reveal about where the city’s riches came from?"
       },
       "matchSourceIds": [
-        "ks2_early_islamic_baghdad_l4_src_a"
+        "ks2_early_islamic_baghdad_l4_src_b"
       ],
       "matchImageSubstrings": [
         "wasiti_indian_ocean_dhow_ship"
@@ -718,7 +718,7 @@
       "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_indian_ocean_dhow_ship.jpg",
       "audio": "/audio/source_tours/baghdad_l4_src.mp3",
       "credit": "Yahya ibn Mahmud al-Wasiti, Indian Ocean Dhow Ship from Maqamat of al-Hariri (Baghdad, AD 1237) • Bibliothèque nationale de France, MS Arabe 5847 (Public Domain)",
-      "durationSec": 28.8,
+      "durationSec": 21.9,
       "beats": [
         {
           "id": "b1",
@@ -727,12 +727,12 @@
           "scale": 2.15,
           "originX": 48,
           "originY": 56,
-          "subtitle": "Count the six bearded merchants in colourful turbans peeking from the cabin windows of this AD 1237 Baghdad painting!"
+          "subtitle": "Count the six turbaned merchants peeking from the cabin windows of this AD 1237 Baghdad painting!"
         },
         {
           "id": "b2",
           "label": "2. Planks Sewn With Rope",
-          "startSec": 9.4,
+          "startSec": 6.6,
           "scale": 2.15,
           "originX": 46,
           "originY": 69,
@@ -741,7 +741,7 @@
         {
           "id": "b3",
           "label": "3. Sailing Monsoon Winds",
-          "startSec": 20.2,
+          "startSec": 16.1,
           "scale": 1.95,
           "originX": 32,
           "originY": 29,

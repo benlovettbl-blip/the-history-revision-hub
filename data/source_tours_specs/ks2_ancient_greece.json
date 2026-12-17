@@ -26,7 +26,7 @@
         {
           "id": "b2",
           "label": "2. A Highway of Blue Water",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 20,
           "originY": 62,
           "text": "Down below, wooden ships hopped from island to island across the bright blue Aegean Sea."
@@ -68,7 +68,7 @@
         {
           "id": "b2",
           "label": "2. Twin Guardian Lions",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 48,
           "text": "Above the doorway, two muscular stone lions rear up with their front paws resting on twin altars."
@@ -116,7 +116,7 @@
         {
           "id": "b3",
           "label": "3. Athens Versus Sparta",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 25,
           "originY": 62,
           "text": "Yet rival Sparta had zero citizen voting and trained children for battle instead. Where would you rather grow up?"
@@ -156,7 +156,7 @@
         {
           "id": "b3",
           "label": "3. Spell His Name in Greek",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 84,
           "text": "Chiselled capital letters on the stone pillar spell out 'Pericles, son of Xanthippus, the Athenian'."
@@ -168,7 +168,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_ancient_greece_l2_src_c"
+        "ks2_ancient_greece_l2_src_b"
       ],
       "matchImageSubstrings": [
         "bronze_corinthian_hoplite_helmet"
@@ -250,7 +250,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "ks2_ancient_greece_l3_src_c"
+        "ks2_ancient_greece_l3_src_b"
       ],
       "matchImageSubstrings": [
         "heracles_hydra_black_figure_vase"
@@ -312,7 +312,7 @@
         {
           "id": "b2",
           "label": "2. Squeezed Beside the Sea",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 56,
           "text": "Down below, towering rock walls pinched the coastal road against the water at the Hot Gates of Thermopylae."
@@ -344,7 +344,7 @@
         {
           "id": "b1",
           "label": "1. Towering Helmet Crest",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 18,
           "text": "Unearthed in Sparta itself, this marble warrior wears a giant curved crest designed to make commanders look taller and fiercer!"
@@ -434,7 +434,7 @@
         {
           "id": "b2",
           "label": "2. Know Yourself",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 72,
           "originY": 74,
           "text": "Travellers climbed past carved stone terraces where wise sayings urged visitors to think carefully and ask big questions."
@@ -604,7 +604,7 @@
         {
           "id": "b3",
           "label": "3. Pocket-Sized Propaganda",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 70,
           "originY": 50,
           "text": "Millions of coins like this carried twenty-something King Alexander’s fearless image from Greece all the way to Egypt and India."
@@ -616,7 +616,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "ks2_ancient_greece_l6_src_c"
+        "ks2_ancient_greece_l6_src_b"
       ],
       "matchImageSubstrings": [
         "artemision_bronze_racehorse_jockey"
@@ -646,7 +646,7 @@
         {
           "id": "b3",
           "label": "3. Saved by a Shipwreck",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 48,
           "text": "Most ancient bronzes were melted down, yet this masterpiece survived two thousand years hidden beneath Aegean waves!"

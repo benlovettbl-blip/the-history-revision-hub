@@ -9,11 +9,11 @@
       "updatedAt": "2026-11-23T23:08:23.714Z"
     },
     "lesson_4_sB": {
-      "hash": "e43737a0a6ed5bec",
-      "bytes": 92780,
+      "hash": "fc2a44db0205df36",
+      "bytes": 72332,
       "voiceKey": "male_historian",
       "badge": "Silver Penny Coin of King Alfred…",
-      "updatedAt": "2026-11-23T23:08:31.707Z"
+      "updatedAt": "2026-12-17T17:50:17.281Z"
     },
     "lesson_4_sC": {
       "hash": "52e08a503c5dc76c",
@@ -50,20 +50,6 @@
       "badge": "Silver Penny Coin & King Cnut's…",
       "updatedAt": "2026-11-23T23:08:34.688Z"
     },
-    "lesson_1_sA": {
-      "hash": "7ad2d5427e0d42e1",
-      "bytes": 140012,
-      "voiceKey": "male_historian",
-      "badge": "Reconstructed Anglo-Saxon Villag…",
-      "updatedAt": "2026-11-23T23:08:45.211Z"
-    },
-    "lesson_2_sC": {
-      "hash": "3c5fe3c927affee7",
-      "bytes": 97964,
-      "voiceKey": "male_historian",
-      "badge": "Carved Anglo-Saxon Stone High Cr…",
-      "updatedAt": "2026-11-27T00:19:19.779Z"
-    },
     "lesson_3_sA": {
       "hash": "f0f6d58ad49728d7",
       "bytes": 150092,
@@ -85,13 +71,6 @@
       "badge": "Battle Abbey on Senlac Hill (Has…",
       "updatedAt": "2026-11-23T23:12:39.384Z"
     },
-    "lesson_1_sB": {
-      "hash": "80cfb93a0e37b208",
-      "bytes": 88556,
-      "voiceKey": "female_historian",
-      "badge": "Gilt-Bronze Anglo-Saxon Saucer B…",
-      "updatedAt": "2026-11-27T00:19:17.203Z"
-    },
     "lesson_3_sB": {
       "hash": "34ac74b55c204900",
       "bytes": 87116,
@@ -105,6 +84,34 @@
       "voiceKey": "female_historian",
       "badge": "Viking-Age Strategy Gaming Piece…",
       "updatedAt": "2026-11-27T00:19:17.944Z"
+    },
+    "lesson_3_sC": {
+      "hash": "763060a4eb87de15",
+      "bytes": 90956,
+      "voiceKey": "male_historian",
+      "badge": "Forged Viking Iron Broadsword &…",
+      "updatedAt": "2026-11-27T00:19:20.091Z"
+    },
+    "lesson_5_sC": {
+      "hash": "2985408360c4b384",
+      "bytes": 85388,
+      "voiceKey": "male_historian",
+      "badge": "10th-Century Gosforth Stone Cros…",
+      "updatedAt": "2026-11-27T00:19:20.396Z"
+    },
+    "lesson_1_sA": {
+      "hash": "80cfb93a0e37b208",
+      "bytes": 88556,
+      "voiceKey": "female_historian",
+      "badge": "Gilt-Bronze Anglo-Saxon Saucer B…",
+      "updatedAt": "2026-11-27T00:19:17.203Z"
+    },
+    "lesson_1_sB": {
+      "hash": "7ad2d5427e0d42e1",
+      "bytes": 140012,
+      "voiceKey": "male_historian",
+      "badge": "Reconstructed Anglo-Saxon Villag…",
+      "updatedAt": "2026-11-23T23:08:45.211Z"
     },
     "lesson_1_sC": {
       "hash": "1927cf246ed94c55",
@@ -121,25 +128,18 @@
       "updatedAt": "2026-11-27T00:19:19.025Z"
     },
     "lesson_2_sB": {
+      "hash": "3c5fe3c927affee7",
+      "bytes": 97964,
+      "voiceKey": "male_historian",
+      "badge": "Carved Anglo-Saxon Stone High Cr…",
+      "updatedAt": "2026-11-27T00:19:19.779Z"
+    },
+    "lesson_2_sC": {
       "hash": "22945277f5b3e3fb",
       "bytes": 117740,
       "voiceKey": "male_historian",
       "badge": "Illuminated Carpet Page from the…",
       "updatedAt": "2026-11-27T00:19:19.442Z"
-    },
-    "lesson_3_sC": {
-      "hash": "763060a4eb87de15",
-      "bytes": 90956,
-      "voiceKey": "male_historian",
-      "badge": "Forged Viking Iron Broadsword &…",
-      "updatedAt": "2026-11-27T00:19:20.091Z"
-    },
-    "lesson_5_sC": {
-      "hash": "2985408360c4b384",
-      "bytes": 85388,
-      "voiceKey": "male_historian",
-      "badge": "10th-Century Gosforth Stone Cros…",
-      "updatedAt": "2026-11-27T00:19:20.396Z"
     }
   }
 }
