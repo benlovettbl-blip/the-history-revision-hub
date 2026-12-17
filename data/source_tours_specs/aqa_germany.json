@@ -374,7 +374,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_germany_l5_source_d"
+        "aqa_germany_l5_source_e"
       ],
       "matchImageSubstrings": [
         "l05_src_d_schleicher_reichstag_1932.jpg"
@@ -456,7 +456,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_germany_l6_source_a"
+        "aqa_germany_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_src_a_nazi_poster_our_last_hope_1932.jpg"
@@ -538,7 +538,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_germany_l7_source_b"
+        "aqa_germany_l7_source_e"
       ],
       "matchImageSubstrings": [
         "l07_src_b_papen_hitler_punch_cartoon_1933.jpg"
@@ -620,7 +620,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_germany_l8_source_c"
+        "aqa_germany_l8_source_a"
       ],
       "matchImageSubstrings": [
         "l08_src_c_van_der_lubbe_trial_1933.jpg"
@@ -792,7 +792,7 @@
       "title": "Werner Beucke, “Spendet für Mutter und Kind” Welfare Poster (1934)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NAZI WELFARE CAMPAIGN, 1934",
       "image": "/images/aqa_germany/l10_src_a_mutter_und_kind_poster_1934.jpg",
-      "credit": "Werner Beucke, NSV Poster 'Deutschland muß stärker werden — Spendet für Mutter und Kind' (1934) • Wikimedia Commons Historical Poster Archive (Public Domain)",
+      "credit": "Werner Beucke, NSV Poster 'Deutschland muß stark werden — Spendet für Mutter und Kind' (1934) • Wikimedia Commons Historical Poster Archive (Public Domain)",
       "styleSuffix": "speaking with incisive visual analysis, unpacking hidden ideological framing",
       "beats": [
         {
@@ -809,7 +809,7 @@
           "scale": 2.2,
           "originX": 35,
           "originY": 15,
-          "text": "Follow her gaze upward to the blond boy waving twin swastika flags beside the headline Deutschland muß stärker werden: Germany must grow stronger."
+          "text": "Follow her gaze upward to the blond boy waving twin swastika flags beside the headline Deutschland muß stark werden: Germany must become strong."
         },
         {
           "id": "b3",
@@ -1116,7 +1116,7 @@
       "matchSourceIds": [
         "aqa_germany_lesson_4_cameo"
       ],
-      "title": "Marlene Dietrich in Menswear Top Hat and Tailcoat (Weimar Berlin, c. 1930)",
+      "title": "Marlene Dietrich Studio Portrait in Fur Beret and Coat (Weimar Berlin, c. 1930)",
       "eyebrow": "GOLDEN AGE CULTURE CLUE • STRESEMANN RECOVERY, 1924–29",
       "image": "/images/aqa_germany/ki_marlene_dietrich.jpg",
       "credit": "Marlene Dietrich Studio Portrait (c. 1930) • Wikimedia Commons (Public Domain)",
@@ -1124,11 +1124,11 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Top Hat and Defiant Gaze",
+          "label": "1. Fur Beret and Defiant Gaze",
           "originX": 50,
           "originY": 28,
           "scale": 2.05,
-          "text": "Tilting a silk top hat above cool, direct eyes in tailored white tie, Berlin cabaret and cinema star Marlene Dietrich embodied the daring cultural liberation of late-1920s Weimar Germany."
+          "text": "Wearing a tilted dark fur beret and plush fur collar above cool, direct eyes, Berlin cabaret and cinema star Marlene Dietrich embodied the daring cultural liberation of late-1920s Weimar Germany."
         },
         {
           "id": "b2",

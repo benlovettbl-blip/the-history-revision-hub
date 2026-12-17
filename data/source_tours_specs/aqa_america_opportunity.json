@@ -47,7 +47,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l1_src_a"
+        "aqa_america_opportunity_l1_src_b"
       ],
       "matchImageSubstrings": [
         "l01_src_a_appliance_advert.jpg"
@@ -297,7 +297,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l4_src_a"
+        "aqa_america_opportunity_l4_src_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_immigration_quota_cartoon.jpg"
@@ -305,7 +305,7 @@
       "title": "“The Only Way to Handle It” — 1921 Immigration Quota Cartoon",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • US PRESS CARTOON, 1921",
       "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
-      "credit": "W. A. Rogers / Milton Halladay, 'The Only Way to Handle It' (1921) • Library of Congress (Public Domain)",
+      "credit": "Milton R. Halladay, 'The Only Way to Handle It' (Providence Evening Bulletin / Literary Digest, 7 May 1921) • Library of Congress (Public Domain)",
       "styleSuffix": "speaking with sharp satirical analysis of xenophobic visual rhetoric",
       "beats": [
         {
@@ -382,7 +382,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l5_src_b"
+        "aqa_america_opportunity_l5_src_c"
       ],
       "matchImageSubstrings": [
         "l05_src_b_breadline_1931.jpg"
@@ -465,7 +465,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l6_src_c"
+        "aqa_america_opportunity_l6_src_d"
       ],
       "matchImageSubstrings": [
         "l06_src_c_wpa_poster.jpg"
@@ -550,7 +550,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l7_src_b"
+        "aqa_america_opportunity_l7_src_e"
       ],
       "matchImageSubstrings": [
         "l07_src_b_sharecroppers_1936.jpg"
@@ -716,7 +716,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l9_src_b"
+        "aqa_america_opportunity_l9_src_a"
       ],
       "matchImageSubstrings": [
         "l09_src_b_huac_hearings.jpg"
@@ -799,7 +799,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l10_src_a"
+        "aqa_america_opportunity_l10_src_b"
       ],
       "matchImageSubstrings": [
         "l10_src_a_little_rock_1957.jpg"
@@ -853,11 +853,11 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Gloved Fist Against the Sky",
+          "label": "1. Gloved Fist and Shoe Above the Podium",
           "scale": 2.05,
           "originX": 50,
           "originY": 28,
-          "text": "Look up at gold medallist Tommie Smith on podium one, number three-zero-seven, bowing his head while the Star-Spangled Banner plays. Raised above him are a single black-gloved fist and a track shoe held in silent protest."
+          "text": "Look at gold medallist Tommie Smith on podium one, number three-zero-seven, raising his black-gloved right fist and holding up a track shoe in silent protest while receiving his medal."
         },
         {
           "id": "b2",
@@ -883,7 +883,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l11_src_c"
+        "aqa_america_opportunity_l11_src_b"
       ],
       "matchImageSubstrings": [
         "l11_src_c_detroit_1967.jpg"

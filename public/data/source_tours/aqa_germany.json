@@ -779,7 +779,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_germany_l5_source_d"
+        "aqa_germany_l5_source_e"
       ],
       "matchImageSubstrings": [
         "l05_src_d_schleicher_reichstag_1932.jpg"
@@ -874,7 +874,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_germany_l6_source_a"
+        "aqa_germany_l6_source_b"
       ],
       "matchImageSubstrings": [
         "l06_src_a_nazi_poster_our_last_hope_1932.jpg"
@@ -969,7 +969,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_germany_l7_source_b"
+        "aqa_germany_l7_source_e"
       ],
       "matchImageSubstrings": [
         "l07_src_b_papen_hitler_punch_cartoon_1933.jpg"
@@ -1064,7 +1064,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_germany_l8_source_c"
+        "aqa_germany_l8_source_a"
       ],
       "matchImageSubstrings": [
         "l08_src_c_van_der_lubbe_trial_1933.jpg"
@@ -1263,8 +1263,8 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NAZI WELFARE CAMPAIGN, 1934",
       "image": "/images/aqa_germany/l10_src_a_mutter_und_kind_poster_1934.jpg",
       "audio": "/audio/source_tours/aqag_l10_src.mp3",
-      "credit": "Werner Beucke, NSV Poster 'Deutschland muß stärker werden — Spendet für Mutter und Kind' (1934) • Wikimedia Commons Historical Poster Archive (Public Domain)",
-      "durationSec": 37.5,
+      "credit": "Werner Beucke, NSV Poster 'Deutschland muß stark werden — Spendet für Mutter und Kind' (1934) • Wikimedia Commons Historical Poster Archive (Public Domain)",
+      "durationSec": 36.1,
       "beats": [
         {
           "id": "b1",
@@ -1278,16 +1278,16 @@
         {
           "id": "b2",
           "label": "2. Paper Flags and National Strength",
-          "startSec": 12.4,
+          "startSec": 12,
           "scale": 2.2,
           "originX": 35,
           "originY": 15,
-          "subtitle": "Follow her gaze upward to the blond boy waving twin swastika flags beside the headline Deutschland muß stärker werden: Germany must grow stronger."
+          "subtitle": "Follow her gaze upward to the blond boy waving twin swastika flags beside the headline Deutschland muß stark werden: Germany must become strong."
         },
         {
           "id": "b3",
           "label": "3. Welfare Tied to Racial Birthrates",
-          "startSec": 24.3,
+          "startSec": 23.4,
           "scale": 2,
           "originX": 50,
           "originY": 90,
@@ -1298,7 +1298,7 @@
         "watchCue": "Compare the kneeling mother’s plain dress with the flags held aloft by the young boy.",
         "question": "Why did Nazi welfare propaganda link family charity directly to military strength rather than individual wellbeing?"
       },
-      "audioHash": "a9f7892bf189"
+      "audioHash": "bc9d04b5770e"
     },
     "aqag_l11_banner": {
       "mode": "banner_intro",
@@ -1631,30 +1631,30 @@
     "aqag_l4_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:44)",
+      "ctaLabel": "Portrait Clue (0:48)",
       "matchSourceIds": [
         "aqa_germany_lesson_4_cameo"
       ],
-      "title": "Marlene Dietrich in Menswear Top Hat and Tailcoat (Weimar Berlin, c. 1930)",
+      "title": "Marlene Dietrich Studio Portrait in Fur Beret and Coat (Weimar Berlin, c. 1930)",
       "eyebrow": "GOLDEN AGE CULTURE CLUE • STRESEMANN RECOVERY, 1924–29",
       "image": "/images/aqa_germany/ki_marlene_dietrich.jpg",
       "audio": "/audio/source_tours/aqag_l4_cameo.mp3",
       "credit": "Marlene Dietrich Studio Portrait (c. 1930) • Wikimedia Commons (Public Domain)",
-      "durationSec": 43.8,
+      "durationSec": 47.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Top Hat and Defiant Gaze",
+          "label": "1. Fur Beret and Defiant Gaze",
           "startSec": 0,
           "scale": 2.05,
           "originX": 50,
           "originY": 28,
-          "subtitle": "Tilting a silk top hat above cool, direct eyes in tailored white tie, Berlin cabaret and cinema star Marlene Dietrich embodied the daring cultural liberation of late-1920s Weimar Germany."
+          "subtitle": "Wearing a tilted dark fur beret and plush fur collar above cool, direct eyes, Berlin cabaret and cinema star Marlene Dietrich embodied the daring cultural liberation of late-1920s Weimar Germany."
         },
         {
           "id": "b2",
           "label": "2. Bauhaus, Cinema, and Votes",
-          "startSec": 14.7,
+          "startSec": 16.4,
           "scale": 1.95,
           "originX": 48,
           "originY": 62,
@@ -1663,7 +1663,7 @@
         {
           "id": "b3",
           "label": "3. Dancing on a Volcano",
-          "startSec": 27.9,
+          "startSec": 30.7,
           "scale": 1.45,
           "originX": 50,
           "originY": 48,
@@ -1671,7 +1671,7 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "1bcff5a643b1"
+      "audioHash": "03f6f286b885"
     },
     "aqag_l5_cameo": {
       "mode": "cameo_intro",

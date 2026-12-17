@@ -3728,6 +3728,29 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l3_source_a",
           "letter": "A",
+          "title": "Article 48 of the Weimar Constitution (11 August 1919)",
+          "type": "text",
+          "provenance": "Official English translation of Article 48 of the Constitution of the German Reich (11 August 1919).",
+          "citation": "Official English translation of Article 48 of the Constitution of the German Reich (11 August 1919).",
+          "question_badge": "Constitutional Flaw",
+          "question_type": "Constitutional Flaw",
+          "question": "Why did Article 48 in Source A become such a dangerous weakness for Weimar democracy?",
+          "model_answer": "Source A shows Article 48 gave the President broad, vague power to suspend civil rights and rule without parliament during a crisis—a loophole later abused in 1930–33 to bypass the Reichstag.",
+          "context": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos.",
+          "source_context": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos.",
+          "teacher_notes": {
+            "source_context": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos. **Class Discussion:** Why did the framers of the Weimar Constitution include Article 48 if they wanted a democratic republic?",
+            "class_discussion": "Why did the framers of the Weimar Constitution include Article 48 if they wanted a democratic republic?"
+          },
+          "quote": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
+          "text": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
+          "content": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_3_sA.mp3",
+          "studio_voice_label": "Article 48 of the Weimar Constit…"
+        },
+        {
+          "id": "aqa_germany_l3_source_b",
+          "letter": "B",
           "title": "Berlin Crowd Protesting the Treaty of Versailles (May 1919)",
           "type": "image",
           "provenance": "Archival press photograph taken outside the Reichstag, Berlin, May 1919.",
@@ -3746,29 +3769,6 @@ window.UNIT_DATA = {
           "src": "/images/aqa_germany/l03_src_a_reichstag_versailles_protest_1919.jpg",
           "image_alt": "Archival May 1919 photograph of thousands of German civilians gathered outside the Reichstag building in Berlin protesting against the terms of the Treaty of Versailles",
           "caption": "Vast crowd gathered outside the Reichstag in Berlin in May 1919 protesting the dictated terms of the Treaty of Versailles (Bundesarchiv CC BY-SA 3.0 DE)."
-        },
-        {
-          "id": "aqa_germany_l3_source_b",
-          "letter": "B",
-          "title": "Article 48 of the Weimar Constitution (11 August 1919)",
-          "type": "text",
-          "provenance": "Official English translation of Article 48 of the Constitution of the German Reich (11 August 1919).",
-          "citation": "Official English translation of Article 48 of the Constitution of the German Reich (11 August 1919).",
-          "question_badge": "Constitutional Flaw",
-          "question_type": "Constitutional Flaw",
-          "question": "Why did Article 48 in Source B become such a dangerous weakness for Weimar democracy?",
-          "model_answer": "Source B shows Article 48 gave the President broad, vague power to suspend civil rights and rule without parliament during a crisis—a loophole later abused in 1930–33 to bypass the Reichstag.",
-          "context": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos.",
-          "source_context": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos.",
-          "teacher_notes": {
-            "source_context": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos. **Class Discussion:** Why did the framers of the Weimar Constitution include Article 48 if they wanted a democratic republic?",
-            "class_discussion": "Why did the framers of the Weimar Constitution include Article 48 if they wanted a democratic republic?"
-          },
-          "quote": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
-          "text": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
-          "content": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_3_sB.mp3",
-          "studio_voice_label": "Article 48 of the Weimar Constit…"
         },
         {
           "id": "aqa_germany_l3_source_c",
@@ -5187,14 +5187,36 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l4_source_b",
           "letter": "B",
+          "title": "Nationalist Anti-Young Plan Campaign Poster (1929)",
+          "type": "image",
+          "provenance": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
+          "citation": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
+          "question_badge": "Political Extremism",
+          "question_type": "Political Extremism",
+          "question": "Why was the 1929 anti-Young Plan campaign shown in Source B a crucial breakthrough for Adolf Hitler?",
+          "model_answer": "Even though the referendum failed, campaigning alongside wealthy nationalist media tycoon Alfred Hugenberg gave Hitler national newspaper publicity and conservative respectability just before the Great Depression hit.",
+          "context": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households.",
+          "source_context": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households.",
+          "teacher_notes": {
+            "source_context": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households. **Class Discussion:** Why did nationalists reject the Young Plan even though it cut Germany’s reparations bill by two-thirds?",
+            "class_discussion": "Why did nationalists reject the Young Plan even though it cut Germany’s reparations bill by two-thirds?"
+          },
+          "image": "/images/aqa_germany/l04_src_e_anti_young_plan_poster_1929.jpg",
+          "src": "/images/aqa_germany/l04_src_e_anti_young_plan_poster_1929.jpg",
+          "image_alt": "1929 German nationalist anti-Young Plan campaign poster by Herbert Rothgaengel warning voters against generations of reparations payments",
+          "caption": "Right-wing nationalist campaign poster opposing the 1929 Young Plan, portraying continuing reparations as permanent bondage for German families (Public Domain)."
+        },
+        {
+          "id": "aqa_germany_l4_source_c",
+          "letter": "C",
           "title": "Stresemann Arriving in Paris for the Kellogg-Briand Pact (Aug 1928)",
           "type": "image",
           "provenance": "Agence Rol press photograph taken in Paris, August 1928.",
           "citation": "Agence Rol press photograph taken in Paris, August 1928.",
           "question_badge": "Diplomatic Change",
           "question_type": "Diplomatic Change",
-          "question": "How does Source B illustrate the dramatic improvement in Germany’s international standing since 1919?",
-          "model_answer": "Whereas German delegates in 1919 were barred from negotiating at Versailles, Source B shows Stresemann welcomed politely in Paris as an equal partner signing a global peace pact.",
+          "question": "How does Source C illustrate the dramatic improvement in Germany’s international standing since 1919?",
+          "model_answer": "Whereas German delegates in 1919 were barred from negotiating at Versailles, Source C shows Stresemann welcomed politely in Paris as an equal partner signing a global peace pact.",
           "context": "The 1928 Kellogg-Briand Pact had no military enforcement power, yet symbolised Germany’s full return to respectable international diplomacy.",
           "source_context": "The 1928 Kellogg-Briand Pact had no military enforcement power, yet symbolised Germany’s full return to respectable international diplomacy.",
           "teacher_notes": {
@@ -5205,29 +5227,6 @@ window.UNIT_DATA = {
           "src": "/images/aqa_germany/l04_src_b_kellogg_briand_1928.jpg",
           "image_alt": "Archival August 1928 press photograph of German Foreign Minister Gustav Stresemann arriving at the French Foreign Ministry in Paris for the Kellogg-Briand Pact",
           "caption": "Gustav Stresemann arriving at the Quai d’Orsay in Paris in August 1928 to sign the Kellogg-Briand Pact alongside sixty-one other nations (Public Domain)."
-        },
-        {
-          "id": "aqa_germany_l4_source_c",
-          "letter": "C",
-          "title": "A Conservative Critic Attacks Berlin Cabaret & Modernism (1927)",
-          "type": "text",
-          "provenance": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
-          "citation": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "What anxieties do the writer's attacks on 'cold glass boxes' and 'foreign jazz' let us infer about rural conservatives in 1927, and why is this commentary limited as evidence of wider German attitudes?",
-          "model_answer": "Describing Bauhaus architecture as 'cold glass boxes' and Berlin cabarets as 'foreign jazz' mocking 'the values of our countryside' reveals deep cultural fear among traditionalists that modern city life was eroding German identity. Because it voices a provincial conservative newspaper's polemic, however, it cannot represent the millions of urban Germans who welcomed Weimar cinema, music, and new freedoms.",
-          "context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\".",
-          "source_context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\".",
-          "teacher_notes": {
-            "source_context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\". **Class Discussion:** Why did cultural freedoms in Berlin accidentally make it harder for moderate politicians to keep conservative rural voters loyal?",
-            "class_discussion": "Why did cultural freedoms in Berlin accidentally make it harder for moderate politicians to keep conservative rural voters loyal?"
-          },
-          "quote": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
-          "text": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
-          "content": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_4_sC.mp3",
-          "studio_voice_label": "A Conservative Critic Attacks Be…"
         },
         {
           "id": "aqa_germany_l4_source_d",
@@ -5254,24 +5253,25 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l4_source_e",
           "letter": "E",
-          "title": "Nationalist Anti-Young Plan Campaign Poster (1929)",
-          "type": "image",
-          "provenance": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
-          "citation": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
-          "question_badge": "Political Extremism",
-          "question_type": "Political Extremism",
-          "question": "Why was the 1929 anti-Young Plan campaign shown in Source E a crucial breakthrough for Adolf Hitler?",
-          "model_answer": "Even though the referendum failed, campaigning alongside wealthy nationalist media tycoon Alfred Hugenberg gave Hitler national newspaper publicity and conservative respectability just before the Great Depression hit.",
-          "context": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households.",
-          "source_context": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households.",
+          "title": "A Conservative Critic Attacks Berlin Cabaret & Modernism (1927)",
+          "type": "text",
+          "provenance": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
+          "citation": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "What anxieties do the writer's attacks on 'cold glass boxes' and 'foreign jazz' let us infer about rural conservatives in 1927, and why is this commentary limited as evidence of wider German attitudes?",
+          "model_answer": "Describing Bauhaus architecture as 'cold glass boxes' and Berlin cabarets as 'foreign jazz' mocking 'the values of our countryside' reveals deep cultural fear among traditionalists that modern city life was eroding German identity. Because it voices a provincial conservative newspaper's polemic, however, it cannot represent the millions of urban Germans who welcomed Weimar cinema, music, and new freedoms.",
+          "context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\".",
+          "source_context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\".",
           "teacher_notes": {
-            "source_context": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households. **Class Discussion:** Why did nationalists reject the Young Plan even though it cut Germany’s reparations bill by two-thirds?",
-            "class_discussion": "Why did nationalists reject the Young Plan even though it cut Germany’s reparations bill by two-thirds?"
+            "source_context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\". **Class Discussion:** Why did cultural freedoms in Berlin accidentally make it harder for moderate politicians to keep conservative rural voters loyal?",
+            "class_discussion": "Why did cultural freedoms in Berlin accidentally make it harder for moderate politicians to keep conservative rural voters loyal?"
           },
-          "image": "/images/aqa_germany/l04_src_e_anti_young_plan_poster_1929.jpg",
-          "src": "/images/aqa_germany/l04_src_e_anti_young_plan_poster_1929.jpg",
-          "image_alt": "1929 German nationalist anti-Young Plan campaign poster by Herbert Rothgaengel warning voters against generations of reparations payments",
-          "caption": "Right-wing nationalist campaign poster opposing the 1929 Young Plan, portraying continuing reparations as permanent bondage for German families (Public Domain)."
+          "quote": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
+          "text": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
+          "content": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_4_sE.mp3",
+          "studio_voice_label": "A Conservative Critic Attacks Be…"
         }
       ],
       "vocab": [
@@ -6832,36 +6832,59 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l5_source_b",
           "letter": "B",
-          "title": "Unemployed SA Men at a Berlin Nazi Soup Kitchen (1932)",
+          "title": "Unemployed Men Reading Nazi Paper 'Der Angriff' on a Berlin Bench (1932)",
           "type": "image",
-          "provenance": "Archival Berlin photograph showing an NSDAP SA welfare kitchen, 1932.",
-          "citation": "Archival Berlin photograph showing an NSDAP SA welfare kitchen, 1932.",
+          "provenance": "Archival Berlin photograph of unemployed men sitting on a park bench reading newspapers including the Nazi paper 'Der Angriff', 1932 (Bundesarchiv Bild 146-1985-054-02).",
+          "citation": "Archival Berlin photograph of unemployed men sitting on a park bench reading newspapers including the Nazi paper 'Der Angriff', 1932 (Bundesarchiv Bild 146-1985-054-02).",
           "question_badge": "Political Exploitation",
           "question_type": "Political Exploitation",
-          "question": "How does Source B help explain why unemployed young men joined Nazi organisations during the Depression?",
-          "model_answer": "Source B shows that the Nazi Party provided practical warmth, hot meals, uniforms, and comradeship in SA hostels when Weimar governments were slashing unemployment benefits.",
-          "context": "By 1932, SA membership had surged past 400,000 men, many recruited directly from unemployed youths and war veterans.",
-          "source_context": "By 1932, SA membership had surged past 400,000 men, many recruited directly from unemployed youths and war veterans.",
+          "question": "How does Source B help explain why unemployed men turned toward Nazi propaganda during the Depression?",
+          "model_answer": "Source B captures five jobless men passing empty hours on a Berlin park bench in 1932 reading newspapers—including Goebbels’s Nazi paper Der Angriff—showing how extremist propaganda reached disillusioned workers while Weimar governments cut benefits.",
+          "context": "By 1932, unemployment had passed six million and Nazi street propaganda newspapers targeted disillusioned urban voters every day.",
+          "source_context": "By 1932, unemployment had passed six million and Nazi street propaganda newspapers targeted disillusioned urban voters every day.",
           "teacher_notes": {
-            "source_context": "By 1932, SA membership had surged past 400,000 men, many recruited directly from unemployed youths and war veterans. **Class Discussion:** Why did offering soup and a uniform win stronger loyalty than Weimar parliamentary speeches?",
-            "class_discussion": "Why did offering soup and a uniform win stronger loyalty than Weimar parliamentary speeches?"
+            "source_context": "By 1932, unemployment had passed six million and Nazi street propaganda newspapers targeted disillusioned urban voters every day. **Class Discussion:** Why did radical newspapers and street campaigns find such a ready audience among jobless men in 1932?",
+            "class_discussion": "Why did radical newspapers and street campaigns find such a ready audience among jobless men in 1932?"
           },
           "image": "/images/aqa_germany/l05_src_b_unemployed_sa_kitchen_1932.jpg",
           "src": "/images/aqa_germany/l05_src_b_unemployed_sa_kitchen_1932.jpg",
-          "image_alt": "Archival 1932 photograph of uniformed Nazi SA stormtroopers seated at long wooden tables eating hot soup inside a Berlin party welfare shelter",
-          "caption": "Unemployed young men eating inside a Nazi SA soup kitchen and hostel in Berlin in 1932, showing how extremists exploited Depression poverty (Public Domain)."
+          "image_alt": "Archival 1932 photograph of five unemployed men in civilian caps and coats sitting outdoors on a Berlin park bench reading newspapers, one holding the Nazi paper Der Angriff",
+          "caption": "Unemployed men sitting on a Berlin park bench reading newspapers including the Nazi paper Der Angriff in 1932, showing how extremists reached jobless voters during the Depression (Bundesarchiv, Public Domain)."
         },
         {
           "id": "aqa_germany_l5_source_c",
           "letter": "C",
+          "title": "An Unemployed Ruhr Miner Criticises Chancellor Brüning (1931)",
+          "type": "text",
+          "provenance": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
+          "citation": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
+          "question_badge": "Popular Anger",
+          "question_type": "Popular Anger",
+          "question": "How does Source C explain why Chancellor Brüning became hated as the \"Hunger Chancellor\"?",
+          "model_answer": "Source C shows that Brüning’s policy of cutting unemployment benefits and raising taxes to prevent inflation left jobless families unable to pay rent or buy food, pushing desperate voters toward extremists promising bread.",
+          "context": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes.",
+          "source_context": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes.",
+          "teacher_notes": {
+            "source_context": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes. **Class Discussion:** Why did fear of repeating the 1923 hyperinflation stop Brüning from printing or borrowing money to create jobs?",
+            "class_discussion": "Why did fear of repeating the 1923 hyperinflation stop Brüning from printing or borrowing money to create jobs?"
+          },
+          "quote": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
+          "text": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
+          "content": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sC.mp3",
+          "studio_voice_label": "An Unemployed Ruhr Miner Critici…"
+        },
+        {
+          "id": "aqa_germany_l5_source_d",
+          "letter": "D",
           "title": "Reichstag Laws vs Article 48 Presidential Decrees (1930–1932)",
           "type": "text",
           "provenance": "Compiled from official Reichstag parliamentary sessional records (1930–1932).",
           "citation": "Compiled from official Reichstag parliamentary sessional records (1930–1932).",
           "question_badge": "Statistical Evidence",
           "question_type": "Statistical Evidence",
-          "question": "What clear constitutional shift between 1930 and 1932 is proven by the data in Source C?",
-          "model_answer": "Source C proves that parliamentary law-making almost vanished between 1930 and 1932—dropping from 98 laws to just 5—while reliance on President Hindenburg’s Article 48 decrees jumped from 5 to 66.",
+          "question": "What clear constitutional shift between 1930 and 1932 is proven by the data in Source D?",
+          "model_answer": "Source D proves that parliamentary law-making almost vanished between 1930 and 1932—dropping from 98 laws to just 5—while reliance on President Hindenburg’s Article 48 decrees jumped from 5 to 66.",
           "context": "Historians call the 1930–33 cabinets of Brüning, Papen, and Schleicher \"presidential governments\" because they depended strictly on Hindenburg rather than Reichstag votes.",
           "source_context": "Historians call the 1930–33 cabinets of Brüning, Papen, and Schleicher \"presidential governments\" because they depended strictly on Hindenburg rather than Reichstag votes.",
           "teacher_notes": {
@@ -6871,20 +6894,20 @@ window.UNIT_DATA = {
           "quote": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days).",
           "text": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days).",
           "content": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days).",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sD.mp3",
           "studio_voice_label": "Reichstag Laws vs Article 48 Pre…"
         },
         {
-          "id": "aqa_germany_l5_source_d",
-          "letter": "D",
+          "id": "aqa_germany_l5_source_e",
+          "letter": "E",
           "title": "General Kurt von Schleicher Leaving the Dissolved Reichstag (Sept 1932)",
           "type": "image",
           "provenance": "BnF Gallica press photograph taken outside the Reichstag, Berlin, September 1932.",
           "citation": "BnF Gallica press photograph taken outside the Reichstag, Berlin, September 1932.",
           "question_badge": "Elite Intrigue",
           "question_type": "Elite Intrigue",
-          "question": "What does General Schleicher’s prominence in Source D reveal about who really held power in Weimar by late 1932?",
-          "model_answer": "Source D reflects how unelected army generals and conservative insiders around President Hindenburg had replaced elected parliamentary leaders as the real powerbrokers behind dissolving the Reichstag.",
+          "question": "What does General Schleicher’s prominence in Source E reveal about who really held power in Weimar by late 1932?",
+          "model_answer": "Source E reflects how unelected army generals and conservative insiders around President Hindenburg had replaced elected parliamentary leaders as the real powerbrokers behind dissolving the Reichstag.",
           "context": "Schleicher convinced Hindenburg to sack both Brüning and Papen before becoming Germany’s final Weimar Chancellor himself for just 57 days.",
           "source_context": "Schleicher convinced Hindenburg to sack both Brüning and Papen before becoming Germany’s final Weimar Chancellor himself for just 57 days.",
           "teacher_notes": {
@@ -6895,29 +6918,6 @@ window.UNIT_DATA = {
           "src": "/images/aqa_germany/l05_src_d_schleicher_reichstag_1932.jpg",
           "image_alt": "Archival September 1932 photograph of General Kurt von Schleicher in civilian dark coat and hat walking past guards outside the Berlin Reichstag after its dissolution",
           "caption": "General Kurt von Schleicher leaving the Reichstag in September 1932 after yet another parliamentary deadlock forced fresh elections (Public Domain)."
-        },
-        {
-          "id": "aqa_germany_l5_source_e",
-          "letter": "E",
-          "title": "An Unemployed Ruhr Miner Criticises Chancellor Brüning (1931)",
-          "type": "text",
-          "provenance": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
-          "citation": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
-          "question_badge": "Popular Anger",
-          "question_type": "Popular Anger",
-          "question": "How does Source E explain why Chancellor Brüning became hated as the \"Hunger Chancellor\"?",
-          "model_answer": "Source E shows that Brüning’s policy of cutting unemployment benefits and raising taxes to prevent inflation left jobless families unable to pay rent or buy food, pushing desperate voters toward extremists promising bread.",
-          "context": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes.",
-          "source_context": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes.",
-          "teacher_notes": {
-            "source_context": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes. **Class Discussion:** Why did fear of repeating the 1923 hyperinflation stop Brüning from printing or borrowing money to create jobs?",
-            "class_discussion": "Why did fear of repeating the 1923 hyperinflation stop Brüning from printing or borrowing money to create jobs?"
-          },
-          "quote": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
-          "text": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
-          "content": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sE.mp3",
-          "studio_voice_label": "An Unemployed Ruhr Miner Critici…"
         }
       ],
       "vocab": [
@@ -7699,7 +7699,7 @@ window.UNIT_DATA = {
         "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?",
         "source_context": {
           "Source A": "By 1932, roughly forty per cent of factory workers and half of all young men aged 16–30 were unemployed. Class Discussion: Why did the sight of respectable white-collar clerks in soup queues terrify middle-class German voters?",
-          "Source B": "By 1932, SA membership had surged past 400,000 men, many recruited directly from unemployed youths and war veterans. Class Discussion: Why did offering soup and a uniform win stronger loyalty than Weimar parliamentary speeches?",
+          "Source B": "By 1932, unemployment had passed six million and Nazi street propaganda newspapers targeted disillusioned urban voters every day. Class Discussion: Why did radical newspapers and street campaigns find such a ready audience among jobless men in 1932?",
           "Source C": "Historians call the 1930–33 cabinets of Brüning, Papen, and Schleicher \"presidential governments\" because they depended strictly on Hindenburg rather than Reichstag votes. Class Discussion: Could Germany still be called a working democracy by the end of 1932?",
           "Source D": "Schleicher convinced Hindenburg to sack both Brüning and Papen before becoming Germany’s final Weimar Chancellor himself for just 57 days. Class Discussion: Why did repeatedly dissolving the Reichstag in 1930 and 1932 weaken moderate parties rather than strengthen them?",
           "Source E": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes. Class Discussion: Why did fear of repeating the 1923 hyperinflation stop Brüning from printing or borrowing money to create jobs?"
@@ -8227,59 +8227,14 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l6_source_a",
           "letter": "A",
-          "title": "Nazi Election Poster: \"Our Last Hope: Hitler\" (1932)",
+          "title": "Nazi Election Poster Column Promoting 'Hitler’s 13½ Million' (April 1932)",
           "type": "image",
-          "provenance": "NSDAP Reich Propaganda Office election poster designed by Hans Schweitzer (Mjölnir), 1932.",
-          "citation": "NSDAP Reich Propaganda Office election poster designed by Hans Schweitzer (Mjölnir), 1932.",
-          "question_badge": "Propaganda Analysis",
-          "question_type": "Propaganda Analysis",
-          "question": "What visual techniques does Goebbels’s team use in Source A to win over unemployed voters in 1932?",
-          "model_answer": "Source A depicts hollow-cheeked, exhausted ordinary men and women staring hopelessly forward, then offers Hitler’s name alone in stark bold lettering as their single simple lifeline—avoiding complex policies.",
-          "context": "Goebbels deliberately kept posters like Source A short and emotional so passers-by grasped the message in two seconds.",
-          "source_context": "Goebbels deliberately kept posters like Source A short and emotional so passers-by grasped the message in two seconds.",
-          "teacher_notes": {
-            "source_context": "Goebbels deliberately kept posters like Source A short and emotional so passers-by grasped the message in two seconds. **Class Discussion:** Why does Source A say nothing at all about the Nazis’ racial ideology or foreign wars?",
-            "class_discussion": "Why does Source A say nothing at all about the Nazis’ racial ideology or foreign wars?"
-          },
-          "image": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
-          "src": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
-          "image_alt": "Original 1932 Nazi election campaign poster by Hans Schweitzer showing gaunt, exhausted unemployed German men and women staring despairingly beneath bold text Unsere letzte Hoffnung: Hitler",
-          "caption": "1932 Nazi election poster \"Unsere letzte Hoffnung: Hitler\" (\"Our Last Hope: Hitler\"), targeting exhausted unemployed families with an emotional rescue appeal (Public Domain)."
-        },
-        {
-          "id": "aqa_germany_l6_source_b",
-          "letter": "B",
-          "title": "A North German Farmer Explains His Vote for Hitler (1932)",
-          "type": "text",
-          "provenance": "Adapted from rural voter accounts recorded in Schleswig-Holstein during the July 1932 election campaign.",
-          "citation": "Adapted from rural voter accounts recorded in Schleswig-Holstein during the July 1932 election campaign.",
-          "question_badge": "Social Group Motive",
-          "question_type": "Social Group Motive",
-          "question": "According to Source B, what twin pressures pushed northern German farmers toward the Nazi Party?",
-          "model_answer": "Source B shows farmers were pushed both by economic desperation—falling crop prices and looming farm auctions—and by sharp fear that Communists would confiscate their private land.",
-          "context": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany.",
-          "source_context": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany.",
-          "teacher_notes": {
-            "source_context": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany. **Class Discussion:** Why did Catholic farmers in southern Bavaria resist Nazi propaganda much more strongly than Protestant farmers in the north?",
-            "class_discussion": "Why did Catholic farmers in southern Bavaria resist Nazi propaganda much more strongly than Protestant farmers in the north?"
-          },
-          "quote": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
-          "text": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
-          "content": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sB.mp3",
-          "studio_voice_label": "A North German Farmer Explains H…"
-        },
-        {
-          "id": "aqa_germany_l6_source_c",
-          "letter": "C",
-          "title": "Nazi Election Poster: \"Work, Freedom and Bread!\" (1932)",
-          "type": "image",
-          "provenance": "NSDAP campaign poster issued during the 1932 Prussian and Reichstag elections.",
-          "citation": "NSDAP campaign poster issued during the 1932 Prussian and Reichstag elections.",
+          "provenance": "Archival photograph of Berlin voters reading an NSDAP Prussian Landtag election poster on a street advertising column, April 1932 (Bundesarchiv Bild 102-04651A).",
+          "citation": "Archival photograph of Berlin voters reading an NSDAP Prussian Landtag election poster on a street advertising column, April 1932 (Bundesarchiv Bild 102-04651A).",
           "question_badge": "Slogan & Audience",
           "question_type": "Slogan & Audience",
-          "question": "How does Source C combine positive economic promises with anti-Communist fear to attract broad support?",
-          "model_answer": "Source C pairs the universal survival slogan \"Work, Freedom and Bread\" with aggressive anti-Marxist imagery, appealing simultaneously to jobless workers seeking employment and conservatives fearing Communism.",
+          "question": "How does the Nazi poster in Source A try to persuade undecided German voters to back Hitler’s party in April 1932?",
+          "model_answer": "Source A boasts of \"Adolf Hitler’s 13½ million\" presidential votes and challenges readers with \"Who wants to belong to the winning party?\" above Liste 8, projecting unstoppable bandwagon momentum right beside a rival Communist poster.",
           "context": "During 1932, the Nazis ran four separate nationwide election campaigns, exhausting rivals financially while saturating streets with posters.",
           "source_context": "During 1932, the Nazis ran four separate nationwide election campaigns, exhausting rivals financially while saturating streets with posters.",
           "teacher_notes": {
@@ -8288,42 +8243,41 @@ window.UNIT_DATA = {
           },
           "image": "/images/aqa_germany/l06_src_c_nazi_election_poster_1932.jpg",
           "src": "/images/aqa_germany/l06_src_c_nazi_election_poster_1932.jpg",
-          "image_alt": "1932 Prussian Nazi election poster depicting a muscular hand smashing a Marxist banner beneath the slogan Arbeit, Freiheit und Brot (Work, Freedom and Bread)",
-          "caption": "1932 Nazi election poster in Prussia promising \"Work, Freedom and Bread\" while attacking Marxist parties (Public Domain)."
+          "image_alt": "Archival April 1932 photograph of men in flat caps reading a Nazi Prussian Landtag election poster boasting of Adolf Hitler's 13.5 million votes on a Berlin street column beside a partial Communist poster",
+          "caption": "1932 Nazi election poster on a Berlin street column celebrating \"Adolf Hitler’s 13½ million\" votes before the April Prussian elections, competing directly beside Communist posters (Bundesarchiv, Public Domain)."
         },
         {
-          "id": "aqa_germany_l6_source_d",
-          "letter": "D",
-          "title": "A Communist Worker’s Leaflet Attacking the SPD (1932)",
-          "type": "text",
-          "provenance": "Adapted from German Communist Party (KPD) election leaflets distributed in Berlin industrial districts in 1932.",
-          "citation": "Adapted from German Communist Party (KPD) election leaflets distributed in Berlin industrial districts in 1932.",
-          "question_badge": "Opposition Weakness",
-          "question_type": "Opposition Weakness",
-          "question": "What fatal weakness in anti-Nazi opposition is exposed by Source D?",
-          "model_answer": "Source D exposes the bitter hatred between the KPD and SPD; because the Communists called the SPD \"social fascists\" and recalled 1919 bloodshed, the two left-wing parties refused to unite even though together they rivalled the Nazis.",
-          "context": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front.",
-          "source_context": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front.",
+          "id": "aqa_germany_l6_source_b",
+          "letter": "B",
+          "title": "Nazi Election Poster: \"Our Last Hope: Hitler\" (1932)",
+          "type": "image",
+          "provenance": "NSDAP Reich Propaganda Office election poster designed by Hans Schweitzer (Mjölnir), 1932.",
+          "citation": "NSDAP Reich Propaganda Office election poster designed by Hans Schweitzer (Mjölnir), 1932.",
+          "question_badge": "Propaganda Analysis",
+          "question_type": "Propaganda Analysis",
+          "question": "What visual techniques does Goebbels’s team use in Source B to win over unemployed voters in 1932?",
+          "model_answer": "Source B depicts hollow-cheeked, exhausted ordinary men and women staring hopelessly forward, then offers Hitler’s name alone in stark bold lettering as their single simple lifeline—avoiding complex policies.",
+          "context": "Goebbels deliberately kept posters like Source B short and emotional so passers-by grasped the message in two seconds.",
+          "source_context": "Goebbels deliberately kept posters like Source B short and emotional so passers-by grasped the message in two seconds.",
           "teacher_notes": {
-            "source_context": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front. **Class Discussion:** Could a united SPD–KPD front have stopped Adolf Hitler from becoming Chancellor in 1932–33?",
-            "class_discussion": "Could a united SPD–KPD front have stopped Adolf Hitler from becoming Chancellor in 1932–33?"
+            "source_context": "Goebbels deliberately kept posters like Source B short and emotional so passers-by grasped the message in two seconds. **Class Discussion:** Why does Source B say nothing at all about the Nazis’ racial ideology or foreign wars?",
+            "class_discussion": "Why does Source B say nothing at all about the Nazis’ racial ideology or foreign wars?"
           },
-          "quote": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
-          "text": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
-          "content": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sD.mp3",
-          "studio_voice_label": "A Communist Worker’s Leaflet Att…"
+          "image": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
+          "src": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
+          "image_alt": "Original 1932 Nazi election campaign poster by Hans Schweitzer showing gaunt, exhausted unemployed German men and women staring despairingly beneath bold text Unsere letzte Hoffnung: Hitler",
+          "caption": "1932 Nazi election poster \"Unsere letzte Hoffnung: Hitler\" (\"Our Last Hope: Hitler\"), targeting exhausted unemployed families with an emotional rescue appeal (Public Domain)."
         },
         {
-          "id": "aqa_germany_l6_source_e",
-          "letter": "E",
+          "id": "aqa_germany_l6_source_c",
+          "letter": "C",
           "title": "A Berlin Shopkeeper Recalls Seeing an SA Parade (1932)",
           "type": "text",
           "provenance": "Adapted from middle-class Berlin diary observations recorded during the street clashes of summer 1932.",
           "citation": "Adapted from middle-class Berlin diary observations recorded during the street clashes of summer 1932.",
           "question_badge": "Middle-Class Perception",
           "question_type": "Middle-Class Perception",
-          "question": "Why did middle-class observers like the author of Source E tolerate or even welcome SA street presence?",
+          "question": "Why did middle-class observers like the author of Source C tolerate or even welcome SA street presence?",
           "model_answer": "Terrified of Communist unrest and perceiving Weimar police as weak, anxious middle-class shopkeepers interpreted disciplined uniformed SA marches as a reassuring symbol of order rather than a threat to democracy.",
           "context": "In June 1932, Chancellor Franz von Papen lifted Brüning’s short-lived ban on the SA, unleashing weeks of violent street battles.",
           "source_context": "In June 1932, Chancellor Franz von Papen lifted Brüning’s short-lived ban on the SA, unleashing weeks of violent street battles.",
@@ -8334,8 +8288,54 @@ window.UNIT_DATA = {
           "quote": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order.",
           "text": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order.",
           "content": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sC.mp3",
           "studio_voice_label": "A Berlin Shopkeeper Recalls Seei…"
+        },
+        {
+          "id": "aqa_germany_l6_source_d",
+          "letter": "D",
+          "title": "A North German Farmer Explains His Vote for Hitler (1932)",
+          "type": "text",
+          "provenance": "Adapted from rural voter accounts recorded in Schleswig-Holstein during the July 1932 election campaign.",
+          "citation": "Adapted from rural voter accounts recorded in Schleswig-Holstein during the July 1932 election campaign.",
+          "question_badge": "Social Group Motive",
+          "question_type": "Social Group Motive",
+          "question": "According to Source D, what twin pressures pushed northern German farmers toward the Nazi Party?",
+          "model_answer": "Source D shows farmers were pushed both by economic desperation—falling crop prices and looming farm auctions—and by sharp fear that Communists would confiscate their private land.",
+          "context": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany.",
+          "source_context": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany.",
+          "teacher_notes": {
+            "source_context": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany. **Class Discussion:** Why did Catholic farmers in southern Bavaria resist Nazi propaganda much more strongly than Protestant farmers in the north?",
+            "class_discussion": "Why did Catholic farmers in southern Bavaria resist Nazi propaganda much more strongly than Protestant farmers in the north?"
+          },
+          "quote": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
+          "text": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
+          "content": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sD.mp3",
+          "studio_voice_label": "A North German Farmer Explains H…"
+        },
+        {
+          "id": "aqa_germany_l6_source_e",
+          "letter": "E",
+          "title": "A Communist Worker’s Leaflet Attacking the SPD (1932)",
+          "type": "text",
+          "provenance": "Adapted from German Communist Party (KPD) election leaflets distributed in Berlin industrial districts in 1932.",
+          "citation": "Adapted from German Communist Party (KPD) election leaflets distributed in Berlin industrial districts in 1932.",
+          "question_badge": "Opposition Weakness",
+          "question_type": "Opposition Weakness",
+          "question": "What fatal weakness in anti-Nazi opposition is exposed by Source E?",
+          "model_answer": "Source E exposes the bitter hatred between the KPD and SPD; because the Communists called the SPD \"social fascists\" and recalled 1919 bloodshed, the two left-wing parties refused to unite even though together they rivalled the Nazis.",
+          "context": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front.",
+          "source_context": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front.",
+          "teacher_notes": {
+            "source_context": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front. **Class Discussion:** Could a united SPD–KPD front have stopped Adolf Hitler from becoming Chancellor in 1932–33?",
+            "class_discussion": "Could a united SPD–KPD front have stopped Adolf Hitler from becoming Chancellor in 1932–33?"
+          },
+          "quote": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
+          "text": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
+          "content": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sE.mp3",
+          "studio_voice_label": "A Communist Worker’s Leaflet Att…"
         }
       ],
       "vocab": [
@@ -9306,7 +9306,7 @@ window.UNIT_DATA = {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?",
         "source_context": {
-          "Source A": "Goebbels deliberately kept posters like Source A short and emotional so passers-by grasped the message in two seconds. Class Discussion: Why does Source A say nothing at all about the Nazis’ racial ideology or foreign wars?",
+          "Source A": "Goebbels deliberately kept posters like Source B short and emotional so passers-by grasped the message in two seconds. Class Discussion: Why does Source B say nothing at all about the Nazis’ racial ideology or foreign wars?",
           "Source B": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany. Class Discussion: Why did Catholic farmers in southern Bavaria resist Nazi propaganda much more strongly than Protestant farmers in the north?",
           "Source C": "During 1932, the Nazis ran four separate nationwide election campaigns, exhausting rivals financially while saturating streets with posters. Class Discussion: How did wealthy industrialists’ donations make Goebbels’s constant 1932 poster campaigns possible?",
           "Source D": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front. Class Discussion: Could a united SPD–KPD front have stopped Adolf Hitler from becoming Chancellor in 1932–33?",
@@ -9861,64 +9861,19 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l7_source_b",
           "letter": "B",
-          "title": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
-          "type": "image",
-          "provenance": "British political cartoon published in Punch magazine, 8 February 1933.",
-          "citation": "British political cartoon published in Punch magazine, 8 February 1933.",
-          "question_badge": "Cartoon Forensics",
-          "question_type": "Cartoon Forensics",
-          "question": "How does the cartoonist in Source B explain Hitler’s appointment as Chancellor in January 1933?",
-          "model_answer": "Source B portrays Hitler as lifted into power directly on the shoulders of President Hindenburg and Vice-Chancellor Papen, mocking the conservative elites’ foolish belief that this arrangement would stay \"temporary\" and under their control.",
-          "context": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship.",
-          "source_context": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship.",
-          "teacher_notes": {
-            "source_context": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship. **Class Discussion:** Why did the cartoonist title Source B \"The Temporary Triangle\"—and who did he suspect would be thrown off first?",
-            "class_discussion": "Why did the cartoonist title Source B \"The Temporary Triangle\"—and who did he suspect would be thrown off first?"
-          },
-          "image": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
-          "src": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
-          "image_alt": "February 1933 Punch magazine cartoon titled The Temporary Triangle by Bernard Partridge showing Hindenburg and Franz von Papen hoisting a grinning Adolf Hitler high on their shoulders",
-          "caption": "Bernard Partridge, \"The Temporary Triangle\" (Punch, 8 February 1933), depicting President Hindenburg and Franz von Papen hoisting Adolf Hitler into power on their shoulders (Public Domain)."
-        },
-        {
-          "id": "aqa_germany_l7_source_c",
-          "letter": "C",
-          "title": "Franz von Papen’s Infamous Boast About Controlling Hitler (Jan 1933)",
-          "type": "text",
-          "provenance": "Adapted from Vice-Chancellor Franz von Papen’s reply to a worried conservative acquaintance shortly after 30 January 1933.",
-          "citation": "Adapted from Vice-Chancellor Franz von Papen’s reply to a worried conservative acquaintance shortly after 30 January 1933.",
-          "question_badge": "Elite Hubris",
-          "question_type": "Elite Hubris",
-          "question": "What dangerous miscalculation by Germany’s conservative elites is revealed in Source C?",
-          "model_answer": "Source C exposes the supreme arrogance of Papen and conservative insiders, who believed Hitler was merely a controllable front-man whose mass support they could use to crush democracy and then discard.",
-          "context": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor.",
-          "source_context": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor.",
-          "teacher_notes": {
-            "source_context": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor. **Class Discussion:** Why did wealthy aristocratic conservatives underestimate Adolf Hitler so catastrophically in January 1933?",
-            "class_discussion": "Why did wealthy aristocratic conservatives underestimate Adolf Hitler so catastrophically in January 1933?"
-          },
-          "quote": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
-          "text": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
-          "content": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sC.mp3",
-          "studio_voice_label": "Franz von Papen’s Infamous Boast…"
-        },
-        {
-          "id": "aqa_germany_l7_source_d",
-          "letter": "D",
           "title": "Day of Potsdam: Hitler Bowing Before President Hindenburg (March 1933)",
           "type": "image",
           "provenance": "Staged official press photograph taken during the \"Day of Potsdam\", 21 March 1933.",
           "citation": "Staged official press photograph taken during the \"Day of Potsdam\", 21 March 1933.",
           "question_badge": "Political Theatre",
           "question_type": "Political Theatre",
-          "question": "Why did Goebbels stage the deferential gesture shown in Source D two months after Hitler became Chancellor?",
+          "question": "Why did Goebbels stage the deferential gesture shown in Source B two months after Hitler became Chancellor?",
           "model_answer": "Dressing Hitler in a civilian tailcoat bowing humbly to aged Imperial hero Hindenburg reassured conservative nationalists, army officers, and middle-class Germans that the new Chancellor respected Prussian tradition.",
           "context": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy.",
           "source_context": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy.",
           "teacher_notes": {
-            "source_context": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy. **Class Discussion:** How does contrasting Source D with the blazing SA parade on 30 January show the two faces of Nazi strategy?",
-            "class_discussion": "How does contrasting Source D with the blazing SA parade on 30 January show the two faces of Nazi strategy?"
+            "source_context": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy. **Class Discussion:** How does contrasting Source B with the blazing SA parade on 30 January show the two faces of Nazi strategy?",
+            "class_discussion": "How does contrasting Source B with the blazing SA parade on 30 January show the two faces of Nazi strategy?"
           },
           "image": "/images/aqa_germany/l07_src_d_potsdam_hitler_hindenburg_1933.jpg",
           "src": "/images/aqa_germany/l07_src_d_potsdam_hitler_hindenburg_1933.jpg",
@@ -9926,16 +9881,16 @@ window.UNIT_DATA = {
           "caption": "Chancellor Adolf Hitler wearing a modest formal suit bowing humbly to Field Marshal Hindenburg at the Garrison Church in Potsdam on 21 March 1933 (Bundesarchiv CC BY-SA 3.0 DE)."
         },
         {
-          "id": "aqa_germany_l7_source_e",
-          "letter": "E",
+          "id": "aqa_germany_l7_source_c",
+          "letter": "C",
           "title": "Industrialists’ Petition Urging Hindenburg to Appoint Hitler (Nov 1932)",
           "type": "text",
           "provenance": "Adapted from the Industrielleneingabe petition signed by nineteen leading German bankers, industrialists, and landowners to President Hindenburg (19 November 1932).",
           "citation": "Adapted from the Industrielleneingabe petition signed by nineteen leading German bankers, industrialists, and landowners to President Hindenburg (19 November 1932).",
           "question_badge": "Elite Pressure",
           "question_type": "Elite Pressure",
-          "question": "How does Source E show that wealthy business leaders actively pushed Hindenburg to appoint Hitler?",
-          "model_answer": "Source E shows prominent bankers and industrialists lobbying Hindenburg directly in November 1932 to hand leadership to Hitler so he could replace parliamentary democracy and crush class conflict.",
+          "question": "How does Source C show that wealthy business leaders actively pushed Hindenburg to appoint Hitler?",
+          "model_answer": "Source C shows prominent bankers and industrialists lobbying Hindenburg directly in November 1932 to hand leadership to Hitler so he could replace parliamentary democracy and crush class conflict.",
           "context": "Signatories included banker Hjalmar Schacht and industrialist Fritz Thyssen, illustrating how conservative elites preferred authoritarian Nazi rule over left-wing democracy.",
           "source_context": "Signatories included banker Hjalmar Schacht and industrialist Fritz Thyssen, illustrating how conservative elites preferred authoritarian Nazi rule over left-wing democracy.",
           "teacher_notes": {
@@ -9945,8 +9900,53 @@ window.UNIT_DATA = {
           "quote": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
           "text": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
           "content": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sC.mp3",
           "studio_voice_label": "Industrialists’ Petition Urging…"
+        },
+        {
+          "id": "aqa_germany_l7_source_d",
+          "letter": "D",
+          "title": "Franz von Papen’s Infamous Boast About Controlling Hitler (Jan 1933)",
+          "type": "text",
+          "provenance": "Adapted from Vice-Chancellor Franz von Papen’s reply to a worried conservative acquaintance shortly after 30 January 1933.",
+          "citation": "Adapted from Vice-Chancellor Franz von Papen’s reply to a worried conservative acquaintance shortly after 30 January 1933.",
+          "question_badge": "Elite Hubris",
+          "question_type": "Elite Hubris",
+          "question": "What dangerous miscalculation by Germany’s conservative elites is revealed in Source D?",
+          "model_answer": "Source D exposes the supreme arrogance of Papen and conservative insiders, who believed Hitler was merely a controllable front-man whose mass support they could use to crush democracy and then discard.",
+          "context": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor.",
+          "source_context": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor.",
+          "teacher_notes": {
+            "source_context": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor. **Class Discussion:** Why did wealthy aristocratic conservatives underestimate Adolf Hitler so catastrophically in January 1933?",
+            "class_discussion": "Why did wealthy aristocratic conservatives underestimate Adolf Hitler so catastrophically in January 1933?"
+          },
+          "quote": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
+          "text": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
+          "content": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sD.mp3",
+          "studio_voice_label": "Franz von Papen’s Infamous Boast…"
+        },
+        {
+          "id": "aqa_germany_l7_source_e",
+          "letter": "E",
+          "title": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
+          "type": "image",
+          "provenance": "British political cartoon published in Punch magazine, 8 February 1933.",
+          "citation": "British political cartoon published in Punch magazine, 8 February 1933.",
+          "question_badge": "Cartoon Forensics",
+          "question_type": "Cartoon Forensics",
+          "question": "How does the cartoonist in Source E explain Hitler’s appointment as Chancellor in January 1933?",
+          "model_answer": "Source E portrays Hitler as lifted into power directly on the shoulders of President Hindenburg and Vice-Chancellor Papen, mocking the conservative elites’ foolish belief that this arrangement would stay \"temporary\" and under their control.",
+          "context": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship.",
+          "source_context": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship.",
+          "teacher_notes": {
+            "source_context": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship. **Class Discussion:** Why did the cartoonist title Source E \"The Temporary Triangle\"—and who did he suspect would be thrown off first?",
+            "class_discussion": "Why did the cartoonist title Source E \"The Temporary Triangle\"—and who did he suspect would be thrown off first?"
+          },
+          "image": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
+          "src": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
+          "image_alt": "February 1933 Punch magazine cartoon titled The Temporary Triangle by Bernard Partridge showing Hindenburg and Franz von Papen hoisting a grinning Adolf Hitler high on their shoulders",
+          "caption": "Bernard Partridge, \"The Temporary Triangle\" (Punch, 8 February 1933), depicting President Hindenburg and Franz von Papen hoisting Adolf Hitler into power on their shoulders (Public Domain)."
         }
       ],
       "vocab": [
@@ -10728,9 +10728,9 @@ window.UNIT_DATA = {
         "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?",
         "source_context": {
           "Source A": "Even in the semi-free March 1933 election after the Reichstag Fire, the Nazis still failed to win an outright 50% majority on their own. Class Discussion: If Nazi votes were already falling in November 1932, why did Hitler still look indispensable to conservative elites?",
-          "Source B": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship. Class Discussion: Why did the cartoonist title Source B \"The Temporary Triangle\"—and who did he suspect would be thrown off first?",
+          "Source B": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship. Class Discussion: Why did the cartoonist title Source E \"The Temporary Triangle\"—and who did he suspect would be thrown off first?",
           "Source C": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor. Class Discussion: Why did wealthy aristocratic conservatives underestimate Adolf Hitler so catastrophically in January 1933?",
-          "Source D": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy. Class Discussion: How does contrasting Source D with the blazing SA parade on 30 January show the two faces of Nazi strategy?",
+          "Source D": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy. Class Discussion: How does contrasting Source B with the blazing SA parade on 30 January show the two faces of Nazi strategy?",
           "Source E": "Signatories included banker Hjalmar Schacht and industrialist Fritz Thyssen, illustrating how conservative elites preferred authoritarian Nazi rule over left-wing democracy. Class Discussion: Who bears greater responsibility for 30 January 1933: the millions of ordinary voters of 1932, or the small circle of elites around Hindenburg?"
         }
       },
@@ -11256,24 +11256,24 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l8_source_a",
           "letter": "A",
-          "title": "The Reichstag Fire Decree (Reichsgesetzblatt, 28 February 1933)",
+          "title": "Police Custody Photograph of Marinus van der Lubbe (1933)",
           "type": "image",
-          "provenance": "Official Reichsgesetzblatt statutory promulgation, Berlin, 28 February 1933.",
-          "citation": "Official Reichsgesetzblatt statutory promulgation, Berlin, 28 February 1933.",
-          "question_badge": "Legal Weapon",
-          "question_type": "Legal Weapon",
-          "question": "Why was the decree printed in Source A arguably even more important for Nazi terror than the Enabling Act?",
-          "model_answer": "Source A permanently suspended fundamental constitutional liberties—free speech, press, assembly, and protection against arrest without trial—giving the Nazis legal cover for concentration camps and police terror until 1945.",
-          "context": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich.",
-          "source_context": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich.",
+          "provenance": "German police custody photograph of Dutch council communist Marinus van der Lubbe during the Reichstag Fire investigation, 1933 (Bundesarchiv Bild 102-15024).",
+          "citation": "German police custody photograph of Dutch council communist Marinus van der Lubbe during the Reichstag Fire investigation, 1933 (Bundesarchiv Bild 102-15024).",
+          "question_badge": "Judicial Turning Point",
+          "question_type": "Judicial Turning Point",
+          "question": "Why did the subsequent trial verdict on the suspect photographed in Source A push Hitler to reshape Germany’s legal system?",
+          "model_answer": "Although van der Lubbe was convicted and executed, independent Supreme Court judges acquitted four senior Communists for lack of proof—infuriating Hitler into establishing loyal Nazi People’s Courts for treason.",
+          "context": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift.",
+          "source_context": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift.",
           "teacher_notes": {
-            "source_context": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich. **Class Discussion:** Why did the Nazis care about publishing decrees like Source A in the official law gazette rather than just seizing power openly?",
-            "class_discussion": "Why did the Nazis care about publishing decrees like Source A in the official law gazette rather than just seizing power openly?"
+            "source_context": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift. **Class Discussion:** Did it matter politically whether the Nazis actually started the Reichstag Fire or simply exploited it?",
+            "class_discussion": "Did it matter politically whether the Nazis actually started the Reichstag Fire or simply exploited it?"
           },
-          "image": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
-          "src": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
-          "image_alt": "Original 28 February 1933 Reichsgesetzblatt official legal gazette printing the Decree of the Reich President for the Protection of People and State",
-          "caption": "Front page of the Reichsgesetzblatt publishing the Reichstag Fire Decree of 28 February 1933, suspending Weimar civil freedoms indefinitely (Public Domain)."
+          "image": "/images/aqa_germany/l08_src_c_van_der_lubbe_trial_1933.jpg",
+          "src": "/images/aqa_germany/l08_src_c_van_der_lubbe_trial_1933.jpg",
+          "image_alt": "Archival 1933 German police custody photograph of Dutch bricklayer Marinus van der Lubbe secured in a head-clamp chair beside an identification plaque marked RGS 3588",
+          "caption": "Police custody photograph of Marinus van der Lubbe during the 1933 Reichstag Fire investigation; at the subsequent Leipzig trial judges acquitted four accused senior Communists, angering Hitler into creating Nazi People’s Courts (Public Domain)."
         },
         {
           "id": "aqa_germany_l8_source_b",
@@ -11301,24 +11301,24 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l8_source_c",
           "letter": "C",
-          "title": "Marinus van der Lubbe at the Leipzig Reichstag Fire Trial (1933)",
+          "title": "The Reichstag Fire Decree (Reichsgesetzblatt, 28 February 1933)",
           "type": "image",
-          "provenance": "Archival press photograph from the Leipzig Supreme Court trial, autumn 1933.",
-          "citation": "Archival press photograph from the Leipzig Supreme Court trial, autumn 1933.",
-          "question_badge": "Judicial Turning Point",
-          "question_type": "Judicial Turning Point",
-          "question": "Why did the verdict of the trial shown in Source C push Hitler to reshape Germany’s legal system?",
-          "model_answer": "Although van der Lubbe was convicted and executed, independent Supreme Court judges acquitted four senior Communists for lack of proof—infuriating Hitler into establishing loyal Nazi People’s Courts for treason.",
-          "context": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift.",
-          "source_context": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift.",
+          "provenance": "Official Reichsgesetzblatt statutory promulgation, Berlin, 28 February 1933.",
+          "citation": "Official Reichsgesetzblatt statutory promulgation, Berlin, 28 February 1933.",
+          "question_badge": "Legal Weapon",
+          "question_type": "Legal Weapon",
+          "question": "Why was the decree printed in Source C arguably even more important for Nazi terror than the Enabling Act?",
+          "model_answer": "Source C permanently suspended fundamental constitutional liberties—free speech, press, assembly, and protection against arrest without trial—giving the Nazis legal cover for concentration camps and police terror until 1945.",
+          "context": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich.",
+          "source_context": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich.",
           "teacher_notes": {
-            "source_context": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift. **Class Discussion:** Did it matter politically whether the Nazis actually started the Reichstag Fire or simply exploited it?",
-            "class_discussion": "Did it matter politically whether the Nazis actually started the Reichstag Fire or simply exploited it?"
+            "source_context": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich. **Class Discussion:** Why did the Nazis care about publishing decrees like Source C in the official law gazette rather than just seizing power openly?",
+            "class_discussion": "Why did the Nazis care about publishing decrees like Source C in the official law gazette rather than just seizing power openly?"
           },
-          "image": "/images/aqa_germany/l08_src_c_van_der_lubbe_trial_1933.jpg",
-          "src": "/images/aqa_germany/l08_src_c_van_der_lubbe_trial_1933.jpg",
-          "image_alt": "Archival September 1933 courtroom photograph of Dutch bricklayer Marinus van der Lubbe standing flanked by uniformed German police officers during the Reichstag Fire trial in Leipzig",
-          "caption": "Marinus van der Lubbe standing under police guard at the 1933 Leipzig trial; judges acquitted four accused senior Communists, angering Hitler into creating Nazi People’s Courts (Public Domain)."
+          "image": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
+          "src": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
+          "image_alt": "Original 28 February 1933 Reichsgesetzblatt official legal gazette printing the Decree of the Reich President for the Protection of People and State",
+          "caption": "Front page of the Reichsgesetzblatt publishing the Reichstag Fire Decree of 28 February 1933, suspending Weimar civil freedoms indefinitely (Public Domain)."
         },
         {
           "id": "aqa_germany_l8_source_d",
@@ -12335,7 +12335,7 @@ window.UNIT_DATA = {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?",
         "source_context": {
-          "Source A": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich. Class Discussion: Why did the Nazis care about publishing decrees like Source A in the official law gazette rather than just seizing power openly?",
+          "Source A": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich. Class Discussion: Why did the Nazis care about publishing decrees like Source C in the official law gazette rather than just seizing power openly?",
           "Source B": "Weeks after this speech, the SPD was banned and Wels fled into exile in Prague while thousands of socialists were sent to Dachau. Class Discussion: Why did the Catholic Centre Party choose to vote for the Enabling Act while the SPD voted against it?",
           "Source C": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift. Class Discussion: Did it matter politically whether the Nazis actually started the Reichstag Fire or simply exploited it?",
           "Source D": "President Hindenburg even sent Hitler a telegram thanking him for his \"determined action\" in crushing treason. Class Discussion: Why did ordinary Germans and army officers largely accept Hitler executing citizens without trial in June 1934?",
@@ -12864,37 +12864,14 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l9_source_a",
           "letter": "A",
-          "title": "Hermann Göring’s \"Guns Before Butter\" Speech (1936)",
-          "type": "text",
-          "provenance": "Adapted from Hermann Göring’s speech launching the Four-Year Plan in Hamburg, autumn 1936.",
-          "citation": "Adapted from Hermann Göring’s speech launching the Four-Year Plan in Hamburg, autumn 1936.",
-          "question_badge": "Economic Priorities",
-          "question_type": "Economic Priorities",
-          "question": "How does Source A reveal the real priority behind Göring’s 1936 Four-Year Plan?",
-          "model_answer": "Source A bluntly admits that the Nazi economy prioritised military rearmament (\"iron\" and \"weapons\") over ordinary families’ food and consumer comforts (\"butter and lard\"), proving recovery served future war.",
-          "context": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan.",
-          "source_context": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan.",
-          "teacher_notes": {
-            "source_context": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan. **Class Discussion:** Why were many German families still willing to tolerate butter shortages in 1936 compared to 1932?",
-            "class_discussion": "Why were many German families still willing to tolerate butter shortages in 1936 compared to 1932?"
-          },
-          "quote": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
-          "text": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
-          "content": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_9_sA.mp3",
-          "studio_voice_label": "Hermann Göring’s \"Guns Before Bu…"
-        },
-        {
-          "id": "aqa_germany_l9_source_b",
-          "letter": "B",
           "title": "KdF-Wagen (\"People’s Car\") Weekly Savings Stamp Card (1939)",
           "type": "image",
           "provenance": "Official DAF / Strength Through Joy weekly savings card, Germany, 1939.",
           "citation": "Official DAF / Strength Through Joy weekly savings card, Germany, 1939.",
           "question_badge": "Promise vs Reality",
           "question_type": "Promise vs Reality",
-          "question": "Why is Source B powerful evidence of the gap between Nazi economic propaganda and everyday reality?",
-          "model_answer": "Over 336,000 German workers faithfully stuck five-mark stamps onto cards like Source B hoping to buy a cheap family car, yet the factory immediately switched to military jeeps in 1939 and nobody received a car or refund.",
+          "question": "Why is Source A powerful evidence of the gap between Nazi economic propaganda and everyday reality?",
+          "model_answer": "Over 336,000 German workers faithfully stuck five-mark stamps onto cards like Source A hoping to buy a cheap family car, yet the factory immediately switched to military jeeps in 1939 and nobody received a car or refund.",
           "context": "The KdF-Wagen scheme raised 280 million Reichsmarks from ordinary savers, effectively helping finance Nazi war preparations.",
           "source_context": "The KdF-Wagen scheme raised 280 million Reichsmarks from ordinary savers, effectively helping finance Nazi war preparations.",
           "teacher_notes": {
@@ -12905,6 +12882,29 @@ window.UNIT_DATA = {
           "src": "/images/aqa_germany/l09_src_b_kdf_wagen_sparkarte_1939.jpg",
           "image_alt": "Original 1939 German Labour Front KdF-Wagen weekly five-mark savings stamp card showing pasted blue and red stamps alongside a sleek Volkswagen Beetle illustration",
           "caption": "Original 1939 German Labour Front (DAF) savings card (Sparkarte) for a KdF-Wagen \"People’s Car\"; 336,000 Germans paid weekly stamps yet received zero cars (Public Domain)."
+        },
+        {
+          "id": "aqa_germany_l9_source_b",
+          "letter": "B",
+          "title": "Hermann Göring’s \"Guns Before Butter\" Speech (1936)",
+          "type": "text",
+          "provenance": "Adapted from Hermann Göring’s speech launching the Four-Year Plan in Hamburg, autumn 1936.",
+          "citation": "Adapted from Hermann Göring’s speech launching the Four-Year Plan in Hamburg, autumn 1936.",
+          "question_badge": "Economic Priorities",
+          "question_type": "Economic Priorities",
+          "question": "How does Source B reveal the real priority behind Göring’s 1936 Four-Year Plan?",
+          "model_answer": "Source B bluntly admits that the Nazi economy prioritised military rearmament (\"iron\" and \"weapons\") over ordinary families’ food and consumer comforts (\"butter and lard\"), proving recovery served future war.",
+          "context": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan.",
+          "source_context": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan.",
+          "teacher_notes": {
+            "source_context": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan. **Class Discussion:** Why were many German families still willing to tolerate butter shortages in 1936 compared to 1932?",
+            "class_discussion": "Why were many German families still willing to tolerate butter shortages in 1936 compared to 1932?"
+          },
+          "quote": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
+          "text": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
+          "content": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_9_sB.mp3",
+          "studio_voice_label": "Hermann Göring’s \"Guns Before Bu…"
         },
         {
           "id": "aqa_germany_l9_source_c",
@@ -14284,7 +14284,7 @@ window.UNIT_DATA = {
           "question_badge": "Gender Ideology",
           "question_type": "Gender Ideology",
           "question": "How does Source A reflect the Nazi slogan \"Kinder, Küche, Kirche\" in the 1930s?",
-          "model_answer": "Source A depicts a smiling, traditional blond mother surrounded solely by healthy young children under a patriotic slogan linking motherhood directly to making \"Germany grow stronger\", portraying raising children as women’s sole purpose.",
+          "model_answer": "Source A depicts a kneeling mother gazing up at her smiling young son waving two swastika flags beneath the patriotic slogan \"Germany must become strong\", portraying healthy motherhood as women’s vital service to the Nazi state.",
           "context": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare.",
           "source_context": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare.",
           "teacher_notes": {
@@ -14293,43 +14293,20 @@ window.UNIT_DATA = {
           },
           "image": "/images/aqa_germany/l10_src_a_mutter_und_kind_poster_1934.jpg",
           "src": "/images/aqa_germany/l10_src_a_mutter_und_kind_poster_1934.jpg",
-          "image_alt": "Original 1934 Nazi NSV welfare propaganda poster showing a blond German mother cradling a baby beside her children under the caption Deutschland muss stärker werden — Spendet für Mutter und Kind",
-          "caption": "1934 Nazi welfare poster urging donations for \"Mother and Child\" so \"Germany must grow stronger\", idealising large rural \"Aryan\" families (Public Domain)."
+          "image_alt": "Original 1934 Nazi NSV welfare propaganda poster showing a kneeling dark-haired German mother beside her young boy waving two swastika flags under the caption Deutschland muß stark werden — Spendet für Mutter und Kind",
+          "caption": "1934 Nazi welfare poster urging donations for \"Mother and Child\" so \"Germany must become strong\", idealising loyal \"Aryan\" motherhood (Public Domain)."
         },
         {
           "id": "aqa_germany_l10_source_b",
           "letter": "B",
-          "title": "A Nazi School Maths Problem (c. 1936)",
-          "type": "text",
-          "provenance": "Adapted from a German secondary school mathematics textbook published under the Nazi Ministry of Education (1936).",
-          "citation": "Adapted from a German secondary school mathematics textbook published under the Nazi Ministry of Education (1936).",
-          "question_badge": "Classroom Indoctrination",
-          "question_type": "Classroom Indoctrination",
-          "question": "What chilling purpose lay behind setting children maths problems like Source B under the Nazi curriculum?",
-          "model_answer": "Source B disguised cruel Nazi racial and eugenic ideology as everyday arithmetic, conditioning schoolchildren to view disabled human beings strictly as financial burdens robbing healthy families—preparing public acceptance for forced sterilisations and the T4 murders.",
-          "context": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war.",
-          "source_context": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war.",
-          "teacher_notes": {
-            "source_context": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war. **Class Discussion:** Why was embedding Nazi ideas inside maths and biology lessons often more effective than obvious political lectures?",
-            "class_discussion": "Why was embedding Nazi ideas inside maths and biology lessons often more effective than obvious political lectures?"
-          },
-          "quote": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
-          "text": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
-          "content": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_10_sB.mp3",
-          "studio_voice_label": "A Nazi School Maths Problem (c. 1936)"
-        },
-        {
-          "id": "aqa_germany_l10_source_c",
-          "letter": "C",
           "title": "Hitler Youth Ideological Exhibition & Training Hall (1930s)",
           "type": "image",
           "provenance": "Unrestricted captured German archival photograph, U.S. National Archives (NARA), 1930s.",
           "citation": "Unrestricted captured German archival photograph, U.S. National Archives (NARA), 1930s.",
           "question_badge": "Youth Appeal",
           "question_type": "Youth Appeal",
-          "question": "How does Source C help explain why many German children initially enjoyed joining the Hitler Youth and BDM?",
-          "model_answer": "Source C shows smart uniforms, shared group projects, exhibitions, and a sense of adult importance that made teenagers feel valued and excited before harsh wartime drills and compulsion bred resentment.",
+          "question": "How does Source B help explain why many German children initially enjoyed joining the Hitler Youth and BDM?",
+          "model_answer": "Source B shows smart uniforms, shared group projects, exhibitions, and a sense of adult importance that made teenagers feel valued and excited before harsh wartime drills and compulsion bred resentment.",
           "context": "Many parents complained privately that the Hitler Youth made teenagers arrogant and encouraged them to inform on critical remarks made at home.",
           "source_context": "Many parents complained privately that the Hitler Youth made teenagers arrogant and encouraged them to inform on critical remarks made at home.",
           "teacher_notes": {
@@ -14340,6 +14317,29 @@ window.UNIT_DATA = {
           "src": "/images/aqa_germany/l10_src_c_hj_exhibition_nara.jpg",
           "image_alt": "Archival 1930s photograph of uniformed Hitler Youth boys inspecting wall displays, swastika banners, and hand-built model craft displays inside a Nazi youth hall",
           "caption": "Uniformed Hitler Youth boys gathered inside a Nazi youth hall decorated with banners and model displays (NARA Public Domain)."
+        },
+        {
+          "id": "aqa_germany_l10_source_c",
+          "letter": "C",
+          "title": "A Nazi School Maths Problem (c. 1936)",
+          "type": "text",
+          "provenance": "Adapted from a German secondary school mathematics textbook published under the Nazi Ministry of Education (1936).",
+          "citation": "Adapted from a German secondary school mathematics textbook published under the Nazi Ministry of Education (1936).",
+          "question_badge": "Classroom Indoctrination",
+          "question_type": "Classroom Indoctrination",
+          "question": "What chilling purpose lay behind setting children maths problems like Source C under the Nazi curriculum?",
+          "model_answer": "Source C disguised cruel Nazi racial and eugenic ideology as everyday arithmetic, conditioning schoolchildren to view disabled human beings strictly as financial burdens robbing healthy families—preparing public acceptance for forced sterilisations and the T4 murders.",
+          "context": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war.",
+          "source_context": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war.",
+          "teacher_notes": {
+            "source_context": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war. **Class Discussion:** Why was embedding Nazi ideas inside maths and biology lessons often more effective than obvious political lectures?",
+            "class_discussion": "Why was embedding Nazi ideas inside maths and biology lessons often more effective than obvious political lectures?"
+          },
+          "quote": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
+          "text": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
+          "content": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_10_sC.mp3",
+          "studio_voice_label": "A Nazi School Maths Problem (c. 1936)"
         },
         {
           "id": "aqa_germany_l10_source_d",
@@ -14383,8 +14383,8 @@ window.UNIT_DATA = {
           },
           "image": "/images/aqa_germany/l10_src_e_confessing_church_red_card_1934.jpg",
           "src": "/images/aqa_germany/l10_src_e_confessing_church_red_card_1934.jpg",
-          "image_alt": "Archival photograph of the front and reverse of a 1934 red membership card issued by Pastor Martin Niemöller’s Confessing Church parish in Berlin-Dahlem",
-          "caption": "Original 1934 red membership card of Pastor Martin Niemöller’s Confessional Church parish in Berlin-Dahlem, rejecting Nazi control of Protestant scripture (Public Domain)."
+          "image_alt": "Archival photograph of the front and reverse of a 1934 cream-paper membership card issued by Pastor Martin Niemöller’s Confessing Church parish in Berlin-Dahlem",
+          "caption": "Original 1934 cream-paper membership card (historically known as the Confessional Church \"Red Card\") of Pastor Martin Niemöller’s Berlin-Dahlem parish, rejecting Nazi control of Protestant scripture (Public Domain)."
         }
       ],
       "vocab": [
@@ -17273,24 +17273,25 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l12_source_a",
           "letter": "A",
-          "title": "Gestapo Headquarters on Prinz-Albrecht-Straße, Berlin (1933)",
-          "type": "image",
-          "provenance": "Bundesarchiv archival photograph of Gestapo HQ, Berlin, 1933.",
-          "citation": "Bundesarchiv archival photograph of Gestapo HQ, Berlin, 1933.",
-          "question_badge": "Terror Myth vs Reality",
-          "question_type": "Terror Myth vs Reality",
-          "question": "Why did ordinary Germans believe the Gestapo saw and heard everything despite having fewer than 30,000 officers?",
-          "model_answer": "Because Gestapo arrest without warrant was terrifying and tens of thousands of Nazi block wardens and jealous neighbours willingly denounced people for careless jokes or listening to foreign radio, fear policed society from inside.",
-          "context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens.",
-          "source_context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens.",
+          "title": "Colonel Claus von Stauffenberg’s Motive Before the July Bomb Plot (1944)",
+          "type": "text",
+          "provenance": "Adapted from statements shared among Colonel Claus von Stauffenberg and Major Henning von Tresckow ahead of the 20 July 1944 plot.",
+          "citation": "Adapted from statements shared among Colonel Claus von Stauffenberg and Major Henning von Tresckow ahead of the 20 July 1944 plot.",
+          "question_badge": "Military Conscience",
+          "question_type": "Military Conscience",
+          "question": "According to Source A, why did Stauffenberg and fellow officers proceed with the July Bomb Plot even though they feared it might fail?",
+          "model_answer": "Source A shows the conspirators acted both to halt Germany’s catastrophic war and to prove to the world and future history that not all Germans accepted Nazi atrocities passively.",
+          "context": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair.",
+          "source_context": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair.",
           "teacher_notes": {
-            "source_context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens. **Class Discussion:** What is more frightening for a dictatorship’s opponents: thousands of secret police agents, or not knowing if your own neighbour will report you?",
-            "class_discussion": "What is more frightening for a dictatorship’s opponents: thousands of secret police agents, or not knowing if your own neighbour will report you?"
+            "source_context": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair. **Class Discussion:** Why did the July Bomb Plot have a far stronger realistic chance of removing Hitler than youth or church opposition—yet still fail?",
+            "class_discussion": "Why did the July Bomb Plot have a far stronger realistic chance of removing Hitler than youth or church opposition—yet still fail?"
           },
-          "image": "/images/aqa_germany/l12_src_a_gestapo_hq_berlin_1933.jpg",
-          "src": "/images/aqa_germany/l12_src_a_gestapo_hq_berlin_1933.jpg",
-          "image_alt": "Archival 1933 photograph showing the imposing grey stone exterior of Gestapo headquarters at Prinz-Albrecht-Straße 8 in central Berlin",
-          "caption": "Headquarters of the Geheimes Staatspolizeiamt (Gestapo) at Prinz-Albrecht-Straße 8 in Berlin—the dreaded centre of secret police interrogation and arrests (Bundesarchiv CC BY-SA 3.0 DE)."
+          "quote": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
+          "text": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
+          "content": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_12_sA.mp3",
+          "studio_voice_label": "Colonel Claus von Stauffenberg’s…"
         },
         {
           "id": "aqa_germany_l12_source_b",
@@ -17317,14 +17318,36 @@ window.UNIT_DATA = {
         {
           "id": "aqa_germany_l12_source_c",
           "letter": "C",
+          "title": "Gestapo Headquarters on Prinz-Albrecht-Straße, Berlin (1933)",
+          "type": "image",
+          "provenance": "Bundesarchiv archival photograph of Gestapo HQ, Berlin, 1933.",
+          "citation": "Bundesarchiv archival photograph of Gestapo HQ, Berlin, 1933.",
+          "question_badge": "Terror Myth vs Reality",
+          "question_type": "Terror Myth vs Reality",
+          "question": "Why did ordinary Germans believe the Gestapo saw and heard everything despite having fewer than 30,000 officers?",
+          "model_answer": "Because Gestapo arrest without warrant was terrifying and tens of thousands of Nazi block wardens and jealous neighbours willingly denounced people for careless jokes or listening to foreign radio, fear policed society from inside.",
+          "context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens.",
+          "source_context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens.",
+          "teacher_notes": {
+            "source_context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens. **Class Discussion:** What is more frightening for a dictatorship’s opponents: thousands of secret police agents, or not knowing if your own neighbour will report you?",
+            "class_discussion": "What is more frightening for a dictatorship’s opponents: thousands of secret police agents, or not knowing if your own neighbour will report you?"
+          },
+          "image": "/images/aqa_germany/l12_src_a_gestapo_hq_berlin_1933.jpg",
+          "src": "/images/aqa_germany/l12_src_a_gestapo_hq_berlin_1933.jpg",
+          "image_alt": "Archival 1933 photograph showing the imposing grey stone exterior of Gestapo headquarters at Prinz-Albrecht-Straße 8 in central Berlin",
+          "caption": "Headquarters of the Geheimes Staatspolizeiamt (Gestapo) at Prinz-Albrecht-Straße 8 in Berlin—the dreaded centre of secret police interrogation and arrests (Bundesarchiv CC BY-SA 3.0 DE)."
+        },
+        {
+          "id": "aqa_germany_l12_source_d",
+          "letter": "D",
           "title": "Prisoners’ Graffiti Inside Cologne Gestapo Cells (EL-DE Haus)",
           "type": "image",
           "provenance": "Preserved Gestapo basement cell walls at the NS-Dokumentationszentrum (EL-DE Haus), Cologne (1938–1945).",
           "citation": "Preserved Gestapo basement cell walls at the NS-Dokumentationszentrum (EL-DE Haus), Cologne (1938–1945).",
           "question_badge": "Youth Resistance",
           "question_type": "Youth Resistance",
-          "question": "What does Source C tell us about both the bravery of Rhineland resisters and the harshness of Nazi repression?",
-          "model_answer": "Source C preserves the real voices of prisoners—including rebellious Cologne youths and forced workers—showing that Gestapo basements brutalised resisters yet failed to erase their spirit.",
+          "question": "What does Source D tell us about both the bravery of Rhineland resisters and the harshness of Nazi repression?",
+          "model_answer": "Source D preserves the real voices of prisoners—including rebellious Cologne youths and forced workers—showing that Gestapo basements brutalised resisters yet failed to erase their spirit.",
           "context": "In November 1944, the Gestapo publicly hanged twelve Cologne resisters—including teenage Edelweiss Pirates—without trial near Ehrenfeld railway station.",
           "source_context": "In November 1944, the Gestapo publicly hanged twelve Cologne resisters—including teenage Edelweiss Pirates—without trial near Ehrenfeld railway station.",
           "teacher_notes": {
@@ -17337,15 +17360,15 @@ window.UNIT_DATA = {
           "caption": "Defiant inscriptions scratched onto the basement walls of Cologne’s Gestapo prison (EL-DE Haus), where Edelweiss Pirates and foreign workers were held (CC BY-SA)."
         },
         {
-          "id": "aqa_germany_l12_source_d",
-          "letter": "D",
+          "id": "aqa_germany_l12_source_e",
+          "letter": "E",
           "title": "The Sixth Leaflet of the White Rose Group (Munich, Feb 1943)",
           "type": "image",
           "provenance": "Original White Rose resistance leaflet printed in Munich, February 1943.",
           "citation": "Original White Rose resistance leaflet printed in Munich, February 1943.",
           "question_badge": "Moral Courage",
           "question_type": "Moral Courage",
-          "question": "Why did the White Rose students choose February 1943—immediately after Stalingrad—to distribute Source D openly at Munich University?",
+          "question": "Why did the White Rose students choose February 1943—immediately after Stalingrad—to distribute Source E openly at Munich University?",
           "model_answer": "Shocked by the senseless slaughter of 300,000 soldiers at Stalingrad and knowing about Nazi mass murder in the East, Sophie and Hans Scholl hoped Germany’s defeat would finally wake fellow students up to overthrow Hitler.",
           "context": "British RAF planes later dropped millions of smuggled copies of the Sixth Leaflet over German cities in summer 1943.",
           "source_context": "British RAF planes later dropped millions of smuggled copies of the Sixth Leaflet over German cities in summer 1943.",
@@ -17357,29 +17380,6 @@ window.UNIT_DATA = {
           "src": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
           "image_alt": "Original February 1943 typewritten German Sixth Leaflet of the White Rose resistance group beginning Kommilitoninnen! Kommilitonen! calling on students to overthrow the Nazi dictatorship after Stalingrad",
           "caption": "Original Sixth Leaflet of the White Rose (\"Fellow Students!\"), distributed at Munich University by Sophie and Hans Scholl in February 1943 right after Stalingrad (Public Domain)."
-        },
-        {
-          "id": "aqa_germany_l12_source_e",
-          "letter": "E",
-          "title": "Colonel Claus von Stauffenberg’s Motive Before the July Bomb Plot (1944)",
-          "type": "text",
-          "provenance": "Adapted from statements shared among Colonel Claus von Stauffenberg and Major Henning von Tresckow ahead of the 20 July 1944 plot.",
-          "citation": "Adapted from statements shared among Colonel Claus von Stauffenberg and Major Henning von Tresckow ahead of the 20 July 1944 plot.",
-          "question_badge": "Military Conscience",
-          "question_type": "Military Conscience",
-          "question": "According to Source E, why did Stauffenberg and fellow officers proceed with the July Bomb Plot even though they feared it might fail?",
-          "model_answer": "Source E shows the conspirators acted both to halt Germany’s catastrophic war and to prove to the world and future history that not all Germans accepted Nazi atrocities passively.",
-          "context": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair.",
-          "source_context": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair.",
-          "teacher_notes": {
-            "source_context": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair. **Class Discussion:** Why did the July Bomb Plot have a far stronger realistic chance of removing Hitler than youth or church opposition—yet still fail?",
-            "class_discussion": "Why did the July Bomb Plot have a far stronger realistic chance of removing Hitler than youth or church opposition—yet still fail?"
-          },
-          "quote": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
-          "text": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
-          "content": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
-          "studio_audio": "/audio/sources/aqa_germany/lesson_12_sE.mp3",
-          "studio_voice_label": "Colonel Claus von Stauffenberg’s…"
         }
       ],
       "vocab": [

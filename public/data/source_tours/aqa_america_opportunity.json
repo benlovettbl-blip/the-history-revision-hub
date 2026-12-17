@@ -409,7 +409,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l1_src_a"
+        "aqa_america_opportunity_l1_src_b"
       ],
       "matchImageSubstrings": [
         "l01_src_a_appliance_advert.jpg"
@@ -698,7 +698,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l4_src_a"
+        "aqa_america_opportunity_l4_src_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_immigration_quota_cartoon.jpg"
@@ -707,7 +707,7 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • US PRESS CARTOON, 1921",
       "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
       "audio": "/audio/source_tours/aqa_ao_l04_src_a.mp3",
-      "credit": "W. A. Rogers / Milton Halladay, 'The Only Way to Handle It' (1921) • Library of Congress (Public Domain)",
+      "credit": "Milton R. Halladay, 'The Only Way to Handle It' (Providence Evening Bulletin / Literary Digest, 7 May 1921) • Library of Congress (Public Domain)",
       "durationSec": 40.2,
       "beats": [
         {
@@ -796,7 +796,7 @@
       "voice": "British Female Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l5_src_b"
+        "aqa_america_opportunity_l5_src_c"
       ],
       "matchImageSubstrings": [
         "l05_src_b_breadline_1931.jpg"
@@ -892,7 +892,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l6_src_c"
+        "aqa_america_opportunity_l6_src_d"
       ],
       "matchImageSubstrings": [
         "l06_src_c_wpa_poster.jpg"
@@ -990,7 +990,7 @@
       "voice": "British Female Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l7_src_b"
+        "aqa_america_opportunity_l7_src_e"
       ],
       "matchImageSubstrings": [
         "l07_src_b_sharecroppers_1936.jpg"
@@ -1182,7 +1182,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l9_src_b"
+        "aqa_america_opportunity_l9_src_a"
       ],
       "matchImageSubstrings": [
         "l09_src_b_huac_hearings.jpg"
@@ -1278,7 +1278,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l10_src_a"
+        "aqa_america_opportunity_l10_src_b"
       ],
       "matchImageSubstrings": [
         "l10_src_a_little_rock_1957.jpg"
@@ -1327,8 +1327,8 @@
     "aqa_ao_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Smith and Carlos stood on the 1968 Olympic podium in black socks with one gloved fist raised. Why might young activists adopt this defiance three years after voting rights passed?",
-      "ctaLabel": "Enter the Scene (0:48)",
+      "watchQuestion": "Tommie Smith raised a black-gloved fist and running shoe on the 1968 Olympic podium while he and John Carlos stood shoeless in black socks. Why might young activists adopt this protest three years after voting rights passed?",
+      "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l11_banner",
         "aqa_america_opportunity_l11_banner"
@@ -1338,21 +1338,21 @@
       "image": "/images/aqa_america_opportunity/l11_banner_mexico_olympics_1968.jpg",
       "audio": "/audio/source_tours/aqa_ao_l11_banner.mp3",
       "credit": "Tommie Smith and John Carlos on the 200m medal podium with Peter Norman, Mexico City Olympics (October 1968) • Wikimedia Commons (Public Domain)",
-      "durationSec": 47.7,
+      "durationSec": 35.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Gloved Fist Against the Sky",
-          "startSec": 0,
+          "label": "1. Gloved Fist and Shoe Above the Podium",
+          "startSec": 0.0,
           "scale": 2.05,
           "originX": 50,
           "originY": 28,
-          "subtitle": "Look up at gold medallist Tommie Smith on podium one, number three-zero-seven, bowing his head while the Star-Spangled Banner plays. Raised above him are a single black-gloved fist and a track shoe held in silent protest."
+          "subtitle": "Look at gold medallist Tommie Smith on podium one, number three-zero-seven, raising his black-gloved right fist and holding up a track shoe in silent protest while receiving his medal."
         },
         {
           "id": "b2",
           "label": "2. Black Socks Without Shoes",
-          "startSec": 17.4,
+          "startSec": 10.3,
           "scale": 2.05,
           "originX": 46,
           "originY": 54,
@@ -1361,21 +1361,21 @@
         {
           "id": "b3",
           "label": "3. Beyond Civil Rights Laws",
-          "startSec": 30.5,
+          "startSec": 21.6,
           "scale": 1.9,
           "originX": 18,
           "originY": 52,
           "subtitle": "Notice silver medallist Peter Norman on the left, wearing an Olympic human rights badge in solidarity. Even after nineteen sixty-five voting laws, northern poverty and police brutality fuelled Malcolm X’s challenge and Black Power."
         }
       ],
-      "audioHash": "dad317701e1d"
+      "audioHash": "3a5064ec87e5"
     },
     "aqa_ao_l11_src_c": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l11_src_c"
+        "aqa_america_opportunity_l11_src_b"
       ],
       "matchImageSubstrings": [
         "l11_src_c_detroit_1967.jpg"
