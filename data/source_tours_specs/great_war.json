@@ -148,7 +148,7 @@
         {
           "id": "b2",
           "label": "2. Sidelined Moroccan Envoys",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 66,
           "text": "Look in the foreground at the Moroccan delegates in white hooded robes. Foreign empires argued right past them over Morocco’s police and banks."
@@ -384,7 +384,7 @@
         {
           "id": "b1",
           "label": "1. The ‘Honest Broker’",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 61,
           "originY": 56,
           "text": "Berlin, July 1878. Towering at centre-right, Chancellor Bismarck shakes Russian envoy Shuvalov’s hand while Austria-Hungary’s Count Andrássy stands beside him in blue hussar braid."
@@ -440,7 +440,7 @@
         {
           "id": "b3",
           "label": "3. The Deadly Gamble",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 72,
           "text": "In 1905, Schlieffen planned to knock France out in six weeks by sweeping through neutral Belgium. That gamble risked dragging Britain into war."
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "gw_l4_src_d"
+        "gw_l4_src_e"
       ],
       "matchImageSubstrings": [
         "gw1_l4_s3_punch_boiling_point_1912.jpg"
@@ -753,7 +753,7 @@
         {
           "id": "b1",
           "label": "1. Bismarck in White",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 58,
           "text": "Look dead centre beneath the golden chandelier: Otto von Bismarck stands in his gleaming white cuirassier uniform, holding the proclamation that united thirty-nine German states."
@@ -796,7 +796,7 @@
         {
           "id": "b1",
           "label": "1. The Blackened Border",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 36,
           "text": "Follow the schoolmaster’s wooden cane onto the tall classroom map of France: the lost border provinces of Alsace and Lorraine, seized by Germany in 1871, are shaded pitch black like mourning crepe."
@@ -804,7 +804,7 @@
         {
           "id": "b2",
           "label": "2. Boy in Cadet Uniform",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 56,
           "text": "Beside the teacher stands a French schoolboy dressed in a dark-blue military cadet uniform, while a classmate in white wears a red-ribboned merit badge on his chest."

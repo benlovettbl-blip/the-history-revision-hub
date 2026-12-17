@@ -448,16 +448,16 @@ export default {
           },
           {
             "objective": "Evaluate the historians' debate between traditional \"naive victim\" interpretations and revisionist arguments on moral duty (Pennell) and economic pragmatism (Sheffield).",
-            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Jessie Pope’s sports metaphor (Source B) and complete the push/pull ledger audit before tackling the 12-mark essay.",
+            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Jessie Pope’s sports metaphor (Source A) and complete the push/pull ledger audit before tackling the 12-mark essay.",
             "question": "Was a volunteer in August 1914 acting primarily out of moral patriotism, economic calculation, or fear of public shame?"
           }
         ],
         "source_context": {
-          "Source A": "When Germany invaded neutral Belgium on 4 August 1914 to bypass French fortifications, the British government declared war to uphold the 1839 Treaty of London. Posters displaying the original signatures and red wax seals were plastered across town halls to frame enlistment as a moral crusade. **Class Discussion:** Why did the British government believe that displaying the legal signatures of an 1839 treaty would convince ordinary young men to risk their lives in battle?",
-          "Source B": "Appointed Secretary of State for War on 5 August 1914, Kitchener broke with military convention by forecasting a war lasting at least three years, requiring an army of millions rather than Britain’s existing 120,000-strong expeditionary force. **Class Discussion:** Why did Kitchener believe Britain needed an unprecedented volunteer army of millions while most politicians predicted the conflict would be 'over by Christmas'?",
+          "Source B": "When Germany invaded neutral Belgium on 4 August 1914 to bypass French fortifications, the British government declared war to uphold the 1839 Treaty of London. Posters displaying the original signatures and red wax seals were plastered across town halls to frame enlistment as a moral crusade. **Class Discussion:** Why did the British government believe that displaying the legal signatures of an 1839 treaty would convince ordinary young men to risk their lives in battle?",
+          "Source A": "Appointed Secretary of State for War on 5 August 1914, Kitchener broke with military convention by forecasting a war lasting at least three years, requiring an army of millions rather than Britain’s existing 120,000-strong expeditionary force. **Class Discussion:** Why did Kitchener believe Britain needed an unprecedented volunteer army of millions while most politicians predicted the conflict would be 'over by Christmas'?",
           "Source C": "Published in the first week of the conflict, Pankhurst’s editorial shatters the myth of unanimous British war fever and reveals fierce class and feminist opposition on the Home Front. **Class Discussion:** Why did the suffrage movement split so bitterly in August 1914 between Sylvia Pankhurst and her mother Emmeline?",
-          "Source D": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators. **Class Discussion:** Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?",
-          "Source E": "Private Savage’s testimony reveals the complex intersection of economic poverty, teenage craving for adventure, and intense social intimidation that compelled hundreds of thousands of Edwardian working-class youths to volunteer. **Class Discussion:** Which factor was more influential in driving young working-class men to enlist: the positive attraction of steady food and adventure, or the negative fear of social humiliation?"
+          "Source E": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators. **Class Discussion:** Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?",
+          "Source D": "Private Savage’s testimony reveals the complex intersection of economic poverty, teenage craving for adventure, and intense social intimidation that compelled hundreds of thousands of Edwardian working-class youths to volunteer. **Class Discussion:** Which factor was more influential in driving young working-class men to enlist: the positive attraction of steady food and adventure, or the negative fear of social humiliation?"
         },
         "model_answer_key": {
           "skill": "Dual-Source Utility",
@@ -466,25 +466,25 @@ export default {
             "marks": "1–2 Marks",
             "title": "Emerging: Surface Paraphrase & Generalised Acceptance",
             "descriptor": "Paraphrases literal content with unsupported assertions of truth or simple bias dismissal without provenance context.",
-            "exemplar": "Source A is useful because it tells us that women said go and wanted their boys to fight for their honour. Source B is useful because Private Arthur Green says four of them from the dockyard joined the local Pals Battalions because they wanted to be with their mates. Both sources are useful because they show people joining the army."
+            "exemplar": "Source B is useful because it tells us that women said go and wanted their boys to fight for their honour. Source A is useful because Private Arthur Green says four of them from the dockyard joined the local Pals Battalions because they wanted to be with their mates. Both sources are useful because they show people joining the army."
           },
           "level_2": {
             "marks": "3–4 Marks",
             "title": "Developing: Developed Comprehension & Generic Provenance",
             "descriptor": "Makes valid historical inferences from both sources and comments generically on author bias or eyewitness status.",
-            "exemplar": "Source A is useful for showing how the government put pressure on men to enlist by showing women and children expecting them to go to war. This is a poster designed by the government to convince people, so it is biased propaganda. Source B is useful because it is a real diary from a Portsmouth soldier showing that men joined because they did not want to be called slackers and wanted to stick with their friends. Source B is more reliable because it is a personal diary not meant for the public."
+            "exemplar": "Source B is useful for showing how the government put pressure on men to enlist by showing women and children expecting them to go to war. This is a poster designed by the government to convince people, so it is biased propaganda. Source A is useful because it is a real diary from a Portsmouth soldier showing that men joined because they did not want to be called slackers and wanted to stick with their friends. Source A is more reliable because it is a personal diary not meant for the public."
           },
           "level_3": {
             "marks": "5–6 Marks",
             "title": "Secure: Contextualised Utility & Provenance Interrogation",
             "descriptor": "Evaluates each source against contextual knowledge of 1914 enlistment (Pals Battalions, lack of conscription, social shame), assessing usefulness in light of origin and purpose.",
-            "exemplar": "Source A is highly valuable for demonstrating how the Parliamentary Recruiting Committee weaponised domesticity and gender roles to drive voluntary enlistment before conscription was introduced in 1916. By depicting women gazing proudly at departing troops, the state deliberately induced guilt in civilian men, mirroring civilian campaigns like the Order of the White Feather. However, its utility is limited because as official propaganda it tells us what the state wanted men to think, rather than proving why individual men actually signed up.\n\nIn contrast, Source B provides direct, authentic insight into the psychology of working-class volunteers. As a private diary written at the time, Private Green reveals that enlistment was propelled by the communal magnetism of the Pals Battalions—specifically the 14th and 15th Hampshires (the local Pals Battalions). Dockyard apprentices joined collectively because enlisting with friends removed the terror of military isolation. Therefore, Source B is more useful for understanding the genuine social motivation of recruits, whereas Source A explains the institutional propaganda machine."
+            "exemplar": "Source B is highly valuable for demonstrating how the Parliamentary Recruiting Committee weaponised domesticity and gender roles to drive voluntary enlistment before conscription was introduced in 1916. By depicting women gazing proudly at departing troops, the state deliberately induced guilt in civilian men, mirroring civilian campaigns like the Order of the White Feather. However, its utility is limited because as official propaganda it tells us what the state wanted men to think, rather than proving why individual men actually signed up.\n\nIn contrast, Source A provides direct, authentic insight into the psychology of working-class volunteers. As a private diary written at the time, Private Green reveals that enlistment was propelled by the communal magnetism of the Pals Battalions—specifically the 14th and 15th Hampshires (the local Pals Battalions). Dockyard apprentices joined collectively because enlisting with friends removed the terror of military isolation. Therefore, Source A is more useful for understanding the genuine social motivation of recruits, whereas Source B explains the institutional propaganda machine."
           },
           "level_4": {
             "marks": "7–8 Marks",
             "title": "Mastery: Evaluative Synthesis & Historical Judgement (Target Exemplar)",
             "descriptor": "Sustained, balanced comparative judgement cross-referencing both sources against specific historical knowledge to evaluate overall utility for the enquiry.",
-            "exemplar": "Both sources are exceptionally valuable for understanding 1914 recruitment because together they illuminate the crucial distinction between top-down state pressure and bottom-up working-class motivation. Source A is highly useful for demonstrating how the Parliamentary Recruiting Committee weaponised domestic shame and female expectation. By framing the decision to fight inside the front room of a home, it proves the state relied on emotional blackmail to overcome the absence of conscription. However, its utility is limited because propaganda posters cannot prove whether men enlisted willingly or out of fear of public disgrace.\n\nIn contrast, Source B provides superior historical utility by capturing the authentic, unvarnished voice of an ordinary worker. Private Green’s diary reveals that enlistment was driven by intense peer camaraderie and the powerful pull of the local Pals Battalions. Working-class lads enlisted alongside their dockyard workmates to avoid being separated or branded slackers. While Source A illustrates official manipulation, Source B exposes the living reality: men volunteered because the Pals Battalions transformed military service into an irresistible communal adventure."
+            "exemplar": "Both sources are exceptionally valuable for understanding 1914 recruitment because together they illuminate the crucial distinction between top-down state pressure and bottom-up working-class motivation. Source B is highly useful for demonstrating how the Parliamentary Recruiting Committee weaponised domestic shame and female expectation. By framing the decision to fight inside the front room of a home, it proves the state relied on emotional blackmail to overcome the absence of conscription. However, its utility is limited because propaganda posters cannot prove whether men enlisted willingly or out of fear of public disgrace.\n\nIn contrast, Source A provides superior historical utility by capturing the authentic, unvarnished voice of an ordinary worker. Private Green’s diary reveals that enlistment was driven by intense peer camaraderie and the powerful pull of the local Pals Battalions. Working-class lads enlisted alongside their dockyard workmates to avoid being separated or branded slackers. While Source B illustrates official manipulation, Source A exposes the living reality: men volunteered because the Pals Battalions transformed military service into an irresistible communal adventure."
           }
         },
         "delivery_plan": {
@@ -505,7 +505,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source B (Parliamentary Recruiting Committee Poster No. 15,…) and Source A (Lord Kitchener's Speech at the Guildhall (4 September…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Parliamentary Recruiting Committee Poster No. 15,…) and Source B (Lord Kitchener's Speech at the Guildhall (4 September…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -525,7 +525,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Poverty, Adventure & The Lure of the King’s Shilling\" and \"Coercive Patriotism: White Feathers & Social Pressure\") to complete the Verso spine, then interrogate Source C (War Office Circular on Local Battalions ('Pals…), Source D (Jessie Pope, 'Who’s for the Game?' (1915)), Source E (Private Arthur Savage, 20th King's Royal Rifle Corps…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Poverty, Adventure & The Lure of the King’s Shilling\" and \"Coercive Patriotism: White Feathers & Social Pressure\") to complete the Verso spine, then interrogate Source C (War Office Circular on Local Battalions ('Pals…), Source E (Jessie Pope, 'Who’s for the Game?' (1915)), Source D (Private Arthur Savage, 20th King's Royal Rifle Corps…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -542,23 +542,23 @@ export default {
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Voluntary recruitment in 1914, Belgian neutrality, Pals Battalions, working-class pragmatism, and social pressure — Multi-Causal Explanation.",
         "hinge_question": "Why does calling 1914 volunteers 'gullible victims of government posters' miss the real economic, community, and moral reasons young men enlisted?",
-        "hinge_guidance": "Strong responses weave together at least three genuine drivers from Blocks [1.2]–[1.5] and Source E (Private Arthur Savage): moral outrage at Germany invading neutral Belgium and burning Louvain library (Source A); civic pride and peer solidarity in local Pals Battalions like the local Pals Battalions (Source C); guaranteed wages, boots, and three hot meals ('the King's shilling') for poorly paid labourers; alongside intense public shaming from Jessie Pope's verse and the White Feather campaign. Probe any pupil who assumes Britain conscripted men from day one—unlike France and Germany, Britain relied entirely on volunteers until January 1916.",
+        "hinge_guidance": "Strong responses weave together at least three genuine drivers from Blocks [1.2]–[1.5] and Source D (Private Arthur Savage): moral outrage at Germany invading neutral Belgium and burning Louvain library (Source B); civic pride and peer solidarity in local Pals Battalions like the local Pals Battalions (Source C); guaranteed wages, boots, and three hot meals ('the King's shilling') for poorly paid labourers; alongside intense public shaming from Jessie Pope's verse and the White Feather campaign. Probe any pupil who assumes Britain conscripted men from day one—unlike France and Germany, Britain relied entirely on volunteers until January 1916.",
         "misconceptions": [
           {
             "misconception": "Pupils often assume Britain enforced compulsory military conscription in August 1914 just like continental Germany and France.",
-            "correction": "Britain entered the war with no peacetime conscription and a regular army of roughly 120,000 professional soldiers, forcing War Secretary Lord Kitchener to appeal for 500,000 volunteers (Block [1.1] and Source A)."
+            "correction": "Britain entered the war with no peacetime conscription and a regular army of roughly 120,000 professional soldiers, forcing War Secretary Lord Kitchener to appeal for 500,000 volunteers (Block [1.1] and Source B)."
           },
           {
             "misconception": "Pupils think Lord Kitchener promised recruits that the war would be 'over by Christmas'.",
-            "correction": "While many civilians and young recruits expected a brief campaign, Kitchener's September 1914 Guildhall speech (Source A) explicitly warned men to enlist for 'three years or the duration of the war'."
+            "correction": "While many civilians and young recruits expected a brief campaign, Kitchener's September 1914 Guildhall speech (Source B) explicitly warned men to enlist for 'three years or the duration of the war'."
           },
           {
             "misconception": "Pupils assume Pals Battalions had only positive effects because serving beside friends boosted morale.",
             "correction": "Concentrating neighbours, workmates, and teammates into single infantry units meant that one morning's heavy machine-gun fire—especially on 1 July 1916—could devastate an entire town or neighbourhood at once."
           }
         ],
-        "send_adaptation": "Pair Private Arthur Savage's oral testimony (Source E) with the two-paragraph PEEL structure strip in the Recto writing task so pupils can match one concrete reason (Belgium, Pals, regular pay/boots, White Feathers) to each scaffolded paragraph.",
-        "stretch_challenge": "Compare the War Office Pals directive (Source C) with Jessie Pope's 'Who's for the Game?' (Source D): which exerted stronger psychological pressure on a hesitant nineteen-year-old clerk—positive loyalty to workmates or fear of public shame?"
+        "send_adaptation": "Pair Private Arthur Savage's oral testimony (Source D) with the two-paragraph PEEL structure strip in the Recto writing task so pupils can match one concrete reason (Belgium, Pals, regular pay/boots, White Feathers) to each scaffolded paragraph.",
+        "stretch_challenge": "Compare the War Office Pals directive (Source C) with Jessie Pope's 'Who's for the Game?' (Source E): which exerted stronger psychological pressure on a hesitant nineteen-year-old clerk—positive loyalty to workmates or fear of public shame?"
       },
       "tasks": [
         {
@@ -710,7 +710,8 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Smoke still drifted across Louvain’s burned medieval library when Belgian war news reached Britain in August 1914. On 4 August 1914, Britain declared war after imperial Germany invaded neutral Belgium. Imperial German diplomats dismissed the historic 1839 Treaty of London as a scrap of paper.</p><p class=\"prose-p\">Horrifying newspaper reports of brutal German atrocities against Belgian civilians ignited furious outrage across British towns. Editors framed the struggle as a righteous crusade for international law and small nations, inspiring thousands of young volunteers to defend Europe against autocratic aggression.</p>",
           "image": "/images/great_war_part2/gw2_l1_b1_louvain_library_ruins_1914.jpg",
           "image_alt": "Charred stone arches, twisted iron roof beams, and heaps of burned masonry inside the gutted main hall of the Catholic University Library of Louvain in Belgium following the German sack of August 1914",
-          "caption": "Gutted Interior of the Catholic University Library of Louvain, Belgium (burned August 1914): Destroying over 300,000 medieval books and manuscripts alongside civilian executions in neutral Belgium outraged British public opinion and framed enlistment as a moral crusade."
+          "caption": "Gutted Interior of the Catholic University Library of Louvain, Belgium (burned August 1914): Destroying over 300,000 medieval books and manuscripts alongside civilian executions in neutral Belgium outraged British public opinion and framed enlistment as a moral crusade.",
+          "pair_bridge": "Official treaty poster vs anti-war suffragette editorial"
         },
         {
           "ref": "1.3",
@@ -1105,7 +1106,7 @@ export default {
       "textbookTitle": "1914: The Outbreak, The Alliance Trap & The Pals’ Battalions",
       "sources": [
         {
-          "letter": "B",
+          "letter": "A",
           "type": "written",
           "title": "Source A (State Address): Lord Kitchener's Speech at the Guildhall (4 September 1914)",
           "text": "A large addition to the present forces is urgently required... We want more men, and still more men, until the enemy is crushed. The terms of enlistment are for three years or the duration of the war... Every man who has the physical power, and is not engaged on essential national work, should step forward and enroll himself in the ranks of the New Armies.",
@@ -1120,11 +1121,14 @@ export default {
             "source_context": "Appointed Secretary of State for War on 5 August 1914, Kitchener broke with military convention by forecasting a war lasting at least three years, requiring an army of millions rather than Britain’s existing 120,000-strong expeditionary force. **Class Discussion:** Why did Kitchener believe Britain needed an unprecedented volunteer army of millions while most politicians predicted the conflict would be 'over by Christmas'?",
             "hinge_question": "Why did Kitchener believe Britain needed an unprecedented volunteer army of millions while most politicians predicted the conflict would be 'over by Christmas'?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sB.mp3",
-          "studio_voice_label": "Lord Kitchener (Sept 1914)"
+          "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sA.mp3",
+          "studio_voice_label": "Lord Kitchener (Sept 1914)",
+          "target_stage": 1,
+          "evidential_move": "Forecasts Long Industrial War of Millions",
+          "story_bridge": "Matching Stage 1’s War Office warning, Lord Kitchener tells London’s Guildhall in September 1914 that recruits must sign on for three years or the duration."
         },
         {
-          "letter": "A",
+          "letter": "B",
           "type": "visual",
           "title": "Source B (State Treaty & Propaganda): Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (1914)",
           "image": "/images/gw_scrap_of_paper.jpg",
@@ -1139,7 +1143,10 @@ export default {
           "teacher_notes": {
             "source_context": "When Germany invaded neutral Belgium on 4 August 1914 to bypass French fortifications, the British government declared war to uphold the 1839 Treaty of London. Posters displaying the original signatures and red wax seals were plastered across town halls to frame enlistment as a moral crusade. **Class Discussion:** Why did the British government believe that displaying the legal signatures of an 1839 treaty would convince ordinary young men to risk their lives in battle?",
             "hinge_question": "Why did the British government believe that displaying the legal signatures of an 1839 treaty would convince ordinary young men to risk their lives in battle?"
-          }
+          },
+          "target_stage": 2,
+          "evidential_move": "Frames Belgium’s Invasion as Moral Crusade",
+          "story_bridge": "Illustrating Stage 2’s outrage over neutral Belgium, this government poster reproduces the 1839 Treaty of London’s wax seals to rally recruits behind international law."
         },
         {
           "letter": "C",
@@ -1150,7 +1157,7 @@ export default {
           "citation": "Sylvia Pankhurst, The Woman’s Dreadnought, Vol. 1 (1 & 8 August 1914); Warwick University Archives / Marxists Internet Archive (UK CDPA 1988 s.30(1ZA), 69 words).",
           "context": "While Emmeline and Christabel Pankhurst halted suffrage campaigning to support recruitment, Sylvia Pankhurst broke with her family to oppose the war in East London. Writing in August 1914, she argued that \"men-made Governments\" ignored women’s demands for peace.",
           "question_badge": "Cross-Referencing",
-          "question": "Why did Sylvia Pankhurst believe that giving women the vote could have prevented the outbreak of war in 1914, and how does her view contrast with Jessie Pope’s poem (Source D)?",
+          "question": "Why did Sylvia Pankhurst believe that giving women the vote could have prevented the outbreak of war in 1914, and how does her view contrast with Jessie Pope’s poem (Source E)?",
           "model_answer": "Pankhurst argued that all-male governments rushed into war to protect wealthy financiers while women denied the vote called for peace. Unlike Jessie Pope, who shamed young men into enlisting as if war were a sport, Pankhurst condemned the rush to war as reckless and unjust.",
           "source_context": "Published in the first week of the conflict, Pankhurst’s editorial shatters the myth of unanimous British war fever and reveals fierce class and feminist opposition on the Home Front.",
           "teacher_notes": {
@@ -1158,31 +1165,15 @@ export default {
             "hinge_question": "Why did the suffrage movement split so bitterly in August 1914 between Sylvia Pankhurst and her mother Emmeline?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sC.mp3",
-          "studio_voice_label": "Sylvia Pankhurst (Aug 1914)"
+          "studio_voice_label": "Sylvia Pankhurst (Aug 1914)",
+          "target_stage": 2,
+          "evidential_move": "Challenges Pro-War Consensus With Feminist Critique",
+          "story_bridge": "Testing Stage 2’s moral-crusade headlines in that same month of August 1914, suffragette Sylvia Pankhurst condemns all-male governments for rushing workers into financiers’ wars."
         },
         {
           "letter": "D",
           "type": "written",
-          "title": "Source D (Propaganda Verse): Jessie Pope, 'Who’s for the Game?' (1915)",
-          "text": "Who's for the game, the biggest that's played,\nThe red crashing game of a fight?\nWho'll grip and tackle the job unafraid,\nAnd who thinks he'd rather sit tight?\n\nWho'll toe the line for the signal to 'Go!'?\nWho'll give his country a hand?\nWho would rather look on while his friends do the show?\nAnd who wants a seat in the stand?",
-          "caption": "Extract from Jessie Pope’s recruitment poem 'Who’s for the Game?', published in the Daily Mail in 1915.",
-          "citation": "Jessie Pope, War Poems (Grant Richards Ltd, London, 1915) / British Library.",
-          "context": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators.",
-          "question_badge": "Author’s Purpose",
-          "question": "How does Jessie Pope use sporting metaphors to shame and coerce young men into enlisting?",
-          "model_answer": "Pope compares battle to a cricket or rugby match, contrasting brave boys who 'tackle the job' with shamed spectators who 'sit tight', making non-enlistment appear unmanly and dishonourable.",
-          "source_context": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators.",
-          "teacher_notes": {
-            "source_context": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators. **Class Discussion:** Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?",
-            "hinge_question": "Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?"
-          },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sD.mp3",
-          "studio_voice_label": "Jessie Pope · Recruiting Verse (1915)"
-        },
-        {
-          "letter": "E",
-          "type": "written",
-          "title": "Source E (Oral Testimony): Private Arthur Savage, 20th King's Royal Rifle Corps (Recollections of August 1914)",
+          "title": "Source D (Oral Testimony): Private Arthur Savage, 20th King's Royal Rifle Corps (Recollections of August 1914)",
           "text": "I was only seventeen, working twelve hours a day in a bottling plant for a few shillings a week. When Kitchener’s posters went up, everybody said it was a chance to see the world, get three square meals a day, and wear a smart uniform. We thought it would be a picnic, a grand holiday before Christmas. If you didn’t join, girls would cross the street and hand you a white feather in broad daylight. You couldn't face your mates in the public house if you stayed behind.",
           "caption": "Oral testimony of Private Arthur Savage recorded by the Imperial War Museum Sound Archive, describing why he enlisted underage in 1914.",
           "citation": "Imperial War Museum Sound Archive, London (IWM SR 846/4).",
@@ -1195,8 +1186,33 @@ export default {
             "source_context": "Private Savage’s testimony reveals the complex intersection of economic poverty, teenage craving for adventure, and intense social intimidation that compelled hundreds of thousands of Edwardian working-class youths to volunteer. **Class Discussion:** Which factor was more influential in driving young working-class men to enlist: the positive attraction of steady food and adventure, or the negative fear of social humiliation?",
             "hinge_question": "Which factor was more influential in driving young working-class men to enlist: the positive attraction of steady food and adventure, or the negative fear of social humiliation?"
           },
+          "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sD.mp3",
+          "studio_voice_label": "Pte. Arthur Savage · Eyewitness",
+          "target_stage": 4,
+          "evidential_move": "Weighs Factory Escape Against Social Shaming",
+          "story_bridge": "Echoing Stage 4’s twelve-hour factory shifts and promise of hot meals, teenage volunteer Arthur Savage explains how low pay and white feathers pushed working youths to enlist."
+        },
+        {
+          "letter": "E",
+          "type": "written",
+          "title": "Source E (Propaganda Verse): Jessie Pope, 'Who’s for the Game?' (1915)",
+          "text": "Who's for the game, the biggest that's played,\nThe red crashing game of a fight?\nWho'll grip and tackle the job unafraid,\nAnd who thinks he'd rather sit tight?\n\nWho'll toe the line for the signal to 'Go!'?\nWho'll give his country a hand?\nWho would rather look on while his friends do the show?\nAnd who wants a seat in the stand?",
+          "caption": "Extract from Jessie Pope’s recruitment poem 'Who’s for the Game?', published in the Daily Mail in 1915.",
+          "citation": "Jessie Pope, War Poems (Grant Richards Ltd, London, 1915) / British Library.",
+          "context": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators.",
+          "question_badge": "Author’s Purpose",
+          "question": "How does Jessie Pope use sporting metaphors to shame and coerce young men into enlisting?",
+          "model_answer": "Pope compares battle to a cricket or rugby match, contrasting brave boys who 'tackle the job' with shamed spectators who 'sit tight', making non-enlistment appear unmanly and dishonourable.",
+          "source_context": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators.",
+          "teacher_notes": {
+            "source_context": "Jessie Pope was Britain's foremost civilian recruitment poet, producing jaunty verses that framed trench warfare as an exciting schoolboy rugby match and mocked men who hesitated as cowardly spectators. **Class Discussion:** Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?",
+            "hinge_question": "Why did presenting modern mechanised warfare as a jovial sporting 'game' prove so persuasive to Edwardian boys raised on public school rugby and cricket?"
+          },
           "studio_audio": "/audio/sources/great_war_part2/lesson_1_enlistment_sE.mp3",
-          "studio_voice_label": "Pte. Arthur Savage · Eyewitness"
+          "studio_voice_label": "Jessie Pope · Recruiting Verse (1915)",
+          "target_stage": 5,
+          "evidential_move": "Weaponises Sporting Metaphors to Shame Civilians",
+          "story_bridge": "Capturing Stage 5’s coercive patriotism, Jessie Pope’s 1915 poem compares trench warfare to a rugby match and mocks hesitant young men as cowardly spectators."
         }
       ],
       "visual_story_sheet": {
@@ -1840,14 +1856,14 @@ export default {
           },
           {
             "objective": "Evaluate the historians' debate surrounding General Haig and the Battle of the Somme.",
-            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Haig’s official dispatch (Source C) with the forensic scalpel, complete the butcher vs victor ledger audit, and compose the 16-mark essay evaluating the \"learning curve\".",
+            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Haig’s official dispatch (Source B) with the forensic scalpel, complete the butcher vs victor ledger audit, and compose the 16-mark essay evaluating the \"learning curve\".",
             "question": "Was Douglas Haig an inflexible butcher who needlessly sacrificed his men, or an adaptable commander dealing with an unprecedented industrial war?"
           }
         ],
         "source_context": {
           "Source A": "Trench networks were sophisticated military fortifications engineered to neutralise artillery and frontal assault. Fire steps allowed defenders to fire over parapets, zig-zag traverses contained shell explosions, and barbed wire belts funnelled attackers into interlocking machine-gun fire lanes. **Class Discussion:** Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?",
-          "Source B": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony. **Class Discussion:** How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?",
-          "Source C": "Haig placed absolute faith in the power of a seven-day artillery bombardment of 1.5 million shells to destroy German defences before his infantry moved forward on 1 July 1916. **Class Discussion:** Why did British high command assume artillery could destroy deep underground bunker systems, and what happened when this assumption proved fatally wrong?",
+          "Source C": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony. **Class Discussion:** How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?",
+          "Source B": "Haig placed absolute faith in the power of a seven-day artillery bombardment of 1.5 million shells to destroy German defences before his infantry moved forward on 1 July 1916. **Class Discussion:** Why did British high command assume artillery could destroy deep underground bunker systems, and what happened when this assumption proved fatally wrong?",
           "Source D": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute. **Class Discussion:** How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?",
           "Source E": "The historical evaluation of Haig and British command has shifted dramatically across decades, from 1960s condemnation ('Lions Led by Donkeys') to modern analysis examining communication limits and combined-arms adaptation. **Class Discussion:** Is it fair for modern historians to judge Haig's decisions using hindsight, given the communication and technological limitations of 1916?"
         },
@@ -1897,7 +1913,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (British War Office Standard Fire Trench Construction…) and Source C (Royal Army Medical Corps (RAMC) Inspection of Trench…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (British War Office Standard Fire Trench Construction…) and Source B (Royal Army Medical Corps (RAMC) Inspection of Trench…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -1917,7 +1933,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"1 July 1916: The Catastrophe of the Somme\" and \"Combined-Arms Tactics & 1918 Breakthrough\") to complete the Verso spine, then interrogate Source D (Fourth Army Operational Plan for the Somme Offensive…), Source B (Private George Coppard, Machine Gun Corps (The Somme,…), Source E (A. J. P. Taylor vs John Keegan on British Leadership) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"1 July 1916: The Catastrophe of the Somme\" and \"Combined-Arms Tactics & 1918 Breakthrough\") to complete the Verso spine, then interrogate Source D (Fourth Army Operational Plan for the Somme Offensive…), Source C (Private George Coppard, Machine Gun Corps (The Somme,…), Source E (A. J. P. Taylor vs John Keegan on British Leadership) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -1933,7 +1949,7 @@ export default {
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Industrial firepower, Western Front trench systems, 1 July 1916 on the Somme, and 1916–1918 combined-arms evolution — Source Cross-Referencing & Interpretations.",
-        "hinge_question": "When we cross-reference General Haig's pre-battle Fourth Army plan (Source D) with Private George Coppard's eyewitness memoir (Source B), why did 1 July 1916 turn into a catastrophe of 57,470 British casualties?",
+        "hinge_question": "When we cross-reference General Haig's pre-battle Fourth Army plan (Source D) with Private George Coppard's eyewitness memoir (Source C), why did 1 July 1916 turn into a catastrophe of 57,470 British casualties?",
         "hinge_guidance": "Look for precise tactical analysis rather than personal insults against generals: Haig assumed a seven-day, 1.5-million-shell bombardment would cut German wire and crush trenches, but shrapnel failed to clear barbed wire while German Maxim crews waited thirty feet underground in concrete dugouts before emerging to sweep No Man's Land. Probe pupils who rely solely on 'lions led by donkeys' stereotypes; direct them to Block [2.5] on 1916–1918 tactical adaptation (Mark I tanks, sound-ranging artillery, creeping barrages, spotter aircraft) and Source E (Taylor vs Keegan) for historians' debate.",
         "misconceptions": [
           {
@@ -1946,12 +1962,12 @@ export default {
           },
           {
             "misconception": "Pupils assume 'shell shock' was cowardice or a minor temporary fright rather than a severe medical injury.",
-            "correction": "Relentless concussive bombardments inflicted debilitating neurological and psychological trauma (recognised today as PTSD), documented alongside gangrenous trench foot in RAMC medical inspection reports (Source C)."
+            "correction": "Relentless concussive bombardments inflicted debilitating neurological and psychological trauma (recognised today as PTSD), documented alongside gangrenous trench foot in RAMC medical inspection reports (Source B)."
           }
         ],
         "send_adaptation": "Use the aerial reconnaissance photo and War Office cross-section schematic (Source A) to label zig-zag traverses and the three trench tiers visually before completing the scaffolded 'Two Key Features' Recto task, then use the Block 5 Tactical Evolution Stepper to trace 1916–1918 combined-arms breakthroughs.",
         "stretch_challenge": "Evaluate A. J. P. Taylor and John Keegan in Source E alongside the 1918 Hundred Days Offensive in Block [2.5]: if British armies mastered combined-arms victory by 1918, why does 1 July 1916 still dominate British public memory?",
-        "safeguarding_impartiality": "Sensitive Trauma & Bereavement Framing: Discuss gangrenous trench foot, shell shock (Source C), and mass Somme casualties clinically and respectfully without graphic sensationalism or trivialising trench games, keeping in mind pupils with serving Armed Forces family members."
+        "safeguarding_impartiality": "Sensitive Trauma & Bereavement Framing: Discuss gangrenous trench foot, shell shock (Source B), and mass Somme casualties clinically and respectfully without graphic sensationalism or trivialising trench games, keeping in mind pupils with serving Armed Forces family members."
       },
       "tasks": [
         {
@@ -2347,7 +2363,8 @@ export default {
           "caption": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme, Picardy: Inscribed with the names of over 72,000 British and South African servicemen with no known grave—symbolising the human cost of the Somme offensive that began with 57,470 British casualties on 1 July 1916.",
           "heading": "1 July 1916: The Catastrophe of the Somme",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>",
+          "pair_bridge": "Frontline gunner’s 1 July account vs Haig’s pre-battle plan"
         },
         {
           "ref": "2.5",
@@ -2756,31 +2773,15 @@ export default {
             "source_context": "Trench networks were sophisticated military fortifications engineered to neutralise artillery and frontal assault. Fire steps allowed defenders to fire over parapets, zig-zag traverses contained shell explosions, and barbed wire belts funnelled attackers into interlocking machine-gun fire lanes. **Class Discussion:** Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?",
             "hinge_question": "Looking at the intricate defensive layers in Source A, why was any commander who ordered infantry to walk upright across No Man's Land attempting a virtually impossible tactical task?"
           },
-          "image_alt": "British War Office engineering cross-section diagram Fig. 29 Fire-Trench Normal Full Section from Field Entrenchments: Spadework for Riflemen showing a low bullet-proof parapet (0 to 1.5 feet high), 4.5-foot firing step, 6.5-foot deep trench floor sloped backward for water drainage, and riflemen standing and seated under cover"
+          "image_alt": "British War Office engineering cross-section diagram Fig. 29 Fire-Trench Normal Full Section from Field Entrenchments: Spadework for Riflemen showing a low bullet-proof parapet (0 to 1.5 feet high), 4.5-foot firing step, 6.5-foot deep trench floor sloped backward for water drainage, and riflemen standing and seated under cover",
+          "target_stage": 2,
+          "evidential_move": "Diagrams Defensive Power of Earthworks",
+          "story_bridge": "Illustrating Stage 2’s three-tier trenches, this 1914 War Office cross-section shows how deep sandbagged parapets and fire-steps gave defenders decisive protection over attackers."
         },
         {
           "letter": "B",
           "type": "written",
-          "title": "Source B (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
-          "text": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the shafts... The sound was like a thousand canvas sheets tearing. Our waves were mown down like corn before a scythe. Hundreds were hung up on the barbed wire like dead meat.",
-          "caption": "Private George Coppard, Machine Gun Corps, recalling the assault on 1 July 1916 in his memoir 'With a Machine Gun to Cambrai'.",
-          "citation": "Imperial War Museum, London / Cassell & Co., 1969.",
-          "context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
-          "question_badge": "Cross-Referencing",
-          "question": "How does Private Coppard's account directly refute the predictions made by General Haig in Source D?",
-          "model_answer": "While Haig predicted all German defences would be flattened and casualties would be slight, Coppard reveals the barbed wire was intact and German machine-gunners emerged from deep concrete bunkers to slaughter the advancing British troops.",
-          "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
-          "teacher_notes": {
-            "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute. **Class Discussion:** How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?",
-            "hinge_question": "How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?"
-          },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sB.mp3",
-          "studio_voice_label": "Pte. George Coppard (1 July 1916)"
-        },
-        {
-          "letter": "C",
-          "type": "written",
-          "title": "Source C (Frontline Nurse Account): Ellen N. La Motte, The Backwash of War (September 1916)",
+          "title": "Source B (Frontline Nurse Account): Ellen N. La Motte, The Backwash of War (September 1916)",
           "text": "“Undoubtedly, up and down the long reaching kilometers of ‘Front’ there was action, and ‘moments of intense fright’ which produced fine deeds of valor, courage and nobility. But where there is little or no action there is a stagnant place, and in that stagnant place is much ugliness. [...] Many little lives foam up in this backwash... weak, hideous or repellent.”",
           "caption": "Extract from The Backwash of War (1916) by American frontline nurse Ellen N. La Motte, based on her service in a French field hospital in Belgium.",
           "citation": "Ellen N. La Motte, The Backwash of War (New York: G.P. Putnam’s Sons, 1916); Project Gutenberg EBook #57138 (UK CDPA 1988 s.30(1ZA), 61 words).",
@@ -2793,8 +2794,33 @@ export default {
             "source_context": "Frontline nurses saw the human cost of industrialised artillery at closer quarters than almost anyone else. La Motte’s censored memoir balances high-command operational plans with female medical testimony. **Class Discussion:** How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?",
             "hinge_question": "How does reading a frontline nurse’s account give us evidence that senior generals’ battle plans often left out?"
           },
+          "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sB.mp3",
+          "studio_voice_label": "Ellen N. La Motte (1916)",
+          "target_stage": 3,
+          "evidential_move": "Exposes Uncensored Medical Wreckage Behind Lines",
+          "story_bridge": "Adding human reality to Stage 3’s trench trauma, American frontline nurse Ellen La Motte describes the shattered bodies and minds censored out of wartime newspapers."
+        },
+        {
+          "letter": "C",
+          "type": "written",
+          "title": "Source C (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
+          "text": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the shafts... The sound was like a thousand canvas sheets tearing. Our waves were mown down like corn before a scythe. Hundreds were hung up on the barbed wire like dead meat.",
+          "caption": "Private George Coppard, Machine Gun Corps, recalling the assault on 1 July 1916 in his memoir 'With a Machine Gun to Cambrai'.",
+          "citation": "Imperial War Museum, London / Cassell & Co., 1969.",
+          "context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
+          "question_badge": "Cross-Referencing",
+          "question": "How does Private Coppard's account directly refute the predictions made by General Haig in Source D?",
+          "model_answer": "While Haig predicted all German defences would be flattened and casualties would be slight, Coppard reveals the barbed wire was intact and German machine-gunners emerged from deep concrete bunkers to slaughter the advancing British troops.",
+          "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute.",
+          "teacher_notes": {
+            "source_context": "Private Coppard witnessed firsthand the catastrophic mismatch between GHQ’s optimistic plans and the lethal technological reality of German water-cooled Maxim machine guns firing 500 rounds per minute. **Class Discussion:** How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?",
+            "hinge_question": "How did German defensive engineering (concrete dugouts thirty feet underground) neutralise Britain's seven-day artillery bombardment?"
+          },
           "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sC.mp3",
-          "studio_voice_label": "Ellen N. La Motte (1916)"
+          "studio_voice_label": "Pte. George Coppard (1 July 1916)",
+          "target_stage": 4,
+          "evidential_move": "Refutes Staff Forecasts From No Man’s Land",
+          "story_bridge": "Directly testing Haig’s bombardment assumptions in Stage 4, machine-gunner George Coppard describes uncut German wire and Maxim guns mowing down British lines on 1 July 1916."
         },
         {
           "letter": "D",
@@ -2813,7 +2839,10 @@ export default {
             "hinge_question": "Why did British high command assume artillery could destroy deep underground bunker systems, and what happened when this assumption proved fatally wrong?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sD.mp3",
-          "studio_voice_label": "Fourth Army Somme Plan (June 1916)"
+          "studio_voice_label": "Fourth Army Somme Plan (June 1916)",
+          "target_stage": 4,
+          "evidential_move": "Reveals Optimistic Assumptions Before the Somme",
+          "story_bridge": "Set right beside Coppard’s first-day testimony in Stage 4, Haig’s June 1916 operational directive predicts seven days of shells would cut every wire belt and stun defenders."
         },
         {
           "letter": "E",
@@ -2832,7 +2861,10 @@ export default {
             "hinge_question": "Is it fair for modern historians to judge Haig's decisions using hindsight, given the communication and technological limitations of 1916?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_2_trenches_haig_sE.mp3",
-          "studio_voice_label": "2-Voice Debate · Taylor vs Keegan"
+          "studio_voice_label": "2-Voice Debate · Taylor vs Keegan",
+          "target_stage": 5,
+          "evidential_move": "Debates Haig’s Combined-Arms Learning Curve",
+          "story_bridge": "Weighing Stage 5’s 1918 combined-arms breakthrough against earlier Somme losses, historians A. J. P. Taylor and John Keegan clash over whether Haig adapted or wasted lives."
         }
       ],
       "visual_story_sheet": {
@@ -3790,7 +3822,8 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Sikh and Baluchi battalions shivered in thin cotton khaki as freezing October sleet swept Flanders trenches in autumn 1914. Rushed to France to reinforce exhausted British regular troops, the Indian Expeditionary Force held First Ypres despite appalling losses inside flooded, freezing frontline ditches.</p><p class=\"prose-p\">During desperate fighting at Hollebeke, Sepoy Khudadad Khan kept firing his machine gun alone despite severe wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million loyal Indian volunteers served across Europe, Mesopotamia, and Palestine throughout the war.</p>",
           "image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
           "image_alt": "Three turbaned Indian Army infantrymen crouching behind a mud-and-sandbag parapet in Flanders during winter 1914–1915 firing a belt-fed Maxim machine gun mounted on a tripod across flat fields",
-          "caption": "Indian Expeditionary Force Machine-Gun Crew in Action in Flanders (Winter 1914–1915, Imperial War Museums): Rushed to France in thin khaki cotton uniforms, 130,000 Indian Corps soldiers helped halt the German drive toward the Channel ports at First Ypres."
+          "caption": "Indian Expeditionary Force Machine-Gun Crew in Action in Flanders (Winter 1914–1915, Imperial War Museums): Rushed to France in thin khaki cotton uniforms, 130,000 Indian Corps soldiers helped halt the German drive toward the Channel ports at First Ypres.",
+          "pair_bridge": "Wounded sepoy’s censored letter vs 129th Baluchis photo"
         },
         {
           "ref": "3.3",
@@ -3822,7 +3855,8 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African pioneers to dig communication trenches, repair vital railways, and clear lethal unexploded battlefields.</p><p class=\"prose-p\">These indispensable workers unloaded heavy shells and toxic chemical munitions under constant bombardment across northern France. Despite their vital sacrifice, British authorities confined Chinese labourers inside guarded curfew camps. Harsh corporal punishment and strict racial segregation barred all contact with local French civilians.</p>",
           "image": "/images/great_war_part2/gw2_l3_b3_african_porters_cannon_east_africa.jpg",
           "image_alt": "Team of barefoot African military carriers straining shoulder-to-shoulder to haul a dismantled field-gun carriage up a steep grassy hillside during the First World War East African campaign",
-          "caption": "African Military Porters Hauling Heavy Artillery Up Steep Bush Terrain During the East African Campaign (1914–1918): Alongside 140,000 Chinese Labour Corps workers in France, over one million African Carrier Corps men moved Allied supplies on foot where tsetse flies killed pack horses."
+          "caption": "African Military Porters Hauling Heavy Artillery Up Steep Bush Terrain During the East African Campaign (1914–1918): Alongside 140,000 Chinese Labour Corps workers in France, over one million African Carrier Corps men moved Allied supplies on foot where tsetse flies killed pack horses.",
+          "pair_bridge": "Chinese shell-unloading dock crew vs SS Mendi address"
         },
         {
           "ref": "3.5",
@@ -4356,7 +4390,10 @@ export default {
           },
           "text": "“Do not think that this is war. This is not war. It is the ending of the world. This is just such a war as was related in the Mahabharata about our forefathers.”",
           "studio_audio": "/audio/sources/great_war_part2/lesson_3_empire_troops_sA.mp3",
-          "studio_voice_label": "Punjabi Sepoy Letter (Jan 1915)"
+          "studio_voice_label": "Punjabi Sepoy Letter (Jan 1915)",
+          "target_stage": 2,
+          "evidential_move": "Frames Modern Slaughter Through Epic Verse",
+          "story_bridge": "Written from a military hospital after Stage 2’s freezing Flanders winter, a wounded Punjabi Rajput soldier compares Western Front artillery to the Mahabharata so family could grasp it."
         },
         {
           "letter": "B",
@@ -4375,7 +4412,10 @@ export default {
             "source_context": "On 31 October 1914 at Hollebeke, Belgium, Khudadad Khan’s machine-gun team was overrun during the First Battle of Ypres. Though wounded and with all comrades killed, he kept his gun firing, delaying the German advance until reinforcements arrived. King George V personally pinned the Victoria Cross to his chest. **Class Discussion:** Why was King George V eager to award the highest military honour to an Indian sepoy in 1914, and how did this contradict Britain's colonial racial hierarchy?",
             "hinge_question": "Why was King George V eager to award the highest military honour to an Indian sepoy in 1914, and how did this contradict Britain's colonial racial hierarchy?"
           },
-          "image_alt": "Column of turbaned Indian infantrymen of the 129th Duke of Connaught’s Own Baluchis carrying Lee-Enfield rifles and bandoliers marching across a ploughed Flanders field near Hollebeke during the First Battle of Ypres in October 1914"
+          "image_alt": "Column of turbaned Indian infantrymen of the 129th Duke of Connaught’s Own Baluchis carrying Lee-Enfield rifles and bandoliers marching across a ploughed Flanders field near Hollebeke during the First Battle of Ypres in October 1914",
+          "target_stage": 2,
+          "evidential_move": "Records Indian Regiment Holding Flanders Line",
+          "story_bridge": "Showing the troops hailed in Stage 2, this October 1914 photograph captures Khudadad Khan’s 129th Baluchis holding flooded trenches near Hollebeke during First Ypres."
         },
         {
           "letter": "C",
@@ -4393,7 +4433,10 @@ export default {
           "teacher_notes": {
             "source_context": "The 1914 Manual of Military Law strictly barred any person not of 'pure European descent' from holding an officer's commission. Walter Tull’s exceptional courage and leadership led his commanding officers to break the law and commission him. He was killed in action leading his men at the Second Battle of the Somme in March 1918. **Class Discussion:** How did Walter Tull's promotion to officer rank challenge the British Army’s explicit racial rules, and why did the War Office refuse to officially award him the Military Cross recommended by his superiors?",
             "hinge_question": "How did Walter Tull's promotion to officer rank challenge the British Army’s explicit racial rules, and why did the War Office refuse to officially award him the Military Cross recommended by his superiors?"
-          }
+          },
+          "target_stage": 3,
+          "evidential_move": "Breaks War Office Colour Bar in Command",
+          "story_bridge": "Extending Stage 3’s account of racist War Office barriers on Black soldiers, this portrait honours Second Lieutenant Walter Tull, commissioned despite official rules barring non-European officers."
         },
         {
           "letter": "D",
@@ -4412,7 +4455,10 @@ export default {
             "source_context": "Over 140,000 Chinese men were recruited under strict military contracts to maintain the British and French armies' supply chains. They dug trenches, handled heavy toxic explosives, and cleared unexploded ordnance under fire, yet their critical contribution was virtually erased from European commemorative monuments. **Class Discussion:** Why were the 140,000 men of the Chinese Labour Corps completely omitted from Allied victory parades and official national memorials after 1918?",
             "hinge_question": "Why were the 140,000 men of the Chinese Labour Corps completely omitted from Allied victory parades and official national memorials after 1918?"
           },
-          "image_alt": "Chinese Labour Corps workers unloading heavy 9.2-inch high-explosive artillery shells from a French military railway boxcar onto a horse-drawn flatbed wagon at Boulogne depot supervised by a British sergeant in August 1917"
+          "image_alt": "Chinese Labour Corps workers unloading heavy 9.2-inch high-explosive artillery shells from a French military railway boxcar onto a horse-drawn flatbed wagon at Boulogne depot supervised by a British sergeant in August 1917",
+          "target_stage": 4,
+          "evidential_move": "Documents Chinese Logistics Behind Allied Guns",
+          "story_bridge": "Bringing Stage 4’s Boulogne docks scene into focus, this official 1917 photograph shows Chinese Labour Corps men shifting 9.2-inch shells to keep Allied artillery firing."
         },
         {
           "letter": "E",
@@ -4431,7 +4477,10 @@ export default {
             "hinge_question": "Why was the story of the SS Mendi largely forgotten in British textbooks for decades despite the loss of over 600 lives?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_3_empire_troops_sE.mp3",
-          "studio_voice_label": "Rev. Isaac Dyobha · SS Mendi (1917)"
+          "studio_voice_label": "Rev. Isaac Dyobha · SS Mendi (1917)",
+          "target_stage": 4,
+          "evidential_move": "Preserves African Labour Solidarity at Sea",
+          "story_bridge": "Honouring the Black South African labourers introduced in Stage 4, survivor accounts preserve Reverend Isaac Dyobha rallying brothers across nations aboard the sinking SS Mendi."
         }
       ],
       "visual_story_sheet": {
@@ -5270,7 +5319,8 @@ export default {
             ],
             "discussion_prompt": "Why did local tribunals treat religious and political objectors so differently in 1916?",
             "prose_hash": "f2d34b5f9c52"
-          }
+          },
+          "pair_bridge": "Richmond Castle cell defiance vs Southwark tribunal grilling"
         },
         {
           "ref": "4.4",
@@ -5818,7 +5868,10 @@ export default {
             "hinge_question": "Why was Parliament willing to pass such sweeping, authoritarian restrictions on ancient British civil liberties in a single afternoon without debate?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sA.mp3",
-          "studio_voice_label": "DORA Section 1 (Aug 1914)"
+          "studio_voice_label": "DORA Section 1 (Aug 1914)",
+          "target_stage": 1,
+          "evidential_move": "Suspends Jury Rights Under Total War",
+          "story_bridge": "Matched directly to Stage 1’s DORA powers, Section 1 of the 8 August 1914 Act lets military courts try civilians for speech or writing judged harmful to morale."
         },
         {
           "letter": "B",
@@ -5840,7 +5893,10 @@ export default {
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sB.mp3",
           "studio_voice_label": "Norman Gaudie · Richmond Cell (1916)",
-          "image_alt": "Fortified stone curtain wall and towering Norman Great Tower (Keep) of Richmond Castle in North Yorkshire rising above green grounds under an overcast sky"
+          "image_alt": "Fortified stone curtain wall and towering Norman Great Tower (Keep) of Richmond Castle in North Yorkshire rising above green grounds under an overcast sky",
+          "target_stage": 3,
+          "evidential_move": "Preserves Absolutist Conscience Under Death Threat",
+          "story_bridge": "Bringing Stage 3’s conscience trials to life, Richmond Castle’s cell walls preserve the defiance of sixteen absolutists who risked firing squads rather than accept army orders."
         },
         {
           "letter": "C",
@@ -5859,7 +5915,10 @@ export default {
             "hinge_question": "Why did tribunal chairmen almost universally ask Conscientious Objectors what they would do if a German attacked their mother or sister?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sC.mp3",
-          "studio_voice_label": "2-Voice Tribunal Hearing (1916)"
+          "studio_voice_label": "2-Voice Tribunal Hearing (1916)",
+          "target_stage": 3,
+          "evidential_move": "Exposes Tribunal Hostility Towards Moral Objectors",
+          "story_bridge": "Showing how Stage 3’s local tribunals worked in practice, these April 1916 Southwark minutes capture civic elders pressuring a young clerk with aggressive hypothetical traps."
         },
         {
           "letter": "D",
@@ -5878,7 +5937,10 @@ export default {
             "hinge_question": "Why were working-class women willing to endure lethal chemical poisoning and explosion risks in munitions factories for wages lower than their male counterparts?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_4_home_front_dora_sD.mp3",
-          "studio_voice_label": "Lilian Miles · Munitionette (1917)"
+          "studio_voice_label": "Lilian Miles · Munitionette (1917)",
+          "target_stage": 4,
+          "evidential_move": "Testifies to Toxic Chemical and Blast Hazards",
+          "story_bridge": "Matching Stage 4’s Canary Girls inside shell-filling sheds, Lilian Miles’s 1917 Chilwell diary describes lemon-yellow skin, crumbling teeth, and deadly TNT blasts."
         },
         {
           "letter": "E",
@@ -5896,7 +5958,10 @@ export default {
           "teacher_notes": {
             "source_context": "Following German unrestricted submarine warfare in 1917, Britain was reduced to just six weeks of grain supplies. To prevent starvation and end panic buying, Lord Rhondda’s Ministry of Food introduced national rationing books in early 1918, covering meat, sugar, butter, and tea. **Class Discussion:** Why was universal rationing with ration books accepted by the British public, whereas food shortages in Germany led to revolution and starvation in 1918?",
             "hinge_question": "Why was universal rationing with ration books accepted by the British public, whereas food shortages in Germany led to revolution and starvation in 1918?"
-          }
+          },
+          "target_stage": 5,
+          "evidential_move": "Tracks Blockade Rationing Into Rural Homes",
+          "story_bridge": "Rounding out Stage 5’s U-boat food crisis, Gwendoline Bourne’s October 1918 Dorset ration book shows state food controls reaching every village child’s table."
         }
       ],
       "visual_story_sheet": {
@@ -6525,16 +6590,16 @@ export default {
           },
           {
             "objective": "Evaluate the historical interpretations of Keynes and MacMillan regarding whether Versailles caused World War II.",
-            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Will Dyson’s \"1940 Class\" cartoon (Source A) and Article 231 (Source E), complete the retribution vs catastrophe ledger audit, and compose the 12-mark essay.",
+            "primer": "Direct pupils to paragraphs [3.1] to [3.3] and [4.1] to [4.3]. Have them interrogate Will Dyson’s \"1940 Class\" cartoon (Source A) and Article 231 (Source B), complete the retribution vs catastrophe ledger audit, and compose the 12-mark essay.",
             "question": "Was the Treaty of Versailles a \"Carthaginian peace\" that made 1939 inevitable, or a manageable treaty that the Allies failed to enforce?"
           }
         ],
         "source_context": {
           "Source A": "On 8 August 1918 at the Battle of Amiens, British, Canadian, and Australian forces launched a combined-arms offensive with 500 tanks, advancing eight miles in a single day. Ludendorff realised the German Army could no longer win and urged the Kaiser to seek peace. **Class Discussion:** Why did the sudden collapse of the German frontline on 8 August 1918 shatter the German High Command's belief that they could still negotiate from a position of strength?",
-          "Source B": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
-          "Source C": "Preserved in the US National Archives, this 1919 petition shows how the broken promises of Versailles helped spark twentieth-century anti-colonial independence movements across Asia and Africa. **Class Discussion:** How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?",
-          "Source D": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion. **Class Discussion:** Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?",
-          "Source E": "Will Dyson produced what is universally regarded as the most uncannily accurate political prophecy in modern history. He recognised that by crushing Germany without destroying its demographic power, the treaty ensured a second catastrophic war exactly twenty years later, when the babies of 1919 reached fighting age ('1940 Class'). **Class Discussion:** Why was a British socialist cartoonist able to predict World War II in May 1919 with such astonishing chronological precision ('1940 Class'), while the world’s most powerful statesmen were blind to it?"
+          "Source C": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
+          "Source D": "Preserved in the US National Archives, this 1919 petition shows how the broken promises of Versailles helped spark twentieth-century anti-colonial independence movements across Asia and Africa. **Class Discussion:** How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?",
+          "Source E": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion. **Class Discussion:** Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?",
+          "Source B": "Will Dyson produced what is universally regarded as the most uncannily accurate political prophecy in modern history. He recognised that by crushing Germany without destroying its demographic power, the treaty ensured a second catastrophic war exactly twenty years later, when the babies of 1919 reached fighting age ('1940 Class'). **Class Discussion:** Why was a British socialist cartoonist able to predict World War II in May 1919 with such astonishing chronological precision ('1940 Class'), while the world’s most powerful statesmen were blind to it?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -6554,7 +6619,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (General Erich Ludendorff on the 'Black Day of the…) and Source E (The Military Conditions of the 11 November 1918…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (General Erich Ludendorff on the 'Black Day of the…) and Source B (The Military Conditions of the 11 November 1918…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -6574,7 +6639,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Keynes’ Carthaginian Peace & Will Dyson’s Prophetic Cartoon\" and \"German Protests & A Fragile 1919 Peace\") to complete the Verso spine, then interrogate Source B (The 'Big Four' at the Paris Peace Conference (27 May…), Source D (The Treaty of Versailles Articles 231 (War Guilt) &…), Source C (Will Dyson, 'Peace and Future Cannon Fodder' (Daily…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Keynes’ Carthaginian Peace & Will Dyson’s Prophetic Cartoon\" and \"German Protests & A Fragile 1919 Peace\") to complete the Verso spine, then interrogate Source C (The 'Big Four' at the Paris Peace Conference (27 May…), Source E (The Treaty of Versailles Articles 231 (War Guilt) &…), Source D (Will Dyson, 'Peace and Future Cannon Fodder' (Daily…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -6591,7 +6656,7 @@ export default {
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The November 1918 Armistice, conflicting aims of the Big Three at Paris, the June 1919 Treaty of Versailles, and immediate 1919 German and Allied reactions — Evaluative Essay.",
         "hinge_question": "Why did the conflicting aims of Wilson, Clemenceau, and Lloyd George in Paris guarantee a treaty that was too harsh to win German acceptance yet too lenient to crush German power permanently?",
-        "hinge_guidance": "Strong answers pinpoint this fatal middle ground: Clemenceau's traumatised France wanted permanent German dismemberment, Wilson championed self-determination and a League of Nations, and Lloyd George wanted Germany punished yet economically strong enough to buy British exports (Block [5.2]). Consequently, Article 231 War Guilt and £6.6 billion reparations infuriated Germans across every party as a 'Diktat' (Keynes and Will Dyson's '1940 Class' cartoon, Source D), sparking Berlin Reichstag protests while Marshal Foch warned of a twenty-year armistice and the US Senate rejected Versailles in November 1919 (Block [5.5]).",
+        "hinge_guidance": "Strong answers pinpoint this fatal middle ground: Clemenceau's traumatised France wanted permanent German dismemberment, Wilson championed self-determination and a League of Nations, and Lloyd George wanted Germany punished yet economically strong enough to buy British exports (Block [5.2]). Consequently, Article 231 War Guilt and £6.6 billion reparations infuriated Germans across every party as a 'Diktat' (Keynes and Will Dyson's '1940 Class' cartoon, Source E), sparking Berlin Reichstag protests while Marshal Foch warned of a twenty-year armistice and the US Senate rejected Versailles in November 1919 (Block [5.5]).",
         "misconceptions": [
           {
             "misconception": "Pupils sometimes echo interwar German propaganda that the German Army was undefeated on the battlefield in 1918 ('stabbed in the back').",
@@ -6603,7 +6668,7 @@ export default {
           },
           {
             "misconception": "Pupils assume German diplomats sat around the table with the Big Three to negotiate the 440 articles of Versailles.",
-            "correction": "Defeated Germany was barred from the negotiations at Paris (Source B) and handed the finished treaty in May 1919 under threat of Allied invasion—why Germans condemned it as a 'Diktat' (dictated peace)."
+            "correction": "Defeated Germany was barred from the negotiations at Paris (Source C) and handed the finished treaty in May 1919 under threat of Allied invasion—why Germans condemned it as a 'Diktat' (dictated peace)."
           }
         ],
         "send_adaptation": "Use the Block 2 Big Three profile deck and Block 5 Immediate 1919 Backlash Stepper to track reactions in Berlin, Paris, and Washington before following the Recto three-paragraph evaluative essay strip.",
@@ -6686,7 +6751,8 @@ export default {
           "caption": "Signing the Armistice Inside Marshal Foch’s Railway Carriage at Compiègne (5:10 a.m., 11 November 1918): Following the Allied Hundred Days advance, the Kiel naval mutiny, and Kaiser Wilhelm II’s flight to the Netherlands, German envoys accepted ceasefire terms.",
           "heading": "The German Collapse, Mutiny & The 11 November Armistice",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed.</p>",
+          "pair_bridge": "German general’s defeat admission vs Berlin civilian Armistice shock"
         },
         {
           "ref": "5.2",
@@ -7240,12 +7306,37 @@ export default {
             "hinge_question": "Why did the sudden collapse of the German frontline on 8 August 1918 shatter the German High Command's belief that they could still negotiate from a position of strength?"
           },
           "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sA.mp3",
-          "studio_voice_label": "Gen. Erich Ludendorff (Aug 1918)"
+          "studio_voice_label": "Gen. Erich Ludendorff (Aug 1918)",
+          "target_stage": 1,
+          "evidential_move": "Admits Battlefield Collapse Ended German War",
+          "story_bridge": "Confirming Stage 1’s German military collapse before the Armistice, General Ludendorff calls 8 August 1918 the German Army’s black day after massed Allied tanks broke morale."
         },
         {
           "letter": "B",
           "type": "written",
-          "title": "Source B (Anti-Colonial Petition): Nguyen Ai Quoc (Ho Chi Minh), Claims of the Annamite People (18 June 1919)",
+          "title": "Source B (Civilian Diary): Evelyn Blücher, An English Wife in Berlin (12 November 1918)",
+          "text": "“The few people I have already spoken to were depressed and horrified at the terms of the armistice, especially that the blockade is not to be raised, which means for so many people a gradual death from exhaustion.”",
+          "caption": "Diary entry written in Berlin by English-born aristocrat Evelyn Blücher on 12 November 1918, the day after the Armistice took effect.",
+          "citation": "Evelyn Blücher, An English Wife in Berlin (New York: E.P. Dutton & Co., 1920), p. 292; Project Gutenberg EBook #62259 (UK CDPA 1988 s.30(1ZA), 38 words).",
+          "context": "Although fighting stopped at 11 a.m. on 11 November 1918, the Allied naval blockade of Germany remained in force until Germany signed the Treaty of Versailles in June 1919. Evelyn Blücher, an Englishwoman married to a German nobleman, recorded civilian reaction in Berlin.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How does Evelyn Blücher’s diary entry change our understanding of the \"peace\" created by the November 1918 Armistice?",
+          "model_answer": "It reveals that the Armistice did not end suffering for ordinary German civilians, because the continuing naval blockade prolonged severe food shortages and starvation. As an Englishwoman living inside Berlin, Blücher had direct access to civilian reactions rarely recorded in official Allied victory reports.",
+          "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger.",
+          "teacher_notes": {
+            "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
+            "hinge_question": "Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?"
+          },
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sB.mp3",
+          "studio_voice_label": "Evelyn Blücher Diary (Nov 1918)",
+          "target_stage": 1,
+          "evidential_move": "Reveals Civilian Starvation Under Armistice Blockade",
+          "story_bridge": "Written in Berlin the day after Stage 1’s 11 November Armistice, Evelyn Blücher’s diary reveals German civilians’ shock that Britain’s food blockade stayed tightly locked."
+        },
+        {
+          "letter": "C",
+          "type": "written",
+          "title": "Source C (Anti-Colonial Petition): Nguyen Ai Quoc (Ho Chi Minh), Claims of the Annamite People (18 June 1919)",
           "caption": "Eight-point petition submitted to US Secretary of State Robert Lansing and Allied leaders at the Paris Peace Conference by Nguyen Ai Quoc (later known as Ho Chi Minh), 18 June 1919.",
           "citation": "US National Archives (NARA), Record Group 256, Records of the American Commission to Negotiate Peace; DocsTeach (Public Domain, US Federal Archive).",
           "context": "Tens of thousands of Vietnamese soldiers and labourers had served France during the First World War. Inspired by President Woodrow Wilson’s promise of \"self-determination\", a young Vietnamese activist in Paris submitted this respectful petition asking for basic legal rights and representation—but the Big Four never replied.",
@@ -7258,13 +7349,16 @@ export default {
             "hinge_question": "How did ignoring petitions like this in 1919 shape global conflicts later in the twentieth century?"
           },
           "text": "“While waiting for the principle of national self-determination to pass from ideal to reality through the effective recognition of the sacred right of all peoples to decide their own destiny, the inhabitants of the ancient Empire of Annam, at the present time French Indochina, present to the noble Governments of the entente in general and in particular to the honorable French Government the following humble claims...”",
-          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sB.mp3",
-          "studio_voice_label": "Nguyen Ai Quoc Petition (1919)"
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sC.mp3",
+          "studio_voice_label": "Nguyen Ai Quoc Petition (1919)",
+          "target_stage": 2,
+          "evidential_move": "Tests Wilson’s Self-Determination Against Empire",
+          "story_bridge": "Probing the Big Three’s ideals in Stage 2, Ho Chi Minh’s June 1919 petition tests whether Woodrow Wilson’s promise of national self-determination reached colonised Vietnam."
         },
         {
-          "letter": "C",
+          "letter": "D",
           "type": "written",
-          "title": "Source C (State Treaty): The Treaty of Versailles Articles 231 (War Guilt) & 232 (Reparations) (1919)",
+          "title": "Source D (State Treaty): The Treaty of Versailles Articles 231 (War Guilt) & 232 (Reparations) (1919)",
           "text": "Article 231 (War Guilt): 'The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.'<br><br>Article 232 (Reparations): 'The Allied and Associated Governments recognize that the resources of Germany are not adequate to make complete reparation... The amount of such damage shall be determined by an Inter-Allied Commission.'",
           "caption": "Extract from Articles 231 and 232 of the Treaty of Versailles, signed on 28 June 1919 (Treaty Series No. 4, 1919, Cmd. 153).",
           "citation": "Treaty Series No. 4 (1919, Cmd. 153) / The National Archives, Kew (FO 925/24185).",
@@ -7277,13 +7371,16 @@ export default {
             "source_context": "Under the treaty, Germany lost 13% of its European territory, all overseas colonies, its air force, and had its army capped at 100,000 men. Article 231 provided the legal foundation for reparations, later fixed at £6.6 billion. **Class Discussion:** Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?",
             "hinge_question": "Why did the combination of losing 13% of its land and signing the War Guilt Clause provoke greater outrage in Germany than any other aspect of the treaty?"
           },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sC.mp3",
-          "studio_voice_label": "Treaty of Versailles (Art. 231–232)"
+          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sD.mp3",
+          "studio_voice_label": "Treaty of Versailles (Art. 231–232)",
+          "target_stage": 3,
+          "evidential_move": "Grounds Reparations in Legal War Guilt",
+          "story_bridge": "Spelling out the core Diktat terms of Stage 3, Articles 231 and 232 of the Treaty of Versailles force Germany to accept sole war guilt and unlimited reparations."
         },
         {
-          "letter": "D",
+          "letter": "E",
           "type": "visual",
-          "title": "Source D (Political Cartoon): Will Dyson, 'Peace and Future Cannon Fodder' (Daily Herald, 17 May 1919)",
+          "title": "Source E (Political Cartoon): Will Dyson, 'Peace and Future Cannon Fodder' (Daily Herald, 17 May 1919)",
           "image": "/images/great_war_part2/gw2_l5_s4_will_dyson_cannon_fodder_1919.jpg",
           "src": "/images/great_war_part2/gw2_l5_s4_will_dyson_cannon_fodder_1919.jpg",
           "caption": "Will Dyson’s prophetic political cartoon \"Peace and Future Cannon Fodder\" in the London Daily Herald (17 May 1919): As the \"Big Four\" exit, Clemenceau (\"The Tiger\") pauses and remarks, \"Curious! I seem to hear a child weeping!\" while a child weeps behind a pillar labelled \"1940 Class\" beside the Peace Treaty.",
@@ -7297,26 +7394,10 @@ export default {
             "source_context": "Will Dyson produced what is universally regarded as the most uncannily accurate political prophecy in modern history. He recognised that by crushing Germany without destroying its demographic power, the treaty ensured a second catastrophic war exactly twenty years later, when the babies of 1919 reached fighting age ('1940 Class'). **Class Discussion:** Why was a British socialist cartoonist able to predict World War II in May 1919 with such astonishing chronological precision ('1940 Class'), while the world’s most powerful statesmen were blind to it?",
             "hinge_question": "Why was a British socialist cartoonist able to predict World War II in May 1919 with such astonishing chronological precision ('1940 Class'), while the world’s most powerful statesmen were blind to it?"
           },
-          "image_alt": "Will Dyson’s 17 May 1919 Daily Herald political cartoon titled PEACE AND FUTURE CANNON FODDER showing Clemenceau pausing on temple steps ahead of Wilson, Orlando, and Lloyd George while a naked weeping child stands beside a discarded PEACE TREATY scroll under the label 1940 CLASS"
-        },
-        {
-          "letter": "E",
-          "type": "written",
-          "title": "Source E (Civilian Diary): Evelyn Blücher, An English Wife in Berlin (12 November 1918)",
-          "text": "“The few people I have already spoken to were depressed and horrified at the terms of the armistice, especially that the blockade is not to be raised, which means for so many people a gradual death from exhaustion.”",
-          "caption": "Diary entry written in Berlin by English-born aristocrat Evelyn Blücher on 12 November 1918, the day after the Armistice took effect.",
-          "citation": "Evelyn Blücher, An English Wife in Berlin (New York: E.P. Dutton & Co., 1920), p. 292; Project Gutenberg EBook #62259 (UK CDPA 1988 s.30(1ZA), 38 words).",
-          "context": "Although fighting stopped at 11 a.m. on 11 November 1918, the Allied naval blockade of Germany remained in force until Germany signed the Treaty of Versailles in June 1919. Evelyn Blücher, an Englishwoman married to a German nobleman, recorded civilian reaction in Berlin.",
-          "question_badge": "Reliability & Provenance",
-          "question": "How does Evelyn Blücher’s diary entry change our understanding of the \"peace\" created by the November 1918 Armistice?",
-          "model_answer": "It reveals that the Armistice did not end suffering for ordinary German civilians, because the continuing naval blockade prolonged severe food shortages and starvation. As an Englishwoman living inside Berlin, Blücher had direct access to civilian reactions rarely recorded in official Allied victory reports.",
-          "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger.",
-          "teacher_notes": {
-            "source_context": "This brief diary entry helps pupils understand why German delegates arrived at Versailles in 1919 feeling humiliated and forced under the shadow of ongoing civilian hunger. **Class Discussion:** Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?",
-            "hinge_question": "Why did Allied leaders keep the naval blockade in place for seven months after the guns fell silent in November 1918?"
-          },
-          "studio_audio": "/audio/sources/great_war_part2/lesson_5_versailles_sE.mp3",
-          "studio_voice_label": "Evelyn Blücher Diary (Nov 1918)"
+          "image_alt": "Will Dyson’s 17 May 1919 Daily Herald political cartoon titled PEACE AND FUTURE CANNON FODDER showing Clemenceau pausing on temple steps ahead of Wilson, Orlando, and Lloyd George while a naked weeping child stands beside a discarded PEACE TREATY scroll under the label 1940 CLASS",
+          "target_stage": 4,
+          "evidential_move": "Prophesies Another European War by 1940",
+          "story_bridge": "Echoing John Maynard Keynes’s warnings in Stage 4, Will Dyson’s May 1919 cartoon shows a weeping child labelled 1940 Class behind Allied leaders leaving peace talks."
         }
       ],
       "visual_story_sheet": {

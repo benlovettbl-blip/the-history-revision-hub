@@ -1,20 +1,6 @@
 {
   "unitId": "great_war_part2",
   "clips": {
-    "lesson_1_enlistment_sB": {
-      "hash": "fecd8c3e14bb99f2c31877a0c68f28e53577dd0a508bbb01d24e2c8f761fd483",
-      "bytes": 92780,
-      "voiceKey": "ww1_british_officer",
-      "badge": "Lord Kitchener (Sept 1914)",
-      "updatedAt": "2026-11-19T22:41:11.905Z"
-    },
-    "lesson_1_enlistment_sC": {
-      "hash": "9b3b64441151fadd8a430767d9e72b1d5e5bec0062a40c59343c9dcd466d58b5",
-      "bytes": 115340,
-      "voiceKey": "ww1_british_woman",
-      "badge": "Sylvia Pankhurst (Aug 1914)",
-      "updatedAt": "2026-12-06T11:24:22.068Z"
-    },
     "lesson_3_empire_troops_sE": {
       "hash": "97e77f8712662eaf6999f01d93b6b2f70998fdc5ce1a629db81dd2957babe1b3",
       "bytes": 117740,
@@ -22,54 +8,12 @@
       "badge": "Rev. Isaac Dyobha · SS Mendi (1917)",
       "updatedAt": "2026-12-06T11:26:39.507Z"
     },
-    "lesson_1_enlistment_sD": {
-      "hash": "51226967424ff1ed23a28d644d95b57b19db3c3b0d06327dafb8f78627db7b0b",
-      "bytes": 88940,
-      "voiceKey": "female_historian",
-      "badge": "Jessie Pope · Recruiting Verse (1915)",
-      "updatedAt": "2026-11-19T22:43:01.550Z"
-    },
-    "lesson_1_enlistment_sE": {
-      "hash": "f37d68e07a5be18cc356add96f86394fa844ffe21dd7f66b994a721bfc411c6d",
-      "bytes": 133388,
-      "voiceKey": "ww1_british_tommy",
-      "badge": "Pte. Arthur Savage · Eyewitness",
-      "updatedAt": "2026-11-19T22:44:43.787Z"
-    },
     "lesson_3_empire_troops_sA": {
       "hash": "8d9dfa1752486f6609ae278df0acf4db5ff98f37ba82f9d4c53103a95a3ce55a",
       "bytes": 68012,
       "voiceKey": "male_historian",
       "badge": "Punjabi Sepoy Letter (Jan 1915)",
       "updatedAt": "2026-12-06T11:26:39.115Z"
-    },
-    "lesson_2_trenches_haig_sB": {
-      "hash": "937d5a8bcd9e4632e1349d9e13354ce4944a275b094fab6877c60dd0bf44d211",
-      "bytes": 149708,
-      "voiceKey": "ww1_british_tommy",
-      "badge": "Pte. George Coppard (1 July 1916)",
-      "updatedAt": "2026-11-19T22:44:44.240Z"
-    },
-    "lesson_2_trenches_haig_sC": {
-      "hash": "146b79392a4cc5fe2bc2829cf84cd3a0c54a5523b5902a9f91f9388c8f7151a9",
-      "bytes": 138476,
-      "voiceKey": "ww1_british_woman",
-      "badge": "Ellen N. La Motte (1916)",
-      "updatedAt": "2026-12-06T11:24:23.592Z"
-    },
-    "lesson_2_trenches_haig_sD": {
-      "hash": "416e362ea8463807413e1f782dee0ba1e0da26a0887ceed2602d9794b0d5c476",
-      "bytes": 107372,
-      "voiceKey": "ww1_british_officer",
-      "badge": "Fourth Army Somme Plan (June 1916)",
-      "updatedAt": "2026-11-19T22:41:12.707Z"
-    },
-    "lesson_2_trenches_haig_sE": {
-      "hash": "cd4acbaee5677de5f3ebef1234343a785b29b99ca3b0ff6cdb2501aed610d6a8",
-      "bytes": 183884,
-      "multiSpeaker": true,
-      "badge": "2-Voice Debate · Taylor vs Keegan",
-      "updatedAt": "2026-11-19T22:37:42.266Z"
     },
     "lesson_4_home_front_dora_sA": {
       "hash": "43bd0a16dfd5afb243c5dde7f806562082940a9c270e915aa8a9c3353a3e9a9e",
@@ -99,6 +43,62 @@
       "badge": "Lilian Miles · Munitionette (1917)",
       "updatedAt": "2026-11-19T22:43:14.071Z"
     },
+    "lesson_1_enlistment_sA": {
+      "hash": "fecd8c3e14bb99f2c31877a0c68f28e53577dd0a508bbb01d24e2c8f761fd483",
+      "bytes": 92780,
+      "voiceKey": "ww1_british_officer",
+      "badge": "Lord Kitchener (Sept 1914)",
+      "updatedAt": "2026-11-19T22:41:11.905Z"
+    },
+    "lesson_1_enlistment_sC": {
+      "hash": "9b3b64441151fadd8a430767d9e72b1d5e5bec0062a40c59343c9dcd466d58b5",
+      "bytes": 115340,
+      "voiceKey": "ww1_british_woman",
+      "badge": "Sylvia Pankhurst (Aug 1914)",
+      "updatedAt": "2026-12-06T11:24:22.068Z"
+    },
+    "lesson_1_enlistment_sD": {
+      "hash": "f37d68e07a5be18cc356add96f86394fa844ffe21dd7f66b994a721bfc411c6d",
+      "bytes": 133388,
+      "voiceKey": "ww1_british_tommy",
+      "badge": "Pte. Arthur Savage · Eyewitness",
+      "updatedAt": "2026-11-19T22:44:43.787Z"
+    },
+    "lesson_1_enlistment_sE": {
+      "hash": "51226967424ff1ed23a28d644d95b57b19db3c3b0d06327dafb8f78627db7b0b",
+      "bytes": 88940,
+      "voiceKey": "female_historian",
+      "badge": "Jessie Pope · Recruiting Verse (1915)",
+      "updatedAt": "2026-11-19T22:43:01.550Z"
+    },
+    "lesson_2_trenches_haig_sB": {
+      "hash": "146b79392a4cc5fe2bc2829cf84cd3a0c54a5523b5902a9f91f9388c8f7151a9",
+      "bytes": 138476,
+      "voiceKey": "ww1_british_woman",
+      "badge": "Ellen N. La Motte (1916)",
+      "updatedAt": "2026-12-06T11:24:23.592Z"
+    },
+    "lesson_2_trenches_haig_sC": {
+      "hash": "937d5a8bcd9e4632e1349d9e13354ce4944a275b094fab6877c60dd0bf44d211",
+      "bytes": 149708,
+      "voiceKey": "ww1_british_tommy",
+      "badge": "Pte. George Coppard (1 July 1916)",
+      "updatedAt": "2026-11-19T22:44:44.240Z"
+    },
+    "lesson_2_trenches_haig_sD": {
+      "hash": "416e362ea8463807413e1f782dee0ba1e0da26a0887ceed2602d9794b0d5c476",
+      "bytes": 107372,
+      "voiceKey": "ww1_british_officer",
+      "badge": "Fourth Army Somme Plan (June 1916)",
+      "updatedAt": "2026-11-19T22:41:12.707Z"
+    },
+    "lesson_2_trenches_haig_sE": {
+      "hash": "cd4acbaee5677de5f3ebef1234343a785b29b99ca3b0ff6cdb2501aed610d6a8",
+      "bytes": 183884,
+      "multiSpeaker": true,
+      "badge": "2-Voice Debate · Taylor vs Keegan",
+      "updatedAt": "2026-11-19T22:37:42.266Z"
+    },
     "lesson_5_versailles_sA": {
       "hash": "884a25f3c1cfebc9f419af829cca95f5aae9d9bb893885c576dcee85b1ee210a",
       "bytes": 129548,
@@ -107,25 +107,25 @@
       "updatedAt": "2026-11-19T22:43:08.680Z"
     },
     "lesson_5_versailles_sB": {
+      "hash": "b291a09bf91ea0fa68e87cda9771f3ecd7e63031506b08b9c38863484edab0b1",
+      "bytes": 74348,
+      "voiceKey": "ww1_british_woman",
+      "badge": "Evelyn Blücher Diary (Nov 1918)",
+      "updatedAt": "2026-12-06T11:24:25.336Z"
+    },
+    "lesson_5_versailles_sC": {
       "hash": "90f2fd4179781f01f51352e0ece5a09a8aaec2c249f2ce84f38828b7f2f7cc80",
       "bytes": 127436,
       "voiceKey": "male_historian",
       "badge": "Nguyen Ai Quoc Petition (1919)",
       "updatedAt": "2026-12-06T11:26:39.931Z"
     },
-    "lesson_5_versailles_sC": {
+    "lesson_5_versailles_sD": {
       "hash": "eaf3b044ee91858572f36320286f45812a85fa4952cbb3fc6789b5cd1acaa0b5",
       "bytes": 180428,
       "voiceKey": "male_historian",
       "badge": "Treaty of Versailles (Art. 231–232)",
       "updatedAt": "2026-11-19T22:41:17.015Z"
-    },
-    "lesson_5_versailles_sE": {
-      "hash": "b291a09bf91ea0fa68e87cda9771f3ecd7e63031506b08b9c38863484edab0b1",
-      "bytes": 74348,
-      "voiceKey": "ww1_british_woman",
-      "badge": "Evelyn Blücher Diary (Nov 1918)",
-      "updatedAt": "2026-12-06T11:24:25.336Z"
     }
   }
 }

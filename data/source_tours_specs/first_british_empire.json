@@ -27,7 +27,7 @@
         {
           "id": "b2",
           "label": "2. Stone Ramparts",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 56,
           "text": "Behind the riverfront rise the thick stone bastions of Fort William, built not just to store Bengal silk, but to mount heavy artillery."
@@ -102,7 +102,7 @@
         {
           "id": "b1",
           "label": "1. The Royal Scroll",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 60,
           "text": "Beneath a golden canopy, Mughal Emperor Shah 'Alam II hands a rolled scroll to Robert Clive, surrendering the rich tax revenues of Bengal."
@@ -159,7 +159,7 @@
         {
           "id": "b3",
           "label": "3. The Merchant’s Ledger",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 88,
           "originY": 65,
           "text": "On the right, a buyer reclines beside an open account book — the same cold financial logic later exposed in the 1783 Zong trial."
@@ -235,7 +235,7 @@
         {
           "id": "b2",
           "label": "2. Smaller Wrist Cuffs",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 66,
           "text": "Directly beneath them sit a smaller pair of iron cuffs, forged to lock tight around human wrists or to restrain younger captives below deck."
@@ -367,7 +367,7 @@
         {
           "id": "b3",
           "label": "3. Armed Maroon Guard",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 85,
           "originY": 52,
           "text": "Look right at the tall Maroon sentry holding the high ground: in truth, Maroon victories forced Britain to recognise their freedom by treaty."
@@ -448,7 +448,7 @@
         {
           "id": "b3",
           "label": "3. The Imperial Crown",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 86,
           "originY": 48,
           "text": "Beside his hand glints the crown on the right. When Westminster taxed the Thirteen Colonies without representation, American loyalty fractured."
@@ -483,7 +483,7 @@
         {
           "id": "b2",
           "label": "2. Law & Bayonets",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 76,
           "originY": 48,
           "text": "On the right, Judge Lord Mansfield pins her arms beside a soldier holding the sword of Military Law, while Britannia weeps behind them."
@@ -524,7 +524,7 @@
         {
           "id": "b2",
           "label": "2. The Flag Anachronism",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 57,
           "originY": 36,
           "text": "Spot the painter’s myth: painted in 1851, this canvas flies the Stars and Stripes months before Congress actually adopted that flag."
@@ -532,7 +532,7 @@
         {
           "id": "b3",
           "label": "3. Whose Liberty?",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 62,
           "text": "Look at the oarsmen straining through the ice. As colonists fought for freedom from Britain, half a million enslaved Africans faced a starker choice."
@@ -564,7 +564,7 @@
         {
           "id": "b2",
           "label": "2. Black Velvet Coat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 68,
           "text": "Dressed in a citizen’s black velvet coat and white lace cravat, America’s first president signalled that power belonged to an elected republic."
@@ -648,7 +648,7 @@
         {
           "id": "b2",
           "label": "2. Exhausted Invaders",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 57,
           "originY": 64,
           "text": "Three weary European soldiers lean on their muskets during Napoleon’s doomed 1802 expedition to crush Black freedom and restore plantation slavery."
@@ -680,7 +680,7 @@
         {
           "id": "b1",
           "label": "1. Plumed Command Hat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 34,
           "text": "Crowned with white plumes and a revolutionary cockade, General Toussaint Louverture wears the bicorne hat of Saint-Domingue’s supreme commander."
@@ -740,7 +740,7 @@
         {
           "id": "b3",
           "label": "3. Two Feet Seven Inches",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 66,
           "text": "Below in Figure 3, wooden side shelves labelled Women, Boys, and Men left barely two feet seven inches of headroom — even under legal regulation."
@@ -765,7 +765,7 @@
         {
           "id": "b1",
           "label": "1. Clarkson’s Address",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 36,
           "text": "London, June 1840. Elderly campaigner Thomas Clarkson raises his hand before hundreds of delegates gathered after the end of British colonial slavery."
@@ -931,7 +931,7 @@
         {
           "id": "b1",
           "label": "1. Sugar Works Ablaze",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 57,
           "originY": 50,
           "text": "Begin at the blazing centre. Towering flames consume the Roehampton sugar mill and boiling works during the Baptist War of January 1832."
