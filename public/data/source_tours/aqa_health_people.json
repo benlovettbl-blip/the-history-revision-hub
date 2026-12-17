@@ -421,7 +421,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_health_people_l1_source_b"
+        "aqa_health_people_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_s2_vein_man_ketham.jpg"
@@ -511,7 +511,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_health_people_l2_source_b"
+        "aqa_health_people_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_s2_wound_man_1491.jpg"
@@ -601,7 +601,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_health_people_l3_source_b"
+        "aqa_health_people_l3_source_c"
       ],
       "matchImageSubstrings": [
         "l03_s2_canterbury_water_tower.jpg"
@@ -782,7 +782,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_health_people_l5_source_a"
+        "aqa_health_people_l5_source_b"
       ],
       "matchImageSubstrings": [
         "l05_s1_vesalius_fabrica_frontispiece.jpg"
@@ -874,7 +874,7 @@
       "voice": "British Male Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_health_people_l6_source_a"
+        "aqa_health_people_l6_source_c"
       ],
       "matchImageSubstrings": [
         "l06_s1_great_plague_broadside.jpg"
@@ -964,7 +964,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_health_people_l7_source_b"
+        "aqa_health_people_l7_source_c"
       ],
       "matchImageSubstrings": [
         "l07_s3_resurrection_men.jpg"
@@ -1054,7 +1054,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_health_people_l8_source_c"
+        "aqa_health_people_l8_source_d"
       ],
       "matchImageSubstrings": [
         "l08_s3_antivax_satire.jpg"
@@ -1324,7 +1324,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_health_people_l11_source_c"
+        "aqa_health_people_l11_source_a"
       ],
       "matchImageSubstrings": [
         "l11_s3_broad_street_microscope.jpg"
@@ -1595,7 +1595,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_health_people_l14_source_c"
+        "aqa_health_people_l14_source_b"
       ],
       "matchImageSubstrings": [
         "l14_s3_mcindoe_east_grinstead.jpg"
@@ -1776,7 +1776,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_health_people_l16_source_c"
+        "aqa_health_people_l16_source_d"
       ],
       "matchImageSubstrings": [
         "l16_s3_cigarette_ad_1948.jpg"

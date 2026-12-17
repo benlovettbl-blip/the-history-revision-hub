@@ -792,24 +792,24 @@ const unitData = {
         {
           "id": "aqa_health_people_l1_source_b",
           "letter": "B",
-          "title": "The Phlebotomy \"Vein Man\" Woodcut (Johannes de Ketham, 1494)",
+          "title": "Graduated Pewter Bloodletting Bowl (Archival Artefact)",
           "type": "image",
-          "provenance": "Woodcut medical diagram published in Johannes de Ketham’s Fasciculo de Medicina, Venice, 1494 (used widely across late medieval Europe).",
-          "citation": "Woodcut medical diagram published in Johannes de Ketham’s Fasciculo de Medicina, Venice, 1494 (used widely across late medieval Europe).",
-          "question_badge": "Humoral Practice",
-          "question_type": "Humoral Practice",
-          "question": "Looking at how every straight line on Ketham’s 1494 Vein Man links a specific part of the body to its own written instruction box, why did medieval doctors treat bloodletting as an exact science rather than guesswork?",
-          "model_answer": "Mapping dozens of precise veins across the head, arms, torso, and feet shows doctors followed strict Galenic rules tying each illness to a specific excess humour. Even though the underlying humoral theory was wrong, charts like this gave medieval medicine logical, structured authority.",
-          "context": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar.",
-          "source_context": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar.",
+          "provenance": "Surviving graduated pewter phlebotomy basin preserved in the Wellcome Collection medical archive.",
+          "citation": "Surviving graduated pewter phlebotomy basin preserved in the Wellcome Collection medical archive.",
+          "question_badge": "Material Culture",
+          "question_type": "Material Culture",
+          "question": "What can a historian learn from the measurement rings stamped inside Source B?",
+          "model_answer": "The ounce markings inside Source B show that bloodletting was carefully measured to remove prescribed amounts of blood, proving humoral treatments were routine medical procedures.",
+          "context": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced.",
+          "source_context": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced.",
           "teacher_notes": {
-            "source_context": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar. **Class Discussion:** How could a systematic chart like Source B make doctors feel scientific even when bloodletting actually harmed weak patients?",
-            "class_discussion": "How could a systematic chart like Source B make doctors feel scientific even when bloodletting actually harmed weak patients?"
+            "source_context": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced. **Class Discussion:** What limits does a physical artefact like Source B have when trying to find out whether patients survived bloodletting?",
+            "class_discussion": "What limits does a physical artefact like Source B have when trying to find out whether patients survived bloodletting?"
           },
-          "image": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
-          "src": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
-          "image_alt": "Late medieval woodcut chart showing a standing human figure covered in labelled bloodletting points across head, arms, torso, and legs",
-          "caption": "Phlebotomy \"Vein Man\" woodcut from Johannes de Ketham’s Fasciculo de Medicina (1494), mapping safe veins for bloodletting (Public Domain)."
+          "image": "/images/aqa_health_people/l01_s4_bleeding_bowl.jpg",
+          "src": "/images/aqa_health_people/l01_s4_bleeding_bowl.jpg",
+          "image_alt": "Antique metal pewter bloodletting bowl with horizontal graduated ounce lines stamped inside the basin",
+          "caption": "Graduated pewter bloodletting bowl marked in fluid ounces so practitioners could measure how much blood was drained (Wellcome Collection, CC BY 4.0)."
         },
         {
           "id": "aqa_health_people_l1_source_c",
@@ -821,7 +821,7 @@ const unitData = {
           "question_badge": "Physician Status",
           "question_type": "Physician Status",
           "question": "How does Source C show the status and working methods of a university-trained medieval physician?",
-          "model_answer": "Source C shows the physician seated in fine academic robes beneath rows of bound books, examining a urine flask from a distance rather than performing messy hands-on treatment himself.",
+          "model_answer": "Source C shows the physician seated high in fine academic robes beneath rows of bound ancient texts, consulting books while patients wait below with covered wicker urine-flask baskets rather than performing messy hands-on treatment himself.",
           "context": "University physicians guarded their elite gentleman status carefully, leaving manual bleeding and surgery to lower-status barber-surgeons.",
           "source_context": "University physicians guarded their elite gentleman status carefully, leaving manual bleeding and surgery to lower-status barber-surgeons.",
           "teacher_notes": {
@@ -830,41 +830,19 @@ const unitData = {
           },
           "image": "/images/aqa_health_people/l01_s3_uroscopy_consultation.jpg",
           "src": "/images/aqa_health_people/l01_s3_uroscopy_consultation.jpg",
-          "image_alt": "Late medieval woodcut showing a robed university physician seated at a lectern inspecting a urine flask while patients wait with wicker baskets",
-          "caption": "University physician inspecting a glass urine flask beside shelves of medical books in a late medieval consultation scene (Public Domain)."
+          "image_alt": "Late medieval woodcut showing robed university physician Petrus de Montagnana reading at a lectern beneath shelves of books while patients wait below with woven wicker baskets",
+          "caption": "University physician Petrus de Montagnana reading medical texts beneath shelves of ancient authorities while patients wait below with woven urine-flask baskets (Public Domain)."
         },
         {
           "id": "aqa_health_people_l1_source_d",
           "letter": "D",
-          "title": "Graduated Pewter Bloodletting Bowl (Archival Artefact)",
-          "type": "image",
-          "provenance": "Surviving graduated pewter phlebotomy basin preserved in the Wellcome Collection medical archive.",
-          "citation": "Surviving graduated pewter phlebotomy basin preserved in the Wellcome Collection medical archive.",
-          "question_badge": "Material Culture",
-          "question_type": "Material Culture",
-          "question": "What can a historian learn from the measurement rings stamped inside Source D?",
-          "model_answer": "The ounce markings inside Source D show that bloodletting was carefully measured to remove prescribed amounts of blood, proving humoral treatments were routine medical procedures.",
-          "context": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced.",
-          "source_context": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced.",
-          "teacher_notes": {
-            "source_context": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced. **Class Discussion:** What limits does a physical artefact like Source D have when trying to find out whether patients survived bloodletting?",
-            "class_discussion": "What limits does a physical artefact like Source D have when trying to find out whether patients survived bloodletting?"
-          },
-          "image": "/images/aqa_health_people/l01_s4_bleeding_bowl.jpg",
-          "src": "/images/aqa_health_people/l01_s4_bleeding_bowl.jpg",
-          "image_alt": "Antique metal pewter bloodletting bowl with horizontal graduated ounce lines stamped inside the basin",
-          "caption": "Graduated pewter bloodletting bowl marked in fluid ounces so practitioners could measure how much blood was drained (Wellcome Collection, CC BY 4.0)."
-        },
-        {
-          "id": "aqa_health_people_l1_source_e",
-          "letter": "E",
           "title": "Geoffrey Chaucer Describes a Medieval Physician (c. 1387)",
           "type": "text",
           "provenance": "Adapted from Geoffrey Chaucer, General Prologue to The Canterbury Tales, written in England c. 1387.",
           "citation": "Adapted from Geoffrey Chaucer, General Prologue to The Canterbury Tales, written in England c. 1387.",
           "question_badge": "Contemporary Evidence",
           "question_type": "Contemporary Evidence",
-          "question": "What does Source E confirm about the ideas that educated English doctors respected in the late 1300s?",
+          "question": "What does Source D confirm about the ideas that educated English doctors respected in the late 1300s?",
           "model_answer": "Chaucer confirms that English physicians combined astronomy (astrology) with the Four Humours (hot, cold, moist, dry) and relied heavily on ancient Greek, Roman, and Islamic textbooks such as Hippocrates, Galen, Rhazes, and Avicenna.",
           "context": "Chaucer wrote for educated English audiences who immediately recognised a stereotypical physician’s obsession with astrology, old books, and gold fees.",
           "source_context": "Chaucer wrote for educated English audiences who immediately recognised a stereotypical physician’s obsession with astrology, old books, and gold fees.",
@@ -875,8 +853,30 @@ const unitData = {
           "quote": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna.",
           "text": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna.",
           "content": "With us there was a Doctor of Physic; in all this world none was like him to speak of medicine and surgery, for he was grounded in astronomy. He knew the cause of every malady, whether hot or cold, moist or dry, and where they engendered and of what humour. Well knew he the old Aesculapius, Hippocrates, Galen, Rhazes, and Avicenna.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_1_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_1_sD.mp3",
           "studio_voice_label": "Geoffrey Chaucer Describes a Med…"
+        },
+        {
+          "id": "aqa_health_people_l1_source_e",
+          "letter": "E",
+          "title": "The Phlebotomy \"Vein Man\" Woodcut (Johannes de Ketham, 1494)",
+          "type": "image",
+          "provenance": "Woodcut medical diagram published in Johannes de Ketham’s Fasciculo de Medicina, Venice, 1494 (used widely across late medieval Europe).",
+          "citation": "Woodcut medical diagram published in Johannes de Ketham’s Fasciculo de Medicina, Venice, 1494 (used widely across late medieval Europe).",
+          "question_badge": "Humoral Practice",
+          "question_type": "Humoral Practice",
+          "question": "Looking at how every straight line on Ketham’s 1494 Vein Man links a specific part of the body to its own written instruction box, why did medieval doctors treat bloodletting as an exact science rather than guesswork?",
+          "model_answer": "Mapping dozens of precise veins across the head, arms, torso, and feet shows doctors followed strict Galenic rules tying each illness to a specific excess humour. Even though the underlying humoral theory was wrong, charts like this gave medieval medicine logical, structured authority.",
+          "context": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar.",
+          "source_context": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar.",
+          "teacher_notes": {
+            "source_context": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar. **Class Discussion:** How could a systematic chart like Source E make doctors feel scientific even when bloodletting actually harmed weak patients?",
+            "class_discussion": "How could a systematic chart like Source E make doctors feel scientific even when bloodletting actually harmed weak patients?"
+          },
+          "image": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
+          "src": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
+          "image_alt": "Late medieval woodcut chart showing a standing human figure covered in labelled bloodletting points across head, arms, torso, and legs",
+          "caption": "Phlebotomy \"Vein Man\" woodcut from Johannes de Ketham’s Fasciculo de Medicina (1494), mapping safe veins for bloodletting (Public Domain)."
         }
       ],
       "vocab": [
@@ -1667,9 +1667,9 @@ const unitData = {
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
         "source_context": {
           "Source A": "Because most medieval villagers could not read Latin, parish churches used dramatic wall paintings to teach religious obedience and divine punishment. Class Discussion: Why did seeing paintings like Source A every Sunday make medieval people slow to challenge Church-backed medical ideas?",
-          "Source B": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar. Class Discussion: How could a systematic chart like Source B make doctors feel scientific even when bloodletting actually harmed weak patients?",
+          "Source B": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar. Class Discussion: How could a systematic chart like Source E make doctors feel scientific even when bloodletting actually harmed weak patients?",
           "Source C": "University physicians guarded their elite gentleman status carefully, leaving manual bleeding and surgery to lower-status barber-surgeons. Class Discussion: Why did separating book-trained physicians from hands-on surgeons hold back practical medical discoveries?",
-          "Source D": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced. Class Discussion: What limits does a physical artefact like Source D have when trying to find out whether patients survived bloodletting?",
+          "Source D": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced. Class Discussion: What limits does a physical artefact like Source B have when trying to find out whether patients survived bloodletting?",
           "Source E": "Chaucer wrote for educated English audiences who immediately recognised a stereotypical physician’s obsession with astrology, old books, and gold fees. Class Discussion: Why does Chaucer’s list of Rhazes and Avicenna alongside Hippocrates and Galen prove medieval English medicine was connected to the wider world?"
         }
       },
@@ -2212,6 +2212,28 @@ const unitData = {
         {
           "id": "aqa_health_people_l2_source_a",
           "letter": "A",
+          "title": "Medieval English Female Healer Examining a Patient (15th Century)",
+          "type": "image",
+          "provenance": "Fifteenth-century English medical manuscript illustration preserved in the Wellcome Collection.",
+          "citation": "Fifteenth-century English medical manuscript illustration preserved in the Wellcome Collection.",
+          "question_badge": "Unheard Voices",
+          "question_type": "Unheard Voices",
+          "question": "Why is Source A valuable evidence about who actually delivered medical care in medieval England?",
+          "model_answer": "Source A proves women actively examined and treated sick people in medieval England, challenging the impression left by university records that only male physicians practised medicine.",
+          "context": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens.",
+          "source_context": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens.",
+          "teacher_notes": {
+            "source_context": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens. **Class Discussion:** Why do fewer written records survive from medieval wise women than from university physicians?",
+            "class_discussion": "Why do fewer written records survive from medieval wise women than from university physicians?"
+          },
+          "image": "/images/aqa_health_people/l02_s4_medieval_female_healer.jpg",
+          "src": "/images/aqa_health_people/l02_s4_medieval_female_healer.jpg",
+          "image_alt": "Fifteenth-century English manuscript ink drawing depicting a female medical practitioner caring for a seated patient",
+          "caption": "Fifteenth-century English manuscript drawing of a female healer tending a patient (Wellcome Collection, CC BY 4.0)."
+        },
+        {
+          "id": "aqa_health_people_l2_source_b",
+          "letter": "B",
           "title": "Illuminated Miniature of Rhazes (Al-Razi) Examining a Patient (c. 1250)",
           "type": "image",
           "provenance": "Illuminated manuscript of Gerard of Cremona’s Latin translation of Rhazes (Al-Razi), Recueil des traités de médecine, c. 1250.",
@@ -2223,8 +2245,8 @@ const unitData = {
           "context": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers.",
           "source_context": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers.",
           "teacher_notes": {
-            "source_context": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers. **Class Discussion:** Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source A?",
-            "class_discussion": "Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source A?"
+            "source_context": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers. **Class Discussion:** Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source B?",
+            "class_discussion": "Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source B?"
           },
           "image": "/images/aqa_health_people/l02_s1_rhazes_al_razi.jpg",
           "src": "/images/aqa_health_people/l02_s1_rhazes_al_razi.jpg",
@@ -2232,15 +2254,15 @@ const unitData = {
           "caption": "Illuminated initial from Gerard of Cremona’s Latin translation of Rhazes’s medical works (c. 1250), showing bedside pulse and urine inspection (Public Domain)."
         },
         {
-          "id": "aqa_health_people_l2_source_b",
-          "letter": "B",
+          "id": "aqa_health_people_l2_source_c",
+          "letter": "C",
           "title": "Medieval \"Wound Man\" Surgical Reference Woodcut (c. 1491)",
           "type": "image",
           "provenance": "Surgical reference woodcut from late medieval European wound manuals (Fasciculus Medicinae tradition, c. 1491).",
           "citation": "Surgical reference woodcut from late medieval European wound manuals (Fasciculus Medicinae tradition, c. 1491).",
           "question_badge": "War & Surgery",
           "question_type": "War & Surgery",
-          "question": "Looking at the arrows, swords, daggers, hammers, and clubs piercing every limb in Source B, why did warfare give medieval barber-surgeons practical skills that university physicians lacked?",
+          "question": "Looking at the arrows, swords, daggers, hammers, and clubs piercing every limb in Source C, why did warfare give medieval barber-surgeons practical skills that university physicians lacked?",
           "model_answer": "Constant medieval warfare flooded battlefields with trauma from blades, arrowheads, and blunt blows, forcing barber-surgeons to learn rapid extraction, stitching, and wound care through trial and error. By contrast, university physicians rarely touched blood and relied on Latin textbooks.",
           "context": "Major wars such as the Crusades and the Hundred Years’ War gave barber-surgeons and John of Arderne vital hands-on experience that university lecturers never gained.",
           "source_context": "Major wars such as the Crusades and the Hundred Years’ War gave barber-surgeons and John of Arderne vital hands-on experience that university lecturers never gained.",
@@ -2254,15 +2276,15 @@ const unitData = {
           "caption": "The \"Wound Man\" diagram showing battlefield injuries treated by medieval barber-surgeons (Public Domain)."
         },
         {
-          "id": "aqa_health_people_l2_source_c",
-          "letter": "C",
+          "id": "aqa_health_people_l2_source_d",
+          "letter": "D",
           "title": "John of Arderne Advises Fellow Surgeons on Conduct (1376)",
           "type": "text",
           "provenance": "Adapted from John of Arderne, Practica (Treatises of Fistula in Ano), written in England, 1376.",
           "citation": "Adapted from John of Arderne, Practica (Treatises of Fistula in Ano), written in England, 1376.",
           "question_badge": "Surgical Professionalism",
           "question_type": "Surgical Professionalism",
-          "question": "How does Source C show John of Arderne trying to raise the reputation of English surgeons?",
+          "question": "How does Source D show John of Arderne trying to raise the reputation of English surgeons?",
           "model_answer": "Arderne urges surgeons to keep clean hands, avoid false boasting, comfort anxious patients, and serve the poor charitably, distancing skilled Guild surgeons from untrained quacks and rough barbers.",
           "context": "In 1368 Arderne helped establish the Fellowship of Surgeons in London to separate skilled practitioners from ordinary barber-surgeons.",
           "source_context": "In 1368 Arderne helped establish the Fellowship of Surgeons in London to separate skilled practitioners from ordinary barber-surgeons.",
@@ -2273,30 +2295,8 @@ const unitData = {
           "quote": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God.",
           "text": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God.",
           "content": "Let the surgeon always keep his hands clean and his fingernails well trimmed. Speak modestly and comfort the patient with good words so his spirits stay strong. Never boast falsely of impossible cures. Take a bold fee from rich lords, yet treat the poor gently for the love of God.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_2_sC.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_2_sD.mp3",
           "studio_voice_label": "John of Arderne Advises Fellow S…"
-        },
-        {
-          "id": "aqa_health_people_l2_source_d",
-          "letter": "D",
-          "title": "Medieval English Female Healer Examining a Patient (15th Century)",
-          "type": "image",
-          "provenance": "Fifteenth-century English medical manuscript illustration preserved in the Wellcome Collection.",
-          "citation": "Fifteenth-century English medical manuscript illustration preserved in the Wellcome Collection.",
-          "question_badge": "Unheard Voices",
-          "question_type": "Unheard Voices",
-          "question": "Why is Source D valuable evidence about who actually delivered medical care in medieval England?",
-          "model_answer": "Source D proves women actively examined and treated sick people in medieval England, challenging the impression left by university records that only male physicians practised medicine.",
-          "context": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens.",
-          "source_context": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens.",
-          "teacher_notes": {
-            "source_context": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens. **Class Discussion:** Why do fewer written records survive from medieval wise women than from university physicians?",
-            "class_discussion": "Why do fewer written records survive from medieval wise women than from university physicians?"
-          },
-          "image": "/images/aqa_health_people/l02_s4_medieval_female_healer.jpg",
-          "src": "/images/aqa_health_people/l02_s4_medieval_female_healer.jpg",
-          "image_alt": "Fifteenth-century English manuscript ink drawing depicting a female medical practitioner caring for a seated patient",
-          "caption": "Fifteenth-century English manuscript drawing of a female healer tending a patient (Wellcome Collection, CC BY 4.0)."
         },
         {
           "id": "aqa_health_people_l2_source_e",
@@ -3050,7 +3050,7 @@ const unitData = {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
         "source_context": {
-          "Source A": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers. Class Discussion: Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source A?",
+          "Source A": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers. Class Discussion: Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source B?",
           "Source B": "Major wars such as the Crusades and the Hundred Years’ War gave barber-surgeons and John of Arderne vital hands-on experience that university lecturers never gained. Class Discussion: How did medieval warfare both injure thousands of men AND push practical surgery forward?",
           "Source C": "In 1368 Arderne helped establish the Fellowship of Surgeons in London to separate skilled practitioners from ordinary barber-surgeons. Class Discussion: Why was advising clean hands and trimmed nails accidentally helpful in 1376 even though Arderne knew nothing about germs?",
           "Source D": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens. Class Discussion: Why do fewer written records survive from medieval wise women than from university physicians?",
@@ -3624,57 +3624,13 @@ const unitData = {
         {
           "id": "aqa_health_people_l3_source_b",
           "letter": "B",
-          "title": "Prior Wibert’s Monastic Water Tower at Canterbury Cathedral (c. 1160)",
-          "type": "image",
-          "provenance": "Surviving architectural structure of Prior Wibert’s Water Tower, Canterbury Cathedral Precinct, built c. 1160.",
-          "citation": "Surviving architectural structure of Prior Wibert’s Water Tower, Canterbury Cathedral Precinct, built c. 1160.",
-          "question_badge": "Architectural Evidence",
-          "question_type": "Architectural Evidence",
-          "question": "How does Source B prove that medieval engineers possessed the skill to build clean water systems?",
-          "model_answer": "The surviving stone water tower at Canterbury proves medieval builders could pipe filtered spring water straight into washrooms and kitchens—meaning dirty English towns lacked funding and organisation rather than engineering ability.",
-          "context": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities.",
-          "source_context": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities.",
-          "teacher_notes": {
-            "source_context": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities. **Class Discussion:** If medieval engineers could build Source B for monks in 1160, why did English towns still wait until the 1860s for proper sewers?",
-            "class_discussion": "If medieval engineers could build Source B for monks in 1160, why did English towns still wait until the 1860s for proper sewers?"
-          },
-          "image": "/images/aqa_health_people/l03_s2_canterbury_water_tower.jpg",
-          "src": "/images/aqa_health_people/l03_s2_canterbury_water_tower.jpg",
-          "image_alt": "Photograph of the stone Norman two-storey monastic water tower (lavatorium) standing beside Canterbury Cathedral cloisters",
-          "caption": "Surviving Norman monastic water tower (lavatorium) at Christ Church Priory, Canterbury, built around 1160 to supply piped fresh water (Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l3_source_c",
-          "letter": "C",
-          "title": "Medieval Butchery & Meat Inspection Illumination (Tacuinum Sanitatis)",
-          "type": "image",
-          "provenance": "Illuminated miniature from the Tacuinum Sanitatis health manual, late 14th century.",
-          "citation": "Illuminated miniature from the Tacuinum Sanitatis health manual, late 14th century.",
-          "question_badge": "Urban Trade & Filth",
-          "question_type": "Urban Trade & Filth",
-          "question": "What public health challenge in medieval towns is highlighted by Source C?",
-          "model_answer": "Source C shows meat being slaughtered and sold directly in crowded streets, illustrating why animal blood, rotting offal, and dung constantly clogged medieval gutters and polluted rivers.",
-          "context": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules.",
-          "source_context": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules.",
-          "teacher_notes": {
-            "source_context": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules. **Class Discussion:** Why were medieval town councils reluctant to shut down polluting trades like butchers and tanners completely?",
-            "class_discussion": "Why were medieval town councils reluctant to shut down polluting trades like butchers and tanners completely?"
-          },
-          "image": "/images/aqa_health_people/l03_s3_medieval_butchery_sanitation.jpg",
-          "src": "/images/aqa_health_people/l03_s3_medieval_butchery_sanitation.jpg",
-          "image_alt": "Illuminated medieval miniature showing butchers preparing and inspecting meat at an outdoor urban stall",
-          "caption": "Medieval town meat stall from the Tacuinum Sanitatis; councils frequently fined butchers who dumped animal blood and offal into streets (Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l3_source_d",
-          "letter": "D",
           "title": "Medieval Leper Ringing a Warning Hand-Bell (15th-Century Manuscript)",
           "type": "image",
           "provenance": "Illuminated miniature from a 15th-century English Pontifical manuscript.",
           "citation": "Illuminated miniature from a 15th-century English Pontifical manuscript.",
           "question_badge": "Segregation & Fear",
           "question_type": "Segregation & Fear",
-          "question": "Looking at both the warning hand-bell and the Middle English plea 'sum good my gentyll mayster for god sake' in Source D, what double attitude did medieval society hold towards leprosy sufferers?",
+          "question": "Looking at both the warning hand-bell and the Middle English plea 'sum good my gentyll mayster for god sake' in Source B, what double attitude did medieval society hold towards leprosy sufferers?",
           "model_answer": "Forcing sufferers with spotted faces to wear hoods, ring hand-bells, and live apart in lazar houses shows intense fear of contagion and sin. Yet the prayerful scroll asking for alms 'for God’s sake' also reflects Christian charity, as giving to lepers was seen as a pious duty.",
           "context": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens.",
           "source_context": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens.",
@@ -3686,6 +3642,50 @@ const unitData = {
           "src": "/images/aqa_health_people/l03_s4_medieval_leper_bell.jpg",
           "image_alt": "Fifteenth-century illuminated manuscript showing a cloaked leper holding a warning bell outside a medieval town",
           "caption": "Fifteenth-century English manuscript showing a sufferer of leprosy carrying a warning bell to alert townspeople (Public Domain)."
+        },
+        {
+          "id": "aqa_health_people_l3_source_c",
+          "letter": "C",
+          "title": "Prior Wibert’s Monastic Water Tower at Canterbury Cathedral (c. 1160)",
+          "type": "image",
+          "provenance": "Surviving architectural structure of Prior Wibert’s Water Tower, Canterbury Cathedral Precinct, built c. 1160.",
+          "citation": "Surviving architectural structure of Prior Wibert’s Water Tower, Canterbury Cathedral Precinct, built c. 1160.",
+          "question_badge": "Architectural Evidence",
+          "question_type": "Architectural Evidence",
+          "question": "How does Source C prove that medieval engineers possessed the skill to build clean water systems?",
+          "model_answer": "The surviving stone water tower at Canterbury proves medieval builders could pipe filtered spring water straight into washrooms and kitchens—meaning dirty English towns lacked funding and organisation rather than engineering ability.",
+          "context": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities.",
+          "source_context": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities.",
+          "teacher_notes": {
+            "source_context": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities. **Class Discussion:** If medieval engineers could build Source C for monks in 1160, why did English towns still wait until the 1860s for proper sewers?",
+            "class_discussion": "If medieval engineers could build Source C for monks in 1160, why did English towns still wait until the 1860s for proper sewers?"
+          },
+          "image": "/images/aqa_health_people/l03_s2_canterbury_water_tower.jpg",
+          "src": "/images/aqa_health_people/l03_s2_canterbury_water_tower.jpg",
+          "image_alt": "Photograph of the stone Norman two-storey monastic water tower (lavatorium) standing beside Canterbury Cathedral cloisters",
+          "caption": "Surviving Norman monastic water tower (lavatorium) at Christ Church Priory, Canterbury, built around 1160 to supply piped fresh water (Public Domain)."
+        },
+        {
+          "id": "aqa_health_people_l3_source_d",
+          "letter": "D",
+          "title": "Medieval Butchery & Meat Inspection Illumination (Tacuinum Sanitatis)",
+          "type": "image",
+          "provenance": "Illuminated miniature from the Tacuinum Sanitatis health manual, late 14th century.",
+          "citation": "Illuminated miniature from the Tacuinum Sanitatis health manual, late 14th century.",
+          "question_badge": "Urban Trade & Filth",
+          "question_type": "Urban Trade & Filth",
+          "question": "What public health challenge in medieval towns is highlighted by Source D?",
+          "model_answer": "Source D shows meat being slaughtered and sold directly in crowded streets, illustrating why animal blood, rotting offal, and dung constantly clogged medieval gutters and polluted rivers.",
+          "context": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules.",
+          "source_context": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules.",
+          "teacher_notes": {
+            "source_context": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules. **Class Discussion:** Why were medieval town councils reluctant to shut down polluting trades like butchers and tanners completely?",
+            "class_discussion": "Why were medieval town councils reluctant to shut down polluting trades like butchers and tanners completely?"
+          },
+          "image": "/images/aqa_health_people/l03_s3_medieval_butchery_sanitation.jpg",
+          "src": "/images/aqa_health_people/l03_s3_medieval_butchery_sanitation.jpg",
+          "image_alt": "Illuminated medieval miniature showing butchers preparing and inspecting meat at an outdoor urban stall",
+          "caption": "Medieval town meat stall from the Tacuinum Sanitatis; councils frequently fined butchers who dumped animal blood and offal into streets (Public Domain)."
         },
         {
           "id": "aqa_health_people_l3_source_e",
@@ -4441,7 +4441,7 @@ const unitData = {
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why were medieval monasteries so much cleaner than medieval English towns?",
         "source_context": {
           "Source A": "Bacon studied at Oxford and Paris and criticised medieval scholars for blindly repeating ancient Greek texts without testing them in nature. Class Discussion: Why did medieval Church leaders view challenging ancient textbooks like Galen as dangerous to religious stability?",
-          "Source B": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities. Class Discussion: If medieval engineers could build Source B for monks in 1160, why did English towns still wait until the 1860s for proper sewers?",
+          "Source B": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities. Class Discussion: If medieval engineers could build Source C for monks in 1160, why did English towns still wait until the 1860s for proper sewers?",
           "Source C": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules. Class Discussion: Why were medieval town councils reluctant to shut down polluting trades like butchers and tanners completely?",
           "Source D": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens. Class Discussion: Was separating lepers into lazar houses motivated by medical understanding, Christian charity, or fear of sin?",
           "Source E": "Edward III issued this decree during the height of the 1349 plague, yet identical complaints in 1357 and 1388 show royal orders were rarely enforced for long. Class Discussion: Why did Edward III link dirty streets to \"corrupted air\" rather than polluted drinking water in Source E?"
@@ -5004,25 +5004,25 @@ const unitData = {
         {
           "id": "aqa_health_people_l4_source_b",
           "letter": "B",
-          "title": "Henry Knighton’s Chronicle on the Black Death in England (1349)",
+          "title": "Report of the Paris Medical Faculty on the Causes of the Plague (October 1348)",
           "type": "text",
-          "provenance": "Adapted from the Chronicle of Henry Knighton, an Augustinian canon living at Leicester Abbey, written c. 1350–1390.",
-          "citation": "Adapted from the Chronicle of Henry Knighton, an Augustinian canon living at Leicester Abbey, written c. 1350–1390.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Why is Augustinian canon Henry Knighton’s Leicester chronicle striking evidence of the Black Death’s social shock—and how might his status as a wealthy abbey landowner colour his verdict on surviving labourers?",
-          "model_answer": "As a local witness in Leicester recording over 380 deaths in a single parish alongside straying livestock and unharvested corn, Knighton captures the immediate economic collapse caused by labour shortages. Because he was a wealthy abbey landowner hurt by rising pay, he viewed peasants demanding higher wages with open hostility.",
-          "context": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\".",
-          "source_context": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\".",
+          "provenance": "Adapted from the official report prepared by the forty-nine medical professors of the University of Paris for King Philip VI of France, October 1348.",
+          "citation": "Adapted from the official report prepared by the forty-nine medical professors of the University of Paris for King Philip VI of France, October 1348.",
+          "question_badge": "Elite Medical Theory",
+          "question_type": "Elite Medical Theory",
+          "question": "Why does Source B help explain why medieval university doctors could not cure the Black Death?",
+          "model_answer": "Source B shows Europe’s top university professors blaming a 1345 planetary alignment and corrupted air (miasma), proving that even the most educated physicians had no idea rats, fleas, and bacteria caused the plague.",
+          "context": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain.",
+          "source_context": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain.",
           "teacher_notes": {
-            "source_context": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\". **Class Discussion:** How does Henry Knighton’s position as a monastery landowner shape the tone he uses to describe surviving labourers?",
-            "class_discussion": "How does Henry Knighton’s position as a monastery landowner shape the tone he uses to describe surviving labourers?"
+            "source_context": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain. **Class Discussion:** If Europe’s forty-nine top medical professors agreed on planets and miasma in 1348, why was it almost impossible for an ordinary English doctor to disagree?",
+            "class_discussion": "If Europe’s forty-nine top medical professors agreed on planets and miasma in 1348, why was it almost impossible for an ordinary English doctor to disagree?"
           },
-          "quote": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
-          "text": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
-          "content": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
+          "quote": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
+          "text": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
+          "content": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
           "studio_audio": "/audio/sources/aqa_health_people/lesson_4_sB.mp3",
-          "studio_voice_label": "Henry Knighton’s Chronicle on th…"
+          "studio_voice_label": "Report of the Paris Medical Facu…"
         },
         {
           "id": "aqa_health_people_l4_source_c",
@@ -5071,25 +5071,25 @@ const unitData = {
         {
           "id": "aqa_health_people_l4_source_e",
           "letter": "E",
-          "title": "Report of the Paris Medical Faculty on the Causes of the Plague (October 1348)",
+          "title": "Henry Knighton’s Chronicle on the Black Death in England (1349)",
           "type": "text",
-          "provenance": "Adapted from the official report prepared by the forty-nine medical professors of the University of Paris for King Philip VI of France, October 1348.",
-          "citation": "Adapted from the official report prepared by the forty-nine medical professors of the University of Paris for King Philip VI of France, October 1348.",
-          "question_badge": "Elite Medical Theory",
-          "question_type": "Elite Medical Theory",
-          "question": "Why does Source E help explain why medieval university doctors could not cure the Black Death?",
-          "model_answer": "Source E shows Europe’s top university professors blaming a 1345 planetary alignment and corrupted air (miasma), proving that even the most educated physicians had no idea rats, fleas, and bacteria caused the plague.",
-          "context": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain.",
-          "source_context": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain.",
+          "provenance": "Adapted from the Chronicle of Henry Knighton, an Augustinian canon living at Leicester Abbey, written c. 1350–1390.",
+          "citation": "Adapted from the Chronicle of Henry Knighton, an Augustinian canon living at Leicester Abbey, written c. 1350–1390.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why is Augustinian canon Henry Knighton’s Leicester chronicle striking evidence of the Black Death’s social shock—and how might his status as a wealthy abbey landowner colour his verdict on surviving labourers?",
+          "model_answer": "As a local witness in Leicester recording over 380 deaths in a single parish alongside straying livestock and unharvested corn, Knighton captures the immediate economic collapse caused by labour shortages. Because he was a wealthy abbey landowner hurt by rising pay, he viewed peasants demanding higher wages with open hostility.",
+          "context": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\".",
+          "source_context": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\".",
           "teacher_notes": {
-            "source_context": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain. **Class Discussion:** If Europe’s forty-nine top medical professors agreed on planets and miasma in 1348, why was it almost impossible for an ordinary English doctor to disagree?",
-            "class_discussion": "If Europe’s forty-nine top medical professors agreed on planets and miasma in 1348, why was it almost impossible for an ordinary English doctor to disagree?"
+            "source_context": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\". **Class Discussion:** How does Henry Knighton’s position as a monastery landowner shape the tone he uses to describe surviving labourers?",
+            "class_discussion": "How does Henry Knighton’s position as a monastery landowner shape the tone he uses to describe surviving labourers?"
           },
-          "quote": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
-          "text": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
-          "content": "We say that the distant and first cause of this pestilence was and is the configuration of the heavens. On 20 March 1345 at one hour after noon there was a major conjunction of three planets in Aquarius. This alignment drew up evil vapours from the earth and water, corrupting the air we breathe into a deadly miasma.",
+          "quote": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
+          "text": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
+          "content": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages.",
           "studio_audio": "/audio/sources/aqa_health_people/lesson_4_sE.mp3",
-          "studio_voice_label": "Report of the Paris Medical Facu…"
+          "studio_voice_label": "Henry Knighton’s Chronicle on th…"
         }
       ],
       "vocab": [
@@ -6358,72 +6358,6 @@ const unitData = {
         {
           "id": "aqa_health_people_l5_source_a",
           "letter": "A",
-          "title": "Title Page Frontispiece of Vesalius’s De Humani Corporis Fabrica (1543)",
-          "type": "image",
-          "provenance": "Woodcut title page printed in Basel, 1543, for Andreas Vesalius’s On the Fabric of the Human Body.",
-          "citation": "Woodcut title page printed in Basel, 1543, for Andreas Vesalius’s On the Fabric of the Human Body.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Andreas Vesalius stage himself with his bare hands inside a human body—while placing a monkey and a dog at the edges of the crowd—on the 1543 title page of De Humani Corporis Fabrica?",
-          "model_answer": "Standing beside the dissecting table surrounded by leaning scholars advertised Vesalius’s bold break from medieval professors who sat aloof reading Galen while barbers cut. Including the monkey and dog subtly mocked Galen’s reliance on animal dissections, though as a self-commissioned publicity plate it dramatises Vesalius as a lone revolutionary hero.",
-          "context": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing.",
-          "source_context": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing.",
-          "teacher_notes": {
-            "source_context": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing. **Class Discussion:** Why did Vesalius include a dog and a monkey near the bottom corners of Source A while dissecting a human body at the centre?",
-            "class_discussion": "Why did Vesalius include a dog and a monkey near the bottom corners of Source A while dissecting a human body at the centre?"
-          },
-          "image": "/images/aqa_health_people/l05_s1_vesalius_fabrica_frontispiece.jpg",
-          "src": "/images/aqa_health_people/l05_s1_vesalius_fabrica_frontispiece.jpg",
-          "image_alt": "1543 woodcut frontispiece showing Andreas Vesalius standing beside a dissected human corpse surrounded by crowds of watching scholars inside an anatomical theatre",
-          "caption": "Frontispiece of Andreas Vesalius’s De Humani Corporis Fabrica (Basel, 1543), placing Vesalius himself at the dissecting table surrounded by eager students (Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l5_source_b",
-          "letter": "B",
-          "title": "Ambroise Paré’s Mechanical Iron Arm & Leather Writing Hand (1575)",
-          "type": "image",
-          "provenance": "Illustrated surgical treatise Les Oeuvres by Ambroise Paré, Paris, 1575 (translated into English in 1634).",
-          "citation": "Illustrated surgical treatise Les Oeuvres by Ambroise Paré, Paris, 1575 (translated into English in 1634).",
-          "question_badge": "Surgical Innovation",
-          "question_type": "Surgical Innovation",
-          "question": "Why does Ambroise Paré’s inclusion of numbered spring mechanisms for an iron arm and a leather hand holding a quill pen show that Renaissance battlefield surgery reached far beyond amputations?",
-          "model_answer": "Collaborating with locksmiths and armourers to engineer articulated iron elbows and leather writing hands proves Paré cared about helping maimed veterans live functional lives after surgery. Publishing clear labelled diagrams in French also let other craftsmen copy and improve his designs.",
-          "context": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans.",
-          "source_context": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans.",
-          "teacher_notes": {
-            "source_context": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans. **Class Discussion:** How did gunpowder warfare in the 1500s force surgeons like Paré to invent solutions medieval barber-surgeons had never needed?",
-            "class_discussion": "How did gunpowder warfare in the 1500s force surgeons like Paré to invent solutions medieval barber-surgeons had never needed?"
-          },
-          "image": "/images/aqa_health_people/l05_s2_pare_prosthetic_hand.jpg",
-          "src": "/images/aqa_health_people/l05_s2_pare_prosthetic_hand.jpg",
-          "image_alt": "Sixteenth-century French woodcut plates from Ambroise Pare Works showing a spring-loaded mechanical iron arm and a leather prosthetic hand holding a quill pen",
-          "caption": "Ambroise Paré’s published designs for a spring-driven iron arm and leather prosthetic hand holding a quill pen (Les Oeuvres, 1575; Wellcome Collection, CC BY 4.0)."
-        },
-        {
-          "id": "aqa_health_people_l5_source_c",
-          "letter": "C",
-          "title": "William Harvey’s Forearm Vein Ligature & Valve Experiment (1628)",
-          "type": "image",
-          "provenance": "Copperplate engraving published in William Harvey, Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, Frankfurt, 1628.",
-          "citation": "Copperplate engraving published in William Harvey, Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, Frankfurt, 1628.",
-          "question_badge": "Scientific Method",
-          "question_type": "Scientific Method",
-          "question": "How does Source C demonstrate William Harvey’s use of the scientific method?",
-          "model_answer": "Source C illustrates a simple, repeatable four-step experiment pressing a finger along a tied forearm vein so any reader could see blood stopped by one-way valves and verify circulation directly for themselves.",
-          "context": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence.",
-          "source_context": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence.",
-          "teacher_notes": {
-            "source_context": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence. **Class Discussion:** Why was publishing a clear diagram like Source C inside a printed book so much more persuasive than writing a long speech?",
-            "class_discussion": "Why was publishing a clear diagram like Source C inside a printed book so much more persuasive than writing a long speech?"
-          },
-          "image": "/images/aqa_health_people/l05_s3_harvey_valves_diagram.jpg",
-          "src": "/images/aqa_health_people/l05_s3_harvey_valves_diagram.jpg",
-          "image_alt": "1628 engraved anatomical plate from William Harvey De Motu Cordis showing four diagrams of a tied human forearm with swollen veins and fingertip pressure testing valve flow",
-          "caption": "Engraved plate from William Harvey’s De Motu Cordis (1628) demonstrating step-by-step how anyone can prove vein valves allow one-way blood flow (Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l5_source_d",
-          "letter": "D",
           "title": "Microscopic Engraving of a Flea from Robert Hooke’s Micrographia (1665)",
           "type": "image",
           "provenance": "Copperplate engraving published by the Royal Society in Robert Hooke, Micrographia, London, 1665.",
@@ -6444,8 +6378,30 @@ const unitData = {
           "caption": "Robert Hooke’s stunning magnified engraving of a flea from Micrographia (1665), backed by the Royal Society (Wellcome Collection, CC BY 4.0)."
         },
         {
-          "id": "aqa_health_people_l5_source_e",
-          "letter": "E",
+          "id": "aqa_health_people_l5_source_b",
+          "letter": "B",
+          "title": "Title Page Frontispiece of Vesalius’s De Humani Corporis Fabrica (1543)",
+          "type": "image",
+          "provenance": "Woodcut title page printed in Basel, 1543, for Andreas Vesalius’s On the Fabric of the Human Body.",
+          "citation": "Woodcut title page printed in Basel, 1543, for Andreas Vesalius’s On the Fabric of the Human Body.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Andreas Vesalius stage himself with his bare hands inside a human body—while placing a monkey and a dog at the edges of the crowd—on the 1543 title page of De Humani Corporis Fabrica?",
+          "model_answer": "Standing beside the dissecting table surrounded by leaning scholars advertised Vesalius’s bold break from medieval professors who sat aloof reading Galen while barbers cut. Including the monkey and dog subtly mocked Galen’s reliance on animal dissections, though as a self-commissioned publicity plate it dramatises Vesalius as a lone revolutionary hero.",
+          "context": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing.",
+          "source_context": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing.",
+          "teacher_notes": {
+            "source_context": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing. **Class Discussion:** Why did Vesalius include a dog and a monkey near the bottom corners of Source B while dissecting a human body at the centre?",
+            "class_discussion": "Why did Vesalius include a dog and a monkey near the bottom corners of Source B while dissecting a human body at the centre?"
+          },
+          "image": "/images/aqa_health_people/l05_s1_vesalius_fabrica_frontispiece.jpg",
+          "src": "/images/aqa_health_people/l05_s1_vesalius_fabrica_frontispiece.jpg",
+          "image_alt": "1543 woodcut frontispiece showing Andreas Vesalius standing beside a dissected human corpse surrounded by crowds of watching scholars inside an anatomical theatre",
+          "caption": "Frontispiece of Andreas Vesalius’s De Humani Corporis Fabrica (Basel, 1543), placing Vesalius himself at the dissecting table surrounded by eager students (Public Domain)."
+        },
+        {
+          "id": "aqa_health_people_l5_source_c",
+          "letter": "C",
           "title": "Ambroise Paré Recalls Running Out of Boiling Oil at Turin (1536)",
           "type": "text",
           "provenance": "Adapted from Ambroise Paré’s autobiographical surgical account, Apologie and Treatise, recalling the Siege of Turin (1536), published 1585.",
@@ -6463,8 +6419,52 @@ const unitData = {
           "quote": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling.",
           "text": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling.",
           "content": "At last my oil ran short, and I was forced instead to apply a digestive made of the yolks of eggs, oil of roses, and turpentine. That night I could not sleep easily, fearing I would find the wounded men dead from poison. Yet rising very early to visit them, beyond my hope I found those treated with my ointment felt little pain and had neither inflammation nor swelling.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_5_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_5_sC.mp3",
           "studio_voice_label": "Ambroise Paré Recalls Running Ou…"
+        },
+        {
+          "id": "aqa_health_people_l5_source_d",
+          "letter": "D",
+          "title": "William Harvey’s Forearm Vein Ligature & Valve Experiment (1628)",
+          "type": "image",
+          "provenance": "Copperplate engraving published in William Harvey, Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, Frankfurt, 1628.",
+          "citation": "Copperplate engraving published in William Harvey, Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, Frankfurt, 1628.",
+          "question_badge": "Scientific Method",
+          "question_type": "Scientific Method",
+          "question": "How does Source D demonstrate William Harvey’s use of the scientific method?",
+          "model_answer": "Source D illustrates a simple, repeatable two-figure experiment pressing a finger along a tied forearm vein so any reader could see blood stopped by one-way valves and verify circulation directly for themselves.",
+          "context": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence.",
+          "source_context": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence.",
+          "teacher_notes": {
+            "source_context": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence. **Class Discussion:** Why was publishing a clear diagram like Source D inside a printed book so much more persuasive than writing a long speech?",
+            "class_discussion": "Why was publishing a clear diagram like Source D inside a printed book so much more persuasive than writing a long speech?"
+          },
+          "image": "/images/aqa_health_people/l05_s3_harvey_valves_diagram.jpg",
+          "src": "/images/aqa_health_people/l05_s3_harvey_valves_diagram.jpg",
+          "image_alt": "1628 engraved anatomical plate from William Harvey De Motu Cordis showing two figures of a tied human forearm with swollen veins and fingertip pressure testing valve flow",
+          "caption": "Engraved plate from William Harvey’s De Motu Cordis (1628) demonstrating step-by-step how anyone can prove vein valves allow one-way blood flow (Public Domain)."
+        },
+        {
+          "id": "aqa_health_people_l5_source_e",
+          "letter": "E",
+          "title": "Ambroise Paré’s Mechanical Iron Arm & Leather Writing Hand (1575)",
+          "type": "image",
+          "provenance": "Illustrated surgical treatise Les Oeuvres by Ambroise Paré, Paris, 1575 (translated into English in 1634).",
+          "citation": "Illustrated surgical treatise Les Oeuvres by Ambroise Paré, Paris, 1575 (translated into English in 1634).",
+          "question_badge": "Surgical Innovation",
+          "question_type": "Surgical Innovation",
+          "question": "Why does Ambroise Paré’s inclusion of numbered spring mechanisms for an iron arm and a leather hand holding a quill pen show that Renaissance battlefield surgery reached far beyond amputations?",
+          "model_answer": "Collaborating with locksmiths and armourers to engineer articulated iron elbows and leather writing hands proves Paré cared about helping maimed veterans live functional lives after surgery. Publishing clear labelled diagrams in French also let other craftsmen copy and improve his designs.",
+          "context": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans.",
+          "source_context": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans.",
+          "teacher_notes": {
+            "source_context": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans. **Class Discussion:** How did gunpowder warfare in the 1500s force surgeons like Paré to invent solutions medieval barber-surgeons had never needed?",
+            "class_discussion": "How did gunpowder warfare in the 1500s force surgeons like Paré to invent solutions medieval barber-surgeons had never needed?"
+          },
+          "image": "/images/aqa_health_people/l05_s2_pare_prosthetic_hand.jpg",
+          "src": "/images/aqa_health_people/l05_s2_pare_prosthetic_hand.jpg",
+          "image_alt": "Sixteenth-century French woodcut plates from Ambroise Pare Works showing a spring-loaded mechanical iron arm and a leather prosthetic hand holding a quill pen",
+          "caption": "Ambroise Paré’s published designs for a spring-driven iron arm and leather prosthetic hand holding a quill pen (Les Oeuvres, 1575; Wellcome Collection, CC BY 4.0)."
         }
       ],
       "vocab": [
@@ -7185,9 +7185,9 @@ const unitData = {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
         "source_context": {
-          "Source A": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing. Class Discussion: Why did Vesalius include a dog and a monkey near the bottom corners of Source A while dissecting a human body at the centre?",
+          "Source A": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing. Class Discussion: Why did Vesalius include a dog and a monkey near the bottom corners of Source B while dissecting a human body at the centre?",
           "Source B": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans. Class Discussion: How did gunpowder warfare in the 1500s force surgeons like Paré to invent solutions medieval barber-surgeons had never needed?",
-          "Source C": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence. Class Discussion: Why was publishing a clear diagram like Source C inside a printed book so much more persuasive than writing a long speech?",
+          "Source C": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence. Class Discussion: Why was publishing a clear diagram like Source D inside a printed book so much more persuasive than writing a long speech?",
           "Source D": "Samuel Pepys stayed up until two in the morning reading Hooke’s Micrographia, calling it the most ingenious book he had ever read—though nobody yet knew fleas carried plague bacteria. Class Discussion: Why is it ironic that Robert Hooke published this giant picture of a flea in 1665—the exact year of the Great Plague of London?",
           "Source E": "Paré’s honest account shows how deeply terrified Renaissance surgeons initially felt when departing from accepted medical rules. Class Discussion: Would chance alone have changed Renaissance surgery without Paré’s personal observation and the printing press?"
         }
@@ -7710,24 +7710,24 @@ const unitData = {
         {
           "id": "aqa_health_people_l6_source_a",
           "letter": "A",
-          "title": "Multi-Scene Illustrated Broadside of the Great Plague of London (1665)",
+          "title": "Oil Portrait of Dr Thomas Sydenham (Mary Beale, c. 1688)",
           "type": "image",
-          "provenance": "Printed broadside sheet (\"Lord Have Mercy Upon Us\"), London, 1665.",
-          "citation": "Printed broadside sheet (\"Lord Have Mercy Upon Us\"), London, 1665.",
-          "question_badge": "Reliability & Provenance",
-          "question_type": "Reliability & Provenance",
-          "question": "Looking across the nine panels of John Dunstall’s 1665 broadside—from crowded riverboats fleeing past St Paul’s to armed villagers blocking roads and open burial pits—what contrast in Londoners’ experiences does Source A expose?",
-          "model_answer": "The contemporary panels vividly contrast wealthy citizens escaping by coach and Thames boats with poor Londoners trapped behind city walls, facing dog-cullers, dead-carts, and mass burial trenches. Sold cheaply on London streets to warn readers, its crowded engravings summarise public panic while skipping private family treatments inside locked homes.",
-          "context": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies.",
-          "source_context": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies.",
+          "provenance": "Oil portrait painted by English artist Mary Beale, c. 1688 (Royal College of Physicians / Public Domain).",
+          "citation": "Oil portrait painted by English artist Mary Beale, c. 1688 (Royal College of Physicians / Public Domain).",
+          "question_badge": "Clinical Medicine",
+          "question_type": "Clinical Medicine",
+          "question": "Why did later doctors nickname Thomas Sydenham \"the English Hippocrates\"?",
+          "model_answer": "Like Hippocrates, Sydenham urged doctors to leave bookish theory behind, observe real symptoms carefully at the bedside, classify distinct illnesses such as scarlet fever, and use gentle natural care like cool therapy and cinchona bark.",
+          "context": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century.",
+          "source_context": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century.",
           "teacher_notes": {
-            "source_context": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies. **Class Discussion:** How does Source A reveal the stark divide between rich and poor Londoners during the 1665 outbreak?",
-            "class_discussion": "How does Source A reveal the stark divide between rich and poor Londoners during the 1665 outbreak?"
+            "source_context": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century. **Class Discussion:** How did Sydenham’s bedside methods contrast with the showmanship of seventeenth-century quacks?",
+            "class_discussion": "How did Sydenham’s bedside methods contrast with the showmanship of seventeenth-century quacks?"
           },
-          "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
-          "src": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
-          "image_alt": "1665 English broadside engraving divided into nine scenes showing Londoners fleeing by boat and cart, coffins carried through streets, and mass burials",
-          "caption": "Contemporary 1665 London broadside showing citizens fleeing the capital, dead carts rolling at night, and mass plague burials (Public Domain)."
+          "image": "/images/aqa_health_people/l06_s5_thomas_sydenham.jpg",
+          "src": "/images/aqa_health_people/l06_s5_thomas_sydenham.jpg",
+          "image_alt": "Seventeenth-century oil portrait of English physician Dr Thomas Sydenham wearing long curled hair and dark clerical collar",
+          "caption": "Oil portrait of Dr Thomas Sydenham (1624–1689) by Mary Beale—the London physician who championed bedside observation over book theory (Public Domain)."
         },
         {
           "id": "aqa_health_people_l6_source_b",
@@ -7755,13 +7755,35 @@ const unitData = {
         {
           "id": "aqa_health_people_l6_source_c",
           "letter": "C",
+          "title": "Multi-Scene Illustrated Broadside of the Great Plague of London (1665)",
+          "type": "image",
+          "provenance": "Printed broadside sheet (\"Lord Have Mercy Upon Us\"), London, 1665.",
+          "citation": "Printed broadside sheet (\"Lord Have Mercy Upon Us\"), London, 1665.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Looking across the nine panels of John Dunstall’s 1665 broadside—from crowded riverboats fleeing past St Paul’s to armed villagers blocking roads and open burial pits—what contrast in Londoners’ experiences does Source C expose?",
+          "model_answer": "The contemporary panels vividly contrast wealthy citizens escaping by coach and Thames boats with poor Londoners trapped behind city walls, facing dog-cullers, dead-carts, and mass burial trenches. Sold cheaply on London streets to warn readers, its crowded engravings summarise public panic while skipping private family treatments inside locked homes.",
+          "context": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies.",
+          "source_context": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies.",
+          "teacher_notes": {
+            "source_context": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies. **Class Discussion:** How does Source C reveal the stark divide between rich and poor Londoners during the 1665 outbreak?",
+            "class_discussion": "How does Source C reveal the stark divide between rich and poor Londoners during the 1665 outbreak?"
+          },
+          "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
+          "src": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
+          "image_alt": "1665 English broadside engraving divided into nine scenes showing Londoners fleeing by boat and cart, coffins carried through streets, and mass burials",
+          "caption": "Contemporary 1665 London broadside showing citizens fleeing the capital, dead carts rolling at night, and mass plague burials (Public Domain)."
+        },
+        {
+          "id": "aqa_health_people_l6_source_d",
+          "letter": "D",
           "title": "Plague Victims Lifted onto a Night-Time Dead Cart (Historical Engraving)",
           "type": "image",
           "provenance": "Historical engraving depicting London’s 1665 plague dead carts (after George Cruikshank / Wellcome Collection).",
           "citation": "Historical engraving depicting London’s 1665 plague dead carts (after George Cruikshank / Wellcome Collection).",
           "question_badge": "Civic Regulation",
           "question_type": "Civic Regulation",
-          "question": "Why did the Lord Mayor’s orders insist on night-time burials like the scene shown in Source C?",
+          "question": "Why did the Lord Mayor’s orders insist on night-time burials like the scene shown in Source D?",
           "model_answer": "Under the 1665 orders, corpses were collected at night and buried in deep lime-lined pits without daytime funeral crowds to stop mourners gathering and breathing supposed plague miasma.",
           "context": "Although officials acted to prevent bad air, banning large crowded funerals accidentally reduced airborne and close-contact transmission.",
           "source_context": "Although officials acted to prevent bad air, banning large crowded funerals accidentally reduced airborne and close-contact transmission.",
@@ -7775,8 +7797,8 @@ const unitData = {
           "caption": "Engraving illustrating night-time dead carts collecting shrouded plague victims under London’s 1665 burial regulations (Wellcome Collection, CC BY 4.0)."
         },
         {
-          "id": "aqa_health_people_l6_source_d",
-          "letter": "D",
+          "id": "aqa_health_people_l6_source_e",
+          "letter": "E",
           "title": "Entrance Courtyard of Guy’s Voluntary Hospital, Southwark (1799 Engraving)",
           "type": "image",
           "provenance": "Engraving by W. Woolnoth after Elmes depicting Guy’s Hospital, Southwark, London, 1799.",
@@ -7795,28 +7817,6 @@ const unitData = {
           "src": "/images/aqa_health_people/l06_s4_guys_hospital_1725.jpg",
           "image_alt": "1799 engraving titled Entrance into that most noble Public Charity Guy Hospital showing porters carrying a sick patient through iron gates into a grand courtyard",
           "caption": "Engraving of Guy’s Hospital, Southwark (founded 1724 by bookseller Thomas Guy), showing two men carrying an injured patient through the gates (Wellcome Collection, CC BY 4.0)."
-        },
-        {
-          "id": "aqa_health_people_l6_source_e",
-          "letter": "E",
-          "title": "Oil Portrait of Dr Thomas Sydenham (Mary Beale, c. 1688)",
-          "type": "image",
-          "provenance": "Oil portrait painted by English artist Mary Beale, c. 1688 (Royal College of Physicians / Public Domain).",
-          "citation": "Oil portrait painted by English artist Mary Beale, c. 1688 (Royal College of Physicians / Public Domain).",
-          "question_badge": "Clinical Medicine",
-          "question_type": "Clinical Medicine",
-          "question": "Why did later doctors nickname Thomas Sydenham \"the English Hippocrates\"?",
-          "model_answer": "Like Hippocrates, Sydenham urged doctors to leave bookish theory behind, observe real symptoms carefully at the bedside, classify distinct illnesses such as scarlet fever, and use gentle natural care like cool therapy and cinchona bark.",
-          "context": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century.",
-          "source_context": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century.",
-          "teacher_notes": {
-            "source_context": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century. **Class Discussion:** How did Sydenham’s bedside methods contrast with the showmanship of seventeenth-century quacks?",
-            "class_discussion": "How did Sydenham’s bedside methods contrast with the showmanship of seventeenth-century quacks?"
-          },
-          "image": "/images/aqa_health_people/l06_s5_thomas_sydenham.jpg",
-          "src": "/images/aqa_health_people/l06_s5_thomas_sydenham.jpg",
-          "image_alt": "Seventeenth-century oil portrait of English physician Dr Thomas Sydenham wearing long curled hair and dark clerical collar",
-          "caption": "Oil portrait of Dr Thomas Sydenham (1624–1689) by Mary Beale—the London physician who championed bedside observation over book theory (Public Domain)."
         }
       ],
       "vocab": [
@@ -8548,7 +8548,7 @@ const unitData = {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
         "source_context": {
-          "Source A": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies. Class Discussion: How does Source A reveal the stark divide between rich and poor Londoners during the 1665 outbreak?",
+          "Source A": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies. Class Discussion: How does Source C reveal the stark divide between rich and poor Londoners during the 1665 outbreak?",
           "Source B": "Because Pepys wrote his diary in secret shorthand for himself alone, his unguarded fears give rare, candid insight into everyday seventeenth-century attitudes. Class Discussion: Why is a private shorthand diary like Source B differently useful from an official Lord Mayor’s decree?",
           "Source C": "Although officials acted to prevent bad air, banning large crowded funerals accidentally reduced airborne and close-contact transmission. Class Discussion: What limitation must a historian note when using an illustration made later rather than in 1665 itself?",
           "Source D": "Merchant Thomas Guy left over £200,000 in his will to found Guy’s Hospital in 1724, expanding London’s hospital beds dramatically. Class Discussion: Who still struggled to gain admission to voluntary hospitals like Guy’s even after they opened in the 1700s?",
@@ -9089,37 +9089,59 @@ const unitData = {
         {
           "id": "aqa_health_people_l7_source_a",
           "letter": "A",
-          "title": "John Hunter’s Letter to His Former Pupil Edward Jenner (2 August 1775)",
-          "type": "text",
-          "provenance": "Adapted from a private letter written by John Hunter in London to his former student Edward Jenner in Gloucestershire, 2 August 1775.",
-          "citation": "Adapted from a private letter written by John Hunter in London to his former student Edward Jenner in Gloucestershire, 2 August 1775.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Why does John Hunter’s blunt advice to his former pupil Edward Jenner—'why think? Why not try the experiment?'—capture what made his surgical training revolutionary in the 1770s?",
-          "model_answer": "Writing informally in a private letter rather than a polished textbook, Hunter reveals his core teaching method: testing hypotheses directly on nature through repeated experiments instead of debating old theories. That empirical mindset trained hundreds of British surgeons and directly inspired Jenner’s later smallpox breakthrough.",
-          "context": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death.",
-          "source_context": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death.",
+          "title": "Mahogany Surgical Amputation Instrument Case (Archival Artefact)",
+          "type": "image",
+          "provenance": "Surviving wooden and velvet-lined British surgical amputation set preserved in the Wellcome Collection.",
+          "citation": "Surviving wooden and velvet-lined British surgical amputation set preserved in the Wellcome Collection.",
+          "question_badge": "Limits of Hygiene",
+          "question_type": "Limits of Hygiene",
+          "question": "What can a historian deduce from the velvet lining and carved ivory handles of Source A?",
+          "model_answer": "While the finely crafted steel saws show high surgical skill, the cross-hatched ivory handles and plush velvet-lined mahogany case could never be boiled or sterilised, revealing why deadly bacteria clung to surgical tools before the late 1800s.",
+          "context": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes.",
+          "source_context": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes.",
           "teacher_notes": {
-            "source_context": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death. **Class Discussion:** How did Hunter’s mentoring style in Source A directly help Edward Jenner later prove cowpox vaccination in 1796?",
-            "class_discussion": "How did Hunter’s mentoring style in Source A directly help Edward Jenner later prove cowpox vaccination in 1796?"
+            "source_context": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes. **Class Discussion:** How would a surgical kit from 1900 look physically different from Source A?",
+            "class_discussion": "How would a surgical kit from 1900 look physically different from Source A?"
           },
-          "quote": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
-          "text": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
-          "content": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sA.mp3",
-          "studio_voice_label": "John Hunter’s Letter to His Form…"
+          "image": "/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg",
+          "src": "/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg",
+          "image_alt": "Open velvet-lined mahogany wooden surgical case containing bone saws, amputation knives, and metal tourniquets",
+          "caption": "Velvet-lined mahogany surgical amputation kit containing steel bone saws and knives—kept in absorbent cloth cases before sterilisation existed (Wellcome Collection, CC BY 4.0)."
         },
         {
           "id": "aqa_health_people_l7_source_b",
           "letter": "B",
+          "title": "Account of John Hunter’s 1785 Popliteal Aneurysm Operation",
+          "type": "text",
+          "provenance": "Adapted from a contemporary surgical case report by Hunter’s assistant Everard Home describing the December 1785 operation at St George’s Hospital.",
+          "citation": "Adapted from a contemporary surgical case report by Hunter’s assistant Everard Home describing the December 1785 operation at St George’s Hospital.",
+          "question_badge": "Scientific Surgery",
+          "question_type": "Scientific Surgery",
+          "question": "How does Source B prove that John Hunter’s scientific method saved lives and limbs?",
+          "model_answer": "Source B contrasts standard surgeons’ rush to amputate with Hunter’s calm, evidence-based decision to tie the thigh artery—drawn from his earlier anatomical experiments—saving both the coachman’s leg and his livelihood.",
+          "context": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen.",
+          "source_context": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen.",
+          "teacher_notes": {
+            "source_context": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen. **Class Discussion:** Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source B?",
+            "class_discussion": "Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source B?"
+          },
+          "quote": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
+          "text": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
+          "content": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sB.mp3",
+          "studio_voice_label": "Account of John Hunter’s 1785 Po…"
+        },
+        {
+          "id": "aqa_health_people_l7_source_c",
+          "letter": "C",
           "title": "Engraving of \"The Resurrectionists\" (Wellcome Collection)",
           "type": "image",
           "provenance": "Archival illustration of eighteenth-century resurrection men preserved in the Wellcome Collection.",
           "citation": "Archival illustration of eighteenth-century resurrection men preserved in the Wellcome Collection.",
           "question_badge": "Dark Side of Anatomy",
           "question_type": "Dark Side of Anatomy",
-          "question": "What problem facing eighteenth-century medical training is illustrated by Source B?",
-          "model_answer": "Source B highlights how booming London anatomy schools like John Hunter’s created intense demand for human corpses that far exceeded the legal supply of executed murderers, fuelling an illegal black market of grave-robbers.",
+          "question": "What problem facing eighteenth-century medical training is illustrated by Source C?",
+          "model_answer": "Source C highlights how booming London anatomy schools like John Hunter’s created intense demand for human corpses that far exceeded the legal supply of executed murderers, fuelling an illegal black market of grave-robbers.",
           "context": "Ordinary families feared their loved ones’ graves would be raided by resurrection men, sometimes paying guards or placing iron \"mortsafe\" cages over fresh graves.",
           "source_context": "Ordinary families feared their loved ones’ graves would be raided by resurrection men, sometimes paying guards or placing iron \"mortsafe\" cages over fresh graves.",
           "teacher_notes": {
@@ -9132,31 +9154,31 @@ const unitData = {
           "caption": "Historical engraving depicting \"The Resurrectionists\"—grave-robbers who supplied illegal fresh corpses to London anatomy schools (Wellcome Collection, CC BY 4.0)."
         },
         {
-          "id": "aqa_health_people_l7_source_c",
-          "letter": "C",
-          "title": "Account of John Hunter’s 1785 Popliteal Aneurysm Operation",
-          "type": "text",
-          "provenance": "Adapted from a contemporary surgical case report by Hunter’s assistant Everard Home describing the December 1785 operation at St George’s Hospital.",
-          "citation": "Adapted from a contemporary surgical case report by Hunter’s assistant Everard Home describing the December 1785 operation at St George’s Hospital.",
-          "question_badge": "Scientific Surgery",
-          "question_type": "Scientific Surgery",
-          "question": "How does Source C prove that John Hunter’s scientific method saved lives and limbs?",
-          "model_answer": "Source C contrasts standard surgeons’ rush to amputate with Hunter’s calm, evidence-based decision to tie the thigh artery—drawn from his earlier anatomical experiments—saving both the coachman’s leg and his livelihood.",
-          "context": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen.",
-          "source_context": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen.",
-          "teacher_notes": {
-            "source_context": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen. **Class Discussion:** Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source C?",
-            "class_discussion": "Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source C?"
-          },
-          "quote": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
-          "text": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
-          "content": "A coachman came into St George’s Hospital with a large swelling behind his knee. Other surgeons declared the leg must be amputated above the thigh at once. Mr Hunter instead cut cleanly into the thigh and tied the main artery above the swelling, trusting smaller vessels to nourish the lower leg. Within six weeks the swelling shrank and the patient walked out with both legs whole.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sC.mp3",
-          "studio_voice_label": "Account of John Hunter’s 1785 Po…"
-        },
-        {
           "id": "aqa_health_people_l7_source_d",
           "letter": "D",
+          "title": "John Hunter’s Letter to His Former Pupil Edward Jenner (2 August 1775)",
+          "type": "text",
+          "provenance": "Adapted from a private letter written by John Hunter in London to his former student Edward Jenner in Gloucestershire, 2 August 1775.",
+          "citation": "Adapted from a private letter written by John Hunter in London to his former student Edward Jenner in Gloucestershire, 2 August 1775.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Why does John Hunter’s blunt advice to his former pupil Edward Jenner—'why think? Why not try the experiment?'—capture what made his surgical training revolutionary in the 1770s?",
+          "model_answer": "Writing informally in a private letter rather than a polished textbook, Hunter reveals his core teaching method: testing hypotheses directly on nature through repeated experiments instead of debating old theories. That empirical mindset trained hundreds of British surgeons and directly inspired Jenner’s later smallpox breakthrough.",
+          "context": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death.",
+          "source_context": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death.",
+          "teacher_notes": {
+            "source_context": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death. **Class Discussion:** How did Hunter’s mentoring style in Source D directly help Edward Jenner later prove cowpox vaccination in 1796?",
+            "class_discussion": "How did Hunter’s mentoring style in Source D directly help Edward Jenner later prove cowpox vaccination in 1796?"
+          },
+          "quote": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
+          "text": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
+          "content": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sD.mp3",
+          "studio_voice_label": "John Hunter’s Letter to His Form…"
+        },
+        {
+          "id": "aqa_health_people_l7_source_e",
+          "letter": "E",
           "title": "Midwife Elizabeth Nihell Criticises Male \"Man-Midwives\" (1760)",
           "type": "text",
           "provenance": "Adapted from Elizabeth Nihell, A Treatise on the Art of Midwifery, published in London, 1760.",
@@ -9168,36 +9190,14 @@ const unitData = {
           "context": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives.",
           "source_context": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives.",
           "teacher_notes": {
-            "source_context": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives. **Class Discussion:** Why does pairing Source D with Source C give a more balanced picture of eighteenth-century medical progress?",
-            "class_discussion": "Why does pairing Source D with Source C give a more balanced picture of eighteenth-century medical progress?"
+            "source_context": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives. **Class Discussion:** Why does pairing Source E with Source B give a more balanced picture of eighteenth-century medical progress?",
+            "class_discussion": "Why does pairing Source E with Source B give a more balanced picture of eighteenth-century medical progress?"
           },
           "quote": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed.",
           "text": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed.",
           "content": "These new men-midwives boast loudly of their steel instruments and fashionable learning, frightening honest mothers into abandoning experienced women who have safely delivered children for generations. Too often their clumsy iron forceps injure both infant and mother where patience and gentle hands alone were needed.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sD.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_7_sE.mp3",
           "studio_voice_label": "Midwife Elizabeth Nihell Critici…"
-        },
-        {
-          "id": "aqa_health_people_l7_source_e",
-          "letter": "E",
-          "title": "Mahogany Surgical Amputation Instrument Case (Archival Artefact)",
-          "type": "image",
-          "provenance": "Surviving wooden and velvet-lined British surgical amputation set preserved in the Wellcome Collection.",
-          "citation": "Surviving wooden and velvet-lined British surgical amputation set preserved in the Wellcome Collection.",
-          "question_badge": "Limits of Hygiene",
-          "question_type": "Limits of Hygiene",
-          "question": "What can a historian deduce from the velvet lining and wooden handles of Source E?",
-          "model_answer": "While the finely crafted steel saws show high surgical skill, the porous wooden handles and plush velvet lining could never be boiled or sterilised, revealing why deadly bacteria clung to surgical tools before the late 1800s.",
-          "context": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes.",
-          "source_context": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes.",
-          "teacher_notes": {
-            "source_context": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes. **Class Discussion:** How would a surgical kit from 1900 look physically different from Source E?",
-            "class_discussion": "How would a surgical kit from 1900 look physically different from Source E?"
-          },
-          "image": "/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg",
-          "src": "/images/aqa_health_people/l07_b5_surgical_instruments_case.jpg",
-          "image_alt": "Open velvet-lined mahogany wooden surgical case containing bone saws, amputation knives, and metal tourniquets",
-          "caption": "Velvet-lined mahogany surgical amputation kit containing steel bone saws and knives—kept in absorbent cloth cases before sterilisation existed (Wellcome Collection, CC BY 4.0)."
         }
       ],
       "vocab": [
@@ -9929,11 +9929,11 @@ const unitData = {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
         "source_context": {
-          "Source A": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death. Class Discussion: How did Hunter’s mentoring style in Source A directly help Edward Jenner later prove cowpox vaccination in 1796?",
+          "Source A": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death. Class Discussion: How did Hunter’s mentoring style in Source D directly help Edward Jenner later prove cowpox vaccination in 1796?",
           "Source B": "Ordinary families feared their loved ones’ graves would be raided by resurrection men, sometimes paying guards or placing iron \"mortsafe\" cages over fresh graves. Class Discussion: Why did British anatomists feel forced to deal with resurrection men before the 1832 Anatomy Act?",
-          "Source C": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen. Class Discussion: Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source C?",
-          "Source D": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives. Class Discussion: Why does pairing Source D with Source C give a more balanced picture of eighteenth-century medical progress?",
-          "Source E": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes. Class Discussion: How would a surgical kit from 1900 look physically different from Source E?"
+          "Source C": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen. Class Discussion: Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source B?",
+          "Source D": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives. Class Discussion: Why does pairing Source E with Source B give a more balanced picture of eighteenth-century medical progress?",
+          "Source E": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes. Class Discussion: How would a surgical kit from 1900 look physically different from Source A?"
         }
       },
       "visual_story_sheet": {
@@ -10494,6 +10494,29 @@ const unitData = {
         {
           "id": "aqa_health_people_l8_source_c",
           "letter": "C",
+          "title": "Dr William Woodville Reports Early Vaccination Results in London (1799)",
+          "type": "text",
+          "provenance": "Adapted from Dr William Woodville’s clinical observations at London’s Smallpox Hospital, 1799.",
+          "citation": "Adapted from Dr William Woodville’s clinical observations at London’s Smallpox Hospital, 1799.",
+          "question_badge": "Experimental Limits",
+          "question_type": "Experimental Limits",
+          "question": "How does Source C explain why early vaccination trials sometimes frightened the British public?",
+          "model_answer": "Source C shows that even well-meaning London doctors accidentally contaminated cowpox matter with live smallpox inside crowded wards, causing severe rashes and deaths that gave Jenner’s critics ammunition.",
+          "context": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory.",
+          "source_context": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory.",
+          "teacher_notes": {
+            "source_context": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory. **Class Discussion:** Why was Jenner’s discovery of vaccination almost impossible to copy for other diseases like cholera or TB in 1799?",
+            "class_discussion": "Why was Jenner’s discovery of vaccination almost impossible to copy for other diseases like cholera or TB in 1799?"
+          },
+          "quote": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
+          "text": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
+          "content": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_8_sC.mp3",
+          "studio_voice_label": "Dr William Woodville Reports Ear…"
+        },
+        {
+          "id": "aqa_health_people_l8_source_d",
+          "letter": "D",
           "title": "Satirical Print: Jenner & Colleagues Driving Away Three Anti-Vaccinators (1808)",
           "type": "image",
           "provenance": "Hand-coloured satirical etching by Isaac Cruikshank, London, 1808.",
@@ -10505,8 +10528,8 @@ const unitData = {
           "context": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths.",
           "source_context": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths.",
           "teacher_notes": {
-            "source_context": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths. **Class Discussion:** Compare Source C (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?",
-            "class_discussion": "Compare Source C (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?"
+            "source_context": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths. **Class Discussion:** Compare Source D (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?",
+            "class_discussion": "Compare Source D (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?"
           },
           "image": "/images/aqa_health_people/l08_s3_antivax_satire.jpg",
           "src": "/images/aqa_health_people/l08_s3_antivax_satire.jpg",
@@ -10514,8 +10537,8 @@ const unitData = {
           "caption": "Isaac Cruikshank’s 1808 print \"Vaccination against Small-Pox\", showing Jenner and two allies defeating rival anti-vaccination inoculators (Wellcome Collection, Public Domain)."
         },
         {
-          "id": "aqa_health_people_l8_source_d",
-          "letter": "D",
+          "id": "aqa_health_people_l8_source_e",
+          "letter": "E",
           "title": "Petition Against the Compulsory Vaccination Acts (Leicester, 1885)",
           "type": "text",
           "provenance": "Adapted from a public rally resolution of the Leicester Anti-Vaccination League protesting compulsory Vaccination Acts, March 1885.",
@@ -10523,7 +10546,7 @@ const unitData = {
           "question_badge": "Public Liberty vs State",
           "question_type": "Public Liberty vs State",
           "question": "Why did thousands of working-class parents in towns like Leicester oppose compulsory vaccination?",
-          "model_answer": "Source D reveals that many ordinary parents resented heavy fines and imprisonment as \"medical tyranny\" invading family freedom—especially when poorly sterilised lancets or contaminated arm-to-arm lymph sometimes caused real infections.",
+          "model_answer": "Source E reveals that many ordinary parents resented heavy fines and imprisonment as \"medical tyranny\" invading family freedom—especially when poorly sterilised lancets or contaminated arm-to-arm lymph sometimes caused real infections.",
           "context": "Over 100,000 protesters marched in Leicester in March 1885, eventually forcing Parliament in 1898 to add a \"conscientious objector\" clause.",
           "source_context": "Over 100,000 protesters marched in Leicester in March 1885, eventually forcing Parliament in 1898 to add a \"conscientious objector\" clause.",
           "teacher_notes": {
@@ -10533,31 +10556,8 @@ const unitData = {
           "quote": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny.",
           "text": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny.",
           "content": "We, working parents of Leicester, protest solemnly against the cruel fines and prison sentences laid upon honest citizens who refuse to let state officials cut their healthy infants’ arms. We cherish our children’s lives as dearly as any politician in Westminster, and demand freedom of conscience rather than medical tyranny.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_8_sD.mp3",
-          "studio_voice_label": "Petition Against the Compulsory…"
-        },
-        {
-          "id": "aqa_health_people_l8_source_e",
-          "letter": "E",
-          "title": "Dr William Woodville Reports Early Vaccination Results in London (1799)",
-          "type": "text",
-          "provenance": "Adapted from Dr William Woodville’s clinical observations at London’s Smallpox Hospital, 1799.",
-          "citation": "Adapted from Dr William Woodville’s clinical observations at London’s Smallpox Hospital, 1799.",
-          "question_badge": "Experimental Limits",
-          "question_type": "Experimental Limits",
-          "question": "How does Source E explain why early vaccination trials sometimes frightened the British public?",
-          "model_answer": "Source E shows that even well-meaning London doctors accidentally contaminated cowpox matter with live smallpox inside crowded wards, causing severe rashes and deaths that gave Jenner’s critics ammunition.",
-          "context": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory.",
-          "source_context": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory.",
-          "teacher_notes": {
-            "source_context": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory. **Class Discussion:** Why was Jenner’s discovery of vaccination almost impossible to copy for other diseases like cholera or TB in 1799?",
-            "class_discussion": "Why was Jenner’s discovery of vaccination almost impossible to copy for other diseases like cholera or TB in 1799?"
-          },
-          "quote": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
-          "text": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
-          "content": "At the Smallpox and Inoculation Hospital in St Pancras, I have inoculated over five hundred patients with cowpox matter. Yet several patients developed severe smallpox-like rashes—not because cowpox itself failed, I later discovered, but because my hospital wards were already saturated with live smallpox cases that accidentally contaminated my lancets.",
           "studio_audio": "/audio/sources/aqa_health_people/lesson_8_sE.mp3",
-          "studio_voice_label": "Dr William Woodville Reports Ear…"
+          "studio_voice_label": "Petition Against the Compulsory…"
         }
       ],
       "vocab": [
@@ -11291,7 +11291,7 @@ const unitData = {
         "source_context": {
           "Source A": "Montagu’s glowing letter slightly overstated safety—later British inoculations still killed around 1 in 50—yet her determination persuaded London doctors to trial variolation in 1721. Class Discussion: Why were male British physicians initially reluctant to trust a procedure learned from \"a set of old women\" in the Ottoman Empire?",
           "Source B": "Within five years, Jenner’s 1798 pamphlet was translated into French, German, Spanish, and Italian, accelerating vaccination across Europe. Class Discussion: How did print communication help Jenner overcome opposition from elite London medical societies?",
-          "Source C": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths. Class Discussion: Compare Source C (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?",
+          "Source C": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths. Class Discussion: Compare Source D (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?",
           "Source D": "Over 100,000 protesters marched in Leicester in March 1885, eventually forcing Parliament in 1898 to add a \"conscientious objector\" clause. Class Discussion: Should governments force citizens to accept life-saving vaccines, or protect individual freedom of choice?",
           "Source E": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory. Class Discussion: Why was Jenner’s discovery of vaccination almost impossible to copy for other diseases like cholera or TB in 1799?"
         }
@@ -13230,28 +13230,6 @@ const unitData = {
         {
           "id": "aqa_health_people_l10_source_c",
           "letter": "C",
-          "title": "Robert Koch’s Pure Tuberculosis Culture Plate (1882–1884)",
-          "type": "image",
-          "provenance": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884).",
-          "citation": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884).",
-          "question_badge": "Microbe Hunting",
-          "question_type": "Microbe Hunting",
-          "question": "Why did Robert Koch’s 1882 tuberculosis breakthrough silence most remaining doubters of Germ Theory?",
-          "model_answer": "Tuberculosis (\"consumption\") killed one in seven Europeans and had long been blamed on bad air or heredity; by growing pure TB bacteria on solid culture and reproducing the disease systematically, Koch gave undeniable proof that specific microbes caused human disease.",
-          "context": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim.",
-          "source_context": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim.",
-          "teacher_notes": {
-            "source_context": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim. **Class Discussion:** Why did national competition between France (Pasteur) and Germany (Koch) speed up medical discoveries in the 1870s–1880s?",
-            "class_discussion": "Why did national competition between France (Pasteur) and Germany (Koch) speed up medical discoveries in the 1870s–1880s?"
-          },
-          "image": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
-          "src": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
-          "image_alt": "Nineteenth-century bacteriological plate from Robert Koch showing pure tuberculosis bacteria grown on solid serum culture and stained blue under magnification",
-          "caption": "Robert Koch’s solid-culture serum dish and blue-stained tuberculosis bacilli—proving the exact microbial cause of Europe’s biggest Victorian killer (Wellcome Collection, CC BY 4.0)."
-        },
-        {
-          "id": "aqa_health_people_l10_source_d",
-          "letter": "D",
           "title": "Dr Henry Bastian Defends Spontaneous Generation in London (1872)",
           "type": "text",
           "provenance": "Adapted from writings by Dr Henry Charlton Bastian, Professor at University College London and Britain’s leading critic of Germ Theory, 1872.",
@@ -13269,19 +13247,19 @@ const unitData = {
           "quote": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
           "text": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
           "content": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sD.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sC.mp3",
           "studio_voice_label": "Dr Henry Bastian Defends Spontan…"
         },
         {
-          "id": "aqa_health_people_l10_source_e",
-          "letter": "E",
+          "id": "aqa_health_people_l10_source_d",
+          "letter": "D",
           "title": "Paul Ehrlich Explains the Concept of \"Magic Bullets\" (1908 Nobel Lecture)",
           "type": "text",
           "provenance": "Adapted from Paul Ehrlich’s scientific lectures on targeted chemotherapy, 1908–1909.",
           "citation": "Adapted from Paul Ehrlich’s scientific lectures on targeted chemotherapy, 1908–1909.",
           "question_badge": "New Era of Cures",
           "question_type": "New Era of Cures",
-          "question": "How does Source E explain the revolutionary goal behind Salvarsan 606?",
+          "question": "How does Source D explain the revolutionary goal behind Salvarsan 606?",
           "model_answer": "Ehrlich uses the vivid metaphor of a sniper’s bullet to explain targeted chemotherapy: creating laboratory chemicals that selectively attack invading bacteria inside the living body without poisoning healthy human cells.",
           "context": "Only a year after this lecture, Ehrlich and Sahachiro Hata identified compound 606 (Salvarsan) to cure syphilis, launching the modern pharmaceutical quest that later produced Prontosil and antibiotics.",
           "source_context": "Only a year after this lecture, Ehrlich and Sahachiro Hata identified compound 606 (Salvarsan) to cure syphilis, launching the modern pharmaceutical quest that later produced Prontosil and antibiotics.",
@@ -13292,8 +13270,30 @@ const unitData = {
           "quote": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched.",
           "text": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched.",
           "content": "We must learn to aim chemically. Just as a sniper aims a bullet to strike only the enemy while sparing every bystander, we must craft chemical compounds that seek out and destroy invading parasites inside the bloodstream while leaving the patient’s own healthy organs untouched.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sE.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sD.mp3",
           "studio_voice_label": "Paul Ehrlich Explains the Concep…"
+        },
+        {
+          "id": "aqa_health_people_l10_source_e",
+          "letter": "E",
+          "title": "Robert Koch’s Pure Tuberculosis Culture Plate (1882–1884)",
+          "type": "image",
+          "provenance": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884).",
+          "citation": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884).",
+          "question_badge": "Microbe Hunting",
+          "question_type": "Microbe Hunting",
+          "question": "Why did Robert Koch’s 1882 tuberculosis breakthrough silence most remaining doubters of Germ Theory?",
+          "model_answer": "Tuberculosis (\"consumption\") killed one in seven Europeans and had long been blamed on bad air or heredity; by growing pure TB bacteria on solid culture and reproducing the disease systematically, Koch gave undeniable proof that specific microbes caused human disease.",
+          "context": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim.",
+          "source_context": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim.",
+          "teacher_notes": {
+            "source_context": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim. **Class Discussion:** Why did national competition between France (Pasteur) and Germany (Koch) speed up medical discoveries in the 1870s–1880s?",
+            "class_discussion": "Why did national competition between France (Pasteur) and Germany (Koch) speed up medical discoveries in the 1870s–1880s?"
+          },
+          "image": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
+          "src": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
+          "image_alt": "Nineteenth-century monochrome bacteriological plate from Robert Koch showing pure tuberculosis bacteria grown on solid serum culture and magnified bacilli",
+          "caption": "Robert Koch’s solid-culture serum dish and magnified tuberculosis bacilli—proving the exact microbial cause of Europe’s biggest Victorian killer (Wellcome Collection, CC BY 4.0)."
         }
       ],
       "vocab": [
@@ -14539,14 +14539,36 @@ const unitData = {
         {
           "id": "aqa_health_people_l11_source_a",
           "letter": "A",
+          "title": "Microscopic Examination of Polluted London Water (Dr Arthur Hassall, 1854)",
+          "type": "image",
+          "provenance": "Microscopic water analysis published in London during the 1854 cholera investigation (Wellcome Collection).",
+          "citation": "Microscopic water analysis published in London during the 1854 cholera investigation (Wellcome Collection).",
+          "question_badge": "Visual Evidence",
+          "question_type": "Visual Evidence",
+          "question": "How does Source A support Dr John Snow’s argument against private water companies in 1854?",
+          "model_answer": "Source A visually exposes the revolting organic waste and tiny organisms swimming inside supposedly clear London water, supporting Snow’s claim that sewage-contaminated pumps and rivers—not bad air—were poisoning residents.",
+          "context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies.",
+          "source_context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies.",
+          "teacher_notes": {
+            "source_context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. **Class Discussion:** Why did seeing organic filth in Source A still fail to convince the General Board of Health to abandon miasma in 1855?",
+            "class_discussion": "Why did seeing organic filth in Source A still fail to convince the General Board of Health to abandon miasma in 1855?"
+          },
+          "image": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
+          "src": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
+          "image_alt": "1854 circular scientific engraving showing magnified animalcules, hairs, sewage debris, and organic filaments inside a drop of contaminated London pump water",
+          "caption": "Dr Arthur Hill Hassall’s 1854 microscopic plate of contaminated London drinking water, teeming with organic filth and tiny creatures (Wellcome Collection, CC BY 4.0)."
+        },
+        {
+          "id": "aqa_health_people_l11_source_b",
+          "letter": "B",
           "title": "1831 Contemporary Map Tracing Cholera’s March from India to Europe",
           "type": "image",
           "provenance": "Contemporary map published in Paris by F. Gigault d’Olincourt in 1831 as cholera reached Britain.",
           "citation": "Contemporary map published in Paris by F. Gigault d’Olincourt in 1831 as cholera reached Britain.",
           "question_badge": "Global Epidemics",
           "question_type": "Global Epidemics",
-          "question": "How does Source A help explain why British authorities panicked when cholera reached Sunderland in October 1831?",
-          "model_answer": "Source A shows European observers watching helplessly in 1831 as cholera marched relentlessly along shipping and trade routes from India across Russia towards Britain, explaining the nationwide panic when an unknown fast-killing disease arrived.",
+          "question": "How does Source B help explain why British authorities panicked when cholera reached Sunderland in October 1831?",
+          "model_answer": "Source B shows European observers watching helplessly in 1831 as cholera marched relentlessly along shipping and trade routes from India across Russia towards Britain, explaining the nationwide panic when an unknown fast-killing disease arrived.",
           "context": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera.",
           "source_context": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera.",
           "teacher_notes": {
@@ -14559,8 +14581,8 @@ const unitData = {
           "caption": "1831 European map tracing Asiatic cholera’s rapid advance along global trade routes from India towards Britain (Bibliothèque nationale de France, Public Domain)."
         },
         {
-          "id": "aqa_health_people_l11_source_b",
-          "letter": "B",
+          "id": "aqa_health_people_l11_source_c",
+          "letter": "C",
           "title": "Edwin Chadwick’s 1842 Sanitary Report Compares Life Expectancy",
           "type": "text",
           "provenance": "Adapted from Edwin Chadwick’s Report on the Sanitary Condition of the Labouring Population of Great Britain, 1842.",
@@ -14578,34 +14600,35 @@ const unitData = {
           "quote": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo.",
           "text": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo.",
           "content": "In the rural county of Rutland, a farm labourer lives on average to thirty-eight years. In the crowded cotton city of Manchester, a factory labourer lives on average to just seventeen years, while a Manchester gentleman reaches thirty-eight. More people perish every year from preventable filth and fever than fell in all the battles of Waterloo.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_11_sB.mp3",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_11_sC.mp3",
           "studio_voice_label": "Edwin Chadwick’s 1842 Sanitary R…"
-        },
-        {
-          "id": "aqa_health_people_l11_source_c",
-          "letter": "C",
-          "title": "Microscopic Examination of Polluted London Water (Dr Arthur Hassall, 1854)",
-          "type": "image",
-          "provenance": "Microscopic water analysis published in London during the 1854 cholera investigation (Wellcome Collection).",
-          "citation": "Microscopic water analysis published in London during the 1854 cholera investigation (Wellcome Collection).",
-          "question_badge": "Visual Evidence",
-          "question_type": "Visual Evidence",
-          "question": "How does Source C support Dr John Snow’s argument against private water companies in 1854?",
-          "model_answer": "Source C visually exposes the revolting organic waste and tiny organisms swimming inside supposedly clear London water, supporting Snow’s claim that sewage-contaminated pumps and rivers—not bad air—were poisoning residents.",
-          "context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies.",
-          "source_context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies.",
-          "teacher_notes": {
-            "source_context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. **Class Discussion:** Why did seeing organic filth in Source C still fail to convince the General Board of Health to abandon miasma in 1855?",
-            "class_discussion": "Why did seeing organic filth in Source C still fail to convince the General Board of Health to abandon miasma in 1855?"
-          },
-          "image": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
-          "src": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
-          "image_alt": "1854 circular scientific engraving showing magnified animalcules, hairs, sewage debris, and organic filaments inside a drop of contaminated London pump water",
-          "caption": "Dr Arthur Hill Hassall’s 1854 microscopic plate of contaminated London drinking water, teeming with organic filth and tiny creatures (Wellcome Collection, CC BY 4.0)."
         },
         {
           "id": "aqa_health_people_l11_source_d",
           "letter": "D",
+          "title": "The Times Newspaper Attacks Edwin Chadwick’s Board of Health (1 August 1854)",
+          "type": "text",
+          "provenance": "Adapted from an editorial published in The Times newspaper, London, 1 August 1854, shortly before Parliament abolished the Central Board of Health.",
+          "citation": "Adapted from an editorial published in The Times newspaper, London, 1 August 1854, shortly before Parliament abolished the Central Board of Health.",
+          "question_badge": "Laissez-Faire Opposition",
+          "question_type": "Laissez-Faire Opposition",
+          "question": "How does Source D explain why Edwin Chadwick was sacked in 1854 despite clear proof of urban squalor?",
+          "model_answer": "Source D captures fierce Victorian laissez-faire anger—famously preferring \"our chance of cholera\" over being \"bullied into health\" by central Whitehall officials—showing how deeply middle-class taxpayers resented state interference and higher local rates.",
+          "context": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began.",
+          "source_context": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began.",
+          "teacher_notes": {
+            "source_context": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began. **Class Discussion:** Why did wealthy readers of The Times feel comfortable mocking Chadwick in August 1854 when Manchester labourers were dying at seventeen?",
+            "class_discussion": "Why did wealthy readers of The Times feel comfortable mocking Chadwick in August 1854 when Manchester labourers were dying at seventeen?"
+          },
+          "quote": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
+          "text": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
+          "content": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_11_sD.mp3",
+          "studio_voice_label": "The Times Newspaper Attacks Edwi…"
+        },
+        {
+          "id": "aqa_health_people_l11_source_e",
+          "letter": "E",
           "title": "Dr John Snow’s \"Grand Experiment\" Water Company Table (1855)",
           "type": "image",
           "provenance": "Statistical table from Dr John Snow, On the Mode of Communication of Cholera (2nd edition, 1855).",
@@ -14624,29 +14647,6 @@ const unitData = {
           "src": "/images/aqa_health_people/l11_s4_snow_grand_experiment.jpg",
           "image_alt": "1855 printed statistical table from John Snow On the Mode of Communication of Cholera comparing cholera deaths per 10,000 houses for Southwark and Vauxhall versus Lambeth Water Companies",
           "caption": "Dr John Snow’s 1855 statistical table proving Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with just 37 for Lambeth Water (Wellcome Collection, Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l11_source_e",
-          "letter": "E",
-          "title": "The Times Newspaper Attacks Edwin Chadwick’s Board of Health (1 August 1854)",
-          "type": "text",
-          "provenance": "Adapted from an editorial published in The Times newspaper, London, 1 August 1854, shortly before Parliament abolished the Central Board of Health.",
-          "citation": "Adapted from an editorial published in The Times newspaper, London, 1 August 1854, shortly before Parliament abolished the Central Board of Health.",
-          "question_badge": "Laissez-Faire Opposition",
-          "question_type": "Laissez-Faire Opposition",
-          "question": "How does Source E explain why Edwin Chadwick was sacked in 1854 despite clear proof of urban squalor?",
-          "model_answer": "Source E captures fierce Victorian laissez-faire anger—famously preferring \"our chance of cholera\" over being \"bullied into health\" by central Whitehall officials—showing how deeply middle-class taxpayers resented state interference and higher local rates.",
-          "context": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began.",
-          "source_context": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began.",
-          "teacher_notes": {
-            "source_context": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began. **Class Discussion:** Why did wealthy readers of The Times feel comfortable mocking Chadwick in August 1854 when Manchester labourers were dying at seventeen?",
-            "class_discussion": "Why did wealthy readers of The Times feel comfortable mocking Chadwick in August 1854 when Manchester labourers were dying at seventeen?"
-          },
-          "quote": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
-          "text": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
-          "content": "We prefer to take our chance of cholera and the rest rather than be bullied into health by Mr Chadwick and his interfering Board of Health. Englishmen value self-government and liberty above being scrubbed clean by meddling Whitehall officials spending our hard-earned local taxes.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_11_sE.mp3",
-          "studio_voice_label": "The Times Newspaper Attacks Edwi…"
         }
       ],
       "vocab": [
@@ -15380,7 +15380,7 @@ const unitData = {
         "source_context": {
           "Source A": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera. Class Discussion: Why did tracking cholera’s arrival on a map in 1831 still not tell Victorian doctors how to stop it inside British cities?",
           "Source B": "Chadwick compiled detailed parish death figures gathered by Britain’s newly created Registrar-General’s office (established 1837). Class Discussion: Why did Chadwick compare urban death rates to the famous Battle of Waterloo rather than simply describing dirty streets?",
-          "Source C": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. Class Discussion: Why did seeing organic filth in Source C still fail to convince the General Board of Health to abandon miasma in 1855?",
+          "Source C": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. Class Discussion: Why did seeing organic filth in Source A still fail to convince the General Board of Health to abandon miasma in 1855?",
           "Source D": "Lambeth Water Company had recently moved its intake pipe upstream above London’s sewage, while Southwark & Vauxhall still pumped filthy tidal water straight from central London. Class Discussion: Why was comparing neighbours on the exact same South London street an even stronger test against miasma than the Broad Street map alone?",
           "Source E": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began. Class Discussion: Why did wealthy readers of The Times feel comfortable mocking Chadwick in August 1854 when Manchester labourers were dying at seventeen?"
         }
@@ -18724,28 +18724,6 @@ const unitData = {
         {
           "id": "aqa_health_people_l14_source_a",
           "letter": "A",
-          "title": "Wilhelm Röntgen’s First Human X-Ray Radiograph (22 December 1895)",
-          "type": "image",
-          "provenance": "Original X-ray plate produced by German physicist Wilhelm Conrad Röntgen, Würzburg, 22 December 1895.",
-          "citation": "Original X-ray plate produced by German physicist Wilhelm Conrad Röntgen, Würzburg, 22 December 1895.",
-          "question_badge": "Science & Technology",
-          "question_type": "Science & Technology",
-          "question": "Why did Source A cause an immediate global sensation across British hospitals in 1896?",
-          "model_answer": "For the first time in history, Source A showed living bones and metal (the wedding ring) clearly through intact skin, allowing hospitals within months—and mobile WWI vans by 1914—to pinpoint bullets and fractures without painful blind probing.",
-          "context": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements.",
-          "source_context": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements.",
-          "teacher_notes": {
-            "source_context": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements. **Class Discussion:** How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?",
-            "class_discussion": "How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?"
-          },
-          "image": "/images/aqa_health_people/l14_s1_rontgen_first_xray.jpg",
-          "src": "/images/aqa_health_people/l14_s1_rontgen_first_xray.jpg",
-          "image_alt": "1895 glass photographic X-ray radiograph showing the skeletal hand bones and wedding ring of Anna Bertha Rontgen",
-          "caption": "Wilhelm Röntgen’s historic 1895 X-ray radiograph of his wife Anna Bertha’s hand and wedding ring—allowing doctors to see inside living bodies without cutting (Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l14_source_b",
-          "letter": "B",
           "title": "Former Craiglockhart War Hospital Building, Edinburgh (1916–1919 Site)",
           "type": "image",
           "provenance": "Modern photograph of the former Craiglockhart War Hospital building in Edinburgh, which treated shell-shocked British officers from 1916 to 1919.",
@@ -18766,26 +18744,48 @@ const unitData = {
           "caption": "The grand stone former Craiglockhart War Hospital in Edinburgh, where Dr W. H. R. Rivers pioneered 'talking cures' for WWI officers suffering from shell shock, including poet Wilfred Owen (CC BY-SA)."
         },
         {
-          "id": "aqa_health_people_l14_source_c",
-          "letter": "C",
+          "id": "aqa_health_people_l14_source_b",
+          "letter": "B",
           "title": "Sir Archibald McIndoe Operating at East Grinstead (Anna Zinkeisen, 1944)",
           "type": "image",
           "provenance": "Official British War Artist oil painting by Anna Zinkeisen commissioned in 1944 (Imperial War Museum, ART LD 6001).",
           "citation": "Official British War Artist oil painting by Anna Zinkeisen commissioned in 1944 (Imperial War Museum, ART LD 6001).",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "Looking closely at the green caps, masks, gas-anaesthetic trolley, overhead shadowless lamp, and observing nurses behind glass in Anna Zinkeisen’s 1944 painting, what does Source C show about WWII reconstructive surgery—and how does her role as an official war artist affect what she depicts?",
+          "question": "Looking closely at the green caps, masks, gas-anaesthetic trolley, overhead shadowless lamp, and observing nurses behind glass in Anna Zinkeisen’s 1944 painting, what does Source B show about WWII reconstructive surgery—and how does her role as an official war artist affect what she depicts?",
           "model_answer": "Painted from direct hospital observation by a former wartime nurse, the canvas authentically documents modern aseptic teamwork, controlled gas anaesthesia, and Sir Archibald McIndoe’s pioneering skin-graft surgery for burned RAF pilots at East Grinstead. As an official War Artists’ Advisory Committee commission, however, its calm, orderly composition celebrates surgical skill rather than the long, painful months of patient recovery.",
           "context": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals.",
           "source_context": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals.",
           "teacher_notes": {
-            "source_context": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals. **Class Discussion:** Compare Source C (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?",
-            "class_discussion": "Compare Source C (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?"
+            "source_context": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals. **Class Discussion:** Compare Source B (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?",
+            "class_discussion": "Compare Source B (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?"
           },
           "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
           "src": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
           "image_alt": "1944 oil painting by Anna Zinkeisen depicting Sir Archibald McIndoe and his green-capped surgical team operating on a burned RAF pilot beneath a bright theatre lamp at East Grinstead",
           "caption": "Anna Zinkeisen, \"Archibald McIndoe Operating at Queen Victoria Plastic and Jaw Injury Centre, East Grinstead\" (1944; IWM ART LD 6001, Public Domain)."
+        },
+        {
+          "id": "aqa_health_people_l14_source_c",
+          "letter": "C",
+          "title": "Wilhelm Röntgen’s First Human X-Ray Radiograph (22 December 1895)",
+          "type": "image",
+          "provenance": "Original X-ray plate produced by German physicist Wilhelm Conrad Röntgen, Würzburg, 22 December 1895.",
+          "citation": "Original X-ray plate produced by German physicist Wilhelm Conrad Röntgen, Würzburg, 22 December 1895.",
+          "question_badge": "Science & Technology",
+          "question_type": "Science & Technology",
+          "question": "Why did Source C cause an immediate global sensation across British hospitals in 1896?",
+          "model_answer": "For the first time in history, Source C showed living bones and metal (the wedding ring) clearly through intact skin, allowing hospitals within months—and mobile WWI vans by 1914—to pinpoint bullets and fractures without painful blind probing.",
+          "context": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements.",
+          "source_context": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements.",
+          "teacher_notes": {
+            "source_context": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements. **Class Discussion:** How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?",
+            "class_discussion": "How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?"
+          },
+          "image": "/images/aqa_health_people/l14_s1_rontgen_first_xray.jpg",
+          "src": "/images/aqa_health_people/l14_s1_rontgen_first_xray.jpg",
+          "image_alt": "1895 glass photographic X-ray radiograph showing the skeletal hand bones and wedding ring of Anna Bertha Rontgen",
+          "caption": "Wilhelm Röntgen’s historic 1895 X-ray radiograph of his wife Anna Bertha’s hand and wedding ring—allowing doctors to see inside living bodies without cutting (Public Domain)."
         },
         {
           "id": "aqa_health_people_l14_source_d",
@@ -19564,7 +19564,7 @@ const unitData = {
         "source_context": {
           "Source A": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements. Class Discussion: How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?",
           "Source B": "Sadly, treatment remained unequal: officers at Craiglockhart received humane therapy, while hundreds of ordinary private soldiers were still court-martialled or treated harshly early in the war. Class Discussion: Why was society so much slower to understand invisible mental wounds like shell shock than physical shrapnel injuries?",
-          "Source C": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals. Class Discussion: Compare Source C (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?",
+          "Source C": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals. Class Discussion: Compare Source B (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?",
           "Source D": "Precision scanners and linear accelerators save thousands of lives every year—yet also drive up modern NHS equipment budgets dramatically. Class Discussion: What new challenge does ultra-expensive machinery like Source D create for a tax-funded health service like the NHS?",
           "Source E": "Over 600 severely burned Allied airmen joined the Guinea Pig Club, proving holistic mental and physical rehabilitation worked together. Class Discussion: How did WWII aircraft technology create brand-new injuries that pushed McIndoe beyond even Gillies’s WWI methods?"
         }
@@ -20148,13 +20148,36 @@ const unitData = {
         {
           "id": "aqa_health_people_l15_source_d",
           "letter": "D",
+          "title": "A Country Host Mother Recalls Wartime Evacuees Arriving in September 1939",
+          "type": "text",
+          "provenance": "Adapted from a Women’s Voluntary Service (WVS) host-family recollection recorded during the 1939 evacuation.",
+          "citation": "Adapted from a Women’s Voluntary Service (WVS) host-family recollection recorded during the 1939 evacuation.",
+          "question_badge": "Eyewitness Evidence",
+          "question_type": "Eyewitness Evidence",
+          "question": "How does Source D explain why wartime evacuation changed middle-class attitudes towards state welfare?",
+          "model_answer": "Source D shows comfortable rural middle-class families confronting inner-city malnutrition, untreated sores, and poor clothing inside their own homes for the first time, shattering complacency and building cross-class support for universal welfare.",
+          "context": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view.",
+          "source_context": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view.",
+          "teacher_notes": {
+            "source_context": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view. **Class Discussion:** How did evacuation reinforce the exact same lesson that Booth and Rowntree had tried to prove forty years earlier?",
+            "class_discussion": "How did evacuation reinforce the exact same lesson that Booth and Rowntree had tried to prove forty years earlier?"
+          },
+          "quote": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
+          "text": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
+          "content": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_15_sD.mp3",
+          "studio_voice_label": "A Country Host Mother Recalls Wa…"
+        },
+        {
+          "id": "aqa_health_people_l15_source_e",
+          "letter": "E",
           "title": "Sir William Beveridge Preparing His Broadcast at Oxford (1943)",
           "type": "image",
           "provenance": "Official Ministry of Information photograph of Sir William Beveridge at Oxford, 1943 (Imperial War Museum, D 13008).",
           "citation": "Official Ministry of Information photograph of Sir William Beveridge at Oxford, 1943 (Imperial War Museum, D 13008).",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "Why did the British government distribute photographs like Source D and publish Beveridge’s report during the middle of WWII?",
+          "question": "Why did the British government distribute photographs like Source E and publish Beveridge’s report during the middle of WWII?",
           "model_answer": "Publishing the Beveridge Report in December 1942—shortly after Britain’s victory at El Alamein—boosted wartime morale by showing tired civilians and soldiers that victory would bring a fairer Britain free from poverty and untreated disease.",
           "context": "Churchill initially worried Beveridge’s promises would cost too much in wartime, yet huge public enthusiasm made the Five Giants impossible to ignore.",
           "source_context": "Churchill initially worried Beveridge’s promises would cost too much in wartime, yet huge public enthusiasm made the Five Giants impossible to ignore.",
@@ -20166,29 +20189,6 @@ const unitData = {
           "src": "/images/aqa_health_people/l15_s4_beveridge_study_1943.jpg",
           "image_alt": "1943 Imperial War Museum photograph of Sir William Beveridge seated at his desk in University College Oxford holding notes for his report",
           "caption": "Sir William Beveridge at University College, Oxford (1943)—his December 1942 report sold 600,000 copies and defined Britain’s post-war Welfare State (IWM D 13008, Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l15_source_e",
-          "letter": "E",
-          "title": "A Country Host Mother Recalls Wartime Evacuees Arriving in September 1939",
-          "type": "text",
-          "provenance": "Adapted from a Women’s Voluntary Service (WVS) host-family recollection recorded during the 1939 evacuation.",
-          "citation": "Adapted from a Women’s Voluntary Service (WVS) host-family recollection recorded during the 1939 evacuation.",
-          "question_badge": "Eyewitness Evidence",
-          "question_type": "Eyewitness Evidence",
-          "question": "How does Source E explain why wartime evacuation changed middle-class attitudes towards state welfare?",
-          "model_answer": "Source E shows comfortable rural middle-class families confronting inner-city malnutrition, untreated sores, and poor clothing inside their own homes for the first time, shattering complacency and building cross-class support for universal welfare.",
-          "context": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view.",
-          "source_context": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view.",
-          "teacher_notes": {
-            "source_context": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view. **Class Discussion:** How did evacuation reinforce the exact same lesson that Booth and Rowntree had tried to prove forty years earlier?",
-            "class_discussion": "How did evacuation reinforce the exact same lesson that Booth and Rowntree had tried to prove forty years earlier?"
-          },
-          "quote": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
-          "text": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
-          "content": "When the train from London emptied onto our village platform, I could scarcely believe my eyes. Little children of eight wore torn plimsolls with no socks, pale thin faces, sores around their mouths, and hair crawling with nits. Until that morning, we comfortable country folk had no idea such misery still existed in twentieth-century Britain.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_15_sE.mp3",
-          "studio_voice_label": "A Country Host Mother Recalls Wa…"
         }
       ],
       "vocab": [
@@ -21511,6 +21511,29 @@ const unitData = {
         {
           "id": "aqa_health_people_l16_source_c",
           "letter": "C",
+          "title": "British Medical Association Leader Attacks Bevan’s NHS Plan (February 1948)",
+          "type": "text",
+          "provenance": "Adapted from public campaign statements issued by the British Medical Association (BMA) before its February 1948 doctors’ ballot.",
+          "citation": "Adapted from public campaign statements issued by the British Medical Association (BMA) before its February 1948 doctors’ ballot.",
+          "question_badge": "BMA Opposition",
+          "question_type": "BMA Opposition",
+          "question": "Why did 90% of British doctors initially vote against the NHS in February 1948 according to Source C?",
+          "model_answer": "Source C reveals that BMA leaders feared losing their financial independence and clinical freedom under state control—painting Bevan as a \"Whitehall dictator\" until his compromises on private beds and GP contracts reassured them.",
+          "context": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948.",
+          "source_context": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948.",
+          "teacher_notes": {
+            "source_context": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948. **Class Discussion:** Were BMA doctors mainly protecting patient freedom in Source C, or mainly protecting their own private incomes?",
+            "class_discussion": "Were BMA doctors mainly protecting patient freedom in Source C, or mainly protecting their own private incomes?"
+          },
+          "quote": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
+          "text": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
+          "content": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
+          "studio_audio": "/audio/sources/aqa_health_people/lesson_16_sC.mp3",
+          "studio_voice_label": "British Medical Association Lead…"
+        },
+        {
+          "id": "aqa_health_people_l16_source_d",
+          "letter": "D",
           "title": "1948 Cigarette Advertisement: \"More Doctors Smoke Camels Than Any Other Cigarette\"",
           "type": "image",
           "provenance": "Commercial magazine advertisement published by R. J. Reynolds Tobacco Company, 1948.",
@@ -21529,29 +21552,6 @@ const unitData = {
           "src": "/images/aqa_health_people/l16_s3_cigarette_ad_1948.jpg",
           "image_alt": "1948 Camel cigarette magazine advertisement showing a smiling man in a suit and tie with a T-Zone graphic over his mouth and throat, a ballet star testimonial, and a bottom banner reading More Doctors Smoke Camels Than Any Other Cigarette",
           "caption": "1948 Camel advertisement pairing a 'T-Zone' taste-and-throat pitch and celebrity endorsement with a survey banner claiming 'More Doctors Smoke Camels Than Any Other Cigarette'—two years before Richard Doll linked smoking to lung cancer (Public Domain)."
-        },
-        {
-          "id": "aqa_health_people_l16_source_d",
-          "letter": "D",
-          "title": "British Medical Association Leader Attacks Bevan’s NHS Plan (February 1948)",
-          "type": "text",
-          "provenance": "Adapted from public campaign statements issued by the British Medical Association (BMA) before its February 1948 doctors’ ballot.",
-          "citation": "Adapted from public campaign statements issued by the British Medical Association (BMA) before its February 1948 doctors’ ballot.",
-          "question_badge": "BMA Opposition",
-          "question_type": "BMA Opposition",
-          "question": "Why did 90% of British doctors initially vote against the NHS in February 1948 according to Source D?",
-          "model_answer": "Source D reveals that BMA leaders feared losing their financial independence and clinical freedom under state control—painting Bevan as a \"Whitehall dictator\" until his compromises on private beds and GP contracts reassured them.",
-          "context": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948.",
-          "source_context": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948.",
-          "teacher_notes": {
-            "source_context": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948. **Class Discussion:** Were BMA doctors mainly protecting patient freedom in Source D, or mainly protecting their own private incomes?",
-            "class_discussion": "Were BMA doctors mainly protecting patient freedom in Source D, or mainly protecting their own private incomes?"
-          },
-          "quote": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
-          "text": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
-          "content": "Mr Bevan demands that Britain’s independent family doctors surrender their practices to become obedient salaried servants of a Whitehall ministry. Under such bureaucratic dictatorship, patients will lose personal choice and the proud clinical freedom of British medicine will be destroyed.",
-          "studio_audio": "/audio/sources/aqa_health_people/lesson_16_sD.mp3",
-          "studio_voice_label": "British Medical Association Lead…"
         },
         {
           "id": "aqa_health_people_l16_source_e",
@@ -22385,7 +22385,7 @@ const unitData = {
           "Source A": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS. Class Discussion: Did Bevan betray socialist principles by letting consultants keep private beds, or was compromise essential to save the NHS?",
           "Source B": "Unexpectedly high demand for free spectacles and dentures led Labour Chancellor Hugh Gaitskell to introduce modest NHS charges in 1951. Class Discussion: Why do ordinary objects like Source B often tell historians more about working-class life than parliamentary speeches alone?",
           "Source C": "In 1948 over 80% of British men smoked, and tobacco taxes raised huge Treasury revenue—delaying Britain’s full indoor smoking ban until 2007. Class Discussion: Why did British governments hesitate for over fifty years between Richard Doll’s 1950 discovery and the 2007 indoor smoking ban?",
-          "Source D": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948. Class Discussion: Were BMA doctors mainly protecting patient freedom in Source D, or mainly protecting their own private incomes?",
+          "Source D": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948. Class Discussion: Were BMA doctors mainly protecting patient freedom in Source C, or mainly protecting their own private incomes?",
           "Source E": "Standing directly across the River Thames from the Houses of Parliament, St Thomas’ remains a visual reminder of the link between government and public health. Class Discussion: If a medieval monk from 1150 walked into St Thomas’ Hospital today, what would shock him most?"
         }
       },

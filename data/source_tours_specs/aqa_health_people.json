@@ -18,7 +18,7 @@
         {
           "id": "b1",
           "label": "1. Roman Sage Enthroned",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 44,
           "text": "Look at the central golden panel: ancient Roman doctor Claudius Galen sits like an academic king, raising one teaching finger."
@@ -46,7 +46,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_health_people_l1_source_b"
+        "aqa_health_people_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_s2_vein_man_ketham.jpg"
@@ -68,7 +68,7 @@
         {
           "id": "b2",
           "label": "2. Foot & Ankle Boxes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 82,
           "text": "Bottom text panels even match thigh and heel veins to kidney pain or childbirth ailments—every symptom explained solely by excess blood."
@@ -100,7 +100,7 @@
         {
           "id": "b1",
           "label": "1. Sacred Scenes Above",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 22,
           "text": "Top arched compartments place the Virgin Mary and Christ child directly above the operating ward, tying physical healing to Christian prayer."
@@ -128,7 +128,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_health_people_l2_source_b"
+        "aqa_health_people_l2_source_c"
       ],
       "matchImageSubstrings": [
         "l02_s2_wound_man_1491.jpg"
@@ -142,7 +142,7 @@
         {
           "id": "b1",
           "label": "1. Steel in Skull & Chest",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 26,
           "text": "Look up at the poor diagram figure’s head and ribcage—skewered simultaneously by a curved sabre, broad dagger, hammer, and iron spearhead."
@@ -182,7 +182,7 @@
         {
           "id": "b1",
           "label": "1. Altar Inside the Ward",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 32,
           "text": "Right between narrow stone pillars stands a crucifix altar—proving medieval hospitals prioritised comforting the dying soul beside physical rest."
@@ -210,7 +210,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_health_people_l3_source_b"
+        "aqa_health_people_l3_source_c"
       ],
       "matchImageSubstrings": [
         "l03_s2_canterbury_water_tower.jpg"
@@ -224,7 +224,7 @@
         {
           "id": "b1",
           "label": "1. Upper Lead Cistern House",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 38,
           "text": "Look up to that flint-and-stone octagonal upper chamber—once holding clean spring water piped inside lead conduits from springs a mile north."
@@ -265,7 +265,7 @@
         {
           "id": "b1",
           "label": "1. Skull Banner & Clergy",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 40,
           "originY": 36,
           "text": "Beneath heavy swirling plague clouds rises a solemn black skull-and-cross banner as priests lift holy water toward dying streets below."
@@ -355,7 +355,7 @@
         {
           "id": "b2",
           "label": "2. Large Open Book Behind",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 14,
           "originY": 44,
           "text": "Against shadows to the left sits his giant illustrated anatomical ledger—testing antique Roman descriptions brutally against fresh human muscle and bone."
@@ -375,7 +375,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_health_people_l5_source_a"
+        "aqa_health_people_l5_source_b"
       ],
       "matchImageSubstrings": [
         "l05_s1_vesalius_fabrica_frontispiece.jpg"
@@ -397,7 +397,7 @@
         {
           "id": "b2",
           "label": "2. Shaved Ape & Hound",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 78,
           "text": "Down at opposite bottom corners wait a monkey on the left and a dog on the right—clever visual mockery of Galen’s animal-only dissections."
@@ -430,7 +430,7 @@
         {
           "id": "b1",
           "label": "1. Fallen in Timber Streets",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 68,
           "text": "Outside shuttered wooden shopfronts in the right foreground lie stricken Londoners—capturing panic when parishes shut whole infected families inside homes."
@@ -459,7 +459,7 @@
       "voiceKey": "male_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_health_people_l6_source_a"
+        "aqa_health_people_l6_source_c"
       ],
       "matchImageSubstrings": [
         "l06_s1_great_plague_broadside.jpg"
@@ -473,7 +473,7 @@
         {
           "id": "b1",
           "label": "1. Guards & Boats Flee",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 20,
           "text": "Along the top strip, halberd watchmen stand outside boarded houses before crowded rowing boats choke the Thames in panicked upper-class flight."
@@ -481,7 +481,7 @@
         {
           "id": "b2",
           "label": "2. Coffins & Open Pits",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 76,
           "text": "Lower panels move relentlessly from street coffin-bearers to wide open parish trenches dug rapidly beside suburban steeples as funerals stopped."
@@ -541,7 +541,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_health_people_l7_source_b"
+        "aqa_health_people_l7_source_c"
       ],
       "matchImageSubstrings": [
         "l07_s3_resurrection_men.jpg"
@@ -555,7 +555,7 @@
         {
           "id": "b1",
           "label": "1. Tricorn & Shovel Stick",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 52,
           "text": "Look into the scowling buttoned coat and tricorn hat of the seated man resting his hands tightly round a rough churchyard digger’s staff."
@@ -563,7 +563,7 @@
         {
           "id": "b2",
           "label": "2. Watchful Accomplice",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 78,
           "originY": 46,
           "text": "Beside the stone doorway leans a smirking younger partner in plaid scarf, hands buried deep inside pockets waiting for midnight darkness."
@@ -623,7 +623,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_health_people_l8_source_c"
+        "aqa_health_people_l8_source_d"
       ],
       "matchImageSubstrings": [
         "l08_s3_antivax_satire.jpg"
@@ -637,7 +637,7 @@
         {
           "id": "b1",
           "label": "1. Blood-Stained Lancet Men",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 20,
           "originY": 44,
           "text": "Look left as furious smallpox inoculators flee holding giant dripping knives crying “We shall all be starved” because Jenner’s method threatened their fees."
@@ -645,7 +645,7 @@
         {
           "id": "b2",
           "label": "2. Jenner Crowned With Laurel",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 38,
           "text": "To the right stands dignified Dr Jenner holding a tiny cowpox lancet beneath an angel’s laurel wreath while blistered victims lie tragically across the grass."
@@ -727,7 +727,7 @@
         {
           "id": "b2",
           "label": "2. Open Casebook",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 72,
           "text": "Between crisp white cuffed sleeves rests an open bound notebook on a carved wooden table—emblem of disciplined scientific training."
@@ -767,7 +767,7 @@
         {
           "id": "b2",
           "label": "2. Eye at Brass Microscope",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 54,
           "text": "Bearded and skullcapped on the right, chemist Louis Pasteur peers calmly down brass lenses beneath belts, pulleys, and sterile culture jars."
@@ -841,7 +841,7 @@
         {
           "id": "b1",
           "label": "1. Dropping the Porcelain Cup",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 52,
           "text": "Look left at the fashionable Georgian lady recoiling in horror—spilling her hot tea from a shattered china saucer beside her brass lens."
@@ -869,7 +869,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_health_people_l11_source_c"
+        "aqa_health_people_l11_source_a"
       ],
       "matchImageSubstrings": [
         "l11_s3_broad_street_microscope.jpg"
@@ -883,7 +883,7 @@
         {
           "id": "b1",
           "label": "1. Title & 220x Lens",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 16,
           "text": "Examine the plain Victorian headline: “FROM WATER FROM PUMP IN BROAD ST GOLDEN SQUARE”, drawn carefully at two-hundred-and-twenty-times magnification."
@@ -891,7 +891,7 @@
         {
           "id": "b2",
           "label": "2. Sewage Organisms & Clusters",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 44,
           "text": "Inside the clear circular sample drift swimming ciliates marked a, tiny darting monads b, and dark clustered organic brown oval clumps labelled c."
@@ -965,7 +965,7 @@
         {
           "id": "b1",
           "label": "1. Pinching Nose From Boat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 38,
           "text": "Top-hatted chemist Michael Faraday leans over a Thames ferry pinching his nose with one hand while handing across his white visiting card."
@@ -973,7 +973,7 @@
         {
           "id": "b2",
           "label": "2. Filthy Father Thames",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 26,
           "originY": 64,
           "text": "Slime-covered Father Thames clutches a dripping basket staff amidst swollen animal carcasses floating past smoking riverfront gasworks and factory stacks."
@@ -1055,7 +1055,7 @@
         {
           "id": "b2",
           "label": "2. Clear Ring of Death",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 62,
           "text": "Across the lower golden agar, thriving yellow staphylococcus bacteria dots stop abruptly outside a gleaming clear halo—killed clean by mould juice."
@@ -1088,7 +1088,7 @@
         {
           "id": "b1",
           "label": "1. Veiled Nurse & Team",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 54,
           "text": "Under one harsh dangling conical lamp inside a wooden hut, white-veiled sisters and surgeons bend rapidly over a stretcher table."
@@ -1116,7 +1116,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_health_people_l14_source_c"
+        "aqa_health_people_l14_source_b"
       ],
       "matchImageSubstrings": [
         "l14_s3_mcindoe_east_grinstead.jpg"
@@ -1130,7 +1130,7 @@
         {
           "id": "b1",
           "label": "1. Masked Precision Under Lamp",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 62,
           "originY": 44,
           "text": "Under bright circular reflectors, green-capped Sir Archibald McIndoe operates steadily with masked surgical nurses while observers watch cleanly behind plate glass."
@@ -1213,7 +1213,7 @@
         {
           "id": "b1",
           "label": "1. Exhausted Comrades at Water",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 46,
           "text": "Under khaki tropical pith helmets, a strained British soldier props his bandaged, exhausted companion upright among tall reeds beside a dark river."
@@ -1253,7 +1253,7 @@
         {
           "id": "b1",
           "label": "1. Open Coal Fire & Boards",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 68,
           "text": "Spot that ornate cast-iron stove glowing beside polished floorboards—spotless voluntary-hospital cleanliness long before modern state antibiotics or central heating."
@@ -1281,7 +1281,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_health_people_l16_source_c"
+        "aqa_health_people_l16_source_d"
       ],
       "matchImageSubstrings": [
         "l16_s3_cigarette_ad_1948.jpg"
@@ -1295,7 +1295,7 @@
         {
           "id": "b1",
           "label": "1. T for Taste & Throat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 50,
           "text": "Look inside the emerald green medallion where a grinning model holds his cigarette beside glowing chalk slogans praising mildness in your T-Zone."
@@ -1303,7 +1303,7 @@
         {
           "id": "b2",
           "label": "2. Weaponising Medical Authority",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 90,
           "text": "Across the bold foot banner blares “MORE DOCTORS SMOKE CAMELS THAN ANY OTHER CIGARETTE”—backed by clever small print from skewed promotional mail surveys."

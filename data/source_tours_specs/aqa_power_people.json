@@ -48,12 +48,12 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_pp_l1_source_a"
+        "aqa_pp_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_s1_john_great_seal.jpg"
       ],
-      "title": "Double-Sided Wax Great Seal of King John (c.1200)",
+      "title": "Wax Great Seal of King John — Equestrian Side (c.1200)",
       "eyebrow": "GUIDED SOURCE TOUR • ROYAL ARCHIVE, LONDON",
       "image": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
       "credit": "Wax Impression of King John’s Great Seal • British Library (Public Domain)",
@@ -61,19 +61,19 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Crowned Judge Enthroned",
+          "label": "1. Armed King on Horseback",
           "scale": 2.0,
-          "originX": 26,
-          "originY": 48,
-          "text": "On the left obverse sits King John enthroned with sword raised and orb balanced—broadcasting unchecked feudal law across his realm."
+          "originX": 50,
+          "originY": 46,
+          "text": "Look closely at the brown beeswax impression: King John rides armed on horseback across England, projecting relentless warrior command over every baron."
         },
         {
           "id": "b2",
-          "label": "2. Armed Warlord Galloping",
-          "scale": 2.0,
-          "originX": 74,
-          "originY": 52,
-          "text": "Turn the disc right to find him charging on horseback in chainmail—reminding subjects why Bouvines defeat shattered his warrior reputation."
+          "label": "2. Parchment Tag & Royal Charter",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 74,
+          "text": "Notice the folded parchment strip running straight through the wax disc—securing this royal seal physically onto charters and binding every promise."
         },
         {
           "id": "b3",
@@ -90,7 +90,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_pp_l2_source_a"
+        "aqa_pp_l2_source_b"
       ],
       "matchImageSubstrings": [
         "l02_s1_articles_of_barons.jpg"
@@ -132,7 +132,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_pp_l4_source_a"
+        "aqa_pp_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_s1_richard_ii_mile_end.jpg"
@@ -221,27 +221,27 @@
       "matchImageSubstrings": [
         "l06_s1_charles_i_vandyck.jpg"
       ],
-      "title": "Anthony van Dyck: Triple Portrait of King Charles I (1635–36)",
-      "eyebrow": "GUIDED SOURCE TOUR • ROYAL STUDIO PROPAGANDA, 1635",
+      "title": "Anthony van Dyck: King Charles I in Robes of State (1636)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL PORTRAITURE, 1636",
       "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
-      "credit": "Anthony van Dyck, Charles I in Three Positions (1635–36) • Royal Collection Trust (Public Domain)",
+      "credit": "Anthony van Dyck, Charles I in Robes of State (1636) • Royal Collection Trust (Public Domain)",
       "styleSuffix": "speaking with poised art-historical insight",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Unbroken Gaze at Subjects",
+          "label": "1. Ermine Robes & Garter Collar",
           "scale": 2.0,
           "originX": 50,
-          "originY": 44,
-          "text": "Fix on the central full-face stare draped in rich Garter lace—commissioned midway through eleven years without Parliament to broadcast serene Divine Right."
+          "originY": 36,
+          "text": "Fix on Charles I standing aloof in green velvet, white ermine, and the gold Garter collar—commissioned during eleven years without Parliament to radiate serene Divine Right."
         },
         {
           "id": "b2",
-          "label": "2. Sculptural Royal Profile",
+          "label": "2. Crown, Orb & Classical Column",
           "scale": 1.95,
-          "originX": 20,
-          "originY": 46,
-          "text": "Notice how three viewpoints turn a short king into Roman imperial majesty for Bernini’s marble bust—completely masking fierce anger over inland Ship Money."
+          "originX": 84,
+          "originY": 44,
+          "text": "Look right beside his resting hand where the royal crown and orb sit beneath a towering stone column—completely masking fierce gentry anger over Ship Money."
         },
         {
           "id": "b3",
@@ -258,7 +258,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_pp_l7_source_b"
+        "aqa_pp_l7_source_e"
       ],
       "matchImageSubstrings": [
         "l07_s2_death_warrant_1649.jpg"
@@ -342,7 +342,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_pp_l8_source_c"
+        "aqa_pp_l8_source_d"
       ],
       "matchImageSubstrings": [
         "l08_s5_treaty_of_paris_1783.jpg"
@@ -384,7 +384,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_pp_l9_source_a"
+        "aqa_pp_l9_source_b"
       ],
       "matchImageSubstrings": [
         "l09_s1_peterloo_dreadful_scene.jpg"
@@ -401,12 +401,12 @@
           "scale": 2.05,
           "originX": 52,
           "originY": 52,
-          "text": "Look right at mounted yeomanry horsemen hacking downward with raised sabres through dense unarmed crowds clutching Liberty or Death standards."
+          "text": "Look right at mounted yeomanry horsemen hacking downward with raised sabres through dense unarmed crowds clutching Universal Suffrage and Liberty standards."
         },
         {
           "id": "b2",
           "label": "2. Women & Children Trampled",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 72,
           "text": "Down near the foreground corner, women in pale Sunday dresses shield fallen neighbours—highlighting peaceful family protest betrayed by panicked magistrates."
@@ -426,7 +426,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_pp_l10_source_b"
+        "aqa_pp_l10_source_d"
       ],
       "matchImageSubstrings": [
         "l10_s2_kennington_daguerreotype.jpg"
@@ -468,7 +468,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_pp_l11_source_a"
+        "aqa_pp_l11_source_b"
       ],
       "matchImageSubstrings": [
         "l11_s1_sugar_boycott_1792.jpg"
@@ -510,7 +510,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_pp_l12_source_a"
+        "aqa_pp_l12_source_b"
       ],
       "matchImageSubstrings": [
         "l12_s1_tolpuddle_martyrs_portraits.jpg"
@@ -594,7 +594,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_pp_l13_source_b"
+        "aqa_pp_l13_source_d"
       ],
       "matchImageSubstrings": [
         "l13_s2_wspu_hunger_medal.jpg"
@@ -636,7 +636,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_pp_l16_source_a"
+        "aqa_pp_l16_source_b"
       ],
       "matchImageSubstrings": [
         "l16_s1_windrush_passenger_list.jpg"
@@ -770,7 +770,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "aqa_pp_l3_source_c"
+        "aqa_pp_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_s2_battle_of_evesham_ms.jpg"
@@ -1398,7 +1398,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "aqa_pp_l15_source_a"
+        "aqa_pp_l15_source_b"
       ],
       "matchImageSubstrings": [
         "l15_s4_lms_1926_medallion.jpg"

@@ -382,53 +382,53 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_pp_l1_source_a"
+        "aqa_pp_l1_source_b"
       ],
       "matchImageSubstrings": [
         "l01_s1_john_great_seal.jpg"
       ],
-      "title": "Double-Sided Wax Great Seal of King John (c.1200)",
+      "title": "Wax Great Seal of King John — Equestrian Side (c.1200)",
       "eyebrow": "GUIDED SOURCE TOUR • ROYAL ARCHIVE, LONDON",
       "image": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
       "audio": "/audio/source_tours/aqapp_l01_src_a.mp3",
       "credit": "Wax Impression of King John’s Great Seal • British Library (Public Domain)",
-      "durationSec": 31.7,
+      "durationSec": 30.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Crowned Judge Enthroned",
-          "startSec": 0,
-          "scale": 2,
-          "originX": 26,
-          "originY": 48,
-          "subtitle": "On the left obverse sits King John enthroned with sword raised and orb balanced—broadcasting unchecked feudal law across his realm."
+          "label": "1. Armed King on Horseback",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Look closely at the brown beeswax impression: King John rides armed on horseback across England, projecting relentless warrior command over every baron.",
+          "startSec": 0.0
         },
         {
           "id": "b2",
-          "label": "2. Armed Warlord Galloping",
-          "startSec": 9.8,
-          "scale": 2,
-          "originX": 74,
-          "originY": 52,
-          "subtitle": "Turn the disc right to find him charging on horseback in chainmail—reminding subjects why Bouvines defeat shattered his warrior reputation."
+          "label": "2. Parchment Tag & Royal Charter",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "Notice the folded parchment strip running straight through the wax disc—securing this royal seal physically onto charters and binding every promise.",
+          "startSec": 10.5
         },
         {
           "id": "b3",
           "label": "3. Seal Means Binding Law",
-          "startSec": 19.7,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Because royal ink needed this beeswax impression to carry legal force, barons had to wrench John’s own Great Seal onto parchment in 1215."
+          "subtitle": "Because royal ink needed this beeswax impression to carry legal force, barons had to wrench John’s own Great Seal onto parchment in 1215.",
+          "startSec": 20.35
         }
       ],
-      "audioHash": "000460602637"
+      "audioHash": "064f6bcb7b78"
     },
     "aqapp_l02_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_pp_l2_source_a"
+        "aqa_pp_l2_source_b"
       ],
       "matchImageSubstrings": [
         "l02_s1_articles_of_barons.jpg"
@@ -474,7 +474,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_pp_l4_source_a"
+        "aqa_pp_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_s1_richard_ii_mile_end.jpg"
@@ -571,48 +571,48 @@
       "matchImageSubstrings": [
         "l06_s1_charles_i_vandyck.jpg"
       ],
-      "title": "Anthony van Dyck: Triple Portrait of King Charles I (1635–36)",
-      "eyebrow": "GUIDED SOURCE TOUR • ROYAL STUDIO PROPAGANDA, 1635",
+      "title": "Anthony van Dyck: King Charles I in Robes of State (1636)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL PORTRAITURE, 1636",
       "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
       "audio": "/audio/source_tours/aqapp_l06_src_a.mp3",
-      "credit": "Anthony van Dyck, Charles I in Three Positions (1635–36) • Royal Collection Trust (Public Domain)",
-      "durationSec": 36.5,
+      "credit": "Anthony van Dyck, Charles I in Robes of State (1636) • Royal Collection Trust (Public Domain)",
+      "durationSec": 34.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Unbroken Gaze at Subjects",
-          "startSec": 0,
-          "scale": 2,
+          "label": "1. Ermine Robes & Garter Collar",
+          "scale": 2.0,
           "originX": 50,
-          "originY": 44,
-          "subtitle": "Fix on the central full-face stare draped in rich Garter lace—commissioned midway through eleven years without Parliament to broadcast serene Divine Right."
+          "originY": 36,
+          "subtitle": "Fix on Charles I standing aloof in green velvet, white ermine, and the gold Garter collar—commissioned during eleven years without Parliament to radiate serene Divine Right.",
+          "startSec": 0.0
         },
         {
           "id": "b2",
-          "label": "2. Sculptural Royal Profile",
-          "startSec": 12.1,
+          "label": "2. Crown, Orb & Classical Column",
           "scale": 1.95,
-          "originX": 20,
-          "originY": 46,
-          "subtitle": "Notice how three viewpoints turn a short king into Roman imperial majesty for Bernini’s marble bust—completely masking fierce anger over inland Ship Money."
+          "originX": 84,
+          "originY": 44,
+          "subtitle": "Look right beside his resting hand where the royal crown and orb sit beneath a towering stone column—completely masking fierce gentry anger over Ship Money.",
+          "startSec": 12.4
         },
         {
           "id": "b3",
           "label": "3. Splendour Before Collapse",
-          "startSec": 24.8,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Behind gilded silk collars lay bankrupt treasuries, Archbishop Laud’s altars, and Scottish war that pulled Charles inside Parliament’s 1640 trap."
+          "subtitle": "Behind gilded silk collars lay bankrupt treasuries, Archbishop Laud’s altars, and Scottish war that pulled Charles inside Parliament’s 1640 trap.",
+          "startSec": 22.91
         }
       ],
-      "audioHash": "8382380b2b7e"
+      "audioHash": "eab59c73ca9b"
     },
     "aqapp_l07_src_b": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_pp_l7_source_b"
+        "aqa_pp_l7_source_e"
       ],
       "matchImageSubstrings": [
         "l07_s2_death_warrant_1649.jpg"
@@ -704,7 +704,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_pp_l8_source_c"
+        "aqa_pp_l8_source_d"
       ],
       "matchImageSubstrings": [
         "l08_s5_treaty_of_paris_1783.jpg"
@@ -750,7 +750,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_pp_l9_source_a"
+        "aqa_pp_l9_source_b"
       ],
       "matchImageSubstrings": [
         "l09_s1_peterloo_dreadful_scene.jpg"
@@ -760,43 +760,43 @@
       "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
       "audio": "/audio/source_tours/aqapp_l09_src_a.mp3",
       "credit": "Contemporary London Engraving of Peterloo (1819) • British Museum / People’s History Museum (Public Domain)",
-      "durationSec": 35.3,
+      "durationSec": 32.1,
       "beats": [
         {
           "id": "b1",
           "label": "1. Raised Swords on Crowds",
-          "startSec": 0,
           "scale": 2.05,
           "originX": 52,
           "originY": 52,
-          "subtitle": "Look right at mounted yeomanry horsemen hacking downward with raised sabres through dense unarmed crowds clutching Liberty or Death standards."
+          "subtitle": "Look right at mounted yeomanry horsemen hacking downward with raised sabres through dense unarmed crowds clutching Universal Suffrage and Liberty standards.",
+          "startSec": 0.0
         },
         {
           "id": "b2",
           "label": "2. Women & Children Trampled",
-          "startSec": 11.5,
           "scale": 2,
           "originX": 28,
           "originY": 72,
-          "subtitle": "Down near the foreground corner, women in pale Sunday dresses shield fallen neighbours—highlighting peaceful family protest betrayed by panicked magistrates."
+          "subtitle": "Down near the foreground corner, women in pale Sunday dresses shield fallen neighbours—highlighting peaceful family protest betrayed by panicked magistrates.",
+          "startSec": 10.09
         },
         {
           "id": "b3",
           "label": "3. Backlash Built 1832 Reform",
-          "startSec": 23,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Though Tory ministers passed the repressive Six Acts after Peterloo, national revulsion swelled the Political Unions driving 1832’s Reform Act."
+          "subtitle": "Though Tory ministers passed the repressive Six Acts after Peterloo, national revulsion swelled the Political Unions driving 1832’s Reform Act.",
+          "startSec": 20.59
         }
       ],
-      "audioHash": "4a52ed06f1d7"
+      "audioHash": "129af4bd8bbb"
     },
     "aqapp_l10_src_b": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_pp_l10_source_b"
+        "aqa_pp_l10_source_d"
       ],
       "matchImageSubstrings": [
         "l10_s2_kennington_daguerreotype.jpg"
@@ -842,7 +842,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_pp_l11_source_a"
+        "aqa_pp_l11_source_b"
       ],
       "matchImageSubstrings": [
         "l11_s1_sugar_boycott_1792.jpg"
@@ -888,7 +888,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_pp_l12_source_a"
+        "aqa_pp_l12_source_b"
       ],
       "matchImageSubstrings": [
         "l12_s1_tolpuddle_martyrs_portraits.jpg"
@@ -980,7 +980,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_pp_l13_source_b"
+        "aqa_pp_l13_source_d"
       ],
       "matchImageSubstrings": [
         "l13_s2_wspu_hunger_medal.jpg"
@@ -1026,7 +1026,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_pp_l16_source_a"
+        "aqa_pp_l16_source_b"
       ],
       "matchImageSubstrings": [
         "l16_s1_windrush_passenger_list.jpg"
@@ -1170,7 +1170,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
       "matchSourceIds": [
-        "aqa_pp_l3_source_c"
+        "aqa_pp_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_s2_battle_of_evesham_ms.jpg"
@@ -1841,7 +1841,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
-        "aqa_pp_l15_source_a"
+        "aqa_pp_l15_source_b"
       ],
       "matchImageSubstrings": [
         "l15_s4_lms_1926_medallion.jpg"
