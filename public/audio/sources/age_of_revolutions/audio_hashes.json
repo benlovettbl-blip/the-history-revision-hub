@@ -176,41 +176,6 @@
       "badge": "Official Programme of Women’s Su…",
       "updatedAt": "2026-12-12T21:51:07.800Z"
     },
-    "l6_militancy_martyrdom_backlash_sA": {
-      "hash": "4c3324f72eab11be",
-      "bytes": 55244,
-      "voiceKey": "female_historian",
-      "badge": "Punch Jokes About Edith Garrud’s…",
-      "updatedAt": "2026-12-12T21:51:12.928Z"
-    },
-    "l6_militancy_martyrdom_backlash_sB": {
-      "hash": "0fdc1e5a0c7b5dc3",
-      "bytes": 82124,
-      "voiceKey": "female_historian",
-      "badge": "Lady Constance Lytton on Disguis…",
-      "updatedAt": "2026-12-12T21:51:12.067Z"
-    },
-    "l6_militancy_martyrdom_backlash_sC": {
-      "hash": "134ea04f53d0073e",
-      "bytes": 111596,
-      "voiceKey": "female_historian",
-      "badge": "National League for Opposing Wom…",
-      "updatedAt": "2026-12-15T16:32:11.657Z"
-    },
-    "l6_militancy_martyrdom_backlash_sD": {
-      "hash": "5a1e63a318a6b9b3",
-      "bytes": 61004,
-      "voiceKey": "male_historian",
-      "badge": "Emily Wilding Davison on the Eps…",
-      "updatedAt": "2026-12-12T21:51:02.222Z"
-    },
-    "l6_militancy_martyrdom_backlash_sE": {
-      "hash": "7c03aa51dfaa28e8",
-      "bytes": 69548,
-      "voiceKey": "female_historian",
-      "badge": "MPs Debate the Cat and Mouse Bil…",
-      "updatedAt": "2026-12-12T21:51:30.101Z"
-    },
     "l7_war_1918_and_equal_vote_sA": {
       "hash": "d1267b4f33225dda",
       "bytes": 85196,
@@ -245,6 +210,41 @@
       "voiceKey": "female_historian",
       "badge": "Reacting to the Equal Franchise…",
       "updatedAt": "2026-12-12T21:51:33.105Z"
+    },
+    "l6_militancy_martyrdom_backlash_sA": {
+      "hash": "4c3324f72eab11be",
+      "bytes": 55244,
+      "voiceKey": "female_historian",
+      "badge": "Punch Jokes About Edith Garrud’s…",
+      "updatedAt": "2026-12-12T21:51:12.928Z"
+    },
+    "l6_militancy_martyrdom_backlash_sB": {
+      "hash": "0fdc1e5a0c7b5dc3",
+      "bytes": 82124,
+      "voiceKey": "female_historian",
+      "badge": "Lady Constance Lytton on Disguis…",
+      "updatedAt": "2026-12-12T21:51:12.067Z"
+    },
+    "l6_militancy_martyrdom_backlash_sC": {
+      "hash": "5a1e63a318a6b9b3",
+      "bytes": 61004,
+      "voiceKey": "male_historian",
+      "badge": "Emily Wilding Davison on the Eps…",
+      "updatedAt": "2026-12-12T21:51:02.222Z"
+    },
+    "l6_militancy_martyrdom_backlash_sD": {
+      "hash": "134ea04f53d0073e",
+      "bytes": 111596,
+      "voiceKey": "female_historian",
+      "badge": "National League for Opposing Wom…",
+      "updatedAt": "2026-12-15T16:32:11.657Z"
+    },
+    "l6_militancy_martyrdom_backlash_sE": {
+      "hash": "7c03aa51dfaa28e8",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "MPs Debate the Cat and Mouse Bil…",
+      "updatedAt": "2026-12-12T21:51:30.101Z"
     }
   }
 }

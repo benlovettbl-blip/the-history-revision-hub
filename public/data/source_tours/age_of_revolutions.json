@@ -1456,7 +1456,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:36)",
       "matchSourceIds": [
-        "l1_fall_of_old_regime_src_c"
+        "l1_fall_of_old_regime_src_d"
       ],
       "matchImageSubstrings": [
         "l01_src_c_declaration_rights_1789"
@@ -1596,7 +1596,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:39)",
       "matchSourceIds": [
-        "l2_liberty_equality_or_terror_src_d"
+        "l2_liberty_equality_or_terror_src_e"
       ],
       "matchImageSubstrings": [
         "l02_src_d_toussaint_louverture"
@@ -1736,7 +1736,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
-        "l3_napoleon_bonaparte_src_e"
+        "l3_napoleon_bonaparte_src_c"
       ],
       "matchImageSubstrings": [
         "l03_src_e_trafalgar_turner_1822"
@@ -2109,7 +2109,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:32)",
       "matchSourceIds": [
-        "l6_militancy_martyrdom_backlash_src_b"
+        "l6_militancy_martyrdom_backlash_src_c"
       ],
       "matchImageSubstrings": [
         "l06_src_b_emily_davison_derby_1913"
@@ -2248,7 +2248,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:33)",
       "matchSourceIds": [
-        "l7_war_1918_and_equal_vote_src_c"
+        "l7_war_1918_and_equal_vote_src_b"
       ],
       "matchImageSubstrings": [
         "l07_src_c_sylvia_pankhurst_1909"

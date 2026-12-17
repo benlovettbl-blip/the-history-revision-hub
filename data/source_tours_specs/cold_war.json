@@ -34,7 +34,7 @@
         {
           "id": "b3",
           "label": "3. The Last Warm Embrace",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 64,
           "text": "Look at Sylvashko’s bandaged finger and combat medal as their hands clasp. Once Hitler fell days later, rival capitalist and communist visions turned allies into enemies."
@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cw_l1_src_b"
+        "cw_l1_src_a"
       ],
       "matchImageSubstrings": [
         "vladimir_lenin_speech_1920.jpg"
@@ -238,7 +238,7 @@
         {
           "id": "b3",
           "label": "3. Stalin Holds the Ground",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 71,
           "originY": 52,
           "text": "On the right, Stalin smiles calmly in his greatcoat and boots. With Red Army tanks already standing across Poland, promises made at Yalta soon unravelled."
@@ -318,7 +318,7 @@
         {
           "id": "b3",
           "label": "3. Bound for the Iron Curtain Speech",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 75,
           "text": "Below the railing hangs the Capitol badge of the Baltimore and Ohio Special. Next afternoon in Fulton, Churchill declared an Iron Curtain had split Europe."
@@ -344,7 +344,7 @@
         {
           "id": "b1",
           "label": "1. Meet the Candy Bomber",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 33,
           "originY": 48,
           "text": "Seated on an iron barracks cot in 1948, American transport pilot Lieutenant Gail Halvorsen smiles in khaki uniform—known to Berlin children as Uncle Wiggly Wings."
@@ -440,7 +440,7 @@
         {
           "id": "b3",
           "label": "3. Tested by Khrushchev",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 40,
           "text": "Notice the fine tension lines around his eyes. Judging young Kennedy inexperienced, Khrushchev gambled on sneaking Soviet nuclear missiles ninety miles from Florida."
@@ -554,7 +554,7 @@
         {
           "id": "b2",
           "label": "2. Wing Collar in Paris",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 70,
           "text": "Notice his crisp white wing collar, dark tie, and Western overcoat. After World War One, he petitioned Allied leaders at Versailles for Vietnamese self-rule."
@@ -574,7 +574,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cw_l5_src_d"
+        "cw_l5_src_c"
       ],
       "matchImageSubstrings": [
         "cu_chi_tunnel_rats_1967.jpg"
@@ -696,7 +696,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cw_l6_src_a"
+        "cw_l6_src_b"
       ],
       "matchImageSubstrings": [
         "checkpoint_charlie_tanks_1961.jpg"
@@ -818,7 +818,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cw_l7_src_b"
+        "cw_l7_src_d"
       ],
       "matchImageSubstrings": [
         "cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg"
@@ -875,7 +875,7 @@
         {
           "id": "b1",
           "label": "1. Marshal’s Uniform & Gold Star",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 63,
           "text": "Look first at Joseph Stalin’s grey military tunic and gleaming shoulder boards. Pinned over his heart hangs the single Gold Star of a Hero of Socialist Labour. Following the Soviet Union’s victory over Nazi Germany in 1945, state artists deliberately dressed Stalin as a conquering wartime marshal—reminding voters across ruined cities that the Communist Party alone had saved the homeland and earned their total loyalty."

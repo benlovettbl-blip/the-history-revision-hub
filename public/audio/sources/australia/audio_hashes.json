@@ -8,27 +8,6 @@
       "badge": "Anonymous Letter from a Female C…",
       "updatedAt": "2026-12-06T07:23:07.534Z"
     },
-    "lesson_3_sA": {
-      "hash": "545ae4675fb74a82",
-      "bytes": 142316,
-      "voiceKey": "male_historian",
-      "badge": "Woollarawarre Bennelong’s Letter…",
-      "updatedAt": "2026-12-06T07:23:08.070Z"
-    },
-    "lesson_3_sB": {
-      "hash": "513348236a6ace00",
-      "bytes": 105740,
-      "voiceKey": "male_historian",
-      "badge": "Surgeon John White's Journal on…",
-      "updatedAt": "2026-11-23T23:07:45.271Z"
-    },
-    "lesson_3_sE": {
-      "hash": "e64d2a73b0095320",
-      "bytes": 116972,
-      "voiceKey": "male_historian",
-      "badge": "Governor Philip Gidley King's Go…",
-      "updatedAt": "2026-11-23T23:07:45.724Z"
-    },
     "lesson_4_sD": {
       "hash": "0dcdbbaaed71fcef",
       "bytes": 138380,
@@ -71,13 +50,6 @@
       "badge": "Deposition of Convict Edward Whi…",
       "updatedAt": "2026-11-23T23:12:25.208Z"
     },
-    "lesson_3_sD": {
-      "hash": "c2599919de730e7d",
-      "bytes": 195020,
-      "voiceKey": "female_historian",
-      "badge": "Patyegarang’s Words in William D…",
-      "updatedAt": "2026-12-06T07:23:23.185Z"
-    },
     "lesson_1_sA": {
       "hash": "65b68e42e7c4456c",
       "bytes": 130988,
@@ -91,6 +63,34 @@
       "voiceKey": "female_historian",
       "badge": "Dharawal Oral History of the 177…",
       "updatedAt": "2026-12-06T07:23:21.736Z"
+    },
+    "lesson_3_sA": {
+      "hash": "513348236a6ace00",
+      "bytes": 105740,
+      "voiceKey": "male_historian",
+      "badge": "Surgeon John White's Journal on…",
+      "updatedAt": "2026-11-23T23:07:45.271Z"
+    },
+    "lesson_3_sB": {
+      "hash": "545ae4675fb74a82",
+      "bytes": 142316,
+      "voiceKey": "male_historian",
+      "badge": "Woollarawarre Bennelong’s Letter…",
+      "updatedAt": "2026-12-06T07:23:08.070Z"
+    },
+    "lesson_3_sD": {
+      "hash": "c2599919de730e7d",
+      "bytes": 195020,
+      "voiceKey": "female_historian",
+      "badge": "Patyegarang’s Words in William D…",
+      "updatedAt": "2026-12-06T07:23:23.185Z"
+    },
+    "lesson_3_sE": {
+      "hash": "e64d2a73b0095320",
+      "bytes": 116972,
+      "voiceKey": "male_historian",
+      "badge": "Governor Philip Gidley King's Go…",
+      "updatedAt": "2026-11-23T23:07:45.724Z"
     }
   }
 }

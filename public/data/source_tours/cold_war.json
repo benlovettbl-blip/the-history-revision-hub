@@ -440,7 +440,7 @@
         "question": "Stalin later erased Trotsky from copies of this famous photograph. What does altering an archival image reveal about how Soviet rulers protected their authority?"
       },
       "matchSourceIds": [
-        "cw_l1_src_b"
+        "cw_l1_src_a"
       ],
       "matchImageSubstrings": [
         "vladimir_lenin_speech_1920.jpg"
@@ -996,7 +996,7 @@
         "question": "What does an American engineer climbing into narrow hand-dug tunnels reveal about the limits of superpower bombers and modern military technology?"
       },
       "matchSourceIds": [
-        "cw_l5_src_d"
+        "cw_l5_src_c"
       ],
       "matchImageSubstrings": [
         "cu_chi_tunnel_rats_1967.jpg"
@@ -1135,7 +1135,7 @@
         "question": "Neither side fired a shot during this sixteen-hour standoff. Why did both superpowers risk bringing heavy tanks to the border while stopping short of war?"
       },
       "matchSourceIds": [
-        "cw_l6_src_a"
+        "cw_l6_src_b"
       ],
       "matchImageSubstrings": [
         "checkpoint_charlie_tanks_1961.jpg"
@@ -1274,7 +1274,7 @@
         "question": "Why would the British government instruct families to build shelters from kitchen tables and books, even when officials knew hydrogen bombs could flatten whole cities?"
       },
       "matchSourceIds": [
-        "cw_l7_src_b"
+        "cw_l7_src_d"
       ],
       "matchImageSubstrings": [
         "cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg"

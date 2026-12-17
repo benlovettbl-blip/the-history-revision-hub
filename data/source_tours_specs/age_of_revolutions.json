@@ -32,7 +32,7 @@
         {
           "id": "b2",
           "label": "2. The Towering Royal Prison",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 32,
           "text": "Look up at those sheer stone battlements. For generations, the Bastille stood as a feared symbol of royal power, holding gunpowder inside its walls."
@@ -76,7 +76,7 @@
         {
           "id": "b2",
           "label": "2. Bread Before Grandeur",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 72,
           "originY": 44,
           "text": "In October 1789, Paris bakeries had run dry while rumours claimed royal officers had trampled the revolutionary tricolour at a palace banquet."
@@ -98,7 +98,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l1_fall_of_old_regime_src_c"
+        "l1_fall_of_old_regime_src_d"
       ],
       "matchImageSubstrings": [
         "l01_src_c_declaration_rights_1789"
@@ -201,7 +201,7 @@
         {
           "id": "b1",
           "label": "1. Eyes on a Radical Pamphleteer",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 36,
           "text": "Meet Olympe de Gouges, the butcher’s daughter who moved to Paris, wrote anti-slavery plays, and refused to stay quiet when men monopolised liberty."
@@ -231,7 +231,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l2_liberty_equality_or_terror_src_d"
+        "l2_liberty_equality_or_terror_src_e"
       ],
       "matchImageSubstrings": [
         "l02_src_d_toussaint_louverture"
@@ -245,7 +245,7 @@
         {
           "id": "b1",
           "label": "1. The General’s Cocked Hat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 30,
           "text": "Notice the tall plumed bicorne hat and gold-braided French general’s coat worn by a man born into slavery on the sugar plantations of Saint-Domingue."
@@ -334,7 +334,7 @@
         {
           "id": "b1",
           "label": "1. Hands Raised in Lantern Light",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 29,
           "originY": 48,
           "text": "Look at the central Spaniard in a blazing white shirt, arms flung wide in the lantern’s harsh glow as he faces death before dawn."
@@ -364,7 +364,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l3_napoleon_bonaparte_src_e"
+        "l3_napoleon_bonaparte_src_c"
       ],
       "matchImageSubstrings": [
         "l03_src_e_trafalgar_turner_1822"
@@ -467,7 +467,7 @@
         {
           "id": "b1",
           "label": "1. Quiet Defiance in Portrait",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 38,
           "text": "Gaze at this calm portrait painted in London around 1797. Beneath that quiet ribbon sits the sharpest political thinker of her generation: Mary Wollstonecraft."
@@ -600,7 +600,7 @@
         {
           "id": "b1",
           "label": "1. Selling Newspapers at Palace Gates",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 42,
           "text": "Look closely at the placard hanging over her silk jacket: Princess Sophia Duleep Singh, daughter of the deposed Sikh Maharaja and goddaughter to Queen Victoria."
@@ -653,7 +653,7 @@
         {
           "id": "b2",
           "label": "2. Every Trade & Empire Delegation",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 38,
           "text": "Follow the embroidered standards rising above the ranks: doctors, factory weavers, teachers, and Indian suffragettes carrying banners from every corner of Britain."
@@ -697,7 +697,7 @@
         {
           "id": "b2",
           "label": "2. Guard of Honour Around the Hearse",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 44,
           "text": "At the centre of the roadway moves the open horse-drawn hearse bearing Emily Wilding Davison’s coffin, six days after her fatal collision at Epsom."
@@ -719,7 +719,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "l6_militancy_martyrdom_backlash_src_b"
+        "l6_militancy_martyrdom_backlash_src_c"
       ],
       "matchImageSubstrings": [
         "l06_src_b_emily_davison_derby_1913"
@@ -822,7 +822,7 @@
         {
           "id": "b1",
           "label": "1. Breaking From Her Family",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 38,
           "text": "Meet Sylvia Pankhurst, trained artist turned East London organiser, who broke away from her own mother and sister during the First World War."
@@ -852,7 +852,7 @@
       "tone": "standard",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l7_war_1918_and_equal_vote_src_c"
+        "l7_war_1918_and_equal_vote_src_b"
       ],
       "matchImageSubstrings": [
         "l07_src_c_sylvia_pankhurst_1909"

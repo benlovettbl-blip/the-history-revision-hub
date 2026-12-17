@@ -36,27 +36,6 @@
       "badge": "Mayor Ernst Reuter to the People…",
       "updatedAt": "2026-12-06T11:34:17.483Z"
     },
-    "lesson_5_sA": {
-      "hash": "b04bbab4e14fa3a2",
-      "bytes": 109676,
-      "voiceKey": "male_historian",
-      "badge": "Oral History of Reverend Chang-S…",
-      "updatedAt": "2026-12-06T11:34:18.319Z"
-    },
-    "lesson_5_sB": {
-      "hash": "c0df94eb46cec479",
-      "bytes": 141932,
-      "voiceKey": "male_historian",
-      "badge": "Premier Zhou Enlai on UN Troops…",
-      "updatedAt": "2026-11-23T23:05:16.238Z"
-    },
-    "lesson_5_sC": {
-      "hash": "a18f373e230df4f4",
-      "bytes": 225932,
-      "voiceKey": "male_historian",
-      "badge": "Frontline Medical Evacuation and…",
-      "updatedAt": "2026-11-23T23:05:16.876Z"
-    },
     "lesson_2_sC": {
       "hash": "c5bd0dd01c73b09a",
       "bytes": 53324,
@@ -106,7 +85,7 @@
       "badge": "George Kennan and the Moscow Emb…",
       "updatedAt": "2026-11-23T23:05:24.985Z"
     },
-    "lesson_4_sA": {
+    "lesson_4_sB": {
       "hash": "a3149a7f2f97cdfa",
       "bytes": 160268,
       "voiceKey": "male_historian",
@@ -127,6 +106,27 @@
       "badge": "Fidel Castro to Nikita Khrushche…",
       "updatedAt": "2026-12-06T11:34:17.916Z"
     },
+    "lesson_5_sA": {
+      "hash": "b04bbab4e14fa3a2",
+      "bytes": 109676,
+      "voiceKey": "male_historian",
+      "badge": "Oral History of Reverend Chang-S…",
+      "updatedAt": "2026-12-06T11:34:18.319Z"
+    },
+    "lesson_5_sB": {
+      "hash": "c0df94eb46cec479",
+      "bytes": 141932,
+      "voiceKey": "male_historian",
+      "badge": "Premier Zhou Enlai on UN Troops…",
+      "updatedAt": "2026-11-23T23:05:16.238Z"
+    },
+    "lesson_5_sD": {
+      "hash": "a18f373e230df4f4",
+      "bytes": 225932,
+      "voiceKey": "male_historian",
+      "badge": "Frontline Medical Evacuation and…",
+      "updatedAt": "2026-11-23T23:05:16.876Z"
+    },
     "lesson_6_sA": {
       "hash": "2eacf71f9a94f76b",
       "bytes": 218252,
@@ -134,7 +134,7 @@
       "badge": "East German Troops Stringing Bar…",
       "updatedAt": "2026-11-23T23:10:46.979Z"
     },
-    "lesson_6_sB": {
+    "lesson_6_sC": {
       "hash": "3b779b185ce93044",
       "bytes": 60236,
       "voiceKey": "male_historian",
@@ -148,19 +148,19 @@
       "badge": "Mikhail Gorbachev Delivering Far…",
       "updatedAt": "2026-11-23T23:05:18.010Z"
     },
+    "lesson_7_sA": {
+      "hash": "90a044a1d206f6a5",
+      "bytes": 107756,
+      "voiceKey": "male_historian",
+      "badge": "Marshallese People’s Petition to…",
+      "updatedAt": "2026-12-06T11:34:19.059Z"
+    },
     "lesson_7_sB": {
       "hash": "5d449eb88ceff1f6",
       "bytes": 95372,
       "voiceKey": "male_historian",
       "badge": "Patrice Lumumba at Congo’s Indep…",
       "updatedAt": "2026-12-06T11:34:19.509Z"
-    },
-    "lesson_7_sC": {
-      "hash": "90a044a1d206f6a5",
-      "bytes": 107756,
-      "voiceKey": "male_historian",
-      "badge": "Marshallese People’s Petition to…",
-      "updatedAt": "2026-12-06T11:34:19.059Z"
     },
     "lesson_7_sE": {
       "hash": "659c07fa40b5abc6",

@@ -580,30 +580,6 @@ export default {
           "act": 1,
           "title": "The 1917 Revolution, Intervention & Rival Economies (1917–1924)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> British, French, and US warships landed troops on icy Russian docks in 1918 to fight Vladimir Lenin’s Red Army. Backing White foes right after Russia’s 1917 <strong>Bolshevik Revolution</strong> wrecked early trust.</p><p class=\"prose-p\">Victory over Hitler in 1945 ended the shared threat uniting the USA and the USSR. Two rival ways of running wealth stood exposed. America backed <strong>free-market capitalism</strong>, letting private owners keep profits. Soviet <strong>command socialism</strong> banned private firms so Moscow ruled every farm, bank, and factory.</p>",
-          "source": {
-            "id": "cw_l1_src_a",
-            "letter": "A",
-            "type": "visual",
-            "title": "Source A (Ideological Foundational Plate): Vladimir Lenin on Democratic Centralism and the Vanguard Party (1920)",
-            "text": "The state is an organ of class rule, an organ for the oppression of one class by another... The replacement of the bourgeois state by the proletarian state is impossible without a violent revolution. The overthrow of bourgeois rule can be accomplished only by the proletariat, the only consistently revolutionary class... We are not utopians. We do not 'dream' of dispensing at once with all administration, with all subordination. Those are anarchist dreams... No, we want the socialist revolution with human nature as it is now, with human nature that cannot dispense with subordination, control, and managers.",
-            "caption": "Vladimir Lenin addresses Red Army recruits in Moscow in May 1920, championing the iron discipline of the Bolshevik vanguard party over multi-party parliamentary debate.",
-            "citation": "V.I. Lenin, Selected Works, Vol. 2 (Progress Publishers, Moscow) / Marxists Internet Archive.",
-            "provenance": "Written in hiding by Vladimir Lenin in August–September 1917 on the eve of the Bolshevik October Revolution; compulsory reading for all Soviet Communist Party officials.",
-            "context": "Lenin’s core text established the bedrock doctrine taught in every Soviet school and university. To Western observers, this text proved that communist states were ideologically committed to the violent destruction of capitalist democracies.",
-            "question": "According to Lenin, why can the working class only achieve true revolution if directed by an iron-disciplined vanguard party?",
-            "disciplinary_focus": "Foundational Political Philosophy",
-            "image": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
-            "src": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
-            "question_badge": "TOTALITARIAN DOCTRINE",
-            "model_answer": "Lenin believed workers on their own would settle for modest wage reforms; only an organised, elite vanguard party could seize state power and enforce the socialist transformation of society.",
-            "source_context": "Lenin’s core text established the bedrock doctrine taught in every Soviet school and university. To Western observers, this text proved that communist states were ideologically committed to the violent destruction of capitalist democracies.",
-            "teacher_notes": {
-              "source_context": "Lenin’s core text established the bedrock doctrine taught in every Soviet school and university. To Western observers, this text proved that communist states were ideologically committed to the violent destruction of capitalist democracies. **Hinge Question:** If Soviet leaders were educated on Lenin's doctrine of violent revolution, why was it difficult for Western democracies to trust Soviet promises of peace?",
-              "hinge_question": "If Soviet leaders were educated on Lenin's doctrine of violent revolution, why was it difficult for Western democracies to trust Soviet promises of peace?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_1_sA.mp3",
-            "studio_voice_label": "Vladimir Lenin on Democratic Cen…"
-          },
           "act_title": "Stage 1: Incompatible Economic Visions — Why were Western market capitalism and Soviet command socialism fundamentally incompatible?",
           "date_badge": "1917–1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> British, French, and US warships landed troops on icy Russian docks in 1918 to fight Vladimir Lenin’s Red Army. Backing White foes right after Russia’s 1917 <strong>Bolshevik Revolution</strong> wrecked early trust.</p><p class=\"prose-p\">Victory over Hitler in 1945 ended the shared threat uniting the USA and the USSR. Two rival ways of running wealth stood exposed. America backed <strong>free-market capitalism</strong>, letting private owners keep profits. Soviet <strong>command socialism</strong> banned private firms so Moscow ruled every farm, bank, and factory.</p>",
@@ -661,7 +637,10 @@ export default {
                 "hinge_question": "If Soviet leaders were educated on Lenin's doctrine of violent revolution, why was it difficult for Western democracies to trust Soviet promises of peace?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_1_sA.mp3",
-              "studio_voice_label": "Vladimir Lenin on Democratic Cen…"
+              "studio_voice_label": "Vladimir Lenin on Democratic Cen…",
+              "target_stage": 1,
+              "evidential_move": "Explains Bolshevik One-Party Vanguard Rule",
+              "story_bridge": "Spoken as Red Army troops fought off Allied intervention, Lenin’s doctrine explains why Bolsheviks built an iron-disciplined party state rather than Western capitalism."
             }
           ]
         },
@@ -669,30 +648,6 @@ export default {
           "act": 2,
           "title": "Political Systems: Multi-Party Democracy vs Bolshevik Dictatorship",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside Soviet polling halls, voters dropped a single slip with one chosen name while state police watched the door. Led alone by the CPSU, the USSR ran a strict <strong>one-party state</strong> that banned all rival groups.</p><p class=\"prose-p\">Lenin claimed this tight rule served workers through the <strong>dictatorship of the proletariat</strong>. Moscow scorned Western polls as a rich owners’ trick. By contrast, America built a <strong>liberal democracy</strong> with multi-party votes, free courts, and open newspapers.</p>",
-          "source": {
-            "id": "cw_l1_src_b",
-            "letter": "B",
-            "type": "visual",
-            "title": "Source B (Ideological Propaganda Plate): Supreme Soviet Election Appeal to Industrial Workers (February 1946)",
-            "text": "COMRADES WORKERS, PEASANTS, AND RED ARMY SOLDIERS! In the capitalist countries, peace brings the return of the bosses, the return of unemployment, bread queues, and rent increases! Millions of workers in America and Britain live in fear of tomorrow! In the Soviet Union, our socialist motherland guarantees work for every citizen, free medical care for every family, and education for every child! We are rebuilding our factories and collective farms not for the profits of millionaires, but for the glory and prosperity of the working class! Vote for the Bloc of Communists and Non-Party Candidates!",
-            "caption": "Official Soviet state propaganda poster for the February 1946 Supreme Soviet elections: 'Long live our teacher, our father, our leader Comrade Stalin!', rallying workers to reconstruct socialist industry.",
-            "citation": "State Publishing House for Political Literature (Gospolitizdat, Moscow, 1946) / State Archives of the Russian Federation (GARF).",
-            "provenance": "Published by the State Publishing House for Political Literature (Gospolitizdat), Moscow, February 1946; plastered on factory noticeboards and streetcars during the Supreme Soviet elections.",
-            "context": "While Western observers saw Soviet elections as rubber-stamp shams, Soviet domestic propaganda relentlessly hammered home economic comparisons: emphasising full employment and social welfare to contrast with memories of the 1930s Western Great Depression.",
-            "question": "How does this Soviet election poster attempt to convince ordinary workers that communism creates a fairer society than Western capitalism?",
-            "disciplinary_focus": "Decoding Ideological Propaganda & Values",
-            "image": "/images/cold_war/soviet_election_poster_1946.jpg",
-            "src": "/images/cold_war/soviet_election_poster_1946.jpg",
-            "question_badge": "SOVIET STATE PROPAGANDA",
-            "model_answer": "It portrays Stalin as the heroic protector of the working class, promising that collective state ownership guarantees full employment and healthcare without capitalist exploitation.",
-            "source_context": "While Western observers saw Soviet elections as rubber-stamp shams, Soviet domestic propaganda relentlessly hammered home economic comparisons: emphasising full employment and social welfare to contrast with memories of the 1930s Western Great Depression.",
-            "teacher_notes": {
-              "source_context": "While Western observers saw Soviet elections as rubber-stamp shams, Soviet domestic propaganda relentlessly hammered home economic comparisons: emphasising full employment and social welfare to contrast with memories of the 1930s Western Great Depression. **Hinge Question:** Why did Soviet propaganda focus so heavily on full employment and healthcare while completely ignoring the absence of political opposition?",
-              "hinge_question": "Why did Soviet propaganda focus so heavily on full employment and healthcare while completely ignoring the absence of political opposition?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_1_sB.mp3",
-            "studio_voice_label": "Supreme Soviet Election Appeal t…"
-          },
           "act_title": "Stage 2: Democracy vs Bolshevik Autocracy — How did Soviet one-party rule clash with Western liberal democracy?",
           "date_badge": "1920s–1930s",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside Soviet polling halls, voters dropped a single slip with one chosen name while state police watched the door. Led alone by the CPSU, the USSR ran a strict <strong>one-party state</strong> that banned all rival groups.</p><p class=\"prose-p\">Lenin claimed this tight rule served workers through the <strong>dictatorship of the proletariat</strong>. Moscow scorned Western polls as a rich owners’ trick. By contrast, America built a <strong>liberal democracy</strong> with multi-party votes, free courts, and open newspapers.</p>",
@@ -722,7 +677,10 @@ export default {
                 "hinge_question": "Why did Soviet propaganda focus so heavily on full employment and healthcare while completely ignoring the absence of political opposition?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_1_sB.mp3",
-              "studio_voice_label": "Supreme Soviet Election Appeal t…"
+              "studio_voice_label": "Supreme Soviet Election Appeal t…",
+              "target_stage": 2,
+              "evidential_move": "Contrasts Soviet Welfare Claims With Reality",
+              "story_bridge": "Pasted up during single-name Soviet polling, this election poster boasts of guaranteed jobs and clinics to argue Moscow’s one-party rule beat capitalist elections."
             }
           ]
         },
@@ -730,30 +688,6 @@ export default {
           "act": 3,
           "title": "Munich Appeasement and the 1939 Nazi-Soviet Pact (1938–1939)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Pre-war talks crushed whatever trust had lasted through the 1920s. In September 1938, Britain and France signed the <strong>Munich Agreement</strong>, handing land in Czechoslovakia to Adolf Hitler without asking Joseph Stalin. That act of appeasement led Stalin to think London and Paris wanted Nazi tanks rolling east.</p><p class=\"prose-p\">Western leaders felt just as cheated in August 1939 when Stalin signed the <strong>Nazi-Soviet Pact</strong> with Hitler. Secret deals split Poland in two while Soviet trains hauled grain and oil west to fuel Nazi armies.</p>",
-          "source": {
-            "id": "cw_l1_src_c",
-            "letter": "C",
-            "type": "visual",
-            "title": "Source C (Archival Document & Address): Joseph Stalin’s Bolshoi Theatre Election Speech (9 February 1946)",
-            "text": "It would be wrong to think that the Second World War broke out accidentally, or as a result of the blunders of one or another statesman... In reality, the war broke out as the inevitable result of the development of world economic and political forces on the basis of modern monopoly capitalism. Marxists have repeatedly explained that the capitalist system of world economy conceals within itself elements of general crisis and military clashes; that consequently the development of world capitalism in our time proceeds not through smooth and even progress, but through crises and military catastrophes. As long as capitalism exists, peace is impossible.",
-            "caption": "Official transcript and portrait plate of Soviet Premier Joseph Stalin delivering his landmark election address to Moscow voters at the Bolshoi Theatre on 9 February 1946.",
-            "citation": "Pravda (10 February 1946) / Cold War International History Project (Wilson Center Virtual Archive).",
-            "provenance": "Delivered in person by Soviet Premier Joseph Stalin at the Bolshoi Theatre, Moscow, on 9 February 1946; broadcast across Soviet radio and published on page one of Pravda.",
-            "context": "Stalin’s Bolshoi speech shattered Western hopes that wartime cooperation would continue into peacetime. In Washington, Supreme Court Justice William O. Douglas described the address as 'The Declaration of World War Three,' prompting the US State Department to urgently demand diplomatic analysis.",
-            "question": "Why did Stalin tell Soviet citizens that as long as capitalism existed, catastrophic world wars were completely unavoidable?",
-            "disciplinary_focus": "Ideological Stance & Worldview",
-            "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
-            "src": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
-            "question_badge": "IDEOLOGICAL POLARISATION",
-            "model_answer": "Stalin claimed capitalist nations were locked into violent competition for foreign markets, requiring the Soviet Union to prioritise heavy industry and military readiness over civilian consumer goods.",
-            "source_context": "Stalin’s Bolshoi speech shattered Western hopes that wartime cooperation would continue into peacetime. In Washington, Supreme Court Justice William O. Douglas described the address as 'The Declaration of World War Three,' prompting the US State Department to urgently demand diplomatic analysis.",
-            "teacher_notes": {
-              "source_context": "Stalin’s Bolshoi speech shattered Western hopes that wartime cooperation would continue into peacetime. In Washington, Supreme Court Justice William O. Douglas described the address as 'The Declaration of World War Three,' prompting the US State Department to urgently demand diplomatic analysis. **Hinge Question:** Why did Western leaders interpret Stalin’s ideological speech as a direct military warning to the capitalist world?",
-              "hinge_question": "Why did Western leaders interpret Stalin’s ideological speech as a direct military warning to the capitalist world?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_1_sC.mp3",
-            "studio_voice_label": "Joseph Stalin’s Bolshoi Theatre…"
-          },
           "image": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
           "image_alt": "Archival Kremlin photograph from 23 August 1939 showing smiling Soviet leader Joseph Stalin in a light tunic shaking hands with Nazi German Foreign Minister Joachim von Ribbentrop in a dark suit",
           "caption": "Pre-War Betrayal — Joseph Stalin Shaking Hands with Nazi Foreign Minister Joachim von Ribbentrop in Moscow (23 August 1939): Just as Stalin resented 1918 Allied intervention in Russia and 1938 appeasement, Western democracies never forgave the 1939 Nazi-Soviet Pact that carved up Poland.",
@@ -761,6 +695,18 @@ export default {
           "date_badge": "1918–1939",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Pre-war talks crushed whatever trust had lasted through the 1920s. In September 1938, Britain and France signed the <strong>Munich Agreement</strong>, handing land in Czechoslovakia to Adolf Hitler without asking Joseph Stalin. That act of appeasement led Stalin to think London and Paris wanted Nazi tanks rolling east.</p><p class=\"prose-p\">Western leaders felt just as cheated in August 1939 when Stalin signed the <strong>Nazi-Soviet Pact</strong> with Hitler. Secret deals split Poland in two while Soviet trains hauled grain and oil west to fuel Nazi armies.</p>",
           "theme_heading": "Munich Appeasement and the 1939 Nazi-Soviet Pact (1938–1939)",
+          "sources": []
+        },
+        {
+          "act": 4,
+          "title": "The Nuclear Monopoly and the Emerging Balance of Terror",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Dawn broke like a second sun at Alamogordo in New Mexico on 16 July 1945 as US teams tested an atomic bomb. Weeks later, US President Harry S. Truman bombed <strong>Hiroshima and Nagasaki</strong>, killing over 150,000 people and winning a brief <strong>nuclear monopoly</strong>.</p><p class=\"prose-p\">In Moscow, Stalin refused to bow to what he saw as a threat designed to bully him. He pushed Soviet teams to build an equal weapon fast, sparking a deadly <strong>arms race</strong>.</p>",
+          "image": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
+          "image_alt": "U.S. Army Air Forces aerial photograph showing a towering white atomic mushroom cloud rising miles into the sky above smoke-shrouded Hiroshima on 6 August 1945",
+          "caption": "America’s Temporary Nuclear Monopoly — Atomic Mushroom Cloud Over Hiroshima (6 August 1945, USAAF 58189 A.C.): Viewing Truman’s atomic monopoly as blackmail aimed at intimidating Moscow, Stalin ordered a crash Soviet bomb programme that sparked a forty-year nuclear arms race.",
+          "act_title": "Stage 4: The US Nuclear Monopoly — How did America’s 1945 nuclear monopoly trigger a superpower arms race?",
+          "date_badge": "July–Aug 1945",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Dawn broke like a second sun at Alamogordo in New Mexico on 16 July 1945 as US teams tested an atomic bomb. Weeks later, US President Harry S. Truman bombed <strong>Hiroshima and Nagasaki</strong>, killing over 150,000 people and winning a brief <strong>nuclear monopoly</strong>.</p><p class=\"prose-p\">In Moscow, Stalin refused to bow to what he saw as a threat designed to bully him. He pushed Soviet teams to build an equal weapon fast, sparking a deadly <strong>arms race</strong>.</p>",
           "sources": [
             {
               "id": "cw_l1_src_c",
@@ -784,45 +730,24 @@ export default {
                 "hinge_question": "Why did Western leaders interpret Stalin’s ideological speech as a direct military warning to the capitalist world?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_1_sC.mp3",
-              "studio_voice_label": "Joseph Stalin’s Bolshoi Theatre…"
+              "studio_voice_label": "Joseph Stalin’s Bolshoi Theatre…",
+              "target_stage": 4,
+              "evidential_move": "Justifies Soviet Rearmament Against Capitalism",
+              "story_bridge": "Refusing to yield to Western atomic strength, Stalin tells Moscow voters that capitalist rivalries make future wars inevitable unless Soviet heavy industry arms fast."
             }
           ]
         },
         {
-          "act": 4,
-          "title": "The Nuclear Monopoly and the Emerging Balance of Terror",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Dawn broke like a second sun at Alamogordo in New Mexico on 16 July 1945 as US teams tested an atomic bomb. Weeks later, US President Harry S. Truman bombed <strong>Hiroshima and Nagasaki</strong>, killing over 150,000 people and winning a brief <strong>nuclear monopoly</strong>.</p><p class=\"prose-p\">In Moscow, Stalin refused to bow to what he saw as a threat designed to bully him. He pushed Soviet teams to build an equal weapon fast, sparking a deadly <strong>arms race</strong>.</p>",
-          "source": {
-            "id": "cw_l1_src_d",
-            "letter": "D",
-            "type": "visual",
-            "title": "Source D (Archival Photograph): President Truman and Winston Churchill En Route to Fulton, Missouri (4 March 1946)",
-            "text": "Official US government photograph taken from the platform of the Baltimore & Ohio presidential special train carrying President Harry S. Truman and former British Prime Minister Winston Churchill to Westminster College, Fulton, Missouri, where Churchill delivered his “Iron Curtain” speech on 5 March 1946.",
-            "caption": "President Harry S. Truman waves his hat while Winston Churchill flashes his wartime “V for Victory” sign aboard the presidential train bound for Fulton, Missouri, March 1946 (Abbie Rowe / National Park Service / NARA 199350).",
-            "citation": "U.S. National Archives and Records Administration (NARA 199350) / Harry S. Truman Library (Public Domain).",
-            "provenance": "Official US Federal Government photograph taken by Abbie Rowe (National Park Service), March 1946, as President Truman personally escorted Winston Churchill to Fulton, Missouri.",
-            "context": "Although Churchill was out of office as Leader of the Opposition, President Truman travelled beside him on the presidential train and sat applauding behind him at Fulton—convincing Stalin that the “Iron Curtain” speech had official American backing.",
-            "question": "Even though Churchill was no longer Prime Minister in March 1946, what does this photograph suggest about how closely the United States and Britain stood behind his warning?",
-            "disciplinary_focus": "Provenance, Staging & Diplomatic Signalling",
-            "image": "/images/cold_war/fulton_truman_churchill_train_1946.jpg",
-            "src": "/images/cold_war/fulton_truman_churchill_train_1946.jpg",
-            "image_alt": "President Harry S. Truman waving his hat beside Winston Churchill giving the V-for-Victory sign on the rear platform of the B&O Special presidential train in March 1946",
-            "question_badge": "ARCHIVAL PHOTOGRAPH",
-            "model_answer": "By travelling beside Churchill on an official presidential train while both smile and wave to reporters, Truman signalled public Anglo-American solidarity, leading Stalin to treat the “Iron Curtain” speech as endorsed Western policy rather than one private citizen’s view.",
-            "source_context": "Although Churchill was out of office in March 1946, President Truman personally travelled with him and introduced him at Fulton—giving the “Iron Curtain” warning immense diplomatic weight in Moscow.",
-            "teacher_notes": {
-              "source_context": "Although Churchill was out of office in March 1946, President Truman personally travelled with him and introduced him at Fulton—giving the “Iron Curtain” warning immense diplomatic weight in Moscow. **Hinge Question:** Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?",
-              "hinge_question": "Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_1_sD.mp3",
-            "studio_voice_label": "President Truman and Winston Chu…"
-          },
-          "image": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
-          "image_alt": "U.S. Army Air Forces aerial photograph showing a towering white atomic mushroom cloud rising miles into the sky above smoke-shrouded Hiroshima on 6 August 1945",
-          "caption": "America’s Temporary Nuclear Monopoly — Atomic Mushroom Cloud Over Hiroshima (6 August 1945, USAAF 58189 A.C.): Viewing Truman’s atomic monopoly as blackmail aimed at intimidating Moscow, Stalin ordered a crash Soviet bomb programme that sparked a forty-year nuclear arms race.",
-          "act_title": "Stage 4: The US Nuclear Monopoly — How did America’s 1945 nuclear monopoly trigger a superpower arms race?",
-          "date_badge": "July–Aug 1945",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Dawn broke like a second sun at Alamogordo in New Mexico on 16 July 1945 as US teams tested an atomic bomb. Weeks later, US President Harry S. Truman bombed <strong>Hiroshima and Nagasaki</strong>, killing over 150,000 people and winning a brief <strong>nuclear monopoly</strong>.</p><p class=\"prose-p\">In Moscow, Stalin refused to bow to what he saw as a threat designed to bully him. He pushed Soviet teams to build an equal weapon fast, sparking a deadly <strong>arms race</strong>.</p>",
+          "act": 5,
+          "title": "Geopolitical Vacuum in a Ruined Europe",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Along Germany’s River Elbe in April 1945, US and Soviet troops shook hands amid rubble, yet their generals watched each other grimly. Broken towns and drained empires left a huge <strong>power vacuum</strong> across central Europe.</p><p class=\"prose-p\">World politics split into a tense <strong>bipolar</strong> contest between East and West. Fear of total ruin stopped open battle, yet peace stayed frail. As French writer Raymond Aron warned of this strange age, “Peace is impossible; war is improbable.”</p>",
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+          "image_alt": "Official British Army photograph (3 June 1945) of the shell-scarred, bombed-out facade and shattered dome of the German Reichstag building in Berlin, rubble strewn across the square below",
+          "caption": "Power Vacuum in a Shattered Continent — Ruins of the German Reichstag, Berlin (3 June 1945): With Germany crushed and its parliament a hollowed-out shell, Soviet and Western Allied forces stood face to face across a new bipolar divide (IWM BU 8573).",
+          "act_title": "Stage 5: The European Power Vacuum — Why did Europe’s 1945 power vacuum turn wartime allies into rivals?",
+          "date_badge": "1945–1946",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Along Germany’s River Elbe in April 1945, US and Soviet troops shook hands amid rubble, yet their generals watched each other grimly. Broken towns and drained empires left a huge <strong>power vacuum</strong> across central Europe.</p><p class=\"prose-p\">World politics split into a tense <strong>bipolar</strong> contest between East and West. Fear of total ruin stopped open battle, yet peace stayed frail. As French writer Raymond Aron warned of this strange age, “Peace is impossible; war is improbable.”</p>",
+          "theme_heading": "Geopolitical Vacuum in a Ruined Europe",
           "sources": [
             {
               "id": "cw_l1_src_d",
@@ -847,46 +772,11 @@ export default {
                 "hinge_question": "Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_1_sD.mp3",
-              "studio_voice_label": "President Truman and Winston Chu…"
-            }
-          ]
-        },
-        {
-          "act": 5,
-          "title": "Geopolitical Vacuum in a Ruined Europe",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Along Germany’s River Elbe in April 1945, US and Soviet troops shook hands amid rubble, yet their generals watched each other grimly. Broken towns and drained empires left a huge <strong>power vacuum</strong> across central Europe.</p><p class=\"prose-p\">World politics split into a tense <strong>bipolar</strong> contest between East and West. Fear of total ruin stopped open battle, yet peace stayed frail. As French writer Raymond Aron warned of this strange age, “Peace is impossible; war is improbable.”</p>",
-          "source": {
-            "id": "cw_l1_src_e",
-            "letter": "E",
-            "type": "visual",
-            "title": "Source E (Diplomatic Intelligence Plate): George Kennan and the Moscow Embassy \"Long Telegram\" (22 February 1946)",
-            "text": "Soviet power, unlike that of Hitlerite Germany, is neither schematic nor adventuristic. It does not work by fixed plans. It does not take unnecessary risks. Impervious to logic of reason, and it is highly sensitive to logic of force. For this reason it can easily withdraw—and usually does when strong resistance is encountered at any point. Thus, if the adversary has sufficient force and makes clear his readiness to use it, he rarely has to do so... The greatest danger that can befall us in coping with this problem of Soviet communism is that we shall allow ourselves to become like those with whom we are coping.",
-            "caption": "Archival portrait of US diplomat George F. Kennan in 1947, whose 8,000-word confidential dispatch from Moscow laid the intellectual foundation for the US policy of containment.",
-            "citation": "US Department of State, Foreign Relations of the United States, 1946, Vol. VI, Eastern Europe; The Soviet Union.",
-            "provenance": "Drafted by George F. Kennan, Chargé d'Affaires at the US Embassy in Moscow, and telegraphed in top-secret cipher to Secretary of State James Byrnes in Washington on 22 February 1946.",
-            "context": "Kennan’s telegram circulated through the highest levels of the Truman administration. Kennan argued that traditional diplomacy would fail with Moscow because Soviet leaders needed external enemies to justify their own tyrannical rule at home.",
-            "question": "According to George Kennan, why would peaceful compromise never satisfy the Soviet leadership in Moscow?",
-            "disciplinary_focus": "Causal Mechanism & Geopolitical Strategy",
-            "image": "/images/cold_war/george_kennan_portrait_1947.jpg",
-            "src": "/images/cold_war/george_kennan_portrait_1947.jpg",
-            "question_badge": "DIPLOMATIC INTELLIGENCE",
-            "model_answer": "Kennan explained that Soviet power was driven by traditional Russian insecurity and Marxist dogma, leading Moscow to view capitalism as an incurable enemy that could only be stopped through unyielding counter-force.",
-            "source_context": "Kennan’s telegram circulated through the highest levels of the Truman administration. Kennan argued that traditional diplomacy would fail with Moscow because Soviet leaders needed external enemies to justify their own tyrannical rule at home.",
-            "teacher_notes": {
-              "source_context": "Kennan’s telegram circulated through the highest levels of the Truman administration. Kennan argued that traditional diplomacy would fail with Moscow because Soviet leaders needed external enemies to justify their own tyrannical rule at home. **Hinge Question:** How did Kennan's claim that Soviet power is 'highly sensitive to logic of force' persuade President Truman to adopt a policy of military containment?",
-              "hinge_question": "How did Kennan's claim that Soviet power is 'highly sensitive to logic of force' persuade President Truman to adopt a policy of military containment?"
+              "studio_voice_label": "President Truman and Winston Chu…",
+              "target_stage": 5,
+              "evidential_move": "Signals Joint Anglo-American Solidarity",
+              "story_bridge": "Photographed waving beside President Truman on the train to Fulton, former Prime Minister Churchill carried clear American backing into Europe’s new bipolar divide."
             },
-            "studio_audio": "/audio/sources/cold_war/lesson_1_sE.mp3",
-            "studio_voice_label": "George Kennan and the Moscow Emb…"
-          },
-          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
-          "image_alt": "Official British Army photograph (3 June 1945) of the shell-scarred, bombed-out facade and shattered dome of the German Reichstag building in Berlin, rubble strewn across the square below",
-          "caption": "Power Vacuum in a Shattered Continent — Ruins of the German Reichstag, Berlin (3 June 1945): With Germany crushed and its parliament a hollowed-out shell, Soviet and Western Allied forces stood face to face across a new bipolar divide (IWM BU 8573).",
-          "act_title": "Stage 5: The European Power Vacuum — Why did Europe’s 1945 power vacuum turn wartime allies into rivals?",
-          "date_badge": "1945–1946",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Along Germany’s River Elbe in April 1945, US and Soviet troops shook hands amid rubble, yet their generals watched each other grimly. Broken towns and drained empires left a huge <strong>power vacuum</strong> across central Europe.</p><p class=\"prose-p\">World politics split into a tense <strong>bipolar</strong> contest between East and West. Fear of total ruin stopped open battle, yet peace stayed frail. As French writer Raymond Aron warned of this strange age, “Peace is impossible; war is improbable.”</p>",
-          "theme_heading": "Geopolitical Vacuum in a Ruined Europe",
-          "sources": [
             {
               "id": "cw_l1_src_e",
               "letter": "E",
@@ -909,9 +799,13 @@ export default {
                 "hinge_question": "How did Kennan's claim that Soviet power is 'highly sensitive to logic of force' persuade President Truman to adopt a policy of military containment?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_1_sE.mp3",
-              "studio_voice_label": "George Kennan and the Moscow Emb…"
+              "studio_voice_label": "George Kennan and the Moscow Emb…",
+              "target_stage": 5,
+              "evidential_move": "Frames Containment Strategy Against Moscow",
+              "story_bridge": "Cabled secretly from Moscow’s US embassy, George Kennan’s analysis persuaded Washington that Soviet power would retreat only when met with firm containment."
             }
-          ]
+          ],
+          "pair_bridge": "Public Fulton train unity vs secret Long Telegram"
         }
       ],
       "video": [
@@ -974,7 +868,10 @@ export default {
             "hinge_question": "If Soviet leaders were educated on Lenin's doctrine of violent revolution, why was it difficult for Western democracies to trust Soviet promises of peace?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_1_sA.mp3",
-          "studio_voice_label": "Vladimir Lenin on Democratic Cen…"
+          "studio_voice_label": "Vladimir Lenin on Democratic Cen…",
+          "target_stage": 1,
+          "evidential_move": "Explains Bolshevik One-Party Vanguard Rule",
+          "story_bridge": "Spoken as Red Army troops fought off Allied intervention, Lenin’s doctrine explains why Bolsheviks built an iron-disciplined party state rather than Western capitalism."
         },
         {
           "id": "cw_l1_src_b",
@@ -998,7 +895,10 @@ export default {
             "hinge_question": "Why did Soviet propaganda focus so heavily on full employment and healthcare while completely ignoring the absence of political opposition?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_1_sB.mp3",
-          "studio_voice_label": "Supreme Soviet Election Appeal t…"
+          "studio_voice_label": "Supreme Soviet Election Appeal t…",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Soviet Welfare Claims With Reality",
+          "story_bridge": "Pasted up during single-name Soviet polling, this election poster boasts of guaranteed jobs and clinics to argue Moscow’s one-party rule beat capitalist elections."
         },
         {
           "id": "cw_l1_src_c",
@@ -1022,7 +922,10 @@ export default {
             "hinge_question": "Why did Western leaders interpret Stalin’s ideological speech as a direct military warning to the capitalist world?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_1_sC.mp3",
-          "studio_voice_label": "Joseph Stalin’s Bolshoi Theatre…"
+          "studio_voice_label": "Joseph Stalin’s Bolshoi Theatre…",
+          "target_stage": 4,
+          "evidential_move": "Justifies Soviet Rearmament Against Capitalism",
+          "story_bridge": "Refusing to yield to Western atomic strength, Stalin tells Moscow voters that capitalist rivalries make future wars inevitable unless Soviet heavy industry arms fast."
         },
         {
           "id": "cw_l1_src_d",
@@ -1047,7 +950,10 @@ export default {
             "hinge_question": "Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_1_sD.mp3",
-          "studio_voice_label": "President Truman and Winston Chu…"
+          "studio_voice_label": "President Truman and Winston Chu…",
+          "target_stage": 5,
+          "evidential_move": "Signals Joint Anglo-American Solidarity",
+          "story_bridge": "Photographed waving beside President Truman on the train to Fulton, former Prime Minister Churchill carried clear American backing into Europe’s new bipolar divide."
         },
         {
           "id": "cw_l1_src_e",
@@ -1071,7 +977,10 @@ export default {
             "hinge_question": "How did Kennan's claim that Soviet power is 'highly sensitive to logic of force' persuade President Truman to adopt a policy of military containment?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_1_sE.mp3",
-          "studio_voice_label": "George Kennan and the Moscow Emb…"
+          "studio_voice_label": "George Kennan and the Moscow Emb…",
+          "target_stage": 5,
+          "evidential_move": "Frames Containment Strategy Against Moscow",
+          "story_bridge": "Cabled secretly from Moscow’s US embassy, George Kennan’s analysis persuaded Washington that Soviet power would retreat only when met with firm containment."
         }
       ],
       "causal_domino_spine": {
@@ -2454,167 +2363,191 @@ export default {
           "act": 1,
           "title": "The Yalta Summit (February 1945): The Big Three’s Fragile Consensus",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Sea air blew across Crimea’s white palace at <strong>Yalta</strong> in February 1945 as Franklin Roosevelt, Winston Churchill, and Joseph Stalin posed for photos. Known as the <strong>Big Three</strong>, they stayed warm while Nazi Germany still fought.</p><p class=\"prose-p\">Over dinner, they struck rough deals. Fallen Germany and Berlin would split into four zones run by Britain, the USA, France, and the USSR. Stalin agreed to join the new <strong>United Nations</strong> and fight Japan for Asian land gains.</p>",
-          "source": {
-            "id": "cw_l2_src_a",
-            "letter": "A",
-            "type": "visual",
-            "src": "/images/cold_war/yalta_conference_1945.jpg",
-            "image": "/images/cold_war/yalta_conference_1945.jpg",
-            "title": "Source A (Archival Summit Photograph): The Big Three Seated in the Courtyard of Livadia Palace, Yalta (February 1945)",
-            "caption": "British Prime Minister Winston Churchill, US President Franklin D. Roosevelt, and Soviet Premier Joseph Stalin seated in the courtyard of Livadia Palace during the Yalta Conference (February 1945).",
-            "citation": "Imperial War Museum (IWM MH 4283) / US National Archives and Records Administration (NARA 306-NT-658-1).",
-            "provenance": "Official Allied conference photograph taken by an Army Signal Corps photographer on the patio of Livadia Palace, Yalta, Crimea, between 4 and 11 February 1945.",
-            "context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory.",
-            "question": "Look carefully at the body language and expressions of Churchill, Roosevelt, and Stalin. What underlying tension lies behind their smiles?",
-            "disciplinary_focus": "Forensic Visual Analysis & Provenance",
-            "question_badge": "SUPERPOWER SUMMITRY",
-            "model_answer": "While projecting wartime harmony, Roosevelt appears physically exhausted, Churchill looks anxious over European balance of power, and Stalin sits confident knowing the Red Army occupied Eastern Europe.",
-            "source_context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory.",
-            "teacher_notes": {
-              "source_context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory. **Hinge Question:** Why was it far easier for these three leaders to agree on defeating Nazi Germany than on how Europe should be governed after the war?",
-              "hinge_question": "Why was it far easier for these three leaders to agree on defeating Nazi Germany than on how Europe should be governed after the war?"
-            }
-          },
           "act_title": "Stage 1: The Yalta Summit and Fragile Consensus — What key compromises did the Big Three agree at Yalta in February 1945?",
           "date_badge": "Feb 1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Sea air blew across Crimea’s white palace at <strong>Yalta</strong> in February 1945 as Franklin Roosevelt, Winston Churchill, and Joseph Stalin posed for photos. Known as the <strong>Big Three</strong>, they stayed warm while Nazi Germany still fought.</p><p class=\"prose-p\">Over dinner, they struck rough deals. Fallen Germany and Berlin would split into four zones run by Britain, the USA, France, and the USSR. Stalin agreed to join the new <strong>United Nations</strong> and fight Japan for Asian land gains.</p>",
           "image": "/images/ks3_cold_war/cw_l2_b0_yalta_livadia_palace_nara_197001.jpg",
           "image_alt": "U.S. Army Signal Corps photograph inside the Livadia Palace conference room at Yalta in February 1945 showing Soviet Premier Joseph Stalin and Foreign Minister Molotov seated on the left, U.S. President Franklin D. Roosevelt and Admiral Leahy on the right, and Winston Churchill foreground left around a large round table",
-          "caption": "Planning Post-War Europe — The Big Three Around the Conference Table at Livadia Palace, Yalta (February 1945, U.S. Army Signal Corps, NARA 197001): Roosevelt, Churchill, and Stalin agreed on four-zone occupation of Germany and Berlin, launching the United Nations, and Soviet entry against Japan."
+          "caption": "Planning Post-War Europe — The Big Three Around the Conference Table at Livadia Palace, Yalta (February 1945, U.S. Army Signal Corps, NARA 197001): Roosevelt, Churchill, and Stalin agreed on four-zone occupation of Germany and Berlin, launching the United Nations, and Soviet entry against Japan.",
+          "sources": [
+            {
+              "id": "cw_l2_src_a",
+              "letter": "A",
+              "type": "visual",
+              "src": "/images/cold_war/yalta_conference_1945.jpg",
+              "image": "/images/cold_war/yalta_conference_1945.jpg",
+              "title": "Source A (Archival Summit Photograph): The Big Three Seated in the Courtyard of Livadia Palace, Yalta (February 1945)",
+              "caption": "British Prime Minister Winston Churchill, US President Franklin D. Roosevelt, and Soviet Premier Joseph Stalin seated in the courtyard of Livadia Palace during the Yalta Conference (February 1945).",
+              "citation": "Imperial War Museum (IWM MH 4283) / US National Archives and Records Administration (NARA 306-NT-658-1).",
+              "provenance": "Official Allied conference photograph taken by an Army Signal Corps photographer on the patio of Livadia Palace, Yalta, Crimea, between 4 and 11 February 1945.",
+              "context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory.",
+              "question": "Look carefully at the body language and expressions of Churchill, Roosevelt, and Stalin. What underlying tension lies behind their smiles?",
+              "disciplinary_focus": "Forensic Visual Analysis & Provenance",
+              "question_badge": "SUPERPOWER SUMMITRY",
+              "model_answer": "While projecting wartime harmony, Roosevelt appears physically exhausted, Churchill looks anxious over European balance of power, and Stalin sits confident knowing the Red Army occupied Eastern Europe.",
+              "source_context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory.",
+              "teacher_notes": {
+                "source_context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory. **Hinge Question:** Why was it far easier for these three leaders to agree on defeating Nazi Germany than on how Europe should be governed after the war?",
+                "hinge_question": "Why was it far easier for these three leaders to agree on defeating Nazi Germany than on how Europe should be governed after the war?"
+              },
+              "target_stage": 1,
+              "evidential_move": "Reads Summit Tension Behind Smiles",
+              "story_bridge": "Posed outside Crimea’s white palace in February 1945, this Big Three portrait hides Roosevelt’s fading health and growing distrust behind wartime smiles."
+            }
+          ]
         },
         {
           "act": 2,
           "title": "The Polish Question and the Declaration on Liberated Europe",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Warm smiles at Yalta hid fierce rows over Poland. Britain had gone to war in 1939 to guard Polish freedom and backed Polish exiles in London. Stalin, counting 27 million Soviet war dead, demanded a loyal Polish <strong>buffer zone</strong> against attack.</p><p class=\"prose-p\">At Yalta, Stalin signed the <strong>Declaration on Liberated Europe</strong>, promising free polls. Weeks later, Soviet agents seized sixteen non-communist Polish leaders. Moscow moved Poland’s borders west and backed the Lublin Communist group instead.</p>",
-          "source": {
-            "id": "cw_l2_src_b",
-            "letter": "B",
-            "type": "visual",
-            "title": "Source B (Official Diplomatic Accord): Protocol of Proceedings of the Crimea (Yalta) Conference (11 February 1945)",
-            "text": "The Premier of the Union of Soviet Socialist Republics, the Prime Minister of the United Kingdom, and the President of the United States of America have consulted with each other in the common interests of the peoples of their countries and those of liberated Europe. They jointly declare their mutual agreement to concert the policies of their three Governments in assisting the peoples liberated from the domination of Nazi Germany... to solve by democratic means their pressing political and economic problems... and to foster conditions in which the liberated peoples may exercise the right of all peoples to choose the form of government under which they will live—the restoration of sovereign rights and self-government to those peoples who have been forcibly deprived of them by the aggressor nations.",
-            "caption": "Archival facsimile of the Big Three’s signed Yalta Agreement (11 February 1945, NARA), illustrating the formal diplomatic accords signed alongside the conference’s public Declaration on Liberated Europe.",
-            "citation": "Foreign Relations of the United States: The Conferences at Malta and Yalta, 1945 (US Government Printing Office, 1955).",
-            "provenance": "Jointly drafted and signed by Stalin, Roosevelt, and Churchill at Livadia Palace, Yalta, on 11 February 1945.",
-            "context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow.",
-            "question": "What specific pledge did the Big Three make to the liberated peoples of Europe regarding post-war elections?",
-            "disciplinary_focus": "Interpreting Legal Treaties & Contradictory Meanings",
-            "image": "/images/cold_war/yalta_agreement_document_1945.png",
-            "src": "/images/cold_war/yalta_agreement_document_1945.png",
-            "question_badge": "DIPLOMATIC TREATY",
-            "model_answer": "They pledged to assist liberated populations in forming broadly representative interim governments and holding free, democratic elections as early as possible.",
-            "source_context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow.",
-            "teacher_notes": {
-              "source_context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow. **Class Discussion:** Why did Stalin's definition of 'democracy' in Poland completely contradict what Churchill and Roosevelt expected when they signed this declaration?",
-              "hinge_question": "Why did Stalin's definition of 'democracy' in Poland completely contradict what Churchill and Roosevelt expected when they signed this declaration?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_2_sB.mp3",
-            "studio_voice_label": "Protocol of Proceedings of the C…"
-          },
           "act_title": "Stage 2: The Polish Question and Liberated Europe — Why did rival Polish governments fracture Allied trust after Yalta?",
           "date_badge": "Feb–Mar 1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Warm smiles at Yalta hid fierce rows over Poland. Britain had gone to war in 1939 to guard Polish freedom and backed Polish exiles in London. Stalin, counting 27 million Soviet war dead, demanded a loyal Polish <strong>buffer zone</strong> against attack.</p><p class=\"prose-p\">At Yalta, Stalin signed the <strong>Declaration on Liberated Europe</strong>, promising free polls. Weeks later, Soviet agents seized sixteen non-communist Polish leaders. Moscow moved Poland’s borders west and backed the Lublin Communist group instead.</p>",
           "image": "/images/aqa_cold_war/l01_b2_yalta_big_three_1945.jpg",
           "image_alt": "Winston Churchill, Franklin D. Roosevelt, and Joseph Stalin seated in the courtyard of Livadia Palace at the Yalta Conference in February 1945",
-          "caption": "Churchill, Roosevelt, and Stalin at Yalta (February 1945): despite warm courtyard photographs, sharp disputes over Poland’s borders and “free elections” under the Declaration on Liberated Europe exposed deep cracks in the Grand Alliance."
+          "caption": "Churchill, Roosevelt, and Stalin at Yalta (February 1945): despite warm courtyard photographs, sharp disputes over Poland’s borders and “free elections” under the Declaration on Liberated Europe exposed deep cracks in the Grand Alliance.",
+          "sources": [
+            {
+              "id": "cw_l2_src_b",
+              "letter": "B",
+              "type": "visual",
+              "title": "Source B (Official Diplomatic Accord): Protocol of Proceedings of the Crimea (Yalta) Conference (11 February 1945)",
+              "text": "The Premier of the Union of Soviet Socialist Republics, the Prime Minister of the United Kingdom, and the President of the United States of America have consulted with each other in the common interests of the peoples of their countries and those of liberated Europe. They jointly declare their mutual agreement to concert the policies of their three Governments in assisting the peoples liberated from the domination of Nazi Germany... to solve by democratic means their pressing political and economic problems... and to foster conditions in which the liberated peoples may exercise the right of all peoples to choose the form of government under which they will live—the restoration of sovereign rights and self-government to those peoples who have been forcibly deprived of them by the aggressor nations.",
+              "caption": "Archival facsimile of the Big Three’s signed Yalta Agreement (11 February 1945, NARA), illustrating the formal diplomatic accords signed alongside the conference’s public Declaration on Liberated Europe.",
+              "citation": "Foreign Relations of the United States: The Conferences at Malta and Yalta, 1945 (US Government Printing Office, 1955).",
+              "provenance": "Jointly drafted and signed by Stalin, Roosevelt, and Churchill at Livadia Palace, Yalta, on 11 February 1945.",
+              "context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow.",
+              "question": "What specific pledge did the Big Three make to the liberated peoples of Europe regarding post-war elections?",
+              "disciplinary_focus": "Interpreting Legal Treaties & Contradictory Meanings",
+              "image": "/images/cold_war/yalta_agreement_document_1945.png",
+              "src": "/images/cold_war/yalta_agreement_document_1945.png",
+              "question_badge": "DIPLOMATIC TREATY",
+              "model_answer": "They pledged to assist liberated populations in forming broadly representative interim governments and holding free, democratic elections as early as possible.",
+              "source_context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow.",
+              "teacher_notes": {
+                "source_context": "This declaration was hailed in the West as a triumph for democracy. However, Stalin interpreted 'democratic' governments in Eastern Europe to mean governments that were unconditionally friendly and subservient to Moscow. **Class Discussion:** Why did Stalin's definition of 'democracy' in Poland completely contradict what Churchill and Roosevelt expected when they signed this declaration?",
+                "hinge_question": "Why did Stalin's definition of 'democracy' in Poland completely contradict what Churchill and Roosevelt expected when they signed this declaration?"
+              },
+              "studio_audio": "/audio/sources/cold_war/lesson_2_sB.mp3",
+              "studio_voice_label": "Protocol of Proceedings of the C…",
+              "target_stage": 2,
+              "evidential_move": "Tests Written Free-Election Pledge",
+              "story_bridge": "Signed at Yalta, this formal accord promised free elections across liberated Europe even though Stalin and Churchill read democracy in opposite ways."
+            },
+            {
+              "id": "cw_l2_src_c",
+              "letter": "C",
+              "type": "written",
+              "title": "Source C (Diplomatic Protest): Polish Government-in-Exile Statement on Yalta (13 February 1945)",
+              "text": "“The Polish Government declares that the decisions of the Three-Power conference concerning Poland cannot be recognized by the Polish Government and cannot bind the Polish Nation.”",
+              "caption": "Official protest issued in London by the Polish Government-in-Exile two days after the Big Three’s Yalta communiqué redrew Poland’s borders and accepted a Soviet-backed provisional government.",
+              "citation": "The Times (London), \"The Polish Refusal\", 14 February 1945; Providence College Digital Commons (Public Domain / UK CDPA 1988 s.30(1ZA), 26 words).",
+              "provenance": "Issued in London by the exiled Polish Cabinet on 13 February 1945, immediately after Roosevelt, Churchill, and Stalin published the Yalta agreements.",
+              "context": "Britain had declared war on Germany in September 1939 to defend Polish independence, and hundreds of thousands of Polish troops fought alongside the Allies. Yet at Yalta in February 1945, the Big Three negotiated Poland’s borders and future government without inviting Polish representatives.",
+              "question": "Why did the Polish Government-in-Exile feel betrayed by Britain and the United States at the Yalta Conference?",
+              "disciplinary_focus": "ALLIED BETRAYAL & SOVEREIGNTY",
+              "question_badge": "Perspective & Voice",
+              "model_answer": "The Big Three decided Poland’s borders and recognised a Soviet-backed provisional government without consulting Poland’s exiled leaders, who had fought alongside the Allies since 1939. To Poles, Yalta felt like a \"fifth partition\" imposed over their heads.",
+              "source_context": "Adding Poland’s own protest alongside Big Three summits stops pupils viewing Yalta solely through Churchill, Roosevelt, and Stalin’s eyes.",
+              "teacher_notes": {
+                "source_context": "Adding Poland’s own protest alongside Big Three summits stops pupils viewing Yalta solely through Churchill, Roosevelt, and Stalin’s eyes. **Class Discussion:** Why did Churchill and Roosevelt accept Stalin’s border demands for Poland at Yalta despite Britain having gone to war for Poland in 1939?",
+                "hinge_question": "Why did Churchill and Roosevelt accept Stalin’s border demands for Poland at Yalta despite Britain having gone to war for Poland in 1939?"
+              },
+              "author": "Polish Government-in-Exile (London)",
+              "date": "13 February 1945",
+              "studio_audio": "/audio/sources/cold_war/lesson_2_sC.mp3",
+              "studio_voice_label": "Polish Government-in-Exile State…",
+              "target_stage": 2,
+              "evidential_move": "Voices Polish Betrayal Over Border Deal",
+              "story_bridge": "Issued in London two days after Yalta, Poland’s exiled leaders expose how Big Three bargaining handed away Polish territory without their consent."
+            }
+          ],
+          "pair_bridge": "Big Three pledge vs Polish exile protest"
         },
         {
           "act": 3,
           "title": "Changing of the Guard: Truman, Attlee, and Stalin at Potsdam (July 1945)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Roosevelt died in April 1945, putting blunt Vice-President <strong>Harry S. Truman</strong> in the White House. Days later, Truman scolded Soviet envoy Vyacheslav Molotov over broken Polish vows.</p><p class=\"prose-p\">When leaders met at <strong>Potsdam</strong> near ruined Berlin in July, British voters changed the table too. Labour’s <strong>Clement Attlee</strong> took Churchill’s seat after winning Britain’s general election. With the common Nazi foe gone, wartime unity vanished as only Stalin stayed from Yalta to face new rivals.</p>",
-          "source": {
-            "id": "cw_l2_src_c",
-            "letter": "C",
-            "type": "written",
-            "title": "Source C (Diplomatic Protest): Polish Government-in-Exile Statement on Yalta (13 February 1945)",
-            "text": "“The Polish Government declares that the decisions of the Three-Power conference concerning Poland cannot be recognized by the Polish Government and cannot bind the Polish Nation.”",
-            "caption": "Official protest issued in London by the Polish Government-in-Exile two days after the Big Three’s Yalta communiqué redrew Poland’s borders and accepted a Soviet-backed provisional government.",
-            "citation": "The Times (London), \"The Polish Refusal\", 14 February 1945; Providence College Digital Commons (Public Domain / UK CDPA 1988 s.30(1ZA), 26 words).",
-            "provenance": "Issued in London by the exiled Polish Cabinet on 13 February 1945, immediately after Roosevelt, Churchill, and Stalin published the Yalta agreements.",
-            "context": "Britain had declared war on Germany in September 1939 to defend Polish independence, and hundreds of thousands of Polish troops fought alongside the Allies. Yet at Yalta in February 1945, the Big Three negotiated Poland’s borders and future government without inviting Polish representatives.",
-            "question": "Why did the Polish Government-in-Exile feel betrayed by Britain and the United States at the Yalta Conference?",
-            "disciplinary_focus": "ALLIED BETRAYAL & SOVEREIGNTY",
-            "question_badge": "Perspective & Voice",
-            "model_answer": "The Big Three decided Poland’s borders and recognised a Soviet-backed provisional government without consulting Poland’s exiled leaders, who had fought alongside the Allies since 1939. To Poles, Yalta felt like a \"fifth partition\" imposed over their heads.",
-            "source_context": "Adding Poland’s own protest alongside Big Three summits stops pupils viewing Yalta solely through Churchill, Roosevelt, and Stalin’s eyes.",
-            "teacher_notes": {
-              "source_context": "Adding Poland’s own protest alongside Big Three summits stops pupils viewing Yalta solely through Churchill, Roosevelt, and Stalin’s eyes. **Class Discussion:** Why did Churchill and Roosevelt accept Stalin’s border demands for Poland at Yalta despite Britain having gone to war for Poland in 1939?",
-              "hinge_question": "Why did Churchill and Roosevelt accept Stalin’s border demands for Poland at Yalta despite Britain having gone to war for Poland in 1939?"
-            },
-            "author": "Polish Government-in-Exile (London)",
-            "date": "13 February 1945",
-            "studio_audio": "/audio/sources/cold_war/lesson_2_sC.mp3",
-            "studio_voice_label": "Polish Government-in-Exile State…"
-          },
           "image": "/images/cold_war/potsdam_conference_1945.jpg",
           "image_alt": "Colour U.S. Army Signal Corps photograph showing British Prime Minister Clement Attlee, U.S. President Harry S. Truman, and Soviet Premier Joseph Stalin seated in wicker armchairs at Cecilienhof Palace with Admiral Leahy, Ernest Bevin, James Byrnes, and Vyacheslav Molotov standing behind them",
           "caption": "Changing of the Guard at Potsdam — Clement Attlee, Harry S. Truman, and Joseph Stalin at Cecilienhof Palace (1 August 1945, U.S. Signal Corps): With Roosevelt dead and Attlee replacing Churchill mid-summit, talks with Stalin grew openly confrontational.",
           "act_title": "Stage 3: Potsdam Leadership Transition — How did Truman and Attlee alter diplomacy with Stalin at Potsdam?",
           "date_badge": "July 1945",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Roosevelt died in April 1945, putting blunt Vice-President <strong>Harry S. Truman</strong> in the White House. Days later, Truman scolded Soviet envoy Vyacheslav Molotov over broken Polish vows.</p><p class=\"prose-p\">When leaders met at <strong>Potsdam</strong> near ruined Berlin in July, British voters changed the table too. Labour’s <strong>Clement Attlee</strong> took Churchill’s seat after winning Britain’s general election. With the common Nazi foe gone, wartime unity vanished as only Stalin stayed from Yalta to face new rivals.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Roosevelt died in April 1945, putting blunt Vice-President <strong>Harry S. Truman</strong> in the White House. Days later, Truman scolded Soviet envoy Vyacheslav Molotov over broken Polish vows.</p><p class=\"prose-p\">When leaders met at <strong>Potsdam</strong> near ruined Berlin in July, British voters changed the table too. Labour’s <strong>Clement Attlee</strong> took Churchill’s seat after winning Britain’s general election. With the common Nazi foe gone, wartime unity vanished as only Stalin stayed from Yalta to face new rivals.</p>",
+          "sources": []
         },
         {
           "act": 4,
           "title": "The Trinity Test and Truman’s Atomic Diplomatic Leverage",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> A coded wire reached Truman at Potsdam on 16 July 1945: the <strong>Trinity nuclear test</strong> had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table.</p><p class=\"prose-p\">On 24 July, Truman told Stalin lightly that America held “a new weapon of unusual destructive force”. Stalin kept calm because <strong>Soviet spies</strong> inside the US bomb team had already warned him. Even so, hiding the weapon convinced Moscow that Washington meant to threaten Russia.</p>",
-          "source": {
-            "id": "cw_l2_src_d",
-            "letter": "D",
-            "type": "visual",
-            "title": "Source D (Nuclear Turning Point): The Atomic Bomb and Truman’s Potsdam Calculations (July–August 1945)",
-            "text": "We have discovered the most terrible bomb in the history of the world. It may be the fire destruction prophesied in the Euphrates Valley Era, after Noah and his fabulous Ark... This weapon is to be used against Japan between now and August 10th. I have told the Secretary of War, Mr. Stimson, to use it so that military objectives and soldiers and sailors are the target and not women and children... The target will be a purely military one and we will issue a warning statement asking the Japs to surrender and save lives. It is certainly a good thing for the world that Hitler's crowd or Stalin's did not discover this atomic bomb. It seems to be the most terrible thing ever discovered, but it can be made the most useful.",
-            "caption": "The towering mushroom cloud rising above Hiroshima on 6 August 1945, providing horrific confirmation of the atomic monopoly Truman had learned about while conferring with Stalin at Potsdam.",
-            "citation": "Harry S. Truman Presidential Library & Museum (President's Personal Diary, 25 July 1945, Box 312).",
-            "provenance": "Written by President Harry S. Truman in his private bedside journal at the 'Little White House' in Babelsberg, near Potsdam, Germany, on 25 July 1945.",
-            "context": "This deeply personal diary entry shows Truman grappling with the terrifying moral weight of atomic weaponry while simultaneously realising that it gave America supreme geopolitical supremacy over Stalin.",
-            "question": "How did successful testing of the atomic bomb dramatically change President Truman’s bargaining posture toward Stalin at Potsdam?",
-            "disciplinary_focus": "Human Mindset, Private Diary & Moral Responsibility",
-            "image": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
-            "src": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
-            "question_badge": "NUCLEAR DIPLOMACY",
-            "model_answer": "It convinced Truman that the US no longer needed Soviet military assistance to defeat Japan, giving him immense diplomatic leverage to resist Soviet demands for German reparations.",
-            "source_context": "This deeply personal diary entry shows Truman grappling with the terrifying moral weight of atomic weaponry while simultaneously realising that it gave America supreme geopolitical supremacy over Stalin.",
-            "teacher_notes": {
-              "source_context": "This deeply personal diary entry shows Truman grappling with the terrifying moral weight of atomic weaponry while simultaneously realising that it gave America supreme geopolitical supremacy over Stalin. **Hinge Question:** Truman wrote that the atomic bomb might be 'the most terrible thing ever discovered.' Why did he still choose to drop it on Hiroshima and Nagasaki two weeks later?",
-              "hinge_question": "Truman wrote that the atomic bomb might be 'the most terrible thing ever discovered.' Why did he still choose to drop it on Hiroshima and Nagasaki two weeks later?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_2_sD.mp3",
-            "studio_voice_label": "The Atomic Bomb and Truman’s Pot…"
-          },
           "act_title": "Stage 4: The Trinity Test and Atomic Leverage — Why did Truman’s atomic warning at Potsdam deepen Stalin’s suspicion?",
           "date_badge": "July 1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> A coded wire reached Truman at Potsdam on 16 July 1945: the <strong>Trinity nuclear test</strong> had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table.</p><p class=\"prose-p\">On 24 July, Truman told Stalin lightly that America held “a new weapon of unusual destructive force”. Stalin kept calm because <strong>Soviet spies</strong> inside the US bomb team had already warned him. Even so, hiding the weapon convinced Moscow that Washington meant to threaten Russia.</p>",
           "image": "/images/gcse_cold_war/kt1/cw_l1_b4_trinity_fireball_july_1945.jpg",
           "image_alt": "High-speed Los Alamos photograph capturing the glowing hemispherical atomic fireball dome 0.016 seconds after detonation on the New Mexico desert floor during the Trinity nuclear test on 16 July 1945",
-          "caption": "The Trinity Atomic Test Fireball at 0.016 Seconds, New Mexico (16 July 1945, Berlyn Brixner, Los Alamos National Laboratory): Detonated on the eve of Potsdam, America’s secret weapon stiffened Truman’s diplomacy when he hinted to Stalin on 24 July about \"a new weapon of unusual destructive force\"."
+          "caption": "The Trinity Atomic Test Fireball at 0.016 Seconds, New Mexico (16 July 1945, Berlyn Brixner, Los Alamos National Laboratory): Detonated on the eve of Potsdam, America’s secret weapon stiffened Truman’s diplomacy when he hinted to Stalin on 24 July about \"a new weapon of unusual destructive force\".",
+          "sources": [
+            {
+              "id": "cw_l2_src_d",
+              "letter": "D",
+              "type": "visual",
+              "title": "Source D (Nuclear Turning Point): The Atomic Bomb and Truman’s Potsdam Calculations (July–August 1945)",
+              "text": "We have discovered the most terrible bomb in the history of the world. It may be the fire destruction prophesied in the Euphrates Valley Era, after Noah and his fabulous Ark... This weapon is to be used against Japan between now and August 10th. I have told the Secretary of War, Mr. Stimson, to use it so that military objectives and soldiers and sailors are the target and not women and children... The target will be a purely military one and we will issue a warning statement asking the Japs to surrender and save lives. It is certainly a good thing for the world that Hitler's crowd or Stalin's did not discover this atomic bomb. It seems to be the most terrible thing ever discovered, but it can be made the most useful.",
+              "caption": "The towering mushroom cloud rising above Hiroshima on 6 August 1945, providing horrific confirmation of the atomic monopoly Truman had learned about while conferring with Stalin at Potsdam.",
+              "citation": "Harry S. Truman Presidential Library & Museum (President's Personal Diary, 25 July 1945, Box 312).",
+              "provenance": "Written by President Harry S. Truman in his private bedside journal at the 'Little White House' in Babelsberg, near Potsdam, Germany, on 25 July 1945.",
+              "context": "This deeply personal diary entry shows Truman grappling with the terrifying moral weight of atomic weaponry while simultaneously realising that it gave America supreme geopolitical supremacy over Stalin.",
+              "question": "How did successful testing of the atomic bomb dramatically change President Truman’s bargaining posture toward Stalin at Potsdam?",
+              "disciplinary_focus": "Human Mindset, Private Diary & Moral Responsibility",
+              "image": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
+              "src": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
+              "question_badge": "NUCLEAR DIPLOMACY",
+              "model_answer": "It convinced Truman that the US no longer needed Soviet military assistance to defeat Japan, giving him immense diplomatic leverage to resist Soviet demands for German reparations.",
+              "source_context": "This deeply personal diary entry shows Truman grappling with the terrifying moral weight of atomic weaponry while simultaneously realising that it gave America supreme geopolitical supremacy over Stalin.",
+              "teacher_notes": {
+                "source_context": "This deeply personal diary entry shows Truman grappling with the terrifying moral weight of atomic weaponry while simultaneously realising that it gave America supreme geopolitical supremacy over Stalin. **Hinge Question:** Truman wrote that the atomic bomb might be 'the most terrible thing ever discovered.' Why did he still choose to drop it on Hiroshima and Nagasaki two weeks later?",
+                "hinge_question": "Truman wrote that the atomic bomb might be 'the most terrible thing ever discovered.' Why did he still choose to drop it on Hiroshima and Nagasaki two weeks later?"
+              },
+              "studio_audio": "/audio/sources/cold_war/lesson_2_sD.mp3",
+              "studio_voice_label": "The Atomic Bomb and Truman’s Pot…",
+              "target_stage": 4,
+              "evidential_move": "Uncovers Nuclear Leverage at Potsdam",
+              "story_bridge": "Written right after the Trinity nuclear test worked, Truman’s diary reveals how atomic power stiffened his bargaining stance across the Potsdam table."
+            },
+            {
+              "id": "cw_l2_src_e",
+              "letter": "E",
+              "type": "written",
+              "title": "Source E (Hibakusha Eyewitness Diary): Dr Michihiko Hachiya, Hiroshima Diary (6 August 1945)",
+              "text": "“Suddenly, a strong flash of light startled me - and then another. [...] Garden shadows disappeared. The view where a moment before had been so bright and sunny was now dark and hazy. [...] A profound weakness overcame me, so I stopped to regain my strength. To my surprise I discovered that I was completely naked.”",
+              "caption": "Entry for 6 August 1945 by Japanese hospital director Dr Michihiko Hachiya, describing the instant the US atomic bomb detonated over Hiroshima.",
+              "citation": "Michihiko Hachiya, Hiroshima Diary: The Journal of a Japanese Physician, trans. Warner Wells (Chapel Hill: UNC Press, 1955), pp. 14–15 (UK CDPA 1988 s.30(1ZA), 56 words).",
+              "provenance": "Written in Hiroshima by Hibakusha (atomic bomb survivor) physician Dr Michihiko Hachiya, who was badly wounded when the blast destroyed his home.",
+              "context": "While President Truman wrote privately at Potsdam about the new atomic bomb as a diplomatic lever over Stalin, ordinary civilians in Hiroshima and Nagasaki experienced the blast as sudden, incomprehensible devastation. Dr Hachiya survived the initial flash at home and treated wounded victims for weeks afterwards.",
+              "question": "How does Dr Hachiya’s diary challenge the way American leaders at Potsdam described the \"success\" of the atomic bomb (Source D)?",
+              "disciplinary_focus": "CIVILIAN REALITY OF ATOMIC WARFARE",
+              "question_badge": "Cross-Referencing",
+              "model_answer": "Truman’s diary focused on military strategy and diplomatic power over the Soviet Union, whereas Hachiya reveals the terrifying physical shock and destruction inflicted on ordinary people’s bodies and homes in an instant. Comparing both sources exposes the human reality behind atomic diplomacy.",
+              "source_context": "Pairing a Hibakusha survivor’s diary directly with Truman’s Potsdam calculations ensures nuclear weapons are not treated merely as abstract diplomatic bargaining chips.",
+              "teacher_notes": {
+                "source_context": "Pairing a Hibakusha survivor’s diary directly with Truman’s Potsdam calculations ensures nuclear weapons are not treated merely as abstract diplomatic bargaining chips. **Class Discussion:** What important truth about 6 August 1945 would be missing if historians studied only Truman’s diary and Potsdam photographs?",
+                "hinge_question": "What important truth about 6 August 1945 would be missing if historians studied only Truman’s diary and Potsdam photographs?"
+              },
+              "author": "Dr Michihiko Hachiya (Director, Hiroshima Communications Hospital)",
+              "date": "6 August 1945",
+              "studio_audio": "/audio/sources/cold_war/lesson_2_sE.mp3",
+              "studio_voice_label": "Dr Michihiko Hachiya",
+              "target_stage": 4,
+              "evidential_move": "Confronts Atomic Strategy With Survivor Shock",
+              "story_bridge": "Placed beside Truman’s strategic notes, hospital director Hachiya’s eyewitness diary reveals the terrifying human price behind Washington’s new diplomatic weapon."
+            }
+          ],
+          "pair_bridge": "Presidential atomic strategy vs survivor shock"
         },
         {
           "act": 5,
           "title": "Reparations and the Division of Germany: The Grand Alliance Dies",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across eastern Germany in summer 1945, Soviet teams unbolted whole rail lines and factories to haul east as war pay, or <strong>reparations</strong>. Because Nazi troops had wrecked western Russia, Stalin wanted $20 billion, half for the USSR. Truman and Attlee said no, knowing harsh fines had helped break Weimar Germany.</p><p class=\"prose-p\">Under the <strong>Allied Control Council</strong>, each side took goods mainly from its own zone. Splitting Germany’s wealth ended the Grand Alliance and set Europe on course for two rival camps.</p>",
-          "source": {
-            "id": "cw_l2_src_e",
-            "letter": "E",
-            "type": "written",
-            "title": "Source E (Hibakusha Eyewitness Diary): Dr Michihiko Hachiya, Hiroshima Diary (6 August 1945)",
-            "text": "“Suddenly, a strong flash of light startled me - and then another. [...] Garden shadows disappeared. The view where a moment before had been so bright and sunny was now dark and hazy. [...] A profound weakness overcame me, so I stopped to regain my strength. To my surprise I discovered that I was completely naked.”",
-            "caption": "Entry for 6 August 1945 by Japanese hospital director Dr Michihiko Hachiya, describing the instant the US atomic bomb detonated over Hiroshima.",
-            "citation": "Michihiko Hachiya, Hiroshima Diary: The Journal of a Japanese Physician, trans. Warner Wells (Chapel Hill: UNC Press, 1955), pp. 14–15 (UK CDPA 1988 s.30(1ZA), 56 words).",
-            "provenance": "Written in Hiroshima by Hibakusha (atomic bomb survivor) physician Dr Michihiko Hachiya, who was badly wounded when the blast destroyed his home.",
-            "context": "While President Truman wrote privately at Potsdam about the new atomic bomb as a diplomatic lever over Stalin, ordinary civilians in Hiroshima and Nagasaki experienced the blast as sudden, incomprehensible devastation. Dr Hachiya survived the initial flash at home and treated wounded victims for weeks afterwards.",
-            "question": "How does Dr Hachiya’s diary challenge the way American leaders at Potsdam described the \"success\" of the atomic bomb (Source D)?",
-            "disciplinary_focus": "CIVILIAN REALITY OF ATOMIC WARFARE",
-            "question_badge": "Cross-Referencing",
-            "model_answer": "Truman’s diary focused on military strategy and diplomatic power over the Soviet Union, whereas Hachiya reveals the terrifying physical shock and destruction inflicted on ordinary people’s bodies and homes in an instant. Comparing both sources exposes the human reality behind atomic diplomacy.",
-            "source_context": "Pairing a Hibakusha survivor’s diary directly with Truman’s Potsdam calculations ensures nuclear weapons are not treated merely as abstract diplomatic bargaining chips.",
-            "teacher_notes": {
-              "source_context": "Pairing a Hibakusha survivor’s diary directly with Truman’s Potsdam calculations ensures nuclear weapons are not treated merely as abstract diplomatic bargaining chips. **Class Discussion:** What important truth about 6 August 1945 would be missing if historians studied only Truman’s diary and Potsdam photographs?",
-              "hinge_question": "What important truth about 6 August 1945 would be missing if historians studied only Truman’s diary and Potsdam photographs?"
-            },
-            "author": "Dr Michihiko Hachiya (Director, Hiroshima Communications Hospital)",
-            "date": "6 August 1945",
-            "studio_audio": "/audio/sources/cold_war/lesson_2_sE.mp3",
-            "studio_voice_label": "Dr Michihiko Hachiya"
-          },
           "image": "/images/ks3_cold_war/cw_l2_b4_allies_brandenburg_gate_1945.jpg",
           "image_alt": "Original July 1945 War Office colour photograph showing British Field Marshal Sir Bernard Montgomery in black beret walking alongside decorated Soviet Marshals Georgy Zhukov and Konstantin Rokossovsky in front of the shell-damaged Brandenburg Gate and gutted Berlin buildings",
           "caption": "Allied Commanders Before the Ruined Brandenburg Gate in Four-Sector Berlin (12 July 1945, Official War Office Photograph, IWM): Clashes at Potsdam over Stalin’s $20 billion reparations demand left Germany carved into separate economic zones and ended the wartime Grand Alliance.",
@@ -2650,7 +2583,8 @@ export default {
             "outcome": "With Hitler gone, clashing plans for German factories and reparations fractured the wartime Grand Alliance at Potsdam.",
             "discussion_prompt": "Could Truman and Stalin have compromised at Potsdam over Germany’s $20 billion reparations?",
             "prose_hash": "07a4a0edfcc0"
-          }
+          },
+          "sources": []
         }
       ],
       "video": [
@@ -2712,7 +2646,10 @@ export default {
           "teacher_notes": {
             "source_context": "This iconic photograph captures the delicate summit diplomacy of the Grand Alliance. Roosevelt looks noticeably frail (he died two months later), while Stalin appears confident on home territory. **Hinge Question:** Why was it far easier for these three leaders to agree on defeating Nazi Germany than on how Europe should be governed after the war?",
             "hinge_question": "Why was it far easier for these three leaders to agree on defeating Nazi Germany than on how Europe should be governed after the war?"
-          }
+          },
+          "target_stage": 1,
+          "evidential_move": "Reads Summit Tension Behind Smiles",
+          "story_bridge": "Posed outside Crimea’s white palace in February 1945, this Big Three portrait hides Roosevelt’s fading health and growing distrust behind wartime smiles."
         },
         {
           "id": "cw_l2_src_b",
@@ -2736,7 +2673,10 @@ export default {
             "hinge_question": "Why did Stalin's definition of 'democracy' in Poland completely contradict what Churchill and Roosevelt expected when they signed this declaration?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_2_sB.mp3",
-          "studio_voice_label": "Protocol of Proceedings of the C…"
+          "studio_voice_label": "Protocol of Proceedings of the C…",
+          "target_stage": 2,
+          "evidential_move": "Tests Written Free-Election Pledge",
+          "story_bridge": "Signed at Yalta, this formal accord promised free elections across liberated Europe even though Stalin and Churchill read democracy in opposite ways."
         },
         {
           "id": "cw_l2_src_c",
@@ -2760,7 +2700,10 @@ export default {
           "author": "Polish Government-in-Exile (London)",
           "date": "13 February 1945",
           "studio_audio": "/audio/sources/cold_war/lesson_2_sC.mp3",
-          "studio_voice_label": "Polish Government-in-Exile State…"
+          "studio_voice_label": "Polish Government-in-Exile State…",
+          "target_stage": 2,
+          "evidential_move": "Voices Polish Betrayal Over Border Deal",
+          "story_bridge": "Issued in London two days after Yalta, Poland’s exiled leaders expose how Big Three bargaining handed away Polish territory without their consent."
         },
         {
           "id": "cw_l2_src_d",
@@ -2784,7 +2727,10 @@ export default {
             "hinge_question": "Truman wrote that the atomic bomb might be 'the most terrible thing ever discovered.' Why did he still choose to drop it on Hiroshima and Nagasaki two weeks later?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_2_sD.mp3",
-          "studio_voice_label": "The Atomic Bomb and Truman’s Pot…"
+          "studio_voice_label": "The Atomic Bomb and Truman’s Pot…",
+          "target_stage": 4,
+          "evidential_move": "Uncovers Nuclear Leverage at Potsdam",
+          "story_bridge": "Written right after the Trinity nuclear test worked, Truman’s diary reveals how atomic power stiffened his bargaining stance across the Potsdam table."
         },
         {
           "id": "cw_l2_src_e",
@@ -2808,7 +2754,10 @@ export default {
           "author": "Dr Michihiko Hachiya (Director, Hiroshima Communications Hospital)",
           "date": "6 August 1945",
           "studio_audio": "/audio/sources/cold_war/lesson_2_sE.mp3",
-          "studio_voice_label": "Dr Michihiko Hachiya"
+          "studio_voice_label": "Dr Michihiko Hachiya",
+          "target_stage": 4,
+          "evidential_move": "Confronts Atomic Strategy With Survivor Shock",
+          "story_bridge": "Placed beside Truman’s strategic notes, hospital director Hachiya’s eyewitness diary reveals the terrifying human price behind Washington’s new diplomatic weapon."
         }
       ],
       "causal_domino_spine": {
@@ -4217,30 +4166,6 @@ export default {
           "act": 1,
           "title": "Churchill’s Fulton Speech: The Descent of the Iron Curtain (1946)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Hungarian boss Mátyás Rákosi bragged of slicing up rival parties bit by bit with <strong>salami tactics</strong>. Using rigged votes and secret police arrests from 1945 to 1947, Stalin built loyal communist <strong>satellite states</strong> in Poland, Romania, Bulgaria, Hungary, and Albania.</p><p class=\"prose-p\">Speaking beside Truman in Fulton, Missouri, in March 1946, Winston Churchill warned that “an <strong>iron curtain</strong> has descended across the Continent”. Stalin called Churchill a warmonger like Hitler, yet the stark phrase spread fast.</p>",
-          "source": {
-            "id": "cw_l3_src_a",
-            "letter": "A",
-            "type": "visual",
-            "title": "Source A (Broadcast Photograph & Speech): Winston Churchill’s \"Sinews of Peace\" Address (Fulton, 5 March 1946)",
-            "text": "From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent. Behind that line lie all the capitals of the ancient states of Central and Eastern Europe. Warsaw, Berlin, Prague, Vienna, Budapest, Belgrade, Bucharest and Sofia, all these famous cities and the populations around them lie in what I must call the Soviet sphere, and all are subject in one form or another, not only to Soviet influence but to a very high and, in many cases, increasing measure of control from Moscow... The Communist parties, which were very small in all these Eastern States of Europe, have been raised to pre-eminence and power far beyond their numbers and are seeking everywhere to obtain totalitarian control.",
-            "caption": "Photograph of British Opposition Leader Winston Churchill speaking in academic robes behind three microphones at Westminster College in Fulton, Missouri, on 5 March 1946, delivering the speech that coined the phrase 'Iron Curtain'.",
-            "citation": "Winston S. Churchill: His Complete Speeches 1897–1963, Vol. VII (Chelsea House Publishers) / Churchill Archives Centre.",
-            "provenance": "Delivered in person by former British Prime Minister Winston Churchill at Westminster College, Fulton, Missouri, on 5 March 1946, with President Harry S. Truman seated beside him on the platform.",
-            "context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states.",
-            "question": "What did Churchill mean when he warned that an \"iron curtain has descended across the Continent\"?",
-            "disciplinary_focus": "Rhetorical Metaphor & Shifting Alliances",
-            "image": "/images/cold_war/iron_curtain_churchill_speech_page.png",
-            "src": "/images/cold_war/iron_curtain_churchill_speech_page.png",
-            "question_badge": "RHETORICAL ALARM",
-            "model_answer": "Churchill warned that Moscow had imposed total military, political, and police control across Eastern and Central Europe, completely cutting those captive nations off from Western democratic contact.",
-            "source_context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states.",
-            "teacher_notes": {
-              "source_context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states. **Hinge Question:** Why did Soviet newspapers immediately attack Churchill as a 'warmonger' following this speech?",
-              "hinge_question": "Why did Soviet newspapers immediately attack Churchill as a 'warmonger' following this speech?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_3_sA.mp3",
-            "studio_voice_label": "Winston Churchill’s \"Sinews of P…"
-          },
           "act_title": "Stage 1: Churchill’s Fulton Iron Curtain Address — Why did Soviet satellite states prompt Churchill’s 1946 Fulton speech?",
           "date_badge": "March 1946",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Hungarian boss Mátyás Rákosi bragged of slicing up rival parties bit by bit with <strong>salami tactics</strong>. Using rigged votes and secret police arrests from 1945 to 1947, Stalin built loyal communist <strong>satellite states</strong> in Poland, Romania, Bulgaria, Hungary, and Albania.</p><p class=\"prose-p\">Speaking beside Truman in Fulton, Missouri, in March 1946, Winston Churchill warned that “an <strong>iron curtain</strong> has descended across the Continent”. Stalin called Churchill a warmonger like Hitler, yet the stark phrase spread fast.</p>",
@@ -4396,136 +4321,156 @@ export default {
                 "hinge": "How did the creation of NATO (1949) and the Warsaw Pact (1955) lock Europe into a forty-year military standoff?"
               }
             ]
-          }
+          },
+          "sources": [
+            {
+              "id": "cw_l3_src_a",
+              "letter": "A",
+              "type": "visual",
+              "title": "Source A (Broadcast Photograph & Speech): Winston Churchill’s \"Sinews of Peace\" Address (Fulton, 5 March 1946)",
+              "text": "From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent. Behind that line lie all the capitals of the ancient states of Central and Eastern Europe. Warsaw, Berlin, Prague, Vienna, Budapest, Belgrade, Bucharest and Sofia, all these famous cities and the populations around them lie in what I must call the Soviet sphere, and all are subject in one form or another, not only to Soviet influence but to a very high and, in many cases, increasing measure of control from Moscow... The Communist parties, which were very small in all these Eastern States of Europe, have been raised to pre-eminence and power far beyond their numbers and are seeking everywhere to obtain totalitarian control.",
+              "caption": "Photograph of British Opposition Leader Winston Churchill speaking in academic robes behind three microphones at Westminster College in Fulton, Missouri, on 5 March 1946, delivering the speech that coined the phrase 'Iron Curtain'.",
+              "citation": "Winston S. Churchill: His Complete Speeches 1897–1963, Vol. VII (Chelsea House Publishers) / Churchill Archives Centre.",
+              "provenance": "Delivered in person by former British Prime Minister Winston Churchill at Westminster College, Fulton, Missouri, on 5 March 1946, with President Harry S. Truman seated beside him on the platform.",
+              "context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states.",
+              "question": "What did Churchill mean when he warned that an \"iron curtain has descended across the Continent\"?",
+              "disciplinary_focus": "Rhetorical Metaphor & Shifting Alliances",
+              "image": "/images/cold_war/iron_curtain_churchill_speech_page.png",
+              "src": "/images/cold_war/iron_curtain_churchill_speech_page.png",
+              "question_badge": "RHETORICAL ALARM",
+              "model_answer": "Churchill warned that Moscow had imposed total military, political, and police control across Eastern and Central Europe, completely cutting those captive nations off from Western democratic contact.",
+              "source_context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states.",
+              "teacher_notes": {
+                "source_context": "Churchill was now the leader of the opposition in Britain. Free from diplomatic office, he used his speech to issue a direct warning to the American people that Stalin had betrayed his wartime promises and was turning Eastern Europe into a prison of communist police states. **Hinge Question:** Why did Soviet newspapers immediately attack Churchill as a 'warmonger' following this speech?",
+                "hinge_question": "Why did Soviet newspapers immediately attack Churchill as a 'warmonger' following this speech?"
+              },
+              "studio_audio": "/audio/sources/cold_war/lesson_3_sA.mp3",
+              "studio_voice_label": "Winston Churchill’s \"Sinews of P…",
+              "target_stage": 1,
+              "evidential_move": "Defines Europe’s New Ideological Divide",
+              "story_bridge": "Delivered beside Truman at Fulton, Churchill’s speech coined the Iron Curtain phrase to warn Western listeners that Stalin was sealing off Eastern Europe."
+            }
+          ]
         },
         {
           "act": 2,
           "title": "The Truman Doctrine and Marshall Plan: The Strategy of Containment (1947)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Early in 1947, broke Britain told Washington it could no longer pay troops aiding Greece and Turkey against communist rebels. On 12 March, Truman launched the <strong>Truman Doctrine</strong>, pledging US cash and arms to halt red expansion through <strong>containment</strong>.</p><p class=\"prose-p\">Truman saw hunger and despair as fertile ground where communism could spread. In June, George Marshall launched the <strong>Marshall Plan</strong>. US ships sent $13 billion in aid to revive West European factories, jobs, and trade.</p>",
-          "source": {
-            "id": "cw_l3_src_b",
-            "letter": "B",
-            "type": "visual",
-            "title": "Source B (Official Address to Congress): President Truman Delivering the \"Truman Doctrine\" Speech (12 March 1947)",
-            "text": "At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one. One way of life is based upon the will of the majority, and is distinguished by free institutions, representative government, free elections, guarantees of individual liberty, freedom of speech and religion, and freedom from political oppression. The second way of life is based upon the will of a minority forcibly imposed upon the majority. It relies upon terror and oppression, a controlled press and radio, fixed elections, and the suppression of personal freedoms. I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.",
-            "caption": "Official 80th Congress printed record (House Document No. 171, U.S. National Archives) of President Harry S. Truman’s 12 March 1947 address before a Joint Session of Congress requesting $400 million in urgent assistance for Greece and Turkey to contain communist expansion.",
-            "citation": "U.S. National Archives and Records Administration, Records of the U.S. House of Representatives (80th Congress, 1st Session, House Document No. 171, 12 March 1947).",
-            "provenance": "Delivered in person by President Harry S. Truman before a joint session of the United States Congress on 12 March 1947.",
-            "context": "Britain had informed Washington that it could no longer afford to fund the royalist Greek government fighting communist guerrillas. Truman seized the moment to announce an open-ended American commitment to intervene globally to stop the spread of communism.",
-            "question": "What fundamental obligation did President Truman argue the United States had toward free nations resisting communist subversion?",
-            "disciplinary_focus": "Ideological Divide & Foreign Policy Doctrine",
-            "image": "/images/ks3_cold_war/cw_l3_s1_truman_doctrine_page1_nara_1947.jpg",
-            "src": "/images/ks3_cold_war/cw_l3_s1_truman_doctrine_page1_nara_1947.jpg",
-            "question_badge": "FOREIGN POLICY DOCTRINE",
-            "model_answer": "Truman declared that America had a moral and strategic duty to support free peoples who were resisting attempted takeover by armed communist minorities or outside foreign pressures.",
-            "source_context": "Britain had informed Washington that it could no longer afford to fund the royalist Greek government fighting communist guerrillas. Truman seized the moment to announce an open-ended American commitment to intervene globally to stop the spread of communism.",
-            "teacher_notes": {
-              "source_context": "Britain had informed Washington that it could no longer afford to fund the royalist Greek government fighting communist guerrillas. Truman seized the moment to announce an open-ended American commitment to intervene globally to stop the spread of communism. **Hinge Question:** Was the Truman Doctrine a noble defence of human freedom, or an aggressive American pledge to police the entire globe?",
-              "hinge_question": "Was the Truman Doctrine a noble defence of human freedom, or an aggressive American pledge to police the entire globe?"
-            },
-            "image_alt": "Official printed 80th Congress House of Representatives Document No. 171 titled RECOMMENDATION FOR ASSISTANCE TO GREECE AND TURKEY — ADDRESS OF THE PRESIDENT OF THE UNITED STATES DELIVERED BEFORE A JOINT SESSION OF THE SENATE AND THE HOUSE OF REPRESENTATIVES, MARCH 12, 1947",
-            "studio_audio": "/audio/sources/cold_war/lesson_3_sB.mp3",
-            "studio_voice_label": "President Truman Delivering the…"
-          },
           "image": "/images/ks3_cold_war/cw_l3_b1_marshall_plan_germany_nara_541691.jpg",
           "image_alt": "U.S. National Archives photograph showing a smiling West Berlin reconstruction workman shovelling building mortar in front of a large wall sign featuring the Berlin Bear and Stars-and-Stripes shield reading BERLINER-NOT-PROGRAMM MIT MARSHALL-PLAN-HILFE",
           "caption": "Economic Containment in Action — Rebuilding West Berlin Under the Marshall Plan (\"Berliner-Not-Programm mit Marshall-Plan-Hilfe\", U.S. National Archives 541691): Between 1948 and 1952, Washington pumped over $13 billion into Western Europe to revive industry and stop voters turning to communism.",
           "act_title": "Stage 2: Truman Doctrine and Marshall Aid — How did the Truman Doctrine and Marshall Plan enact containment in 1947?",
           "date_badge": "1947",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Early in 1947, broke Britain told Washington it could no longer pay troops aiding Greece and Turkey against communist rebels. On 12 March, Truman launched the <strong>Truman Doctrine</strong>, pledging US cash and arms to halt red expansion through <strong>containment</strong>.</p><p class=\"prose-p\">Truman saw hunger and despair as fertile ground where communism could spread. In June, George Marshall launched the <strong>Marshall Plan</strong>. US ships sent $13 billion in aid to revive West European factories, jobs, and trade.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Early in 1947, broke Britain told Washington it could no longer pay troops aiding Greece and Turkey against communist rebels. On 12 March, Truman launched the <strong>Truman Doctrine</strong>, pledging US cash and arms to halt red expansion through <strong>containment</strong>.</p><p class=\"prose-p\">Truman saw hunger and despair as fertile ground where communism could spread. In June, George Marshall launched the <strong>Marshall Plan</strong>. US ships sent $13 billion in aid to revive West European factories, jobs, and trade.</p>",
+          "sources": [
+            {
+              "id": "cw_l3_src_b",
+              "letter": "B",
+              "type": "visual",
+              "title": "Source B (Official Address to Congress): President Truman Delivering the \"Truman Doctrine\" Speech (12 March 1947)",
+              "text": "At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one. One way of life is based upon the will of the majority, and is distinguished by free institutions, representative government, free elections, guarantees of individual liberty, freedom of speech and religion, and freedom from political oppression. The second way of life is based upon the will of a minority forcibly imposed upon the majority. It relies upon terror and oppression, a controlled press and radio, fixed elections, and the suppression of personal freedoms. I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.",
+              "caption": "Official 80th Congress printed record (House Document No. 171, U.S. National Archives) of President Harry S. Truman’s 12 March 1947 address before a Joint Session of Congress requesting $400 million in urgent assistance for Greece and Turkey to contain communist expansion.",
+              "citation": "U.S. National Archives and Records Administration, Records of the U.S. House of Representatives (80th Congress, 1st Session, House Document No. 171, 12 March 1947).",
+              "provenance": "Delivered in person by President Harry S. Truman before a joint session of the United States Congress on 12 March 1947.",
+              "context": "Britain had informed Washington that it could no longer afford to fund the royalist Greek government fighting communist guerrillas. Truman seized the moment to announce an open-ended American commitment to intervene globally to stop the spread of communism.",
+              "question": "What fundamental obligation did President Truman argue the United States had toward free nations resisting communist subversion?",
+              "disciplinary_focus": "Ideological Divide & Foreign Policy Doctrine",
+              "image": "/images/ks3_cold_war/cw_l3_s1_truman_doctrine_page1_nara_1947.jpg",
+              "src": "/images/ks3_cold_war/cw_l3_s1_truman_doctrine_page1_nara_1947.jpg",
+              "question_badge": "FOREIGN POLICY DOCTRINE",
+              "model_answer": "Truman declared that America had a moral and strategic duty to support free peoples who were resisting attempted takeover by armed communist minorities or outside foreign pressures.",
+              "source_context": "Britain had informed Washington that it could no longer afford to fund the royalist Greek government fighting communist guerrillas. Truman seized the moment to announce an open-ended American commitment to intervene globally to stop the spread of communism.",
+              "teacher_notes": {
+                "source_context": "Britain had informed Washington that it could no longer afford to fund the royalist Greek government fighting communist guerrillas. Truman seized the moment to announce an open-ended American commitment to intervene globally to stop the spread of communism. **Hinge Question:** Was the Truman Doctrine a noble defence of human freedom, or an aggressive American pledge to police the entire globe?",
+                "hinge_question": "Was the Truman Doctrine a noble defence of human freedom, or an aggressive American pledge to police the entire globe?"
+              },
+              "image_alt": "Official printed 80th Congress House of Representatives Document No. 171 titled RECOMMENDATION FOR ASSISTANCE TO GREECE AND TURKEY — ADDRESS OF THE PRESIDENT OF THE UNITED STATES DELIVERED BEFORE A JOINT SESSION OF THE SENATE AND THE HOUSE OF REPRESENTATIVES, MARCH 12, 1947",
+              "studio_audio": "/audio/sources/cold_war/lesson_3_sB.mp3",
+              "studio_voice_label": "President Truman Delivering the…",
+              "target_stage": 2,
+              "evidential_move": "Announces Global US Containment Commitment",
+              "story_bridge": "Stepping in after Britain could no longer fund Greece and Turkey, Truman’s address commits American money and resolve to containing communism worldwide."
+            }
+          ]
         },
         {
           "act": 3,
           "title": "Soviet Salami Tactics and Cominform: Consolidating Eastern Europe",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Stalin barred Polish and Czech leaders from Marshall’s aid talks, calling US cash a trap to buy Europe. To tighten control in September 1947, he formed <strong>Cominform</strong> so every Eastern party obeyed Moscow’s orders.</p><p class=\"prose-p\">Eastern Europe’s last free cabinet fell in February 1948 during the <strong>Prague Coup</strong> in Czechoslovakia. Armed party mobs seized Czech offices while minister Jan Masaryk fell dead from a window. Alarmed US lawmakers swiftly passed full Marshall Plan funding.</p>",
-          "source": {
-            "id": "cw_l3_src_c",
-            "letter": "C",
-            "type": "visual",
-            "src": "/images/cold_war/berlin_blockade_air_corridors_map.png",
-            "image": "/images/cold_war/berlin_blockade_air_corridors_map.png",
-            "title": "Source C (Reference Map): Allied Occupation Zones & Berlin Airlift Corridors (1948–1949)",
-            "caption": "Historical reference map showing the four Allied occupation zones of Germany and the three 20-mile-wide air corridors linking British and American airfields into West Berlin across Soviet-occupied East Germany.",
-            "citation": "Historical cartographic reconstruction of the 1948–1949 Berlin Airlift corridors (Wikimedia Commons, CC BY-SA 3.0).",
-            "provenance": "Modern reference map reconstructing the three 20-mile-wide Allied flight corridors agreed with Soviet authorities in 1945 and used during the 1948–1949 Berlin Airlift (Northern Corridor from Hamburg, Central Corridor from Hanover/Bückeburg, Southern Corridor from Frankfurt).",
-            "context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties.",
-            "question": "Look at the three narrow air corridors on this map. Why did this geographic constraint make the Berlin Airlift so perilous for Allied pilots?",
-            "disciplinary_focus": "Spatial Topography & Tactical Logistics",
-            "question_badge": "AIRLIFT LOGISTICS",
-            "model_answer": "Any aircraft drifting outside the strict 20-mile boundary faced Soviet fighter buzzing or anti-aircraft radar tracking, requiring flights every three minutes in all weather conditions.",
-            "source_context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties.",
-            "teacher_notes": {
-              "source_context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties. **Hinge Question:** Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?",
-              "hinge_question": "Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?"
-            }
-          },
           "act_title": "Stage 3: Soviet Salami Tactics and Cominform — How did Cominform and the 1948 Prague Coup cement Stalin’s eastern bloc?",
           "date_badge": "1947–1948",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Stalin barred Polish and Czech leaders from Marshall’s aid talks, calling US cash a trap to buy Europe. To tighten control in September 1947, he formed <strong>Cominform</strong> so every Eastern party obeyed Moscow’s orders.</p><p class=\"prose-p\">Eastern Europe’s last free cabinet fell in February 1948 during the <strong>Prague Coup</strong> in Czechoslovakia. Armed party mobs seized Czech offices while minister Jan Masaryk fell dead from a window. Alarmed US lawmakers swiftly passed full Marshall Plan funding.</p>",
           "image": "/images/ks3_cold_war/cw_l3_b2_gottwald_prague_1948.jpg",
           "image_alt": "1948 press photograph in Prague showing Czechoslovak Communist leader Klement Gottwald wearing glasses on the left greeting foreign diplomatic envoys inside a chandelier-lit reception hall",
-          "caption": "The Prague Coup & Communist Consolidation — Czechoslovak Leader Klement Gottwald in Prague (1948, Nationaal Archief CC0): Branding Marshall Aid \"dollar imperialism\", Stalin enforced obedience through Cominform (1947) before Czech communists seized sole power in February 1948."
+          "caption": "The Prague Coup & Communist Consolidation — Czechoslovak Leader Klement Gottwald in Prague (1948, Nationaal Archief CC0): Branding Marshall Aid \"dollar imperialism\", Stalin enforced obedience through Cominform (1947) before Czech communists seized sole power in February 1948.",
+          "sources": []
         },
         {
           "act": 4,
           "title": "The Berlin Blockade and Operation Vittles: The 11-Month Airlift (1948–1949)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Every ninety seconds, cargo planes roared low over West Berlin roofs with coal, flour, and milk. Stalin’s siege began on 24 June 1948, right after Britain, France, and the USA merged their western zones as <strong>Trizonia</strong> with the new <strong>Deutsche Mark</strong>.</p><p class=\"prose-p\">Trying to starve Western forces out of the city, Moscow cut all roads, rails, and canals. For 324 days, Western flyers ran the <strong>Berlin Airlift</strong>, flying in 2.3 million tons of supplies until Stalin quit in May 1949.</p>",
-          "source": {
-            "id": "cw_l3_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/candy_bomber_gail_halvorsen_1948.jpg",
-            "image": "/images/candy_bomber_gail_halvorsen_1948.jpg",
-            "title": "Source D (Humanitarian Archival Plate): Lieutenant Gail Halvorsen and German Children during \"Operation Little Vittles\" (1948)",
-            "caption": "US Air Force transport pilot Lieutenant Gail Halvorsen, the famous \"Candy Bomber\", ties miniature parachutes containing chocolate bars and chewing gum to drop to Berlin children waiting near Tempelhof Airport.",
-            "citation": "US Air Force Official Photograph (NARA ARC 542289) / Imperial War Museum.",
-            "provenance": "Photographed by a US Air Force combat camera crew at Tempelhof Airport, West Berlin, autumn 1948; widely published in Life magazine and European newspapers.",
-            "context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory.",
-            "question": "How did Lieutenant Halvorsen’s miniature parachute candy drops transform German public perceptions of the Western Allies?",
-            "disciplinary_focus": "Forensic Visual Analysis & Civilian Impact",
-            "question_badge": "HUMANITARIAN PROPAGANDA",
-            "model_answer": "It transformed former wartime bombing enemies into compassionate protectors in the eyes of German civilians, winning the psychological and moral battle of the Cold War.",
-            "source_context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory.",
-            "teacher_notes": {
-              "source_context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory. **Hinge Question:** How did the Berlin Airlift transform how ordinary Germans viewed American and British soldiers—from wartime conquerors into protectors?",
-              "hinge_question": "How did the Berlin Airlift transform how ordinary Germans viewed American and British soldiers—from wartime conquerors into protectors?"
-            }
-          },
           "image": "/images/ks3_cold_war/cw_l3_b3_c54_skymaster_berlin_airlift_1948.jpg",
           "image_alt": "Official U.S. Air Force photograph of a four-engine Douglas C-54E Skymaster transport plane parked on a frost-covered German runway while crewmen transfer food and coal sacks between its open cargo door and a military truck",
           "caption": "Operation Vittles — Loading a USAF Douglas C-54E Skymaster During the Berlin Airlift (Winter 1948–49, U.S. Air Force): Answering Stalin’s June 1948 land and canal blockade of West Berlin, Allied crews flew 2.3 million tons of supplies along narrow air corridors until Moscow backed down in May 1949.",
           "act_title": "Stage 4: The Berlin Blockade and Allied Airlift — How did the 324-day Berlin Airlift defeat Stalin’s 1948–49 blockade?",
           "date_badge": "1948–1949",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Every ninety seconds, cargo planes roared low over West Berlin roofs with coal, flour, and milk. Stalin’s siege began on 24 June 1948, right after Britain, France, and the USA merged their western zones as <strong>Trizonia</strong> with the new <strong>Deutsche Mark</strong>.</p><p class=\"prose-p\">Trying to starve Western forces out of the city, Moscow cut all roads, rails, and canals. For 324 days, Western flyers ran the <strong>Berlin Airlift</strong>, flying in 2.3 million tons of supplies until Stalin quit in May 1949.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Every ninety seconds, cargo planes roared low over West Berlin roofs with coal, flour, and milk. Stalin’s siege began on 24 June 1948, right after Britain, France, and the USA merged their western zones as <strong>Trizonia</strong> with the new <strong>Deutsche Mark</strong>.</p><p class=\"prose-p\">Trying to starve Western forces out of the city, Moscow cut all roads, rails, and canals. For 324 days, Western flyers ran the <strong>Berlin Airlift</strong>, flying in 2.3 million tons of supplies until Stalin quit in May 1949.</p>",
+          "sources": [
+            {
+              "id": "cw_l3_src_c",
+              "letter": "C",
+              "type": "visual",
+              "src": "/images/cold_war/berlin_blockade_air_corridors_map.png",
+              "image": "/images/cold_war/berlin_blockade_air_corridors_map.png",
+              "title": "Source C (Reference Map): Allied Occupation Zones & Berlin Airlift Corridors (1948–1949)",
+              "caption": "Historical reference map showing the four Allied occupation zones of Germany and the three 20-mile-wide air corridors linking British and American airfields into West Berlin across Soviet-occupied East Germany.",
+              "citation": "Historical cartographic reconstruction of the 1948–1949 Berlin Airlift corridors (Wikimedia Commons, CC BY-SA 3.0).",
+              "provenance": "Modern reference map reconstructing the three 20-mile-wide Allied flight corridors agreed with Soviet authorities in 1945 and used during the 1948–1949 Berlin Airlift (Northern Corridor from Hamburg, Central Corridor from Hanover/Bückeburg, Southern Corridor from Frankfurt).",
+              "context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties.",
+              "question": "Look at the three narrow air corridors on this map. Why did this geographic constraint make the Berlin Airlift so perilous for Allied pilots?",
+              "disciplinary_focus": "Spatial Topography & Tactical Logistics",
+              "question_badge": "AIRLIFT LOGISTICS",
+              "model_answer": "Any aircraft drifting outside the strict 20-mile boundary faced Soviet fighter buzzing or anti-aircraft radar tracking, requiring flights every three minutes in all weather conditions.",
+              "source_context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties.",
+              "teacher_notes": {
+                "source_context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties. **Hinge Question:** Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?",
+                "hinge_question": "Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?"
+              },
+              "target_stage": 4,
+              "evidential_move": "Maps Narrow Flight Paths Over Blockade",
+              "story_bridge": "Showing West Berlin deep inside Soviet territory, this corridor map proves why Allied pilots had to thread three narrow air lanes for eleven months."
+            },
+            {
+              "id": "cw_l3_src_d",
+              "letter": "D",
+              "type": "visual",
+              "src": "/images/candy_bomber_gail_halvorsen_1948.jpg",
+              "image": "/images/candy_bomber_gail_halvorsen_1948.jpg",
+              "title": "Source D (Humanitarian Archival Plate): Lieutenant Gail Halvorsen and German Children during \"Operation Little Vittles\" (1948)",
+              "caption": "US Air Force transport pilot Lieutenant Gail Halvorsen, the famous \"Candy Bomber\", ties miniature parachutes containing chocolate bars and chewing gum to drop to Berlin children waiting near Tempelhof Airport.",
+              "citation": "US Air Force Official Photograph (NARA ARC 542289) / Imperial War Museum.",
+              "provenance": "Photographed by a US Air Force combat camera crew at Tempelhof Airport, West Berlin, autumn 1948; widely published in Life magazine and European newspapers.",
+              "context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory.",
+              "question": "How did Lieutenant Halvorsen’s miniature parachute candy drops transform German public perceptions of the Western Allies?",
+              "disciplinary_focus": "Forensic Visual Analysis & Civilian Impact",
+              "question_badge": "HUMANITARIAN PROPAGANDA",
+              "model_answer": "It transformed former wartime bombing enemies into compassionate protectors in the eyes of German civilians, winning the psychological and moral battle of the Cold War.",
+              "source_context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory.",
+              "teacher_notes": {
+                "source_context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory. **Hinge Question:** How did the Berlin Airlift transform how ordinary Germans viewed American and British soldiers—from wartime conquerors into protectors?",
+                "hinge_question": "How did the Berlin Airlift transform how ordinary Germans viewed American and British soldiers—from wartime conquerors into protectors?"
+              },
+              "target_stage": 4,
+              "evidential_move": "Captures Humanitarian Soft Power in Airlift",
+              "story_bridge": "Photographed tying sweets onto miniature parachutes, pilot Gail Halvorsen shows how the Berlin Airlift turned former enemies into grateful Western allies."
+            }
+          ],
+          "pair_bridge": "Strict flight corridors vs humanitarian morale"
         },
         {
           "act": 5,
           "title": "The Permanent Division: FRG, GDR, NATO (1949), and the Warsaw Pact (1955)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Stalin’s defeat in Berlin turned temporary zones into two separate German states. In May 1949, western zones formed the free <strong>Federal Republic of Germany</strong>, known as the FRG, with Bonn as its capital. Five months later, Stalin turned his zone into communist East Germany, the GDR.</p><p class=\"prose-p\">Twelve Western states also formed <strong>NATO</strong> in April 1949 to guard one another. When West Germany joined NATO in 1955, Moscow formed the <strong>Warsaw Pact</strong>—locking Churchill’s iron curtain behind armed shields.</p>",
-          "source": {
-            "id": "cw_l3_src_e",
-            "letter": "E",
-            "type": "written",
-            "title": "Source E (Civilian Speech): Mayor Ernst Reuter to the People of Berlin (9 September 1948)",
-            "text": "“You peoples of the world, you people of America, of England, of France, look on this city, and recognize that this city, this people, must not be abandoned — cannot be abandoned!”",
-            "caption": "West Berlin’s elected Mayor Ernst Reuter addressing 300,000 Berliners outside the ruined Reichstag at the height of the Soviet blockade on 9 September 1948.",
-            "citation": "Ernst Reuter, Speech at the Platz der Republik (9 September 1948); German History in Documents and Images (GHDI) (Public Domain / UK CDPA 1988 s.30(1ZA), 32 words).",
-            "provenance": "Delivered outdoors before a crowd of roughly 300,000 West Berliners during the Soviet blockade of all road, rail, and canal supply routes.",
-            "context": "The 1948–1949 Berlin Blockade is often taught solely as an Anglo-American airlift triumph. Yet 2.2 million West Berliners endured freezing winter shortages, blackouts, and Soviet pressure to reject communist control while Allied cargo planes flew overhead.",
-            "question": "How does Mayor Reuter’s speech show that ordinary Berliners were active participants in the 1948 crisis rather than passive bystanders?",
-            "disciplinary_focus": "CIVILIAN AGENCY IN BERLIN",
-            "question_badge": "Author’s Purpose",
-            "model_answer": "Addressing 300,000 Berliners, Reuter appealed directly to democratic publics in America, Britain, and France to stand firm alongside West Berlin. The huge turnout showed that West Berliners’ own refusal to submit helped keep the Allied airlift politically possible.",
-            "source_context": "Delivered just three years after the fall of Nazi Berlin, Reuter’s speech marks the moment Western publics began seeing West Berliners as resilient democratic partners rather than defeated enemies.",
-            "teacher_notes": {
-              "source_context": "Delivered just three years after the fall of Nazi Berlin, Reuter’s speech marks the moment Western publics began seeing West Berliners as resilient democratic partners rather than defeated enemies. **Class Discussion:** Why did Reuter appeal to \"peoples of the world\" rather than only to Allied military generals?",
-              "hinge_question": "Why did Reuter appeal to \"peoples of the world\" rather than only to Allied military generals?"
-            },
-            "author": "Mayor Ernst Reuter of West Berlin",
-            "date": "9 September 1948",
-            "studio_audio": "/audio/sources/cold_war/lesson_3_sE.mp3",
-            "studio_voice_label": "Mayor Ernst Reuter to the People…"
-          },
           "act_title": "Stage 5: Permanent Partition: NATO vs Warsaw Pact — Why did the Berlin crisis lead to FRG, GDR, NATO, and the Warsaw Pact?",
           "date_badge": "1949–1956",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Stalin’s defeat in Berlin turned temporary zones into two separate German states. In May 1949, western zones formed the free <strong>Federal Republic of Germany</strong>, known as the FRG, with Bonn as its capital. Five months later, Stalin turned his zone into communist East Germany, the GDR.</p><p class=\"prose-p\">Twelve Western states also formed <strong>NATO</strong> in April 1949 to guard one another. When West Germany joined NATO in 1955, Moscow formed the <strong>Warsaw Pact</strong>—locking Churchill’s iron curtain behind armed shields.</p>",
@@ -4564,7 +4509,36 @@ export default {
             ],
             "discussion_prompt": "At which domino—currency reform, blockade, or NATO—did Europe’s division become impossible to reverse?",
             "prose_hash": "61ebcf4c050f"
-          }
+          },
+          "sources": [
+            {
+              "id": "cw_l3_src_e",
+              "letter": "E",
+              "type": "written",
+              "title": "Source E (Civilian Speech): Mayor Ernst Reuter to the People of Berlin (9 September 1948)",
+              "text": "“You peoples of the world, you people of America, of England, of France, look on this city, and recognize that this city, this people, must not be abandoned — cannot be abandoned!”",
+              "caption": "West Berlin’s elected Mayor Ernst Reuter addressing 300,000 Berliners outside the ruined Reichstag at the height of the Soviet blockade on 9 September 1948.",
+              "citation": "Ernst Reuter, Speech at the Platz der Republik (9 September 1948); German History in Documents and Images (GHDI) (Public Domain / UK CDPA 1988 s.30(1ZA), 32 words).",
+              "provenance": "Delivered outdoors before a crowd of roughly 300,000 West Berliners during the Soviet blockade of all road, rail, and canal supply routes.",
+              "context": "The 1948–1949 Berlin Blockade is often taught solely as an Anglo-American airlift triumph. Yet 2.2 million West Berliners endured freezing winter shortages, blackouts, and Soviet pressure to reject communist control while Allied cargo planes flew overhead.",
+              "question": "How does Mayor Reuter’s speech show that ordinary Berliners were active participants in the 1948 crisis rather than passive bystanders?",
+              "disciplinary_focus": "CIVILIAN AGENCY IN BERLIN",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "Addressing 300,000 Berliners, Reuter appealed directly to democratic publics in America, Britain, and France to stand firm alongside West Berlin. The huge turnout showed that West Berliners’ own refusal to submit helped keep the Allied airlift politically possible.",
+              "source_context": "Delivered just three years after the fall of Nazi Berlin, Reuter’s speech marks the moment Western publics began seeing West Berliners as resilient democratic partners rather than defeated enemies.",
+              "teacher_notes": {
+                "source_context": "Delivered just three years after the fall of Nazi Berlin, Reuter’s speech marks the moment Western publics began seeing West Berliners as resilient democratic partners rather than defeated enemies. **Class Discussion:** Why did Reuter appeal to \"peoples of the world\" rather than only to Allied military generals?",
+                "hinge_question": "Why did Reuter appeal to \"peoples of the world\" rather than only to Allied military generals?"
+              },
+              "author": "Mayor Ernst Reuter of West Berlin",
+              "date": "9 September 1948",
+              "studio_audio": "/audio/sources/cold_war/lesson_3_sE.mp3",
+              "studio_voice_label": "Mayor Ernst Reuter to the People…",
+              "target_stage": 5,
+              "evidential_move": "Links Berlin Resolve to Western Alliance",
+              "story_bridge": "Rallying 300,000 citizens before the ruined Reichstag, Mayor Reuter’s plea forged the democratic trust that anchored West Germany and NATO in 1949."
+            }
+          ]
         }
       ],
       "video": [
@@ -4629,7 +4603,10 @@ export default {
             "hinge_question": "Why did Soviet newspapers immediately attack Churchill as a 'warmonger' following this speech?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_3_sA.mp3",
-          "studio_voice_label": "Winston Churchill’s \"Sinews of P…"
+          "studio_voice_label": "Winston Churchill’s \"Sinews of P…",
+          "target_stage": 1,
+          "evidential_move": "Defines Europe’s New Ideological Divide",
+          "story_bridge": "Delivered beside Truman at Fulton, Churchill’s speech coined the Iron Curtain phrase to warn Western listeners that Stalin was sealing off Eastern Europe."
         },
         {
           "id": "cw_l3_src_b",
@@ -4654,7 +4631,10 @@ export default {
           },
           "image_alt": "Official printed 80th Congress House of Representatives Document No. 171 titled RECOMMENDATION FOR ASSISTANCE TO GREECE AND TURKEY — ADDRESS OF THE PRESIDENT OF THE UNITED STATES DELIVERED BEFORE A JOINT SESSION OF THE SENATE AND THE HOUSE OF REPRESENTATIVES, MARCH 12, 1947",
           "studio_audio": "/audio/sources/cold_war/lesson_3_sB.mp3",
-          "studio_voice_label": "President Truman Delivering the…"
+          "studio_voice_label": "President Truman Delivering the…",
+          "target_stage": 2,
+          "evidential_move": "Announces Global US Containment Commitment",
+          "story_bridge": "Stepping in after Britain could no longer fund Greece and Turkey, Truman’s address commits American money and resolve to containing communism worldwide."
         },
         {
           "id": "cw_l3_src_c",
@@ -4675,7 +4655,10 @@ export default {
           "teacher_notes": {
             "source_context": "When Stalin cut all road, canal, and railway connections to West Berlin on 24 June 1948, the Allies only had a written agreement guaranteeing air access. This map dictated the flight path for over 278,000 transport sorties. **Hinge Question:** Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?",
             "hinge_question": "Why did Stalin stop all road and rail traffic into Berlin, but deliberately avoid shooting down Allied transport planes in these air corridors?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Maps Narrow Flight Paths Over Blockade",
+          "story_bridge": "Showing West Berlin deep inside Soviet territory, this corridor map proves why Allied pilots had to thread three narrow air lanes for eleven months."
         },
         {
           "id": "cw_l3_src_d",
@@ -4696,7 +4679,10 @@ export default {
           "teacher_notes": {
             "source_context": "During the 11-month blockade, Allied aircraft landed every 90 seconds, delivering over 2.3 million tons of flour, coal, and medicine. Lieutenant Gail Halvorsen began dropping candy bars attached to tiny handkerchief parachutes for Berlin children, turning a military standoff into an immense humanitarian propaganda victory. **Hinge Question:** How did the Berlin Airlift transform how ordinary Germans viewed American and British soldiers—from wartime conquerors into protectors?",
             "hinge_question": "How did the Berlin Airlift transform how ordinary Germans viewed American and British soldiers—from wartime conquerors into protectors?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Captures Humanitarian Soft Power in Airlift",
+          "story_bridge": "Photographed tying sweets onto miniature parachutes, pilot Gail Halvorsen shows how the Berlin Airlift turned former enemies into grateful Western allies."
         },
         {
           "id": "cw_l3_src_e",
@@ -4720,7 +4706,10 @@ export default {
           "author": "Mayor Ernst Reuter of West Berlin",
           "date": "9 September 1948",
           "studio_audio": "/audio/sources/cold_war/lesson_3_sE.mp3",
-          "studio_voice_label": "Mayor Ernst Reuter to the People…"
+          "studio_voice_label": "Mayor Ernst Reuter to the People…",
+          "target_stage": 5,
+          "evidential_move": "Links Berlin Resolve to Western Alliance",
+          "story_bridge": "Rallying 300,000 citizens before the ruined Reichstag, Mayor Reuter’s plea forged the democratic trust that anchored West Germany and NATO in 1949."
         }
       ],
       "causal_domino_spine": {
@@ -6093,88 +6082,18 @@ export default {
           "act": 1,
           "title": "The Cuban Revolution: Castro, Nationalisation, and the Soviet Alliance (1959–1961)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fidel Castro’s rebels drove out US-backed ruler Fulgencio Batista in January 1959, bringing Marxist rule ninety miles off Florida. When Castro seized US sugar farms, oil plants, and phone firms, Washington blocked Cuban trade.</p><p class=\"prose-p\">Castro turned to Soviet chief <strong>Nikita Khrushchev</strong>, trading sugar for Soviet oil and weapons. In April 1961, US President <strong>John F. Kennedy</strong> backed an exile landing at the <strong>Bay of Pigs</strong>. Cuban troops crushed the failed raid in three days, pushing Havana straight toward Moscow.</p>",
-          "source": {
-            "id": "cw_l4_src_a",
-            "letter": "A",
-            "type": "visual",
-            "title": "Source A (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
-            "text": "Dear Mr. Chairman: I have received your letter of October twenty-third. I think you will recognize that the step which started the current chain of events was the action of your Government in secretly furnishing long-range missiles to Cuba. We will be discussing this matter in the Security Council. In the meantime, I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is. With this in mind, I hope you will issue instructions to your ships bound for Cuba not to challenge the quarantine legally established by the Organization of American States this afternoon.",
-            "caption": "Declassified archival draft of President Kennedy’s urgent letter to Nikita Khrushchev (24 October 1962), with handwritten ink edits setting the quarantine start time at 14:00 GMT and urging Soviet ships not to challenge the blockade.",
-            "citation": "Draft letter from President John F. Kennedy to Chairman Nikita Khrushchev, 24 October 1962 (John F. Kennedy Presidential Library / NARA ARC 215481, Public Domain).",
-            "provenance": "Typed and edited in ink at the White House on 24 October 1962—the morning the US naval quarantine around Cuba took effect at 14:00 GMT—and cabled urgently to Premier Nikita Khrushchev in Moscow.",
-            "context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
-            "question": "Look closely at Kennedy’s draft wording and ink edits on 24 October 1962: how did he combine firmness with caution to stop the crisis spiralling into nuclear war?",
-            "disciplinary_focus": "Private Diplomatic Tone & De-escalation Mechanism",
-            "image": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
-            "src": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
-            "question_badge": "CRISIS DIPLOMACY",
-            "model_answer": "Kennedy stood firm by blaming Moscow for secretly sending missiles and insisting Soviet ships obey the OAS-backed quarantine, yet showed caution by calling for mutual prudence and giving Khrushchev time to issue new orders before 14:00 GMT.",
-            "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
-            "teacher_notes": {
-              "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships. **Class Discussion:** Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?",
-              "hinge_question": "Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_4_sA.mp3",
-            "studio_voice_label": "Draft of President Kennedy’s Con…"
-          },
           "act_title": "Stage 1: Cuban Revolution and Bay of Pigs Disaster — How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?",
           "date_badge": "1959–1961",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fidel Castro’s rebels drove out US-backed ruler Fulgencio Batista in January 1959, bringing Marxist rule ninety miles off Florida. When Castro seized US sugar farms, oil plants, and phone firms, Washington blocked Cuban trade.</p><p class=\"prose-p\">Castro turned to Soviet chief <strong>Nikita Khrushchev</strong>, trading sugar for Soviet oil and weapons. In April 1961, US President <strong>John F. Kennedy</strong> backed an exile landing at the <strong>Bay of Pigs</strong>. Cuban troops crushed the failed raid in three days, pushing Havana straight toward Moscow.</p>",
           "image": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg",
           "image_alt": "Fidel Castro (left) in military fatigues speaking with Cuban revolutionary officials in Havana after overthrowing Fulgencio Batista in 1959",
           "caption": "Fidel Castro (left) in Havana after overthrowing US-backed dictator Fulgencio Batista in January 1959. When Castro nationalised US-owned businesses and turned to Moscow for trade and weapons, Washington imposed an embargo and backed the failed Bay of Pigs invasion.",
-          "sources": [
-            {
-              "id": "cw_l4_src_a",
-              "letter": "A",
-              "type": "visual",
-              "title": "Source A (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
-              "text": "Dear Mr. Chairman: I have received your letter of October twenty-third. I think you will recognize that the step which started the current chain of events was the action of your Government in secretly furnishing long-range missiles to Cuba. We will be discussing this matter in the Security Council. In the meantime, I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is. With this in mind, I hope you will issue instructions to your ships bound for Cuba not to challenge the quarantine legally established by the Organization of American States this afternoon.",
-              "caption": "Declassified archival draft of President Kennedy’s urgent letter to Nikita Khrushchev (24 October 1962), with handwritten ink edits setting the quarantine start time at 14:00 GMT and urging Soviet ships not to challenge the blockade.",
-              "citation": "Draft letter from President John F. Kennedy to Chairman Nikita Khrushchev, 24 October 1962 (John F. Kennedy Presidential Library / NARA ARC 215481, Public Domain).",
-              "provenance": "Typed and edited in ink at the White House on 24 October 1962—the morning the US naval quarantine around Cuba took effect at 14:00 GMT—and cabled urgently to Premier Nikita Khrushchev in Moscow.",
-              "context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
-              "question": "Look closely at Kennedy’s draft wording and ink edits on 24 October 1962: how did he combine firmness with caution to stop the crisis spiralling into nuclear war?",
-              "disciplinary_focus": "Private Diplomatic Tone & De-escalation Mechanism",
-              "image": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
-              "src": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
-              "question_badge": "CRISIS DIPLOMACY",
-              "model_answer": "Kennedy stood firm by blaming Moscow for secretly sending missiles and insisting Soviet ships obey the OAS-backed quarantine, yet showed caution by calling for mutual prudence and giving Khrushchev time to issue new orders before 14:00 GMT.",
-              "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
-              "teacher_notes": {
-                "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships. **Class Discussion:** Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?",
-                "hinge_question": "Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?"
-              },
-              "studio_audio": "/audio/sources/cold_war/lesson_4_sA.mp3",
-              "studio_voice_label": "Draft of President Kennedy’s Con…"
-            }
-          ]
+          "sources": []
         },
         {
           "act": 2,
           "title": "The Discovery: U-2 Spy Planes and Operation Anadyr (October 1962)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At night in summer 1962, Soviet ships hid 40,000 troops and nuclear rockets bound for Cuba in <strong>Operation Anadyr</strong>. America then held a huge 17-to-1 lead in nuclear warheads and kept Jupiter missiles in Turkey beside Russia.</p><p class=\"prose-p\">Sending missiles to Cuba let Khrushchev shield Castro and balance US power. On 14 October 1962, Major Richard Heyser flew a high <strong>U-2 spy plane</strong> over western Cuba. His clear photos showed Soviet launch pads able to hit Washington fast.</p>",
-          "source": {
-            "id": "cw_l4_src_b",
-            "letter": "B",
-            "type": "visual",
-            "src": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
-            "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
-            "title": "Source B (Aerial Reconnaissance Plate): Declassified CIA U-2 Spy Flight Photo of San Cristóbal, Cuba (14 October 1962)",
-            "caption": "High-altitude reconnaissance photograph taken by Major Richard Heyser flying a Lockheed U-2 over San Cristóbal, showing Soviet medium-range ballistic missile trailers and launch pads under construction.",
-            "citation": "John F. Kennedy Presidential Library and Museum (National Security Files, Box 315) / CIA CREST Database.",
-            "provenance": "Captured by high-altitude camera aboard a USAF / CIA U-2 reconnaissance aircraft on 14 October 1962; analysed by the National Photographic Interpretation Center (NPIC) in Washington.",
-            "context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes.",
-            "question": "What forensic details in this aerial photograph convinced US intelligence analysts that the Soviets were building nuclear launch sites in Cuba?",
-            "disciplinary_focus": "Forensic Aerial Intelligence & Crisis Triggers",
-            "question_badge": "AERIAL RECONNAISSANCE",
-            "model_answer": "Photo analysts identified missile canvas covers, oxidizer trailers, and concrete bunkers matching the exact footprint of Soviet R-12 medium-range ballistic missile bases in the USSR.",
-            "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes.",
-            "teacher_notes": {
-              "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
-              "hinge_question": "Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?"
-            }
-          },
           "image": "/images/cold_war/jfk_excomm_cabinet_room_1962.jpg",
           "image_alt": "White House photograph showing President John F. Kennedy standing with bowed head beside Secretary of State Dean Rusk and Defence Secretary Robert McNamara in the Cabinet Room during the October 1962 missile crisis",
           "caption": "Briefed on Operation Anadyr — President Kennedy Conferring with Dean Rusk and Robert McNamara in the White House Cabinet Room (October 1962, JFK Library): On 14 October 1962, Major Richard Heyser’s U-2 spy flight photographed Soviet nuclear missile sites under construction at San Cristóbal, Cuba.",
@@ -6183,12 +6102,12 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At night in summer 1962, Soviet ships hid 40,000 troops and nuclear rockets bound for Cuba in <strong>Operation Anadyr</strong>. America then held a huge 17-to-1 lead in nuclear warheads and kept Jupiter missiles in Turkey beside Russia.</p><p class=\"prose-p\">Sending missiles to Cuba let Khrushchev shield Castro and balance US power. On 14 October 1962, Major Richard Heyser flew a high <strong>U-2 spy plane</strong> over western Cuba. His clear photos showed Soviet launch pads able to hit Washington fast.</p>",
           "sources": [
             {
-              "id": "cw_l4_src_b",
-              "letter": "B",
+              "id": "cw_l4_src_a",
+              "letter": "A",
               "type": "visual",
               "src": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
               "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
-              "title": "Source B (Aerial Reconnaissance Plate): Declassified CIA U-2 Spy Flight Photo of San Cristóbal, Cuba (14 October 1962)",
+              "title": "Source A (Aerial Reconnaissance Plate): Declassified CIA U-2 Spy Flight Photo of San Cristóbal, Cuba (14 October 1962)",
               "caption": "High-altitude reconnaissance photograph taken by Major Richard Heyser flying a Lockheed U-2 over San Cristóbal, showing Soviet medium-range ballistic missile trailers and launch pads under construction.",
               "citation": "John F. Kennedy Presidential Library and Museum (National Security Files, Box 315) / CIA CREST Database.",
               "provenance": "Captured by high-altitude camera aboard a USAF / CIA U-2 reconnaissance aircraft on 14 October 1962; analysed by the National Photographic Interpretation Center (NPIC) in Washington.",
@@ -6201,7 +6120,10 @@ export default {
               "teacher_notes": {
                 "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
                 "hinge_question": "Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?"
-              }
+              },
+              "target_stage": 2,
+              "evidential_move": "Verifies Secret Soviet Launch Pads",
+              "story_bridge": "Snapped high above western Cuba on 14 October 1962, Major Heyser’s spy photograph gave American analysts unmistakable proof of Soviet missile pads."
             }
           ]
         },
@@ -6209,31 +6131,6 @@ export default {
           "act": 3,
           "title": "Thirteen Days on the Brink: ExComm, Quarantine, and DEFCON 2",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> For thirteen days from 16 October 1962, Kennedy met secretly with his twelve-man crisis group, <strong>ExComm</strong>. US generals urged swift airstrikes and an invasion of Cuba before Soviet rockets worked.</p><p class=\"prose-p\">Kennedy refused, fearing US bombs would kill Soviet troops and spark a Soviet attack on West Berlin. On 22 October, he went on TV to order a US Navy <strong>quarantine</strong> halting Soviet arms ships off Cuba. US bombers climbed to DEFCON 2, one step short of war.</p>",
-          "source": {
-            "id": "cw_l4_src_c",
-            "letter": "C",
-            "type": "visual",
-            "audio_url": "/audio/jfk_cuba_address_1962.ogg",
-            "title": "Source C (Archival Audio & Broadcast Address): President John F. Kennedy’s Address on the Cuban Missile Crisis (22 October 1962)",
-            "text": "[Audio Excerpt • 0:00–1:15]: 'Good evening, my fellow citizens. This Government, as promised, has maintained the closest surveillance of the Soviet military buildup on the island of Cuba. Within the past week, unmistakable evidence has established the fact that a series of offensive missile sites is now in preparation on that imprisoned island. The purpose of these bases can be none other than to provide a nuclear strike capability against the Western Hemisphere... It shall be the policy of this nation to regard any nuclear missile launched from Cuba against any nation in the Western Hemisphere as an attack by the Soviet Union on the United States, requiring a full retaliatory response upon the Soviet Union.'",
-            "caption": "President John F. Kennedy delivers his live television and radio address to the American people from the Oval Office on 22 October 1962, publicly announcing the discovery of Soviet missile sites in Cuba and declaring a naval quarantine.",
-            "citation": "White House Audio Recordings / John F. Kennedy Presidential Library and Museum (JFKWHA-142).",
-            "provenance": "Broadcast live to the world from the Oval Office, Washington, D.C., on Monday evening, 22 October 1962.",
-            "context": "Kennedy had concealed the crisis for six days while debating secretly with his Executive Committee (ExComm). This address informed an astonished world that nuclear armageddon was suddenly imminent.",
-            "question": "Why did President Kennedy choose to address the entire world on live television rather than confronting Khrushchev only through private diplomatic channels?",
-            "disciplinary_focus": "Auditory Inflection, Statecraft & Crisis Leadership",
-            "image": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
-            "src": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
-            "question_badge": "CRISIS BROADCAST",
-            "model_answer": "By broadcasting directly to global citizens, Kennedy created overwhelming public pressure on Moscow, rallied NATO and Latin American allies, and demonstrated America’s unwavering resolve to block Soviet nuclear aggression.",
-            "source_context": "Kennedy had concealed the crisis for six days while debating secretly with his Executive Committee (ExComm). This address informed an astonished world that nuclear armageddon was suddenly imminent.",
-            "teacher_notes": {
-              "source_context": "Kennedy had concealed the crisis for six days while debating secretly with his Executive Committee (ExComm). This address informed an astonished world that nuclear armageddon was suddenly imminent. **Hinge Question:** General Curtis LeMay urged Kennedy to immediately bomb the missile sites. Why did Kennedy resist military pressure and choose a naval quarantine instead?",
-              "hinge_question": "General Curtis LeMay urged Kennedy to immediately bomb the missile sites. Why did Kennedy resist military pressure and choose a naval quarantine instead?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_4_sC.mp3",
-            "studio_voice_label": "President John F. Kennedy’s Addr…"
-          },
           "image": "/images/cold_war/us_navy_p2_neptune_cuban_missile_1962.jpg",
           "image_alt": "Official U.S. Navy aerial photograph showing a twin-engine Lockheed P-2H Neptune patrol aircraft banking low over a Soviet cargo freighter carrying deck-lashed crates across the Atlantic during the October 1962 Cuban quarantine",
           "caption": "Enforcing the Naval Quarantine — U.S. Navy P-2H Neptune Shadowing a Soviet Freighter Bound for Cuba (October 1962, U.S. Navy): Rejecting immediate airstrikes that risked Soviet retaliation against West Berlin, Kennedy ordered a naval \"quarantine\" ring while U.S. strategic forces moved to DEFCON 2.",
@@ -6394,6 +6291,33 @@ export default {
           },
           "sources": [
             {
+              "id": "cw_l4_src_b",
+              "letter": "B",
+              "type": "visual",
+              "title": "Source B (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
+              "text": "Dear Mr. Chairman: I have received your letter of October twenty-third. I think you will recognize that the step which started the current chain of events was the action of your Government in secretly furnishing long-range missiles to Cuba. We will be discussing this matter in the Security Council. In the meantime, I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is. With this in mind, I hope you will issue instructions to your ships bound for Cuba not to challenge the quarantine legally established by the Organization of American States this afternoon.",
+              "caption": "Declassified archival draft of President Kennedy’s urgent letter to Nikita Khrushchev (24 October 1962), with handwritten ink edits setting the quarantine start time at 14:00 GMT and urging Soviet ships not to challenge the blockade.",
+              "citation": "Draft letter from President John F. Kennedy to Chairman Nikita Khrushchev, 24 October 1962 (John F. Kennedy Presidential Library / NARA ARC 215481, Public Domain).",
+              "provenance": "Typed and edited in ink at the White House on 24 October 1962—the morning the US naval quarantine around Cuba took effect at 14:00 GMT—and cabled urgently to Premier Nikita Khrushchev in Moscow.",
+              "context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
+              "question": "Look closely at Kennedy’s draft wording and ink edits on 24 October 1962: how did he combine firmness with caution to stop the crisis spiralling into nuclear war?",
+              "disciplinary_focus": "Private Diplomatic Tone & De-escalation Mechanism",
+              "image": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
+              "src": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
+              "question_badge": "CRISIS DIPLOMACY",
+              "model_answer": "Kennedy stood firm by blaming Moscow for secretly sending missiles and insisting Soviet ships obey the OAS-backed quarantine, yet showed caution by calling for mutual prudence and giving Khrushchev time to issue new orders before 14:00 GMT.",
+              "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships.",
+              "teacher_notes": {
+                "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships. **Class Discussion:** Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?",
+                "hinge_question": "Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?"
+              },
+              "studio_audio": "/audio/sources/cold_war/lesson_4_sB.mp3",
+              "studio_voice_label": "Draft of President Kennedy’s Con…",
+              "target_stage": 3,
+              "evidential_move": "Balances Quarantine Firmness With Restraint",
+              "story_bridge": "Hand-edited as Soviet freighters neared Cuba, Kennedy’s confidential draft sets a strict quarantine deadline while carefully leaving Khrushchev room to turn back."
+            },
+            {
               "id": "cw_l4_src_c",
               "letter": "C",
               "type": "visual",
@@ -6416,36 +6340,18 @@ export default {
                 "hinge_question": "General Curtis LeMay urged Kennedy to immediately bomb the missile sites. Why did Kennedy resist military pressure and choose a naval quarantine instead?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_4_sC.mp3",
-              "studio_voice_label": "President John F. Kennedy’s Addr…"
+              "studio_voice_label": "President John F. Kennedy’s Addr…",
+              "target_stage": 3,
+              "evidential_move": "Rallies Global Backing via Live Broadcast",
+              "story_bridge": "Going live on television after six days of secret ExComm talks, President Kennedy publicly announces the naval quarantine to pressure Moscow before the world."
             }
-          ]
+          ],
+          "pair_bridge": "Private quarantine restraint vs live TV warning"
         },
         {
           "act": 4,
           "title": "Secret Diplomacy: Submarine B-59, Turkey, and Khrushchev’s Deal",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Tension snapped on 27 October 1962, Black Saturday, when Cuban fire shot down an American U-2 plane. Beneath the waves, US ships dropped depth blasts around Soviet sub <strong>B-59</strong> as its captain armed a nuclear torpedo. Officer <strong>Vasili Arkhipov</strong> refused consent, saving the world from war.</p><p class=\"prose-p\">That night, Robert Kennedy and Soviet envoy Anatoly Dobrynin struck a secret deal. Khrushchev pulled missiles out under UN checks; Washington vowed not to invade Cuba and quietly pulled US rockets from <strong>Turkey</strong>.</p>",
-          "source": {
-            "id": "cw_l4_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/cold_war/soviet_b59_submarine_1962.jpg",
-            "image": "/images/cold_war/soviet_b59_submarine_1962.jpg",
-            "title": "Source D (Heroism from Below): Soviet Submarine B-59 and Flotilla Chief of Staff Vasili Arkhipov (October 1962)",
-            "caption": "Archival plate of Foxtrot-class Soviet submarine B-59 surfaced near Cuba. Trapped under depth charges, Brigade Chief of Staff Vasili Arkhipov refused to authorise firing its nuclear torpedo, averting World War III.",
-            "citation": "US National Archives (Still Pictures Branch, RG 428, Item 428-N-711200) / National Security Archive (GWU).",
-            "provenance": "Photographed by a US Navy reconnaissance aircraft on 28 October 1962 as B-59 surfaced to recharge batteries. Testimony recorded at the Havana 40th Anniversary Conference (2002).",
-            "context": "On 27 October 1962 (\"Black Saturday\"), US Navy destroyers enforcing the Cuban quarantine dropped practice signalling depth charges above Soviet Foxtrot-class diesel submarine B-59, which had lost radio contact with Moscow while submerged in stifling heat.",
-            "question": "Looking at the surfaced submarine and the US Navy helicopter hovering just above it, what can this 28 October 1962 photograph confirm about B-59’s predicament—and why must historians rely on later Soviet testimony rather than this image to know what Vasili Arkhipov decided?",
-            "disciplinary_focus": "Human Agency, Eyewitness Courage & Military Subalterns",
-            "question_badge": "Reliability & Provenance",
-            "model_answer": "The photograph confirms that US anti-submarine forces were closely shadowing B-59 on the surface, leaving the crew nowhere to hide in the quarantine zone. However, a surface aerial view cannot reveal what happened inside the submerged hull the day before, which historians only learned from Soviet officers’ 2002 conference testimony.",
-            "source_context": "On 27 October 1962 (\"Black Saturday\"), US Navy destroyers enforcing the Cuban quarantine dropped practice signalling depth charges above Soviet Foxtrot-class diesel submarine B-59, which carried a 10-kiloton nuclear torpedo and had lost radio contact with Moscow in stifling 50°C cabin heat. Believing war had begun, the captain and political officer voted to fire the torpedo, but Brigade Chief of Staff Vasili Arkhipov refused authorisation and forced the submarine to surface.",
-            "teacher_notes": {
-              "source_context": "On 27 October 1962 (\"Black Saturday\"), US Navy destroyers enforcing the Cuban quarantine dropped practice signalling depth charges above Soviet Foxtrot-class diesel submarine B-59, which carried a 10-kiloton nuclear torpedo and had lost radio contact with Moscow in stifling 50°C cabin heat. Believing war had begun, the captain and political officer voted to fire the torpedo, but Brigade Chief of Staff Vasili Arkhipov refused authorisation and forced the submarine to surface.",
-              "hinge_question": "How does Arkhipov's story prove that the world was saved from nuclear war not just by presidents in Washington and Moscow, but by the courage of one individual officer?"
-            },
-            "image_alt": "Black-and-white US Navy aerial photograph showing Soviet Foxtrot-class submarine B-59 surfaced in choppy open sea with a US Navy anti-submarine helicopter hovering low above the horizon."
-          },
           "image": "/images/cold_war/adlai_stevenson_un_cuba_1962.jpg",
           "image_alt": "United Nations Security Council photograph from 25 October 1962 showing U.S. Ambassador Adlai Stevenson seated at the curved council table while enlarged U-2 aerial reconnaissance photographs of Cuban missile sites stand displayed on easels",
           "caption": "Confrontation at the UN & Secret Back-Channels — U.S. Ambassador Adlai Stevenson Displaying U-2 Missile Photos to the Security Council (25 October 1962): After \"Black Saturday\" (27 October) and Vasili Arkhipov’s submarine veto, Robert Kennedy and Ambassador Dobrynin sealed the quiet Cuba–Turkey missile deal.",
@@ -6473,38 +6379,45 @@ export default {
                 "source_context": "On 27 October 1962 (\"Black Saturday\"), US Navy destroyers enforcing the Cuban quarantine dropped practice signalling depth charges above Soviet Foxtrot-class diesel submarine B-59, which carried a 10-kiloton nuclear torpedo and had lost radio contact with Moscow in stifling 50°C cabin heat. Believing war had begun, the captain and political officer voted to fire the torpedo, but Brigade Chief of Staff Vasili Arkhipov refused authorisation and forced the submarine to surface.",
                 "hinge_question": "How does Arkhipov's story prove that the world was saved from nuclear war not just by presidents in Washington and Moscow, but by the courage of one individual officer?"
               },
-              "image_alt": "Black-and-white US Navy aerial photograph showing Soviet Foxtrot-class submarine B-59 surfaced in choppy open sea with a US Navy anti-submarine helicopter hovering low above the horizon."
+              "image_alt": "Black-and-white US Navy aerial photograph showing Soviet Foxtrot-class submarine B-59 surfaced in choppy open sea with a US Navy anti-submarine helicopter hovering low above the horizon.",
+              "target_stage": 4,
+              "evidential_move": "Contrasts Surface Photo With Crew Testimony",
+              "story_bridge": "Surfacing beneath a US Navy helicopter, submarine B-59 looks trapped from above, yet only Soviet crew testimony reveals how Arkhipov halted a nuclear torpedo."
+            },
+            {
+              "id": "cw_l4_src_e",
+              "letter": "E",
+              "type": "written",
+              "title": "Source E (Cuban Diplomatic Telegram): Fidel Castro to Nikita Khrushchev (26 October 1962)",
+              "text": "“If the second variant takes place and the imperialists invade Cuba with the aim of occupying it... the Soviet Union must never allow circumstances in which the imperialists could carry out a nuclear first strike against it... that would be the moment to eliminate this danger forever, in an act of the most legitimate self-defense.”",
+              "caption": "Urgent ciphered telegram sent by Cuban leader Fidel Castro to Soviet Premier Nikita Khrushchev on \"Black Saturday\", 26 October 1962, at the climax of the Cuban Missile Crisis.",
+              "citation": "Telegram from Fidel Castro to N.S. Khrushchev (26 October 1962), Wilson Center Digital Archive, Document 114501 (Foreign Government Document / UK CDPA 1988 s.30(1ZA), 55 words).",
+              "provenance": "Dictated in Havana during the night of 26–27 October 1962 as US invasion preparations peaked, and transmitted via the Soviet Embassy in Havana.",
+              "context": "Most accounts of the 13 days focus exclusively on Washington and Moscow, leaving out Cuba’s own leadership and population. Expecting an imminent US invasion, Castro sent this desperate telegram urging Khrushchev to launch a pre-emptive nuclear strike if US troops landed—shocking Moscow into seeking a rapid deal with Kennedy.",
+              "question": "Why was Fidel Castro willing to urge a nuclear response during the crisis even though Cuba itself faced total destruction?",
+              "disciplinary_focus": "CUBAN PERSPECTIVE & BRINKMANSHIP",
+              "question_badge": "Source Inference",
+              "model_answer": "Castro believed a full-scale US invasion to overthrow his revolution was imminent and regarded nuclear retaliation as \"legitimate self-defense\" against American imperialism. Ironically, his willingness to risk nuclear war alarmed Khrushchev and pushed Moscow toward a quick compromise with Kennedy.",
+              "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October.",
+              "teacher_notes": {
+                "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
+                "hinge_question": "How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?"
+              },
+              "author": "Fidel Castro (Prime Minister of Cuba)",
+              "date": "26 October 1962",
+              "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
+              "studio_voice_label": "Fidel Castro to Nikita Khrushche…",
+              "target_stage": 4,
+              "evidential_move": "Restores Cuban Agency During Nuclear Climax",
+              "story_bridge": "Cabled on Black Saturday, Castro’s readiness to urge nuclear retaliation horrified Khrushchev and pushed Moscow toward settling quickly with Washington."
             }
-          ]
+          ],
+          "pair_bridge": "Submarine nuclear veto vs Havana’s telegram"
         },
         {
           "act": 5,
           "title": "De-escalation and Deterrence: The Hotline and Partial Test Ban Treaty",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Coded wires between Washington and Moscow took vital hours to cross the sea during the <strong>Cuban Missile Crisis</strong>. Shaken by how close both sides came to ruin, leaders moved fast to cut future risk.</p><p class=\"prose-p\">In June 1963, both capitals linked a direct teletype <strong>hotline</strong> for instant crisis talks. Two months later, the USA, Britain, and the USSR signed the <strong>Partial Nuclear Test Ban Treaty</strong>. Banning nuclear tests in air, sea, and space left a scared world safer.</p>",
-          "source": {
-            "id": "cw_l4_src_e",
-            "letter": "E",
-            "type": "written",
-            "title": "Source E (Cuban Diplomatic Telegram): Fidel Castro to Nikita Khrushchev (26 October 1962)",
-            "text": "“If the second variant takes place and the imperialists invade Cuba with the aim of occupying it... the Soviet Union must never allow circumstances in which the imperialists could carry out a nuclear first strike against it... that would be the moment to eliminate this danger forever, in an act of the most legitimate self-defense.”",
-            "caption": "Urgent ciphered telegram sent by Cuban leader Fidel Castro to Soviet Premier Nikita Khrushchev on \"Black Saturday\", 26 October 1962, at the climax of the Cuban Missile Crisis.",
-            "citation": "Telegram from Fidel Castro to N.S. Khrushchev (26 October 1962), Wilson Center Digital Archive, Document 114501 (Foreign Government Document / UK CDPA 1988 s.30(1ZA), 55 words).",
-            "provenance": "Dictated in Havana during the night of 26–27 October 1962 as US invasion preparations peaked, and transmitted via the Soviet Embassy in Havana.",
-            "context": "Most accounts of the 13 days focus exclusively on Washington and Moscow, leaving out Cuba’s own leadership and population. Expecting an imminent US invasion, Castro sent this desperate telegram urging Khrushchev to launch a pre-emptive nuclear strike if US troops landed—shocking Moscow into seeking a rapid deal with Kennedy.",
-            "question": "Why was Fidel Castro willing to urge a nuclear response during the crisis even though Cuba itself faced total destruction?",
-            "disciplinary_focus": "CUBAN PERSPECTIVE & BRINKMANSHIP",
-            "question_badge": "Source Inference",
-            "model_answer": "Castro believed a full-scale US invasion to overthrow his revolution was imminent and regarded nuclear retaliation as \"legitimate self-defense\" against American imperialism. Ironically, his willingness to risk nuclear war alarmed Khrushchev and pushed Moscow toward a quick compromise with Kennedy.",
-            "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October.",
-            "teacher_notes": {
-              "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
-              "hinge_question": "How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?"
-            },
-            "author": "Fidel Castro (Prime Minister of Cuba)",
-            "date": "26 October 1962",
-            "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
-            "studio_voice_label": "Fidel Castro to Nikita Khrushche…"
-          },
           "act_title": "Stage 5: Arms-Control Precedents: Hotline and Test Ban — What 1963 arms-control steps followed the Cuban Missile Crisis?",
           "date_badge": "1963",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Coded wires between Washington and Moscow took vital hours to cross the sea during the <strong>Cuban Missile Crisis</strong>. Shaken by how close both sides came to ruin, leaders moved fast to cut future risk.</p><p class=\"prose-p\">In June 1963, both capitals linked a direct teletype <strong>hotline</strong> for instant crisis talks. Two months later, the USA, Britain, and the USSR signed the <strong>Partial Nuclear Test Ban Treaty</strong>. Banning nuclear tests in air, sea, and space left a scared world safer.</p>",
@@ -6533,32 +6446,7 @@ export default {
             "discussion_prompt": "Why did thirteen days of nuclear terror produce faster communication treaties than years of polite summits?",
             "prose_hash": "d70e92969790"
           },
-          "sources": [
-            {
-              "id": "cw_l4_src_e",
-              "letter": "E",
-              "type": "written",
-              "title": "Source E (Cuban Diplomatic Telegram): Fidel Castro to Nikita Khrushchev (26 October 1962)",
-              "text": "“If the second variant takes place and the imperialists invade Cuba with the aim of occupying it... the Soviet Union must never allow circumstances in which the imperialists could carry out a nuclear first strike against it... that would be the moment to eliminate this danger forever, in an act of the most legitimate self-defense.”",
-              "caption": "Urgent ciphered telegram sent by Cuban leader Fidel Castro to Soviet Premier Nikita Khrushchev on \"Black Saturday\", 26 October 1962, at the climax of the Cuban Missile Crisis.",
-              "citation": "Telegram from Fidel Castro to N.S. Khrushchev (26 October 1962), Wilson Center Digital Archive, Document 114501 (Foreign Government Document / UK CDPA 1988 s.30(1ZA), 55 words).",
-              "provenance": "Dictated in Havana during the night of 26–27 October 1962 as US invasion preparations peaked, and transmitted via the Soviet Embassy in Havana.",
-              "context": "Most accounts of the 13 days focus exclusively on Washington and Moscow, leaving out Cuba’s own leadership and population. Expecting an imminent US invasion, Castro sent this desperate telegram urging Khrushchev to launch a pre-emptive nuclear strike if US troops landed—shocking Moscow into seeking a rapid deal with Kennedy.",
-              "question": "Why was Fidel Castro willing to urge a nuclear response during the crisis even though Cuba itself faced total destruction?",
-              "disciplinary_focus": "CUBAN PERSPECTIVE & BRINKMANSHIP",
-              "question_badge": "Source Inference",
-              "model_answer": "Castro believed a full-scale US invasion to overthrow his revolution was imminent and regarded nuclear retaliation as \"legitimate self-defense\" against American imperialism. Ironically, his willingness to risk nuclear war alarmed Khrushchev and pushed Moscow toward a quick compromise with Kennedy.",
-              "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October.",
-              "teacher_notes": {
-                "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
-                "hinge_question": "How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?"
-              },
-              "author": "Fidel Castro (Prime Minister of Cuba)",
-              "date": "26 October 1962",
-              "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
-              "studio_voice_label": "Fidel Castro to Nikita Khrushche…"
-            }
-          ]
+          "sources": []
         }
       ],
       "video": [
@@ -6605,7 +6493,31 @@ export default {
           "id": "cw_l4_src_a",
           "letter": "A",
           "type": "visual",
-          "title": "Source A (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
+          "src": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
+          "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
+          "title": "Source A (Aerial Reconnaissance Plate): Declassified CIA U-2 Spy Flight Photo of San Cristóbal, Cuba (14 October 1962)",
+          "caption": "High-altitude reconnaissance photograph taken by Major Richard Heyser flying a Lockheed U-2 over San Cristóbal, showing Soviet medium-range ballistic missile trailers and launch pads under construction.",
+          "citation": "John F. Kennedy Presidential Library and Museum (National Security Files, Box 315) / CIA CREST Database.",
+          "provenance": "Captured by high-altitude camera aboard a USAF / CIA U-2 reconnaissance aircraft on 14 October 1962; analysed by the National Photographic Interpretation Center (NPIC) in Washington.",
+          "context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes.",
+          "question": "What forensic details in this aerial photograph convinced US intelligence analysts that the Soviets were building nuclear launch sites in Cuba?",
+          "disciplinary_focus": "Forensic Aerial Intelligence & Crisis Triggers",
+          "question_badge": "AERIAL RECONNAISSANCE",
+          "model_answer": "Photo analysts identified missile canvas covers, oxidizer trailers, and concrete bunkers matching the exact footprint of Soviet R-12 medium-range ballistic missile bases in the USSR.",
+          "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes.",
+          "teacher_notes": {
+            "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
+            "hinge_question": "Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?"
+          },
+          "target_stage": 2,
+          "evidential_move": "Verifies Secret Soviet Launch Pads",
+          "story_bridge": "Snapped high above western Cuba on 14 October 1962, Major Heyser’s spy photograph gave American analysts unmistakable proof of Soviet missile pads."
+        },
+        {
+          "id": "cw_l4_src_b",
+          "letter": "B",
+          "type": "visual",
+          "title": "Source B (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
           "text": "Dear Mr. Chairman: I have received your letter of October twenty-third. I think you will recognize that the step which started the current chain of events was the action of your Government in secretly furnishing long-range missiles to Cuba. We will be discussing this matter in the Security Council. In the meantime, I am concerned that we both show prudence and do nothing to allow events to make the situation more difficult to control than it already is. With this in mind, I hope you will issue instructions to your ships bound for Cuba not to challenge the quarantine legally established by the Organization of American States this afternoon.",
           "caption": "Declassified archival draft of President Kennedy’s urgent letter to Nikita Khrushchev (24 October 1962), with handwritten ink edits setting the quarantine start time at 14:00 GMT and urging Soviet ships not to challenge the blockade.",
           "citation": "Draft letter from President John F. Kennedy to Chairman Nikita Khrushchev, 24 October 1962 (John F. Kennedy Presidential Library / NARA ARC 215481, Public Domain).",
@@ -6622,29 +6534,11 @@ export default {
             "source_context": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships. **Class Discussion:** Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?",
             "hinge_question": "Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?"
           },
-          "studio_audio": "/audio/sources/cold_war/lesson_4_sA.mp3",
-          "studio_voice_label": "Draft of President Kennedy’s Con…"
-        },
-        {
-          "id": "cw_l4_src_b",
-          "letter": "B",
-          "type": "visual",
-          "src": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
-          "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
-          "title": "Source B (Aerial Reconnaissance Plate): Declassified CIA U-2 Spy Flight Photo of San Cristóbal, Cuba (14 October 1962)",
-          "caption": "High-altitude reconnaissance photograph taken by Major Richard Heyser flying a Lockheed U-2 over San Cristóbal, showing Soviet medium-range ballistic missile trailers and launch pads under construction.",
-          "citation": "John F. Kennedy Presidential Library and Museum (National Security Files, Box 315) / CIA CREST Database.",
-          "provenance": "Captured by high-altitude camera aboard a USAF / CIA U-2 reconnaissance aircraft on 14 October 1962; analysed by the National Photographic Interpretation Center (NPIC) in Washington.",
-          "context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes.",
-          "question": "What forensic details in this aerial photograph convinced US intelligence analysts that the Soviets were building nuclear launch sites in Cuba?",
-          "disciplinary_focus": "Forensic Aerial Intelligence & Crisis Triggers",
-          "question_badge": "AERIAL RECONNAISSANCE",
-          "model_answer": "Photo analysts identified missile canvas covers, oxidizer trailers, and concrete bunkers matching the exact footprint of Soviet R-12 medium-range ballistic missile bases in the USSR.",
-          "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes.",
-          "teacher_notes": {
-            "source_context": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
-            "hinge_question": "Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?"
-          }
+          "studio_audio": "/audio/sources/cold_war/lesson_4_sB.mp3",
+          "studio_voice_label": "Draft of President Kennedy’s Con…",
+          "target_stage": 3,
+          "evidential_move": "Balances Quarantine Firmness With Restraint",
+          "story_bridge": "Hand-edited as Soviet freighters neared Cuba, Kennedy’s confidential draft sets a strict quarantine deadline while carefully leaving Khrushchev room to turn back."
         },
         {
           "id": "cw_l4_src_c",
@@ -6669,7 +6563,10 @@ export default {
             "hinge_question": "General Curtis LeMay urged Kennedy to immediately bomb the missile sites. Why did Kennedy resist military pressure and choose a naval quarantine instead?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_4_sC.mp3",
-          "studio_voice_label": "President John F. Kennedy’s Addr…"
+          "studio_voice_label": "President John F. Kennedy’s Addr…",
+          "target_stage": 3,
+          "evidential_move": "Rallies Global Backing via Live Broadcast",
+          "story_bridge": "Going live on television after six days of secret ExComm talks, President Kennedy publicly announces the naval quarantine to pressure Moscow before the world."
         },
         {
           "id": "cw_l4_src_d",
@@ -6691,7 +6588,10 @@ export default {
             "source_context": "On 27 October 1962 (\"Black Saturday\"), US Navy destroyers enforcing the Cuban quarantine dropped practice signalling depth charges above Soviet Foxtrot-class diesel submarine B-59, which carried a 10-kiloton nuclear torpedo and had lost radio contact with Moscow in stifling 50°C cabin heat. Believing war had begun, the captain and political officer voted to fire the torpedo, but Brigade Chief of Staff Vasili Arkhipov refused authorisation and forced the submarine to surface.",
             "hinge_question": "How does Arkhipov's story prove that the world was saved from nuclear war not just by presidents in Washington and Moscow, but by the courage of one individual officer?"
           },
-          "image_alt": "Black-and-white US Navy aerial photograph showing Soviet Foxtrot-class submarine B-59 surfaced in choppy open sea with a US Navy anti-submarine helicopter hovering low above the horizon."
+          "image_alt": "Black-and-white US Navy aerial photograph showing Soviet Foxtrot-class submarine B-59 surfaced in choppy open sea with a US Navy anti-submarine helicopter hovering low above the horizon.",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Surface Photo With Crew Testimony",
+          "story_bridge": "Surfacing beneath a US Navy helicopter, submarine B-59 looks trapped from above, yet only Soviet crew testimony reveals how Arkhipov halted a nuclear torpedo."
         },
         {
           "id": "cw_l4_src_e",
@@ -6715,7 +6615,10 @@ export default {
           "author": "Fidel Castro (Prime Minister of Cuba)",
           "date": "26 October 1962",
           "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
-          "studio_voice_label": "Fidel Castro to Nikita Khrushche…"
+          "studio_voice_label": "Fidel Castro to Nikita Khrushche…",
+          "target_stage": 4,
+          "evidential_move": "Restores Cuban Agency During Nuclear Climax",
+          "story_bridge": "Cabled on Black Saturday, Castro’s readiness to urge nuclear retaliation horrified Khrushchev and pushed Moscow toward settling quickly with Washington."
         }
       ],
       "causal_domino_spine": {
@@ -7838,8 +7741,8 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
-          "Source B": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
+          "Source B": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
+          "Source A": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
           "Source C": "Kennedy had concealed the crisis for six days while debating secretly with his Executive Committee (ExComm). This address informed an astonished world that nuclear armageddon was suddenly imminent. **Hinge Question:** General Curtis LeMay urged Kennedy to immediately bomb the missile sites. Why did Kennedy resist military pressure and choose a naval quarantine instead?",
           "Source D": "Written on the very morning Soviet cargo ships approached the quarantine line, Kennedy’s draft shows him blaming Moscow for secretly placing missiles in Cuba while carefully avoiding humiliating ultimatums so Khrushchev had room to halt his ships. **Class Discussion:** Why did Kennedy add the handwritten reference to the Organization of American States and the exact 14:00 GMT start time before sending this letter?",
           "Source E": "On 27 October 1962 (\"Black Saturday\"), US Navy destroyers enforcing the Cuban quarantine dropped practice signalling depth charges above Soviet Foxtrot-class diesel submarine B-59, which carried a 10-kiloton nuclear torpedo and had lost radio contact with Moscow in stifling 50°C cabin heat. Believing war had begun, the captain and political officer voted to fire the torpedo, but Brigade Chief of Staff Vasili Arkhipov refused authorisation and forced the submarine to surface."
@@ -7868,8 +7771,8 @@ export default {
                 "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 14–15) & Sources A–C (17 mins)",
                 "time": "17m",
                 "label": "Cornell Notes (pp. 14–15) & Sources A–C",
-                "instruction": "Read Stages 1–3, log Cornell cues on pp. 14–15, and inspect the San Cristóbal U-2 reconnaissance plate (Source B), Castro’s 26 October telegram (Source E), and JFK’s 22 October broadcast (Source C).",
-                "activity": "Read Stages 1–3, log Cornell cues on pp. 14–15, and inspect the San Cristóbal U-2 reconnaissance plate (Source B), Castro’s 26 October telegram (Source E), and JFK’s 22 October broadcast (Source C)."
+                "instruction": "Read Stages 1–3, log Cornell cues on pp. 14–15, and inspect the San Cristóbal U-2 reconnaissance plate (Source A), Castro’s 26 October telegram (Source E), and JFK’s 22 October broadcast (Source C).",
+                "activity": "Read Stages 1–3, log Cornell cues on pp. 14–15, and inspect the San Cristóbal U-2 reconnaissance plate (Source A), Castro’s 26 October telegram (Source E), and JFK’s 22 October broadcast (Source C)."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (10 mins)",
@@ -7933,7 +7836,7 @@ export default {
           }
         ],
         "send_adaptation": "Pair the Block 1 strike-range map and the US Navy photograph of USS Barry inspecting the departing Soviet freighter Metallurg Anosov (Source E) with the Block 5 profile deck before completing the scaffolded one-paragraph consequence task on the April 1961 Bay of Pigs.",
-        "stretch_challenge": "Using Vasili Arkhipov's standoff on 27 October (Source D) and the delayed telegrams of October 1962 (Source A), explain why frighteningly close near-misses during the crisis produced the 1963 Moscow–Washington Hotline and Partial Test Ban Treaty."
+        "stretch_challenge": "Using Vasili Arkhipov's standoff on 27 October (Source D) and the delayed telegrams of October 1962 (Source B), explain why frighteningly close near-misses during the crisis produced the 1963 Moscow–Washington Hotline and Partial Test Ban Treaty."
       },
       "vocab_cloze_text": "In October 1962, Soviet nuclear [ICBM] sites discovered in Cuba pushed superpower [Brinkmanship] to its closest point to World War Three, raising US military readiness to [DEFCON] 2. Knowing war meant [Mutually Assured Destruction] under nuclear [Deterrence], President Kennedy ordered a careful [Naval Quarantine] and secret talks removing US missiles from Turkey to end the crisis peacefully.",
       "banner": {
@@ -8133,30 +8036,6 @@ export default {
           "act": 1,
           "title": "Cold War Globalisation: The Asian Domino Theory and NSC-68",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear lead. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
-          "source": {
-            "id": "cw_l5_src_a",
-            "letter": "A",
-            "type": "written",
-            "title": "Source A (Korean Civilian Testimony): Oral History of Reverend Chang-Soon Lee (1950–1953)",
-            "text": "“I was exactly 15 years old. I was living at the time at Pyongyang. Then soon we had air bombing. I still remember B29 bomber. We used to be scared by the bombing. They bomb continually, you know, like a carpet... After the war broke out people living in Pyongyang went to church or to farm areas during daytime.”",
-            "caption": "Korean War survivor Chang-Soon Lee remembering living as a 15-year-old boy under relentless US B-29 carpet bombing in Pyongyang during 1950.",
-            "citation": "Legacies of the Korean War Oral History Project, Interview with Reverend Chang-Soon Lee (15 December 2014), p. 2 (UK CDPA 1988 s.30(1ZA), 59 words).",
-            "provenance": "Recorded oral history testimony recalling civilian life in Pyongyang at the outbreak of the Korean War before millions of Koreans became wartime refugees.",
-            "context": "Although the Korean War killed between two and three million civilians and flattened nearly every major Korean city, school lessons often treat Korea purely as a Cold War chessboard between Washington, Moscow, and Beijing. Chang-Soon Lee was 15 years old when war tore across the peninsula.",
-            "question": "How did the superpower conflict in Korea transform the daily lives of ordinary Korean teenagers and families?",
-            "disciplinary_focus": "KOREAN CIVILIAN EXPERIENCE",
-            "question_badge": "Perspective & Voice",
-            "model_answer": "Continuous B-29 carpet bombing forced teenagers and families out of cities like Pyongyang into the countryside by day just to survive. His memory shows that what Washington called a \"limited police action\" was experienced by Korean civilians as total destruction.",
-            "source_context": "Previously Lesson 5 contained zero Korean voices despite Korea forming half the enquiry; Chang-Soon Lee’s testimony restores the civilian Korean experience.",
-            "teacher_notes": {
-              "source_context": "Previously Lesson 5 contained zero Korean voices despite Korea forming half the enquiry; Chang-Soon Lee’s testimony restores the civilian Korean experience. **Class Discussion:** Why does the phrase \"forgotten war\" in Britain and America look very different from a Korean civilian’s perspective?",
-              "hinge_question": "Why does the phrase \"forgotten war\" in Britain and America look very different from a Korean civilian’s perspective?"
-            },
-            "author": "Reverend Chang-Soon Lee (Korean War Survivor)",
-            "date": "15 December 2014 (recalling 1950–1953)",
-            "studio_audio": "/audio/sources/cold_war/lesson_5_sA.mp3",
-            "studio_voice_label": "Oral History of Reverend Chang-S…"
-          },
           "act_title": "Stage 1: Asian Cold War and NSC-68 — Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?",
           "date_badge": "1949–1950",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear lead. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
@@ -8312,101 +8191,93 @@ export default {
                 "hinge": "How did televised reporting and the 1968 Tet Offensive help force the world’s strongest superpower to withdraw from Vietnam?"
               }
             ]
-          }
+          },
+          "sources": []
         },
         {
           "act": 2,
           "title": "The Korean War (1950–1953): 38th Parallel, Inchon, and Chinese Intervention",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Split since 1945 at the <strong>38th Parallel</strong>, Korea burst into war on 25 June 1950. North Korean chief Kim Il-sung sent Soviet tanks south, taking Seoul and pinning troops near Pusan.</p><p class=\"prose-p\">Leading UN forces, US General Douglas MacArthur struck back with a bold sea landing at <strong>Inchon</strong>. Yet pushing UN troops north toward China’s border drew a huge Chinese counter-attack across Korea. War froze in a July 1953 truce along the guarded <strong>Demilitarised Zone</strong> after three million deaths.</p>",
-          "source": {
-            "id": "cw_l5_src_b",
-            "letter": "B",
-            "type": "written",
-            "title": "Source B (Strategic Wartime Warning): Premier Zhou Enlai on UN Troops Crossing the 38th Parallel (3 October 1950)",
-            "author": "Premier Zhou Enlai (Foreign Minister of the People's Republic of China)",
-            "date": "3 October 1950",
-            "text": "\"The Chinese people love peace, but in order to defend peace they have never been and never will be afraid to oppose aggressive war. The Chinese people will not tolerate foreign aggression, nor will they supinely tolerate seeing their neighbours being savagely invaded by imperialists... If the American forces cross the 38th parallel and expand the war, we will not sit back with folded hands; we will take up the sacred duty of defending our homeland and resisting American aggression.\"",
-            "caption": "Official diplomatic warning delivered by Chinese Premier Zhou Enlai to Indian Ambassador K.M. Panikkar for transmission to Washington, warning that US forces crossing the 38th Parallel would trigger direct Chinese military intervention.",
-            "citation": "Foreign Relations of the United States, 1950, Vol. VII, Korea / Wilson Center Digital Archive.",
-            "provenance": "Summoned at midnight on 3 October 1950, Premier Zhou Enlai delivered this formal ultimatum to Indian Ambassador K.M. Panikkar to warn President Harry S. Truman that crossing the 38th Parallel threatened Chinese national security along the Yalu River border.",
-            "context": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C.",
-            "question": "Why did Premier Zhou Enlai pair claims that the Chinese people ‘love peace’ with a warning against US troops crossing the ‘38th parallel’ when summoning India’s ambassador on 3 October 1950?",
-            "disciplinary_focus": "Strategic Intent, Border Security & Superpower Escalation",
-            "question_badge": "Author’s Purpose",
-            "model_answer": "Zhou Enlai framed any Chinese military response as defensive protection of ‘peace’ and ‘our homeland’ rather than aggression. Sending this clear red line through neutral India was designed to deter Washington from advancing toward China’s Yalu River border—while justifying intervention if America crossed it.",
-            "source_context": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C.",
-            "teacher_notes": {
-              "source_context": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C.",
-              "hinge_question": "Why did the US government dismiss Zhou Enlai’s warning as a bluff, and what catastrophic military consequences followed?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_5_sB.mp3",
-            "studio_voice_label": "Premier Zhou Enlai on UN Troops…"
-          },
           "image": "/images/cold_war/korean_war_inchon_landing_1950.jpg",
           "image_alt": "U.S. Navy / Marine Corps combat photograph from 15 September 1950 showing helmeted U.S. Marines crouching inside a landing craft fitted with tall wooden scaling ladders heading toward the smoke-veiled seawall at Inchon, Korea",
           "caption": "Cold War Turns Hot in Asia — U.S. Marines Approaching the Seawall at Inchon (15 September 1950, U.S. Department of Defense): After Kim Il-sung’s Soviet-armed invasion of South Korea, MacArthur’s UN landing retook Seoul before Chinese intervention froze the war in bloody stalemate along the 38th Parallel.",
           "act_title": "Stage 2: The Korean War Seesaw — How did the 1950–53 Korean War end in stalemate at the 38th Parallel?",
           "date_badge": "1950–1953",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Split since 1945 at the <strong>38th Parallel</strong>, Korea burst into war on 25 June 1950. North Korean chief Kim Il-sung sent Soviet tanks south, taking Seoul and pinning troops near Pusan.</p><p class=\"prose-p\">Leading UN forces, US General Douglas MacArthur struck back with a bold sea landing at <strong>Inchon</strong>. Yet pushing UN troops north toward China’s border drew a huge Chinese counter-attack across Korea. War froze in a July 1953 truce along the guarded <strong>Demilitarised Zone</strong> after three million deaths.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Split since 1945 at the <strong>38th Parallel</strong>, Korea burst into war on 25 June 1950. North Korean chief Kim Il-sung sent Soviet tanks south, taking Seoul and pinning troops near Pusan.</p><p class=\"prose-p\">Leading UN forces, US General Douglas MacArthur struck back with a bold sea landing at <strong>Inchon</strong>. Yet pushing UN troops north toward China’s border drew a huge Chinese counter-attack across Korea. War froze in a July 1953 truce along the guarded <strong>Demilitarised Zone</strong> after three million deaths.</p>",
+          "sources": [
+            {
+              "id": "cw_l5_src_a",
+              "letter": "A",
+              "type": "written",
+              "title": "Source A (Korean Civilian Testimony): Oral History of Reverend Chang-Soon Lee (1950–1953)",
+              "text": "“I was exactly 15 years old. I was living at the time at Pyongyang. Then soon we had air bombing. I still remember B29 bomber. We used to be scared by the bombing. They bomb continually, you know, like a carpet... After the war broke out people living in Pyongyang went to church or to farm areas during daytime.”",
+              "caption": "Korean War survivor Chang-Soon Lee remembering living as a 15-year-old boy under relentless US B-29 carpet bombing in Pyongyang during 1950.",
+              "citation": "Legacies of the Korean War Oral History Project, Interview with Reverend Chang-Soon Lee (15 December 2014), p. 2 (UK CDPA 1988 s.30(1ZA), 59 words).",
+              "provenance": "Recorded oral history testimony recalling civilian life in Pyongyang at the outbreak of the Korean War before millions of Koreans became wartime refugees.",
+              "context": "Although the Korean War killed between two and three million civilians and flattened nearly every major Korean city, school lessons often treat Korea purely as a Cold War chessboard between Washington, Moscow, and Beijing. Chang-Soon Lee was 15 years old when war tore across the peninsula.",
+              "question": "How did the superpower conflict in Korea transform the daily lives of ordinary Korean teenagers and families?",
+              "disciplinary_focus": "KOREAN CIVILIAN EXPERIENCE",
+              "question_badge": "Perspective & Voice",
+              "model_answer": "Continuous B-29 carpet bombing forced teenagers and families out of cities like Pyongyang into the countryside by day just to survive. His memory shows that what Washington called a \"limited police action\" was experienced by Korean civilians as total destruction.",
+              "source_context": "Previously Lesson 5 contained zero Korean voices despite Korea forming half the enquiry; Chang-Soon Lee’s testimony restores the civilian Korean experience.",
+              "teacher_notes": {
+                "source_context": "Previously Lesson 5 contained zero Korean voices despite Korea forming half the enquiry; Chang-Soon Lee’s testimony restores the civilian Korean experience. **Class Discussion:** Why does the phrase \"forgotten war\" in Britain and America look very different from a Korean civilian’s perspective?",
+                "hinge_question": "Why does the phrase \"forgotten war\" in Britain and America look very different from a Korean civilian’s perspective?"
+              },
+              "author": "Reverend Chang-Soon Lee (Korean War Survivor)",
+              "date": "15 December 2014 (recalling 1950–1953)",
+              "studio_audio": "/audio/sources/cold_war/lesson_5_sA.mp3",
+              "studio_voice_label": "Oral History of Reverend Chang-S…",
+              "target_stage": 2,
+              "evidential_move": "Recovers Civilian Life Under Carpet Bombing",
+              "story_bridge": "Remembering life in Pyongyang as a fifteen-year-old boy, Reverend Lee reveals how relentless B-29 bombing reshaped daily survival behind Korean battle lines."
+            },
+            {
+              "id": "cw_l5_src_b",
+              "letter": "B",
+              "type": "written",
+              "title": "Source B (Strategic Wartime Warning): Premier Zhou Enlai on UN Troops Crossing the 38th Parallel (3 October 1950)",
+              "author": "Premier Zhou Enlai (Foreign Minister of the People's Republic of China)",
+              "date": "3 October 1950",
+              "text": "\"The Chinese people love peace, but in order to defend peace they have never been and never will be afraid to oppose aggressive war. The Chinese people will not tolerate foreign aggression, nor will they supinely tolerate seeing their neighbours being savagely invaded by imperialists... If the American forces cross the 38th parallel and expand the war, we will not sit back with folded hands; we will take up the sacred duty of defending our homeland and resisting American aggression.\"",
+              "caption": "Official diplomatic warning delivered by Chinese Premier Zhou Enlai to Indian Ambassador K.M. Panikkar for transmission to Washington, warning that US forces crossing the 38th Parallel would trigger direct Chinese military intervention.",
+              "citation": "Foreign Relations of the United States, 1950, Vol. VII, Korea / Wilson Center Digital Archive.",
+              "provenance": "Summoned at midnight on 3 October 1950, Premier Zhou Enlai delivered this formal ultimatum to Indian Ambassador K.M. Panikkar to warn President Harry S. Truman that crossing the 38th Parallel threatened Chinese national security along the Yalu River border.",
+              "context": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C.",
+              "question": "Why did Premier Zhou Enlai pair claims that the Chinese people ‘love peace’ with a warning against US troops crossing the ‘38th parallel’ when summoning India’s ambassador on 3 October 1950?",
+              "disciplinary_focus": "Strategic Intent, Border Security & Superpower Escalation",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "Zhou Enlai framed any Chinese military response as defensive protection of ‘peace’ and ‘our homeland’ rather than aggression. Sending this clear red line through neutral India was designed to deter Washington from advancing toward China’s Yalu River border—while justifying intervention if America crossed it.",
+              "source_context": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C.",
+              "teacher_notes": {
+                "source_context": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C. **Hinge Question:** Why did the US government dismiss Zhou Enlai’s warning as a bluff, and what catastrophic military consequences followed?",
+                "hinge_question": "Why did the US government dismiss Zhou Enlai’s warning as a bluff, and what catastrophic military consequences followed?"
+              },
+              "studio_audio": "/audio/sources/cold_war/lesson_5_sB.mp3",
+              "studio_voice_label": "Premier Zhou Enlai on UN Troops…",
+              "target_stage": 2,
+              "evidential_move": "Traces Red Line Triggering Chinese Entry",
+              "story_bridge": "Sent via India’s ambassador after Inchon, Zhou Enlai’s clear red line explains why pushing UN troops toward the Chinese border brought Beijing into Korea."
+            }
+          ],
+          "pair_bridge": "Korean civilian trauma vs Chinese red line"
         },
         {
           "act": 3,
           "title": "The Indochina Crucible: From Dien Bien Phu to the Gulf of Tonkin",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Across French-ruled Vietnam, communist leader <strong>Ho Chi Minh</strong> fought colonial armies for freedom. Pushing heavy guns up steep hills on bikes, his Viet Minh troops beat France at <strong>Dien Bien Phu</strong> in May 1954. Peace talks split Vietnam briefly at the 17th parallel.</p><p class=\"prose-p\">Fearing Ho would win free polls, Washington backed anti-communist South Vietnam. After sea clashes in August 1964’s <strong>Gulf of Tonkin</strong> crisis, Congress gave Lyndon B. Johnson wide war powers, sending over 500,000 US troops.</p>",
-          "source": {
-            "id": "cw_l5_src_c",
-            "letter": "C",
-            "type": "text",
-            "title": "Source C (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
-            "text": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He gripped my hand with all his strength and did not cry out. How much blood must this small country shed for independence? Why do the Americans come here from ten thousand miles away to destroy our villages with fire? Sometimes I feel my heart will burst with grief for our youth. But we will endure. Even if the forest is burned to ashes, our people will rebuild our fatherland.",
-            "caption": "Extract from the pocket diary kept by young North Vietnamese surgeon Dr Đặng Thùy Trâm inside an underground jungle clinic (April 1968).",
-            "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Vietnam Center and Sam Johnson Archive, Texas Tech University).",
-            "provenance": "Written in a pocket notebook in an underground bunker hospital in Quảng Ngãi Province, 1968; captured by US soldiers in 1970 and preserved by military intelligence.",
-            "context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
-            "question": "How does Dr Trâm’s private diary reveal the human reality of US bombing and challenge one-sided Western accounts of the war?",
-            "disciplinary_focus": "Grassroots Voice, Emotional Reality & Counter-Narrative",
-            "question_badge": "VIETNAMESE PERSPECTIVE",
-            "model_answer": "Her diary shows teenage Vietnamese fighters enduring amputations without morphine beneath B-52 raids, revealing fierce grief and endurance rather than faceless enemy numbers.",
-            "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
-            "teacher_notes": {
-              "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
-              "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_5_sC.mp3",
-            "studio_voice_label": "Dr Đặng Thùy Trâm’s Field Hospit…"
-          },
           "act_title": "Stage 3: Indochina Escalation: Geneva to Tonkin — Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?",
           "date_badge": "1954–1964",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Across French-ruled Vietnam, communist leader <strong>Ho Chi Minh</strong> fought colonial armies for freedom. Pushing heavy guns up steep hills on bikes, his Viet Minh troops beat France at <strong>Dien Bien Phu</strong> in May 1954. Peace talks split Vietnam briefly at the 17th parallel.</p><p class=\"prose-p\">Fearing Ho would win free polls, Washington backed anti-communist South Vietnam. After sea clashes in August 1964’s <strong>Gulf of Tonkin</strong> crisis, Congress gave Lyndon B. Johnson wide war powers, sending over 500,000 US troops.</p>",
           "image": "/images/usa/kt3/usa_l10_b2_lbj_signing_tonkin_resolution_1964.jpg",
           "image_alt": "White House photograph of President Lyndon B. Johnson seated at a table flanked by the Stars and Stripes and presidential flag signing the Gulf of Tonkin Resolution into law on 10 August 1964",
-          "caption": "Escalation Into Vietnam — President Lyndon B. Johnson Signing the Gulf of Tonkin Resolution (10 August 1964, Cecil Stoughton, NARA 192484): Following France’s 1954 defeat at Dien Bien Phu and Vietnam’s split at the 17th Parallel, the August 1964 Tonkin resolution gave Johnson sweeping authority to send over 500,000 U.S. troops."
+          "caption": "Escalation Into Vietnam — President Lyndon B. Johnson Signing the Gulf of Tonkin Resolution (10 August 1964, Cecil Stoughton, NARA 192484): Following France’s 1954 defeat at Dien Bien Phu and Vietnam’s split at the 17th Parallel, the August 1964 Tonkin resolution gave Johnson sweeping authority to send over 500,000 U.S. troops.",
+          "sources": []
         },
         {
           "act": 4,
           "title": "Asymmetric Warfare: Cu Chi Tunnels vs Air Mobility and Chemical Weapons",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Supplied along hidden forest paths called the Ho Chi Minh Trail, southern <strong>Vietcong</strong> fighters waged a war of traps and night raids. Near Saigon at <strong>Cu Chi</strong>, fighters slipped inside 250km of hand-dug tunnels.</p><p class=\"prose-p\">US troops hit back with choppers, fiery <strong>napalm</strong> bombs, and Agent Orange poison to strip jungle leaves. Burning villages drove angry farmers toward the rebels instead of breaking them, while nightly TV shots of body bags turned Americans against war.</p>",
-          "source": {
-            "id": "cw_l5_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
-            "image": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
-            "title": "Source D (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
-            "caption": "A US Army combat engineer works at a concealed entrance shaft of the Củ Chi guerrilla tunnel network during Operation Cedar Falls (January 1967), using canvas demolition satchels and firing cord to collapse the underground passage.",
-            "citation": "US Army Signal Corps (NARA ARC 530612) / National Archives and Records Administration.",
-            "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
-            "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
-            "question": "What made the Viet Cong's elaborate underground tunnel networks so effective against overwhelming American firepower and air superiority?",
-            "disciplinary_focus": "Military Technology & Asymmetric Stalemate",
-            "question_badge": "GUERRILLA WARFARE",
-            "model_answer": "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies.",
-            "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
-            "teacher_notes": {
-              "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes. **Class Discussion:** Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?",
-              "hinge_question": "Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?"
-            }
-          },
           "image": "/images/ks3_cold_war/cw_l5_b3_huey_combat_landing_vietnam.jpg",
           "image_alt": "U.S. Army combat photograph showing American infantrymen carrying M16 rifles and field packs sprinting low across scrubland after leaping from a hovering Bell UH-1D Huey helicopter while three more Hueys approach behind them in South Vietnam",
           "caption": "Air Mobility vs Guerrilla Tunnels — U.S. Infantrymen Disembarking Under Fire From UH-1D Huey Helicopters in South Vietnam (U.S. National Archives): Despite helicopter \"search-and-destroy\" raids, napalm, and Agent Orange, U.S. technology struggled to defeat Vietcong fighters supplied down the Ho Chi Minh Trail and hidden in 250 km of Cu Chi tunnels.",
@@ -8442,39 +8313,96 @@ export default {
             "outcome": "Industrial firepower could win set-piece firefights, yet failed to break a hidden insurgency rooted in the countryside.",
             "discussion_prompt": "Why did helicopters, napalm, and chemical defoliants drive more South Vietnamese villagers toward the Vietcong instead of defeating them?",
             "prose_hash": "48d7b475f574"
-          }
+          },
+          "sources": [
+            {
+              "id": "cw_l5_src_c",
+              "letter": "C",
+              "type": "visual",
+              "src": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
+              "image": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
+              "title": "Source C (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
+              "caption": "A US Army combat engineer works at a concealed entrance shaft of the Củ Chi guerrilla tunnel network during Operation Cedar Falls (January 1967), using canvas demolition satchels and firing cord to collapse the underground passage.",
+              "citation": "US Army Signal Corps (NARA ARC 530612) / National Archives and Records Administration.",
+              "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
+              "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
+              "question": "What made the Viet Cong's elaborate underground tunnel networks so effective against overwhelming American firepower and air superiority?",
+              "disciplinary_focus": "Military Technology & Asymmetric Stalemate",
+              "question_badge": "GUERRILLA WARFARE",
+              "model_answer": "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies.",
+              "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
+              "teacher_notes": {
+                "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes. **Class Discussion:** Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?",
+                "hinge_question": "Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?"
+              },
+              "target_stage": 4,
+              "evidential_move": "Illustrates Underground Guerrilla Counter-Tactics",
+              "story_bridge": "Captured at a narrow shaft entrance, this 1967 photograph shows why Vietcong tunnel networks neutralised overwhelming American artillery and air power."
+            }
+          ]
         },
         {
           "act": 5,
           "title": "The Lessons of Asia: The Limits of Superpower Dominance",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> On Lunar New Year in January 1968, Vietcong bands struck over a hundred towns in the shock <strong>Tet Offensive</strong>. US troops retook every city, yet TV scenes inside America’s Saigon embassy broke backing at home.</p><p class=\"prose-p\">President Richard Nixon turned to <strong>Vietnamisation</strong>, pulling out US forces after the 1973 Paris peace deal. In April 1975, North Vietnamese tanks rolled into <strong>Saigon</strong>, uniting Vietnam under red rule. Even vast nuclear arms failed to break tough local nationalism.</p>",
-          "source": {
-            "id": "cw_l5_src_e",
-            "letter": "E",
-            "type": "visual",
-            "src": "/images/vietnam_war_tet_offensive_theater_map.png",
-            "image": "/images/vietnam_war_tet_offensive_theater_map.png",
-            "title": "Source E (Strategic Military Map): Nationwide Strikes of the Tet Offensive and the Ho Chi Minh Trail (1968)",
-            "caption": "Strategic theatre map plotting the coordinated Viet Cong and North Vietnamese assault across 100 cities, towns, and provincial capitals during the lunar new year holiday of Tet in January 1968.",
-            "citation": "United States Military Academy (West Point Department of History Cartographic Archive).",
-            "provenance": "Compiled by military historians at the Department of History, United States Military Academy at West Point, from declassified MACV combat logs.",
-            "context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
-            "question": "Why did the simultaneous strikes plotted on this map shock the American public and shatter confidence in US military leadership?",
-            "disciplinary_focus": "Strategic Topography & Psychological Turning Points",
-            "question_badge": "STRATEGIC TURNING POINT",
-            "model_answer": "It proved that despite years of bombing and over 500,000 US troops deployed, the communist forces retained the capability to strike every major urban centre in the country simultaneously.",
-            "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
-            "teacher_notes": {
-              "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Hinge Question:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?",
-              "hinge_question": "The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
-            }
-          },
           "act_title": "Stage 5: US Withdrawal and the Fall of Saigon — Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?",
           "date_badge": "1968–1975",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> On Lunar New Year in January 1968, Vietcong bands struck over a hundred towns in the shock <strong>Tet Offensive</strong>. US troops retook every city, yet TV scenes inside America’s Saigon embassy broke backing at home.</p><p class=\"prose-p\">President Richard Nixon turned to <strong>Vietnamisation</strong>, pulling out US forces after the 1973 Paris peace deal. In April 1975, North Vietnamese tanks rolled into <strong>Saigon</strong>, uniting Vietnam under red rule. Even vast nuclear arms failed to break tough local nationalism.</p>",
           "image": "/images/usa/kt4/usa_kt4_l16_b1_frequent_wind_evacuees_1975.jpg",
           "image_alt": "U.S. Navy / Marine Corps photograph showing South Vietnamese civilian men, women, and children carrying small bags being guided by flight-deck crewmen off the rear ramp of a Marine CH-53 helicopter aboard USS Hancock in April 1975",
-          "caption": "The Fall of Saigon — South Vietnamese Evacuees Disembarking Aboard USS Hancock During Operation Frequent Wind (29–30 April 1975, U.S. Navy / NARA): Following the 1968 Tet shock, Nixon’s Vietnamisation, and the 1973 Paris Peace Accords, Saigon’s capture in April 1975 exposed the limits of superpower military might."
+          "caption": "The Fall of Saigon — South Vietnamese Evacuees Disembarking Aboard USS Hancock During Operation Frequent Wind (29–30 April 1975, U.S. Navy / NARA): Following the 1968 Tet shock, Nixon’s Vietnamisation, and the 1973 Paris Peace Accords, Saigon’s capture in April 1975 exposed the limits of superpower military might.",
+          "sources": [
+            {
+              "id": "cw_l5_src_d",
+              "letter": "D",
+              "type": "text",
+              "title": "Source D (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
+              "text": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He gripped my hand with all his strength and did not cry out. How much blood must this small country shed for independence? Why do the Americans come here from ten thousand miles away to destroy our villages with fire? Sometimes I feel my heart will burst with grief for our youth. But we will endure. Even if the forest is burned to ashes, our people will rebuild our fatherland.",
+              "caption": "Extract from the pocket diary kept by young North Vietnamese surgeon Dr Đặng Thùy Trâm inside an underground jungle clinic (April 1968).",
+              "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Vietnam Center and Sam Johnson Archive, Texas Tech University).",
+              "provenance": "Written in a pocket notebook in an underground bunker hospital in Quảng Ngãi Province, 1968; captured by US soldiers in 1970 and preserved by military intelligence.",
+              "context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
+              "question": "How does Dr Trâm’s private diary reveal the human reality of US bombing and challenge one-sided Western accounts of the war?",
+              "disciplinary_focus": "Grassroots Voice, Emotional Reality & Counter-Narrative",
+              "question_badge": "VIETNAMESE PERSPECTIVE",
+              "model_answer": "Her diary shows teenage Vietnamese fighters enduring amputations without morphine beneath B-52 raids, revealing fierce grief and endurance rather than faceless enemy numbers.",
+              "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
+              "teacher_notes": {
+                "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
+                "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
+              },
+              "studio_audio": "/audio/sources/cold_war/lesson_5_sD.mp3",
+              "studio_voice_label": "Dr Đặng Thùy Trâm’s Field Hospit…",
+              "target_stage": 5,
+              "evidential_move": "Reveals Nationalist Endurance Beneath B-52 Raids",
+              "story_bridge": "Kept inside a bombed jungle clinic during 1968, Dr Trâm’s diary exposes the fierce anti-colonial conviction that wore down superpower military might."
+            },
+            {
+              "id": "cw_l5_src_e",
+              "letter": "E",
+              "type": "visual",
+              "src": "/images/vietnam_war_tet_offensive_theater_map.png",
+              "image": "/images/vietnam_war_tet_offensive_theater_map.png",
+              "title": "Source E (Strategic Military Map): Nationwide Strikes of the Tet Offensive and the Ho Chi Minh Trail (1968)",
+              "caption": "Strategic theatre map plotting the coordinated Viet Cong and North Vietnamese assault across 100 cities, towns, and provincial capitals during the lunar new year holiday of Tet in January 1968.",
+              "citation": "United States Military Academy (West Point Department of History Cartographic Archive).",
+              "provenance": "Compiled by military historians at the Department of History, United States Military Academy at West Point, from declassified MACV combat logs.",
+              "context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
+              "question": "Why did the simultaneous strikes plotted on this map shock the American public and shatter confidence in US military leadership?",
+              "disciplinary_focus": "Strategic Topography & Psychological Turning Points",
+              "question_badge": "STRATEGIC TURNING POINT",
+              "model_answer": "It proved that despite years of bombing and over 500,000 US troops deployed, the communist forces retained the capability to strike every major urban centre in the country simultaneously.",
+              "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
+              "teacher_notes": {
+                "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Hinge Question:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?",
+                "hinge_question": "The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
+              },
+              "target_stage": 5,
+              "evidential_move": "Maps Simultaneous Strikes Breaking US Morale",
+              "story_bridge": "Plotting coordinated attacks across a hundred southern towns, this theatre map reveals how Tet shattered American claims that Vietnam victory was close."
+            }
+          ],
+          "pair_bridge": "Jungle surgeon’s diary vs Tet strike map"
         }
       ],
       "video": [
@@ -8528,7 +8456,10 @@ export default {
           "author": "Reverend Chang-Soon Lee (Korean War Survivor)",
           "date": "15 December 2014 (recalling 1950–1953)",
           "studio_audio": "/audio/sources/cold_war/lesson_5_sA.mp3",
-          "studio_voice_label": "Oral History of Reverend Chang-S…"
+          "studio_voice_label": "Oral History of Reverend Chang-S…",
+          "target_stage": 2,
+          "evidential_move": "Recovers Civilian Life Under Carpet Bombing",
+          "story_bridge": "Remembering life in Pyongyang as a fifteen-year-old boy, Reverend Lee reveals how relentless B-29 bombing reshaped daily survival behind Korean battle lines."
         },
         {
           "id": "cw_l5_src_b",
@@ -8552,13 +8483,40 @@ export default {
             "hinge_question": "Why did the US government dismiss Zhou Enlai’s warning as a bluff, and what catastrophic military consequences followed?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_5_sB.mp3",
-          "studio_voice_label": "Premier Zhou Enlai on UN Troops…"
+          "studio_voice_label": "Premier Zhou Enlai on UN Troops…",
+          "target_stage": 2,
+          "evidential_move": "Traces Red Line Triggering Chinese Entry",
+          "story_bridge": "Sent via India’s ambassador after Inchon, Zhou Enlai’s clear red line explains why pushing UN troops toward the Chinese border brought Beijing into Korea."
         },
         {
           "id": "cw_l5_src_c",
           "letter": "C",
+          "type": "visual",
+          "src": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
+          "image": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
+          "title": "Source C (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
+          "caption": "A US Army combat engineer works at a concealed entrance shaft of the Củ Chi guerrilla tunnel network during Operation Cedar Falls (January 1967), using canvas demolition satchels and firing cord to collapse the underground passage.",
+          "citation": "US Army Signal Corps (NARA ARC 530612) / National Archives and Records Administration.",
+          "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
+          "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
+          "question": "What made the Viet Cong's elaborate underground tunnel networks so effective against overwhelming American firepower and air superiority?",
+          "disciplinary_focus": "Military Technology & Asymmetric Stalemate",
+          "question_badge": "GUERRILLA WARFARE",
+          "model_answer": "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies.",
+          "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
+          "teacher_notes": {
+            "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes. **Class Discussion:** Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?",
+            "hinge_question": "Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?"
+          },
+          "target_stage": 4,
+          "evidential_move": "Illustrates Underground Guerrilla Counter-Tactics",
+          "story_bridge": "Captured at a narrow shaft entrance, this 1967 photograph shows why Vietcong tunnel networks neutralised overwhelming American artillery and air power."
+        },
+        {
+          "id": "cw_l5_src_d",
+          "letter": "D",
           "type": "text",
-          "title": "Source C (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
+          "title": "Source D (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
           "text": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He gripped my hand with all his strength and did not cry out. How much blood must this small country shed for independence? Why do the Americans come here from ten thousand miles away to destroy our villages with fire? Sometimes I feel my heart will burst with grief for our youth. But we will endure. Even if the forest is burned to ashes, our people will rebuild our fatherland.",
           "caption": "Extract from the pocket diary kept by young North Vietnamese surgeon Dr Đặng Thùy Trâm inside an underground jungle clinic (April 1968).",
           "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Vietnam Center and Sam Johnson Archive, Texas Tech University).",
@@ -8573,29 +8531,11 @@ export default {
             "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
             "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
           },
-          "studio_audio": "/audio/sources/cold_war/lesson_5_sC.mp3",
-          "studio_voice_label": "Dr Đặng Thùy Trâm’s Field Hospit…"
-        },
-        {
-          "id": "cw_l5_src_d",
-          "letter": "D",
-          "type": "visual",
-          "src": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
-          "image": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
-          "title": "Source D (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
-          "caption": "A US Army combat engineer works at a concealed entrance shaft of the Củ Chi guerrilla tunnel network during Operation Cedar Falls (January 1967), using canvas demolition satchels and firing cord to collapse the underground passage.",
-          "citation": "US Army Signal Corps (NARA ARC 530612) / National Archives and Records Administration.",
-          "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
-          "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
-          "question": "What made the Viet Cong's elaborate underground tunnel networks so effective against overwhelming American firepower and air superiority?",
-          "disciplinary_focus": "Military Technology & Asymmetric Stalemate",
-          "question_badge": "GUERRILLA WARFARE",
-          "model_answer": "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies.",
-          "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
-          "teacher_notes": {
-            "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes. **Class Discussion:** Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?",
-            "hinge_question": "Why did cramped underground tunnels and combat engineers clearing them by hand turn America’s huge firepower advantage into a deadly stalemate?"
-          }
+          "studio_audio": "/audio/sources/cold_war/lesson_5_sD.mp3",
+          "studio_voice_label": "Dr Đặng Thùy Trâm’s Field Hospit…",
+          "target_stage": 5,
+          "evidential_move": "Reveals Nationalist Endurance Beneath B-52 Raids",
+          "story_bridge": "Kept inside a bombed jungle clinic during 1968, Dr Trâm’s diary exposes the fierce anti-colonial conviction that wore down superpower military might."
         },
         {
           "id": "cw_l5_src_e",
@@ -8616,7 +8556,10 @@ export default {
           "teacher_notes": {
             "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Hinge Question:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?",
             "hinge_question": "The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
-          }
+          },
+          "target_stage": 5,
+          "evidential_move": "Maps Simultaneous Strikes Breaking US Morale",
+          "story_bridge": "Plotting coordinated attacks across a hundred southern towns, this theatre map reveals how Tet shattered American claims that Vietnam victory was close."
         }
       ],
       "causal_domino_spine": {
@@ -9734,8 +9677,8 @@ export default {
         "source_context": {
           "Source A": "Previously Lesson 5 contained zero Korean voices despite Korea forming half the enquiry; Chang-Soon Lee’s testimony restores the civilian Korean experience. **Class Discussion:** Why does the phrase \"forgotten war\" in Britain and America look very different from a Korean civilian’s perspective?",
           "Source B": "Following General Douglas MacArthur’s triumphant landing at Inchon in September 1950, UN forces liberated Seoul and pursued fleeing North Korean forces northward across the 38th Parallel. Washington dismissed Zhou Enlai’s warning as a diplomatic bluff. In late October 1950, nearly 300,000 Chinese 'People's Volunteers' secretly crossed the frozen Yalu River, ambushing UN troops and pushing them back south of Seoul in temperatures of -30°C. **Hinge Question:** Why did the US government dismiss Zhou Enlai’s warning as a bluff, and what catastrophic military consequences followed?",
-          "Source C": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
-          "Source D": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower. **Hinge Question:** The US military flew over 36 million helicopter sorties in Vietnam. Why was overwhelming technological mobility still not enough to win the war?",
+          "Source D": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
+          "Source C": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower. **Hinge Question:** The US military flew over 36 million helicopter sorties in Vietnam. Why was overwhelming technological mobility still not enough to win the war?",
           "Source E": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Hinge Question:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
         },
         "delivery_plan": {
@@ -9789,8 +9732,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5, Clash Organiser & Sources C–E (12 mins)",
                 "time": "12m",
                 "label": "Stages 4–5 & Sources C–E",
-                "instruction": "Read Stages 4–5, inspect the Stage 4 Asymmetric Warfare Clash drawer, and analyse Dr Đặng Thùy Trâm’s bunker diary (Source C), Cu Chi tunnel warfare (Source D), and the Tet Offensive (Source E); complete p. 21 Vocab ticks.",
-                "activity": "Read Stages 4–5, inspect the Stage 4 Asymmetric Warfare Clash drawer, and analyse Dr Đặng Thùy Trâm’s bunker diary (Source C), Cu Chi tunnel warfare (Source D), and the Tet Offensive (Source E); complete p. 21 Vocab ticks."
+                "instruction": "Read Stages 4–5, inspect the Stage 4 Asymmetric Warfare Clash drawer, and analyse Dr Đặng Thùy Trâm’s bunker diary (Source D), Cu Chi tunnel warfare (Source C), and the Tet Offensive (Source E); complete p. 21 Vocab ticks.",
+                "activity": "Read Stages 4–5, inspect the Stage 4 Asymmetric Warfare Clash drawer, and analyse Dr Đặng Thùy Trâm’s bunker diary (Source D), Cu Chi tunnel warfare (Source C), and the Tet Offensive (Source E); complete p. 21 Vocab ticks."
               },
               {
                 "phase": "Phase 3: Asia GIS Map & Source Cross-Check (p. 22) (12 mins)",
@@ -9811,7 +9754,7 @@ export default {
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Mao's 1949 victory, NSC-68, the Domino Theory, the Korean War (1950–53), and asymmetric guerrilla warfare in Vietnam (1954–1975) — Global Proxy Conflict & Consequence.",
         "hinge_question": "Why was conventional American military firepower able to halt communism along Korea's 38th Parallel by 1953, yet unable to prevent the fall of Saigon in Vietnam by 1975?",
-        "hinge_guidance": "Strong answers contrast terrain, tactics, and political legitimacy across Blocks [2.1]–[5.2]: in Korea, UN forces under MacArthur fought a conventional front-line war against North Korean and Chinese armies across a narrow peninsula to restore the 38th Parallel border; in South Vietnam, despite 500,000 US troops, Huey helicopters, napalm, and B-52 bombing, US forces faced rural Vietcong guerrillas using 250 km of Cu Chi tunnels (Source D) and the Ho Chi Minh Trail, backed by deep anti-colonial nationalist loyalty to Ho Chi Minh, while televised casualties and the January 1968 Tet Offensive (Source E) broke domestic political support inside America.",
+        "hinge_guidance": "Strong answers contrast terrain, tactics, and political legitimacy across Blocks [2.1]–[5.2]: in Korea, UN forces under MacArthur fought a conventional front-line war against North Korean and Chinese armies across a narrow peninsula to restore the 38th Parallel border; in South Vietnam, despite 500,000 US troops, Huey helicopters, napalm, and B-52 bombing, US forces faced rural Vietcong guerrillas using 250 km of Cu Chi tunnels (Source C) and the Ho Chi Minh Trail, backed by deep anti-colonial nationalist loyalty to Ho Chi Minh, while televised casualties and the January 1968 Tet Offensive (Source E) broke domestic political support inside America.",
         "misconceptions": [
           {
             "misconception": "Pupils assume American and Soviet armies fought one another face-to-face on the ground in Korea and Vietnam.",
@@ -9826,7 +9769,7 @@ export default {
             "correction": "Ho Chi Minh had led a decades-long nationalist independence struggle defeating French colonial rule at Dien Bien Phu in 1954 (Block [3.1]); Washington misread local anti-colonial nationalism solely through the lens of NSC-68 and the Domino Theory (Source A)."
           }
         ],
-        "send_adaptation": "Locate Korea's 38th Parallel and Vietnam's 17th Parallel / Ho Chi Minh Trail on the Block 1 Reference Map, inspect the 'tunnel rat' photo in Source D to visualise asymmetric warfare, and use the Recto word bank and sentence starters on the Korean War consequence task.",
+        "send_adaptation": "Locate Korea's 38th Parallel and Vietnam's 17th Parallel / Ho Chi Minh Trail on the Block 1 Reference Map, inspect the 'tunnel rat' photo in Source C to visualise asymmetric warfare, and use the Recto word bank and sentence starters on the Korean War consequence task.",
         "stretch_challenge": "Read Chinese Premier Zhou Enlai's 3 October 1950 warning (Source B): how did General MacArthur's decision to push UN troops north of the 38th Parallel toward China's border turn a UN 'containment' mission into a three-year war with Communist China?"
       },
       "vocab_cloze_text": "Driven by the [Domino Theory] in Asia, Cold War rivalry erupted into bloody [Proxy War] conflicts across Korea and Vietnam. After fighting between 1950 and 1953 ended along Korea’s fortified [Demilitarised Zone], America sent over 500,000 troops to South Vietnam, where [Vietcong] fighters used jungle tunnels and [Guerrilla Warfare] to defeat a costly US [War of Attrition].",
@@ -10013,31 +9956,6 @@ export default {
           "act": 1,
           "title": "The Construction of the Berlin Wall (August 1961) and Checkpoint Charlie",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Before dawn on 13 August 1961, East German troops stretched barbed wire across Berlin streets, tearing families apart overnight. Since 1949, over 2.7 million East Germans had fled west. To stop losing doctors, teachers, and skilled staff, East German boss Walter Ulbricht urged Khrushchev to shut West Berlin behind the <strong>Berlin Wall</strong>.</p><p class=\"prose-p\">After 1968, Moscow backed concrete with the <strong>Brezhnev Doctrine</strong>, warning Soviet tanks would crush any Bloc state leaving Moscow’s rule.</p>",
-          "source": {
-            "id": "cw_l6_src_a",
-            "letter": "A",
-            "type": "visual",
-            "title": "Source A (Border Partition Plate): East German Troops Stringing Barbed Wire Along Bernauer Straße (August 1961)",
-            "text": "Sunday, 13 August 1961: We were woken at 4:00 AM by the rumble of diesel engines and the clanking of heavy tracks. I ran to the window. Bernauer Straße was swarming with East German soldiers with machine guns and combat police with rolls of coiled razor wire. They are ripping up the pavement and digging trenches right down the middle of the street! Frau Schmidt was screaming from the third floor opposite because her daughter went to a dance in West Berlin last night and cannot get back. The underground trains are blocked. By noon, soldiers began unloading concrete blocks and mortar. My workplace is in the French sector; my sister lives in Neukölln. In eight hours, our lives have been chopped in two with cold iron. Are we prisoners now?",
-            "caption": "An East German border soldier strings dense rows of barbed wire along concrete posts to seal the East Berlin sector border in August 1961 (CIA Historical Collection, \"A City Torn Apart: Building of the Berlin Wall\").",
-            "citation": "Central Intelligence Agency Historical Collections (\"A City Torn Apart: Building of the Berlin Wall\", August 1961).",
-            "provenance": "Handwritten in a private personal diary in East Berlin on 13 August 1961; preserved in family records and donated to the Berlin Wall Memorial Archive.",
-            "context": "Between 1949 and 1961, over 2.7 million East Germans (mostly young professionals, doctors, and engineers) fled to the West through Berlin. In 'Operation Rose', East German leader Walter Ulbricht sealed the border in a single night.",
-            "question": "How does this photograph capture the sudden trauma and division inflicted on ordinary Berlin families in August 1961?",
-            "disciplinary_focus": "Lived Civilian Experience & Family Trauma",
-            "image": "/images/ks3_cold_war/cw_l6_s1_east_berlin_border_1961_cia.jpg",
-            "src": "/images/ks3_cold_war/cw_l6_s1_east_berlin_border_1961_cia.jpg",
-            "question_badge": "CIVILIAN TRAUMA",
-            "model_answer": "It shows soldiers abruptly tearing apart a peaceful city street with razor wire and armed guards, severing families, cutting off jobs, and trapping relatives on opposite sides overnight.",
-            "source_context": "Between 1949 and 1961, over 2.7 million East Germans (mostly young professionals, doctors, and engineers) fled to the West through Berlin. In 'Operation Rose', East German leader Walter Ulbricht sealed the border in a single night.",
-            "teacher_notes": {
-              "source_context": "Between 1949 and 1961, over 2.7 million East Germans (mostly young professionals, doctors, and engineers) fled to the West through Berlin. In 'Operation Rose', East German leader Walter Ulbricht sealed the border in a single night. **Hinge Question:** The East German government called the wall an 'Anti-Fascist Protection Rampart.' Who were the machine guns and watchtowers really pointing at?",
-              "hinge_question": "The East German government called the wall an 'Anti-Fascist Protection Rampart.' Who were the machine guns and watchtowers really pointing at?"
-            },
-            "image_alt": "Declassified August 1961 photograph showing an East German border soldier viewed through dense criss-crossing strands of barbed wire attached to a concrete post as he strings wire to seal the East Berlin sector border",
-            "studio_audio": "/audio/sources/cold_war/lesson_6_sA.mp3",
-            "studio_voice_label": "East German Troops Stringing Bar…"
-          },
           "image": "/images/gcse_cold_war/kt2/cw_l5_b4_kennedy_rathaus_schoeneberg_1963.jpg",
           "image_alt": "High-angle colour photograph looking over President John F. Kennedy’s podium at Rathaus Schöneberg across a vast sea of hundreds of thousands of West Berlin citizens packing Rudolph-Wilde-Platz on 26 June 1963",
           "caption": "Divided Berlin & Western Defiance — President Kennedy Addressing Massive Crowds at Rathaus Schöneberg (\"Ich bin ein Berliner\", 26 June 1963, JFK Library): Two years earlier, on 13 August 1961, East German leader Walter Ulbricht had sealed the border with barbed wire and concrete after 2.7 million citizens fled west.",
@@ -10068,38 +9986,42 @@ export default {
               },
               "image_alt": "Declassified August 1961 photograph showing an East German border soldier viewed through dense criss-crossing strands of barbed wire attached to a concrete post as he strings wire to seal the East Berlin sector border",
               "studio_audio": "/audio/sources/cold_war/lesson_6_sA.mp3",
-              "studio_voice_label": "East German Troops Stringing Bar…"
+              "studio_voice_label": "East German Troops Stringing Bar…",
+              "target_stage": 1,
+              "evidential_move": "Captures Sudden Division of Berlin Streets",
+              "story_bridge": "Photographed along Bernauer Straße in August 1961, East German soldiers rolling razor wire show how overnight border sealing tore Berlin families apart."
+            },
+            {
+              "id": "cw_l6_src_b",
+              "letter": "B",
+              "type": "visual",
+              "src": "/images/checkpoint_charlie_tanks_1961.jpg",
+              "image": "/images/checkpoint_charlie_tanks_1961.jpg",
+              "title": "Source B (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
+              "caption": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961.",
+              "citation": "US Army Audio-Visual Agency (NARA ARC 541998) / Imperial War Museum.",
+              "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
+              "context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
+              "question": "What made this 16-hour standoff between American and Soviet tanks at Checkpoint Charlie so terrifying for the world?",
+              "disciplinary_focus": "Forensic Visual Analysis & Direct Confrontation",
+              "question_badge": "COLD WAR FLASHPOINT",
+              "model_answer": "The tanks stood within point-blank range with engines running and live shells loaded, meaning an accidental shot by a single nervous soldier could have escalated into global war.",
+              "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
+              "teacher_notes": {
+                "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time. **Hinge Question:** Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?",
+                "hinge_question": "Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?"
+              },
+              "target_stage": 1,
+              "evidential_move": "Visualises Hair-Trigger Cold War Standoff",
+              "story_bridge": "Standing barrel-to-barrel two months after the Wall went up, these loaded tanks capture how close Berlin’s partition brought both superpowers to war."
             }
-          ]
+          ],
+          "pair_bridge": "Overnight street wire vs tank standoff"
         },
         {
           "act": 2,
           "title": "Soviet Stagnation, the Afghan Quagmire, and the Cost of the Arms Race",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Tired Moscow shoppers stood in long lines outside bare stores by 1982 after eighteen stagnant years under Leonid Brezhnev. State farms missed grain goals, factories trailed Western tech, and arms spending ate a quarter of Soviet wealth.</p><p class=\"prose-p\">Troubles worsened after Moscow invaded <strong>Afghanistan</strong> in December 1979, bogging down in a ten-year war against US-armed <strong>mujahideen</strong> rebels. In 1983, US President Ronald Reagan pitched his space missile shield, nicknamed <strong>Star Wars</strong>, pushing Soviet funds past breaking point.</p>",
-          "source": {
-            "id": "cw_l6_src_b",
-            "letter": "B",
-            "type": "written",
-            "title": "Source B (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
-            "text": "“We are one people. Violence between us will leave eternal wounds. It is up to us today to prevent a further escalation of violence. Our future depends on that.”",
-            "caption": "Excerpt from a secretly printed leaflet distributed by peaceful demonstrators to East German police and fellow citizens in Leipzig on 9 October 1989.",
-            "citation": "Leipzig Monday Demonstration Leaflet (9 October 1989); quoted in Deutschland.de, \"German reunification: We are the people\" (Public Domain / UK CDPA 1988 s.30(1ZA), 29 words).",
-            "provenance": "Printed clandestinely and handed out in Leipzig around the Nikolaikirche as 70,000 unarmed citizens faced armed East German police and army units.",
-            "context": "On 9 October 1989, just months after China’s Tiananmen Square massacre, East German security forces stockpiled blood bags in Leipzig hospitals for a violent crackdown on Monday protesters. Roughly 70,000 unarmed citizens marched peacefully anyway, appealing directly to police not to shoot.",
-            "question": "Why was it vital for the Leipzig protesters on 9 October 1989 to appeal directly to East German police for non-violence?",
-            "disciplinary_focus": "GRASSROOTS NON-VIOLENT RESISTANCE",
-            "question_badge": "Author’s Purpose",
-            "model_answer": "Protesters knew the regime was ready to crush them with armed force, so reminding soldiers and police \"we are one people\" aimed to break the state’s willingness to shoot. When security forces held their fire that night, the East German dictatorship collapsed within weeks.",
-            "source_context": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall.",
-            "teacher_notes": {
-              "source_context": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall. **Class Discussion:** Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?",
-              "hinge_question": "Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?"
-            },
-            "author": "Anonymous Protesters, Leipzig Monday Demonstration",
-            "date": "9 October 1989",
-            "studio_audio": "/audio/sources/cold_war/lesson_6_sB.mp3",
-            "studio_voice_label": "Leipzig Monday Demonstration Sec…"
-          },
           "act_title": "Stage 2: Soviet Stagnation, Afghanistan, and Star Wars — How did stagnation, Afghanistan, and \"Star Wars\" exhaust Soviet power?",
           "date_badge": "1979–1985",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Tired Moscow shoppers stood in long lines outside bare stores by 1982 after eighteen stagnant years under Leonid Brezhnev. State farms missed grain goals, factories trailed Western tech, and arms spending ate a quarter of Soviet wealth.</p><p class=\"prose-p\">Troubles worsened after Moscow invaded <strong>Afghanistan</strong> in December 1979, bogging down in a ten-year war against US-armed <strong>mujahideen</strong> rebels. In 1983, US President Ronald Reagan pitched his space missile shield, nicknamed <strong>Star Wars</strong>, pushing Soviet funds past breaking point.</p>",
@@ -10128,12 +10050,36 @@ export default {
             "discussion_prompt": "Were Soviet troubles in the 1980s driven more by broken central planning or by outside US pressure?",
             "prose_hash": "e02577ba17d7"
           },
+          "sources": []
+        },
+        {
+          "act": 3,
+          "title": "Gorbachev’s Reforms: Glasnost, Perestroika, and Ending the Brezhnev Doctrine",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fifty-four-year-old <strong>Mikhail Gorbachev</strong> took power in March 1985 hoping to save Soviet rule through bold change. He launched <strong>Glasnost</strong> to bring openness, lifting bans on free speech and critical news. Alongside it came <strong>Perestroika</strong>, letting small private firms open yet hurting state supply lines.</p><p class=\"prose-p\">Most of all, Gorbachev dropped the Brezhnev Doctrine. Nicknamed the <strong>Sinatra Doctrine</strong> after singer Frank Sinatra, his policy ended Red Army force abroad, letting millions demand free votes peacefully.</p>",
+          "image": "/images/cold_war/reagan_gorbachev_geneva_summit_1985.jpg",
+          "image_alt": "White House photograph showing U.S. President Ronald Reagan and Soviet General Secretary Mikhail Gorbachev laughing in leather armchairs beside a roaring stone fireplace during their first summit meeting in Geneva in November 1985",
+          "caption": "Gorbachev’s New Thinking — Ronald Reagan and Mikhail Gorbachev Fireside Talks at the Geneva Summit (November 1985, White House): Launching Glasnost (\"openness\") and Perestroika (\"restructuring\") while replacing the Brezhnev Doctrine with the non-interventionist \"Sinatra Doctrine\", Gorbachev transformed East–West diplomacy.",
+          "act_title": "Stage 3: Glasnost, Perestroika, and Ending Force — How did Glasnost, Perestroika, and ending force weaken Soviet control?",
+          "date_badge": "1985–1988",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fifty-four-year-old <strong>Mikhail Gorbachev</strong> took power in March 1985 hoping to save Soviet rule through bold change. He launched <strong>Glasnost</strong> to bring openness, lifting bans on free speech and critical news. Alongside it came <strong>Perestroika</strong>, letting small private firms open yet hurting state supply lines.</p><p class=\"prose-p\">Most of all, Gorbachev dropped the Brezhnev Doctrine. Nicknamed the <strong>Sinatra Doctrine</strong> after singer Frank Sinatra, his policy ended Red Army force abroad, letting millions demand free votes peacefully.</p>",
+          "sources": []
+        },
+        {
+          "act": 4,
+          "title": "9 November 1989: The Breaching of the Berlin Wall and Velvet Revolutions",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Change raced across Europe in June 1989 when Lech Wałęsa’s free union, <strong>Solidarity</strong>, swept Polish polls. In September, Hungary cut its Austrian border fence, letting thousands flee west while huge marches filled Leipzig streets.</p><p class=\"prose-p\">On 9 November 1989, East German spokesman Günter Schabowski fumbled on live TV, saying travel gates opened “at once, without delay”. Joyful crowds swarmed checkpoints, guards stood aside, and hammers broke the <strong>Berlin Wall</strong>, uniting Germany peacefully in 1990.</p>",
+          "image": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
+          "image_alt": "Photograph from 10 November 1989 showing joyful East and West Berliners helping a climber in a red jacket up onto the top of the graffiti-covered concrete Berlin Wall under a bright sky",
+          "caption": "The Fall of the Berlin Wall (9–10 November 1989, Raphaël Thiémard, CC0): Following Solidarity’s June 1989 Polish election triumph, Hungary opening its Austrian border, and Günter Schabowski’s live television slip on 9 November, Berliners climbed and dismantled the Wall peacefully.",
+          "act_title": "Stage 4: The Breaching of the Berlin Wall — How did Solidarity and Schabowski’s blunder bring down the Wall in 1989?",
+          "date_badge": "1989–1990",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Change raced across Europe in June 1989 when Lech Wałęsa’s free union, <strong>Solidarity</strong>, swept Polish polls. In September, Hungary cut its Austrian border fence, letting thousands flee west while huge marches filled Leipzig streets.</p><p class=\"prose-p\">On 9 November 1989, East German spokesman Günter Schabowski fumbled on live TV, saying travel gates opened “at once, without delay”. Joyful crowds swarmed checkpoints, guards stood aside, and hammers broke the <strong>Berlin Wall</strong>, uniting Germany peacefully in 1990.</p>",
           "sources": [
             {
-              "id": "cw_l6_src_b",
-              "letter": "B",
+              "id": "cw_l6_src_c",
+              "letter": "C",
               "type": "written",
-              "title": "Source B (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
+              "title": "Source C (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
               "text": "“We are one people. Violence between us will leave eternal wounds. It is up to us today to prevent a further escalation of violence. Our future depends on that.”",
               "caption": "Excerpt from a secretly printed leaflet distributed by peaceful demonstrators to East German police and fellow citizens in Leipzig on 9 October 1989.",
               "citation": "Leipzig Monday Demonstration Leaflet (9 October 1989); quoted in Deutschland.de, \"German reunification: We are the people\" (Public Domain / UK CDPA 1988 s.30(1ZA), 29 words).",
@@ -10150,99 +10096,12 @@ export default {
               },
               "author": "Anonymous Protesters, Leipzig Monday Demonstration",
               "date": "9 October 1989",
-              "studio_audio": "/audio/sources/cold_war/lesson_6_sB.mp3",
-              "studio_voice_label": "Leipzig Monday Demonstration Sec…"
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "Gorbachev’s Reforms: Glasnost, Perestroika, and Ending the Brezhnev Doctrine",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fifty-four-year-old <strong>Mikhail Gorbachev</strong> took power in March 1985 hoping to save Soviet rule through bold change. He launched <strong>Glasnost</strong> to bring openness, lifting bans on free speech and critical news. Alongside it came <strong>Perestroika</strong>, letting small private firms open yet hurting state supply lines.</p><p class=\"prose-p\">Most of all, Gorbachev dropped the Brezhnev Doctrine. Nicknamed the <strong>Sinatra Doctrine</strong> after singer Frank Sinatra, his policy ended Red Army force abroad, letting millions demand free votes peacefully.</p>",
-          "source": {
-            "id": "cw_l6_src_c",
-            "letter": "C",
-            "type": "visual",
-            "src": "/images/checkpoint_charlie_tanks_1961.jpg",
-            "image": "/images/checkpoint_charlie_tanks_1961.jpg",
-            "title": "Source C (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
-            "caption": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961.",
-            "citation": "US Army Audio-Visual Agency (NARA ARC 541998) / Imperial War Museum.",
-            "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
-            "context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
-            "question": "What made this 16-hour standoff between American and Soviet tanks at Checkpoint Charlie so terrifying for the world?",
-            "disciplinary_focus": "Forensic Visual Analysis & Direct Confrontation",
-            "question_badge": "COLD WAR FLASHPOINT",
-            "model_answer": "The tanks stood within point-blank range with engines running and live shells loaded, meaning an accidental shot by a single nervous soldier could have escalated into global war.",
-            "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
-            "teacher_notes": {
-              "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time. **Hinge Question:** Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?",
-              "hinge_question": "Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?"
-            }
-          },
-          "image": "/images/cold_war/reagan_gorbachev_geneva_summit_1985.jpg",
-          "image_alt": "White House photograph showing U.S. President Ronald Reagan and Soviet General Secretary Mikhail Gorbachev laughing in leather armchairs beside a roaring stone fireplace during their first summit meeting in Geneva in November 1985",
-          "caption": "Gorbachev’s New Thinking — Ronald Reagan and Mikhail Gorbachev Fireside Talks at the Geneva Summit (November 1985, White House): Launching Glasnost (\"openness\") and Perestroika (\"restructuring\") while replacing the Brezhnev Doctrine with the non-interventionist \"Sinatra Doctrine\", Gorbachev transformed East–West diplomacy.",
-          "act_title": "Stage 3: Glasnost, Perestroika, and Ending Force — How did Glasnost, Perestroika, and ending force weaken Soviet control?",
-          "date_badge": "1985–1988",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fifty-four-year-old <strong>Mikhail Gorbachev</strong> took power in March 1985 hoping to save Soviet rule through bold change. He launched <strong>Glasnost</strong> to bring openness, lifting bans on free speech and critical news. Alongside it came <strong>Perestroika</strong>, letting small private firms open yet hurting state supply lines.</p><p class=\"prose-p\">Most of all, Gorbachev dropped the Brezhnev Doctrine. Nicknamed the <strong>Sinatra Doctrine</strong> after singer Frank Sinatra, his policy ended Red Army force abroad, letting millions demand free votes peacefully.</p>",
-          "sources": [
-            {
-              "id": "cw_l6_src_c",
-              "letter": "C",
-              "type": "visual",
-              "src": "/images/checkpoint_charlie_tanks_1961.jpg",
-              "image": "/images/checkpoint_charlie_tanks_1961.jpg",
-              "title": "Source C (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
-              "caption": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961.",
-              "citation": "US Army Audio-Visual Agency (NARA ARC 541998) / Imperial War Museum.",
-              "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
-              "context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
-              "question": "What made this 16-hour standoff between American and Soviet tanks at Checkpoint Charlie so terrifying for the world?",
-              "disciplinary_focus": "Forensic Visual Analysis & Direct Confrontation",
-              "question_badge": "COLD WAR FLASHPOINT",
-              "model_answer": "The tanks stood within point-blank range with engines running and live shells loaded, meaning an accidental shot by a single nervous soldier could have escalated into global war.",
-              "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
-              "teacher_notes": {
-                "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time. **Hinge Question:** Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?",
-                "hinge_question": "Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?"
-              }
-            }
-          ]
-        },
-        {
-          "act": 4,
-          "title": "9 November 1989: The Breaching of the Berlin Wall and Velvet Revolutions",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Change raced across Europe in June 1989 when Lech Wałęsa’s free union, <strong>Solidarity</strong>, swept Polish polls. In September, Hungary cut its Austrian border fence, letting thousands flee west while huge marches filled Leipzig streets.</p><p class=\"prose-p\">On 9 November 1989, East German spokesman Günter Schabowski fumbled on live TV, saying travel gates opened “at once, without delay”. Joyful crowds swarmed checkpoints, guards stood aside, and hammers broke the <strong>Berlin Wall</strong>, uniting Germany peacefully in 1990.</p>",
-          "source": {
-            "id": "cw_l6_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/ks3_cold_war/cw_l6_s3_schabowski_note_1989.jpg",
-            "image": "/images/ks3_cold_war/cw_l6_s3_schabowski_note_1989.jpg",
-            "title": "Source D (Turning Point Press Conference Note & Transcript): Günter Schabowski’s Handwritten Briefing Note Opening the Berlin Border (9 November 1989)",
-            "caption": "East German Politburo spokesman Günter Schabowski’s original handwritten briefing sheet (\"Für PK... Vorlesen Text Reiseregelung\", Stiftung Haus der Geschichte Bonn) from his televised 9 November 1989 press conference, where his improvised reply—\"immediately, without delay\"—triggered the fall of the Berlin Wall that night.",
-            "citation": "Stiftung Haus der Geschichte der Bundesrepublik Deutschland, Bonn / Wikimedia Commons (CC BY-SA 3.0).",
-            "provenance": "Photographed on the morning of 10 November 1989 as border checkpoints were overwhelmed following Günter Schabowski's accidental announcement of free travel.",
-            "context": "For 28 years, the Berlin Wall had stood as the ultimate symbol of totalitarian oppression. When crowds converged on the checkpoints on the night of 9 November 1989, border guards refused to shoot. The fall of the wall signaled the peaceful end of the Cold War in Europe.",
-            "question": "How did Günter Schabowski's confused answer at this live press conference directly trigger the immediate fall of the Berlin Wall that same evening?",
-            "disciplinary_focus": "Forensic Visual Analysis & Popular Revolution",
-            "question_badge": "CRITICAL TURNING POINT",
-            "model_answer": "When asked when the new travel rules took effect, Schabowski mistakenly answered 'immediately, without delay,' causing thousands of East Berliners to rush checkpoints and overwhelm bewildered border guards who yielded and opened the gates.",
-            "source_context": "For 28 years, the Berlin Wall had stood as the ultimate symbol of totalitarian oppression. When crowds converged on the checkpoints on the night of 9 November 1989, border guards refused to shoot. The fall of the wall signaled the peaceful end of the Cold War in Europe.",
-            "teacher_notes": {
-              "source_context": "For 28 years, the Berlin Wall had stood as the ultimate symbol of totalitarian oppression. When crowds converged on the checkpoints on the night of 9 November 1989, border guards refused to shoot. The fall of the wall signaled the peaceful end of the Cold War in Europe. **Hinge Question:** Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?",
-              "hinge_question": "Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?"
+              "studio_audio": "/audio/sources/cold_war/lesson_6_sC.mp3",
+              "studio_voice_label": "Leipzig Monday Demonstration Sec…",
+              "target_stage": 4,
+              "evidential_move": "Credits Grassroots Non-Violence for Wall Fall",
+              "story_bridge": "Pressed quietly into policemen’s hands in Leipzig, this 1989 protest leaflet shows how peaceful citizens persuaded East German security forces not to shoot."
             },
-            "image_alt": "High-resolution scan of East German Politburo spokesman Günter Schabowski’s original lined handwritten press-conference note from 9 November 1989 headed Für PK (nicht länger als 19.00) and ending with the underlined reminder Vorlesen Text Reiseregelung"
-          },
-          "image": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
-          "image_alt": "Photograph from 10 November 1989 showing joyful East and West Berliners helping a climber in a red jacket up onto the top of the graffiti-covered concrete Berlin Wall under a bright sky",
-          "caption": "The Fall of the Berlin Wall (9–10 November 1989, Raphaël Thiémard, CC0): Following Solidarity’s June 1989 Polish election triumph, Hungary opening its Austrian border, and Günter Schabowski’s live television slip on 9 November, Berliners climbed and dismantled the Wall peacefully.",
-          "act_title": "Stage 4: The Breaching of the Berlin Wall — How did Solidarity and Schabowski’s blunder bring down the Wall in 1989?",
-          "date_badge": "1989–1990",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Change raced across Europe in June 1989 when Lech Wałęsa’s free union, <strong>Solidarity</strong>, swept Polish polls. In September, Hungary cut its Austrian border fence, letting thousands flee west while huge marches filled Leipzig streets.</p><p class=\"prose-p\">On 9 November 1989, East German spokesman Günter Schabowski fumbled on live TV, saying travel gates opened “at once, without delay”. Joyful crowds swarmed checkpoints, guards stood aside, and hammers broke the <strong>Berlin Wall</strong>, uniting Germany peacefully in 1990.</p>",
-          "sources": [
             {
               "id": "cw_l6_src_d",
               "letter": "D",
@@ -10263,39 +10122,18 @@ export default {
                 "source_context": "For 28 years, the Berlin Wall had stood as the ultimate symbol of totalitarian oppression. When crowds converged on the checkpoints on the night of 9 November 1989, border guards refused to shoot. The fall of the wall signaled the peaceful end of the Cold War in Europe. **Hinge Question:** Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?",
                 "hinge_question": "Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?"
               },
-              "image_alt": "High-resolution scan of East German Politburo spokesman Günter Schabowski’s original lined handwritten press-conference note from 9 November 1989 headed Für PK (nicht länger als 19.00) and ending with the underlined reminder Vorlesen Text Reiseregelung"
+              "image_alt": "High-resolution scan of East German Politburo spokesman Günter Schabowski’s original lined handwritten press-conference note from 9 November 1989 headed Für PK (nicht länger als 19.00) and ending with the underlined reminder Vorlesen Text Reiseregelung",
+              "target_stage": 4,
+              "evidential_move": "Pinpoints Press Blunder Opening Border Gates",
+              "story_bridge": "Scrawled for live television on 9 November 1989, Schabowski’s briefing sheet triggered crowds swarming the checkpoints the moment he spoke too soon."
             }
-          ]
+          ],
+          "pair_bridge": "Leipzig peaceful leaflet vs Schabowski’s press blunder"
         },
         {
           "act": 5,
           "title": "The August Coup and the Dissolution of the Soviet Union (25 December 1991)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By 1991, calls for freedom swept all fifteen republics of the <strong>USSR</strong> from Baltic coasts to Ukraine. Hoping to keep hardline power, plotters staged an August 1991 coup and locked Gorbachev inside his holiday home. Elected Russian President <strong>Boris Yeltsin</strong> climbed a tank outside parliament and rallied crowds to beat them.</p><p class=\"prose-p\">Communist Party rule collapsed at once. Republics voted for independence, and on 25 December 1991, Gorbachev quit as the Soviet red flag came down over Moscow.</p>",
-          "source": {
-            "id": "cw_l6_src_e",
-            "letter": "E",
-            "type": "visual",
-            "title": "Source E (Imperial Dissolution Plate): Mikhail Gorbachev Delivering Farewell Address in the Kremlin (25 December 1991)",
-            "text": "Fate willed that when I found myself at the helm of the state, it was already clear that something was wrong in this country. We had plenty of everything—land, oil and gas and other natural riches—and God had not short-changed us in intellect or talent. Yet we lived much worse than people in developed countries, and we lagged further and further behind them... The reason was already obvious: society was suffocating in the grip of the command-and-administer system. Fettered to serve ideology and bearing the terrible burden of the arms race, it was on the brink of collapse... I consider it an achievement that the Cold War has ended, the arms race has been halted, along with the senseless militarization of our country, which distorted our economy, our public consciousness, and our morals. The threat of a world war has been removed. We opened ourselves to the world... I hereby cease my activities in the post of President of the USSR.",
-            "caption": "Soviet leader Mikhail Gorbachev addressing the press and nation from behind podium microphones (Yuriy Abramochkin, RIA Novosti Archive #359290)—culminating in his televised Kremlin farewell address on 25 December 1991 announcing the dissolution of the USSR.",
-            "citation": "RIA Novosti Archive #359290 (Photo: Yuriy Abramochkin, CC BY-SA 3.0) & Kremlin Televised Broadcast Transcript (25 December 1991).",
-            "provenance": "Broadcast live across Soviet television from his office in the Kremlin, Moscow, at 7:00 PM on 25 December 1991; moments later, the red Soviet hammer-and-sickle flag was lowered forever.",
-            "context": "Gorbachev had sought to save socialism through reform (*Glasnost* and *Perestroika*), not destroy it. His refusal to use military violence to hold the Soviet empire together allowed 15 new independent nations to emerge peacefully.",
-            "question": "What achievements did Mikhail Gorbachev proudly defend in his farewell address, even as the Soviet Union collapsed around him?",
-            "disciplinary_focus": "Evaluating Historical Legacies & Structural Collapse",
-            "image": "/images/gcse_cold_war/kt3/cw_l11_b1_gorbachev_1987_portrait.jpg",
-            "src": "/images/gcse_cold_war/kt3/cw_l11_b1_gorbachev_1987_portrait.jpg",
-            "question_badge": "IMPERIAL DISSOLUTION",
-            "model_answer": "Gorbachev took pride in dismantling totalitarian terror, guaranteeing democratic freedoms, halting the nuclear arms race, and integrating Russia peacefully into the community of nations.",
-            "source_context": "Gorbachev had sought to save socialism through reform (*Glasnost* and *Perestroika*), not destroy it. His refusal to use military violence to hold the Soviet empire together allowed 15 new independent nations to emerge peacefully.",
-            "teacher_notes": {
-              "source_context": "Gorbachev had sought to save socialism through reform (*Glasnost* and *Perestroika*), not destroy it. His refusal to use military violence to hold the Soviet empire together allowed 15 new independent nations to emerge peacefully. **Hinge Question:** Did Gorbachev's reforms destroy the Soviet Union, or was the communist system already doomed by economic failure and the arms race?",
-              "hinge_question": "Did Gorbachev's reforms destroy the Soviet Union, or was the communist system already doomed by economic failure and the arms race?"
-            },
-            "image_alt": "Close-up RIA Novosti colour photograph of Soviet leader Mikhail Gorbachev in dark suit and striped tie raising his right index finger as he speaks behind podium microphones",
-            "studio_audio": "/audio/sources/cold_war/lesson_6_sE.mp3",
-            "studio_voice_label": "Mikhail Gorbachev Delivering Far…"
-          },
           "act_title": "Stage 5: The August Coup and Soviet Dissolution — How did the failed August 1991 coup hasten the USSR’s collapse?",
           "date_badge": "1991",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By 1991, calls for freedom swept all fifteen republics of the <strong>USSR</strong> from Baltic coasts to Ukraine. Hoping to keep hardline power, plotters staged an August 1991 coup and locked Gorbachev inside his holiday home. Elected Russian President <strong>Boris Yeltsin</strong> climbed a tank outside parliament and rallied crowds to beat them.</p><p class=\"prose-p\">Communist Party rule collapsed at once. Republics voted for independence, and on 25 December 1991, Gorbachev quit as the Soviet red flag came down over Moscow.</p>",
@@ -10326,7 +10164,10 @@ export default {
               },
               "image_alt": "Close-up RIA Novosti colour photograph of Soviet leader Mikhail Gorbachev in dark suit and striped tie raising his right index finger as he speaks behind podium microphones",
               "studio_audio": "/audio/sources/cold_war/lesson_6_sE.mp3",
-              "studio_voice_label": "Mikhail Gorbachev Delivering Far…"
+              "studio_voice_label": "Mikhail Gorbachev Delivering Far…",
+              "target_stage": 5,
+              "evidential_move": "Assesses Gorbachev’s Reform Legacy at Dissolution",
+              "story_bridge": "Resigning on Christmas Day 1991 as the Soviet flag fell, Mikhail Gorbachev defends dismantling state terror even as the USSR broke apart."
             }
           ]
         }
@@ -10394,13 +10235,40 @@ export default {
           },
           "image_alt": "Declassified August 1961 photograph showing an East German border soldier viewed through dense criss-crossing strands of barbed wire attached to a concrete post as he strings wire to seal the East Berlin sector border",
           "studio_audio": "/audio/sources/cold_war/lesson_6_sA.mp3",
-          "studio_voice_label": "East German Troops Stringing Bar…"
+          "studio_voice_label": "East German Troops Stringing Bar…",
+          "target_stage": 1,
+          "evidential_move": "Captures Sudden Division of Berlin Streets",
+          "story_bridge": "Photographed along Bernauer Straße in August 1961, East German soldiers rolling razor wire show how overnight border sealing tore Berlin families apart."
         },
         {
           "id": "cw_l6_src_b",
           "letter": "B",
+          "type": "visual",
+          "src": "/images/checkpoint_charlie_tanks_1961.jpg",
+          "image": "/images/checkpoint_charlie_tanks_1961.jpg",
+          "title": "Source B (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
+          "caption": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961.",
+          "citation": "US Army Audio-Visual Agency (NARA ARC 541998) / Imperial War Museum.",
+          "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
+          "context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
+          "question": "What made this 16-hour standoff between American and Soviet tanks at Checkpoint Charlie so terrifying for the world?",
+          "disciplinary_focus": "Forensic Visual Analysis & Direct Confrontation",
+          "question_badge": "COLD WAR FLASHPOINT",
+          "model_answer": "The tanks stood within point-blank range with engines running and live shells loaded, meaning an accidental shot by a single nervous soldier could have escalated into global war.",
+          "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
+          "teacher_notes": {
+            "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time. **Hinge Question:** Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?",
+            "hinge_question": "Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?"
+          },
+          "target_stage": 1,
+          "evidential_move": "Visualises Hair-Trigger Cold War Standoff",
+          "story_bridge": "Standing barrel-to-barrel two months after the Wall went up, these loaded tanks capture how close Berlin’s partition brought both superpowers to war."
+        },
+        {
+          "id": "cw_l6_src_c",
+          "letter": "C",
           "type": "written",
-          "title": "Source B (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
+          "title": "Source C (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
           "text": "“We are one people. Violence between us will leave eternal wounds. It is up to us today to prevent a further escalation of violence. Our future depends on that.”",
           "caption": "Excerpt from a secretly printed leaflet distributed by peaceful demonstrators to East German police and fellow citizens in Leipzig on 9 October 1989.",
           "citation": "Leipzig Monday Demonstration Leaflet (9 October 1989); quoted in Deutschland.de, \"German reunification: We are the people\" (Public Domain / UK CDPA 1988 s.30(1ZA), 29 words).",
@@ -10417,29 +10285,11 @@ export default {
           },
           "author": "Anonymous Protesters, Leipzig Monday Demonstration",
           "date": "9 October 1989",
-          "studio_audio": "/audio/sources/cold_war/lesson_6_sB.mp3",
-          "studio_voice_label": "Leipzig Monday Demonstration Sec…"
-        },
-        {
-          "id": "cw_l6_src_c",
-          "letter": "C",
-          "type": "visual",
-          "src": "/images/checkpoint_charlie_tanks_1961.jpg",
-          "image": "/images/checkpoint_charlie_tanks_1961.jpg",
-          "title": "Source C (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
-          "caption": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961.",
-          "citation": "US Army Audio-Visual Agency (NARA ARC 541998) / Imperial War Museum.",
-          "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
-          "context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
-          "question": "What made this 16-hour standoff between American and Soviet tanks at Checkpoint Charlie so terrifying for the world?",
-          "disciplinary_focus": "Forensic Visual Analysis & Direct Confrontation",
-          "question_badge": "COLD WAR FLASHPOINT",
-          "model_answer": "The tanks stood within point-blank range with engines running and live shells loaded, meaning an accidental shot by a single nervous soldier could have escalated into global war.",
-          "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time.",
-          "teacher_notes": {
-            "source_context": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time. **Hinge Question:** Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?",
-            "hinge_question": "Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?"
-          }
+          "studio_audio": "/audio/sources/cold_war/lesson_6_sC.mp3",
+          "studio_voice_label": "Leipzig Monday Demonstration Sec…",
+          "target_stage": 4,
+          "evidential_move": "Credits Grassroots Non-Violence for Wall Fall",
+          "story_bridge": "Pressed quietly into policemen’s hands in Leipzig, this 1989 protest leaflet shows how peaceful citizens persuaded East German security forces not to shoot."
         },
         {
           "id": "cw_l6_src_d",
@@ -10461,7 +10311,10 @@ export default {
             "source_context": "For 28 years, the Berlin Wall had stood as the ultimate symbol of totalitarian oppression. When crowds converged on the checkpoints on the night of 9 November 1989, border guards refused to shoot. The fall of the wall signaled the peaceful end of the Cold War in Europe. **Hinge Question:** Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?",
             "hinge_question": "Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?"
           },
-          "image_alt": "High-resolution scan of East German Politburo spokesman Günter Schabowski’s original lined handwritten press-conference note from 9 November 1989 headed Für PK (nicht länger als 19.00) and ending with the underlined reminder Vorlesen Text Reiseregelung"
+          "image_alt": "High-resolution scan of East German Politburo spokesman Günter Schabowski’s original lined handwritten press-conference note from 9 November 1989 headed Für PK (nicht länger als 19.00) and ending with the underlined reminder Vorlesen Text Reiseregelung",
+          "target_stage": 4,
+          "evidential_move": "Pinpoints Press Blunder Opening Border Gates",
+          "story_bridge": "Scrawled for live television on 9 November 1989, Schabowski’s briefing sheet triggered crowds swarming the checkpoints the moment he spoke too soon."
         },
         {
           "id": "cw_l6_src_e",
@@ -10486,7 +10339,10 @@ export default {
           },
           "image_alt": "Close-up RIA Novosti colour photograph of Soviet leader Mikhail Gorbachev in dark suit and striped tie raising his right index finger as he speaks behind podium microphones",
           "studio_audio": "/audio/sources/cold_war/lesson_6_sE.mp3",
-          "studio_voice_label": "Mikhail Gorbachev Delivering Far…"
+          "studio_voice_label": "Mikhail Gorbachev Delivering Far…",
+          "target_stage": 5,
+          "evidential_move": "Assesses Gorbachev’s Reform Legacy at Dissolution",
+          "story_bridge": "Resigning on Christmas Day 1991 as the Soviet flag fell, Mikhail Gorbachev defends dismantling state terror even as the USSR broke apart."
         }
       ],
       "causal_domino_spine": {
@@ -11610,8 +11466,8 @@ export default {
         ],
         "source_context": {
           "Source A": "Following the building of the Berlin Wall in August 1961, a dispute over whether East German police could check the passports of US diplomats led to armed tanks deploying with live ammunition. For 16 hours, the world stood on the brink of World War III until Kennedy and Khrushchev privately agreed to pull back one tank at a time. **Hinge Question:** Why did the Soviet Union and East Germany feel forced to build a concrete wall across Berlin to stop their own citizens from leaving?",
-          "Source B": "Between 1949 and 1961, over 2.7 million East Germans (mostly young professionals, doctors, and engineers) fled to the West through Berlin. In 'Operation Rose', East German leader Walter Ulbricht sealed the border in a single night. **Hinge Question:** The East German government called the wall an 'Anti-Fascist Protection Rampart.' Who were the machine guns and watchtowers really pointing at?",
-          "Source C": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall. **Class Discussion:** Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?",
+          "Source C": "Between 1949 and 1961, over 2.7 million East Germans (mostly young professionals, doctors, and engineers) fled to the West through Berlin. In 'Operation Rose', East German leader Walter Ulbricht sealed the border in a single night. **Hinge Question:** The East German government called the wall an 'Anti-Fascist Protection Rampart.' Who were the machine guns and watchtowers really pointing at?",
+          "Source B": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall. **Class Discussion:** Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?",
           "Source D": "For 28 years, the Berlin Wall had stood as the ultimate symbol of totalitarian oppression. When crowds converged on the checkpoints on the night of 9 November 1989, border guards refused to shoot. The fall of the wall signaled the peaceful end of the Cold War in Europe. **Hinge Question:** Why did the East German border guards refuse to fire on the crowds on the night of 9 November 1989?",
           "Source E": "Gorbachev had sought to save socialism through reform (*Glasnost* and *Perestroika*), not destroy it. His refusal to use military violence to hold the Soviet empire together allowed 15 new independent nations to emerge peacefully. **Hinge Question:** Did Gorbachev's reforms destroy the Soviet Union, or was the communist system already doomed by economic failure and the arms race?"
         },
@@ -11639,8 +11495,8 @@ export default {
                 "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 24–25) & Sources A–C (17 mins)",
                 "time": "17m",
                 "label": "Cornell Notes (pp. 24–25) & Sources A–C",
-                "instruction": "Read Stages 1–3, record cues on Workbook pp. 24–25, and connect Sources A–B to Leipzig’s 1989 protest leaflet (Source B).",
-                "activity": "Read Stages 1–3, record cues on Workbook pp. 24–25, and connect Sources A–B to Leipzig’s 1989 protest leaflet (Source B)."
+                "instruction": "Read Stages 1–3, record cues on Workbook pp. 24–25, and connect Sources A–B to Leipzig’s 1989 protest leaflet (Source C).",
+                "activity": "Read Stages 1–3, record cues on Workbook pp. 24–25, and connect Sources A–B to Leipzig’s 1989 protest leaflet (Source C)."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (10 mins)",
@@ -11688,7 +11544,7 @@ export default {
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The 1961 Berlin Wall, Soviet economic stagnation & Afghanistan (1979–89), Gorbachev's Glasnost, Perestroika & 'Sinatra Doctrine', 9 November 1989, and the 1991 dissolution of the USSR — Causation & Consequence.",
         "hinge_question": "Did Ronald Reagan's military pressure defeat the Soviet Union from outside, or did economic stagnation, Eastern European protest, and Mikhail Gorbachev's reforms unravel it from within?",
-        "hinge_guidance": "Encourage multi-causal weighing rather than a 'one-man' myth: Reagan's defence spending and SDI 'Star Wars' strained Moscow's budget, yet the Soviet command economy was already stalling with chronic consumer queues (Source B) and bleeding in Afghanistan (1979–89). Crucially, revolutions succeeded peacefully in 1989 because Polish Solidarity and Berlin crowds pushed against gates after Gorbachev replaced the Brezhnev Doctrine with the non-interventionist 'Sinatra Doctrine'—meaning border guards had no Red Army tank backing when Gunter Schabowski misspoke live on 9 November 1989 (Source D). Probe any pupil who thinks Gorbachev intended to destroy communism—he launched Glasnost and Perestroika in 1985 to save and modernise the Soviet system.",
+        "hinge_guidance": "Encourage multi-causal weighing rather than a 'one-man' myth: Reagan's defence spending and SDI 'Star Wars' strained Moscow's budget, yet the Soviet command economy was already stalling with chronic consumer queues (Source C) and bleeding in Afghanistan (1979–89). Crucially, revolutions succeeded peacefully in 1989 because Polish Solidarity and Berlin crowds pushed against gates after Gorbachev replaced the Brezhnev Doctrine with the non-interventionist 'Sinatra Doctrine'—meaning border guards had no Red Army tank backing when Gunter Schabowski misspoke live on 9 November 1989 (Source D). Probe any pupil who thinks Gorbachev intended to destroy communism—he launched Glasnost and Perestroika in 1985 to save and modernise the Soviet system.",
         "misconceptions": [
           {
             "misconception": "Pupils think East Germany built the Berlin Wall in August 1961 to stop Western armies invading East Berlin.",
@@ -11703,7 +11559,7 @@ export default {
             "correction": "The Berlin Wall opened in November 1989 and Germany reunified in October 1990, whereas the USSR itself endured for two more years until Boris Yeltsin defeated the August 1991 hardline coup and Gorbachev resigned on 25 December 1991 (Source E)."
           }
         ],
-        "send_adaptation": "Use the Block 2 profile deck (Brezhnev, Afghanistan, Reagan SDI) and Source B's Krokodil queue cartoon to make 'economic stagnation' concrete before applying the Recto three-sentence consequence scaffold on Glasnost.",
+        "send_adaptation": "Use the Block 2 profile deck (Brezhnev, Afghanistan, Reagan SDI) and Source C's Krokodil queue cartoon to make 'economic stagnation' concrete before applying the Recto three-sentence consequence scaffold on Glasnost.",
         "stretch_challenge": "Using Gunter Schabowski's handwritten 9 November 1989 press-conference note (Source D), evaluate the interplay between long-term structural decay and accidental human contingency in bringing down the Berlin Wall that evening."
       },
       "vocab_cloze_text": "Built in 1961 to stop East Germans fleeing Soviet [Satellite State] rule, the Berlin Wall stood until Mikhail Gorbachev introduced [Glasnost] openness, [Perestroika] economic reforms, and ended military intervention abroad. Inspired by Poland’s [Solidarity] union, peaceful crowds opened the Berlin Wall in November 1989, bringing German [Reunification] in 1990 and Soviet collapse after a failed 1991 [Coup D’état].",
@@ -11888,28 +11744,6 @@ export default {
           "act": 1,
           "title": "The Eurocentric Myth: The \"Long Peace\" in Europe vs Global Slaughter",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> For forty-six years in Berlin, US and Soviet tank crews faced each other without firing a shot. Nuclear fear stopped another world war in Europe. US writer John Lewis Gaddis therefore called this era the <strong>Long Peace</strong>.</p><p class=\"prose-p\">Under the modern view, global writers reject that <strong>Eurocentric</strong> label for ignoring wider continents. Looking past calm European borders exposes brutal <strong>proxy wars</strong> across Asia, Africa, and Latin America.</p>",
-          "source": {
-            "id": "cw_l7_src_a",
-            "letter": "A",
-            "type": "visual",
-            "src": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
-            "image": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
-            "title": "Source A (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
-            "caption": "Instructional spread (\"Now the Inner Refuge\", pp. 10–11) from the British Home Office booklet Protect and Survive (HMSO, May 1980, Open Government Licence v3.0), advising families how to build improvised indoor fallout shelters out of interior doors, tables, and sandbags.",
-            "citation": "UK Home Office / Central Office of Information (HMSO, 1980, Crown Copyright).",
-            "provenance": "Published by Her Majesty's Stationery Office (HMSO) on behalf of the British Home Office in May 1980; prepared for mass distribution to every British household.",
-            "context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
-            "question": "What advice did the British government give families on building an improvised fallout shelter out of interior doors and furniture?",
-            "disciplinary_focus": "Civil Defence Ephemera & Civilian Psychology",
-            "question_badge": "CIVIL DEFENCE",
-            "model_answer": "The booklet instructed civilians to wedge removed interior doors against walls and pack them with heavy suitcases, earth bags, and books to shield against deadly radioactive fallout.",
-            "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
-            "teacher_notes": {
-              "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast. **Hinge Question:** Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?",
-              "hinge_question": "Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?"
-            },
-            "image_alt": "Double-page spread (pages 10–11, Now the Inner Refuge) from the 1980 British Home Office civil defence booklet Protect and Survive showing line drawings of families building indoor fallout shelters from unscrewed doors, tables, and sandbags"
-          },
           "act_title": "Stage 1: The Eurocentric Myth of the Long Peace — Why do global historians challenge the Eurocentric \"Long Peace\" view?",
           "date_badge": "1945–1991",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> For forty-six years in Berlin, US and Soviet tank crews faced each other without firing a shot. Nuclear fear stopped another world war in Europe. US writer John Lewis Gaddis therefore called this era the <strong>Long Peace</strong>.</p><p class=\"prose-p\">Under the modern view, global writers reject that <strong>Eurocentric</strong> label for ignoring wider continents. Looking past calm European borders exposes brutal <strong>proxy wars</strong> across Asia, Africa, and Latin America.</p>",
@@ -11920,24 +11754,29 @@ export default {
             {
               "id": "cw_l7_src_a",
               "letter": "A",
-              "type": "visual",
-              "src": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
-              "image": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
-              "title": "Source A (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
-              "caption": "Instructional spread (\"Now the Inner Refuge\", pp. 10–11) from the British Home Office booklet Protect and Survive (HMSO, May 1980, Open Government Licence v3.0), advising families how to build improvised indoor fallout shelters out of interior doors, tables, and sandbags.",
-              "citation": "UK Home Office / Central Office of Information (HMSO, 1980, Crown Copyright).",
-              "provenance": "Published by Her Majesty's Stationery Office (HMSO) on behalf of the British Home Office in May 1980; prepared for mass distribution to every British household.",
-              "context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
-              "question": "What advice did the British government give families on building an improvised fallout shelter out of interior doors and furniture?",
-              "disciplinary_focus": "Civil Defence Ephemera & Civilian Psychology",
-              "question_badge": "CIVIL DEFENCE",
-              "model_answer": "The booklet instructed civilians to wedge removed interior doors against walls and pack them with heavy suitcases, earth bags, and books to shield against deadly radioactive fallout.",
-              "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
+              "type": "written",
+              "title": "Source A (Indigenous UN Petition): Marshallese People’s Petition to the UN (T/PET.10/28, 20 April 1954)",
+              "caption": "Formal petition sent by Marshallese leaders to the United Nations Trusteeship Council seven weeks after the 15-megaton Castle Bravo H-bomb blast irradiated Rongelap and Utirik atolls.",
+              "citation": "United Nations Trusteeship Council, Document T/PET.10/28 (6 May 1954; dated 20 April 1954), p. 3, UN Digital Library (Public Domain, official UN document).",
+              "provenance": "Signed by Marshallese representatives and filed with the UN Trusteeship Council following the 1 March 1954 Castle Bravo thermonuclear fallout disaster.",
+              "context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Following Castle Bravo in March 1954, Marshallese leaders petitioned the United Nations for protection.",
+              "question": "In this April 1954 petition to the UN Trusteeship Council, why do Marshallese leaders stress both ‘another miscalculation’ and the removal of people from ‘their land’—and what does its diplomatic setting both reveal and omit about US nuclear testing?",
+              "disciplinary_focus": "INDIGENOUS EXPERIENCE OF NUCLEAR TESTING",
+              "question_badge": "Reliability & Provenance",
+              "model_answer": "Citing ‘another miscalculation’ and forced removals framed the crisis in urgent humanitarian terms to press the UN for legal protection. While the petition powerfully captures Indigenous suffering, historians must pair it with radiological and US military records to establish fallout measurements and testing decisions.",
+              "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
               "teacher_notes": {
-                "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast. **Hinge Question:** Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?",
-                "hinge_question": "Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?"
+                "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
+                "hinge_question": "Why did the Marshallese petitioners explain that losing their land meant losing \"their spirits\" as well as their homes?"
               },
-              "image_alt": "Double-page spread (pages 10–11, Now the Inner Refuge) from the 1980 British Home Office civil defence booklet Protect and Survive showing line drawings of families building indoor fallout shelters from unscrewed doors, tables, and sandbags"
+              "text": "“The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a great deal to the Marshallese... It is the very life of the people. Take away their land and their spirits go also.”",
+              "author": "Representatives of the Marshallese People",
+              "date": "20 April 1954",
+              "studio_audio": "/audio/sources/cold_war/lesson_7_sA.mp3",
+              "studio_voice_label": "Marshallese People’s Petition to…",
+              "target_stage": 1,
+              "evidential_move": "Refutes Long Peace Myth From Pacific",
+              "story_bridge": "Sent seven weeks after Castle Bravo fallout hit their islands, this Marshallese petition directly challenges claims that the Cold War stayed peaceful."
             }
           ]
         },
@@ -11945,30 +11784,6 @@ export default {
           "act": 2,
           "title": "The Human Cost of Proxy War: Twenty Million Dead Across Four Continents",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Far from a peaceful age, this rivalry turned the <strong>Global South</strong> in Asia, Africa, the Middle East, and Latin America into fierce war zones. From 1945 to 1991, over <strong>twenty million people</strong> died in wars fed by foreign arms.</p><p class=\"prose-p\">Bombs and guns killed three million in Korea and over two million in Vietnam. Seeking allies as old empires ended, Washington and Moscow armed harsh military rulers and rebel bands from Congo to Angola, leaving landmines and ruined towns.</p>",
-          "source": {
-            "id": "cw_l7_src_b",
-            "letter": "B",
-            "type": "written",
-            "title": "Source B (Post-Colonial Speech): Patrice Lumumba at Congo’s Independence Ceremony (30 June 1960)",
-            "text": "“We are proud of this struggle, of tears, of fire, and of blood, to the depths of our being, for it was a noble and just struggle, and indispensable to put an end to the humiliating slavery which was imposed upon us by force. This was our fate for eighty years of a colonial regime...”",
-            "caption": "Congolese Prime Minister Patrice Lumumba speaking at the formal independence ceremony in Léopoldville on 30 June 1960 in the presence of Belgium’s King Baudouin.",
-            "citation": "Patrice Lumumba, Speech at Proclamation of Independence (30 June 1960); Fordham University Internet African History Sourcebook (Foreign Gov Speech / UK CDPA 1988 s.30(1ZA), 55 words).",
-            "provenance": "Delivered live in Léopoldville (modern Kinshasa) after King Baudouin praised Belgian rule; Lumumba was overthrown and assassinated months later amid Cold War intervention.",
-            "context": "Across Asia and Africa, the Cold War collided directly with anti-colonial independence struggles. When Congo became independent from Belgium in June 1960, Prime Minister Patrice Lumumba shocked Western observers by rejecting paternalistic praise for colonialism—and within seven months he was murdered with Western backing during a Cold War crisis.",
-            "question": "Why did Patrice Lumumba insist on 30 June 1960 that Congolese independence was won through \"tears, fire, and blood\" rather than granted as a generous gift?",
-            "disciplinary_focus": "DECOLONISATION & THE GLOBAL SOUTH",
-            "question_badge": "Author’s Purpose",
-            "model_answer": "Lumumba wanted to overturn King Baudouin’s claim that Belgian rule had been a benevolent gift and force the world to confront eighty years of brutal colonial exploitation. His speech shows how newly independent African nations demanded dignity and true sovereignty amid Cold War interference.",
-            "source_context": "Ending the unit with Lumumba alongside Westad’s Cold War framing lets a leading Global South figure speak in his own voice about decolonisation and Cold War intervention.",
-            "teacher_notes": {
-              "source_context": "Ending the unit with Lumumba alongside Westad’s Cold War framing lets a leading Global South figure speak in his own voice about decolonisation and Cold War intervention. **Class Discussion:** How did Cold War fears of communism shape how the United States and Belgium reacted to independent African leaders like Lumumba?",
-              "hinge_question": "How did Cold War fears of communism shape how the United States and Belgium reacted to independent African leaders like Lumumba?"
-            },
-            "author": "Patrice Lumumba (Prime Minister of the Republic of the Congo)",
-            "date": "30 June 1960",
-            "studio_audio": "/audio/sources/cold_war/lesson_7_sB.mp3",
-            "studio_voice_label": "Patrice Lumumba at Congo’s Indep…"
-          },
           "act_title": "Stage 2: Twenty Million Dead Across the Global South — What does the twenty-million proxy war death toll reveal about this era?",
           "date_badge": "1945–1991",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Far from a peaceful age, this rivalry turned the <strong>Global South</strong> in Asia, Africa, the Middle East, and Latin America into fierce war zones. From 1945 to 1991, over <strong>twenty million people</strong> died in wars fed by foreign arms.</p><p class=\"prose-p\">Bombs and guns killed three million in Korea and over two million in Vietnam. Seeking allies as old empires ended, Washington and Moscow armed harsh military rulers and rebel bands from Congo to Angola, leaving landmines and ruined towns.</p>",
@@ -11998,7 +11813,10 @@ export default {
               "author": "Patrice Lumumba (Prime Minister of the Republic of the Congo)",
               "date": "30 June 1960",
               "studio_audio": "/audio/sources/cold_war/lesson_7_sB.mp3",
-              "studio_voice_label": "Patrice Lumumba at Congo’s Indep…"
+              "studio_voice_label": "Patrice Lumumba at Congo’s Indep…",
+              "target_stage": 2,
+              "evidential_move": "Asserts Post-Colonial Dignity Amid Proxy Rivalries",
+              "story_bridge": "Speaking at Congo’s independence ceremony, Patrice Lumumba voices the anti-colonial struggle that foreign Cold War interventions soon drew into deadly proxy war."
             }
           ]
         },
@@ -12006,88 +11824,18 @@ export default {
           "act": 3,
           "title": "The Invisible War: Espionage, Covert Action, and Psychological Warfare",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Away from open fronts, a shadow war raged between America’s <strong>CIA</strong> intelligence agency and the Soviet <strong>KGB</strong>. Acting beneath open war, CIA agents ran secret coups to topple elected chiefs in Iran in 1953 and Guatemala in 1954.</p><p class=\"prose-p\">Moscow’s KGB hit back with global spy rings and secret arms drops for rebel bands abroad. Inside East Germany, the <strong>Stasi</strong> secret police filled miles of shelves with files and forced neighbours to spy on friends.</p>",
-          "source": {
-            "id": "cw_l7_src_c",
-            "letter": "C",
-            "type": "written",
-            "title": "Source C (Indigenous UN Petition): Marshallese People’s Petition to the UN (T/PET.10/28, 20 April 1954)",
-            "caption": "Formal petition sent by Marshallese leaders to the United Nations Trusteeship Council seven weeks after the 15-megaton Castle Bravo H-bomb blast irradiated Rongelap and Utirik atolls.",
-            "citation": "United Nations Trusteeship Council, Document T/PET.10/28 (6 May 1954; dated 20 April 1954), p. 3, UN Digital Library (Public Domain, official UN document).",
-            "provenance": "Signed by Marshallese representatives and filed with the UN Trusteeship Council following the 1 March 1954 Castle Bravo thermonuclear fallout disaster.",
-            "context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Following Castle Bravo in March 1954, Marshallese leaders petitioned the United Nations for protection.",
-            "question": "In this April 1954 petition to the UN Trusteeship Council, why do Marshallese leaders stress both ‘another miscalculation’ and the removal of people from ‘their land’—and what does its diplomatic setting both reveal and omit about US nuclear testing?",
-            "disciplinary_focus": "INDIGENOUS EXPERIENCE OF NUCLEAR TESTING",
-            "question_badge": "Reliability & Provenance",
-            "model_answer": "Citing ‘another miscalculation’ and forced removals framed the crisis in urgent humanitarian terms to press the UN for legal protection. While the petition powerfully captures Indigenous suffering, historians must pair it with radiological and US military records to establish fallout measurements and testing decisions.",
-            "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-            "teacher_notes": {
-              "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-              "hinge_question": "Why did the Marshallese petitioners explain that losing their land meant losing \"their spirits\" as well as their homes?"
-            },
-            "text": "“The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a great deal to the Marshallese... It is the very life of the people. Take away their land and their spirits go also.”",
-            "author": "Representatives of the Marshallese People",
-            "date": "20 April 1954",
-            "studio_audio": "/audio/sources/cold_war/lesson_7_sC.mp3",
-            "studio_voice_label": "Marshallese People’s Petition to…"
-          },
           "image": "/images/ks3_cold_war/cw_l7_b2_cia_lockheed_u2_flight.jpg",
           "image_alt": "Official U.S. Air Force / CIA photograph showing the sleek silver high-altitude Lockheed U-2 reconnaissance aircraft (\"Article 001\") resting on a dry lakebed runway",
           "caption": "The Invisible War of Espionage — CIA / USAF Lockheed U-2 High-Altitude Spy Plane (\"Article 001\", U.S. Air Force): Beneath open diplomacy, the CIA and Soviet KGB waged covert coups from Iran (1953) and Guatemala (1954) to global spy rings, while East Germany’s Stasi policed millions of citizens.",
           "act_title": "Stage 3: The Invisible War: Espionage and Covert Action — How did the CIA, KGB, and Stasi wage covert ideological warfare?",
           "date_badge": "1947–1989",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Away from open fronts, a shadow war raged between America’s <strong>CIA</strong> intelligence agency and the Soviet <strong>KGB</strong>. Acting beneath open war, CIA agents ran secret coups to topple elected chiefs in Iran in 1953 and Guatemala in 1954.</p><p class=\"prose-p\">Moscow’s KGB hit back with global spy rings and secret arms drops for rebel bands abroad. Inside East Germany, the <strong>Stasi</strong> secret police filled miles of shelves with files and forced neighbours to spy on friends.</p>",
-          "sources": [
-            {
-              "id": "cw_l7_src_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C (Indigenous UN Petition): Marshallese People’s Petition to the UN (T/PET.10/28, 20 April 1954)",
-              "caption": "Formal petition sent by Marshallese leaders to the United Nations Trusteeship Council seven weeks after the 15-megaton Castle Bravo H-bomb blast irradiated Rongelap and Utirik atolls.",
-              "citation": "United Nations Trusteeship Council, Document T/PET.10/28 (6 May 1954; dated 20 April 1954), p. 3, UN Digital Library (Public Domain, official UN document).",
-              "provenance": "Signed by Marshallese representatives and filed with the UN Trusteeship Council following the 1 March 1954 Castle Bravo thermonuclear fallout disaster.",
-              "context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Following Castle Bravo in March 1954, Marshallese leaders petitioned the United Nations for protection.",
-              "question": "In this April 1954 petition to the UN Trusteeship Council, why do Marshallese leaders stress both ‘another miscalculation’ and the removal of people from ‘their land’—and what does its diplomatic setting both reveal and omit about US nuclear testing?",
-              "disciplinary_focus": "INDIGENOUS EXPERIENCE OF NUCLEAR TESTING",
-              "question_badge": "Reliability & Provenance",
-              "model_answer": "Citing ‘another miscalculation’ and forced removals framed the crisis in urgent humanitarian terms to press the UN for legal protection. While the petition powerfully captures Indigenous suffering, historians must pair it with radiological and US military records to establish fallout measurements and testing decisions.",
-              "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-              "teacher_notes": {
-                "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-                "hinge_question": "Why did the Marshallese petitioners explain that losing their land meant losing \"their spirits\" as well as their homes?"
-              },
-              "text": "“The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a great deal to the Marshallese... It is the very life of the people. Take away their land and their spirits go also.”",
-              "author": "Representatives of the Marshallese People",
-              "date": "20 April 1954",
-              "studio_audio": "/audio/sources/cold_war/lesson_7_sC.mp3",
-              "studio_voice_label": "Marshallese People’s Petition to…"
-            }
-          ]
+          "sources": []
         },
         {
           "act": 4,
           "title": "Technological Competition: The Space Race and the Arms Escalation",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> Radios worldwide caught the steady beep of <strong>Sputnik 1</strong> in October 1957, the first spacecraft built by Soviet teams. When pilot <strong>Yuri Gagarin</strong> circled Earth in April 1961, Moscow claimed communism led modern science.</p><p class=\"prose-p\">Rushing to beat Soviet rockets, Washington backed space team <strong>NASA</strong> and put astronauts on the Moon on Apollo 11 in 1969. Beneath spaceflight ran a grim race, turning huge space rockets into long-range nuclear missiles.</p>",
-          "source": {
-            "id": "cw_l7_src_d",
-            "letter": "D",
-            "type": "visual",
-            "src": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
-            "image": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
-            "title": "Source D (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
-            "caption": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the planted American flag and the Lunar Module Eagle (AS11-40-5875).",
-            "citation": "NASA Photo ID: AS11-40-5875 / NASA Human Space Flight Collection (Public Domain).",
-            "provenance": "Photographed on colour film with a modified 70mm Hasselblad camera on the lunar surface on 20 July 1969; broadcast live to 650 million viewers worldwide.",
-            "context": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism.",
-            "question": "Why was landing the first humans on the Moon considered one of the greatest propaganda triumphs in the entire Cold War?",
-            "disciplinary_focus": "Technological Supremacy & Cold War Prestige",
-            "question_badge": "SPACE RACE PROPAGANDA",
-            "model_answer": "It proved overwhelming American technological, industrial, and economic superiority over the Soviet Union before a global television audience of over 600 million people.",
-            "source_context": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism.",
-            "teacher_notes": {
-              "source_context": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism. **Class Discussion:** Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?",
-              "hinge_question": "Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?"
-            }
-          },
           "image": "/images/cold_war/sputnik_1_satellite_1957.jpg",
           "image_alt": "Polished spherical aluminium Sputnik 1 satellite replica with four long swept-back radio antennas suspended against a dark exhibition hall backdrop",
           "caption": "Ideology in Orbit — Soviet Sputnik 1 Satellite (Launched 4 October 1957): Soviet space breakthroughs with Sputnik 1 and Yuri Gagarin (1961) spurred America’s Apollo 11 Moon landing (1969), mirroring the ICBM missile race beneath.",
@@ -12096,12 +11844,12 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> Radios worldwide caught the steady beep of <strong>Sputnik 1</strong> in October 1957, the first spacecraft built by Soviet teams. When pilot <strong>Yuri Gagarin</strong> circled Earth in April 1961, Moscow claimed communism led modern science.</p><p class=\"prose-p\">Rushing to beat Soviet rockets, Washington backed space team <strong>NASA</strong> and put astronauts on the Moon on Apollo 11 in 1969. Beneath spaceflight ran a grim race, turning huge space rockets into long-range nuclear missiles.</p>",
           "sources": [
             {
-              "id": "cw_l7_src_d",
-              "letter": "D",
+              "id": "cw_l7_src_c",
+              "letter": "C",
               "type": "visual",
               "src": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
               "image": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
-              "title": "Source D (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
+              "title": "Source C (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
               "caption": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the planted American flag and the Lunar Module Eagle (AS11-40-5875).",
               "citation": "NASA Photo ID: AS11-40-5875 / NASA Human Space Flight Collection (Public Domain).",
               "provenance": "Photographed on colour film with a modified 70mm Hasselblad camera on the lunar surface on 20 July 1969; broadcast live to 650 million viewers worldwide.",
@@ -12114,7 +11862,10 @@ export default {
               "teacher_notes": {
                 "source_context": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism. **Class Discussion:** Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?",
                 "hinge_question": "Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?"
-              }
+              },
+              "target_stage": 4,
+              "evidential_move": "Decodes Space Triumph as Prestige Weapon",
+              "story_bridge": "Watched across global television in July 1969, Apollo 11 turned rocket engineering into America’s most dazzling technological propaganda victory over Moscow."
             }
           ]
         },
@@ -12122,30 +11873,6 @@ export default {
           "act": 5,
           "title": "An Era of Total War Without Direct Armageddon",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> From Iran’s 1953 Operation Ajax coup to Latin America’s bloody <strong>Dirty Wars</strong>, covert plots scarred four continents. Direct war between the USA and USSR was held back only by <strong>Mutually Assured Destruction</strong>, or MAD. Both sides knew nuclear arms made open war shared suicide.</p><p class=\"prose-p\">Even 1970s détente pacts slowing missile growth never stopped proxy wars or secret coups. Nuclear fear kept Europe’s border still for forty-six years only by shifting bloodshed onto the wider world.</p>",
-          "source": {
-            "id": "cw_l7_src_e",
-            "letter": "E",
-            "type": "visual",
-            "title": "Source E (Photographic Plate): The Castle Bravo 15-Megaton Thermonuclear Test, Bikini Atoll (1 March 1954)",
-            "text": "<div class=\"archival-data-table-wrapper\" style=\"overflow-x: auto; margin: 10px 0;\">\n        <table style=\"width: 100%; border-collapse: collapse; font-family: monospace; font-size: 0.95rem; text-align: right; background: #ffffff; border: 1.5px solid #0f172a;\">\n          <thead>\n            <tr style=\"background: #0f172a; color: #ffffff;\">\n              <th style=\"padding: 8px 12px; text-align: left; border: 1px solid #334155;\">Year</th>\n              <th style=\"padding: 8px 12px; border: 1px solid #334155; color: #38bdf8;\">United States (Warheads)</th>\n              <th style=\"padding: 8px 12px; border: 1px solid #334155; color: #f87171;\">Soviet Union (Warheads)</th>\n              <th style=\"padding: 8px 12px; border: 1px solid #334155;\">Combined Global Stockpile</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1945</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">2</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">0</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">2</td></tr>\n            <tr style=\"background: #f8fafc;\"><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1950</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">299</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">5</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">304</td></tr>\n            <tr><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1955</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">2,422</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">200</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">2,622</td></tr>\n            <tr style=\"background: #f8fafc;\"><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1960</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">18,638</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">1,605</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">20,243</td></tr>\n            <tr><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1965</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">31,149</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">6,129</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">37,278</td></tr>\n            <tr style=\"background: #f8fafc;\"><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1970</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">26,008</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">11,643</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">37,651</td></tr>\n            <tr><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1975</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">27,235</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">19,055</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">46,290</td></tr>\n            <tr style=\"background: #f8fafc;\"><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1980</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">24,104</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">30,062</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">54,166</td></tr>\n            <tr style=\"background: #fee2e2; font-weight: bold;\"><td style=\"padding: 8px 12px; text-align: left; border: 1px solid #b91c1c; color: #991b1b;\">1986 (Peak)</td><td style=\"padding: 8px 12px; border: 1px solid #b91c1c; color: #0369a1;\">23,317</td><td style=\"padding: 8px 12px; border: 1px solid #b91c1c; color: #b91c1c;\">40,159</td><td style=\"padding: 8px 12px; border: 1px solid #b91c1c; color: #7f1d1d;\">63,476 Warheads</td></tr>\n            <tr style=\"background: #f8fafc;\"><td style=\"padding: 6px 12px; text-align: left; border: 1px solid #e2e8f0; font-weight: bold;\">1990</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">21,392</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0;\">37,000</td><td style=\"padding: 6px 12px; border: 1px solid #e2e8f0; font-weight: bold;\">58,392</td></tr>\n          </tbody>\n        </table>\n      </div>",
-            "caption": "Archival photograph of the mushroom cloud from Operation Castle Bravo, detonated on Bikini Atoll on 1 March 1954. Producing a 15-megaton blast—1,000 times more powerful than Hiroshima—it proved the catastrophic potential of hydrogen weaponry and accelerated superpower Mutual Assured Destruction (MAD).",
-            "citation": "US Department of Defense & Atomic Energy Commission / National Archives and Records Administration (NARA Record Group 374).",
-            "provenance": "Official US military documentary photograph taken from an observation aircraft 50 miles away during Operation Castle Bravo, Marshall Islands, 1 March 1954.",
-            "context": "Archival photograph of the 15-megaton Castle Bravo thermonuclear detonation on Bikini Atoll, 1 March 1954. The hydrogen bomb ushered in the era of thermonuclear overkill and Mutual Assured Destruction.",
-            "question": "What does the Castle Bravo thermonuclear detonation in Source E reveal about how the development of the hydrogen bomb transformed superpower military competition?",
-            "disciplinary_focus": "Quantitative Analysis & Critical Numeracy",
-            "image": "/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg",
-            "src": "/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg",
-            "question_badge": "THERMONUCLEAR ARMS RACE & MAD",
-            "model_answer": "Source E reveals that the invention of thermonuclear weapons shifted superpower competition from atomic warfare to city-destroying megaton weapons. Castle Bravo was 1,000 times more destructive than the Hiroshima bomb, establishing the reality of Mutual Assured Destruction (MAD) where neither side could survive a nuclear war.",
-            "source_context": "Archival photograph of the 15-megaton Castle Bravo thermonuclear detonation on Bikini Atoll, 1 March 1954. The hydrogen bomb ushered in the era of thermonuclear overkill and Mutual Assured Destruction.",
-            "teacher_notes": {
-              "source_context": "Archival photograph of the 15-megaton Castle Bravo thermonuclear detonation on Bikini Atoll, 1 March 1954. The hydrogen bomb ushered in the era of thermonuclear overkill and Mutual Assured Destruction. **Hinge Question:** Why did the terrifying destructive power of thermonuclear weapons like Castle Bravo paradoxically prevent the USA and USSR from ever engaging in direct military conflict?",
-              "hinge_question": "If having 500 nuclear bombs is enough to destroy human civilisation, why did the two superpowers spend billions building over 60,000 warheads?"
-            },
-            "studio_audio": "/audio/sources/cold_war/lesson_7_sE.mp3",
-            "studio_voice_label": "The Castle Bravo 15-Megaton Ther…"
-          },
           "act_title": "Stage 5: An Era of Total War Without Direct Armageddon — Why did Mutually Assured Destruction prevent direct superpower war?",
           "date_badge": "1945–1991",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> From Iran’s 1953 Operation Ajax coup to Latin America’s bloody <strong>Dirty Wars</strong>, covert plots scarred four continents. Direct war between the USA and USSR was held back only by <strong>Mutually Assured Destruction</strong>, or MAD. Both sides knew nuclear arms made open war shared suicide.</p><p class=\"prose-p\">Even 1970s détente pacts slowing missile growth never stopped proxy wars or secret coups. Nuclear fear kept Europe’s border still for forty-six years only by shifting bloodshed onto the wider world.</p>",
@@ -12182,6 +11909,31 @@ export default {
           "theme_heading": "An Era of Total War Without Direct Armageddon",
           "sources": [
             {
+              "id": "cw_l7_src_d",
+              "letter": "D",
+              "type": "visual",
+              "src": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
+              "image": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
+              "title": "Source D (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
+              "caption": "Instructional spread (\"Now the Inner Refuge\", pp. 10–11) from the British Home Office booklet Protect and Survive (HMSO, May 1980, Open Government Licence v3.0), advising families how to build improvised indoor fallout shelters out of interior doors, tables, and sandbags.",
+              "citation": "UK Home Office / Central Office of Information (HMSO, 1980, Crown Copyright).",
+              "provenance": "Published by Her Majesty's Stationery Office (HMSO) on behalf of the British Home Office in May 1980; prepared for mass distribution to every British household.",
+              "context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
+              "question": "What advice did the British government give families on building an improvised fallout shelter out of interior doors and furniture?",
+              "disciplinary_focus": "Civil Defence Ephemera & Civilian Psychology",
+              "question_badge": "CIVIL DEFENCE",
+              "model_answer": "The booklet instructed civilians to wedge removed interior doors against walls and pack them with heavy suitcases, earth bags, and books to shield against deadly radioactive fallout.",
+              "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
+              "teacher_notes": {
+                "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast. **Hinge Question:** Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?",
+                "hinge_question": "Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?"
+              },
+              "image_alt": "Double-page spread (pages 10–11, Now the Inner Refuge) from the 1980 British Home Office civil defence booklet Protect and Survive showing line drawings of families building indoor fallout shelters from unscrewed doors, tables, and sandbags",
+              "target_stage": 5,
+              "evidential_move": "Tests Civil Defence Advice Under MAD",
+              "story_bridge": "Advising British households to lean indoor doors against fallout, this 1980 leaflet exposes how frail civilian survival plans looked under nuclear terror."
+            },
+            {
               "id": "cw_l7_src_e",
               "letter": "E",
               "type": "visual",
@@ -12203,9 +11955,13 @@ export default {
                 "hinge_question": "If having 500 nuclear bombs is enough to destroy human civilisation, why did the two superpowers spend billions building over 60,000 warheads?"
               },
               "studio_audio": "/audio/sources/cold_war/lesson_7_sE.mp3",
-              "studio_voice_label": "The Castle Bravo 15-Megaton Ther…"
+              "studio_voice_label": "The Castle Bravo 15-Megaton Ther…",
+              "target_stage": 5,
+              "evidential_move": "Links Megaton Stockpiles to Nuclear Deterrence",
+              "story_bridge": "Pairing Bikini Atoll’s 15-megaton fireball with global warhead counts, this evidence shows why Mutually Assured Destruction ruled out direct superpower combat."
             }
-          ]
+          ],
+          "pair_bridge": "Home fallout guide vs megaton stockpile race"
         }
       ],
       "video": [
@@ -12249,24 +12005,29 @@ export default {
         {
           "id": "cw_l7_src_a",
           "letter": "A",
-          "type": "visual",
-          "src": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
-          "image": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
-          "title": "Source A (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
-          "caption": "Instructional spread (\"Now the Inner Refuge\", pp. 10–11) from the British Home Office booklet Protect and Survive (HMSO, May 1980, Open Government Licence v3.0), advising families how to build improvised indoor fallout shelters out of interior doors, tables, and sandbags.",
-          "citation": "UK Home Office / Central Office of Information (HMSO, 1980, Crown Copyright).",
-          "provenance": "Published by Her Majesty's Stationery Office (HMSO) on behalf of the British Home Office in May 1980; prepared for mass distribution to every British household.",
-          "context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
-          "question": "What advice did the British government give families on building an improvised fallout shelter out of interior doors and furniture?",
-          "disciplinary_focus": "Civil Defence Ephemera & Civilian Psychology",
-          "question_badge": "CIVIL DEFENCE",
-          "model_answer": "The booklet instructed civilians to wedge removed interior doors against walls and pack them with heavy suitcases, earth bags, and books to shield against deadly radioactive fallout.",
-          "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
+          "type": "written",
+          "title": "Source A (Indigenous UN Petition): Marshallese People’s Petition to the UN (T/PET.10/28, 20 April 1954)",
+          "caption": "Formal petition sent by Marshallese leaders to the United Nations Trusteeship Council seven weeks after the 15-megaton Castle Bravo H-bomb blast irradiated Rongelap and Utirik atolls.",
+          "citation": "United Nations Trusteeship Council, Document T/PET.10/28 (6 May 1954; dated 20 April 1954), p. 3, UN Digital Library (Public Domain, official UN document).",
+          "provenance": "Signed by Marshallese representatives and filed with the UN Trusteeship Council following the 1 March 1954 Castle Bravo thermonuclear fallout disaster.",
+          "context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Following Castle Bravo in March 1954, Marshallese leaders petitioned the United Nations for protection.",
+          "question": "In this April 1954 petition to the UN Trusteeship Council, why do Marshallese leaders stress both ‘another miscalculation’ and the removal of people from ‘their land’—and what does its diplomatic setting both reveal and omit about US nuclear testing?",
+          "disciplinary_focus": "INDIGENOUS EXPERIENCE OF NUCLEAR TESTING",
+          "question_badge": "Reliability & Provenance",
+          "model_answer": "Citing ‘another miscalculation’ and forced removals framed the crisis in urgent humanitarian terms to press the UN for legal protection. While the petition powerfully captures Indigenous suffering, historians must pair it with radiological and US military records to establish fallout measurements and testing decisions.",
+          "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
           "teacher_notes": {
-            "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast. **Hinge Question:** Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?",
-            "hinge_question": "Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?"
+            "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
+            "hinge_question": "Why did the Marshallese petitioners explain that losing their land meant losing \"their spirits\" as well as their homes?"
           },
-          "image_alt": "Double-page spread (pages 10–11, Now the Inner Refuge) from the 1980 British Home Office civil defence booklet Protect and Survive showing line drawings of families building indoor fallout shelters from unscrewed doors, tables, and sandbags"
+          "text": "“The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a great deal to the Marshallese... It is the very life of the people. Take away their land and their spirits go also.”",
+          "author": "Representatives of the Marshallese People",
+          "date": "20 April 1954",
+          "studio_audio": "/audio/sources/cold_war/lesson_7_sA.mp3",
+          "studio_voice_label": "Marshallese People’s Petition to…",
+          "target_stage": 1,
+          "evidential_move": "Refutes Long Peace Myth From Pacific",
+          "story_bridge": "Sent seven weeks after Castle Bravo fallout hit their islands, this Marshallese petition directly challenges claims that the Cold War stayed peaceful."
         },
         {
           "id": "cw_l7_src_b",
@@ -12290,39 +12051,18 @@ export default {
           "author": "Patrice Lumumba (Prime Minister of the Republic of the Congo)",
           "date": "30 June 1960",
           "studio_audio": "/audio/sources/cold_war/lesson_7_sB.mp3",
-          "studio_voice_label": "Patrice Lumumba at Congo’s Indep…"
+          "studio_voice_label": "Patrice Lumumba at Congo’s Indep…",
+          "target_stage": 2,
+          "evidential_move": "Asserts Post-Colonial Dignity Amid Proxy Rivalries",
+          "story_bridge": "Speaking at Congo’s independence ceremony, Patrice Lumumba voices the anti-colonial struggle that foreign Cold War interventions soon drew into deadly proxy war."
         },
         {
           "id": "cw_l7_src_c",
           "letter": "C",
-          "type": "written",
-          "title": "Source C (Indigenous UN Petition): Marshallese People’s Petition to the UN (T/PET.10/28, 20 April 1954)",
-          "caption": "Formal petition sent by Marshallese leaders to the United Nations Trusteeship Council seven weeks after the 15-megaton Castle Bravo H-bomb blast irradiated Rongelap and Utirik atolls.",
-          "citation": "United Nations Trusteeship Council, Document T/PET.10/28 (6 May 1954; dated 20 April 1954), p. 3, UN Digital Library (Public Domain, official UN document).",
-          "provenance": "Signed by Marshallese representatives and filed with the UN Trusteeship Council following the 1 March 1954 Castle Bravo thermonuclear fallout disaster.",
-          "context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Following Castle Bravo in March 1954, Marshallese leaders petitioned the United Nations for protection.",
-          "question": "In this April 1954 petition to the UN Trusteeship Council, why do Marshallese leaders stress both ‘another miscalculation’ and the removal of people from ‘their land’—and what does its diplomatic setting both reveal and omit about US nuclear testing?",
-          "disciplinary_focus": "INDIGENOUS EXPERIENCE OF NUCLEAR TESTING",
-          "question_badge": "Reliability & Provenance",
-          "model_answer": "Citing ‘another miscalculation’ and forced removals framed the crisis in urgent humanitarian terms to press the UN for legal protection. While the petition powerfully captures Indigenous suffering, historians must pair it with radiological and US military records to establish fallout measurements and testing decisions.",
-          "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-          "teacher_notes": {
-            "source_context": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-            "hinge_question": "Why did the Marshallese petitioners explain that losing their land meant losing \"their spirits\" as well as their homes?"
-          },
-          "text": "“The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a great deal to the Marshallese... It is the very life of the people. Take away their land and their spirits go also.”",
-          "author": "Representatives of the Marshallese People",
-          "date": "20 April 1954",
-          "studio_audio": "/audio/sources/cold_war/lesson_7_sC.mp3",
-          "studio_voice_label": "Marshallese People’s Petition to…"
-        },
-        {
-          "id": "cw_l7_src_d",
-          "letter": "D",
           "type": "visual",
           "src": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
           "image": "/images/ks3_cold_war/cw_l7_s4_apollo_11_aldrin_flag_1969.jpg",
-          "title": "Source D (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
+          "title": "Source C (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
           "caption": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the planted American flag and the Lunar Module Eagle (AS11-40-5875).",
           "citation": "NASA Photo ID: AS11-40-5875 / NASA Human Space Flight Collection (Public Domain).",
           "provenance": "Photographed on colour film with a modified 70mm Hasselblad camera on the lunar surface on 20 July 1969; broadcast live to 650 million viewers worldwide.",
@@ -12335,7 +12075,35 @@ export default {
           "teacher_notes": {
             "source_context": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism. **Class Discussion:** Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?",
             "hinge_question": "Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Decodes Space Triumph as Prestige Weapon",
+          "story_bridge": "Watched across global television in July 1969, Apollo 11 turned rocket engineering into America’s most dazzling technological propaganda victory over Moscow."
+        },
+        {
+          "id": "cw_l7_src_d",
+          "letter": "D",
+          "type": "visual",
+          "src": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
+          "image": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
+          "title": "Source D (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
+          "caption": "Instructional spread (\"Now the Inner Refuge\", pp. 10–11) from the British Home Office booklet Protect and Survive (HMSO, May 1980, Open Government Licence v3.0), advising families how to build improvised indoor fallout shelters out of interior doors, tables, and sandbags.",
+          "citation": "UK Home Office / Central Office of Information (HMSO, 1980, Crown Copyright).",
+          "provenance": "Published by Her Majesty's Stationery Office (HMSO) on behalf of the British Home Office in May 1980; prepared for mass distribution to every British household.",
+          "context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
+          "question": "What advice did the British government give families on building an improvised fallout shelter out of interior doors and furniture?",
+          "disciplinary_focus": "Civil Defence Ephemera & Civilian Psychology",
+          "question_badge": "CIVIL DEFENCE",
+          "model_answer": "The booklet instructed civilians to wedge removed interior doors against walls and pack them with heavy suitcases, earth bags, and books to shield against deadly radioactive fallout.",
+          "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast.",
+          "teacher_notes": {
+            "source_context": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast. **Hinge Question:** Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?",
+            "hinge_question": "Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?"
+          },
+          "image_alt": "Double-page spread (pages 10–11, Now the Inner Refuge) from the 1980 British Home Office civil defence booklet Protect and Survive showing line drawings of families building indoor fallout shelters from unscrewed doors, tables, and sandbags",
+          "target_stage": 5,
+          "evidential_move": "Tests Civil Defence Advice Under MAD",
+          "story_bridge": "Advising British households to lean indoor doors against fallout, this 1980 leaflet exposes how frail civilian survival plans looked under nuclear terror."
         },
         {
           "id": "cw_l7_src_e",
@@ -12359,7 +12127,10 @@ export default {
             "hinge_question": "If having 500 nuclear bombs is enough to destroy human civilisation, why did the two superpowers spend billions building over 60,000 warheads?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_7_sE.mp3",
-          "studio_voice_label": "The Castle Bravo 15-Megaton Ther…"
+          "studio_voice_label": "The Castle Bravo 15-Megaton Ther…",
+          "target_stage": 5,
+          "evidential_move": "Links Megaton Stockpiles to Nuclear Deterrence",
+          "story_bridge": "Pairing Bikini Atoll’s 15-megaton fireball with global warhead counts, this evidence shows why Mutually Assured Destruction ruled out direct superpower combat."
         }
       ],
       "causal_domino_spine": {
@@ -13496,10 +13267,10 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Archival photograph of the 15-megaton Castle Bravo thermonuclear detonation on Bikini Atoll, 1 March 1954. The hydrogen bomb ushered in the era of thermonuclear overkill and Mutual Assured Destruction. **Hinge Question:** If having 500 nuclear bombs is enough to destroy human civilisation, why did the two superpowers spend billions building over 60,000 warheads?",
+          "Source D": "Archival photograph of the 15-megaton Castle Bravo thermonuclear detonation on Bikini Atoll, 1 March 1954. The hydrogen bomb ushered in the era of thermonuclear overkill and Mutual Assured Destruction. **Hinge Question:** If having 500 nuclear bombs is enough to destroy human civilisation, why did the two superpowers spend billions building over 60,000 warheads?",
           "Source B": "The booklet instructed ordinary British families to construct an 'inner core refuge' inside their homes by removing interior doors, leaning them against a wall at an angle, and piling heavy luggage and bags of earth on top. It sparked fierce public ridicule from peace campaigners (like CND and E.P. Thompson's *Protest and Survive*), who pointed out that domestic doors provided zero protection against a thermonuclear blast. **Hinge Question:** Did booklets like Protect and Survive give people genuine hope of surviving a nuclear war, or was it government propaganda to stop the public from panicking?",
-          "Source C": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
-          "Source D": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism. **Hinge Question:** Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?",
+          "Source A": "Between 1946 and 1958, the United States detonated 67 nuclear weapons in the Marshall Islands, displacing Indigenous communities from Bikini, Enewetak, and irradiated atolls. Seven weeks after the 15-megaton Castle Bravo test dusted Rongelap and Utirik with radioactive fallout in March 1954, Marshallese leaders petitioned the United Nations Trusteeship Council for protection.",
+          "Source C": "The Space Race began with Soviet triumphs: Sputnik (1957) and Yuri Gagarin (1961). President Kennedy committed America to landing a man on the moon before the decade was out. When Apollo 11 touched down, it was hailed as proof that American democracy and free-market capitalism were technologically superior to Soviet communism. **Hinge Question:** Was the Space Race a peaceful scientific adventure, or a thinly disguised competition to prove which superpower had the best rocket technology to deliver nuclear bombs?",
           "Source E": "Ending the unit with Lumumba alongside Westad’s Cold War framing lets a leading Global South figure speak in his own voice about decolonisation and Cold War intervention. **Class Discussion:** How did Cold War fears of communism shape how the United States and Belgium reacted to independent African leaders like Lumumba?"
         },
         "delivery_plan": {
@@ -13526,8 +13297,8 @@ export default {
                 "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 28–29) & Sources A–C (17 mins)",
                 "time": "17m",
                 "label": "Cornell Notes (pp. 28–29) & Sources A–C",
-                "instruction": "Read Stages 1–3, record cues on pp. 28–29, and interrogate Castle Bravo (Source E), Protect and Survive (Source A), and the Marshallese UN petition (Source C).",
-                "activity": "Read Stages 1–3, record cues on pp. 28–29, and interrogate Castle Bravo (Source E), Protect and Survive (Source A), and the Marshallese UN petition (Source C)."
+                "instruction": "Read Stages 1–3, record cues on pp. 28–29, and interrogate Castle Bravo (Source E), Protect and Survive (Source D), and the Marshallese UN petition (Source A).",
+                "activity": "Read Stages 1–3, record cues on pp. 28–29, and interrogate Castle Bravo (Source E), Protect and Survive (Source D), and the Marshallese UN petition (Source A)."
               },
               {
                 "phase": "Phase 4: Class Discussion Check (10 mins)",
@@ -13553,8 +13324,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources D–E (10 mins)",
                 "time": "10m",
                 "label": "Stages 4–5 & Sources D–E",
-                "instruction": "Read Stages 4–5 on the Space Race, Détente, and Cold War legacies; analyse Buzz Aldrin on the Moon (Source D) alongside Patrice Lumumba in Congo 1960 (Source B), completing p. 29 Vocab ticks.",
-                "activity": "Read Stages 4–5 on the Space Race, Détente, and Cold War legacies; analyse Buzz Aldrin on the Moon (Source D) alongside Patrice Lumumba in Congo 1960 (Source B), completing p. 29 Vocab ticks."
+                "instruction": "Read Stages 4–5 on the Space Race, Détente, and Cold War legacies; analyse Buzz Aldrin on the Moon (Source C) alongside Patrice Lumumba in Congo 1960 (Source B), completing p. 29 Vocab ticks.",
+                "activity": "Read Stages 4–5 on the Space Race, Détente, and Cold War legacies; analyse Buzz Aldrin on the Moon (Source C) alongside Patrice Lumumba in Congo 1960 (Source B), completing p. 29 Vocab ticks."
               },
               {
                 "phase": "Phase 3: Historiography Spectrum (p. 30) (12 mins)",
@@ -13575,7 +13346,7 @@ export default {
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Synoptic reassessment of 1945–1991 — Eurocentric 'Long Peace' vs Global South proxy bloodshed, CIA/KGB covert action, the Space Race, civil defence, and MAD.",
         "hinge_question": "Why does calling 1945–1991 a 'Cold War' or 'Long Peace' make sense from Berlin or London, yet ring hollow from Seoul, Hanoi, Kabul, or Luanda?",
-        "hinge_guidance": "Strong synoptic answers use the Block 5 spectrum slider and Source B directly: in Europe, Mutually Assured Destruction (exemplified by the 15-megaton Castle Bravo H-bomb in Source E) made direct NATO–Warsaw Pact combat suicidal, freezing borders in a tense peace of spy planes, bunkers (Source C), and Space Race propaganda (Source D); across Asia, Africa, the Middle East, and Latin America, however, superpower proxy wars, arms transfers, and CIA/KGB coups killed over twenty million people. Probe pupils who think ordinary British civilians felt safe during Europe's 'Long Peace'—point to the 1980 Home Office 'Protect and Survive' indoor door shelter guide (Source A).",
+        "hinge_guidance": "Strong synoptic answers use the Block 5 spectrum slider and Source B directly: in Europe, Mutually Assured Destruction (exemplified by the 15-megaton Castle Bravo H-bomb in Source E) made direct NATO–Warsaw Pact combat suicidal, freezing borders in a tense peace of spy planes, bunkers (Source A), and Space Race propaganda (Source C); across Asia, Africa, the Middle East, and Latin America, however, superpower proxy wars, arms transfers, and CIA/KGB coups killed over twenty million people. Probe pupils who think ordinary British civilians felt safe during Europe's 'Long Peace'—point to the 1980 Home Office 'Protect and Survive' indoor door shelter guide (Source D).",
         "misconceptions": [
           {
             "misconception": "Pupils take the label 'Cold War' literally and assume 1945–1991 was a largely bloodless era of spy thrillers and speeches.",
@@ -13583,11 +13354,11 @@ export default {
           },
           {
             "misconception": "Pupils view the Space Race (Sputnik 1 in 1957 to Apollo 11 in 1969) as pure peaceful astronomy detached from military rivalry.",
-            "correction": "Every orbital rocket breakthrough doubled as proof of Intercontinental Ballistic Missile (ICBM) guidance and thrust capability—while broadcasting ideological prestige to hundreds of millions of television viewers (Source D)."
+            "correction": "Every orbital rocket breakthrough doubled as proof of Intercontinental Ballistic Missile (ICBM) guidance and thrust capability—while broadcasting ideological prestige to hundreds of millions of television viewers (Source C)."
           },
           {
             "misconception": "Pupils assume the British government built deep underground fallout bunkers for ordinary families during the Cold War.",
-            "correction": "Reinforced blast bunkers like the 1961 York Cold War Bunker (Source C) housed Royal Observer Corps and government officials, whereas ordinary families in 1980 were told in 'Protect and Survive' (Source A) to lean unscrewed house doors and bags indoors."
+            "correction": "Reinforced blast bunkers like the 1961 York Cold War Bunker (Source A) housed Royal Observer Corps and government officials, whereas ordinary families in 1980 were told in 'Protect and Survive' (Source D) to lean unscrewed house doors and bags indoors."
           }
         ],
         "send_adaptation": "Use the Block 5 spectrum slider to weigh 'Cold in Europe (MAD, Sputnik/Apollo, Bunkers)' against 'Hot in the Global South (Korea, Vietnam, Afghanistan, 20m dead)' before writing the scaffolded Recto consequence paragraph on December 1991.",
