@@ -357,8 +357,8 @@
     "wb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
       "watchQuestion": "Bare-headed foot archers stand shoulder to shoulder against armoured knights under royal banners. What does this contrast suggest about how warfare was shifting power away from medieval nobles?",
-      "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_1_banner"
       ],
@@ -367,43 +367,46 @@
       "image": "/images/warfare_british_society/l01_banner_medieval_army.jpg",
       "audio": "/audio/source_tours/wb_l1_banner.mp3",
       "credit": "Fourteenth-century miniature from Jean Froissart’s Chronicles • BNF (Public Domain)",
-      "durationSec": 35.6,
+      "durationSec": 33.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Massed Longbows",
+          "label": "1. Massed Longbows on the Right",
           "startSec": 0,
           "scale": 1.85,
-          "originX": 32,
-          "originY": 54,
-          "subtitle": "Step right up to the left edge of this painted medieval parchment: unarmoured foot archers lean forward drawing six-foot wooden yew bows side by side."
+          "originX": 68,
+          "originY": 60,
+          "subtitle": "Step right up to the right edge of this painted medieval parchment: helmeted English foot archers draw six-foot wooden yew bows side by side beneath royal banners."
         },
         {
           "id": "b2",
-          "label": "2. Mailed Chivalry",
-          "startSec": 12.8,
+          "label": "2. Crossbows & French Chivalry",
+          "startSec": 12.7,
           "scale": 1.9,
-          "originX": 68,
-          "originY": 48,
-          "subtitle": "Across the centre, proud French knights spur draped warhorses forward, raising swords and crossbows beneath glittering aristocratic heraldic banners."
+          "originX": 32,
+          "originY": 62,
+          "subtitle": "Across the left, Genoese crossbowmen and proud French knights spur draped warhorses forward beneath glittering blue fleur-de-lis banners."
         },
         {
           "id": "b3",
           "label": "3. Shifting Balance",
-          "startSec": 22.6,
+          "startSec": 21.1,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did kings who once trusted only noble horsemen suddenly stake whole royal campaigns on ordinary village bowmen armed with simple wood and feathers?"
         }
-      ],
-      "audioHash": "0f310b052e79"
+      ]
     },
     "wb_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the kneeling townsfolk at the gate with the king’s pavilion rising above the walls.",
+        "question": "Why might a royal court chronicle present surrender outside town walls as orderly rather than brutal?"
+      },
       "matchSourceIds": [
-        "wb_l1_source_a"
+        "wb_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_src_a_froissart_siege_cannon"
@@ -442,18 +445,13 @@
           "originY": 44,
           "subtitle": "Once heavy forged iron bombards began hammering stone masonry after 1320, no nobleman’s tall keep could ignore royal artillery for long."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the kneeling townsfolk at the gate with the king’s pavilion rising above the walls.",
-        "question": "Why might a royal court chronicle present surrender outside town walls as orderly rather than brutal?"
-      },
-      "audioHash": "33ce8621f105"
+      ]
     },
     "wb_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Raising and feeding a garrison inside Rochester’s keep stripped nearby farms of wheat, meat, and timber. Why might feudal kings struggle to keep such armies in the field beyond forty days?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Raising and feeding a garrison inside Rochester’s keep stripped nearby farms of wheat, meat, and timber. Why might feudal kings struggle to keep such armies in the field beyond forty days?",
       "matchSourceIds": [
         "warfare_british_society_lesson_2_banner"
       ],
@@ -491,14 +489,17 @@
           "originY": 50,
           "subtitle": "When feudal kings outlasted their forty-day summonses in bitter campaigns, how did tax collectors and royal purveyors pull ordinary villagers into distant quarrels?"
         }
-      ],
-      "audioHash": "82fa83084906"
+      ]
     },
     "wb_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow how the stone wall circuit links the castle towers directly to the waterfront town.",
+        "question": "How would living inside a fortified English garrison town feel different for Welsh neighbours beyond the walls?"
+      },
       "matchSourceIds": [
-        "wb_l2_source_a"
+        "wb_l2_source_e"
       ],
       "matchImageSubstrings": [
         "l02_src_a_caernarfon_walls"
@@ -537,18 +538,13 @@
           "originY": 46,
           "subtitle": "Stone circuits like this prove medieval war reshaped town planning, taxation, and everyday civilian labour long after armies marched onward."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow how the stone wall circuit links the castle towers directly to the waterfront town.",
-        "question": "How would living inside a fortified English garrison town feel different for Welsh neighbours beyond the walls?"
-      },
-      "audioHash": "592ba18e3fab"
+      ]
     },
     "wb_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "English horsemen charge toward boggy ground while Scottish spearmen wait uphill — what kind of trap could break a cavalry attack before a single sword is drawn?",
       "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "English horsemen charge toward boggy ground while Scottish spearmen wait uphill — what kind of trap could break a cavalry attack before a single sword is drawn?",
       "matchSourceIds": [
         "warfare_british_society_lesson_3_banner"
       ],
@@ -586,14 +582,17 @@
           "originY": 50,
           "subtitle": "Before King Edward could even feed his hungry troops, rival English lords raced impetuously round both ends of the swamp—risking another Stirling disaster."
         }
-      ],
-      "audioHash": "430063df134b"
+      ]
     },
     "wb_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the outstretched arm, lowered broadsword, and dramatic pose above the carved stone plinth.",
+        "question": "How does nineteenth-century sculpture celebrate national heroes differently from cautious medieval battle chronicles?"
+      },
       "matchSourceIds": [
-        "wb_l3_source_b"
+        "wb_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_src_b_wallace_statue"
@@ -632,41 +631,36 @@
           "originY": 50,
           "subtitle": "When historians study Falkirk, monuments reveal far more about later nineteenth-century pride than how fourteen-foot spears met Welsh arrows in 1298."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the raised sword and dramatic upward pose above the carved stone plinth.",
-        "question": "Why do Victorian bronze statues often tell us more about 1800s politics than medieval battlefield tactics?"
-      },
-      "audioHash": "ccf3aa7218c2"
+      ]
     },
     "wb_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Wet autumn mud clogs the field where dismounted knights clash beside unarmoured English archers. Why might an exhausted, outnumbered army stand a chance against France’s heavy cavalry here?",
-      "ctaLabel": "Enter the Scene (0:33)",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Heavy armour and wet autumn mud choke the field where English and French men-at-arms lock weapons. Why might an exhausted, outnumbered army hold its ground against France’s heavy chivalry here?",
       "matchSourceIds": [
         "warfare_british_society_lesson_4_banner"
       ],
-      "title": "English Archers & Men-at-Arms Confront French Knights at Agincourt",
+      "title": "English & French Men-at-Arms Locked in Combat at Agincourt",
       "eyebrow": "AGINCOURT • 25 OCTOBER 1415",
       "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
       "audio": "/audio/source_tours/wb_l4_banner.mp3",
       "credit": "Fifteenth-century illumination from Vigiles du roi Charles VII • BNF (Public Domain)",
-      "durationSec": 32.9,
+      "durationSec": 34,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Tight Woodland Kill-Zone",
+          "label": "1. Clash of Armoured Chivalry",
           "startSec": 0,
           "scale": 1.9,
           "originX": 34,
           "originY": 52,
-          "subtitle": "Zoom into this fifteenth-century illumination where unarmoured English yeomen notch longbows closely along the wooden flanks."
+          "subtitle": "Zoom into this fifteenth-century illumination where heavily armoured men-at-arms crash together across cramped wooded farmland."
         },
         {
           "id": "b2",
           "label": "2. Clash in Churning Mud",
-          "startSec": 9.2,
+          "startSec": 9.1,
           "scale": 1.95,
           "originX": 62,
           "originY": 56,
@@ -675,44 +669,47 @@
         {
           "id": "b3",
           "label": "3. Desperate St Crispin Gamble",
-          "startSec": 20.1,
+          "startSec": 20.6,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Starving, ragged, and outnumbered three to one after Harfleur’s dysentery nightmare, what gamble turned Henry V’s weary archers into slaughterous victors?"
+          "subtitle": "Starving, ragged, and outnumbered three to one after Harfleur’s dysentery nightmare, what gamble turned Henry V’s weary army into slaughterous victors?"
         }
-      ],
-      "audioHash": "9bc5b0a2d495"
+      ]
     },
     "wb_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the dense English longbowmen on the left flank with the tightly packed steel-clad knights in the centre.",
+        "question": "How might a late fifteenth-century chronicler’s perspective shape what he emphasised or simplified about Agincourt?"
+      },
       "matchSourceIds": [
-        "wb_l4_source_a"
+        "wb_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_src_a_agincourt_archers"
       ],
-      "title": "Thomas Walsingham’s Illumination of Agincourt (Early 15th Century)",
+      "title": "St Albans Chronicle Illumination of Agincourt (c1470s–80s)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CONTEMPORARY CHRONICLE",
       "image": "/images/warfare_british_society/l04_src_a_agincourt_archers.jpg",
       "audio": "/audio/source_tours/wb_l4_src.mp3",
-      "credit": "Near-contemporary illumination by Thomas Walsingham showing crowned Henry V and unarmoured English archers facing mailed French knights (Public Domain).",
-      "durationSec": 35.9,
+      "credit": "Late fifteenth-century St Albans Chronicle illumination (Lambeth Palace MS 6, Bruges workshop, c1470s–80s) depicting English longbowmen and French knights (Public Domain).",
+      "durationSec": 35.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Bare-Chested Archers",
+          "label": "1. Helmeted Longbowmen",
           "startSec": 0,
           "scale": 1.9,
           "originX": 36,
           "originY": 54,
-          "subtitle": "Examine the left crowd of English bowmen painted by St Albans monk Thomas Walsingham: notice scant clothing and bare heads beside steel-plated knights."
+          "subtitle": "Examine the left flank of English bowmen painted in the St Albans Chronicle: wearing steel sallet helmets and body armour, they loose shafts rapidly across the narrow field."
         },
         {
           "id": "b2",
           "label": "2. Dysentery Raggedness",
-          "startSec": 12.1,
+          "startSec": 12.5,
           "scale": 1.85,
           "originX": 65,
           "originY": 50,
@@ -720,25 +717,20 @@
         },
         {
           "id": "b3",
-          "label": "3. Royal Crown Visibility",
-          "startSec": 24.2,
+          "label": "3. Royal Standard in the Crush",
+          "startSec": 22.7,
           "scale": 1.7,
           "originX": 48,
           "originY": 34,
-          "subtitle": "Look for Henry V’s shining golden crown in the press: wearing royal insignia openly rallied outnumbered troops when all seemed lost."
+          "subtitle": "Look above the press toward the raised royal standards: fighting shoulder to shoulder with his soldiers helped Henry rally outnumbered English ranks when survival hung by a thread."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Contrast the lightly clad bowmen on the left with the densely armoured knights opposite them.",
-        "question": "How might an English monastery chronicler’s loyalty shape what he emphasised or omitted about Agincourt?"
-      },
-      "audioHash": "63a7f65a595b"
+      ]
     },
     "wb_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "A musketeer needed a glowing cord and forty careful steps just to fire once. Why would commanders abandon the rapid longbow for a weapon so slow and fragile in rain?",
       "ctaLabel": "Enter the Scene (0:30)",
+      "watchQuestion": "A musketeer needed a glowing cord and forty careful steps just to fire once. Why would commanders abandon the rapid longbow for a weapon so slow and fragile in rain?",
       "matchSourceIds": [
         "warfare_british_society_lesson_5_banner"
       ],
@@ -776,14 +768,17 @@
           "originY": 50,
           "subtitle": "In wind or pouring rain a glowing cord could fail completely—forcing generals to lock whole squares of men behind tall wooden pikes."
         }
-      ],
-      "audioHash": "a85e5118b3b9"
+      ]
     },
     "wb_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the iron-tyred spoked wheels and angled wooden trail supporting the solid bronze barrel.",
+        "question": "What limits of weather, muddy roads, and gunpowder supply does a clean technical engraving leave out?"
+      },
       "matchSourceIds": [
-        "wb_l5_source_a"
+        "wb_l5_source_e"
       ],
       "matchImageSubstrings": [
         "l05_src_a_17c_artillery"
@@ -822,18 +817,13 @@
           "originY": 50,
           "subtitle": "Improved gun carriages let field commanders roll cannon right beside pike-and-shot blocks, blasting enemy ranks before cavalry ever closed."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the iron-tyred spoked wheels and angled wooden trail supporting the solid bronze barrel.",
-        "question": "What limits of weather, muddy roads, and gunpowder supply does a clean technical engraving leave out?"
-      },
-      "audioHash": "140fa3d48a40"
+      ]
     },
     "wb_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Sixteen-foot pikes tower behind thick black-powder smoke as redcoats fire together in volley. What kind of training and organisation could turn reluctant county militias into a force like this?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Sixteen-foot pikes tower behind thick black-powder smoke as redcoats fire together in volley. What kind of training and organisation could turn reluctant county militias into a force like this?",
       "matchSourceIds": [
         "warfare_british_society_lesson_6_banner"
       ],
@@ -871,14 +861,17 @@
           "originY": 50,
           "subtitle": "Before 1645, unpaid county Trained Bands drifted home after a month—so how did Parliament forge 22,000 drilled redcoats loyal enough to outlast civil war?"
         }
-      ],
-      "audioHash": "f34baad04a70"
+      ]
     },
     "wb_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the bold printed title announcing soldiers’ demands in plain, public English prose.",
+        "question": "Why did printing this tract threaten senior commanders even more than losing a skirmish in the field?"
+      },
       "matchSourceIds": [
-        "wb_l6_source_a"
+        "wb_l6_source_e"
       ],
       "matchImageSubstrings": [
         "l06_src_a_putney_debates_pamphlet"
@@ -917,18 +910,13 @@
           "originY": 50,
           "subtitle": "Questioning who earned voting rights in 1647 showed how salaried merit armies briefly turned English social hierarchies completely upside down."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the bold printed title announcing soldiers’ demands in plain, public English prose.",
-        "question": "Why did printing this tract threaten senior commanders even more than losing a skirmish in the field?"
-      },
-      "audioHash": "7bb22813d322"
+      ]
     },
     "wb_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "An inked ring of forts and trenches seals Colchester completely off from the countryside. What does a map like this suggest about how civil war reached inside ordinary family homes?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "An inked ring of forts and trenches seals Colchester completely off from the countryside. What does a map like this suggest about how civil war reached inside ordinary family homes?",
       "matchSourceIds": [
         "warfare_british_society_lesson_7_banner"
       ],
@@ -966,12 +954,15 @@
           "originY": 50,
           "subtitle": "Between weekly Westminster taxes, free quarter soldiers inside bedrooms, and savage sieges like this, why did countryside Clubmen turn against both fighting sides?"
         }
-      ],
-      "audioHash": "449e5cf106fc"
+      ]
     },
     "wb_l7_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Scan the packed river wharves and church spires stretching across the wide Thames waterfront.",
+        "question": "What hidden human costs of Civil War taxation and conscription vanish inside a peaceful panoramic engraving?"
+      },
       "matchSourceIds": [
         "wb_l7_source_a"
       ],
@@ -1012,18 +1003,13 @@
           "originY": 50,
           "subtitle": "Holding London’s ports, taxes, and print houses gave Parliament steady weekly funds—deciding victory even as taxes squeezed every street."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Scan the packed river wharves and church spires stretching across the wide Thames waterfront.",
-        "question": "What hidden human costs of Civil War taxation and conscription vanish inside a peaceful panoramic engraving?"
-      },
-      "audioHash": "9fe292dbf658"
+      ]
     },
     "wb_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Rolling Northamptonshire slopes hid Fairfax’s reserve redcoats just out of royalist cannon sight. Why might discipline and terrain decide a battle before numbers even settle it?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Rolling Northamptonshire slopes hid Fairfax’s reserve redcoats just out of royalist cannon sight. Why might discipline and terrain decide a battle before numbers even settle it?",
       "matchSourceIds": [
         "warfare_british_society_lesson_8_banner"
       ],
@@ -1061,19 +1047,22 @@
           "originY": 50,
           "subtitle": "Why did one army stop cleanly at the height of battle to swing back onto exposed infantry, while the rival horse galloped miles away to plunder carts?"
         }
-      ],
-      "audioHash": "10413784480e"
+      ]
     },
     "wb_l8_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Examine the rapid, closely packed handwritten ink lines covering every margin of the page.",
+        "question": "Why can captured private letters reveal far more reliable motives than public royal declarations?"
+      },
       "matchSourceIds": [
-        "wb_l8_source_a"
+        "wb_l8_source_e"
       ],
       "matchImageSubstrings": [
         "l08_src_a_kings_cabinet_opened"
       ],
-      "title": "17th-Century Handwritten Royal Correspondence Captured After Battle",
+      "title": "17th-Century Intercepted Intelligence Letter (SP 14) — Analogous Evidence",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAPTURED CABINET ARCHIVE",
       "image": "/images/warfare_british_society/l08_src_a_kings_cabinet_opened.jpg",
       "audio": "/audio/source_tours/wb_l8_src.mp3",
@@ -1107,63 +1096,61 @@
           "originY": 50,
           "subtitle": "Publishing Charles’s secret papers in London shattered royal credibility overnight—turning a military defeat on grass into total political ruin."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Examine the rapid, closely packed handwritten ink lines covering every margin of the page.",
-        "question": "Why can captured private letters reveal far more reliable motives than public royal declarations?"
-      },
-      "audioHash": "e844a5a2ba59"
+      ]
     },
     "wb_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Rows of steam lathes bore identical rifled steel barrels inside this Victorian factory. Once workshops could mass-produce weapons like this, why would traditional cavalry tactics become obsolete?",
-      "ctaLabel": "Enter the Scene (0:35)",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Overhead gantry cranes haul white-hot rifled cannon barrels across this vast brick gun factory. Once workshops could forge industrial steel artillery at this scale, why did old battlefield tactics become obsolete?",
       "matchSourceIds": [
         "warfare_british_society_lesson_9_banner"
       ],
-      "title": "The Armstrong Gun Factory — Steam Lathes & Mass-Produced Steel",
+      "title": "In the Gun Factory at Woolwich Arsenal — Heavy Industrial Artillery",
       "eyebrow": "INDUSTRIAL ARMOURY • ROYAL ARSENAL WOOLWICH",
       "image": "/images/warfare_british_society/l09_banner_woolwich_arsenal.jpg",
       "audio": "/audio/source_tours/wb_l9_banner.mp3",
-      "credit": "Interior of the Armstrong Gun Factory, Royal Arsenal Woolwich • CC BY-SA 4.0",
-      "durationSec": 35.1,
+      "credit": "Sir George Clausen, In the Gun Factory at Woolwich Arsenal (1918) • Art.IWM ART 1984 (Public Domain)",
+      "durationSec": 37.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Cathedral of Steam Iron",
+          "label": "1. Cathedral of Industrial Steel",
           "startSec": 0,
           "scale": 1.85,
-          "originX": 36,
-          "originY": 42,
-          "subtitle": "Look along these soaring overhead steel beams and dangling gantry pulleys built above rows of churning Victorian steam lathes."
+          "originX": 68,
+          "originY": 34,
+          "subtitle": "Look up past soaring arched factory windows where heavy overhead gantry pulleys lift a glowing hot steel gun barrel straight from the furnace."
         },
         {
           "id": "b2",
-          "label": "2. Breech-Loading Artillery",
-          "startSec": 11.3,
+          "label": "2. Massed Breech-Loading Barrels",
+          "startSec": 12.8,
           "scale": 1.9,
-          "originX": 66,
-          "originY": 54,
-          "subtitle": "Down the floor sit precision-bored rifled steel cannon barrels forged uniformly using William Armstrong’s wrought-iron coil techniques."
+          "originX": 24,
+          "originY": 76,
+          "subtitle": "Across the dark floor rest massive rifled steel artillery barrels—forged through heavy engineering scaled up directly from Victorian Woolwich and Armstrong factories."
         },
         {
           "id": "b3",
           "label": "3. End of Craftsman War",
-          "startSec": 21.4,
+          "startSec": 25,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
           "subtitle": "When industrial factories turned firearms and artillery into interchangeable mass-produced steel hardware, what happened to heroic cavalry charges and upright redcoat lines?"
         }
-      ],
-      "audioHash": "780f25d3dde1"
+      ]
     },
     "wb_l9_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Trace the cutaway springs inside the breech and the wide cylinder enclosing the barrel.",
+        "question": "Why did nineteenth-century generals take decades to grasp how this diagram made traditional tactics obsolete?"
+      },
       "matchSourceIds": [
-        "wb_l9_source_a"
+        "wb_l9_source_b"
       ],
       "matchImageSubstrings": [
         "l09_src_a_maxim_machine_gun"
@@ -1202,18 +1189,13 @@
           "originY": 52,
           "subtitle": "A single weapon firing five to six hundred brass-cartridge rounds per minute turned dense open infantry assaults into lethal industrial slaughter."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Trace the cutaway springs inside the breech and the wide cylinder enclosing the barrel.",
-        "question": "Why did nineteenth-century generals take decades to grasp how this diagram made traditional tactics obsolete?"
-      },
-      "audioHash": "f0d1b971f30e"
+      ]
     },
     "wb_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Roger Fenton hauled a darkroom wagon across Crimean dust in 1855 — yet why might early war photography both inform and carefully shield the British public?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Roger Fenton hauled a darkroom wagon across Crimean dust in 1855 — yet why might early war photography both inform and carefully shield the British public?",
       "matchSourceIds": [
         "warfare_british_society_lesson_10_banner"
       ],
@@ -1251,14 +1233,17 @@
           "originY": 52,
           "subtitle": "Fenton showed sunlit British supply lines cleanly to Queen Victoria’s public—yet why did his honest lens still hide frozen rags and open battlefield corpses?"
         }
-      ],
-      "audioHash": "fdf433050e29"
+      ]
     },
     "wb_l10_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how low the soldiers crouch behind sandbags in drab uniforms matching the earth.",
+        "question": "How did mobile press cameras start changing what British voters expected to see from distant wars?"
+      },
       "matchSourceIds": [
-        "wb_l10_source_a"
+        "wb_l10_source_c"
       ],
       "matchImageSubstrings": [
         "l10_src_a_boer_war_khaki"
@@ -1267,7 +1252,7 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAMPAIGN CAMERA IN SOUTH AFRICA",
       "image": "/images/warfare_british_society/l10_src_a_boer_war_khaki.jpg",
       "audio": "/audio/source_tours/wb_l10_src.mp3",
-      "credit": "Hand-held film camera photograph showing British soldiers in neutral khaki uniforms digging South African defensive trenches around 1900 (Public Domain).",
+      "credit": "Hand-held camera photograph showing British soldiers in khaki uniforms and sun helmets inside dug South African trenches around 1900 (IWM Q 71942, Public Domain).",
       "durationSec": 34.1,
       "beats": [
         {
@@ -1297,18 +1282,13 @@
           "originY": 48,
           "subtitle": "Compact hand-held cameras freed war photographers from Fenton’s clunky van, letting unposed gritty reality enter twentieth-century illustrated magazines."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice how low the soldiers crouch behind sandbags in drab uniforms matching the earth.",
-        "question": "How did mobile press cameras start changing what British voters expected to see from distant wars?"
-      },
-      "audioHash": "8b51e26e1e14"
+      ]
     },
     "wb_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
       "watchQuestion": "Redcoats lock into hollow bayonet squares as French cavalry swirl past burning farm walls. What does this desperate formation tell us about Wellington’s plan to outlast Napoleon?",
-      "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_11_banner"
       ],
@@ -1317,21 +1297,21 @@
       "image": "/images/warfare_british_society/l11_banner_waterloo_sadler.jpg",
       "audio": "/audio/source_tours/wb_l11_banner.mp3",
       "credit": "William Sadler II, Battle of Waterloo oil painting (c1815–20) • Public Domain",
-      "durationSec": 34,
+      "durationSec": 37.8,
       "beats": [
         {
           "id": "b1",
           "label": "1. Blazing Farm Bastion",
           "startSec": 0,
           "scale": 1.9,
-          "originX": 26,
-          "originY": 46,
-          "subtitle": "Scan toward the glowing red flames lifting off stone farm buildings on the left—fortified Hougoumont, anchoring Wellington’s battered right flank all afternoon."
+          "originX": 65,
+          "originY": 40,
+          "subtitle": "Scan toward the glowing red flames lifting off stone farm buildings in the centre-right distance—fortified Hougoumont, anchoring Wellington’s battered right flank all afternoon."
         },
         {
           "id": "b2",
           "label": "2. Bristling Bayonet Squares",
-          "startSec": 11.3,
+          "startSec": 12.9,
           "scale": 1.95,
           "originX": 58,
           "originY": 60,
@@ -1340,20 +1320,23 @@
         {
           "id": "b3",
           "label": "3. Holding Until Dusk",
-          "startSec": 21.5,
+          "startSec": 24.2,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
           "subtitle": "As Marshal Ney’s heavy French cavalry circled furiously through blinding gunsmoke, what kept Wellington’s shaken young line intact until Prussian cannons roared east?"
         }
-      ],
-      "audioHash": "803db9311797"
+      ]
     },
     "wb_l11_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the tight wall of angled bayonets and calm officers inside the swirling dust.",
+        "question": "How far does a Victorian battle painting polish away the terror, noise, and confusion of Waterloo?"
+      },
       "matchSourceIds": [
-        "wb_l11_source_a"
+        "wb_l11_source_c"
       ],
       "matchImageSubstrings": [
         "l11_src_a_infantry_square_waterloo"
@@ -1392,18 +1375,13 @@
           "originY": 50,
           "subtitle": "Painted by Elizabeth Butler in 1875, the canvas celebrates heroic Victorian discipline—reminding historians to weigh post-war romantic honour carefully against bloodied realism."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the tight wall of angled bayonets and calm officers inside the swirling dust.",
-        "question": "How far does a Victorian battle painting polish away the terror, noise, and confusion of Waterloo?"
-      },
-      "audioHash": "5a161e396aae"
+      ]
     },
     "wb_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Cavalrymen spur straight down a narrow valley ringed on three sides by Russian cannon. How could a commander’s view from the high ground lead to such a catastrophic order?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Cavalrymen spur straight down a narrow valley ringed on three sides by Russian cannon. How could a commander’s view from the high ground lead to such a catastrophic order?",
       "matchSourceIds": [
         "warfare_british_society_lesson_12_banner"
       ],
@@ -1441,14 +1419,17 @@
           "originY": 50,
           "subtitle": "Why did Lord Cardigan lead six hundred seventy-three cavalrymen straight into an artillery funnel while the real Causeway Heights guns stood ignored to their right?"
         }
-      ],
-      "audioHash": "1b9bdf2e3ced"
+      ]
     },
     "wb_l12_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the wooden jetty and rowboats transferring blanketed sick soldiers away from muddy Balaclava slopes.",
+        "question": "Why did eyewitness newspaper reports and dockside sketches convince the British public that army administration had failed?"
+      },
       "matchSourceIds": [
-        "wb_l12_source_a"
+        "wb_l12_source_e"
       ],
       "matchImageSubstrings": [
         "l12_src_a_balaclava_valley_simpson"
@@ -1458,21 +1439,21 @@
       "image": "/images/warfare_british_society/l12_src_a_balaclava_valley_simpson.jpg",
       "audio": "/audio/source_tours/wb_l12_src.mp3",
       "credit": "William Simpson’s eyewitness lithograph of sick and shivering soldiers awaiting ships at Balaclava docks after the autumn battles of 1854 (Public Domain).",
-      "durationSec": 34.6,
+      "durationSec": 36.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Cramped Freezing Harbour",
+          "label": "1. Crowded Harbour Jetty",
           "startSec": 0,
           "scale": 1.88,
-          "originX": 36,
-          "originY": 44,
-          "subtitle": "Examine the tight stone inlet stacked wildly with crates, wooden barrels, and moored supply brigs struggling to unload winter coats."
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Examine the narrow timber jetty where crowded rowboat seventy-eight waits in cold shallow surf while sick soldiers shuffle down from the Crimean hills."
         },
         {
           "id": "b2",
           "label": "2. Broken Line of Stretchers",
-          "startSec": 10.6,
+          "startSec": 12.2,
           "scale": 1.92,
           "originX": 62,
           "originY": 62,
@@ -1481,67 +1462,65 @@
         {
           "id": "b3",
           "label": "3. Spark for Reform",
-          "startSec": 21.7,
+          "startSec": 23.3,
           "scale": 1.68,
           "originX": 50,
           "originY": 50,
           "subtitle": "Published directly in London beside W.H. Russell’s biting Times dispatches, dockside scenes like this convinced voters that aristocratic military muddle had to end."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Contrast the stacked supply crates along the narrow quay with the slumped figures nearby.",
-        "question": "Why did eyewitness dockside sketches provoke fiercer public outrage in London than official casualty lists?"
-      },
-      "audioHash": "d6e2f10733ce"
+      ]
     },
     "wb_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Engineers bolted a steel tail onto this riveted tank just to cross twelve-foot trenches. What problem on the Western Front drove inventors to build machines nobody had seen before?",
-      "ctaLabel": "Enter the Scene (0:37)",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "This thirty-ton riveted steel hull pitches down into a fortified German trench beside advancing British infantry. What battlefield deadlock drove engineers to build armoured machines like this?",
       "matchSourceIds": [
         "warfare_british_society_lesson_13_banner"
       ],
-      "title": "British Mark IV \"Tadpole\" Tank Crossing a Wide Allied Test Trench",
-      "eyebrow": "TWENTIETH-CENTURY ARMOUR • WESTERN FRONT, 1917",
+      "title": "British Mark IV Tank \"Hyacinth\" Spanning a German Trench at Cambrai (1917)",
+      "eyebrow": "TWENTIETH-CENTURY ARMOUR • CAMBRAI, NOVEMBER 1917",
       "image": "/images/warfare_british_society/l13_banner_mark_iv_tank.jpg",
       "audio": "/audio/source_tours/wb_l13_banner.mp3",
-      "credit": "British Mark IV Tank testing extended trench tail, 1917 • Imperial War Museum (Public Domain)",
-      "durationSec": 37.5,
+      "credit": "British Mark IV (Male) tank \"Hyacinth\" ditched in a captured German trench near Ribécourt, 20 Nov 1917 • IWM Q 6432 (Public Domain)",
+      "durationSec": 38.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Rhomboid Caterpillar Frame",
+          "label": "1. Rhomboid Trench-Breaker",
           "startSec": 0,
           "scale": 1.88,
-          "originX": 42,
-          "originY": 48,
-          "subtitle": "Inspect this riveted steel diamond climbing steadily across a gaping earth trench—engineered specifically so wide caterpillar tracks rolled straight over enemy wire."
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "Inspect this riveted Mark Four hull pitched nose-down across a deep German trench at Cambrai—built with wrap-around tracks to flatten wire and shell machine-gun posts."
         },
         {
           "id": "b2",
-          "label": "2. Extended Rear Sled Tail",
-          "startSec": 11.9,
+          "label": "2. Infantry Advancing in Support",
+          "startSec": 13.3,
           "scale": 1.92,
-          "originX": 68,
-          "originY": 60,
-          "subtitle": "Look behind the hull at the heavy steel tail extension built during 1917 specifically to bridge deep twelve-foot German Hindenburg Line ditches."
+          "originX": 26,
+          "originY": 56,
+          "subtitle": "Look beside the captured earth parapet where steel-helmeted British infantry advance past enemy wire—proving tanks fought strongest when tightly paired with foot soldiers."
         },
         {
           "id": "b3",
           "label": "3. Machine Age Breaking Stalemate",
-          "startSec": 23.8,
+          "startSec": 25.5,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
           "subtitle": "From creeping 4 mph steel boxes to supersonic jets, Chain Home radar, and stealth GPS drones, how did modern science keep overturning combat rules?"
         }
-      ],
-      "audioHash": "38bc8a01f19a"
+      ]
     },
     "wb_l13_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the vast glowing dome rising above the empty desert floor at dawn.",
+        "question": "Why did a secret test photograph soon become a psychological warning aimed far beyond Japan?"
+      },
       "matchSourceIds": [
         "wb_l13_source_a"
       ],
@@ -1582,18 +1561,13 @@
           "originY": 50,
           "subtitle": "Because nuclear war threatened instant urban annihilation, superpowers avoided direct tank clashes in Europe—yet millions lived daily under silent fallout terror."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the vast glowing dome rising above the empty desert floor at dawn.",
-        "question": "Why did a secret test photograph soon become a psychological warning aimed far beyond Japan?"
-      },
-      "audioHash": "0b83ad228a92"
+      ]
     },
     "wb_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Young Londoners in flat caps and boaters packed recruiting offices in August 1914 — what turned that early enthusiasm into compulsory conscription by 1916?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "Young Londoners in flat caps and boaters packed recruiting offices in August 1914 — what turned that early enthusiasm into compulsory conscription by 1916?",
       "matchSourceIds": [
         "warfare_british_society_lesson_14_banner"
       ],
@@ -1631,14 +1605,17 @@
           "originY": 50,
           "subtitle": "By January 1916, horrific trench casualties forced Parliament into Britain’s first compulsory Military Service Act—pulling both reluctant men and conscientious objectors into tribunals."
         }
-      ],
-      "audioHash": "9942c9ad9d97"
+      ]
     },
     "wb_l14_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the plain civilian coats and steady faces lined up beside rough split granite.",
+        "question": "What does an official camp photograph hide about the social stigma and prison treatment objectors faced?"
+      },
       "matchSourceIds": [
-        "wb_l14_source_a"
+        "wb_l14_source_c"
       ],
       "matchImageSubstrings": [
         "l14_src_a_conscientious_objector"
@@ -1677,28 +1654,23 @@
           "originY": 54,
           "subtitle": "Contrast harsh wartime anger in 1916 with 1939, when calmer civilian courts let almost sixty thousand objectors serve cleanly as medics, farmers, or rescuers."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the plain civilian coats and steady faces lined up beside rough split granite.",
-        "question": "What does an official camp photograph hide about the social stigma and prison treatment objectors faced?"
-      },
-      "audioHash": "08ef1da466a4"
+      ]
     },
     "wb_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Weighed down by eighty-pound packs, soldiers file across shattered trees and cratered Somme mud. What does this landscape reveal about why trench warfare became so relentlessly deadly by 1916?",
       "tone": "solemn",
-      "ctaLabel": "Archival Context (0:34)",
+      "ctaLabel": "Archival Context (0:32)",
+      "watchQuestion": "Weighed down by heavy packs, soldiers file across shattered trees and flooded craters. What does this landscape reveal about why Western Front trench warfare became so relentlessly deadly?",
       "matchSourceIds": [
         "warfare_british_society_lesson_15_banner"
       ],
-      "title": "British Troops Filing Along Trench Duckboards Across Cratered Somme Mud",
-      "eyebrow": "WESTERN FRONT • SOMME, 1916",
+      "title": "British Troops Filing Along Trench Duckboards Across Cratered Mud (1917)",
+      "eyebrow": "WESTERN FRONT • SOMME & YPRES, 1916–17",
       "image": "/images/warfare_british_society/l15_banner_somme_sunken_lane.jpg",
       "audio": "/audio/source_tours/wb_l15_banner.mp3",
-      "credit": "British infantry along Western Front duckboards • Imperial War Museum (Public Domain)",
-      "durationSec": 34.2,
+      "credit": "British infantry along Western Front duckboards, Chateau Wood, Ypres sector, Oct 1917 • AWM E01220 (Public Domain)",
+      "durationSec": 32.1,
       "beats": [
         {
           "id": "b1",
@@ -1707,12 +1679,12 @@
           "scale": 1.88,
           "originX": 40,
           "originY": 44,
-          "subtitle": "Look at the shattered tree stumps and watery shell-hole sea stretching flatly toward the smoke-stained Somme horizon."
+          "subtitle": "Look at the shattered tree stumps and watery shell-hole sea stretching flatly toward the smoke-stained Western Front horizon."
         },
         {
           "id": "b2",
           "label": "2. Narrow Wooden Duckboards",
-          "startSec": 10,
+          "startSec": 9.7,
           "scale": 1.92,
           "originX": 52,
           "originY": 62,
@@ -1721,71 +1693,69 @@
         {
           "id": "b3",
           "label": "3. Tragedy of Attrition",
-          "startSec": 20.6,
+          "startSec": 19.5,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
           "subtitle": "When General Haig blew whistles on 1 July 1916 after a week-long barrage, why did fifty-seven thousand British soldiers fall by dusk?"
         }
-      ],
-      "audioHash": "fec9b1379e0a"
+      ]
     },
     "wb_l15_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
+      "watchQuestion": {
+        "watchCue": "Look closely at the fallen horse and wooden cart wheels sinking deep into waterlogged Belgian mud.",
+        "question": "Why might official Western Front photographs showing sheer endurance still obscure the true scale of losses?"
+      },
       "matchSourceIds": [
         "wb_l15_source_a"
       ],
       "matchImageSubstrings": [
         "l15_src_a_somme_trench_mud"
       ],
-      "title": "Troops Hauling Supplies Across Flooded Somme Shell Craters (IWM Q 5943)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WINTER SOMME CONDITIONS, 1916",
+      "title": "Troops Freeing a Mud-Bogged Water Cart at St Eloi (IWM Q 5943)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • YPRES SECTOR MUD, 1917",
       "image": "/images/warfare_british_society/l15_src_a_somme_trench_mud.jpg",
       "audio": "/audio/source_tours/wb_l15_src.mp3",
-      "credit": "British troops slogging along wooden duckboard tracks above flooded Western Front shell craters: winter mud slowed supplies, exhausted soldiers, and stalled tanks (IWM Q 5943, Publ",
-      "durationSec": 37.6,
+      "credit": "British troops beside a horse-drawn water cart bogged down in axle-deep mud at St Eloi, 11 August 1917 (IWM Q 5943, Public Domain).",
+      "durationSec": 37.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Sea of Grey Mud",
+          "label": "1. Axle-Deep Shell Mud",
           "startSec": 0,
           "scale": 1.9,
-          "originX": 38,
-          "originY": 60,
-          "subtitle": "Look closely below those slender timber boards: deep rain-filled clay pits swallowed wounded mules, rifles, and men who slipped aside in darkness."
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Look closely at this horse-drawn water cart: one horse has slipped clean off the brushwood track into deep waterlogged mud, leaving soldiers straining alongside its sinking wheels."
         },
         {
           "id": "b2",
-          "label": "2. Exhausted Supply Lines",
-          "startSec": 12.9,
+          "label": "2. Crippled Front-Line Supply",
+          "startSec": 13.8,
           "scale": 1.9,
-          "originX": 62,
-          "originY": 48,
-          "subtitle": "Every hot meal, plank, and artillery shell had to crawl forward on bent shoulders—stalling tanks and slowing follow-up advances for weeks."
+          "originX": 58,
+          "originY": 52,
+          "subtitle": "When artillery tore drainage ditches into thick churned clay across the Somme and Passchendaele, supply carts, horses, and follow-up attacks ground almost to a halt."
         },
         {
           "id": "b3",
           "label": "3. Costly Learning Curve",
-          "startSec": 25.2,
+          "startSec": 26.5,
           "scale": 1.68,
           "originX": 50,
           "originY": 46,
           "subtitle": "Even so, Somme attrition forced Haig’s commanders toward creeping barrages, wireless spotting, and 1918 combined-arms doctrine that finally broke deadlock."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look down at the narrow wooden track laid across deep waterlogged craters and splintered earth.",
-        "question": "Why might official Western Front photographs showing sheer endurance still obscure the true scale of losses?"
-      },
-      "audioHash": "00baf48cdea0"
+      ]
     },
     "wb_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
       "watchQuestion": "Precision air power left this tank shattered on an empty desert highway within weeks. If modern technology won the invasion so fast, why might peace prove far harder to secure?",
-      "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_16_banner"
       ],
@@ -1794,21 +1764,21 @@
       "image": "/images/warfare_british_society/l16_banner_iraq_war_2003.jpg",
       "audio": "/audio/source_tours/wb_l16_banner.mp3",
       "credit": "Shattered Iraqi T-72/M-84 tank during Coalition 2003 advance • US DoD (Public Domain)",
-      "durationSec": 35,
+      "durationSec": 33.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Precision Ruined Armour",
+          "label": "1. Dug-In Tank Destroyed",
           "startSec": 0,
           "scale": 1.88,
           "originX": 48,
           "originY": 52,
-          "subtitle": "Inspect this blown-apart tank turret slumped squarely beside an empty desert asphalt road after pinpoint Coalition air strikes."
+          "subtitle": "Inspect this burned-out Iraqi battle tank slumped inside its dug-in desert sand revetment after precision Coalition air and armoured strikes."
         },
         {
           "id": "b2",
           "label": "2. Compact Professional Punch",
-          "startSec": 10.1,
+          "startSec": 10.4,
           "scale": 1.9,
           "originX": 66,
           "originY": 46,
@@ -1817,18 +1787,21 @@
         {
           "id": "b3",
           "label": "3. When High-Tech Meets Street War",
-          "startSec": 21.9,
+          "startSec": 21.2,
           "scale": 1.65,
           "originX": 34,
           "originY": 54,
           "subtitle": "Once Baghdad fell cleanly, why did improvised roadside bombs and televised insurgency drag small high-tech armies into years of bitter street patrols?"
         }
-      ],
-      "audioHash": "83216689f8f9"
+      ]
     },
     "wb_l16_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look across the unbroken tide of placards and winter coats filling the entire city avenue.",
+        "question": "What does the size of a peaceful protest tell us about the limits of public pressure on wartime governments?"
+      },
       "matchSourceIds": [
         "wb_l16_source_a"
       ],
@@ -1869,18 +1842,13 @@
           "originY": 56,
           "subtitle": "Staging Britain’s largest public demonstration proved modern democratic wars were fought fiercely on living-room screens as well as distant deserts."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look across the unbroken tide of placards and winter coats filling the entire city avenue.",
-        "question": "What does the size of a peaceful protest tell us about the limits of public pressure on wartime governments?"
-      },
-      "audioHash": "bdf536e3f9eb"
+      ]
     },
     "wb_l17_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Carrying cardboard gas-mask boxes and pinned luggage tags, London schoolchildren prepared to leave home in 1939. What made the capital such an urgent target before a single bomb fell?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Carrying cardboard gas-mask boxes and pinned luggage tags, London schoolchildren prepared to leave home in 1939. What made the capital such an urgent target before a single bomb fell?",
       "matchSourceIds": [
         "warfare_british_society_lesson_17_banner"
       ],
@@ -1918,38 +1886,41 @@
           "originY": 44,
           "subtitle": "With Whitehall, over forty percent of dock imports, and German bombers barely thirty minutes away, why did half those evacuees trickle home before winter?"
         }
-      ],
-      "audioHash": "8a76815a2a55"
+      ]
     },
     "wb_l17_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the line of masked pupils filing past shattered upper windows and brick ground-floor blast walls.",
+        "question": "How does this scene capture both the orderliness of civil defence drills and the real dangers pupils faced in wartime London?"
+      },
       "matchSourceIds": [
-        "wb_l17_source_a"
+        "wb_l17_source_d"
       ],
       "matchImageSubstrings": [
         "l17_src_a_gas_masks_1939"
       ],
-      "title": "London Schoolchildren Wearing Mandatory Civilian Gas Masks at Desks (1939)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SCHOOL GAS DRILLS, 1939",
+      "title": "London Schoolchildren in Outdoor Gas-Mask Drill (c1940)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SCHOOL GAS DRILLS, c1940",
       "image": "/images/warfare_british_society/l17_src_a_gas_masks_1939.jpg",
       "audio": "/audio/source_tours/wb_l17_src.mp3",
-      "credit": "London pupils rehearsing gas-mask drills at school in 1939 with mandatory string-tied cardboard mask boxes (IWM, Public Domain).",
-      "durationSec": 34.8,
+      "credit": "London schoolchildren walking single file in gas masks outside a blast-damaged school building, c1940 (IWM, Public Domain).",
+      "durationSec": 36.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Rubber Snouts in Classroom",
+          "label": "1. Single-File Playground Drill",
           "startSec": 0,
           "scale": 1.88,
-          "originX": 48,
-          "originY": 48,
-          "subtitle": "Imagine sitting quietly at wooden London school desks wearing cold grey rubber facepieces and misted plastic eyepieces through afternoon lessons."
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "Follow this line of London schoolchildren and their teacher marching single file outdoors in rubber gas masks past shattered upper windows and protective brick blast walls."
         },
         {
           "id": "b2",
           "label": "2. Preparing for Predicted Horror",
-          "startSec": 10.8,
+          "startSec": 13.6,
           "scale": 1.9,
           "originX": 34,
           "originY": 54,
@@ -1958,25 +1929,20 @@
         {
           "id": "b3",
           "label": "3. Strengths and Limits",
-          "startSec": 21.1,
+          "startSec": 23.6,
           "scale": 1.68,
           "originX": 66,
           "originY": 52,
           "subtitle": "Though nerve-wracking drills worked well, why did flimsy street shelters and flooded East End clay gardens leave dockland neighbourhoods dangerously exposed once bombing came?"
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the rows of identical rubber masks and string-tied cardboard boxes across wooden classroom desks.",
-        "question": "How did rehearsing gas drills in school try to build civilian discipline against an unseen threat?"
-      },
-      "audioHash": "7e0f6a2c5d8a"
+      ]
     },
     "wb_l18_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Shattered brick walls and blackened fire hoses line a street beside the East End docks in 1940. Why did German raids open here, and how would those attacks change over four years?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
+      "watchQuestion": "Steel-helmeted firefighters aim water jets into blazing multi-storey London buildings. Why did German raids open on the docks, and how did attacks change over four years?",
       "matchSourceIds": [
         "warfare_british_society_lesson_18_banner"
       ],
@@ -1984,69 +1950,72 @@
       "eyebrow": "THE BLITZ • BLACK SATURDAY & ROCKETS, 1940–45",
       "image": "/images/warfare_british_society/l18_banner_black_saturday_docks.jpg",
       "audio": "/audio/source_tours/wb_l18_banner.mp3",
-      "credit": "Bombed London buildings and Auxiliary Fire Service crew, Sept 1940 • IWM (Public Domain)",
-      "durationSec": 38,
+      "credit": "London Fire Brigade crews fighting Blitz fires in Queen Victoria Street • IWM HU 1129 (Public Domain)",
+      "durationSec": 38.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Twisted Steel & Rubble",
+          "label": "1. Blazing Stone Facades",
           "startSec": 0,
           "scale": 1.88,
-          "originX": 42,
-          "originY": 46,
-          "subtitle": "Look up at jagged brick facades ripped cleanly open to grey sky above smoking piles of broken slate and twisted shop girders."
+          "originX": 55,
+          "originY": 36,
+          "subtitle": "Look up at jagged multi-storey city facades pouring thick white smoke high above blazing shopfronts and shattered London windows."
         },
         {
           "id": "b2",
-          "label": "2. Fifty-Seven Consecutive Nights",
-          "startSec": 12.1,
+          "label": "2. Firefighters on the Line",
+          "startSec": 10.6,
           "scale": 1.9,
-          "originX": 64,
-          "originY": 62,
-          "subtitle": "Along the cobbled curb stand Auxiliary Fire Service hoses soaked black from fighting three-hundred-plane Black Saturday incendiary storms across Stepney docks."
+          "originX": 52,
+          "originY": 74,
+          "subtitle": "Along the wet street stand steel-helmeted London Fire Brigade crews leaning into pulsing canvas hoses during relentless Luftwaffe incendiary raids across the capital."
         },
         {
           "id": "b3",
           "label": "3. Evolution of Terror",
-          "startSec": 23.6,
+          "startSec": 23.5,
           "scale": 1.65,
           "originX": 50,
           "originY": 50,
           "subtitle": "From blazing magnesium fires in September 1940 to noisy flying bombs and silent supersonic V2 rockets hitting Deptford, how did London survive thirty thousand dead?"
         }
-      ],
-      "audioHash": "c94eeeadc205"
+      ]
     },
     "wb_l18_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "tone": "solemn",
+      "watchQuestion": {
+        "watchCue": "Scan across the dense rows of brick terraces broken by pale cleared rectangular demolition plots.",
+        "question": "Why did wartime censors keep aerial damage photographs restricted while civilians lived amidst unannounced rocket strikes?"
+      },
       "matchSourceIds": [
-        "wb_l18_source_a"
+        "wb_l18_source_e"
       ],
       "matchImageSubstrings": [
         "l18_src_a_v2_rocket_damage"
       ],
       "title": "War Office Aerial Reconnaissance Photograph of a London V2 Blast (1945)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AERIAL V2 CRATER, APRIL 1945",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OBLIQUE AERIAL SURVEY, APRIL 1945",
       "image": "/images/warfare_british_society/l18_src_a_v2_rocket_damage.jpg",
       "audio": "/audio/source_tours/wb_l18_src.mp3",
-      "credit": "Aerial War Office photograph taken in April 1945 showing the immense radial blast ring left by a single supersonic V2 rocket hit in London (IWM CH 15115, Public Domain).",
-      "durationSec": 35,
+      "credit": "Oblique aerial War Office photograph taken in April 1945 showing cleared demolition plots across London terraces (IWM CH 15115, Public Domain).",
+      "durationSec": 36.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Bullseye of Complete Ruin",
+          "label": "1. Wiped-Out Street Blocks",
           "startSec": 0,
           "scale": 1.92,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Look straight down from this reconnaissance aircraft onto one pale pulverised circular blast hole punching cleanly through rows of brick terraces."
+          "subtitle": "Look down at an angle from this reconnaissance aircraft onto pale cleared rectangular gaps punched clean across dense rows of working-class London terraced houses."
         },
         {
           "id": "b2",
           "label": "2. Silent Stratospheric Speed",
-          "startSec": 11.4,
+          "startSec": 12.9,
           "scale": 1.9,
           "originX": 32,
           "originY": 46,
@@ -2055,25 +2024,20 @@
         {
           "id": "b3",
           "label": "3. Radial Pressure Wave",
-          "startSec": 22.3,
+          "startSec": 23.6,
           "scale": 1.68,
           "originX": 68,
           "originY": 56,
           "subtitle": "For blocks outward every roof slate lifted clean off wooden rafters—explaining how rocket terror kept London traumatised right up to March 1945."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Focus on the pale pulverised circle punching cleanly through neat rows of brick terraced streets.",
-        "question": "Why did wartime censors keep aerial damage photographs restricted while civilians lived amidst unannounced rocket strikes?"
-      },
-      "audioHash": "758304a08988"
+      ]
     },
     "wb_l19_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Families sleep tightly wrapped in blankets along Aldwych station platform despite official bans. What moved ordinary Londoners to defy Whitehall here, and what risks still waited underground?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:35)",
+      "watchQuestion": "Families sleep tightly wrapped in blankets along Aldwych station platform despite official bans. What moved ordinary Londoners to defy Whitehall here, and what risks still waited underground?",
       "matchSourceIds": [
         "warfare_british_society_lesson_19_banner"
       ],
@@ -2111,15 +2075,18 @@
           "originY": 46,
           "subtitle": "From Stepney cleanups at Mickey’s shelter to tragic losses at South Hallsville School and Bethnal Green, how did citizen defiance force government reform?"
         }
-      ],
-      "audioHash": "51fd12af0456"
+      ]
     },
     "wb_l19_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
+      "watchQuestion": {
+        "watchCue": "Look down the narrow stone steps divided by central metal rails descending from the pavement.",
+        "question": "Why did officials suppress full public details of the Bethnal Green tragedy until after the war?"
+      },
       "matchSourceIds": [
-        "wb_l19_source_a"
+        "wb_l19_source_e"
       ],
       "matchImageSubstrings": [
         "l19_src_a_bethnal_green_station"
@@ -2158,18 +2125,13 @@
           "originY": 62,
           "subtitle": "Trace the gleaming central steel crush rails dividing stair lanes: officials bolted those sturdy handrails straight after an inquiry forced safety reform."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look down the narrow stone steps divided by central metal rails descending from the pavement.",
-        "question": "Why did officials suppress full public details of the Bethnal Green tragedy until after the war?"
-      },
-      "audioHash": "088918da8989"
+      ]
     },
     "wb_l20_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "A red Number 88 bus sits tilted inside a flooded Balham crater — what does London carrying on around such wreckage suggest about wartime morale?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "A red Number 88 bus sits tilted inside a flooded Balham crater — what does London carrying on around such wreckage suggest about wartime morale?",
       "matchSourceIds": [
         "warfare_british_society_lesson_20_banner"
       ],
@@ -2207,12 +2169,15 @@
           "originY": 44,
           "subtitle": "Even as theatres, piano recitals, and factories stayed open beside bitter anger over unequal shelter safety, how strong was London’s real wartime morale?"
         }
-      ],
-      "audioHash": "d28ec0ac561c"
+      ]
     },
     "wb_l20_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the upright shelves of intact books standing beneath shattered ceiling rafters and open sky.",
+        "question": "How can a staged morale photograph still provide genuine evidence about Londoners’ wartime values?"
+      },
       "matchSourceIds": [
         "wb_l20_source_a"
       ],
@@ -2253,18 +2218,13 @@
           "originY": 48,
           "subtitle": "Though staged softly for calm newsreels, the real bombed ruin behind those calm browsers reveals devastating danger beside genuine daily resolve."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the upright shelves of intact books standing beneath shattered ceiling rafters and open sky.",
-        "question": "How can a staged morale photograph still provide genuine evidence about Londoners’ wartime values?"
-      },
-      "audioHash": "6f757c44fdbc"
+      ]
     },
     "wb_l21_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "King George VI and Queen Elizabeth walk across shattered palace glass rather than leaving London. Why might their decision to stay behind matter so much to bombed-out East Enders?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "King George VI and Queen Elizabeth walk across shattered palace glass rather than leaving London. Why might their decision to stay behind matter so much to bombed-out East Enders?",
       "matchSourceIds": [
         "warfare_british_society_lesson_21_banner"
       ],
@@ -2302,14 +2262,17 @@
           "originY": 52,
           "subtitle": "As concrete slabs fortified Churchill’s secret Cabinet War Rooms underground, how did Londoners turn royal parks and castle moats into urgent vegetable plots?"
         }
-      ],
-      "audioHash": "128612099da8"
+      ]
     },
     "wb_l21_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Focus on the young child striding forward with a garden hoe and small spade beneath bold crimson letters.",
+        "question": "Why did turning private lawns into vegetable plots help the government rally morale beyond calories alone?"
+      },
       "matchSourceIds": [
-        "wb_l21_source_a"
+        "wb_l21_source_c"
       ],
       "matchImageSubstrings": [
         "l21_src_a_dig_for_victory_poster"
@@ -2318,22 +2281,22 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MINISTRY OF AGRICULTURE POSTER",
       "image": "/images/warfare_british_society/l21_src_a_dig_for_victory_poster.jpg",
       "audio": "/audio/source_tours/wb_l21_src.mp3",
-      "credit": "Famous Ministry of Agriculture \"Dig for Victory\" colour poster urging every British city resident to turn turf into wartime food allotments (Public Domain).",
-      "durationSec": 31.2,
+      "credit": "Ministry of Agriculture \"Dig for Victory\" colour poster adapted from Mary Tunbridge’s design, c1941 (Art.IWM PST 0696 / INF 3/95, Public Domain).",
+      "durationSec": 32.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Bold Spade & Foot",
+          "label": "1. Small Gardener, National Effort",
           "startSec": 0,
           "scale": 1.9,
-          "originX": 48,
-          "originY": 56,
-          "subtitle": "Zoom onto the strong hobnailed boot driving a bright steel spade cleanly into thick green British turf against stark crimson letters."
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Zoom onto the young child in a white sunhat striding forward with a hoe and little steel spade against crisp block lettering reading Dig for Victory."
         },
         {
           "id": "b2",
           "label": "2. Beating Atlantic U-Boats",
-          "startSec": 9.4,
+          "startSec": 11.4,
           "scale": 1.9,
           "originX": 50,
           "originY": 32,
@@ -2342,24 +2305,19 @@
         {
           "id": "b3",
           "label": "3. London’s Rubble Gardens",
-          "startSec": 20.2,
+          "startSec": 22,
           "scale": 1.68,
           "originX": 52,
           "originY": 68,
           "subtitle": "From Kensington lawns to Tower of London’s dry moat and bombed Bethnal Green terraces, urban allotments turned scarce home soil into a lifeline."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Focus on the heavy steel-tipped boot pressing a bright spade firmly into dark green turf.",
-        "question": "Why did turning private lawns into vegetable plots help the government rally morale beyond calories alone?"
-      },
-      "audioHash": "67163b4e7ca5"
+      ]
     },
     "wb_l22_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Churchill’s broadcasts rallied British kitchens, even while official notices hid tragic shelter death tolls. Why must historians weigh uplifting propaganda against private diaries?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Churchill’s broadcasts rallied British kitchens, even while official notices hid tragic shelter death tolls. Why must historians weigh uplifting propaganda against private diaries?",
       "matchSourceIds": [
         "warfare_british_society_lesson_22_banner"
       ],
@@ -2397,14 +2355,17 @@
           "originY": 56,
           "subtitle": "When historians combine upbeat newsreels with bitter Mass Observation notes and local Stepney council files, how do we separate staged Blitz spin from truth?"
         }
-      ],
-      "audioHash": "6c04f4856904"
+      ]
     },
     "wb_l22_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Scan the bold reassuring headlines arranged cleanly beside practical household tips on the front sheet.",
+        "question": "Why must historians cross-check cheerful Ministry broadsheets against private diaries or Mass Observation reports?"
+      },
       "matchSourceIds": [
-        "wb_l22_source_a"
+        "wb_l22_source_e"
       ],
       "matchImageSubstrings": [
         "l22_src_a_censorship_newspaper_london"
@@ -2443,12 +2404,7 @@
           "originY": 50,
           "subtitle": "Spotting exactly what official print promotes—and cross-checking council shelter minutes to recover what it hides—unlocks top marks in source utility."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Scan the bold reassuring headlines arranged cleanly beside practical household tips on the front sheet.",
-        "question": "Why must historians cross-check cheerful Ministry broadsheets against private diaries or Mass Observation reports?"
-      },
-      "audioHash": "284a021e046e"
+      ]
     }
   }
 }

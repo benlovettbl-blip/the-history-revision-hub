@@ -763,28 +763,7 @@
         {
           "id": "aw_l1_source_b",
           "letter": "B",
-          "title": "Source B: Luther Standing Bear (Oglala Lakota) on Kinship with the Earth",
-          "text": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that kept the Lakota safe among them... To sit or lie upon the ground is to be able to think more deeply and to feel more keenly; the old people came literally to love the soil, and they sat or reclined on the ground with a feeling of being close to a mothering power.",
-          "content": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that kept the Lakota safe among them... To sit or lie upon the ground is to be able to think more deeply and to feel more keenly; the old people came literally to love the soil, and they sat or reclined on the ground with a feeling of being close to a mothering power.",
-          "provenance": "Recorded in Luther Standing Bear (Oglala Lakota), Land of the Spotted Eagle (1933), recalling traditional pre-reservation Lakota upbringing in the 1860s–70s.",
-          "citation": "Luther Standing Bear, Oglala Lakota Testimony.",
-          "question_badge": "Cultural Perspective",
-          "question_type": "Cultural Perspective",
-          "question": "How does Luther Standing Bear’s testimony explain why Lakota families rejected white settlers’ demands to plough and sell Plains land?",
-          "model_answer": "Standing Bear explains that the Lakota viewed the earth as a living \"mothering power\" bound in kinship with humans and animals, meaning soil was sacred family rather than a lifeless commodity to be ploughed up or sold.",
-          "context": "Oglala Lakota writer and educator Luther Standing Bear (born c.1868) grew up learning traditional Lakota values before attending Carlisle School.",
-          "source_context": "Oglala Lakota writer and educator Luther Standing Bear (born c.1868) grew up learning traditional Lakota values before attending Carlisle School.",
-          "teacher_notes": {
-            "source_context": "Oglala Lakota writer and educator Luther Standing Bear (born c.1868) grew up learning traditional Lakota values before attending Carlisle School. **Class Discussion:** Why is an Indigenous insider testimony like Standing Bear’s indispensable when white government records dismissed nomadic life as \"uncivilised\"?",
-            "hinge_question": "Why is an Indigenous insider testimony like Standing Bear’s indispensable when white government records dismissed nomadic life as \"uncivilised\"?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_1_sB.mp3",
-          "studio_voice_label": "Luther Standing Bear (Oglala Lak…"
-        },
-        {
-          "id": "aw_l1_source_c",
-          "letter": "C",
-          "title": "Source C: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
+          "title": "Source B: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
           "text": "No sooner were the horsemen in the midst of the herd than the scene changed to furious confusion... Each hunter selected his victim, rode close beside the flying bull, and drove the arrow to the feather behind the shoulder. Not a shot was wasted; when the dust cleared, scores of fat cows lay upon the plain, and already the women were coming up with horses and travois to dress the meat, dry strips in the sun, and save every hide and sinew for the winter lodges.",
           "content": "No sooner were the horsemen in the midst of the herd than the scene changed to furious confusion... Each hunter selected his victim, rode close beside the flying bull, and drove the arrow to the feather behind the shoulder. Not a shot was wasted; when the dust cleared, scores of fat cows lay upon the plain, and already the women were coming up with horses and travois to dress the meat, dry strips in the sun, and save every hide and sinew for the winter lodges.",
           "provenance": "Adapted from Francis Parkman, The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life (first published 1849, recording summer 1846).",
@@ -799,13 +778,13 @@
             "source_context": "Boston historian Francis Parkman lived for several weeks with an Oglala Lakota band near Fort Laramie in summer 1846. **Class Discussion:** Does Parkman’s admiration for Lakota hunting skill outweigh the cultural prejudices found elsewhere in 19th-century white travel writing?",
             "hinge_question": "Does Parkman’s admiration for Lakota hunting skill outweigh the cultural prejudices found elsewhere in 19th-century white travel writing?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_1_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_1_sB.mp3",
           "studio_voice_label": "Francis Parkman Observing a Lako…"
         },
         {
-          "id": "aw_l1_source_e",
-          "letter": "E",
-          "title": "Source D: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
+          "id": "aw_l1_source_c",
+          "letter": "C",
+          "title": "Source C: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
           "text": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
           "content": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
           "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek, Kansas, 20 October 1867 (US Senate Executive Documents).",
@@ -820,12 +799,33 @@
             "source_context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council. **Class Discussion:** What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?",
             "hinge_question": "What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_1_sE.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_1_sC.mp3",
           "studio_voice_label": "Chief Ten Bears (Comanche) at th…"
         },
         {
           "id": "aw_l1_source_d",
           "letter": "D",
+          "title": "Source D: Luther Standing Bear (Oglala Lakota) on Kinship with the Earth",
+          "text": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that kept the Lakota safe among them... To sit or lie upon the ground is to be able to think more deeply and to feel more keenly; the old people came literally to love the soil, and they sat or reclined on the ground with a feeling of being close to a mothering power.",
+          "content": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that kept the Lakota safe among them... To sit or lie upon the ground is to be able to think more deeply and to feel more keenly; the old people came literally to love the soil, and they sat or reclined on the ground with a feeling of being close to a mothering power.",
+          "provenance": "Recorded in Luther Standing Bear (Oglala Lakota), Land of the Spotted Eagle (1933), recalling traditional pre-reservation Lakota upbringing in the 1860s–70s.",
+          "citation": "Luther Standing Bear, Oglala Lakota Testimony.",
+          "question_badge": "Cultural Perspective",
+          "question_type": "Cultural Perspective",
+          "question": "How does Luther Standing Bear’s testimony explain why Lakota families rejected white settlers’ demands to plough and sell Plains land?",
+          "model_answer": "Standing Bear explains that the Lakota viewed the earth as a living \"mothering power\" bound in kinship with humans and animals, meaning soil was sacred family rather than a lifeless commodity to be ploughed up or sold.",
+          "context": "Oglala Lakota writer and educator Luther Standing Bear (born c.1868) grew up learning traditional Lakota values before attending Carlisle School.",
+          "source_context": "Oglala Lakota writer and educator Luther Standing Bear (born c.1868) grew up learning traditional Lakota values before attending Carlisle School.",
+          "teacher_notes": {
+            "source_context": "Oglala Lakota writer and educator Luther Standing Bear (born c.1868) grew up learning traditional Lakota values before attending Carlisle School. **Class Discussion:** Why is an Indigenous insider testimony like Standing Bear’s indispensable when white government records dismissed nomadic life as \"uncivilised\"?",
+            "hinge_question": "Why is an Indigenous insider testimony like Standing Bear’s indispensable when white government records dismissed nomadic life as \"uncivilised\"?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_1_sD.mp3",
+          "studio_voice_label": "Luther Standing Bear (Oglala Lak…"
+        },
+        {
+          "id": "aw_l1_source_e",
+          "letter": "E",
           "title": "Source E: Southern Plains Kiowa Ledger Art Depicting Mounted Warfare (1874)",
           "image": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
           "src": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
@@ -836,8 +836,8 @@
           "citation": "Kiowa Ledger Art Collection (1874).",
           "question_badge": "Indigenous Material Culture",
           "question_type": "Indigenous Material Culture",
-          "question": "Why are Indigenous ledger drawings like Source D valuable primary evidence for Plains attitudes to war?",
-          "model_answer": "Painted by Plains warriors themselves to record verified acts of courage, Source D shows how prestige rested on bold mounted close-contact bravery—such as counting coup under fire—rather than seizing territory.",
+          "question": "Why are Indigenous ledger drawings like Source E valuable primary evidence for Plains attitudes to war?",
+          "model_answer": "Painted by Plains warriors themselves to record verified acts of courage, Source E shows how prestige rested on bold mounted close-contact bravery—such as counting coup under fire—rather than seizing territory.",
           "context": "Plains artists recorded real battlefield deeds first on buffalo robes and later in bound paper ledger books.",
           "source_context": "Plains artists recorded real battlefield deeds first on buffalo robes and later in bound paper ledger books.",
           "teacher_notes": {
@@ -1427,8 +1427,8 @@
                 "phase": "Phase 4: Class Discussion Source Check (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference Catlin’s Mandan Lodge (Source A) with Parkman’s 1846 hunt account (Source C).",
-                "instruction": "Cross-reference Catlin’s Mandan Lodge (Source A) with Parkman’s 1846 hunt account (Source C)."
+                "activity": "Cross-reference Catlin’s Mandan Lodge (Source A) with Parkman’s 1846 hunt account (Source B).",
+                "instruction": "Cross-reference Catlin’s Mandan Lodge (Source A) with Parkman’s 1846 hunt account (Source B)."
               }
             ]
           },
@@ -1447,8 +1447,8 @@
                 "phase": "Phase 2: Stages 4–5 & Indigenous Voices B, D & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Voices",
-                "activity": "Read Stages 4–5 and interrogate Luther Standing Bear (Source B), Kiowa Ledger Art (Source E), and Ten Bears (Source D).",
-                "instruction": "Read Stages 4–5 and interrogate Luther Standing Bear (Source B), Kiowa Ledger Art (Source E), and Ten Bears (Source D)."
+                "activity": "Read Stages 4–5 and interrogate Luther Standing Bear (Source D), Kiowa Ledger Art (Source C), and Ten Bears (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate Luther Standing Bear (Source D), Kiowa Ledger Art (Source C), and Ten Bears (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -1483,11 +1483,11 @@
         "send_adaptation": "Use the Tatanka 4-tab dossier and Sacred Stewardship vs Private Property slider alongside the 6-card Visual Story Sheet. Pre-teach phonetic cards for Wakan Tanka, Pahá Sápa, and Travois before shared reading.",
         "stretch_challenge": "Evaluate why women held far greater day-to-day economic ownership inside a Lakota tipi camp than married white women under mid-19th-century Eastern US property law.",
         "source_context": {
-          "Source A": "Painted from life on the Upper Missouri in 1832 by George Catlin, this oil canvas records the circular geometry and sacred buffalo symbolism inside a Mandan medicine lodge prior to devastating 1837 smallpox epidemics and mass white migration. Hinge Question: Why must historians weigh Catlin’s genuine desire to document Plains nations against his romantic 19th-century outsider lens?",
-          "Source B": "Born into an Oglala Lakota family around 1868 before being sent east to Carlisle School, Luther Standing Bear explains from within Lakota culture why sitting directly on Mother Earth expressed spiritual kinship across humans, birds, and animals. Hinge Question: How does Standing Bear’s explanation expose the cultural blind spot behind white claims that unfenced Plains land was \"unused\"?",
-          "Source C": "Travelling west in summer 1846, Boston historian Francis Parkman lived alongside an Oglala Lakota band near Fort Laramie and witnessed the disciplined speed of mounted hunters and women’s immediate processing of hides, sinew, and sun-dried meat. Hinge Question: How does Source C refute settler stereotypes that nomadic Plains life was disorganised or wasteful?",
-          "Source D": "Drawn in 1874 by a Kiowa warrior-artist using coloured pencils on lined paper, this ledger drawing preserves an Indigenous visual chronicle of mounted bravery and close-contact coup honours. Hinge Question: Why is Indigenous ledger art a crucial corrective to relying solely on US Army battle reports?",
-          "Source E": "Speaking at Medicine Lodge Creek in October 1867, Comanche chief Ten Bears eloquently contrasted life in the open wind and sun with confinement inside reservation walls and sheep pens. Hinge Question: Why did US commissioners record speeches like Ten Bears’ accurately yet still press nations onto reservations?"
+          "Source A": "Painted from life on the Upper Missouri in 1832 by George Catlin, this oil canvas records the circular geometry and sacred buffalo symbolism inside a Mandan medicine lodge prior to devastating 1837 smallpox epidemics and mass white migration. Class Discussion: Why must historians weigh Catlin’s genuine desire to document Plains nations against his romantic 19th-century outsider lens?",
+          "Source B": "Travelling west in summer 1846, Boston historian Francis Parkman lived alongside an Oglala Lakota band near Fort Laramie and witnessed the disciplined speed of mounted hunters and women’s immediate processing of hides, sinew, and sun-dried meat. Class Discussion: How does Source B refute settler stereotypes that nomadic Plains life was disorganised or wasteful?",
+          "Source C": "Speaking at Medicine Lodge Creek in October 1867, Comanche chief Ten Bears eloquently contrasted life in the open wind and sun with confinement inside reservation walls and sheep pens. Class Discussion: Why did US commissioners record speeches like Ten Bears’ accurately yet still press nations onto reservations?",
+          "Source D": "Born into an Oglala Lakota family around 1868 before being sent east to Carlisle School, Luther Standing Bear explains from within Lakota culture why sitting directly on Mother Earth expressed spiritual kinship across humans, birds, and animals. Class Discussion: How does Standing Bear’s explanation expose the cultural blind spot behind white claims that unfenced Plains land was \"unused\"?",
+          "Source E": "Drawn in 1874 by a Kiowa warrior-artist using coloured pencils on lined paper, this ledger drawing preserves an Indigenous visual chronicle of mounted bravery and close-contact coup honours. Class Discussion: Why is Indigenous ledger art a crucial corrective to relying solely on US Army battle reports?"
         }
       },
       "pair_share": {
@@ -2105,30 +2105,9 @@
           "studio_voice_label": "John L. O’Sullivan Coining \"Mani…"
         },
         {
-          "id": "aw_l2_source_d",
-          "letter": "D",
-          "title": "Source B: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
-          "text": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
-          "content": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
-          "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa to Oregon (Transactions of the Oregon Pioneer Association, Public Domain).",
-          "citation": "Oregon Pioneer Association Archives (1853 Diary / Public Domain).",
-          "question_badge": "Women’s Experience",
-          "question_type": "Women’s Experience",
-          "question": "What does Amelia Stewart Knight’s diary reveal about the everyday hardships faced by women on the Oregon Trail?",
-          "model_answer": "Knight’s diary highlights relentless physical endurance—childbirth on the trail, constant cholera deaths, choking alkaline dust, scarce firewood, and unceasing daily race for grass and water before autumn.",
-          "context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
-          "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
-          "teacher_notes": {
-            "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory. **Class Discussion:** Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?",
-            "hinge_question": "Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_2_sD.mp3",
-          "studio_voice_label": "Amelia Stewart Knight’s Oregon T…"
-        },
-        {
-          "id": "aw_l2_source_c",
-          "letter": "C",
-          "title": "Source C: Thirteen-Year-Old Virginia Reed’s Letter After Surviving Donner Pass (May 1847)",
+          "id": "aw_l2_source_b",
+          "letter": "B",
+          "title": "Source B: Thirteen-Year-Old Virginia Reed’s Letter After Surviving Donner Pass (May 1847)",
           "text": "O Mary I have not wrote you half of the trouble we have had, but I have wrote you enough to let you know what trouble is... We had to live on raw hides and there was so snow-bound a camp that many died of starvation. Never take no cut-offs and hurry along as fast as you can.",
           "content": "O Mary I have not wrote you half of the trouble we have had, but I have wrote you enough to let you know what trouble is... We had to live on raw hides and there was so snow-bound a camp that many died of starvation. Never take no cut-offs and hurry along as fast as you can.",
           "provenance": "Letter from Donner Party survivor Virginia Elizabeth Backenstoe Reed (aged 13) to her cousin Mary Keyes in Illinois, 16 May 1847 (Public Domain).",
@@ -2143,12 +2122,34 @@
             "source_context": "Written in California just weeks after rescue teams brought the surviving Reed children down from Donner Pass. **Class Discussion:** Why is a teenager’s private letter home to Illinois a powerful counterweight to promotional trail guidebooks like Lansford Hastings’?",
             "hinge_question": "Why is a teenager’s private letter home to Illinois a powerful counterweight to promotional trail guidebooks like Lansford Hastings’?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_2_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_2_sB.mp3",
           "studio_voice_label": "Thirteen-Year-Old Virginia Reed’…"
         },
         {
-          "id": "aw_l2_source_b",
-          "letter": "B",
+          "id": "aw_l2_source_c",
+          "letter": "C",
+          "title": "Source C: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
+          "image": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
+          "src": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
+          "source": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
+          "image_alt": "19th-century archival photograph of early Salt Lake City showing granite walls and wooden derricks raising the Mormon Temple",
+          "caption": "Early Salt Lake City with wooden cranes raising the granite Mormon Temple at the centre of Brigham Young’s planned grid city.",
+          "provenance": "19th-century archival photograph of Salt Lake Temple under construction, Utah Territory (Public Domain).",
+          "citation": "US National Archives / Library of Congress.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "How does the planned cityscape in Source C reflect why Mormon settlement succeeded in arid Utah?",
+          "model_answer": "Unlike chaotic gold boomtowns, Salt Lake City was laid out around central church authority, cooperative labour, and shared mountain irrigation channels, turning an arid basin into a permanent self-sufficient hub.",
+          "context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
+          "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
+          "teacher_notes": {
+            "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches. **Class Discussion:** Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?",
+            "hinge_question": "Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?"
+          }
+        },
+        {
+          "id": "aw_l2_source_d",
+          "letter": "D",
           "title": "Source D: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
           "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
           "src": "/images/american_west/l02_sB_california_forty_niners.jpg",
@@ -2159,7 +2160,7 @@
           "citation": "Bancroft Library, University of California, Berkeley.",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
-          "question": "Why did shipping merchants print colourful broadsides like Source B during the California Gold Rush?",
+          "question": "Why did shipping merchants print colourful broadsides like Source D during the California Gold Rush?",
           "model_answer": "Shipping firms used vivid illustrations of miners and promises of record speed around Cape Horn to persuade eager Forty-Niners to buy expensive sea tickets to San Francisco ahead of rival prospectors.",
           "context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
           "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
@@ -2171,24 +2172,23 @@
         {
           "id": "aw_l2_source_e",
           "letter": "E",
-          "title": "Source E: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
-          "image": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
-          "src": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
-          "source": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
-          "image_alt": "19th-century archival photograph of early Salt Lake City showing granite walls and wooden derricks raising the Mormon Temple",
-          "caption": "Early Salt Lake City with wooden cranes raising the granite Mormon Temple at the centre of Brigham Young’s planned grid city.",
-          "provenance": "19th-century archival photograph of Salt Lake Temple under construction, Utah Territory (Public Domain).",
-          "citation": "US National Archives / Library of Congress.",
-          "question_badge": "Historical Significance",
-          "question_type": "Historical Significance",
-          "question": "How does the planned cityscape in Source E reflect why Mormon settlement succeeded in arid Utah?",
-          "model_answer": "Unlike chaotic gold boomtowns, Salt Lake City was laid out around central church authority, cooperative labour, and shared mountain irrigation channels, turning an arid basin into a permanent self-sufficient hub.",
-          "context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
-          "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
+          "title": "Source E: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
+          "text": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
+          "content": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
+          "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa to Oregon (Transactions of the Oregon Pioneer Association, Public Domain).",
+          "citation": "Oregon Pioneer Association Archives (1853 Diary / Public Domain).",
+          "question_badge": "Women’s Experience",
+          "question_type": "Women’s Experience",
+          "question": "What does Amelia Stewart Knight’s diary reveal about the everyday hardships faced by women on the Oregon Trail?",
+          "model_answer": "Knight’s diary highlights relentless physical endurance—childbirth on the trail, constant cholera deaths, choking alkaline dust, scarce firewood, and unceasing daily race for grass and water before autumn.",
+          "context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
+          "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
           "teacher_notes": {
-            "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches. **Class Discussion:** Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?",
-            "hinge_question": "Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?"
-          }
+            "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory. **Class Discussion:** Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?",
+            "hinge_question": "Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_2_sE.mp3",
+          "studio_voice_label": "Amelia Stewart Knight’s Oregon T…"
         }
       ],
       "vocab": [
@@ -2781,8 +2781,8 @@
                 "phase": "Phase 4: Class Discussion on Primary Voices (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source C) and Amelia Knight’s diary (Source B).",
-                "instruction": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source C) and Amelia Knight’s diary (Source B)."
+                "activity": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source B) and Amelia Knight’s diary (Source D).",
+                "instruction": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source B) and Amelia Knight’s diary (Source D)."
               }
             ]
           },
@@ -2801,8 +2801,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources B & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the California Clipper card (Source D) and Salt Lake City (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate the California Clipper card (Source D) and Salt Lake City (Source E)."
+                "activity": "Read Stages 4–5 and interrogate the California Clipper card (Source E) and Salt Lake City (Source C).",
+                "instruction": "Read Stages 4–5 and interrogate the California Clipper card (Source E) and Salt Lake City (Source C)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -2837,11 +2837,11 @@
         "send_adaptation": "Anchor the 3-step Q2 Narrative Spine visually (1. Nauvoo Persecution -> 2. Winter Quarters Discipline -> 3. Salt Lake Irrigation) before extended writing.",
         "stretch_challenge": "Assess whether economic self-interest (1837 depression and 1849 gold) outweighed ideological belief (Manifest Destiny and Mormon faith) in driving migration before 1850.",
         "source_context": {
-          "Source A": "Writing in July 1845, Democratic journalist John L. O’Sullivan gave white expansionists a memorable slogan—\"Manifest Destiny\"—claiming Providence had chosen the United States to overspread the continent. Hinge Question: How did framing territorial expansion as God’s destiny shape white migrants’ attitudes toward Indigenous treaty boundaries?",
-          "Source B": "Printed in New York around 1850, this commercial clipper card promised Forty-Niners fast sea passage around South America to San Francisco’s goldfields. Hinge Question: Who profited most reliably from the 1849 Gold Rush—individual pan-miners or the merchants and shipping lines supplying them?",
-          "Source C": "Rescued from Donner Pass in early 1847, thirteen-year-old Virginia Reed wrote plainly to her Illinois cousin about eating raw hides and warned never to take unproven trail cutoffs. Hinge Question: Why did migrants in 1846 trust Lansford Hastings’ printed guidebook when Hastings himself had never taken wagons along that cutoff?",
-          "Source D": "Crossing to Oregon in 1853 while pregnant with her eighth child, Amelia Stewart Knight recorded fresh cholera graves, choking dust, and cooking over buffalo chips. Hinge Question: Why did families accept such lethal risks on the five-month Oregon Trail?",
-          "Source E": "Photographed during the decades-long construction of the granite Salt Lake Temple, early Salt Lake City displays wide planned streets and cooperative engineering. Hinge Question: How did centralized church authority give Mormon settlers an advantage over individualistic frontier towns?"
+          "Source A": "Writing in July 1845, Democratic journalist John L. O’Sullivan gave white expansionists a memorable slogan—\"Manifest Destiny\"—claiming Providence had chosen the United States to overspread the continent. Class Discussion: How did framing territorial expansion as God’s destiny shape white migrants’ attitudes toward Indigenous treaty boundaries?",
+          "Source B": "Rescued from Donner Pass in early 1847, thirteen-year-old Virginia Reed wrote plainly to her Illinois cousin about eating raw hides and warned never to take unproven trail cutoffs. Class Discussion: Why did migrants in 1846 trust Lansford Hastings’ printed guidebook when Hastings himself had never taken wagons along that cutoff?",
+          "Source C": "Photographed during the decades-long construction of the granite Salt Lake Temple, early Salt Lake City displays wide planned streets and cooperative engineering. Class Discussion: How did centralized church authority give Mormon settlers an advantage over individualistic frontier towns?",
+          "Source D": "Printed in New York around 1850, this commercial clipper card promised Forty-Niners fast sea passage around South America to San Francisco’s goldfields. Class Discussion: Who profited most reliably from the 1849 Gold Rush—individual pan-miners or the merchants and shipping lines supplying them?",
+          "Source E": "Crossing to Oregon in 1853 while pregnant with her eighth child, Amelia Stewart Knight recorded fresh cholera graves, choking dust, and cooking over buffalo chips. Class Discussion: Why did families accept such lethal risks on the five-month Oregon Trail?"
         }
       },
       "pair_share": {
@@ -3568,7 +3568,28 @@
         {
           "id": "aw_l3_source_d",
           "letter": "D",
-          "title": "Source D: Membership Certificate of the San Francisco Committee of Vigilance (June 1851)",
+          "title": "Source D: Constitution of the San Francisco Committee of Vigilance (9 June 1851)",
+          "text": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are hereunto attached do unite themselves into an association for the maintenance of the peace and good order of society... and no thief, burglar, incendiary, or assassin shall escape punishment.",
+          "content": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are hereunto attached do unite themselves into an association for the maintenance of the peace and good order of society... and no thief, burglar, incendiary, or assassin shall escape punishment.",
+          "provenance": "Opening articles of the Constitution of the Committee of Vigilance of San Francisco, signed 9 June 1851 (Public Domain).",
+          "citation": "San Francisco Committee of Vigilance Archives (1851).",
+          "question_badge": "Author’s Motive",
+          "question_type": "Author’s Motive",
+          "question": "How did the authors of Source D justify taking the law into their own hands in June 1851?",
+          "model_answer": "They argued that existing municipal courts and police had completely failed to protect life and property from arsonists and murderers, leaving citizens no choice but to unite to enforce punishment themselves.",
+          "context": "Adopted on 9 June 1851 just before the Committee hanged Australian ex-convict John Jenkins on Portsmouth Square.",
+          "source_context": "Adopted on 9 June 1851 just before the Committee hanged Australian ex-convict John Jenkins on Portsmouth Square.",
+          "teacher_notes": {
+            "source_context": "Adopted on 9 June 1851 just before the Committee hanged Australian ex-convict John Jenkins on Portsmouth Square. **Class Discussion:** Why did California’s state governor condemn this constitution as open rebellion even though many San Francisco shopkeepers cheered it?",
+            "hinge_question": "Why did California’s state governor condemn this constitution as open rebellion even though many San Francisco shopkeepers cheered it?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_3_sD.mp3",
+          "studio_voice_label": "Constitution of the San Francisc…"
+        },
+        {
+          "id": "aw_l3_source_e",
+          "letter": "E",
+          "title": "Source E: Membership Certificate of the San Francisco Committee of Vigilance (June 1851)",
           "image": "/images/american_west/l03_sD_vigilante_certificate.jpg",
           "src": "/images/american_west/l03_sD_vigilante_certificate.jpg",
           "source": "/images/american_west/l03_sD_vigilante_certificate.jpg",
@@ -3578,7 +3599,7 @@
           "citation": "California Historical Society Digital Collection.",
           "question_badge": "Propaganda & Legitimacy",
           "question_type": "Propaganda & Legitimacy",
-          "question": "Why did the San Francisco Vigilance Committee print formal certificates like Source D?",
+          "question": "Why did the San Francisco Vigilance Committee print formal certificates like Source E?",
           "model_answer": "By printing solemn certificates bearing civic symbols and an \"All-Seeing Eye\", San Francisco’s merchant vigilantes sought to present extralegal hangings as respectable, orderly public duty rather than lawless mob lynching.",
           "context": "Issued to the ~200 merchant members of the first San Francisco Vigilance Committee formed in June 1851.",
           "source_context": "Issued to the ~200 merchant members of the first San Francisco Vigilance Committee formed in June 1851.",
@@ -3586,27 +3607,6 @@
             "source_context": "Issued to the ~200 merchant members of the first San Francisco Vigilance Committee formed in June 1851. **Class Discussion:** Does giving an illegal vigilante organisation a formal badge and constitution make its hangings lawful?",
             "hinge_question": "Does giving an illegal vigilante organisation a formal badge and constitution make its hangings lawful?"
           }
-        },
-        {
-          "id": "aw_l3_source_e",
-          "letter": "E",
-          "title": "Source E: Constitution of the San Francisco Committee of Vigilance (9 June 1851)",
-          "text": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are hereunto attached do unite themselves into an association for the maintenance of the peace and good order of society... and no thief, burglar, incendiary, or assassin shall escape punishment.",
-          "content": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are hereunto attached do unite themselves into an association for the maintenance of the peace and good order of society... and no thief, burglar, incendiary, or assassin shall escape punishment.",
-          "provenance": "Opening articles of the Constitution of the Committee of Vigilance of San Francisco, signed 9 June 1851 (Public Domain).",
-          "citation": "San Francisco Committee of Vigilance Archives (1851).",
-          "question_badge": "Author’s Motive",
-          "question_type": "Author’s Motive",
-          "question": "How did the authors of Source E justify taking the law into their own hands in June 1851?",
-          "model_answer": "They argued that existing municipal courts and police had completely failed to protect life and property from arsonists and murderers, leaving citizens no choice but to unite to enforce punishment themselves.",
-          "context": "Adopted on 9 June 1851 just before the Committee hanged Australian ex-convict John Jenkins on Portsmouth Square.",
-          "source_context": "Adopted on 9 June 1851 just before the Committee hanged Australian ex-convict John Jenkins on Portsmouth Square.",
-          "teacher_notes": {
-            "source_context": "Adopted on 9 June 1851 just before the Committee hanged Australian ex-convict John Jenkins on Portsmouth Square. **Class Discussion:** Why did California’s state governor condemn this constitution as open rebellion even though many San Francisco shopkeepers cheered it?",
-            "hinge_question": "Why did California’s state governor condemn this constitution as open rebellion even though many San Francisco shopkeepers cheered it?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_3_sE.mp3",
-          "studio_voice_label": "Constitution of the San Francisc…"
         }
       ],
       "vocab": [
@@ -4285,8 +4285,8 @@
                 "phase": "Phase 2: Stages 4–5 & Vigilante Sources D–E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the 1851 Vigilance Certificate (Source D) and Constitution (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate the 1851 Vigilance Certificate (Source D) and Constitution (Source E)."
+                "activity": "Read Stages 4–5 and interrogate the 1851 Vigilance Certificate (Source E) and Constitution (Source D).",
+                "instruction": "Read Stages 4–5 and interrogate the 1851 Vigilance Certificate (Source E) and Constitution (Source D)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q1(a) & Q1(b) Consequence Drill (20 mins)",
@@ -4321,11 +4321,11 @@
         "send_adaptation": "Separate the three law-enforcement tiers visually: (1) Official (1 US Marshal, 3 Judges, County Sheriff), (2) Camp Self-Rule (Miners’ Court), and (3) Extralegal Force (Vigilance Committee).",
         "stretch_challenge": "Why did the October 1861 transcontinental telegraph help catch fugitives between cities yet still fail to end lawlessness across rural territories?",
         "source_context": {
-          "Source A": "Photographed in El Dorado County in 1848, prospectors shovel creek gravel through wooden sluice boxes along an unpoliced Sierra stream. Hinge Question: Why was a prospector’s claim far harder to protect legally than a fenced eastern farm?",
-          "Source B": "Writing from Rich Bar camp on the Feather River in 1852, Louise Clappe (\"Dame Shirley\") describes a two-hour hotel trial ending in thirty-nine lashes and banishment. Hinge Question: Would a newcomer or non-English-speaking miner stand any chance of an impartial verdict in such a crowd trial?",
-          "Source C": "In May 1852, literate San Francisco merchant Norman Asing challenged Governor Bigler publicly in the Daily Alta California over taxes and courtroom bans that left Chinese miners defenceless against white claim jumpers. Hinge Question: How does Source C prove that state law itself could manufacture frontier lawlessness?",
-          "Source D": "Engraved in June 1851 beneath an \"All-Seeing Eye\", this membership certificate legitimised the 200 businessmen of San Francisco’s first Vigilance Committee. Hinge Question: Why was visual respectability crucial to wealthy merchants hanging men in public squares?",
-          "Source E": "Signed on 9 June 1851, the Vigilance Committee Constitution declared existing courts incapable of protecting life and property. Hinge Question: At what point does citizen self-defence cross the line into treason against elected government?"
+          "Source A": "Photographed in El Dorado County in 1848, prospectors shovel creek gravel through wooden sluice boxes along an unpoliced Sierra stream. Class Discussion: Why was a prospector’s claim far harder to protect legally than a fenced eastern farm?",
+          "Source B": "Writing from Rich Bar camp on the Feather River in 1852, Louise Clappe (\"Dame Shirley\") describes a two-hour hotel trial ending in thirty-nine lashes and banishment. Class Discussion: Would a newcomer or non-English-speaking miner stand any chance of an impartial verdict in such a crowd trial?",
+          "Source C": "In May 1852, literate San Francisco merchant Norman Asing challenged Governor Bigler publicly in the Daily Alta California over taxes and courtroom bans that left Chinese miners defenceless against white claim jumpers. Class Discussion: How does Source C prove that state law itself could manufacture frontier lawlessness?",
+          "Source D": "Signed on 9 June 1851, the Vigilance Committee Constitution declared existing courts incapable of protecting life and property. Class Discussion: At what point does citizen self-defence cross the line into treason against elected government?",
+          "Source E": "Engraved in June 1851 beneath an \"All-Seeing Eye\", this membership certificate legitimised the 200 businessmen of San Francisco’s first Vigilance Committee. Class Discussion: Why was visual respectability crucial to wealthy merchants hanging men in public squares?"
         }
       },
       "pair_share": {
@@ -4954,7 +4954,50 @@
         {
           "id": "aw_l4_source_b",
           "letter": "B",
-          "title": "Source B: Articles 2, 5, and 7 of the First Fort Laramie Treaty (17 September 1851)",
+          "title": "Source B: Commissioner of Indian Affairs Luke Lea Advocating Reservations (November 1850)",
+          "text": "There should be assigned to each tribe, for a permanent home, a country adapted to agriculture, of limited extent and well-defined boundaries; within which all, with occasional exceptions, should be compelled constantly to remain until such time as their general improvement and habits of industry may safely admit them among our citizens.",
+          "content": "There should be assigned to each tribe, for a permanent home, a country adapted to agriculture, of limited extent and well-defined boundaries; within which all, with occasional exceptions, should be compelled constantly to remain until such time as their general improvement and habits of industry may safely admit them among our citizens.",
+          "provenance": "Annual Report of the Commissioner of Indian Affairs Luke Lea to Congress, 27 November 1850, preceding the February 1851 Indian Appropriations Act (Public Domain).",
+          "citation": "Annual Report of the Commissioner of Indian Affairs (1850 / NARA).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "What goal lay behind the reservation policy enacted in the February 1851 Indian Appropriations Act according to Source B?",
+          "model_answer": "Commissioner Lea aimed to confine each Indigenous nation within small, strictly bounded agricultural parcels so nomadic buffalo hunting ended, surplus land opened to white settlers, and Native families were forced to assimilate into Euro-American farming habits.",
+          "context": "Submitted to Congress three months before lawmakers voted $100,000 in the February 1851 Indian Appropriations Act.",
+          "source_context": "Submitted to Congress three months before lawmakers voted $100,000 in the February 1851 Indian Appropriations Act.",
+          "teacher_notes": {
+            "source_context": "Submitted to Congress three months before lawmakers voted $100,000 in the February 1851 Indian Appropriations Act. **Class Discussion:** Why was \"adapted to agriculture\" so misleading when reservations were repeatedly placed on the poorest, driest land?",
+            "hinge_question": "Why was \"adapted to agriculture\" so misleading when reservations were repeatedly placed on the poorest, driest land?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_4_sB.mp3",
+          "studio_voice_label": "Commissioner of Indian Affairs L…"
+        },
+        {
+          "id": "aw_l4_source_c",
+          "letter": "C",
+          "title": "Source C: Distribution of Government Agency Annuity Food Rations to Indigenous Families",
+          "image": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
+          "src": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
+          "source": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
+          "image_alt": "Archival photograph showing flour and potato annuity rations distributed to Indigenous women seated in a circle outside agency buildings",
+          "caption": "Distribution of government agency annuity food rations (flour and potatoes) outside Indian agency buildings (Digital Public Library of America / Public Domain).",
+          "provenance": "Archival photograph by Edward A. Bromley, White Earth Indian Agency (Hennepin County Library / DPLA / Public Domain).",
+          "citation": "Minnesota / Hennepin Digital Archive (Public Domain).",
+          "question_badge": "Consequence & Dependency",
+          "question_type": "Consequence & Dependency",
+          "question": "How does Source C illustrate the long-term consequence of replacing buffalo hunting grounds with treaty annuities?",
+          "model_answer": "Once hunting territories shrank and annuity goods replaced self-sufficient buffalo hunts, Indigenous families depended on government agents for flour and rations—giving officials power to withhold food whenever bands resisted.",
+          "context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies.",
+          "source_context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies.",
+          "teacher_notes": {
+            "source_context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies. **Class Discussion:** What happened in Minnesota in summer 1862 when promised federal annuity payments and food rations arrived late?",
+            "hinge_question": "What happened in Minnesota in summer 1862 when promised federal annuity payments and food rations arrived late?"
+          }
+        },
+        {
+          "id": "aw_l4_source_d",
+          "letter": "D",
+          "title": "Source D: Articles 2, 5, and 7 of the First Fort Laramie Treaty (17 September 1851)",
           "text": "Article 2: The aforesaid nations do hereby recognize the right of the United States Government to establish roads, military and other posts, within their respective territories.\nArticle 5: The aforesaid Indian nations do hereby recognize and acknowledge the following tracts of country as their respective territories...\nArticle 7: In consideration of the treaty stipulations, the United States bind themselves to deliver to the said Indian nations the sum of fifty thousand dollars per annum for the term of ten years [amended by the Senate from fifty years] in provisions, merchandise, domestic animals, and agricultural implements.",
           "content": "Article 2: The aforesaid nations do hereby recognize the right of the United States Government to establish roads, military and other posts, within their respective territories.\nArticle 5: The aforesaid Indian nations do hereby recognize and acknowledge the following tracts of country as their respective territories...\nArticle 7: In consideration of the treaty stipulations, the United States bind themselves to deliver to the said Indian nations the sum of fifty thousand dollars per annum for the term of ten years [amended by the Senate from fifty years] in provisions, merchandise, domestic animals, and agricultural implements.",
           "provenance": "Official text of the Treaty of Fort Laramie with the Sioux, Cheyenne, Arapaho, Crow, Assiniboine, Gros Ventre, Mandan, and Arikara, 17 September 1851 (Public Domain).",
@@ -4969,20 +5012,20 @@
             "source_context": "Signed at Horse Creek near Fort Laramie in September 1851 before the US Senate unilaterally cut the annuity term by 80%. **Class Discussion:** Why was Article 5—mapping fixed national territories—later used by Washington to buy or seize Plains land piece by piece?",
             "hinge_question": "Why was Article 5—mapping fixed national territories—later used by Washington to buy or seize Plains land piece by piece?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_4_sB.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_4_sD.mp3",
           "studio_voice_label": "Articles 2"
         },
         {
-          "id": "aw_l4_source_c",
-          "letter": "C",
-          "title": "Source C: Lakota Council Protest Over Appointing a Single \"Head Chief\" at Horse Creek (September 1851)",
+          "id": "aw_l4_source_e",
+          "letter": "E",
+          "title": "Source E: Lakota Council Protest Over Appointing a Single \"Head Chief\" at Horse Creek (September 1851)",
           "text": "You have split my land and I don’t like it. These lands once belonged to the Kiowas and the Crows, but we whipped these nations out of them, and in this we did what the white men do when they want the lands of the Indians... You ask us to name one chief for all the Sioux, yet we have many bands and no one man speaks for every lodge or warrior.",
           "content": "You have split my land and I don’t like it. These lands once belonged to the Kiowas and the Crows, but we whipped these nations out of them, and in this we did what the white men do when they want the lands of the Indians... You ask us to name one chief for all the Sioux, yet we have many bands and no one man speaks for every lodge or warrior.",
           "provenance": "Recorded Lakota council statement (attributed to Black Hawk / Conquering Bear’s council discussions) to Commissioner David D. Mitchell at Horse Creek, September 1851 (Public Domain council minutes).",
           "citation": "Horse Creek Treaty Council Proceedings, September 1851 (Missouri Republican / NARA).",
           "question_badge": "Indigenous Perspective",
           "question_type": "Indigenous Perspective",
-          "question": "What two fundamental flaws in US treaty-making did Lakota speakers identify at Horse Creek in Source C?",
+          "question": "What two fundamental flaws in US treaty-making did Lakota speakers identify at Horse Creek in Source E?",
           "model_answer": "First, fixed map boundaries froze fluid hunting grounds won and shared across bands; second, insisting on a single \"head chief\" ignored consensus band governance in which no individual could command every lodge or warrior society.",
           "context": "Commissioner David Mitchell appointed Conquering Bear \"head chief\" of the Lakota so Washington had one person to hold legally accountable.",
           "source_context": "Commissioner David Mitchell appointed Conquering Bear \"head chief\" of the Lakota so Washington had one person to hold legally accountable.",
@@ -4990,51 +5033,8 @@
             "source_context": "Commissioner David Mitchell appointed Conquering Bear \"head chief\" of the Lakota so Washington had one person to hold legally accountable. **Class Discussion:** How did Conquering Bear’s appointment directly contribute to tragedy during the 1854 Grattan dispute over a stray Mormon cow?",
             "hinge_question": "How did Conquering Bear’s appointment directly contribute to tragedy during the 1854 Grattan dispute over a stray Mormon cow?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_4_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_4_sE.mp3",
           "studio_voice_label": "Lakota Council Protest Over Appo…"
-        },
-        {
-          "id": "aw_l4_source_d",
-          "letter": "D",
-          "title": "Source D: Commissioner of Indian Affairs Luke Lea Advocating Reservations (November 1850)",
-          "text": "There should be assigned to each tribe, for a permanent home, a country adapted to agriculture, of limited extent and well-defined boundaries; within which all, with occasional exceptions, should be compelled constantly to remain until such time as their general improvement and habits of industry may safely admit them among our citizens.",
-          "content": "There should be assigned to each tribe, for a permanent home, a country adapted to agriculture, of limited extent and well-defined boundaries; within which all, with occasional exceptions, should be compelled constantly to remain until such time as their general improvement and habits of industry may safely admit them among our citizens.",
-          "provenance": "Annual Report of the Commissioner of Indian Affairs Luke Lea to Congress, 27 November 1850, preceding the February 1851 Indian Appropriations Act (Public Domain).",
-          "citation": "Annual Report of the Commissioner of Indian Affairs (1850 / NARA).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "What goal lay behind the reservation policy enacted in the February 1851 Indian Appropriations Act according to Source D?",
-          "model_answer": "Commissioner Lea aimed to confine each Indigenous nation within small, strictly bounded agricultural parcels so nomadic buffalo hunting ended, surplus land opened to white settlers, and Native families were forced to assimilate into Euro-American farming habits.",
-          "context": "Submitted to Congress three months before lawmakers voted $100,000 in the February 1851 Indian Appropriations Act.",
-          "source_context": "Submitted to Congress three months before lawmakers voted $100,000 in the February 1851 Indian Appropriations Act.",
-          "teacher_notes": {
-            "source_context": "Submitted to Congress three months before lawmakers voted $100,000 in the February 1851 Indian Appropriations Act. **Class Discussion:** Why was \"adapted to agriculture\" so misleading when reservations were repeatedly placed on the poorest, driest land?",
-            "hinge_question": "Why was \"adapted to agriculture\" so misleading when reservations were repeatedly placed on the poorest, driest land?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_4_sD.mp3",
-          "studio_voice_label": "Commissioner of Indian Affairs L…"
-        },
-        {
-          "id": "aw_l4_source_e",
-          "letter": "E",
-          "title": "Source E: Distribution of Government Agency Annuity Food Rations to Indigenous Families",
-          "image": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
-          "src": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
-          "source": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
-          "image_alt": "Archival photograph showing flour and potato annuity rations distributed to Indigenous women seated in a circle outside agency buildings",
-          "caption": "Distribution of government agency annuity food rations (flour and potatoes) outside Indian agency buildings (Digital Public Library of America / Public Domain).",
-          "provenance": "Archival photograph by Edward A. Bromley, White Earth Indian Agency (Hennepin County Library / DPLA / Public Domain).",
-          "citation": "Minnesota / Hennepin Digital Archive (Public Domain).",
-          "question_badge": "Consequence & Dependency",
-          "question_type": "Consequence & Dependency",
-          "question": "How does Source E illustrate the long-term consequence of replacing buffalo hunting grounds with treaty annuities?",
-          "model_answer": "Once hunting territories shrank and annuity goods replaced self-sufficient buffalo hunts, Indigenous families depended on government agents for flour and rations—giving officials power to withhold food whenever bands resisted.",
-          "context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies.",
-          "source_context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies.",
-          "teacher_notes": {
-            "source_context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies. **Class Discussion:** What happened in Minnesota in summer 1862 when promised federal annuity payments and food rations arrived late?",
-            "hinge_question": "What happened in Minnesota in summer 1862 when promised federal annuity payments and food rations arrived late?"
-          }
         }
       ],
       "vocab": [
@@ -5818,8 +5818,8 @@
                 "phase": "Phase 4: Statutory Source Check A & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare the 1834 Intercourse Act (Source A) against Commissioner Lea’s 1850 report (Source D).",
-                "instruction": "Compare the 1834 Intercourse Act (Source A) against Commissioner Lea’s 1850 report (Source D)."
+                "activity": "Compare the 1834 Intercourse Act (Source A) against Commissioner Lea’s 1850 report (Source B).",
+                "instruction": "Compare the 1834 Intercourse Act (Source A) against Commissioner Lea’s 1850 report (Source B)."
               }
             ]
           },
@@ -5838,8 +5838,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources B, C & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate Treaty Articles 2/5/7 (Source B), Horse Creek protest (Source C), and Rations (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate Treaty Articles 2/5/7 (Source B), Horse Creek protest (Source C), and Rations (Source E)."
+                "activity": "Read Stages 4–5 and interrogate Treaty Articles 2/5/7 (Source D), Horse Creek protest (Source E), and Rations (Source C).",
+                "instruction": "Read Stages 4–5 and interrogate Treaty Articles 2/5/7 (Source D), Horse Creek protest (Source E), and Rations (Source C)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -5874,11 +5874,11 @@
         "send_adaptation": "Use a side-by-side T-chart contrasting Feb 1851 Appropriations Act ($100k, Reservations) vs Sept 1851 Fort Laramie Treaty (Safe Passage, Forts, Mapped Borders, $50k Annuities).",
         "stretch_challenge": "Was the collapse of the 1851 Fort Laramie Treaty inevitable because of cultural misunderstanding over \"head chiefs\", or avoidable had Washington enforced its own pledge to keep white prospectors out of Colorado in 1858–59?",
         "source_context": {
-          "Source A": "Enacted in June 1834, the Indian Trade and Intercourse Act legally barred white settlement west of Missouri and Arkansas without federal licence. Hinge Question: Why did Washington abandon enforcing this border within fifteen years instead of rerouting migrants by sea?",
-          "Source B": "Signed on 17 September 1851 near Fort Laramie, Articles 2, 5, and 7 granted US roads and forts, mapped tribal borders, and promised $50,000 annuities (amended by the Senate from 50 to 10 years). Hinge Question: Why did unilateral Senate amendment from fifty years to ten destroy Indigenous trust in written US treaties?",
-          "Source C": "Recorded at Horse Creek in September 1851, Lakota leaders warned Commissioner Mitchell that splitting hunting grounds on paper and naming one \"head chief\" contradicted Plains band reality. Hinge Question: Why did US officials insist on appointing a single head chief even after Lakota elders explained it could not work?",
-          "Source D": "Reporting to Congress in November 1850, Commissioner Luke Lea urged confining Native nations onto small agricultural parcels until assimilated. Hinge Question: How did humanitarian language about \"improvement\" mask land dispossession?",
-          "Source E": "Photographed outside an Indian agency, families queue for flour and potato rations distributed by officials. Hinge Question: How did ration distribution shift power from warrior societies and women to white government agents?"
+          "Source A": "Enacted in June 1834, the Indian Trade and Intercourse Act legally barred white settlement west of Missouri and Arkansas without federal licence. Class Discussion: Why did Washington abandon enforcing this border within fifteen years instead of rerouting migrants by sea?",
+          "Source B": "Reporting to Congress in November 1850, Commissioner Luke Lea urged confining Native nations onto small agricultural parcels until assimilated. Class Discussion: How did humanitarian language about \"improvement\" mask land dispossession?",
+          "Source C": "Photographed outside an Indian agency, families queue for flour and potato rations distributed by officials. Class Discussion: How did ration distribution shift power from warrior societies and women to white government agents?",
+          "Source D": "Signed on 17 September 1851 near Fort Laramie, Articles 2, 5, and 7 granted US roads and forts, mapped tribal borders, and promised $50,000 annuities (amended by the Senate from 50 to 10 years). Class Discussion: Why did unilateral Senate amendment from fifty years to ten destroy Indigenous trust in written US treaties?",
+          "Source E": "Recorded at Horse Creek in September 1851, Lakota leaders warned Commissioner Mitchell that splitting hunting grounds on paper and naming one \"head chief\" contradicted Plains band reality. Class Discussion: Why did US officials insist on appointing a single head chief even after Lakota elders explained it could not work?"
         }
       },
       "pair_share": {
@@ -7230,11 +7230,11 @@
         "send_adaptation": "Use the 3-tab Problem -> Solution Matrix so learners pair each KT 1 obstacle (Sod, Drought, No Wood) directly with its KT 2 fix (Steel Plough, Windmill/Dry Farming, Barbed Wire/Sod House).",
         "stretch_challenge": "Why did the Civil War secession of Southern slave states in 1861 suddenly unlock both the Homestead Act and Pacific Railroad Act in 1862 after years of Congressional deadlock?",
         "source_context": {
-          "Source A": "Signed by Abraham Lincoln on 1 July 1862, the Pacific Railroad Act committed federal loans and vast public land grants to bind California to the Union during the Civil War. Hinge Question: Whose ancestral homelands supplied the \"public land\" handed to the Union Pacific and Central Pacific?",
-          "Source B": "Enacted on 20 May 1862, the Homestead Act promised 160 acres to adult citizens, women heads of household, and intending immigrants who farmed five years. Hinge Question: Why was start-up capital (~$800–$1,000 for oxen, plough, seed, and wagon) a hidden barrier for poor eastern factory workers?",
-          "Source C": "Writing home to Indiana in June 1873 from Fillmore County, Nebraska, Mattie Oblinger describes two-foot sod walls, muddy roof leaks, hay fuel, and shared steel ploughs. Hinge Question: What does Mattie Oblinger’s letter reveal about women’s unpaid domestic labour on Plains homesteads?",
-          "Source D": "Granted on 24 November 1874, Joseph Glidden’s Patent No. 157,124 locked sharp wire barbs onto a double-twisted steel strand. Hinge Question: Why has barbed wire been called \"the invention that tamed the West—and ended the open range\"?",
-          "Source E": "Circulated in 1870 by the Union Pacific Land Department, this handbill promised European buyers \"abundant water\" and \"mild climate\" in Nebraska on ten-year credit. Hinge Question: How does identifying the author’s financial motive expose the unreliability of Source E’s climate claims?"
+          "Source A": "Signed by Abraham Lincoln on 1 July 1862, the Pacific Railroad Act committed federal loans and vast public land grants to bind California to the Union during the Civil War. Class Discussion: Whose ancestral homelands supplied the \"public land\" handed to the Union Pacific and Central Pacific?",
+          "Source B": "Enacted on 20 May 1862, the Homestead Act promised 160 acres to adult citizens, women heads of household, and intending immigrants who farmed five years. Class Discussion: Why was start-up capital (~$800–$1,000 for oxen, plough, seed, and wagon) a hidden barrier for poor eastern factory workers?",
+          "Source C": "Writing home to Indiana in June 1873 from Fillmore County, Nebraska, Mattie Oblinger describes two-foot sod walls, muddy roof leaks, hay fuel, and shared steel ploughs. Class Discussion: What does Mattie Oblinger’s letter reveal about women’s unpaid domestic labour on Plains homesteads?",
+          "Source D": "Granted on 24 November 1874, Joseph Glidden’s Patent No. 157,124 locked sharp wire barbs onto a double-twisted steel strand. Class Discussion: Why has barbed wire been called \"the invention that tamed the West—and ended the open range\"?",
+          "Source E": "Circulated in 1870 by the Union Pacific Land Department, this handbill promised European buyers \"abundant water\" and \"mild climate\" in Nebraska on ten-year credit. Class Discussion: How does identifying the author’s financial motive expose the unreliability of Source E’s climate claims?"
         }
       },
       "pair_share": {
@@ -7833,14 +7833,36 @@
         {
           "id": "aw_l6_source_a",
           "letter": "A",
-          "title": "Source A: Joseph G. McCoy on Transforming Abilene Into the First Cow Town (1874)",
+          "title": "Source A: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
+          "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "src": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "source": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "image_alt": "Full-length archival studio portrait of African American cowboy Nat Love holding a Winchester rifle, coiled lariat rope, revolver belt, and leather chaps",
+          "caption": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain).",
+          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
+          "citation": "UC San Diego Special Collections (Public Domain).",
+          "question_badge": "Multi-Perspective Evidence",
+          "question_type": "Multi-Perspective Evidence",
+          "question": "How does Source A challenge later 20th-century Hollywood films about who worked as cowboys in the American West?",
+          "model_answer": "Source A provides authentic photographic proof that formerly enslaved African Americans like Nat Love—who made up roughly one in four trail cowboys alongside Mexican vaqueros—were skilled ropers and riders at the heart of the cattle industry.",
+          "context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
+          "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
+          "teacher_notes": {
+            "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota. **Class Discussion:** Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?",
+            "hinge_question": "Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?"
+          }
+        },
+        {
+          "id": "aw_l6_source_b",
+          "letter": "B",
+          "title": "Source B: Joseph G. McCoy on Transforming Abilene Into the First Cow Town (1874)",
           "text": "In 1867 Abilene was a very small, dead place, consisting of about one dozen log huts, low, small, rude affairs, four-fifths of which were covered with dirt for roofing... Yet it lay west of the settled counties, possessed abundant grass and water, and stood upon the Kansas Pacific track. Within sixty days lumber arrived from Missouri, stockyards for three thousand head rose beside the rails, and on the fifth of September the first train of twenty cars steamed east for Chicago.",
           "content": "In 1867 Abilene was a very small, dead place, consisting of about one dozen log huts, low, small, rude affairs, four-fifths of which were covered with dirt for roofing... Yet it lay west of the settled counties, possessed abundant grass and water, and stood upon the Kansas Pacific track. Within sixty days lumber arrived from Missouri, stockyards for three thousand head rose beside the rails, and on the fifth of September the first train of twenty cars steamed east for Chicago.",
           "provenance": "Joseph G. McCoy, Historic Sketches of the Cattle Trade of the West and Southwest (Kansas City, 1874, Public Domain).",
           "citation": "Joseph G. McCoy, Historic Sketches of the Cattle Trade (1874).",
           "question_badge": "Entrepreneurial Role",
           "question_type": "Entrepreneurial Role",
-          "question": "According to Source A, which geographic and transport advantages led Joseph McCoy to choose Abilene in 1867?",
+          "question": "According to Source B, which geographic and transport advantages led Joseph McCoy to choose Abilene in 1867?",
           "model_answer": "Abilene sat on the Kansas Pacific Railroad for direct rail shipment to Chicago, possessed ample water and grazing for waiting herds, and Crucially lay west of settled eastern Kansas farms so Texas Longhorns bypassed quarantine bans.",
           "context": "Written in 1874 by Joseph McCoy himself to chronicle the rise of the Kansas cattle trade.",
           "source_context": "Written in 1874 by Joseph McCoy himself to chronicle the rise of the Kansas cattle trade.",
@@ -7848,13 +7870,13 @@
             "source_context": "Written in 1874 by Joseph McCoy himself to chronicle the rise of the Kansas cattle trade. **Class Discussion:** Why should historians bear in mind McCoy’s pride in self-promotion when evaluating other factors—like railroads and Goodnight—in the cattle boom?",
             "hinge_question": "Why should historians bear in mind McCoy’s pride in self-promotion when evaluating other factors—like railroads and Goodnight—in the cattle boom?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sA.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_6_sB.mp3",
           "studio_voice_label": "Joseph G. McCoy on Transforming…"
         },
         {
-          "id": "aw_l6_source_d",
-          "letter": "D",
-          "title": "Source B: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
+          "id": "aw_l6_source_c",
+          "letter": "C",
+          "title": "Source C: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
           "text": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
           "content": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
           "provenance": "Adapted from Rocky Mountain News / Colorado livestock obituary report on John Wesley Iliff, February 1878 (Public Domain).",
@@ -7869,13 +7891,13 @@
             "source_context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune. **Class Discussion:** Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?",
             "hinge_question": "Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sD.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_6_sC.mp3",
           "studio_voice_label": "Colorado Newspaper Tribute to Jo…"
         },
         {
-          "id": "aw_l6_source_c",
-          "letter": "C",
-          "title": "Source C: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
+          "id": "aw_l6_source_d",
+          "letter": "D",
+          "title": "Source D: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
           "text": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed beneath eight thousand hooves. Mounted on my fastest night-horse, we galloped at the lead flank firing revolvers in the rain until we turned the leaders into a mill.",
           "content": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed beneath eight thousand hooves. Mounted on my fastest night-horse, we galloped at the lead flank firing revolvers in the rain until we turned the leaders into a mill.",
           "provenance": "Adapted from Nat Love, The Life and Adventures of Nat Love, Better Known in the Cattle Country as \"Deadwood Dick\" (Los Angeles, 1907, Public Domain).",
@@ -7890,30 +7912,8 @@
             "source_context": "Published by Nat Love in 1907 after railroads finally ended the open-range trail era. **Class Discussion:** Why did cowboys earn higher comradeship and less day-to-day segregation on dangerous trail drives than in many eastern towns?",
             "hinge_question": "Why did cowboys earn higher comradeship and less day-to-day segregation on dangerous trail drives than in many eastern towns?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_6_sD.mp3",
           "studio_voice_label": "Nat Love’s Memoir of a Midnight…"
-        },
-        {
-          "id": "aw_l6_source_b",
-          "letter": "B",
-          "title": "Source D: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
-          "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "src": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "source": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "image_alt": "Full-length archival studio portrait of African American cowboy Nat Love holding a Winchester rifle, coiled lariat rope, revolver belt, and leather chaps",
-          "caption": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain).",
-          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
-          "citation": "UC San Diego Special Collections (Public Domain).",
-          "question_badge": "Multi-Perspective Evidence",
-          "question_type": "Multi-Perspective Evidence",
-          "question": "How does Source B challenge later 20th-century Hollywood films about who worked as cowboys in the American West?",
-          "model_answer": "Source B provides authentic photographic proof that formerly enslaved African Americans like Nat Love—who made up roughly one in four trail cowboys alongside Mexican vaqueros—were skilled ropers and riders at the heart of the cattle industry.",
-          "context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
-          "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
-          "teacher_notes": {
-            "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota. **Class Discussion:** Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?",
-            "hinge_question": "Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?"
-          }
         },
         {
           "id": "aw_l6_source_e",
@@ -8599,8 +8599,8 @@
                 "phase": "Phase 4: Source Check A & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source B).",
-                "instruction": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source B)."
+                "activity": "Cross-reference McCoy on Abilene (Source B) with Iliff’s South Platte monopoly (Source A).",
+                "instruction": "Cross-reference McCoy on Abilene (Source B) with Iliff’s South Platte monopoly (Source A)."
               }
             ]
           },
@@ -8655,11 +8655,11 @@
         "send_adaptation": "Use the 3-tab Cattle Pioneers Dossier so pupils anchor one distinct geographical achievement per individual before tackling the 8-mark narrative.",
         "stretch_challenge": "How was the rise of northern open-range cattle ranching directly tied to US government reservation contracts and the destruction of Indigenous buffalo herds?",
         "source_context": {
-          "Source A": "Published in 1874 by Joseph G. McCoy, this account recalls transforming twelve mud-roofed huts at Abilene into a 3,000-head railhead within sixty days in summer 1867. Hinge Question: Why did Abilene’s boom as a cow town last only five years (1867–72) before shifting west to Ellsworth and Dodge City?",
-          "Source B": "Photographed with his coiled lariat, chaps, and Winchester rifle, formerly enslaved Tennessee-born cowboy Nat Love worked twenty years on western trails. Hinge Question: Why did western cattle trails offer newly emancipated Black men opportunities rarely available under Southern sharecropping?",
-          "Source C": "In his 1907 memoir, Nat Love describes firing revolvers in blinding rain to turn 2,000 stampeding Longhorns into a circle before riders were trampled. Hinge Question: How does Source C contrast with romanticised dime-novel myths of glamorous, effortless cowboy life?",
-          "Source D": "This 1878 Colorado report explains how John Iliff legally bought ~15,000 acres along riverbanks to monopolise 600,000 acres of surrounding public domain. Hinge Question: Was Iliff breaking federal land law—or exploiting a loophole in how 160-acre plots worked on dry plains?",
-          "Source E": "Used on Montana’s Grant-Kohrs Ranch, wrought-iron brands marked calves during spring and autumn roundups across unfenced public grassland. Hinge Question: Why did disputes over unbranded \"maverick\" calves become so explosive between big cattle barons and small ranchers?"
+          "Source A": "Photographed with his coiled lariat, chaps, and Winchester rifle, formerly enslaved Tennessee-born cowboy Nat Love worked twenty years on western trails. Class Discussion: Why did western cattle trails offer newly emancipated Black men opportunities rarely available under Southern sharecropping?",
+          "Source B": "Published in 1874 by Joseph G. McCoy, this account recalls transforming twelve mud-roofed huts at Abilene into a 3,000-head railhead within sixty days in summer 1867. Class Discussion: Why did Abilene’s boom as a cow town last only five years (1867–72) before shifting west to Ellsworth and Dodge City?",
+          "Source C": "This 1878 Colorado report explains how John Iliff legally bought ~15,000 acres along riverbanks to monopolise 600,000 acres of surrounding public domain. Class Discussion: Was Iliff breaking federal land law—or exploiting a loophole in how 160-acre plots worked on dry plains?",
+          "Source D": "In his 1907 memoir, Nat Love describes firing revolvers in blinding rain to turn 2,000 stampeding Longhorns into a circle before riders were trampled. Class Discussion: How does Source D contrast with romanticised dime-novel myths of glamorous, effortless cowboy life?",
+          "Source E": "Used on Montana’s Grant-Kohrs Ranch, wrought-iron brands marked calves during spring and autumn roundups across unfenced public grassland. Class Discussion: Why did disputes over unbranded \"maverick\" calves become so explosive between big cattle barons and small ranchers?"
         }
       },
       "pair_share": {
@@ -10143,11 +10143,11 @@
         "send_adaptation": "Use the 4-tab Law-Officer Comparison Deck so pupils compare Smith, Hickok, Pinkertons, and Bass Reeves side-by-side on one screen.",
         "stretch_challenge": "Why did Dodge City keep its lucrative saloon trade running for ten years (1875–85) whereas Abilene shut cattle drives down after just five years?",
         "source_context": {
-          "Source A": "Posted across Abilene in May 1870 by Mayor Joseph McCoy and enforced by Marshal Thomas Smith, this municipal ordinance required drovers to hand in revolvers at hotels and stables. Hinge Question: Why did saloon owners initially resist gun bans until Smith proved peaceful streets actually increased town business?",
-          "Source B": "In December 1871, Abilene’s town council discharged Wild Bill Hickok and bowed to Dickinson County farmers demanding an end to Texas cattle drives. Hinge Question: How does Source B illustrate the triumph of permanent homesteader voters over transient cattle profits?",
-          "Source C": "Published in 1874 by Allan Pinkerton, this extract advertises how telegraph-linked national detectives solved cross-state train robberies that baffled county sheriffs. Hinge Question: What danger arose when private corporations hired armed detective armies accountable to shareholders rather than voters?",
-          "Source D": "Born enslaved in 1838, US Deputy Marshal Bass Reeves policed 190,000 square kilometres of Indian Territory for thirty-two years, arresting over 3,000 felons. Hinge Question: Why did Bass Reeves’ fluency in Creek, Cherokee, and Seminole make him uniquely effective across Indian Territory?",
-          "Source E": "Opening federal court at Fort Smith in May 1875, Judge Isaac Parker vowed that US law would reach every outlaw refuge west of Arkansas. Hinge Question: Why was federal authority essential in territories that had not yet qualified for statehood?"
+          "Source A": "Posted across Abilene in May 1870 by Mayor Joseph McCoy and enforced by Marshal Thomas Smith, this municipal ordinance required drovers to hand in revolvers at hotels and stables. Class Discussion: Why did saloon owners initially resist gun bans until Smith proved peaceful streets actually increased town business?",
+          "Source B": "In December 1871, Abilene’s town council discharged Wild Bill Hickok and bowed to Dickinson County farmers demanding an end to Texas cattle drives. Class Discussion: How does Source B illustrate the triumph of permanent homesteader voters over transient cattle profits?",
+          "Source C": "Published in 1874 by Allan Pinkerton, this extract advertises how telegraph-linked national detectives solved cross-state train robberies that baffled county sheriffs. Class Discussion: What danger arose when private corporations hired armed detective armies accountable to shareholders rather than voters?",
+          "Source D": "Born enslaved in 1838, US Deputy Marshal Bass Reeves policed 190,000 square kilometres of Indian Territory for thirty-two years, arresting over 3,000 felons. Class Discussion: Why did Bass Reeves’ fluency in Creek, Cherokee, and Seminole make him uniquely effective across Indian Territory?",
+          "Source E": "Opening federal court at Fort Smith in May 1875, Judge Isaac Parker vowed that US law would reach every outlaw refuge west of Arkansas. Class Discussion: Why was federal authority essential in territories that had not yet qualified for statehood?"
         }
       },
       "pair_share": {
@@ -10374,7 +10374,7 @@
       "unitId": "american_west",
       "banner": {
         "image": "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
-        "caption": "The Dodge City Peace Commission photographed by Camillus S. Fly in June 1883, including Luke Short, Bat Masterson (standing right), Charlie Bassett, and Wyatt Earp (seated second from left).",
+        "caption": "The Dodge City Peace Commission photographed by Charles A. Conkling in June 1883, including Luke Short, Bat Masterson (standing right), Charlie Bassett, and Wyatt Earp (seated second from left).",
         "position": "center 26%"
       },
       "banner_image": "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
@@ -10802,45 +10802,44 @@
         {
           "id": "aw_l8_source_a",
           "letter": "A",
-          "title": "Source A: Chief Little Crow (*Taoyateduta*)’s Speech on the Eve of the Dakota Uprising (18 August 1862)",
+          "title": "Source A: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
+          "text": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
+          "content": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
+          "provenance": "Verbatim report of Oglala Lakota chief Red Cloud’s public address at Cooper Union, New York, New York Times, 17 July 1870 (Public Domain).",
+          "citation": "The New York Times, 17 July 1870 (Cooper Union Transcript).",
+          "question_badge": "Indigenous Diplomacy",
+          "question_type": "Indigenous Diplomacy",
+          "question": "Why did Red Cloud travel to New York in July 1870 to address thousands of eastern citizens directly in Source A?",
+          "model_answer": "Discovering that written English clauses in the 1868 Fort Laramie Treaty restricted trading and Platte hunting in ways never explained orally, Red Cloud bypassed frontier generals and appealed directly to eastern public conscience to protect Lakota treaty rights and the Black Hills.",
+          "context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
+          "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
+          "teacher_notes": {
+            "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier. **Class Discussion:** What does Source A prove about continuity in US treaty-translation problems between 1851 and 1868?",
+            "hinge_question": "What does Source A prove about continuity in US treaty-translation problems between 1851 and 1868?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_8_sA.mp3",
+          "studio_voice_label": "Chief Red Cloud’s Speech at Coop…"
+        },
+        {
+          "id": "aw_l8_source_b",
+          "letter": "B",
+          "title": "Source B: Chief Little Crow (*Taoyateduta*)’s Speech on the Eve of the Dakota Uprising (18 August 1862)",
           "text": "Taoyateduta is not a coward, and he is not a fool! Braves, you are like little children: you know not what you are doing. You are full of the white man’s devil-water; you see only the blue coats on the prairie and forget that the white men are like the locusts when they fly so thick that the whole sky is a snowstorm... Yes, they fight among themselves away south, yet against us they are one. Kill one, two, ten, and ten times ten will come to kill you. Yet you have spilled blood—and Taoyateduta will die with you.",
           "content": "Taoyateduta is not a coward, and he is not a fool! Braves, you are like little children: you know not what you are doing. You are full of the white man’s devil-water; you see only the blue coats on the prairie and forget that the white men are like the locusts when they fly so thick that the whole sky is a snowstorm... Yes, they fight among themselves away south, yet against us they are one. Kill one, two, ten, and ten times ten will come to kill you. Yet you have spilled blood—and Taoyateduta will die with you.",
           "provenance": "Recorded recollection of Chief Little Crow’s midnight speech at Lower Sioux Agency, Minnesota, 18 August 1862, preserved by his son Wowinapa (Minnesota Historical Society / Public Domain).",
           "citation": "Minnesota Historical Society Collections (Wowinapa Testimony).",
           "question_badge": "Indigenous Leadership Dilemma",
           "question_type": "Indigenous Leadership Dilemma",
-          "question": "What tragic dilemma facing Chief Little Crow is revealed in Source A?",
+          "question": "What tragic dilemma facing Chief Little Crow is revealed in Source B?",
           "model_answer": "Having visited Washington in 1858, Little Crow knew full well that America’s huge population and industrial power (\"like the locusts\") made military victory impossible even during the Civil War—yet once starving young hunters had killed settlers, honour bound him to stand and suffer alongside his people.",
           "context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid.",
           "source_context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid.",
           "teacher_notes": {
-            "source_context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid. **Class Discussion:** How does Source A overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?",
-            "hinge_question": "How does Source A overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?"
+            "source_context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid. **Class Discussion:** How does Source B overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?",
+            "hinge_question": "How does Source B overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_8_sA.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_8_sB.mp3",
           "studio_voice_label": "Chief Little Crow (*Taoyateduta*…"
-        },
-        {
-          "id": "aw_l8_source_b",
-          "letter": "B",
-          "title": "Source B: Reference Map: The Great Sioux Reservation Established Under the Second Fort Laramie Treaty (1868)",
-          "image": "/images/american_west/l08_sB_great_sioux_reservation_map_1868.png",
-          "src": "/images/american_west/l08_sB_great_sioux_reservation_map_1868.png",
-          "source": "/images/american_west/l08_sB_great_sioux_reservation_map_1868.png",
-          "image_alt": "Reference map showing the boundaries of the 1868 Great Sioux Reservation across western South Dakota plus unceded hunting grounds in Wyoming and Montana",
-          "caption": "Reference Map: Boundaries of the Great Sioux Reservation (including sacred Pahá Sápa / Black Hills) and unceded Powder River hunting territory agreed in the 1868 Second Fort Laramie Treaty (CC BY-SA 2.5).",
-          "provenance": "Cartographic treaty boundary map compiled from US National Atlas and 1868 Treaty Articles 2, 11 & 16 (Wikimedia Commons / Kmusser).",
-          "citation": "National Atlas / 1868 Fort Laramie Treaty Boundaries.",
-          "question_badge": "Cartographic Evidence",
-          "question_type": "Cartographic Evidence",
-          "question": "How does Reference Map Source B show both the scale of Red Cloud’s 1868 victory and the division it caused among the Lakota?",
-          "model_answer": "Source B shows the US abandoning Bozeman forts in unceded Powder River country and guaranteeing all of western South Dakota—including Pahá Sápa—exclusively to the Sioux, yet confining permanent agency life inside reservation borders led Sitting Bull and Crazy Horse to reject signing.",
-          "context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men.",
-          "source_context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men.",
-          "teacher_notes": {
-            "source_context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men. **Class Discussion:** Why did Washington violate its own three-quarters male-consent rule after 1876 to seize Pahá Sápa?",
-            "hinge_question": "Why did Washington violate its own three-quarters male-consent rule after 1876 to seize Pahá Sápa?"
-          }
         },
         {
           "id": "aw_l8_source_c",
@@ -10866,23 +10865,24 @@
         {
           "id": "aw_l8_source_d",
           "letter": "D",
-          "title": "Source D: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
-          "text": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
-          "content": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
-          "provenance": "Verbatim report of Oglala Lakota chief Red Cloud’s public address at Cooper Union, New York, New York Times, 17 July 1870 (Public Domain).",
-          "citation": "The New York Times, 17 July 1870 (Cooper Union Transcript).",
-          "question_badge": "Indigenous Diplomacy",
-          "question_type": "Indigenous Diplomacy",
-          "question": "Why did Red Cloud travel to New York in July 1870 to address thousands of eastern citizens directly in Source D?",
-          "model_answer": "Discovering that written English clauses in the 1868 Fort Laramie Treaty restricted trading and Platte hunting in ways never explained orally, Red Cloud bypassed frontier generals and appealed directly to eastern public conscience to protect Lakota treaty rights and the Black Hills.",
-          "context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
-          "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
+          "title": "Source D: Reference Map: The Great Sioux Reservation Established Under the Second Fort Laramie Treaty (1868)",
+          "image": "/images/american_west/l08_sB_great_sioux_reservation_map_1868.png",
+          "src": "/images/american_west/l08_sB_great_sioux_reservation_map_1868.png",
+          "source": "/images/american_west/l08_sB_great_sioux_reservation_map_1868.png",
+          "image_alt": "Reference map showing the 1868 Great Sioux Reservation across western South Dakota alongside Unceded Territory in Wyoming and Montana and the South Hunting Grounds in Nebraska",
+          "caption": "Reference Map: Boundaries of the Great Sioux Reservation (encompassing sacred Pahá Sápa / Black Hills), Unceded Territory across Wyoming and Montana, and South Hunting Grounds agreed in the 1868 Second Fort Laramie Treaty (Carl Sack, CC BY 4.0).",
+          "provenance": "Cartographic treaty boundary map compiled from USGS / Natural Earth and 1868 Fort Laramie Treaty boundaries (Carl Sack, Wikimedia Commons, CC BY 4.0).",
+          "citation": "Carl Sack / 1868 Fort Laramie Treaty Boundaries (CC BY 4.0).",
+          "question_badge": "Cartographic Evidence",
+          "question_type": "Cartographic Evidence",
+          "question": "How does Reference Map Source D show both the scale of Red Cloud’s 1868 victory and the division it caused among the Lakota?",
+          "model_answer": "Source D maps both the Great Sioux Reservation across western South Dakota—including Pahá Sápa—and the vast Unceded Territory stretching across Wyoming, Montana, and Nebraska where the US agreed to abandon Bozeman Trail forts, yet accepting permanent reservation borders still divided leaders like Sitting Bull and Crazy Horse from treaty signers.",
+          "context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men.",
+          "source_context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men.",
           "teacher_notes": {
-            "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier. **Class Discussion:** What does Source D prove about continuity in US treaty-translation problems between 1851 and 1868?",
-            "hinge_question": "What does Source D prove about continuity in US treaty-translation problems between 1851 and 1868?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_8_sD.mp3",
-          "studio_voice_label": "Chief Red Cloud’s Speech at Coop…"
+            "source_context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men. **Class Discussion:** Why did Washington violate its own three-quarters male-consent rule after 1876 to seize Pahá Sápa?",
+            "hinge_question": "Why did Washington violate its own three-quarters male-consent rule after 1876 to seize Pahá Sápa?"
+          }
         },
         {
           "id": "aw_l8_source_e",
@@ -11749,8 +11749,8 @@
                 "phase": "Phase 4: Primary Testimony A & C (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Little Crow’s 1862 speech (Source A) and Captain Silas Soule’s 1864 letter (Source C).",
-                "instruction": "Examine Little Crow’s 1862 speech (Source A) and Captain Silas Soule’s 1864 letter (Source C)."
+                "activity": "Examine Little Crow’s 1862 speech (Source B) and Captain Silas Soule’s 1864 letter (Source C).",
+                "instruction": "Examine Little Crow’s 1862 speech (Source B) and Captain Silas Soule’s 1864 letter (Source C)."
               }
             ]
           },
@@ -11769,8 +11769,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources B, D & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the 1868 Map (Source B), Red Cloud in NY (Source D), and Custer 1874 (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate the 1868 Map (Source B), Red Cloud in NY (Source D), and Custer 1874 (Source E)."
+                "activity": "Read Stages 4–5 and interrogate the 1868 Map (Source D), Red Cloud in NY (Source A), and Custer 1874 (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate the 1868 Map (Source D), Red Cloud in NY (Source A), and Custer 1874 (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -11805,11 +11805,11 @@
         "send_adaptation": "Anchor the chronological trio visually: 1862 Minnesota (Little Crow) -> 1864 Colorado (Sand Creek) -> 1866–68 Wyoming/Montana (Red Cloud -> 1868 Treaty).",
         "stretch_challenge": "Did President Grant’s 1869 Peace Policy genuinely protect Indigenous peoples—or enforce cultural assimilation more systematically by pairing Quaker reservations with US Army \"hostile\" sweeps?",
         "source_context": {
-          "Source A": "Preserved by his son Wowinapa, Chief Little Crow’s midnight speech on 18 August 1862 warned young Dakota hunters that white Americans outnumbered them \"like the locusts\" even while choosing to stand beside his starving people. Hinge Question: How does Little Crow’s speech illustrate the impossible position of reservation chiefs caught between agency starvation and angry young warriors?",
-          "Source B": "This treaty map displays the 1868 Great Sioux Reservation across western South Dakota alongside unceded Powder River hunting lands. Hinge Question: Why did Sitting Bull view moving onto even a large reservation as surrendering Lakota freedom?",
-          "Source C": "Writing to Major Edward Wynkoop two weeks after Sand Creek, Captain Silas Soule recorded ordering his cavalry company not to fire while Chivington’s militia murdered kneeling children beneath Black Kettle’s American and white flags. Hinge Question: Why did Soule’s written eyewitness letter carry decisive weight in Washington’s 1865 Congressional inquiry?",
-          "Source D": "Addressing New Yorkers at Cooper Union in July 1870, Red Cloud exposed how English clauses in the 1868 treaty differed from oral promises made at Fort Laramie. Hinge Question: Why did Red Cloud switch from battlefield general (1866–68) to public diplomat in Washington and New York after 1868?",
-          "Source E": "Photographed by William H. Illingworth in summer 1874, Custer’s 110-wagon military column snakes across Dakota plains into sacred Pahá Sápa. Hinge Question: Why was sending a 1,000-man army column with newspaper reporters and geologists guaranteed to trigger an uncontrollable gold rush?"
+          "Source A": "Addressing New Yorkers at Cooper Union in July 1870, Red Cloud exposed how English clauses in the 1868 treaty differed from oral promises made at Fort Laramie. Class Discussion: Why did Red Cloud switch from battlefield general (1866–68) to public diplomat in Washington and New York after 1868?",
+          "Source B": "Preserved by his son Wowinapa, Chief Little Crow’s midnight speech on 18 August 1862 warned young Dakota hunters that white Americans outnumbered them \"like the locusts\" even while choosing to stand beside his starving people. Class Discussion: How does Little Crow’s speech illustrate the impossible position of reservation chiefs caught between agency starvation and angry young warriors?",
+          "Source C": "Writing to Major Edward Wynkoop two weeks after Sand Creek, Captain Silas Soule recorded ordering his cavalry company not to fire while Chivington’s militia murdered kneeling children beneath Black Kettle’s American and white flags. Class Discussion: Why did Soule’s written eyewitness letter carry decisive weight in Washington’s 1865 Congressional inquiry?",
+          "Source D": "This treaty map displays the 1868 Great Sioux Reservation across western South Dakota alongside unceded Powder River hunting lands. Class Discussion: Why did Sitting Bull view moving onto even a large reservation as surrendering Lakota freedom?",
+          "Source E": "Photographed by William H. Illingworth in summer 1874, Custer’s 110-wagon military column snakes across Dakota plains into sacred Pahá Sápa. Class Discussion: Why was sending a 1,000-man army column with newspaper reporters and geologists guaranteed to trigger an uncontrollable gold rush?"
         }
       },
       "pair_share": {
@@ -12408,13 +12408,13 @@
       },
       "sources": [
         {
-          "id": "aw_l9_source_d",
-          "letter": "D",
+          "id": "aw_l9_source_a",
+          "letter": "A",
           "title": "Source A: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
           "image": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
           "src": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
           "source": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
-          "image_alt": "Close-up photograph of rusted double-strand twisted steel barbed wire stretched taut across prairie pastureland",
+          "image_alt": "Close-up macro photograph of a segment of rusted double-strand twisted steel barbed wire against a black background",
           "caption": "Close-up of twisted double-strand steel barbed wire (CC BY-SA 3.0); after 1887 even cattle ranchers adopted barbed wire to fence winter hay meadows and pedigree bulls.",
           "provenance": "Close-up material photograph by Fir0002 (Wikimedia Commons, CC BY-SA 3.0).",
           "citation": "Wikimedia Commons (CC BY-SA 3.0).",
@@ -12432,28 +12432,7 @@
         {
           "id": "aw_l9_source_b",
           "letter": "B",
-          "title": "Source B: Benjamin \"Pap\" Singleton’s Testimony Before the US Senate (April 1880)",
-          "text": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas.\nSingleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in debt to the landlord’s store, whilst night-riders shot down men who dared vote... I am the whole cause of the Kansas immigration! I went out to Kansas, saw good prairie soil, and told my brethren: come out of bondage and plant your own vine and fig tree.",
-          "content": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas.\nSingleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in debt to the landlord’s store, whilst night-riders shot down men who dared vote... I am the whole cause of the Kansas immigration! I went out to Kansas, saw good prairie soil, and told my brethren: come out of bondage and plant your own vine and fig tree.",
-          "provenance": "Adapted from Testimony of Benjamin \"Pap\" Singleton before the Select Committee of the US Senate to Investigate the Causes of the Removal of the Negroes from the Southern States to the Northern States, 17 April 1880 (US Senate Report 693 / Public Domain).",
-          "citation": "US Senate Report 693, 46th Congress (1880 / NARA).",
-          "question_badge": "Marginalised Testimony",
-          "question_type": "Marginalised Testimony",
-          "question": "What push and pull factors behind the 1879 Exoduster movement does Pap Singleton highlight in Source B?",
-          "model_answer": "Singleton pairs acute Southern push factors—endless sharecropping store debt and racist night-rider violence against Black voters—with the pull of owning independent Kansas Homestead farmland for their children.",
-          "context": "Southern Democratic senators convened the 1880 inquiry hoping to blame Northern Republicans, until Singleton proudly claimed Black self-organisation.",
-          "source_context": "Southern Democratic senators convened the 1880 inquiry hoping to blame Northern Republicans, until Singleton proudly claimed Black self-organisation.",
-          "teacher_notes": {
-            "source_context": "Southern Democratic senators convened the 1880 inquiry hoping to blame Northern Republicans, until Singleton proudly claimed Black self-organisation. **Class Discussion:** Why is Singleton’s 1880 Senate testimony vital evidence of Black agency rather than passive victimhood?",
-            "hinge_question": "Why is Singleton’s 1880 Senate testimony vital evidence of Black agency rather than passive victimhood?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_9_sB.mp3",
-          "studio_voice_label": "Benjamin \"Pap\" Singleton’s Testi…"
-        },
-        {
-          "id": "aw_l9_source_c",
-          "letter": "C",
-          "title": "Source C: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
+          "title": "Source B: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
           "text": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood forty below zero, and gaunt steers drifted ghost-like into the coulees and against wire fences until spring thaw choked every creek with rotting carcasses.",
           "content": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood forty below zero, and gaunt steers drifted ghost-like into the coulees and against wire fences until spring thaw choked every creek with rotting carcasses.",
           "provenance": "Adapted from Granville Stuart, Forty Years on the Frontier (recording the Montana winter of 1886–87, Public Domain).",
@@ -12468,12 +12447,33 @@
             "source_context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87. **Class Discussion:** Why would the 1886–87 blizzards have been less catastrophic had ranchers not already overstocked pastures between 1880 and 1885?",
             "hinge_question": "Why would the 1886–87 blizzards have been less catastrophic had ranchers not already overstocked pastures between 1880 and 1885?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_9_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_9_sB.mp3",
           "studio_voice_label": "Montana Rancher Granville Stuart…"
         },
         {
-          "id": "aw_l9_source_a",
-          "letter": "A",
+          "id": "aw_l9_source_c",
+          "letter": "C",
+          "title": "Source C: Benjamin \"Pap\" Singleton’s Testimony Before the US Senate (April 1880)",
+          "text": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas.\nSingleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in debt to the landlord’s store, whilst night-riders shot down men who dared vote... I am the whole cause of the Kansas immigration! I went out to Kansas, saw good prairie soil, and told my brethren: come out of bondage and plant your own vine and fig tree.",
+          "content": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas.\nSingleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in debt to the landlord’s store, whilst night-riders shot down men who dared vote... I am the whole cause of the Kansas immigration! I went out to Kansas, saw good prairie soil, and told my brethren: come out of bondage and plant your own vine and fig tree.",
+          "provenance": "Adapted from Testimony of Benjamin \"Pap\" Singleton before the Select Committee of the US Senate to Investigate the Causes of the Removal of the Negroes from the Southern States to the Northern States, 17 April 1880 (US Senate Report 693 / Public Domain).",
+          "citation": "US Senate Report 693, 46th Congress (1880 / NARA).",
+          "question_badge": "Marginalised Testimony",
+          "question_type": "Marginalised Testimony",
+          "question": "What push and pull factors behind the 1879 Exoduster movement does Pap Singleton highlight in Source C?",
+          "model_answer": "Singleton pairs acute Southern push factors—endless sharecropping store debt and racist night-rider violence against Black voters—with the pull of owning independent Kansas Homestead farmland for their children.",
+          "context": "Southern Democratic senators convened the 1880 inquiry hoping to blame Northern Republicans, until Singleton proudly claimed Black self-organisation.",
+          "source_context": "Southern Democratic senators convened the 1880 inquiry hoping to blame Northern Republicans, until Singleton proudly claimed Black self-organisation.",
+          "teacher_notes": {
+            "source_context": "Southern Democratic senators convened the 1880 inquiry hoping to blame Northern Republicans, until Singleton proudly claimed Black self-organisation. **Class Discussion:** Why is Singleton’s 1880 Senate testimony vital evidence of Black agency rather than passive victimhood?",
+            "hinge_question": "Why is Singleton’s 1880 Senate testimony vital evidence of Black agency rather than passive victimhood?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_9_sC.mp3",
+          "studio_voice_label": "Benjamin \"Pap\" Singleton’s Testi…"
+        },
+        {
+          "id": "aw_l9_source_d",
+          "letter": "D",
           "title": "Source D: Benjamin \"Pap\" Singleton’s \"Ho for Kansas!\" Exoduster Handbill (March 1878)",
           "image": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
           "src": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
@@ -12484,13 +12484,13 @@
           "citation": "Library of Congress (HABS KS-49-14).",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
-          "question": "How did printed handbills like Source A encourage Black families in the American South to migrate west in 1878–79?",
-          "model_answer": "Circulated along Mississippi steamboats and Black churches by Benjamin \"Pap\" Singleton, Source A offered organised travel rates and Homestead Colony support in free-soil Kansas so families could escape Southern sharecropping and Klan terror together.",
+          "question": "How did printed handbills like Source D encourage Black families in the American South to migrate west in 1878–79?",
+          "model_answer": "Circulated along Mississippi steamboats and Black churches by Benjamin \"Pap\" Singleton, Source D offered organised travel rates and Homestead Colony support in free-soil Kansas so families could escape Southern sharecropping and Klan terror together.",
           "context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus.",
           "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus.",
           "teacher_notes": {
-            "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus. **Class Discussion:** Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source A?",
-            "hinge_question": "Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source A?"
+            "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus. **Class Discussion:** Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source D?",
+            "hinge_question": "Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source D?"
           }
         },
         {
@@ -13102,8 +13102,8 @@
                 "phase": "Phase 4: Source Check C & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Granville Stuart’s 1886–87 account (Source C) and barbed-wire adoption (Source A).",
-                "instruction": "Examine Granville Stuart’s 1886–87 account (Source C) and barbed-wire adoption (Source A)."
+                "activity": "Examine Granville Stuart’s 1886–87 account (Source B) and barbed-wire adoption (Source D).",
+                "instruction": "Examine Granville Stuart’s 1886–87 account (Source B) and barbed-wire adoption (Source D)."
               }
             ]
           },
@@ -13158,11 +13158,11 @@
         "send_adaptation": "Use the Before/After 1886–87 Slider and 3-tab Settlement Finale Deck to chunk farm tech, ranching shift, Exodusters, and Oklahoma cleanly.",
         "stretch_challenge": "Compare the experiences of Black Exodusters arriving in Kansas in 1879 with white racers in the 1893 Oklahoma Land Rush: how did starting capital shape who obtained watered prairie land?",
         "source_context": {
-          "Source A": "Printed in spring 1878 by Benjamin \"Pap\" Singleton’s association, \"Ho for Kansas!\" recruited Southern Black families for organised Kansas settlements. Hinge Question: Why didKansas’s pre-Civil War reputation as John Brown’s anti-slavery stronghold pull Black Southerners specifically toward Kansas?",
-          "Source B": "Testifying proudly before US Senators in April 1880, seventy-year-old Pap Singleton explained how sharecropping debt and Klan terror drove families to seek independent land. Hinge Question: Why did Southern senators find it hard to believe Black migrants had organised the 1879 Exodus themselves?",
-          "Source C": "Writing from bitter experience in Montana, rancher Granville Stuart vowed never again to own cattle he could not feed and shelter after spring 1887 creeks filled with frozen carcasses. Hinge Question: How did Stuart’s decision shrink opportunities for seasonal cowboys?",
-          "Source D": "Double-strand twisted barbed wire became standard equipment on post-1887 cattle ranches as well as wheat farms. Hinge Question: Why did fencing private hay meadows calm some trail clashes yet spark a final war against small ranchers in Johnson County in 1892?",
-          "Source E": "In 1890 Census Superintendent Robert Porter noted that continuous settlement had broken up any western frontier line. Hinge Question: Whose perspective defined \"unsettled\" in the 1890 US Census?"
+          "Source A": "Double-strand twisted barbed wire became standard equipment on post-1887 cattle ranches as well as wheat farms. Class Discussion: Why did fencing private hay meadows calm some trail clashes yet spark a final war against small ranchers in Johnson County in 1892?",
+          "Source B": "Writing from bitter experience in Montana, rancher Granville Stuart vowed never again to own cattle he could not feed and shelter after spring 1887 creeks filled with frozen carcasses. Class Discussion: How did Stuart’s decision shrink opportunities for seasonal cowboys?",
+          "Source C": "Testifying proudly before US Senators in April 1880, seventy-year-old Pap Singleton explained how sharecropping debt and Klan terror drove families to seek independent land. Class Discussion: Why did Southern senators find it hard to believe Black migrants had organised the 1879 Exodus themselves?",
+          "Source D": "Printed in spring 1878 by Benjamin \"Pap\" Singleton’s association, \"Ho for Kansas!\" recruited Southern Black families for organised Kansas settlements. Class Discussion: Why didKansas’s pre-Civil War reputation as John Brown’s anti-slavery stronghold pull Black Southerners specifically toward Kansas?",
+          "Source E": "In 1890 Census Superintendent Robert Porter noted that continuous settlement had broken up any western frontier line. Class Discussion: Whose perspective defined \"unsettled\" in the 1890 US Census?"
         }
       },
       "pair_share": {
@@ -13761,28 +13761,7 @@
         {
           "id": "aw_l10_source_a",
           "letter": "A",
-          "title": "Source A: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
-          "text": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr. Tunstall]. If it was so that I could appear at court without being murdered by my enemies on the Dolan side before I got there, I should be glad to testify; I have no wish to fight any more.",
-          "content": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr. Tunstall]. If it was so that I could appear at court without being murdered by my enemies on the Dolan side before I got there, I should be glad to testify; I have no wish to fight any more.",
-          "provenance": "Verbatim letter written by William H. Bonney (Billy the Kid) at Lincoln, New Mexico to Territorial Governor Lew Wallace, 13 March 1879 (Indiana Historical Society / Public Domain).",
-          "citation": "Lew Wallace Papers, Indiana Historical Society (1879).",
-          "question_badge": "Primary Correspondence",
-          "question_type": "Primary Correspondence",
-          "question": "How does Billy the Kid’s 1879 letter challenge dime-novel portrayals of him as a mindless killer?",
-          "model_answer": "Written calmly to Governor Wallace, Source A shows Bonney willing to lay down arms and testify in open court—provided federal authorities protected him from being assassinated inside jail by Dolan’s corrupt Lincoln County allies.",
-          "context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak.",
-          "source_context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak.",
-          "teacher_notes": {
-            "source_context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak. **Class Discussion:** Why did breaking Governor Wallace’s pardon promise convince Billy the Kid he could never trust territorial law?",
-            "hinge_question": "Why did breaking Governor Wallace’s pardon promise convince Billy the Kid he could never trust territorial law?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_10_sA.mp3",
-          "studio_voice_label": "Billy the Kid’s Handwritten Lett…"
-        },
-        {
-          "id": "aw_l10_source_b",
-          "letter": "B",
-          "title": "Source B: The Old Lincoln County Courthouse (Former Murphy-Dolan Store), Lincoln, New Mexico",
+          "title": "Source A: The Old Lincoln County Courthouse (Former Murphy-Dolan Store), Lincoln, New Mexico",
           "image": "/images/american_west/l10_sB_lincoln_county_courthouse_nm.jpg",
           "src": "/images/american_west/l10_sB_lincoln_county_courthouse_nm.jpg",
           "source": "/images/american_west/l10_sB_lincoln_county_courthouse_nm.jpg",
@@ -13792,7 +13771,7 @@
           "citation": "Library of Congress (HABS NM-216-1).",
           "question_badge": "Symbolic Architecture",
           "question_type": "Symbolic Architecture",
-          "question": "Why is it historically revealing that Lincoln County’s courthouse in Source B had originally been Lawrence Murphy and James Dolan’s monopoly store?",
+          "question": "Why is it historically revealing that Lincoln County’s courthouse in Source A had originally been Lawrence Murphy and James Dolan’s monopoly store?",
           "model_answer": "The very building symbolised how economic monopoly and legal authority fused together in frontier New Mexico: \"the House\" controlled beef contracts, credit, and the sheriff’s badge until its bankruptcy handed the store over as the county courthouse.",
           "context": "Billy the Kid escaped from the upstairs floor on 28 April 1881, killing two guards, three months before Pat Garrett shot him.",
           "source_context": "Billy the Kid escaped from the upstairs floor on 28 April 1881, killing two guards, three months before Pat Garrett shot him.",
@@ -13802,16 +13781,16 @@
           }
         },
         {
-          "id": "aw_l10_source_c",
-          "letter": "C",
-          "title": "Source C: Wyatt Earp’s Sworn Testimony Defending the Shootout Near the OK Corral (November 1881)",
+          "id": "aw_l10_source_b",
+          "letter": "B",
+          "title": "Source B: Wyatt Earp’s Sworn Testimony Defending the Shootout Near the OK Corral (November 1881)",
           "text": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters inside town contrary to ordinance. Frank McLaury and Billy Clanton drew their pistols at once; had we not fired promptly, none of us would have walked out of Fremont Street alive.",
           "content": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters inside town contrary to ordinance. Frank McLaury and Billy Clanton drew their pistols at once; had we not fired promptly, none of us would have walked out of Fremont Street alive.",
           "provenance": "Adapted from Sworn Deposition of Wyatt S. Earp before Justice of the Peace Wells Spicer, Tombstone, Cochise County, Arizona Territory, 16 November 1881 (Arizona State Archives / Public Domain).",
           "citation": "Spicer Hearing Transcript, Tombstone (November 1881).",
           "question_badge": "Reliability & Motive",
           "question_type": "Reliability & Motive",
-          "question": "Why must historians weigh Wyatt Earp’s account in Source C carefully alongside County Sheriff Johnny Behan’s rival testimony?",
+          "question": "Why must historians weigh Wyatt Earp’s account in Source B carefully alongside County Sheriff Johnny Behan’s rival testimony?",
           "model_answer": "Testifying on trial for murder to avoid hanging, Wyatt Earp naturally stressed lawful gun-ordinance enforcement and self-defence—whereas rival witness Sheriff Behan claimed the McLaurys held empty hands up, reflecting Tombstone’s bitter partisan split.",
           "context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty.",
           "source_context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty.",
@@ -13819,8 +13798,29 @@
             "source_context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty. **Class Discussion:** Why did Wyatt Earp lose that legal high ground four months later after Morgan Earp was assassinated?",
             "hinge_question": "Why did Wyatt Earp lose that legal high ground four months later after Morgan Earp was assassinated?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_10_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_10_sB.mp3",
           "studio_voice_label": "Wyatt Earp’s Sworn Testimony Def…"
+        },
+        {
+          "id": "aw_l10_source_c",
+          "letter": "C",
+          "title": "Source C: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
+          "text": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr. Tunstall]. If it was so that I could appear at court without being murdered by my enemies on the Dolan side before I got there, I should be glad to testify; I have no wish to fight any more.",
+          "content": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr. Tunstall]. If it was so that I could appear at court without being murdered by my enemies on the Dolan side before I got there, I should be glad to testify; I have no wish to fight any more.",
+          "provenance": "Verbatim letter written by William H. Bonney (Billy the Kid) at Lincoln, New Mexico to Territorial Governor Lew Wallace, 13 March 1879 (Indiana Historical Society / Public Domain).",
+          "citation": "Lew Wallace Papers, Indiana Historical Society (1879).",
+          "question_badge": "Primary Correspondence",
+          "question_type": "Primary Correspondence",
+          "question": "How does Billy the Kid’s 1879 letter challenge dime-novel portrayals of him as a mindless killer?",
+          "model_answer": "Written calmly to Governor Wallace, Source C shows Bonney willing to lay down arms and testify in open court—provided federal authorities protected him from being assassinated inside jail by Dolan’s corrupt Lincoln County allies.",
+          "context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak.",
+          "source_context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak.",
+          "teacher_notes": {
+            "source_context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak. **Class Discussion:** Why did breaking Governor Wallace’s pardon promise convince Billy the Kid he could never trust territorial law?",
+            "hinge_question": "Why did breaking Governor Wallace’s pardon promise convince Billy the Kid he could never trust territorial law?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_10_sC.mp3",
+          "studio_voice_label": "Billy the Kid’s Handwritten Lett…"
         },
         {
           "id": "aw_l10_source_d",
@@ -14457,8 +14457,8 @@
                 "phase": "Phase 4: Source Check A–C & E (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Interrogate Billy the Kid’s 1879 letter (Source A) and Wyatt Earp’s 1881 testimony (Source C).",
-                "instruction": "Interrogate Billy the Kid’s 1879 letter (Source A) and Wyatt Earp’s 1881 testimony (Source C)."
+                "activity": "Interrogate Billy the Kid’s 1879 letter (Source C) and Wyatt Earp’s 1881 testimony (Source B).",
+                "instruction": "Interrogate Billy the Kid’s 1879 letter (Source C) and Wyatt Earp’s 1881 testimony (Source B)."
               }
             ]
           },
@@ -14513,11 +14513,11 @@
         "send_adaptation": "Anchor the 5-link Johnson County chain visually: 1. Ella Watson Lynched (1889) -> 2. Rival 1892 Roundup -> 3. Nate Champion Delays Invaders at KC Ranch -> 4. Red Angus Besieges TA Ranch (Cavalry Saves) -> 5. Cheyenne Trial Dropped.",
         "stretch_challenge": "Why was a 300-man citizen posse able to mobilize within hours in Johnson County in 1892 whereas San Francisco citizens in 1851 had sided WITH wealthy vigilantes?",
         "source_context": {
-          "Source A": "Written from Lincoln on 13 March 1879 to Governor Lew Wallace, Billy the Kid offered courtroom witness testimony against Tunstall’s and lawyer Chapman’s murderers in exchange for safe custody and amnesty. Hinge Question: How does this letter complicate the image of Billy the Kid created by sensational eastern newspapers?",
-          "Source B": "Built originally as Lawrence Murphy and James Dolan’s monopoly store (\"the House\"), this adobe building became Lincoln County’s courthouse after their bankruptcy. Hinge Question: Why was economic monopoly so corrosive to impartial county courts in isolated territories?",
-          "Source C": "Testifying before Judge Wells Spicer in November 1881, Wyatt Earp insisted Virgil sought only to disarm the Clantons and McLaurys under Tombstone’s firearm ordinance. Hinge Question: Why did half of Cochise County reject Judge Spicer’s exoneration of the Earps?",
-          "Source D": "Found in his blood-soaked pocket outside the burned KC Ranch cabin on 9 April 1892, Nate Champion’s diary recorded holding off fifty WSGA Invaders all day. Hinge Question: Why did Nate Champion’s calm, ordinary words shock American newspaper readers far more than legal speeches?",
-          "Source E": "Holding simultaneous commissions as Tombstone City Marshal and Deputy US Marshal in October 1881, Virgil Earp stood at the faultline between federal express companies and local ranchers. Hinge Question: Why was personal neutrality essential—yet so rare—among frontier marshals?"
+          "Source A": "Built originally as Lawrence Murphy and James Dolan’s monopoly store (\"the House\"), this adobe building became Lincoln County’s courthouse after their bankruptcy. Class Discussion: Why was economic monopoly so corrosive to impartial county courts in isolated territories?",
+          "Source B": "Testifying before Judge Wells Spicer in November 1881, Wyatt Earp insisted Virgil sought only to disarm the Clantons and McLaurys under Tombstone’s firearm ordinance. Class Discussion: Why did half of Cochise County reject Judge Spicer’s exoneration of the Earps?",
+          "Source C": "Written from Lincoln on 13 March 1879 to Governor Lew Wallace, Billy the Kid offered courtroom witness testimony against Tunstall’s and lawyer Chapman’s murderers in exchange for safe custody and amnesty. Class Discussion: How does this letter complicate the image of Billy the Kid created by sensational eastern newspapers?",
+          "Source D": "Found in his blood-soaked pocket outside the burned KC Ranch cabin on 9 April 1892, Nate Champion’s diary recorded holding off fifty WSGA Invaders all day. Class Discussion: Why did Nate Champion’s calm, ordinary words shock American newspaper readers far more than legal speeches?",
+          "Source E": "Holding simultaneous commissions as Tombstone City Marshal and Deputy US Marshal in October 1881, Virgil Earp stood at the faultline between federal express companies and local ranchers. Class Discussion: Why was personal neutrality essential—yet so rare—among frontier marshals?"
         }
       },
       "pair_share": {
@@ -15147,23 +15147,23 @@
         {
           "id": "aw_l11_source_a",
           "letter": "A",
-          "title": "Source A: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
-          "image": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
-          "src": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
-          "source": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
-          "image_alt": "1881 coloured-pencil and ink ledger drawing by Miniconjou Lakota chief Red Horse depicting mounted warriors and US 7th Cavalry horses at Little Bighorn",
-          "caption": "Miniconjou Lakota chief Red Horse’s 1881 ledger drawing recording close-quarter mounted fighting at Greasy Grass / Little Bighorn (Smithsonian National Anthropological Archives, MS 2367A).",
-          "provenance": "Graphite, coloured pencil, and ink ledger drawing by Chief Red Horse at Cheyenne River Agency, 1881 (Smithsonian Institution / Public Domain).",
-          "citation": "Smithsonian National Anthropological Archives (MS 2367A).",
-          "question_badge": "Indigenous Eyewitness Art",
-          "question_type": "Indigenous Eyewitness Art",
-          "question": "Why are Chief Red Horse’s 1881 ledger drawings (Source A) uniquely valuable for historians studying the Battle of the Little Bighorn?",
-          "model_answer": "Because every soldier in Custer’s 210-man detachment died on 25 June 1876 leaving zero US Army eyewitnesses to the final ridge fight, Red Horse’s forty-one drawings preserve direct Lakota combatant testimony of how warriors overwhelmed the cavalry.",
-          "context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative.",
-          "source_context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative.",
+          "title": "Source A: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
+          "image": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+          "src": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+          "source": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+          "image_alt": "1890 Kurz & Allison lithograph showing armed scuffle outside Sitting Bull’s log cabin at Standing Rock Agency on December 15, 1890",
+          "caption": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain).",
+          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
+          "citation": "Library of Congress / Kurz & Allison (1890).",
+          "question_badge": "Media Sensationalism",
+          "question_type": "Media Sensationalism",
+          "question": "How did sensational eastern prints like Source A shape white public attitudes two weeks before Wounded Knee?",
+          "model_answer": "Printed in Chicago without eyewitness accuracy, dramatic battle-style prints portrayed Sitting Bull’s dawn arrest as an all-out \"Indian uprising\", whipping up public support for sending the 7th Cavalry against fleeing Ghost Dancers.",
+          "context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
+          "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
           "teacher_notes": {
-            "source_context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative. **Class Discussion:** Why did white myth-makers long prefer heroic \"Custer’s Last Stand\" paintings over Indigenous eyewitness accounts like Red Horse’s?",
-            "hinge_question": "Why did white myth-makers long prefer heroic \"Custer’s Last Stand\" paintings over Indigenous eyewitness accounts like Red Horse’s?"
+            "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River. **Class Discussion:** How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?",
+            "hinge_question": "How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?"
           }
         },
         {
@@ -15190,14 +15190,36 @@
         {
           "id": "aw_l11_source_c",
           "letter": "C",
-          "title": "Source C: Paiute Prophet Wovoka’s \"Messiah Letter\" to Cheyenne & Arapaho Delegates (1890)",
+          "title": "Source C: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
+          "image": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
+          "src": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
+          "source": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
+          "image_alt": "1881 coloured-pencil and ink ledger drawing by Miniconjou Lakota chief Red Horse depicting mounted warriors and US 7th Cavalry horses at Little Bighorn",
+          "caption": "Miniconjou Lakota chief Red Horse’s 1881 ledger drawing recording close-quarter mounted fighting at Greasy Grass / Little Bighorn (Smithsonian National Anthropological Archives, MS 2367A).",
+          "provenance": "Graphite, coloured pencil, and ink ledger drawing by Chief Red Horse at Cheyenne River Agency, 1881 (Plate 8900, Smithsonian Institution / Public Domain).",
+          "citation": "Smithsonian National Anthropological Archives (MS 2367A, Plate 8900).",
+          "question_badge": "Indigenous Eyewitness Art",
+          "question_type": "Indigenous Eyewitness Art",
+          "question": "Why are Chief Red Horse’s 1881 ledger drawings (Source C) uniquely valuable for historians studying the Battle of the Little Bighorn?",
+          "model_answer": "Because every soldier in Custer’s 210-man detachment died on 25 June 1876 leaving zero US Army eyewitnesses to the final ridge fight, Red Horse’s forty-one drawings preserve direct Lakota combatant testimony of how warriors overwhelmed the cavalry.",
+          "context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative.",
+          "source_context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative.",
+          "teacher_notes": {
+            "source_context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative. **Class Discussion:** Why did white myth-makers long prefer heroic \"Custer’s Last Stand\" paintings over Indigenous eyewitness accounts like Red Horse’s?",
+            "hinge_question": "Why did white myth-makers long prefer heroic \"Custer’s Last Stand\" paintings over Indigenous eyewitness accounts like Red Horse’s?"
+          }
+        },
+        {
+          "id": "aw_l11_source_d",
+          "letter": "D",
+          "title": "Source D: Paiute Prophet Wovoka’s \"Messiah Letter\" to Cheyenne & Arapaho Delegates (1890)",
           "text": "When you get home you must make a dance to continue five days... Grandchildren, when your friends die you must not cry; you must not hurt anybody or do harm to anyone. You must not fight. Do right always. It will give you satisfaction in life... Do not refuse to work for the whites and do not make any trouble with them until you leave them. When the earth shakes, do not be afraid; it will not hurt you.",
           "content": "When you get home you must make a dance to continue five days... Grandchildren, when your friends die you must not cry; you must not hurt anybody or do harm to anyone. You must not fight. Do right always. It will give you satisfaction in life... Do not refuse to work for the whites and do not make any trouble with them until you leave them. When the earth shakes, do not be afraid; it will not hurt you.",
           "provenance": "Verbatim \"Messiah Letter\" dictated by Paiute prophet Wovoka (Jack Wilson) in Nevada to Cheyenne/Arapaho delegates and recorded by Smithsonian ethnologist James Mooney, Fourteenth Annual Report of the Bureau of Ethnology (1896, Public Domain).",
           "citation": "Smithsonian Bureau of American Ethnology Report (Mooney, 1890–96).",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "How does Wovoka’s own message in Source C expose the falsehood of white newspaper claims that the Ghost Dance was a violent war plot?",
+          "question": "How does Wovoka’s own message in Source D expose the falsehood of white newspaper claims that the Ghost Dance was a violent war plot?",
           "model_answer": "Wovoka explicitly commanded followers \"You must not hurt anybody... You must not fight. Do right always,\" proving the Ghost Dance was a peaceful spiritual movement of hope that jumpy agents and the US Army misread as an armed rebellion.",
           "context": "Recorded by ethnologist James Mooney directly from Cheyenne delegate Casper Edson who visited Wovoka in Nevada.",
           "source_context": "Recorded by ethnologist James Mooney directly from Cheyenne delegate Casper Edson who visited Wovoka in Nevada.",
@@ -15205,30 +15227,8 @@
             "source_context": "Recorded by ethnologist James Mooney directly from Cheyenne delegate Casper Edson who visited Wovoka in Nevada. **Class Discussion:** Why did Lakota dancers on starving Dakota reservations add protective Ghost Shirts to Wovoka’s peaceful message?",
             "hinge_question": "Why did Lakota dancers on starving Dakota reservations add protective Ghost Shirts to Wovoka’s peaceful message?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_11_sC.mp3",
+          "studio_audio": "/audio/sources/american_west/lesson_11_sD.mp3",
           "studio_voice_label": "Paiute Prophet Wovoka’s \"Messiah…"
-        },
-        {
-          "id": "aw_l11_source_d",
-          "letter": "D",
-          "title": "Source D: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
-          "image": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
-          "src": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
-          "source": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
-          "image_alt": "1890 Kurz & Allison lithograph showing armed scuffle outside Sitting Bull’s log cabin at Standing Rock Agency on December 15, 1890",
-          "caption": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain).",
-          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
-          "citation": "Library of Congress / Kurz & Allison (1890).",
-          "question_badge": "Media Sensationalism",
-          "question_type": "Media Sensationalism",
-          "question": "How did sensational eastern prints like Source D shape white public attitudes two weeks before Wounded Knee?",
-          "model_answer": "Printed in Chicago without eyewitness accuracy, dramatic battle-style prints portrayed Sitting Bull’s dawn arrest as an all-out \"Indian uprising\", whipping up public support for sending the 7th Cavalry against fleeing Ghost Dancers.",
-          "context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
-          "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
-          "teacher_notes": {
-            "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River. **Class Discussion:** How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?",
-            "hinge_question": "How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?"
-          }
         },
         {
           "id": "aw_l11_source_e",
@@ -15801,7 +15801,7 @@
           },
           {
             "objective": "Trace the Ghost Dance crisis of 1890 from reservation starvation to Sitting Bull’s killing and Wounded Knee.",
-            "primer": "Use Wovoka’s Messiah Letter (Source C) and American Horse’s 1891 testimony (Source E) to ground truth against press hysteria.",
+            "primer": "Use Wovoka’s Messiah Letter (Source D) and American Horse’s 1891 testimony (Source E) to ground truth against press hysteria.",
             "question": "How did sensationalised telegraph newspapers contribute to the panic that caused Wounded Knee?"
           }
         ],
@@ -15836,8 +15836,8 @@
                 "phase": "Phase 4: Indigenous Combatant Voices A & B (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Red Horse’s 1881 pictograph (Source A) and Moving Robe Woman’s account (Source B).",
-                "instruction": "Examine Red Horse’s 1881 pictograph (Source A) and Moving Robe Woman’s account (Source B)."
+                "activity": "Examine Red Horse’s 1881 pictograph (Source C) and Moving Robe Woman’s account (Source B).",
+                "instruction": "Examine Red Horse’s 1881 pictograph (Source C) and Moving Robe Woman’s account (Source B)."
               }
             ]
           },
@@ -15856,8 +15856,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources C–E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Testimony",
-                "activity": "Read Stages 4–5 with solemn dignity and examine Wovoka (Source C) and American Horse (Source E).",
-                "instruction": "Read Stages 4–5 with solemn dignity and examine Wovoka (Source C) and American Horse (Source E)."
+                "activity": "Read Stages 4–5 with solemn dignity and examine Wovoka (Source D) and American Horse (Source E).",
+                "instruction": "Read Stages 4–5 with solemn dignity and examine Wovoka (Source D) and American Horse (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -15892,11 +15892,11 @@
         "send_adaptation": "Separate \"Battle Events (25 June 1876)\" clearly from \"Impact on US Policy (1876–81)\" using the 3-tab Little Bighorn Deck so pupils never confuse Q2 Narrative with Q3 Policy Importance.",
         "stretch_challenge": "Compare Red Cloud’s victory in 1868 with Sitting Bull and Crazy Horse’s victory in June 1876: why did Washington concede in 1868 yet wage total war in 1876–77?",
         "source_context": {
-          "Source A": "Drawn in 1881 at Cheyenne River Agency by Miniconjou chief Red Horse, this Smithsonian ledger sheet records Lakota riders overwhelming Custer’s troopers at close range. Hinge Question: Why are Red Horse’s drawings corroborated so strongly by modern battlefield archaeology of cartridge cases at Little Bighorn?",
-          "Source B": "Twenty-two-year-old Hunkpapa woman Moving Robe Woman (Tashenamani) rode into battle at Greasy Grass after hearing her brother One Hawk had been killed defending their village. Hinge Question: How does Moving Robe Woman’s testimony change our picture of who defended Plains camps?",
-          "Source C": "Recorded from Paiute prophet Wovoka’s instructions to Cheyenne and Arapaho visitors in 1890, the Messiah Letter commanded honesty, work, and non-violence while awaiting spiritual renewal. Hinge Question: Why did desperate Lakota families embrace Wovoka’s promise so fervently in 1890 specifically?",
-          "Source D": "Published in Chicago in December 1890, Kurz & Allison’s dramatic print framed Sitting Bull’s killing by agency police as a pitched frontier battle. Hinge Question: How did eastern print media fuel public support for deploying the 7th Cavalry to Pine Ridge?",
-          "Source E": "Speaking in Washington on 11 February 1891, Chief American Horse placed the murder of fleeing mothers and infants beneath Spotted Elk’s truce flag permanently into official Congressional records. Hinge Question: Why was recording survivor testimony in Washington a vital act of historical resistance?"
+          "Source A": "Published in Chicago in December 1890, Kurz & Allison’s dramatic print framed Sitting Bull’s killing by agency police as a pitched frontier battle. Class Discussion: How did eastern print media fuel public support for deploying the 7th Cavalry to Pine Ridge?",
+          "Source B": "Twenty-two-year-old Hunkpapa woman Moving Robe Woman (Tashenamani) rode into battle at Greasy Grass after hearing her brother One Hawk had been killed defending their village. Class Discussion: How does Moving Robe Woman’s testimony change our picture of who defended Plains camps?",
+          "Source C": "Drawn in 1881 at Cheyenne River Agency by Miniconjou chief Red Horse, this Smithsonian ledger sheet records Lakota riders overwhelming Custer’s troopers at close range. Class Discussion: Why are Red Horse’s drawings corroborated so strongly by modern battlefield archaeology of cartridge cases at Little Bighorn?",
+          "Source D": "Recorded from Paiute prophet Wovoka’s instructions to Cheyenne and Arapaho visitors in 1890, the Messiah Letter commanded honesty, work, and non-violence while awaiting spiritual renewal. Class Discussion: Why did desperate Lakota families embrace Wovoka’s promise so fervently in 1890 specifically?",
+          "Source E": "Speaking in Washington on 11 February 1891, Chief American Horse placed the murder of fleeing mothers and infants beneath Spotted Elk’s truce flag permanently into official Congressional records. Class Discussion: Why was recording survivor testimony in Washington a vital act of historical resistance?"
         }
       },
       "pair_share": {
@@ -16543,28 +16543,7 @@
         {
           "id": "aw_l12_source_c",
           "letter": "C",
-          "title": "Source C: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
-          "text": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities... Among our people, short hair was worn by mourners, and shingled hair by cowards! Now I was only one of many little animals driven by a herder.",
-          "content": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities... Among our people, short hair was worn by mourners, and shingled hair by cowards! Now I was only one of many little animals driven by a herder.",
-          "provenance": "Verbatim extract from Zitkála-Šá (Gertrude Simmons Bonnin), \"The School Days of an Indian Girl\", Atlantic Monthly, February 1900 (Public Domain).",
-          "citation": "The Atlantic Monthly, Vol. 85 (February 1900 / Public Domain).",
-          "question_badge": "Marginalised Memoir",
-          "question_type": "Marginalised Memoir",
-          "question": "Why was cutting children’s braids in Source C such a traumatic act of forced assimilation inside boarding schools?",
-          "model_answer": "In Dakota and Lakota culture, cropped hair symbolised deep mourning or battlefield cowardice; strapping a crying child into a chair to shear off her braids deliberately stripped away family dignity, individuality, and tribal identity.",
-          "context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist.",
-          "source_context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist.",
-          "teacher_notes": {
-            "source_context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist. **Class Discussion:** How did Zitkála-Šá turn the very English literacy taught by boarding schools into a weapon exposing assimilation cruelty across America?",
-            "hinge_question": "How did Zitkála-Šá turn the very English literacy taught by boarding schools into a weapon exposing assimilation cruelty across America?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_12_sC.mp3",
-          "studio_voice_label": "Zitkála-Šá (Yankton Dakota) Reme…"
-        },
-        {
-          "id": "aw_l12_source_d",
-          "letter": "D",
-          "title": "Source D: Carlisle School \"Before and After\" Propaganda Photographs of Tom Torlino (1882 & 1885)",
+          "title": "Source C: Carlisle School \"Before and After\" Propaganda Photographs of Tom Torlino (1882 & 1885)",
           "image": "/images/american_west/l12_sD_tom_torlino_carlisle_1882.jpg",
           "src": "/images/american_west/l12_sD_tom_torlino_carlisle_1882.jpg",
           "source": "/images/american_west/l12_sD_tom_torlino_carlisle_1882.jpg",
@@ -16574,7 +16553,7 @@
           "citation": "Beinecke Library, Yale University.",
           "question_badge": "Propaganda & Provenance",
           "question_type": "Propaganda & Provenance",
-          "question": "How and why did Captain Richard Henry Pratt use paired photographs like Source D as political propaganda?",
+          "question": "How and why did Captain Richard Henry Pratt use paired photographs like Source C as political propaganda?",
           "model_answer": "Pratt distributed Choate’s diptychs—even using brighter studio lighting in the 1885 \"after\" photo so Torlino’s skin appeared paler alongside cropped hair and a Western suit—to convince Congressmen and wealthy donors that Carlisle successfully \"civilised\" Indigenous youth.",
           "context": "Tom Torlino returned home to Navajo country in 1886 and resumed life within his community.",
           "source_context": "Tom Torlino returned home to Navajo country in 1886 and resumed life within his community.",
@@ -16584,25 +16563,46 @@
           }
         },
         {
-          "id": "aw_l12_source_e",
-          "letter": "E",
-          "title": "Source E: Sections 1 and 5 of the Dawes General Allotment Act (8 February 1887)",
+          "id": "aw_l12_source_d",
+          "letter": "D",
+          "title": "Source D: Sections 1 and 5 of the Dawes General Allotment Act (8 February 1887)",
           "text": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to any Indian located thereon as follows: To each head of a family, one-quarter of a section [160 acres]... And the Secretary of the Interior may negotiate with such Indian tribe for the purchase and release of such portions of its reservation not allotted as \"surplus\" for white settlement.",
           "content": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to any Indian located thereon as follows: To each head of a family, one-quarter of a section [160 acres]... And the Secretary of the Interior may negotiate with such Indian tribe for the purchase and release of such portions of its reservation not allotted as \"surplus\" for white settlement.",
           "provenance": "United States Statutes at Large, An Act to Provide for the Allotment of Lands in Severalty to Indians (Dawes Act), 8 February 1887 (24 Stat. 388, Public Domain).",
           "citation": "US National Archives, Dawes Act (1887).",
           "question_badge": "Statutory Consequence",
           "question_type": "Statutory Consequence",
-          "question": "Why did the two mechanisms combined in Source E prove devastating to Indigenous nations between 1887 and 1900?",
+          "question": "Why did the two mechanisms combined in Source D prove devastating to Indigenous nations between 1887 and 1900?",
           "model_answer": "First, replacing communal tribal land with dry 160-acre individual plots forced families without tools or water into failed solo farming; second, selling unallotted reservation land as \"surplus\" stripped Native nations of roughly half their remaining 138 million acres within thirteen years.",
           "context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887.",
           "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887.",
           "teacher_notes": {
-            "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887. **Class Discussion:** Why did white land speculators enthusiastically support eastern Christian reformers in passing Source E?",
-            "hinge_question": "Why did white land speculators enthusiastically support eastern Christian reformers in passing Source E?"
+            "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887. **Class Discussion:** Why did white land speculators enthusiastically support eastern Christian reformers in passing Source D?",
+            "hinge_question": "Why did white land speculators enthusiastically support eastern Christian reformers in passing Source D?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_12_sD.mp3",
+          "studio_voice_label": "Sections 1 and 5 of the Dawes Ge…"
+        },
+        {
+          "id": "aw_l12_source_e",
+          "letter": "E",
+          "title": "Source E: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
+          "text": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities... Among our people, short hair was worn by mourners, and shingled hair by cowards! Now I was only one of many little animals driven by a herder.",
+          "content": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities... Among our people, short hair was worn by mourners, and shingled hair by cowards! Now I was only one of many little animals driven by a herder.",
+          "provenance": "Verbatim extract from Zitkála-Šá (Gertrude Simmons Bonnin), \"The School Days of an Indian Girl\", Atlantic Monthly, February 1900 (Public Domain).",
+          "citation": "The Atlantic Monthly, Vol. 85 (February 1900 / Public Domain).",
+          "question_badge": "Marginalised Memoir",
+          "question_type": "Marginalised Memoir",
+          "question": "Why was cutting children’s braids in Source E such a traumatic act of forced assimilation inside boarding schools?",
+          "model_answer": "In Dakota and Lakota culture, cropped hair symbolised deep mourning or battlefield cowardice; strapping a crying child into a chair to shear off her braids deliberately stripped away family dignity, individuality, and tribal identity.",
+          "context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist.",
+          "source_context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist.",
+          "teacher_notes": {
+            "source_context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist. **Class Discussion:** How did Zitkála-Šá turn the very English literacy taught by boarding schools into a weapon exposing assimilation cruelty across America?",
+            "hinge_question": "How did Zitkála-Šá turn the very English literacy taught by boarding schools into a weapon exposing assimilation cruelty across America?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_12_sE.mp3",
-          "studio_voice_label": "Sections 1 and 5 of the Dawes Ge…"
+          "studio_voice_label": "Zitkála-Šá (Yankton Dakota) Reme…"
         }
       ],
       "vocab": [
@@ -17407,7 +17407,7 @@
           },
           {
             "objective": "Analyse how reservation rules, Indian Agency Police, Courts of Indian Offences, and Carlisle boarding schools assaulted tribal identity.",
-            "primer": "Foreground Zitkála-Šá’s 1900 hair-cutting memoir (Source C) alongside Choate’s manipulated Tom Torlino photos (Source D).",
+            "primer": "Foreground Zitkála-Šá’s 1900 hair-cutting memoir (Source E) alongside Choate’s manipulated Tom Torlino photos (Source C).",
             "question": "Why did Indian agents issue rations directly to individual families instead of handing them to band chiefs?"
           },
           {
@@ -17447,8 +17447,8 @@
                 "phase": "Phase 4: Primary Voices B, C & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source C) against Choate’s Carlisle photos (Source D).",
-                "instruction": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source C) against Choate’s Carlisle photos (Source D)."
+                "activity": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source E) against Choate’s Carlisle photos (Source C).",
+                "instruction": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source E) against Choate’s Carlisle photos (Source C)."
               }
             ]
           },
@@ -17464,11 +17464,11 @@
                 "instruction": "Recall 1875/1883 herds, Agency Police, 1883 Indian Courts, and Carlisle School."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Statutory Source E (17 mins)",
+                "phase": "Phase 2: Stages 4–5 & Statutory Source D (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Statute",
-                "activity": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source E)."
+                "activity": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source D).",
+                "instruction": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source D)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -17503,11 +17503,11 @@
         "send_adaptation": "Use the 4-tab Destruction-of-Way-of-Life Matrix (1. Buffalo Gone, 2. Agency Police/Courts, 3. Sun Dance Ban & Carlisle, 4. 1887 Dawes Act) as a one-screen revision anchor.",
         "stretch_challenge": "Trace US government policy across all 60 years of the course (1834 Frontier -> 1851 Treaties -> 1868 Reservation -> 1871 End of Treaties -> 1887 Dawes Allotment): what stayed constant and what changed?",
         "source_context": {
-          "Source A": "Published in Frank Leslie’s Illustrated Newspaper on 3 June 1871, this engraving shows passengers firing rifles into buffalo herds from moving Kansas-Pacific train windows. Hinge Question: Why did railroad executives encourage buffalo slaughter along their tracks?",
-          "Source B": "In August 1883 at Standing Rock, Sitting Bull confronted Senator Henry Dawes over broken amnesty promises, vanished buffalo, and hungry children. Hinge Question: How did this 1883 clash shape Senator Dawes’s belief that reservations must be broken into private farms?",
-          "Source C": "Published in the Atlantic Monthly in February 1900, Yankton Dakota writer Zitkála-Šá recalled being tied into a chair at age eight while boarding-school staff cut off her braids. Hinge Question: Why did publishing Source C in a major national magazine shock eastern readers who had praised boarding schools?",
-          "Source D": "Photographed by John N. Choate in 1882 and 1885 at Carlisle School, Navajo student Tom Torlino was posed with altered studio lighting to exaggerate assimilation. Hinge Question: What details in Source D were deliberately staged by Pratt and Choate to persuade Congressional funders?",
-          "Source E": "Enacted on 8 February 1887, the Dawes General Allotment Act replaced communal reservation title with 160-acre individual plots and opened \"surplus\" tribal land to white purchase. Hinge Question: How did the Dawes Act directly enable the 1889 and 1893 Oklahoma Land Runs?"
+          "Source A": "Published in Frank Leslie’s Illustrated Newspaper on 3 June 1871, this engraving shows passengers firing rifles into buffalo herds from moving Kansas-Pacific train windows. Class Discussion: Why did railroad executives encourage buffalo slaughter along their tracks?",
+          "Source B": "In August 1883 at Standing Rock, Sitting Bull confronted Senator Henry Dawes over broken amnesty promises, vanished buffalo, and hungry children. Class Discussion: How did this 1883 clash shape Senator Dawes’s belief that reservations must be broken into private farms?",
+          "Source C": "Photographed by John N. Choate in 1882 and 1885 at Carlisle School, Navajo student Tom Torlino was posed with altered studio lighting to exaggerate assimilation. Class Discussion: What details in Source C were deliberately staged by Pratt and Choate to persuade Congressional funders?",
+          "Source D": "Enacted on 8 February 1887, the Dawes General Allotment Act replaced communal reservation title with 160-acre individual plots and opened \"surplus\" tribal land to white purchase. Class Discussion: How did the Dawes Act directly enable the 1889 and 1893 Oklahoma Land Runs?",
+          "Source E": "Published in the Atlantic Monthly in February 1900, Yankton Dakota writer Zitkála-Šá recalled being tied into a chair at age eight while boarding-school staff cut off her braids. Class Discussion: Why did publishing Source E in a major national magazine shock eastern readers who had praised boarding schools?"
         }
       },
       "pair_share": {

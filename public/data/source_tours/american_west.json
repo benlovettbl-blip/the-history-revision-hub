@@ -15,7 +15,7 @@
       "image": "/images/american_west/l02_banner_american_progress.jpg",
       "audio": "/audio/source_tours/american_west_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/american_west_unit_cover_score.mp3",
-      "credit": "Archival plates & Indigenous artworks: Library of Congress (John Gast 1872, Mormon Wagon Train 1847, Solomon Butcher 1884, Erwin Smith, Wounded Knee / John Vachon, PD), US National Archives / NARA (Homestead Certificate 1868, Glidden Patent 1874, Custer Expedition 1874, Promontory Summit 1869, PD), Smithsonian / Public Domain (George Catlin Plains Council c.1850, Amos Bad Heart Bull Ledger Art), California Digital Library (Clipper Broadside c.1850, PD), Bancroft Library (Chinese Railroad Workers 1870, PD), University of Oklahoma Western History Collections (Bass Reeves, PD), Yale Beinecke Library (Tom Torlino 1882–85, PD) & Burton Historical Collection (Buffalo Skulls c.1892, PD)",
+      "credit": "Archival plates & Indigenous artworks: Library of Congress (John Gast 1872, Mormon Wagon Train reenactment c.1912, Solomon Butcher 1884, Erwin Smith, Wounded Knee / John Vachon, PD), US National Archives / NARA (Homestead Certificate 1868, Glidden Patent 1874, Custer Expedition 1874, Promontory Summit 1869, PD), Smithsonian / Public Domain (George Catlin Plains Council c.1850, Amos Bad Heart Bull Ledger Art), California Digital Library (Clipper Broadside c.1850, PD), Bancroft Library (Chinese Railroad Workers 1870, PD), University of Oklahoma Western History Collections (Bass Reeves, PD), Yale Beinecke Library (Tom Torlino 1882–85, PD) & Burton Historical Collection (Buffalo Skulls c.1892, PD)",
       "durationSec": 170.3,
       "openingTitle": {
         "eyebrow": "EDEXCEL GCSE PAPER 2 • c1835–c1895",
@@ -121,7 +121,7 @@
           "compareImages": [
             {
               "image": "/images/american_west/l02_p3_mormon_wagon_train.png",
-              "label": "Mormon Pioneers • 1847",
+              "label": "Mormon Trail Reenactment • 1847 Route",
               "objectPosition": "50% 50%",
               "fit": "contain"
             },
@@ -355,8 +355,8 @@
     "aw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Foldable tipis and sturdy horses sustained this Brulé Lakota community, yet the photographer stamped it ‘hostile’. What does that label suggest about how outsiders misread Plains life?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Foldable tipis and sturdy horses sustained this Brulé Lakota community, yet the photographer stamped it ‘hostile’. What does that label suggest about how outsiders misread Plains life?",
       "matchSourceIds": [
         "american_west_lesson_1_banner"
       ],
@@ -394,14 +394,17 @@
           "originY": 77,
           "subtitle": "Notice photographer John Grabill’s stamped caption calling this Brulé Lakota community a hostile camp, revealing how outsiders misread mobile life on the Great Plains."
         }
-      ],
-      "audioHash": "4f2a84527253"
+      ]
     },
     "aw_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the charging horses to the faint blue ruled lines across the paper.",
+        "question": "Why does drawing traditional Plains warfare inside an American merchant’s ledger book tell historians as much about reservation pressure as combat courage?"
+      },
       "matchSourceIds": [
-        "aw_l1_source_d"
+        "aw_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_sD_ledger_art_warfare"
@@ -440,18 +443,13 @@
           "originY": 52,
           "subtitle": "In the centre, three blue-coated soldiers crouch inside a shallow buffalo wallow firing smoking rifles, preserving an Indigenous eyewitness memory of 1874 Plains combat."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the charging horses to the faint blue ruled lines across the paper.",
-        "question": "Why does drawing traditional Plains warfare inside an American merchant’s ledger book tell historians as much about reservation pressure as combat courage?"
-      },
-      "audioHash": "99cb99555839"
+      ]
     },
     "aw_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Columbia floats into sunlit plains trailing telegraph wire while buffalo and Indigenous families flee into dark clouds ahead. What story was Manifest Destiny trying to sell eastern migrants?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Columbia floats into sunlit plains trailing telegraph wire while buffalo and Indigenous families flee into dark clouds ahead. What story was Manifest Destiny trying to sell eastern migrants?",
       "matchSourceIds": [
         "american_west_lesson_2_banner"
       ],
@@ -489,14 +487,17 @@
           "originY": 58,
           "subtitle": "Ahead under dark storm clouds, buffalo herds and Indigenous families retreat westward, exposing how Manifest Destiny painted violent dispossession as divine progress."
         }
-      ],
-      "audioHash": "4034c9ede3b3"
+      ]
     },
     "aw_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at how easily the miners dig right beside the waiting three-masted ship.",
+        "question": "Why did eastern shipping firms advertise California gold as effortless shore wealth, and who actually made guaranteed profits from cards like this?"
+      },
       "matchSourceIds": [
-        "aw_l2_source_b"
+        "aw_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_sB_california_forty_niners"
@@ -535,18 +536,13 @@
           "originY": 86,
           "subtitle": "Check the bottom booking address at Pier 13 and Wall Street: eastern shipping merchants made sure profits long before passengers ever panned a stream."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at how easily the miners dig right beside the waiting three-masted ship.",
-        "question": "Why did eastern shipping firms advertise California gold as effortless shore wealth, and who actually made guaranteed profits from cards like this?"
-      },
-      "audioHash": "27b638bcd214"
+      ]
     },
     "aw_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Chinese miners sift rocky creek gravel far beyond federal courts and sheriffs. What kind of trouble might unmarked claims, sudden gold fever, and racial hostility ignite in camps like this?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Chinese miners sift rocky creek gravel far beyond federal courts and sheriffs. What kind of trouble might unmarked claims, sudden gold fever, and racial hostility ignite in camps like this?",
       "matchSourceIds": [
         "american_west_lesson_3_banner"
       ],
@@ -584,8 +580,7 @@
           "originY": 18,
           "subtitle": "High on the bare ridge, men haul shoulder poles far from federal courts, where unmarked claims, greed, and anti-Chinese racism bred sudden violence."
         }
-      ],
-      "audioHash": "d3a2c698fd7c"
+      ]
     },
     "aw_l3_cameo": {
       "mode": "cameo_intro",
@@ -628,15 +623,17 @@
           "originY": 60,
           "subtitle": "Massive yellow hickory wheels and thick oxhide suspension straps cushioned rutted mountain passes, where slow climbs left stagecoaches vulnerable to masked road agents."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "91179f1b98b8"
+      ]
     },
     "aw_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the unblinking eye, balanced scales, and blank member number printed on the certificate.",
+        "question": "Why did San Francisco merchants wrap extrajudicial executions in Latin slogans and numbered certificates instead of admitting they were breaking the law?"
+      },
       "matchSourceIds": [
-        "aw_l3_source_d"
+        "aw_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_sD_vigilante_certificate"
@@ -675,18 +672,13 @@
           "originY": 69,
           "subtitle": "Formed on the ninth of June 1851 blaming weak courts, wealthy merchants printed grand certificates to legitimise lynchings completely outside official US law."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the unblinking eye, balanced scales, and blank member number printed on the certificate.",
-        "question": "Why did San Francisco merchants wrap extrajudicial executions in Latin slogans and numbered certificates instead of admitting they were breaking the law?"
-      },
-      "audioHash": "cfaa83b2cbba"
+      ]
     },
     "aw_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "An Indigenous hunter watches Oregon Trail crossroads beneath Fort Laramie’s watchtower. When wagons poured across this hunting ground, what threatened the 1834 frontier border?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "An Indigenous hunter watches Oregon Trail crossroads beneath Fort Laramie’s watchtower. When wagons poured across this hunting ground, what threatened the 1834 frontier border?",
       "matchSourceIds": [
         "american_west_lesson_4_banner"
       ],
@@ -724,14 +716,17 @@
           "originY": 60,
           "subtitle": "Sketched by Alfred Jacob Miller during fur-trade days, this busy meeting ground soon gave its name to the landmark 1851 Fort Laramie Treaty."
         }
-      ],
-      "audioHash": "b02127f77b46"
+      ]
     },
     "aw_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the standing agency officials near the buildings with the families gathered around the sacks.",
+        "question": "How did turning treaty annuities into weekly flour handouts allow federal agents to control Plains families far more tightly than military forts?"
+      },
       "matchSourceIds": [
-        "aw_l4_source_e"
+        "aw_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_sE_indian_annuity_rations"
@@ -770,18 +765,13 @@
           "originY": 56,
           "subtitle": "On the far left, a father holds a young child on a crate, showing who suffered whenever corrupt contractors delivered spoiled or late rations."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the standing agency officials near the buildings with the families gathered around the sacks.",
-        "question": "How did turning treaty annuities into weekly flour handouts allow federal agents to control Plains families far more tightly than military forts?"
-      },
-      "audioHash": "bc96d8489300"
+      ]
     },
     "aw_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "A cow grazes on the Rawdings’ turf roof while work mules stand beside their family table and watermelons. What does this sod house suggest about both prairie hardships and survival?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "A cow grazes on the Rawdings’ turf roof while work mules stand beside their family table and watermelons. What does this sod house suggest about both prairie hardships and survival?",
       "matchSourceIds": [
         "american_west_lesson_5_banner"
       ],
@@ -819,12 +809,15 @@
           "originY": 63,
           "subtitle": "Beside the boys stand two harnessed work mules needed to break tangled prairie roots, raising the question of how technology made dry homesteads viable."
         }
-      ],
-      "audioHash": "550da16693da"
+      ]
     },
     "aw_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at Figure Three where one twisted strand locks the sharp wire points.",
+        "question": "Why did a cheap iron invention patented in Illinois destroy open-range ranching faster than state laws or sheriffs ever had?"
+      },
       "matchSourceIds": [
         "aw_l5_source_d"
       ],
@@ -865,18 +858,13 @@
           "originY": 33,
           "subtitle": "Notice the winged hand crank at the upper post twisting both strands taut, creating cheap steel fencing that shut roaming cattle off homestead fields."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at Figure Three where one twisted strand locks the sharp wire points.",
-        "question": "Why did a cheap iron invention patented in Illinois destroy open-range ranching faster than state laws or sheriffs ever had?"
-      },
-      "audioHash": "21612e500e27"
+      ]
     },
     "aw_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Tiny riders dot the horizon around a vast Kansas herd on fenceless grassland. How does this dusty roundup challenge dime-novel myths — and why did ranches need distant railways to boom?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Tiny riders dot the horizon around a vast Kansas herd on fenceless grassland. How does this dusty roundup challenge dime-novel myths — and why did ranches need distant railways to boom?",
       "matchSourceIds": [
         "american_west_lesson_6_banner"
       ],
@@ -914,14 +902,17 @@
           "originY": 32,
           "subtitle": "Spot the tiny mounted rider far along the right horizon, showing that ranch work meant long, dusty teamwork rather than lone dime-novel glamour."
         }
-      ],
-      "audioHash": "226cfda8030c"
+      ]
     },
     "aw_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at Nat Love’s worn trail gear, rifle, and leather chaps in the studio.",
+        "question": "Why did nineteenth-century dime novels and later films write Black cowboys out of Western history despite photographs like Nat Love’s?"
+      },
       "matchSourceIds": [
-        "aw_l6_source_b"
+        "aw_l6_source_a"
       ],
       "matchImageSubstrings": [
         "l06_sB_black_cowboys_west"
@@ -960,18 +951,13 @@
           "originY": 88,
           "subtitle": "At his boots rest the stock saddle and lariat that won Deadwood’s 1876 roping prize, representing the many Black cowboys erased from later myths."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at Nat Love’s worn trail gear, rifle, and leather chaps in the studio.",
-        "question": "Why did nineteenth-century dime novels and later films write Black cowboys out of Western history despite photographs like Nat Love’s?"
-      },
-      "audioHash": "85717370460f"
+      ]
     },
     "aw_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Wyatt Earp and Bat Masterson pose in pressed suits and silver watch chains to back a saloon partner’s feud. What does this portrait suggest about who really controlled cow-town law?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Wyatt Earp and Bat Masterson pose in pressed suits and silver watch chains to back a saloon partner’s feud. What does this portrait suggest about who really controlled cow-town law?",
       "matchSourceIds": [
         "american_west_lesson_7_banner"
       ],
@@ -979,7 +965,7 @@
       "eyebrow": "LESSON SCENE SETTER • DODGE CITY, KANSAS, JUNE 1883",
       "image": "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
       "audio": "/audio/source_tours/aw_l7_banner.mp3",
-      "credit": "Camillus S. Fly, The Dodge City Peace Commission (June 1883) • Boot Hill Museum / US Public Domain Historical Archive",
+      "credit": "Charles A. Conkling, The Dodge City Peace Commission (June 1883) • Boot Hill Museum / US Public Domain Historical Archive",
       "durationSec": 34.5,
       "beats": [
         {
@@ -1009,8 +995,7 @@
           "originY": 58,
           "subtitle": "Notice their pressed woollen suits and silver watch chains: cow-town policing tangled gun bans and civic order with lucrative gambling and saloon rivalries."
         }
-      ],
-      "audioHash": "24a924638f5f"
+      ]
     },
     "aw_l7_cameo": {
       "mode": "cameo_intro",
@@ -1053,13 +1038,15 @@
           "originY": 44,
           "subtitle": "Yet Hickok policed largely from gambling tables and accidentally shot his own deputy dead, prompting Abilene’s council to dismiss him that December."
         }
-      ],
-      "targetStage": 2,
-      "audioHash": "78d386ac7b36"
+      ]
     },
     "aw_l7_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the small round federal badge pinned neatly beside Bass Reeves’s plaid bow tie.",
+        "question": "What does Bass Reeves’s thirty-two-year career reveal about how federal courts actually kept order across Indian Territory compared with frontier gunfighter myths?"
+      },
       "matchSourceIds": [
         "aw_l7_source_d"
       ],
@@ -1100,18 +1087,13 @@
           "originY": 77,
           "subtitle": "Notice his crisp plaid bow tie and round lapel badge: across thirty-two years of federal duty, Reeves arrested over three thousand felons."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the small round federal badge pinned neatly beside Bass Reeves’s plaid bow tie.",
-        "question": "What does Bass Reeves’s thirty-two-year career reveal about how federal courts actually kept order across Indian Territory compared with frontier gunfighter myths?"
-      },
-      "audioHash": "6bcadf9bcaf2"
+      ]
     },
     "aw_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Army generals sit raised on wooden crates opposite blanketed Arapaho and Cheyenne delegates at Fort Laramie in 1868. What might make any peace agreed beneath this tent terribly fragile?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Army generals sit raised on wooden crates opposite blanketed Arapaho and Cheyenne delegates at Fort Laramie in 1868. What might make any peace agreed beneath this tent terribly fragile?",
       "matchSourceIds": [
         "american_west_lesson_8_banner"
       ],
@@ -1149,8 +1131,7 @@
           "originY": 81,
           "subtitle": "Alexander Gardner’s printed label records solemn peace talks, yet how long would Washington honour reservation borders once prospectors smelled gold?"
         }
-      ],
-      "audioHash": "cc5eefd23aae"
+      ]
     },
     "aw_l8_cameo": {
       "mode": "cameo_intro",
@@ -1194,13 +1175,15 @@
           "originY": 24,
           "subtitle": "Behind them crowd tipis where over sixteen hundred Dakota women, elders, and children suffered disease and cold before forced expulsion from Minnesota."
         }
-      ],
-      "targetStage": 3,
-      "audioHash": "562878bfec34"
+      ]
     },
     "aw_l8_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Count the parallel rows of white army wagons winding deep into the valley grass.",
+        "question": "Why does seeing civilian geologists guarded by artillery inside treaty-protected hills reveal the US government’s real intentions six years after Fort Laramie?"
+      },
       "matchSourceIds": [
         "aw_l8_source_e"
       ],
@@ -1241,18 +1224,13 @@
           "originY": 38,
           "subtitle": "Mounted scouts pause in front as this column marches straight into Pahá Sápa, the sacred Black Hills promised forever to the Lakota in 1868."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Count the parallel rows of white army wagons winding deep into the valley grass.",
-        "question": "Why does seeing civilian geologists guarded by artillery inside treaty-protected hills reveal the US government’s real intentions six years after Fort Laramie?"
-      },
-      "audioHash": "4ff152c96594"
+      ]
     },
     "aw_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Fifty thousand settlers race across Oklahoma’s starting line at noon in 1889 to claim two million acres of Indigenous land. What does this rush suggest about what happened to the frontier?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Fifty thousand settlers race across Oklahoma’s starting line at noon in 1889 to claim two million acres of Indigenous land. What does this rush suggest about what happened to the frontier?",
       "matchSourceIds": [
         "american_west_lesson_9_banner"
       ],
@@ -1290,14 +1268,17 @@
           "originY": 26,
           "subtitle": "Across the distant skyline, claimants race onto two million acres taken from Indigenous nations, marking the final rush before the frontier closed."
         }
-      ],
-      "audioHash": "e61dce8d69d9"
+      ]
     },
     "aw_l9_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look from the bold headline down to the travel dates and small warning print below.",
+        "question": "What does the mix of hopeful headlines and sharp financial warnings on this 1878 handbill reveal about the real risks facing Exodusters?"
+      },
       "matchSourceIds": [
-        "aw_l9_source_a"
+        "aw_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_sA_pap_singleton_ho_for_kansas_1878"
@@ -1336,18 +1317,13 @@
           "originY": 80,
           "subtitle": "At the foot, seventy-year-old Nashville carpenter Benjamin Pap Singleton warns migrants against greedy land speculators, guiding thousands of Exodusters toward Kansas."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look from the bold headline down to the travel dates and small warning print below.",
-        "question": "What does the mix of hopeful headlines and sharp financial warnings on this 1878 handbill reveal about the real risks facing Exodusters?"
-      },
-      "audioHash": "aaf0e499aa03"
+      ]
     },
     "aw_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Tombstone’s neat grid ends beside silver-mine headframes and bare ranching hills. Why might sudden silver wealth and competing cattle interests turn frontier towns into battlegrounds?",
       "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "Tombstone’s neat grid ends beside silver-mine headframes and bare ranching hills. Why might sudden silver wealth and competing cattle interests turn frontier towns into battlegrounds?",
       "matchSourceIds": [
         "american_west_lesson_10_banner"
       ],
@@ -1385,14 +1361,17 @@
           "originY": 48,
           "subtitle": "Out in those bare hills grazed local ranching factions, setting northern town marshals like the Earps on a collision course with rural Cowboys."
         }
-      ],
-      "audioHash": "1bc89f780f9e"
+      ]
     },
     "aw_l10_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look from the thick adobe store walls up toward the barred upper-left window.",
+        "question": "How does knowing this courthouse started as a rival cattle firm’s monopoly store reshape our view of law and order in 1878 New Mexico?"
+      },
       "matchSourceIds": [
-        "aw_l10_source_b"
+        "aw_l10_source_a"
       ],
       "matchImageSubstrings": [
         "l10_sB_lincoln_county_courthouse_nm"
@@ -1431,18 +1410,13 @@
           "originY": 68,
           "subtitle": "Look at the central timber balcony and twin stairs: in April 1881, Billy slipped his irons, shot two guards inside, and rode away."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look from the thick adobe store walls up toward the barred upper-left window.",
-        "question": "How does knowing this courthouse started as a rival cattle firm’s monopoly store reshape our view of law and order in 1878 New Mexico?"
-      },
-      "audioHash": "d791a59acd82"
+      ]
     },
     "aw_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Amos Bad Heart Bull painted crescent hoofprints and tied horse tails across these Lakota warriors’ regalia. What do those careful details suggest about Lakota confidence on the eve of 1876?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Amos Bad Heart Bull painted crescent hoofprints and tied horse tails across these Lakota warriors’ regalia. What do those careful details suggest about Lakota confidence on the eve of 1876?",
       "matchSourceIds": [
         "american_west_lesson_11_banner"
       ],
@@ -1480,8 +1454,7 @@
           "originY": 44,
           "subtitle": "On the right, paired warhorses step together with tied tails, capturing Lakota unity and pride on the eve of the 1876 Little Bighorn campaign."
         }
-      ],
-      "audioHash": "7c5b896f4286"
+      ]
     },
     "aw_l11_cameo": {
       "mode": "cameo_intro",
@@ -1524,17 +1497,19 @@
           "originY": 86,
           "subtitle": "Down by his hooves, John Grabill’s placard labels Custer’s defeat a massacre, fuelling public demands to crush Lakota independence completely."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "e7a404f98a8c"
+      ]
     },
     "aw_l11_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
+      "watchQuestion": {
+        "watchCue": "Compare the dramatic mounted battle scene with the quiet log cabin history actually records.",
+        "question": "Why did commercial printmakers invent a dramatic cavalry charge around Sitting Bull’s killing, and how could distorted imagery deepen panic before Wounded Knee?"
+      },
       "matchSourceIds": [
-        "aw_l11_source_d"
+        "aw_l11_source_a"
       ],
       "matchImageSubstrings": [
         "l11_sD_death_of_sitting_bull_1890"
@@ -1573,19 +1548,14 @@
           "originY": 95,
           "subtitle": "Sensationalised prints inflamed panic over the peaceful Ghost Dance, just fourteen days before the 7th Cavalry massacred Lakota families at Wounded Knee Creek."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the dramatic mounted battle scene with the quiet log cabin history actually records.",
-        "question": "Why did commercial printmakers invent a dramatic cavalry charge around Sitting Bull’s killing, and how could distorted imagery deepen panic before Wounded Knee?"
-      },
-      "audioHash": "20ac2d029d23"
+      ]
     },
     "aw_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Men stand beside a thirty-foot wall of buffalo skulls stacked outside a Detroit factory in 1892. What devastation would this industrial slaughter bring to Indigenous nations across the Plains?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:34)",
+      "watchQuestion": "Men stand beside a thirty-foot wall of buffalo skulls stacked outside a Detroit factory in 1892. What devastation would this industrial slaughter bring to Indigenous nations across the Plains?",
       "matchSourceIds": [
         "american_west_lesson_12_banner"
       ],
@@ -1623,16 +1593,19 @@
           "originY": 62,
           "subtitle": "Ground into industrial fertiliser and bone-ash charcoal, this deliberate slaughter destroyed the sacred animal that sustained free Indigenous life across the Plains."
         }
-      ],
-      "audioHash": "b4988e4d46fd"
+      ]
     },
     "aw_l12_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
+      "watchQuestion": {
+        "watchCue": "Compare both Tom Torlino’s clothing and the stark lighting difference across the two portraits.",
+        "question": "How did photographer John Choate’s lighting and costume changes seek to persuade Congress that boarding schools succeeded, while concealing the cost to Indigenous children?"
+      },
       "matchSourceIds": [
-        "aw_l12_source_d"
+        "aw_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_sD_tom_torlino_carlisle_1882"
@@ -1671,12 +1644,7 @@
           "originY": 40,
           "subtitle": "Notice how photographer John Choate flooded the second portrait with harsh lamp light so Torlino’s skin looked paler, staging assimilation propaganda for Congress."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare both Tom Torlino’s clothing and the stark lighting difference across the two portraits.",
-        "question": "How did photographer John Choate’s lighting and costume changes seek to persuade Congress that boarding schools succeeded, while concealing the cost to Indigenous children?"
-      },
-      "audioHash": "7df30a301d4c"
+      ]
     },
     "aw_l1_cameo": {
       "mode": "cameo_intro",
@@ -1719,9 +1687,7 @@
           "originY": 50,
           "subtitle": "Because Lakota bands moved tipis seasonally behind the buffalo, ruled by consensus councils, and refused private land sales, white Americans dismissed the Plains as “unused wilderness.” Why was collision inevitable?"
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "97e5b884e4d1"
+      ]
     },
     "aw_l2_cameo": {
       "mode": "cameo_intro",
@@ -1764,9 +1730,7 @@
           "originY": 50,
           "subtitle": "With church-controlled water irrigation and the Perpetual Emigrating Fund, Young built a desert Zion—just as the 1848 Mexican War made Utah US territory!"
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "eb56986f731d"
+      ]
     },
     "aw_l4_cameo": {
       "mode": "cameo_intro",
@@ -1809,9 +1773,7 @@
           "originY": 50,
           "subtitle": "Washington promised annuities for safe trail passage and forts, yet no single chief could bind warrior societies, and English clauses hid fatal contradictions."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "145611b8b55a"
+      ]
     },
     "aw_l5_cameo": {
       "mode": "cameo_intro",
@@ -1854,9 +1816,7 @@
           "originY": 62,
           "subtitle": "Twelve thousand Chinese workers who blasted Sierra tunnels were pushed out of this photo—while iron rails sliced Plains buffalo hunting grounds in two."
         }
-      ],
-      "targetStage": 1,
-      "audioHash": "b34aa8945f12"
+      ]
     },
     "aw_l6_cameo": {
       "mode": "cameo_intro",
@@ -1899,9 +1859,7 @@
           "originY": 50,
           "subtitle": "Cattle barons soon stocked open northern Plains ranches—until overstocking and the freezing “Great Die-Up” winter of 1886–87 ended the open-range era."
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "1799f0cdd496"
+      ]
     },
     "aw_l9_cameo": {
       "mode": "cameo_intro",
@@ -1944,9 +1902,7 @@
           "originY": 48,
           "subtitle": "Left with dry upland plots picked over by railroads, how did wind pumps, barbed wire, Turkey Red wheat, and mutual aid keep Plains farms alive?"
         }
-      ],
-      "targetStage": 4,
-      "audioHash": "2796d1caaf4c"
+      ]
     },
     "aw_l10_cameo": {
       "mode": "cameo_intro",
@@ -1989,9 +1945,7 @@
           "originY": 50,
           "subtitle": "From Billy the Kid in Lincoln County to rich Wyoming cattle barons hiring Texas gunmen in Johnson County, what happened when lawmen served rival factions?"
         }
-      ],
-      "targetStage": 2,
-      "audioHash": "bc47ddaef9cf"
+      ]
     },
     "aw_l12_cameo": {
       "mode": "cameo_intro",
@@ -2034,9 +1988,7 @@
           "originY": 76,
           "subtitle": "With buffalo herds exterminated by 1885, the 1887 Dawes Act broke tribal reservations into small individual plots—pushing Plains despair toward Wounded Knee in 1890."
         }
-      ],
-      "targetStage": 5,
-      "audioHash": "422bd38cc2a5"
+      ]
     }
   }
 }

@@ -1,5 +1,6 @@
 {
   "unitId": "american_west",
+  "preserveExisting": true,
   "tours": [
     {
       "id": "aw_l1_banner",
@@ -48,7 +49,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l1_source_d"
+        "aw_l1_source_e"
       ],
       "matchImageSubstrings": [
         "l01_sD_ledger_art_warfare"
@@ -132,7 +133,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l2_source_b"
+        "aw_l2_source_d"
       ],
       "matchImageSubstrings": [
         "l02_sB_california_forty_niners"
@@ -257,7 +258,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l3_source_d"
+        "aw_l3_source_e"
       ],
       "matchImageSubstrings": [
         "l03_sD_vigilante_certificate"
@@ -341,7 +342,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l4_source_e"
+        "aw_l4_source_c"
       ],
       "matchImageSubstrings": [
         "l04_sE_indian_annuity_rations"
@@ -509,7 +510,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l6_source_b"
+        "aw_l6_source_a"
       ],
       "matchImageSubstrings": [
         "l06_sB_black_cowboys_west"
@@ -558,7 +559,7 @@
       "title": "The Dodge City Peace Commission — Lawmen and Saloon Politics (June 1883)",
       "eyebrow": "LESSON SCENE SETTER • DODGE CITY, KANSAS, JUNE 1883",
       "image": "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
-      "credit": "Camillus S. Fly, The Dodge City Peace Commission (June 1883) • Boot Hill Museum / US Public Domain Historical Archive",
+      "credit": "Charles A. Conkling, The Dodge City Peace Commission (June 1883) • Boot Hill Museum / US Public Domain Historical Archive",
       "styleSuffix": "speaking with taut documentary intrigue and sharp historical clarity",
       "beats": [
         {
@@ -843,7 +844,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l9_source_a"
+        "aw_l9_source_d"
       ],
       "matchImageSubstrings": [
         "l09_sA_pap_singleton_ho_for_kansas_1878"
@@ -927,7 +928,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l10_source_b"
+        "aw_l10_source_a"
       ],
       "matchImageSubstrings": [
         "l10_sB_lincoln_county_courthouse_nm"
@@ -1053,7 +1054,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "aw_l11_source_d"
+        "aw_l11_source_a"
       ],
       "matchImageSubstrings": [
         "l11_sD_death_of_sitting_bull_1890"
@@ -1138,7 +1139,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "aw_l12_source_d"
+        "aw_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_sD_tom_torlino_carlisle_1882"

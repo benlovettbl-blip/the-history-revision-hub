@@ -10,7 +10,7 @@
   "title": "The American West — The Big Story (c1835–c1895)",
   "eyebrow": "EDEXCEL GCSE PAPER 2 • c1835–c1895",
   "image": "/images/american_west/l02_banner_american_progress.jpg",
-  "credit": "Archival plates & Indigenous artworks: Library of Congress (John Gast 1872, Mormon Wagon Train 1847, Solomon Butcher 1884, Erwin Smith, Wounded Knee / John Vachon, PD), US National Archives / NARA (Homestead Certificate 1868, Glidden Patent 1874, Custer Expedition 1874, Promontory Summit 1869, PD), Smithsonian / Public Domain (George Catlin Plains Council c.1850, Amos Bad Heart Bull Ledger Art), California Digital Library (Clipper Broadside c.1850, PD), Bancroft Library (Chinese Railroad Workers 1870, PD), University of Oklahoma Western History Collections (Bass Reeves, PD), Yale Beinecke Library (Tom Torlino 1882–85, PD) & Burton Historical Collection (Buffalo Skulls c.1892, PD)",
+  "credit": "Archival plates & Indigenous artworks: Library of Congress (John Gast 1872, Mormon Wagon Train reenactment c.1912, Solomon Butcher 1884, Erwin Smith, Wounded Knee / John Vachon, PD), US National Archives / NARA (Homestead Certificate 1868, Glidden Patent 1874, Custer Expedition 1874, Promontory Summit 1869, PD), Smithsonian / Public Domain (George Catlin Plains Council c.1850, Amos Bad Heart Bull Ledger Art), California Digital Library (Clipper Broadside c.1850, PD), Bancroft Library (Chinese Railroad Workers 1870, PD), University of Oklahoma Western History Collections (Bass Reeves, PD), Yale Beinecke Library (Tom Torlino 1882–85, PD) & Burton Historical Collection (Buffalo Skulls c.1892, PD)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -112,7 +112,7 @@
       "compareImages": [
         {
           "image": "/images/american_west/l02_p3_mormon_wagon_train.png",
-          "label": "Mormon Pioneers • 1847",
+          "label": "Mormon Trail Reenactment • 1847 Route",
           "objectPosition": "50% 50%",
           "fit": "contain"
         },
