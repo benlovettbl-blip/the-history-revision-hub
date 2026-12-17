@@ -1776,9 +1776,9 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Third-century AD gold Aboukir medallion obverse depicting Queen Olympias veiled in profile (Walters Art Museum 59.2)",
     },
     lesson_1_2: {
-      banner: "/images/ocr_ancient/q09_alex_vergina_tomb_philip_facade.jpg",
-      bannerAlt: "Painted Doric marble facade androyal hunt frieze of Tomb II at Vergina (ancient Aegae) in Macedonia",
-      cardImage: "/images/ocr_ancient/q09_alex_vergina_tomb_philip_facade.jpg",
+      banner: "/images/ocr_alexander/cinema/c02_vergina_tomb_ii_facade.jpg",
+      bannerAlt: "Painted Doric marble facade and royal hunt frieze of Royal Tomb II at Vergina (ancient Aegae) in Macedonia",
+      cardImage: "/images/ocr_alexander/cinema/c02_vergina_tomb_ii_facade.jpg",
       heroCameo: "/images/ocr_ancient/q09_alex_philip_ii_gold_stater.jpg",
       cameoAlt: "Macedonian gold stater of Philip II showing laureate Apollo on the obverse and a victorious two-horse biga chariot inscribed PHILIPPOU on the reverse",
     },
@@ -1798,7 +1798,7 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_2_2: {
       banner: "/images/ocr_ancient/q09_alex_tyre_island_causeway_ruins.jpg",
-      bannerAlt: "Colonnaded ruins of ancient Tyre beside the Mediterranean waters bridged by Alexander’s 332 BC siege mole",
+      bannerAlt: "Colonnaded Roman road, stone arch and hippodrome at Al-Bass on ancient Tyre’s silted-over 332 BC siege causeway",
       cardImage: "/images/ocr_ancient/q09_alex_tyre_island_causeway_ruins.jpg",
       heroCameo: "/images/ocr_ancient/q09_alex_equestrian_bronze_mann.jpg",
       cameoAlt: "First-century BC bronze equestrian statuette from Herculaneum showing Alexander bareheaded in Macedonian cuirass rearing on Bucephalus (Naples MANN)",
@@ -1819,7 +1819,7 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_3_2: {
       banner: "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
-      bannerAlt: "Excavated Hellenistic ramparts and river plain of Ai Khanoum on the Oxus frontier in Bactria",
+      bannerAlt: "Carved Hellenistic limestone relief of a heroic youth wearing a draped Greek cloak from Ai-Khanoum in Bactria",
       cardImage: "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
       cardPosition: "center 35%",
       heroCameo: "/images/ocr_ancient/q09_alex_acropolis_portrait_head.jpg",
@@ -1827,7 +1827,7 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_3_3: {
       banner: "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
-      bannerAlt: "Eroded loess mounds and ramparts of ancient Maracanda (Afrasiab, Samarkand) in Sogdiana",
+      bannerAlt: "Blue-ground Sogdian wall painting from Afrasiab (ancient Maracanda, Samarkand) showing bearded Central Asian envoys riding camels",
       cardImage: "/images/ocr_ancient/alex_macedonian_phalanx.jpg",
       cardPosition: "center 30%",
       heroCameo: "/images/ocr_ancient/q09_alex_bactria_helmeted_coin.jpg",
@@ -1845,14 +1845,14 @@ export const ICONIC_LESSON_VISUALS = {
       bannerAlt: "Weather-worn monumental stone lion sculpture at Ecbatana (modern Hamadan) associated with Alexander’s memorial to Hephaestion",
       cardImage: "/images/ocr_ancient/q09_alex_ecbatana_stone_lion_hamadan.jpg",
       heroCameo: "/images/ocr_ancient/q09_alex_hephaestion_portrait_head.jpg",
-      cameoAlt: "Fourth-century BC marble portrait head from the Getty Villa widely identified as Alexander’s closest companion and chiliarch Hephaestion",
+      cameoAlt: "Double marble portrait at the Getty Villa showing Alexander the Great (left) beside a fourth-century BC head widely identified as his companion and chiliarch Hephaestion (right)",
     },
     lesson_4_3: {
       banner: "/images/ocr_ancient/q09_alex_babylon_palace_ruins_iraq.jpg",
       bannerAlt: "Monumental brick walls and palm-lined ruins of royal Babylon where Alexander died in June 323 BC",
       cardImage: "/images/ocr_ancient/q09_alex_babylon_palace_ruins_iraq.jpg",
-      heroCameo: "/images/ocr_ancient/q09_alex_proskynesis_treasury_relief.jpg",
-      cameoAlt: "Persepolis Treasury relief detail of a Median courtier raising his right hand to his lips in the Persian gesture of proskynesis",
+      heroCameo: "/images/ocr_alexander/cinema/c08_persepolis_royal_audience_relief.jpg",
+      cameoAlt: "Persepolis Treasury audience relief showing the enthroned Great King before two incense burners and a bearded Median courtier raising his right hand to his lips in proskynesis",
     },
   },
   // =========================================================================
@@ -1951,7 +1951,7 @@ export const ICONIC_LESSON_VISUALS = {
   ocr_cleopatra: {
     lesson_1_1: {
       banner: "/images/ocr_ancient/q09_cleo_alexandria_kom_el_dikka.jpg",
-      bannerAlt: "Marble Greco-Roman auditoria and colonnaded civic ruins at Kom el-Dikka in central Alexandria",
+      bannerAlt: "Brick vaulted Roman baths and re-erected marble columns at Kom el-Dikka in central Alexandria",
       cardImage: "/images/ocr_ancient/q09_cleo_alexandria_kom_el_dikka.jpg",
       heroCameo: "/images/ocr_ancient/q09_cleo_arsinoe_gold_octodrachm.jpg",
       cameoAlt: "Ptolemaic gold mnaieion (octodrachm) showing deified Queen Arsinoe II veiled and diademed with lotus sceptre",
@@ -1965,7 +1965,7 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_1_3: {
       banner: "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
-      bannerAlt: "Carved black basalt Egyptian statue of a Ptolemaic queen wearing the tripartite wig and knotted Isis-mantle (Metropolitan Museum of Art)",
+      bannerAlt: "Carved dolomitic limestone Egyptian statue of a Ptolemaic queen wearing corkscrew locks, knotted Isis-mantle and cornucopia (Metropolitan Museum of Art 89.2.660)",
       cardImage: "/images/ocr_ancient/cleo_pharos_coin.jpg",
       cardPosition: "center 45%",
       heroCameo: "/images/ocr_ancient/q09_cleo_herculaneum_portrait_mann.jpg",
@@ -1980,7 +1980,7 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_2_2: {
       banner: "/images/ocr_ancient/cleo_venus_genetrix.jpg",
-      bannerAlt: "Panoramic view over Julius Caesar’s Forum Julium precinct and Imperial Fora in Rome where Caesar dedicated the Temple of Venus Genetrix in 46 BC",
+      bannerAlt: "Panoramic view over Rome’s Imperial Fora looking across Trajan’s Forum and Augustus’s Forum toward the site of Julius Caesar’s Forum Julium and Temple of Venus Genetrix",
       cardImage: "/images/ocr_ancient/cleo_venus_genetrix.jpg",
       heroCameo: "/images/ocr_ancient/q09_cleo_green_caesar_berlin.jpg",
       cameoAlt: "Carved Egyptian green greywacke portrait bust of Julius Caesar (“Green Caesar”, Antikensammlung Berlin)",
@@ -1994,10 +1994,10 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_3_1: {
       banner: "/images/ocr_ancient/q09_cleo_tarsus_cydnus_river.jpg",
-      bannerAlt: "Cascading waters of the River Cydnus at Tarsus in Cilicia where Cleopatra sailed in purple sails to meet Mark Antony in 41 BC",
+      bannerAlt: "Ancient paved Roman colonnaded street at Tarsus in Cilicia where Cleopatra arrived up the nearby River Cydnus to meet Mark Antony in 41 BC",
       cardImage: "/images/ocr_ancient/q09_cleo_tarsus_cydnus_river.jpg",
       heroCameo: "/images/ocr_ancient/q09_cleo_antony_dionysus_cistophorus.jpg",
-      cameoAlt: "Silver cistophoric tetradrachm minted at Ephesus (39 BC) showing Mark Antony crowned with Dionysus’s ivy wreath above the mystic cista basket",
+      cameoAlt: "Silver cistophoric tetradrachm minted at Ephesus (39 BC) showing Mark Antony in Dionysus’s ivy wreath on the obverse and Octavia above the mystic cista flanked by coiled snakes on the reverse",
     },
     lesson_3_2: {
       banner: "/images/ocr_ancient/q09_cleo_porticus_octaviae_rome.jpg",
@@ -2011,7 +2011,7 @@ export const ICONIC_LESSON_VISUALS = {
       bannerAlt: "Concentric Roman brick drum of the Mausoleum of Augustus begun by Octavian on the Campus Martius in 28 BC",
       cardImage: "/images/ocr_ancient/q09_cleo_mausoleum_of_augustus_rome.jpg",
       heroCameo: "/images/ocr_ancient/q09_cleo_royal_papyrus_ginesthoi.jpg",
-      cameoAlt: "Alexandrian tax-exemption papyrus of 33 BC (BGU XIV 2376, Berlin) subscripted at the foot with the single Greek royal command ginesthoi (“Make it happen”)",
+      cameoAlt: "Ptolemaic Greek papyrus fragment of Homer’s Odyssey (c. 285–250 BC, Metropolitan Museum of Art) illustrating Alexandrian Greek scribal culture",
     },
     lesson_4_1: {
       banner: "/images/ocr_ancient/q09_cleo_ambracian_gulf_actium.jpg",
@@ -2025,11 +2025,11 @@ export const ICONIC_LESSON_VISUALS = {
       bannerAlt: "Ashlar stone podium of Octavian’s Actium Victory Monument overlooking Nicopolis in Epirus with socket holes where captured warship rams were mounted",
       cardImage: "/images/ocr_ancient/q09_cleo_nicopolis_actium_monument.jpg",
       heroCameo: "/images/ocr_ancient/q09_cleo_octavian_actium_denarius.jpg",
-      cameoAlt: "Silver denarius of Octavian celebrating victory over Antony and Cleopatra with winged Victory standing on the prow of a warship",
+      cameoAlt: "Silver denarius reverse of Octavian celebrating victory after Actium with Octavian driving a four-horse triumphal chariot above an arch inscribed IMP CAESAR (29–27 BC, Met Museum)",
     },
     lesson_4_3: {
       banner: "/images/ocr_ancient/q09_cleo_augustus_egypt_obelisk_rome.jpg",
-      bannerAlt: "Red Aswan granite Obelisk of Montecitorio brought from Heliopolis to Rome by Augustus in 10 BC and inscribed with Egypt’s subjugation",
+      bannerAlt: "Skyward red granite shaft and pyramidion of the Flaminio Obelisk carved for Seti I and Ramesses II and erected by Augustus in Rome’s Circus Maximus in 10 BC",
       cardImage: "/images/ocr_ancient/q09_cleo_augustus_egypt_obelisk_rome.jpg",
       heroCameo: "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
       cameoAlt: "First-century AD marble Augustus of Prima Porta statue wearing the reliefs-carved imperial cuirass with Cupid astride a dolphin (Vatican Museums)",

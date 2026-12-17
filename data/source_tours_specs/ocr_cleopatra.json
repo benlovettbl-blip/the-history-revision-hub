@@ -9,10 +9,10 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_1_banner"
       ],
-      "title": "Marble Civic Ruins of Greco-Roman Alexandria at Kom el-Dikka",
+      "title": "Brick Vaulted Baths and Marble Colonnades of Kom el-Dikka, Alexandria",
       "eyebrow": "LESSON SCENE SETTER • ALEXANDRIA, c. 69–51 BC",
       "image": "/images/ocr_ancient/q09_cleo_alexandria_kom_el_dikka.jpg",
-      "credit": "Greco-Roman Civic Ruins at Kom el-Dikka, Alexandria • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Roman Brick Baths and Civic Ruins at Kom el-Dikka, Alexandria • Wikimedia Commons (CC BY-SA 3.0)",
       "styleSuffix": "speaking with cosmopolitan Mediterranean richness and dynastic intrigue",
       "beats": [
         {
@@ -29,7 +29,7 @@
           "originX": 44,
           "originY": 58,
           "scale": 2,
-          "text": "Look down the curved marble seating and paved avenues of Kom el-Dikka: for over two centuries Macedonian Ptolemies ruled here in Greek while styling themselves living pharaohs upstream."
+          "text": "Look down the vaulted brick bathhouse and re-erected marble columns of Kom el-Dikka: for over two centuries Macedonian Ptolemies ruled Alexandria in Greek while styling themselves living pharaohs upstream."
         },
         {
           "id": "b3",
@@ -49,27 +49,27 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_1_cameo"
       ],
-      "title": "Ptolemaic Gold Mnaieion (Octodrachm) of Deified Queen Arsinoe II",
+      "title": "Ptolemaic Gold Octodrachm Obverse of Deified Queen Arsinoe II",
       "eyebrow": "ROYAL WOMEN CLUE • PTOLEMAIC QUEENS",
       "image": "/images/ocr_ancient/q09_cleo_arsinoe_gold_octodrachm.jpg",
-      "credit": "Gold Octodrachm of Arsinoe II Philadelphos • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Gold Octodrachm of Arsinoe II (Obverse, 1965.552.a), Cleveland Museum of Art • CC0 / Wikimedia Commons",
       "styleSuffix": "speaking with regal numismatic clarity and sharp political insight",
       "beats": [
         {
           "id": "b1",
           "label": "1. Diadem, Veil, and Sceptre",
-          "originX": 26,
-          "originY": 48,
+          "originX": 48,
+          "originY": 36,
           "scale": 2.05,
           "text": "Struck in heavy Egyptian gold, Ptolemaic ancestor Queen Arsinoe II wears both the Macedonian royal diadem and stephane crown, with the tip of a lotus sceptre rising above her veil."
         },
         {
           "id": "b2",
-          "label": "2. Double Cornucopia Reverse",
-          "originX": 74,
-          "originY": 48,
+          "label": "2. Royal Profile & Mint Control",
+          "originX": 44,
+          "originY": 56,
           "scale": 2.05,
-          "text": "On the reverse overflow twin horns of plenty bound with royal fillets and inscribed ARSINOES PHILADELPHOU—advertising Nile abundance and divine dynastic cult."
+          "text": "Notice the crisp Greek portrait profile and the small Greek letter kappa stamped behind her veil—advertising royal authority, court prestige, and Ptolemaic wealth across the eastern Mediterranean."
         },
         {
           "id": "b3",
@@ -169,19 +169,19 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_3_banner"
       ],
-      "title": "Black Basalt Statue of a Ptolemaic Queen in Knotted Isis Robes",
+      "title": "Limestone Statue of a Ptolemaic Queen in Knotted Isis Robes",
       "eyebrow": "LESSON SCENE SETTER • HERMONTHIS & ALEXANDRIA, 51–48 BC",
       "image": "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
-      "credit": "Black Basalt Statue of a Ptolemaic Queen as Isis, Metropolitan Museum of Art (2019.139) • Open Access (CC0)",
+      "credit": "Limestone Statue of a Ptolemaic Queen as Isis, Metropolitan Museum of Art (89.2.660) • Open Access (CC0)",
       "styleSuffix": "speaking with sacred Egyptian poise and political sharpness",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Pharaoh in Black Basalt",
+          "label": "1. Pharaoh in Pale Limestone",
           "originX": 50,
           "originY": 44,
           "scale": 1.45,
-          "text": "Spring, 51 BC. Carved in polished Egyptian dark stone, this Ptolemaic queen wears corkscrew locks and the sacred Isis knot tied squarely over her breast."
+          "text": "Spring, 51 BC. Carved in pale Egyptian limestone, this Ptolemaic queen wears corkscrew locks and the sacred Isis knot tied squarely over her breast."
         },
         {
           "id": "b2",
@@ -329,27 +329,27 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_2_banner"
       ],
-      "title": "Julius Caesar’s Forum Julium Precinct in the Heart of Rome",
+      "title": "Imperial Fora Horizon Above Julius Caesar’s Forum Julium, Rome",
       "eyebrow": "LESSON SCENE SETTER • ROME, 46–44 BC",
       "image": "/images/ocr_ancient/cleo_venus_genetrix.jpg",
-      "credit": "Imperial Fora and Forum Julium Precinct, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Imperial Fora View (Trajan’s & Augustus’s Forums Near Forum Julium), Rome • Photo: Kurt Kaiser (CC0)",
       "styleSuffix": "speaking with Roman aristocratic scandal and urban clarity",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Caesar’s New Forum",
-          "originX": 48,
-          "originY": 56,
+          "label": "1. Expanding Rome’s Monumental Centre",
+          "originX": 50,
+          "originY": 54,
           "scale": 1.45,
-          "text": "Rome, September 46 BC. Just north of the cramped Republican Forum, Julius Caesar dedicated his gleaming marble Forum Julium during four lavish triumphs—including an Egyptian parade."
+          "text": "Rome, September 46 BC. Just beside these later Imperial Fora of Trajan and Augustus, Julius Caesar built his gleaming Forum Julium—dedicated during four lavish triumphs that paraded captive Egyptians."
         },
         {
           "id": "b2",
-          "label": "2. Golden Cleopatra Inside",
-          "originX": 32,
-          "originY": 64,
-          "scale": 2,
-          "text": "Inside the precinct’s Temple of Venus Genetrix—divine ancestress of the Julian clan—Caesar shocked conservative senators by placing a gilded statue of Queen Cleopatra beside the goddess herself."
+          "label": "2. Golden Cleopatra Beside Venus",
+          "originX": 36,
+          "originY": 58,
+          "scale": 1.9,
+          "text": "Across the avenue inside Caesar’s Forum Temple of Venus Genetrix—divine ancestress of the Julian clan—he shocked traditional senators by placing a gilded statue of Queen Cleopatra beside the goddess herself."
         },
         {
           "id": "b3",
@@ -489,26 +489,26 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_1_banner"
       ],
-      "title": "Waters of the River Cydnus at Tarsus in Cilicia",
+      "title": "Ancient Paved Roman Street of Tarsus in Cilicia",
       "eyebrow": "LESSON SCENE SETTER • TARSUS, CILICIA, 41 BC",
       "image": "/images/ocr_ancient/q09_cleo_tarsus_cydnus_river.jpg",
-      "credit": "River Cydnus Waterfalls at Tarsus, Cilicia (Mersin, Turkey) • Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Ancient Roman Road at Tarsus, Mersin Province • Photo: Nedim Ardoğa / Wikimedia Commons (CC BY-SA 3.0)",
       "styleSuffix": "speaking with theatrical Hellenistic splendour and cool political calculation",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Summoned to Cilicia",
+          "label": "1. Stone Streets of Tarsus",
           "originX": 50,
           "originY": 50,
-          "scale": 1.4,
-          "text": "Tarsus, southern Asia Minor, late summer 41 BC. After defeating Caesar’s assassins at Philippi, triumvir Mark Antony summoned Egypt’s queen up the River Cydnus to explain her wartime neutrality."
+          "scale": 1.45,
+          "text": "Tarsus in Cilicia, late summer 41 BC. Walk the ancient stone pavements of this strategic city beside the River Cydnus, where triumvir Mark Antony summoned Egypt’s queen to answer for her wartime neutrality."
         },
         {
           "id": "b2",
           "label": "2. Silver Oars and Purple Sails",
           "originX": 48,
           "originY": 62,
-          "scale": 1.95,
+          "scale": 1.9,
           "text": "Deliberately delaying until expectation peaked, Cleopatra glided upstream on a gilded barge with purple sails, silver oars timed to flutes, and exotic incense drifting across both riverbanks."
         },
         {
@@ -532,24 +532,24 @@
       "title": "Silver Cistophorus of Mark Antony Crowned with Dionysus’s Ivy (Ephesus, 39 BC)",
       "eyebrow": "EASTERN IDEOLOGY CLUE • ANTONY AS NEW DIONYSUS",
       "image": "/images/ocr_ancient/q09_cleo_antony_dionysus_cistophorus.jpg",
-      "credit": "Silver Cistophoric Tetradrachm of Mark Antony (Ephesus, 39 BC) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Silver Cistophoric Tetradrachm of Mark Antony & Octavia (Ephesus, 39 BC, RPC I 2201) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
       "styleSuffix": "speaking with astute cultural-political insight and numismatic precision",
       "beats": [
         {
           "id": "b1",
           "label": "1. Ivy Wreath of Dionysus",
-          "originX": 26,
-          "originY": 46,
+          "originX": 25,
+          "originY": 44,
           "scale": 2.05,
-          "text": "Minted at Ephesus in 39 BC, thick-necked Mark Antony wears the berry-studded ivy wreath of Dionysus—divine conqueror of the East—encircled by twisting Dionysiac serpents."
+          "text": "Minted at Ephesus in 39 BC, thick-necked Mark Antony wears the berry-studded ivy wreath of Dionysus—divine conqueror of the East—encircled by Dionysiac ivy leaves and blossoms."
         },
         {
           "id": "b2",
           "label": "2. Twin Coiled Snakes",
           "originX": 74,
-          "originY": 48,
+          "originY": 50,
           "scale": 2.05,
-          "text": "On the right reverse, two knotted snakes rear above a sacred mystic basket, speaking directly to Greek cities accustomed to worshipping Hellenistic kings as living gods."
+          "text": "On the right reverse, Octavia’s bust sits atop a sacred mystic basket flanked by two coiled snakes, speaking directly to Greek cities accustomed to worshipping rulers as living gods."
         },
         {
           "id": "b3",
@@ -689,35 +689,35 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_3_cameo"
       ],
-      "title": "The Royal Tax Papyrus of 33 BC Subscripted “Ginesthoi” (“Make It Happen”)",
-      "eyebrow": "AUTOGRAPH CLUE • ALEXANDRIA, FEBRUARY 33 BC",
+      "title": "Ptolemaic Greek Papyrus Fragment of Homer’s Odyssey (c. 285–250 BC)",
+      "eyebrow": "GREEK CHANCERY CLUE • ALEXANDRIAN PAPYRUS CRAFT",
       "image": "/images/ocr_ancient/q09_cleo_royal_papyrus_ginesthoi.jpg",
-      "credit": "Cleopatra Tax-Exemption Papyrus (BGU XIV 2376, 23 February 33 BC), Ägyptisches Museum Berlin • Wikimedia Commons (Public Domain)",
+      "credit": "Papyrus Fragment with Lines from Homer’s Odyssey (c. 285–250 BC, Met Museum DP137336) • CC0",
       "styleSuffix": "speaking with quiet archival thrill and palaeographic precision",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Tax Privileges for Canidius",
-          "originX": 48,
-          "originY": 36,
-          "scale": 1.9,
-          "text": "Written on recycled Egyptian papyrus in February 33 BC, nineteen lines of official Greek grant sweeping wheat-export and wine-import tax exemptions to Antony’s top general, Publius Canidius Crassus."
+          "label": "1. Royal Greek Script on Reed",
+          "originX": 50,
+          "originY": 34,
+          "scale": 1.95,
+          "text": "Survived in dry Egyptian sands from the early Ptolemaic era, columns of delicate Greek uncial letters like these show the literary and scribal culture inside Alexandria’s palace bureaucracy."
         },
         {
           "id": "b2",
-          "label": "2. One Single Royal Word",
-          "originX": 68,
-          "originY": 76,
-          "scale": 2.25,
-          "text": "Zoom down to the bottom right margin: in a bold, distinct hand stands the single Greek word GINESTHOI—“Let it be done!”—widely identified as Cleopatra’s own royal signature."
+          "label": "2. From Homer to Crown Decrees",
+          "originX": 50,
+          "originY": 58,
+          "scale": 2.05,
+          "text": "In February 33 BC, Alexandria’s chancery wrote a similar Greek papyrus granting sweeping grain-export and wine-import tax exemptions to Mark Antony’s general Canidius—sealed by one sharp royal command: Ginesthoi, let it be done!"
         },
         {
           "id": "b3",
           "label": "3. Financing the War Fleet",
-          "originX": 44,
-          "originY": 62,
-          "scale": 1.75,
-          "text": "While Roman poets painted a drunken sorceress, this working decree shows an acute administrator binding Roman generals to Egypt’s treasury on the eve of Actium."
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.4,
+          "text": "While Roman poets painted a drunken sorceress, that surviving 33 BC tax decree—together with Ptolemaic papyrus governance—shows an acute administrator binding Roman generals to Egypt’s treasury on the eve of Actium."
         }
       ]
     },
@@ -769,34 +769,34 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_1_cameo"
       ],
-      "title": "Silver Legionary Denarius of Mark Antony (32–31 BC) — Galley and Aquila",
+      "title": "Silver Legionary Denarius of Mark Antony (32–31 BC) — Aquila and Galley",
       "eyebrow": "WAR PAYROLL CLUE • ACTIUM CAMPAIGN COINAGE",
       "image": "/images/ocr_ancient/q09_cleo_antony_legionary_denarius.jpg",
-      "credit": "Silver Legionary Denarius of Mark Antony (LEG VI, 32–31 BC) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Silver Legionary Denarius of Mark Antony (PAS FindID 477017, Bristol) • CC BY-SA 4.0",
       "styleSuffix": "speaking with forensic military-economic detail and tactical focus",
       "beats": [
         {
           "id": "b1",
           "label": "1. Oared War Galley",
-          "originX": 26,
-          "originY": 48,
-          "scale": 2.05,
-          "text": "Struck in slightly debased silver from Cleopatra’s royal treasury to pay soldiers before Actium, the obverse shows a banked war galley driving over waves beneath ANTONY AUGUR IIIVIR."
+          "originX": 73,
+          "originY": 42,
+          "scale": 2.15,
+          "text": "Struck in slightly debased silver from Cleopatra’s royal treasury to pay soldiers before Actium, the right-hand obverse shows a banked war galley driving over waves beneath Antony’s title."
         },
         {
           "id": "b2",
           "label": "2. Eagle Between Standards",
-          "originX": 74,
-          "originY": 48,
-          "scale": 2.05,
-          "text": "On the right reverse stands a legionary eagle flanked by two cohort standards, honouring individual veteran legions whose loyalty grew shaky whenever Cleopatra stayed in camp."
+          "originX": 25,
+          "originY": 42,
+          "scale": 2.15,
+          "text": "On the left reverse stands a legionary eagle flanked by two cohort standards, honouring veteran legions whose loyalty grew shaky whenever Cleopatra stayed in camp."
         },
         {
           "id": "b3",
           "label": "3. Caught Between Two Armies",
           "originX": 50,
-          "originY": 50,
-          "scale": 1.45,
+          "originY": 44,
+          "scale": 1.35,
           "text": "Roman officers demanded Cleopatra leave Greece; yet without Egyptian ships, grain, and silver coins like this, Antony’s campaign collapsed immediately. Could he satisfy both camps?"
         }
       ]
@@ -849,27 +849,27 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_2_cameo"
       ],
-      "title": "Silver Denarius of Octavian — Winged Victory on a Warship Prow",
+      "title": "Silver Denarius of Octavian — Triumphal Chariot Above Actium Arch",
       "eyebrow": "VICTOR’S NARRATIVE CLUE • AUGUST 30 BC",
       "image": "/images/ocr_ancient/q09_cleo_octavian_actium_denarius.jpg",
-      "credit": "Silver Denarius of Octavian (Victory on Prow / Quadriga, c. 29–27 BC) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Silver Denarius of Octavian (29–27 BC, Metropolitan Museum of Art SF0817088b) • CC0",
       "styleSuffix": "speaking with cool source-critical precision and dramatic poise",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Victory With Wreath and Palm",
-          "originX": 26,
-          "originY": 46,
-          "scale": 2.05,
-          "text": "Balanced on the curving prow of a captured warship on the left obverse, winged Victory holds out a triumphal wreath and palm over the Eastern sea."
+          "label": "1. Four-Horse Triumphal Chariot",
+          "originX": 50,
+          "originY": 36,
+          "scale": 2.1,
+          "text": "Balanced atop a victory monument on this silver reverse, Octavian drives a four-horse triumphal quadriga—advertising the triple triumph he celebrated back in Rome during 29 BC."
         },
         {
           "id": "b2",
-          "label": "2. Triumphator’s Chariot",
-          "originX": 74,
-          "originY": 48,
-          "scale": 2.05,
-          "text": "On the reverse rides Octavian in a triumphal four-horse chariot: when Rome celebrated his 29 BC triumph, only an effigy of Cleopatra with an asp could be paraded."
+          "label": "2. Inscribed Triumphal Arch",
+          "originX": 50,
+          "originY": 64,
+          "scale": 2.15,
+          "text": "Below the prancing hooves rises a stone triumphal arch stamped IMP CAESAR: at his 29 BC Actium triumph, Octavian could parade only an effigy of Cleopatra with an asp."
         },
         {
           "id": "b3",
@@ -889,27 +889,27 @@
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_3_banner"
       ],
-      "title": "Augustus’s Egyptian Obelisk of Montecitorio in Rome (10 BC)",
+      "title": "Augustus’s Egyptian Flaminio Obelisk Erected in Rome (10 BC)",
       "eyebrow": "LESSON SCENE SETTER • ALEXANDRIA TO AUGUSTAN ROME, 30–10 BC",
       "image": "/images/ocr_ancient/q09_cleo_augustus_egypt_obelisk_rome.jpg",
-      "credit": "Obelisk of Montecitorio (Psammetichus II / Augustus, 10 BC), Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Tip of the Flaminio Obelisk (Seti I / Ramesses II, Erected by Augustus 10 BC), Rome • Photo: Livioandronico2013 (CC BY-SA 4.0)",
       "styleSuffix": "speaking with sweeping historiographical synthesis and literary sensitivity",
       "beats": [
         {
           "id": "b1",
           "label": "1. Pharaohs’ Granite in Rome",
           "originX": 50,
-          "originY": 44,
+          "originY": 46,
           "scale": 1.45,
-          "text": "Rome, 10 BC. Quarried in Aswan for Pharaoh Psammetichus II, this red granite needle was shipped across the sea by Augustus for his giant Campus Martius sundial."
+          "text": "Rome, 10 BC. Quarried in Aswan for Pharaohs Seti I and Ramesses II, this towering red granite needle—later called the Flaminio Obelisk—was shipped across the Mediterranean by Augustus to crown the Circus Maximus."
         },
         {
           "id": "b2",
-          "label": "2. Hieroglyphs Above Latin",
+          "label": "2. Carved Royal Hieroglyphs",
           "originX": 50,
-          "originY": 32,
+          "originY": 40,
           "scale": 2.05,
-          "text": "At its base Augustus carved a proud Latin boast: “Egypt having been brought under the power of the Roman People, Imperator Caesar Augustus gave this gift to the Sun.”"
+          "text": "These sunlit upper hieroglyphs proclaimed sacred pharaonic kingship; below this shaft on the stone base—out of sight here—Augustus carved a Latin boast: “Egypt having been brought under the power of the Roman People.”"
         },
         {
           "id": "b3",
