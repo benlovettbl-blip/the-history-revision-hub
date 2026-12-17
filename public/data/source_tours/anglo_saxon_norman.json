@@ -489,7 +489,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l2_source_c"
+        "asn_l2_source_b"
       ],
       "matchImageSubstrings": [
         "l02_src_a_bayeux_harold_oath.jpg"
@@ -584,7 +584,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "asn_l3_source_b"
+        "asn_l3_source_a"
       ],
       "matchImageSubstrings": [
         "l03_src_b_bayeux_shipbuilding_scene35.jpg"
@@ -679,7 +679,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l4_source_c"
+        "asn_l4_source_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_bayeux_harold_death.jpg"
@@ -1433,7 +1433,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "asn_l12_source_d"
+        "asn_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_src_b_william_rufus_silver_penny.jpg"
@@ -1586,7 +1586,7 @@
         {
           "id": "b1",
           "label": "1. Arrow in the Throat",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 52,
           "originY": 36,
@@ -1595,7 +1595,7 @@
         {
           "id": "b2",
           "label": "2. Caught Without Mailcoats",
-          "startSec": 10.0,
+          "startSec": 10,
           "scale": 1.95,
           "originX": 28,
           "originY": 56,
@@ -1676,7 +1676,7 @@
         {
           "id": "b1",
           "label": "1. Sword Across His Knees",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.95,
           "originX": 44,
           "originY": 52,
@@ -1721,7 +1721,7 @@
         {
           "id": "b1",
           "label": "1. Conical Helm and Kite Shield",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.95,
           "originX": 48,
           "originY": 48,
@@ -1739,7 +1739,7 @@
         {
           "id": "b3",
           "label": "3. Outnumbered Ten to One",
-          "startSec": 20.0,
+          "startSec": 20,
           "scale": 1.65,
           "originX": 48,
           "originY": 66,
@@ -1811,7 +1811,7 @@
         {
           "id": "b1",
           "label": "1. Labelled “Archbishop Stigand”",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.15,
           "originX": 50,
           "originY": 22,
@@ -1820,7 +1820,7 @@
         {
           "id": "b2",
           "label": "2. Papal Pallium Disputed",
-          "startSec": 13.0,
+          "startSec": 13,
           "scale": 2,
           "originX": 50,
           "originY": 52,
@@ -1851,12 +1851,12 @@
       "image": "/images/anglo_saxon_norman/q09_archbishop_lanfranc_ms.jpg",
       "audio": "/audio/source_tours/asn_l9_cameo.mp3",
       "credit": "The Accord of Winchester (1072): Parchment Charter Signed by William I, Matilda & Lanfranc (BL Cotton Appendix LVI) • British Library / Wikimedia Commons (Public Domain)",
-      "durationSec": 44.0,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
           "label": "1. Signed With Ink Crosses",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.9,
           "originX": 44,
           "originY": 42,
@@ -1991,7 +1991,7 @@
         {
           "id": "b1",
           "label": "1. Crowned Under Scarlet Arches",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 74,
           "originY": 28,

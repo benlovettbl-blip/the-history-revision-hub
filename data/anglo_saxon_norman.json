@@ -491,7 +491,8 @@
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l01_b4_wareham_burh_ramparts.jpg",
           "image_alt": "High grassy Anglo-Saxon defensive earthwork rampart banks surrounding the fortified burh town of Wareham in Dorset",
-          "caption": "Surviving Anglo-Saxon earthwork ramparts enclosing the fortified burh at Wareham in Dorset, built to protect townsfolk, markets, and royal mints (CC BY-SA 2.0)."
+          "caption": "Surviving Anglo-Saxon earthwork ramparts enclosing the fortified burh at Wareham in Dorset, built to protect townsfolk, markets, and royal mints (CC BY-SA 2.0).",
+          "pair_bridge": "Secular tithing law vs sacred ordeal liturgy"
         },
         {
           "stage": 5,
@@ -688,7 +689,10 @@
           "text": "Oh, my lord, I work very hard. I go out at daybreak, driving the oxen to the field, and I yoke them to the plough; however stark the winter is, I dare not stay hidden at home for fear of my lord... I must plough a full acre or more every day. Yes, truly, it is heavy labour, because I am not free.",
           "content": "Oh, my lord, I work very hard. I go out at daybreak, driving the oxen to the field, and I yoke them to the plough; however stark the winter is, I dare not stay hidden at home for fear of my lord... I must plough a full acre or more every day. Yes, truly, it is heavy labour, because I am not free.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_1_sA.mp3",
-          "studio_voice_label": "Voices from the Soil"
+          "studio_voice_label": "Voices from the Soil",
+          "target_stage": 1,
+          "evidential_move": "Exposes Unfree Labour Beneath Rural Wealth",
+          "story_bridge": "Abbot Ælfric's Latin dialogue reveals the gruelling daily plough labour and fear of lordly punishment endured by unfree thralls at the base of Anglo-Saxon ranks."
         },
         {
           "id": "asn_l1_source_b",
@@ -710,7 +714,10 @@
           "image": "/images/anglo_saxon_norman/l01_src_a_edward_silver_penny.jpg",
           "src": "/images/anglo_saxon_norman/l01_src_a_edward_silver_penny.jpg",
           "image_alt": "High-resolution photograph of the obverse of a struck silver penny of King Edward the Confessor showing the crowned king in profile holding a sceptre",
-          "caption": "Silver penny of King Edward the Confessor struck at York (c1050–53, York Museums Trust, CC BY-SA 4.0)."
+          "caption": "Silver penny of King Edward the Confessor struck at York (c1050–53, York Museums Trust, CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Demonstrates Central Control Of Royal Minting",
+          "story_bridge": "Struck with Edward the Confessor's crowned portrait across England's mints, this silver penny proves strong royal command over national trade, coinage, and geld taxation."
         },
         {
           "id": "asn_l1_source_c",
@@ -733,7 +740,10 @@
           "text": "And it is our will that every free man who wishes to be entitled to clean oath and to wergild shall be brought into a hundred and into a tithing, if he is over twelve years old... And no one shall buy anything worth more than four pence, either livestock or other goods, unless he has the true witness of four men, whether within a burh or up in the country.",
           "content": "And it is our will that every free man who wishes to be entitled to clean oath and to wergild shall be brought into a hundred and into a tithing, if he is over twelve years old... And no one shall buy anything worth more than four pence, either livestock or other goods, unless he has the true witness of four men, whether within a burh or up in the country.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_1_sC.mp3",
-          "studio_voice_label": "Secular Law Code of King Cnut Up…"
+          "studio_voice_label": "Secular Law Code of King Cnut Up…",
+          "target_stage": 4,
+          "evidential_move": "Details Collective Tithing And Witness Law",
+          "story_bridge": "King Cnut's secular code explains how Anglo-Saxon peace rested on compulsory tithings for males over twelve and four-witness checks on everyday livestock purchases."
         },
         {
           "id": "asn_l1_source_d",
@@ -756,7 +766,10 @@
           "text": "O God, the just judge, strong and patient, bless this iron arranged for the examination of hidden truth. If this man is innocent of the crime laid against him, let his hand remain unharmed; but if he is guilty and dares to swear falsely, let Your righteous power declare it openly upon his flesh.",
           "content": "O God, the just judge, strong and patient, bless this iron arranged for the examination of hidden truth. If this man is innocent of the crime laid against him, let his hand remain unharmed; but if he is guilty and dares to swear falsely, let Your righteous power declare it openly upon his flesh.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_1_sD.mp3",
-          "studio_voice_label": "Priests’ Prayer Before Trial by…"
+          "studio_voice_label": "Priests’ Prayer Before Trial by…",
+          "target_stage": 4,
+          "evidential_move": "Links Church Ritual To Trial By Ordeal",
+          "story_bridge": "This eleventh-century priest's prayer shows how Anglo-Saxon courts called on God's judgement through glowing hot iron whenever oath-helpers could not settle guilt."
         },
         {
           "id": "asn_l1_source_e",
@@ -778,7 +791,10 @@
           "image": "/images/anglo_saxon_norman/l01_src_c_anglo_saxon_chronicle.jpg",
           "src": "/images/anglo_saxon_norman/l01_src_c_anglo_saxon_chronicle.jpg",
           "image_alt": "Parchment manuscript folio written in Old English insular script with a large decorated green and red initial B opening the Peterborough Anglo-Saxon Chronicle",
-          "caption": "Opening Old English folio of the Peterborough Manuscript of the Anglo-Saxon Chronicle (Bodleian Library MS Laud Misc. 636, Public Domain)."
+          "caption": "Opening Old English folio of the Peterborough Manuscript of the Anglo-Saxon Chronicle (Bodleian Library MS Laud Misc. 636, Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Highlights Monastic Stewardship Of English Memory",
+          "story_bridge": "Kept by monks in vernacular Old English at Peterborough, this chronicle folio reflects how monasteries shaped both historical memory and Church influence across the realm."
         }
       ],
       "vocab": [
@@ -1778,7 +1794,8 @@
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l02_b3_bayeux_dinan_campaign.jpg",
           "image_alt": "Bayeux Tapestry Scene 19 showing Norman knights attacking the timber motte-and-bailey fortress at Dinan during the 1064 Brittany campaign",
-          "caption": "Bayeux Tapestry Scene 19 depicting Duke William’s campaign against Conan of Brittany at Dinan, during which Harold fought alongside Norman knights (Public Domain)."
+          "caption": "Bayeux Tapestry Scene 19 depicting Duke William’s campaign against Conan of Brittany at Dinan, during which Harold fought alongside Norman knights (Public Domain).",
+          "pair_bridge": "Chaplain's chronicle claim vs Bayeux relic tapestry"
         },
         {
           "stage": 4,
@@ -1873,7 +1890,8 @@
             "title": "Succession Claims on 5 January 1066: English Custom vs Norman Claim",
             "placement": "post_stage_5",
             "prose_hash": "f75ab7f974b3"
-          }
+          },
+          "pair_bridge": "English deathbed biography vs Norman funeral tapestry"
         }
       ],
       "workbook_stages": [
@@ -2033,60 +2051,40 @@
         {
           "id": "asn_l2_source_a",
           "letter": "A",
-          "title": "Source A: Vita Ædwardi Regis on Edward’s Deathbed Bequest (c1065–67)",
-          "type": "text",
-          "provenance": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
-          "citation": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
-          "question_badge": "Source Provenance",
-          "question_type": "Source Provenance",
-          "question": "Why is Source A particularly valuable—yet still open to interpretation—regarding what happened on 5 January 1066?",
-          "model_answer": "Source A was written contemporaneously for Queen Edith, an eyewitness beside Edward’s bed, confirming Edward entrusted the realm to Harold, yet its cautious phrasing (\"to your protection\") could mean either full kingship or temporary regency.",
-          "context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
-          "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
-          "teacher_notes": {
-            "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. **Class Discussion:** Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
-            "class_discussion": "Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?"
-          },
-          "quote": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "text": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "content": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sA.mp3",
-          "studio_voice_label": "Vita Ædwardi Regis on Edward’s D…"
-        },
-        {
-          "id": "asn_l2_source_b",
-          "letter": "B",
-          "title": "Source B: William of Poitiers on Harold’s Oath in Normandy (c1071–77)",
+          "title": "Source A: William of Poitiers on Harold’s Oath in Normandy (c1071–77)",
           "type": "text",
           "provenance": "William of Poitiers, Gesta Guillelmi (Deeds of Duke William), written c1071–77 by Duke William’s Norman chaplain and former knight.",
           "citation": "William of Poitiers, Gesta Guillelmi (Deeds of Duke William), written c1071–77 by Duke William’s Norman chaplain and former knight.",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "question": "Why must historians treat William of Poitiers’ account in Source B with caution when reconstructing the 1064 embassy?",
+          "question": "Why must historians treat William of Poitiers’ account in Source A with caution when reconstructing the 1064 embassy?",
           "model_answer": "As Duke William’s personal chaplain writing after 1066 to celebrate and legitimise the Conquest, Poitiers had a strong motive to insist Harold swore \"of his own free will\" and omit any hint that Harold could not leave Normandy until he complied.",
           "context": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner.",
           "source_context": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner.",
           "teacher_notes": {
-            "source_context": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. **Class Discussion:** Compare Source A and Source B: why could both English and Norman followers genuinely believe God backed their leader?",
-            "class_discussion": "Compare Source A and Source B: why could both English and Norman followers genuinely believe God backed their leader?"
+            "source_context": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. **Class Discussion:** Compare Source D and Source A: why could both English and Norman followers genuinely believe God backed their leader?",
+            "class_discussion": "Compare Source D and Source A: why could both English and Norman followers genuinely believe God backed their leader?"
           },
           "quote": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
           "text": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
           "content": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sB.mp3",
-          "studio_voice_label": "William of Poitiers on Harold’s…"
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sA.mp3",
+          "studio_voice_label": "William of Poitiers on Harold’s…",
+          "target_stage": 3,
+          "evidential_move": "Presents Norman Case For Voluntary Oath",
+          "story_bridge": "Writing after 1066, Duke William's chaplain William of Poitiers insists Harold freely swore to hand England and Dover Castle to Normandy upon Edward's death."
         },
         {
-          "id": "asn_l2_source_c",
-          "letter": "C",
-          "title": "Source C: Bayeux Tapestry Scene 23 — Harold’s Oath on the Relics (c1070s)",
+          "id": "asn_l2_source_b",
+          "letter": "B",
+          "title": "Source B: Bayeux Tapestry Scene 23 — Harold’s Oath on the Relics (c1070s)",
           "type": "visual",
           "provenance": "Embroidered linen frieze commissioned by Bishop Odo of Bayeux and stitched by Anglo-Saxon needleworkers in Kent, c1070s.",
           "citation": "Embroidered linen frieze commissioned by Bishop Odo of Bayeux and stitched by Anglo-Saxon needleworkers in Kent, c1070s.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "How does Source C visually emphasise the religious seriousness of Harold’s 1064 oath to Duke William?",
-          "model_answer": "Source C places Harold standing bareheaded between two sacred reliquary chests with both hands touching holy relics while an enthroned William points directly at him, visually framing any later breach as mortal sin against God and the saints.",
+          "question": "How does Source B visually emphasise the religious seriousness of Harold’s 1064 oath to Duke William?",
+          "model_answer": "Source B places Harold standing bareheaded between two sacred reliquary chests with both hands touching holy relics while an enthroned William points directly at him, visually framing any later breach as mortal sin against God and the saints.",
           "context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike.",
           "source_context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike.",
           "teacher_notes": {
@@ -2096,19 +2094,22 @@
           "image": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
           "src": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
           "image_alt": "Bayeux Tapestry Scene 23 showing Harold Godwinson standing between two ornate reliquary altars touching both with outstretched hands while Duke William sits enthroned holding a sword",
-          "caption": "Bayeux Tapestry Scene 23: ‘Where Harold made an oath to Duke William’ (UBI HAROLD SACRAMENTUM FECIT WILLELMO DUCI, Public Domain)."
+          "caption": "Bayeux Tapestry Scene 23: ‘Where Harold made an oath to Duke William’ (UBI HAROLD SACRAMENTUM FECIT WILLELMO DUCI, Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Dramatises Sacred Relics In Bayeux Oath",
+          "story_bridge": "Commissioned by Bishop Odo, Bayeux Scene 23 frames Harold touching twin relic chests under William's gaze to cast his 1066 coronation as broken sacred oath."
         },
         {
-          "id": "asn_l2_source_d",
-          "letter": "D",
-          "title": "Source D: Anglo-Saxon Chronicle on the 1065 Rising Against Tostig",
+          "id": "asn_l2_source_c",
+          "letter": "C",
+          "title": "Source C: Anglo-Saxon Chronicle on the 1065 Rising Against Tostig",
           "type": "text",
           "provenance": "Translated from the Anglo-Saxon Chronicle (C/D Manuscripts, entry for 1065), recording northern grievances against Earl Tostig.",
           "citation": "Translated from the Anglo-Saxon Chronicle (C/D Manuscripts, entry for 1065), recording northern grievances against Earl Tostig.",
           "question_badge": "Causal Analysis",
           "question_type": "Causal Analysis",
-          "question": "According to Source D, why had Tostig lost the consent of Northumbrian thegns by October 1065?",
-          "model_answer": "Source D states that northern thegns accused Tostig of plundering church property (\"robbed God first\") and unlawfully killing and dispossessing local landowners, provoking unified armed resistance.",
+          "question": "According to Source C, why had Tostig lost the consent of Northumbrian thegns by October 1065?",
+          "model_answer": "Source C states that northern thegns accused Tostig of plundering church property (\"robbed God first\") and unlawfully killing and dispossessing local landowners, provoking unified armed resistance.",
           "context": "Northern England guarded its lower geld assessments and Danelaw legal customs fiercely against interference from southern earls.",
           "source_context": "Northern England guarded its lower geld assessments and Danelaw legal customs fiercely against interference from southern earls.",
           "teacher_notes": {
@@ -2118,8 +2119,37 @@
           "quote": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power.",
           "text": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power.",
           "content": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sC.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle on the 106…",
+          "target_stage": 4,
+          "evidential_move": "Explains Northern Revolt Against Earl Tostig",
+          "story_bridge": "The Anglo-Saxon Chronicle records how Yorkshire thegns slew Tostig's housecarls in October 1065 over heavy taxation, church plunder, and murdered northern nobles."
+        },
+        {
+          "id": "asn_l2_source_d",
+          "letter": "D",
+          "title": "Source D: Vita Ædwardi Regis on Edward’s Deathbed Bequest (c1065–67)",
+          "type": "text",
+          "provenance": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
+          "citation": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
+          "question_badge": "Source Provenance",
+          "question_type": "Source Provenance",
+          "question": "Why is Source D particularly valuable—yet still open to interpretation—regarding what happened on 5 January 1066?",
+          "model_answer": "Source D was written contemporaneously for Queen Edith, an eyewitness beside Edward’s bed, confirming Edward entrusted the realm to Harold, yet its cautious phrasing (\"to your protection\") could mean either full kingship or temporary regency.",
+          "context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
+          "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
+          "teacher_notes": {
+            "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. **Class Discussion:** Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
+            "class_discussion": "Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?"
+          },
+          "quote": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
+          "text": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
+          "content": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sD.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle on the 106…"
+          "studio_voice_label": "Vita Ædwardi Regis on Edward’s D…",
+          "target_stage": 5,
+          "evidential_move": "Records Witnessed Deathbed Bequest To Harold",
+          "story_bridge": "Written for Queen Edith soon after January 1066, Vita Ædwardi Regis preserves the dying king's witnessed words entrusting Edith and the kingdom to Harold's protection."
         },
         {
           "id": "asn_l2_source_e",
@@ -2141,7 +2171,10 @@
           "image": "/images/anglo_saxon_norman/l02_src_b_edward_funeral_westminster.jpg",
           "src": "/images/anglo_saxon_norman/l02_src_b_edward_funeral_westminster.jpg",
           "image_alt": "Bayeux Tapestry Scene 26 showing pallbearers carrying King Edward’s shrouded bier toward newly completed Westminster Abbey beneath the Hand of God emerging from clouds",
-          "caption": "Bayeux Tapestry Scene 26 showing Edward the Confessor’s body carried into Westminster Abbey on 6 January 1066 while a workman fits the weathercock above (Public Domain)."
+          "caption": "Bayeux Tapestry Scene 26 showing Edward the Confessor’s body carried into Westminster Abbey on 6 January 1066 while a workman fits the weathercock above (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Inverts Sequence To Imply Hasty Usurpation",
+          "story_bridge": "By stitching Edward's funeral before his deathbed conversation, Bayeux Scene 26 subtly steers viewers to question Harold's swift Westminster coronation."
         }
       ],
       "vocab": [
@@ -2811,11 +2844,11 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
         "source_context": {
-          "Source A": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike. Class Discussion: Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?",
-          "Source B": "Westminster Abbey had been consecrated on 28 December 1065—still signified on the tapestry by the workman mounting the rooftop weathervane. Class Discussion: What does the Hand of God reaching down from the clouds above Westminster Abbey suggest about Edward’s holiness?",
-          "Source C": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. Class Discussion: Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
-          "Source D": "Northern England guarded its lower geld assessments and Danelaw legal customs fiercely against interference from southern earls. Class Discussion: Could Harold have kept Northumbria loyal in 1065 if he had marched north to restore Tostig by sword?",
-          "Source E": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. Class Discussion: Compare Source C and Source B: why could both English and Norman followers genuinely believe God backed their leader?"
+          "Source D": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike. Class Discussion: Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?",
+          "Source A": "Westminster Abbey had been consecrated on 28 December 1065—still signified on the tapestry by the workman mounting the rooftop weathervane. Class Discussion: What does the Hand of God reaching down from the clouds above Westminster Abbey suggest about Edward’s holiness?",
+          "Source B": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. Class Discussion: Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
+          "Source C": "Northern England guarded its lower geld assessments and Danelaw legal customs fiercely against interference from southern earls. Class Discussion: Could Harold have kept Northumbria loyal in 1065 if he had marched north to restore Tostig by sword?",
+          "Source E": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. Class Discussion: Compare Source B and Source A: why could both English and Norman followers genuinely believe God backed their leader?"
         }
       },
       "pair_share": {
@@ -3191,7 +3224,8 @@
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l03_b4_stamford_bridge_derwent.jpg",
           "image_alt": "River Derwent crossing at Stamford Bridge in East Yorkshire lined by green riverbanks",
-          "caption": "The River Derwent crossing at Stamford Bridge east of York, where Harold’s rapid march surprised Hardrada and Tostig on 25 September 1066 (CC BY-SA 2.0)."
+          "caption": "The River Derwent crossing at Stamford Bridge east of York, where Harold’s rapid march surprised Hardrada and Tostig on 25 September 1066 (CC BY-SA 2.0).",
+          "pair_bridge": "Later Icelandic saga vs contemporary 1066 chronicle"
         },
         {
           "stage": 5,
@@ -3398,36 +3432,13 @@
         {
           "id": "asn_l3_source_a",
           "letter": "A",
-          "title": "Source A: Evaluating Later Saga Memory — Snorri Sturluson’s Heimskringla (c1230)",
-          "type": "text",
-          "provenance": "Snorri Sturluson, Heimskringla (King Harald’s Saga, written in Iceland c1230—over 160 years after 1066).",
-          "citation": "Snorri Sturluson, Heimskringla (King Harald’s Saga, written in Iceland c1230—over 160 years after 1066).",
-          "question_badge": "Source Provenance",
-          "question_type": "Source Provenance",
-          "question": "Why do historians treat famous speeches in Source A differently from the contemporary 1066 Anglo-Saxon Chronicle in Source D?",
-          "model_answer": "Written over 160 years later in Iceland for literary dramatic effect, Source A invents heroic battlefield dialogue—and mistakenly describes English cavalry charges—making it far less reliable on 1066 tactics than contemporary English annals.",
-          "context": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance.",
-          "source_context": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance.",
-          "teacher_notes": {
-            "source_context": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance. **Class Discussion:** Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?",
-            "class_discussion": "Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?"
-          },
-          "quote": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
-          "text": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
-          "content": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sA.mp3",
-          "studio_voice_label": "Evaluating Later Saga Memory"
-        },
-        {
-          "id": "asn_l3_source_b",
-          "letter": "B",
-          "title": "Source B: Bayeux Tapestry Scene 35 — Building Duke William’s Fleet (1066)",
+          "title": "Source A: Bayeux Tapestry Scene 35 — Building Duke William’s Fleet (1066)",
           "type": "visual",
           "provenance": "Bayeux Tapestry Scene 35, embroidered linen frieze, c1070s.",
           "citation": "Bayeux Tapestry Scene 35, embroidered linen frieze, c1070s.",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
-          "question": "Trace the step-by-step sequence across Source B—from Duke William’s seated command to woodcutters, plank-planers, and shipwrights at work: why did the tapestry’s designers devote an entire scene to manual timber-work before the invasion?",
+          "question": "Trace the step-by-step sequence across Source A—from Duke William’s seated command to woodcutters, plank-planers, and shipwrights at work: why did the tapestry’s designers devote an entire scene to manual timber-work before the invasion?",
           "model_answer": "Showing every stage from William’s command and felling tall trees to planing planks and hammering striped clinker hulls stresses that the conquest rested on disciplined planning and united leadership rather than luck. By turning Duke William’s logistical organisation into an orderly visual triumph, the designers also gloss over summer weather delays, supply strain, and reluctant labour.",
           "context": "William gathered around 700 ships and pre-cut timber castle kits at Dives-sur-Mer and Saint-Valery-sur-Somme during summer 1066.",
           "source_context": "William gathered around 700 ships and pre-cut timber castle kits at Dives-sur-Mer and Saint-Valery-sur-Somme during summer 1066.",
@@ -3438,19 +3449,22 @@
           "image": "/images/anglo_saxon_norman/l03_src_b_bayeux_shipbuilding_scene35.jpg",
           "src": "/images/anglo_saxon_norman/l03_src_b_bayeux_shipbuilding_scene35.jpg",
           "image_alt": "Bayeux Tapestry Scene 35 showing woodcutters felling tall trees with axes and shipwrights planing planks and hammering clinker-built hulls after Duke William orders ships built",
-          "caption": "Bayeux Tapestry Scene 35: ‘Here Duke William ordered ships to be built’ (HIC WILLELM DUX IUSSIT NAVES EDIFICARE, Public Domain)."
+          "caption": "Bayeux Tapestry Scene 35: ‘Here Duke William ordered ships to be built’ (HIC WILLELM DUX IUSSIT NAVES EDIFICARE, Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Showcases Planned Norman Invasion Logistics",
+          "story_bridge": "Bayeux Scene 35 highlights Duke William felling trees and hammering clinker warships across summer 1066 while Harold waited with his southern fyrd along the coast."
         },
         {
-          "id": "asn_l3_source_c",
-          "letter": "C",
-          "title": "Source C: John of Worcester on the Marsh Trap at Gate Fulford (c1120s)",
+          "id": "asn_l3_source_b",
+          "letter": "B",
+          "title": "Source B: John of Worcester on the Marsh Trap at Gate Fulford (c1120s)",
           "type": "text",
           "provenance": "Translated from the Chronicle of John of Worcester (early twelfth century, drawing upon lost eleventh-century northern annals).",
           "citation": "Translated from the Chronicle of John of Worcester (early twelfth century, drawing upon lost eleventh-century northern annals).",
           "question_badge": "Causal Analysis",
           "question_type": "Causal Analysis",
-          "question": "How does Source C help explain why Edwin and Morcar were unable to reinforce Harold three weeks later at Hastings?",
-          "model_answer": "Source C reveals that Edwin and Morcar’s northern levies suffered devastating losses trapped between the River Ouse and marshland on 20 September, leaving their surviving forces battered and reorganising far behind Harold’s march.",
+          "question": "How does Source B help explain why Edwin and Morcar were unable to reinforce Harold three weeks later at Hastings?",
+          "model_answer": "Source B reveals that Edwin and Morcar’s northern levies suffered devastating losses trapped between the River Ouse and marshland on 20 September, leaving their surviving forces battered and reorganising far behind Harold’s march.",
           "context": "Had Edwin and Morcar held York’s walls for five days until Harold arrived, their army would have remained intact.",
           "source_context": "Had Edwin and Morcar held York’s walls for five days until Harold arrived, their army would have remained intact.",
           "teacher_notes": {
@@ -3460,8 +3474,37 @@
           "quote": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field.",
           "text": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field.",
           "content": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sB.mp3",
+          "studio_voice_label": "John of Worcester on the Marsh T…",
+          "target_stage": 3,
+          "evidential_move": "Explains How Marshland Doomed Fulford Defenders",
+          "story_bridge": "John of Worcester's account reveals why Edwin and Morcar's levies drowned beside the Ouse at Gate Fulford, leaving York helpless and northern troops depleted."
+        },
+        {
+          "id": "asn_l3_source_c",
+          "letter": "C",
+          "title": "Source C: Evaluating Later Saga Memory — Snorri Sturluson’s Heimskringla (c1230)",
+          "type": "text",
+          "provenance": "Snorri Sturluson, Heimskringla (King Harald’s Saga, written in Iceland c1230—over 160 years after 1066).",
+          "citation": "Snorri Sturluson, Heimskringla (King Harald’s Saga, written in Iceland c1230—over 160 years after 1066).",
+          "question_badge": "Source Provenance",
+          "question_type": "Source Provenance",
+          "question": "Why do historians treat famous speeches in Source C differently from the contemporary 1066 Anglo-Saxon Chronicle in Source D?",
+          "model_answer": "Written over 160 years later in Iceland for literary dramatic effect, Source C invents heroic battlefield dialogue—and mistakenly describes English cavalry charges—making it far less reliable on 1066 tactics than contemporary English annals.",
+          "context": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance.",
+          "source_context": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance.",
+          "teacher_notes": {
+            "source_context": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance. **Class Discussion:** Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?",
+            "class_discussion": "Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?"
+          },
+          "quote": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
+          "text": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
+          "content": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sC.mp3",
-          "studio_voice_label": "John of Worcester on the Marsh T…"
+          "studio_voice_label": "Evaluating Later Saga Memory",
+          "target_stage": 4,
+          "evidential_move": "Tests Later Saga Dialogue Against Reality",
+          "story_bridge": "Written over 160 years later in Iceland, Snorri Sturluson's famous 'seven feet of ground' speech adds heroic drama that historians test cautiously against 1066 annals."
         },
         {
           "id": "asn_l3_source_d",
@@ -3484,7 +3527,10 @@
           "text": "Then Harold our King came upon the Norwegians unawares beyond the bridge, and they closed together there and continued fighting very fiercely until late in the day. And there was slain Harald Fairhair [Hardrada] King of Norway, and Earl Tostig, and a countless multitude of men... and the King granted peace to Olaf, the Norwegian king’s son, and they went to their ships with twenty-four vessels.",
           "content": "Then Harold our King came upon the Norwegians unawares beyond the bridge, and they closed together there and continued fighting very fiercely until late in the day. And there was slain Harald Fairhair [Hardrada] King of Norway, and Earl Tostig, and a countless multitude of men... and the King granted peace to Olaf, the Norwegian king’s son, and they went to their ships with twenty-four vessels.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sD.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle (C-Text) o…"
+          "studio_voice_label": "Anglo-Saxon Chronicle (C-Text) o…",
+          "target_stage": 4,
+          "evidential_move": "Confirms Surprise Strike And Viking Collapse",
+          "story_bridge": "Recorded close to 1066, the Anglo-Saxon Chronicle C-Text confirms Harold caught Hardrada unawares at Stamford Bridge and broke Norway's invasion until only twenty-four ships returned."
         },
         {
           "id": "asn_l3_source_e",
@@ -3506,7 +3552,10 @@
           "image": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
           "src": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
           "image_alt": "Natural Earth GIS historical campaign map showing Hardrada’s Viking fleet to the Humber, Harold’s marches to Stamford Bridge and Hastings, and William’s crossing from Saint-Valery to Pevensey",
-          "caption": "Reference Map: Anglo-Saxon Earldoms, Hardrada’s Humber Landing, Stamford Bridge (25 Sept) & Hastings (14 Oct 1066)."
+          "caption": "Reference Map: Anglo-Saxon Earldoms, Hardrada’s Humber Landing, Stamford Bridge (25 Sept) & Hastings (14 Oct 1066).",
+          "target_stage": 5,
+          "evidential_move": "Maps Two-Front Exhaustion Across 1066 Campaigns",
+          "story_bridge": "Tracing 375 miles of marches between Yorkshire and Sussex, this campaign map reveals how defeating Hardrada left Harold's battered housecarls racing south as William landed."
         }
       ],
       "vocab": [
@@ -4174,9 +4223,9 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
         "source_context": {
-          "Source A": "Even without mail shirts, Hardrada’s veteran warriors inflicted heavy casualties on Harold’s front-rank housecarls before collapsing. Class Discussion: Why did a battle lasting \"until late in the day\" hurt Harold even though he won completely?",
-          "Source B": "William gathered around 700 ships and pre-cut timber castle kits at Dives-sur-Mer and Saint-Valery-sur-Somme during summer 1066. Class Discussion: Why was transporting 2,000 warhorses across the Channel far harder than Hardrada’s Viking crossing?",
-          "Source C": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance. Class Discussion: Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?",
+          "Source C": "Even without mail shirts, Hardrada’s veteran warriors inflicted heavy casualties on Harold’s front-rank housecarls before collapsing. Class Discussion: Why did a battle lasting \"until late in the day\" hurt Harold even though he won completely?",
+          "Source A": "William gathered around 700 ships and pre-cut timber castle kits at Dives-sur-Mer and Saint-Valery-sur-Somme during summer 1066. Class Discussion: Why was transporting 2,000 warhorses across the Channel far harder than Hardrada’s Viking crossing?",
+          "Source B": "Comparing twelfth- and thirteenth-century sagas against contemporary 1066 chronicles teaches rigorous source provenance. Class Discussion: Why did Icelandic saga writers in c1230 portray Hardrada’s last stand so heroically?",
           "Source D": "Had Edwin and Morcar held York’s walls for five days until Harold arrived, their army would have remained intact. Class Discussion: Why did Edwin and Morcar choose open battle at Fulford instead of retreating behind York’s walls?",
           "Source E": "No other eleventh-century European ruler had to defeat two major amphibious invasions at opposite ends of a kingdom inside three weeks. Class Discussion: Looking at Reference Map Source E, should Harold have waited in London in early October for fresh shire levies?"
         }
@@ -4554,7 +4603,8 @@
             "title": "Four Reasons William Won at Hastings (14 October 1066)",
             "placement": "stage",
             "prose_hash": "614915444699"
-          }
+          },
+          "pair_bridge": "Bayeux death embroidery vs chaplain's tactical chronicle"
         },
         {
           "stage": 5,
@@ -4603,7 +4653,8 @@
             "title": "From Hastings to Berkhamsted: The March on London (1066)",
             "placement": "stage",
             "prose_hash": "9cd8e1e4991e"
-          }
+          },
+          "pair_bridge": "Senlac penance abbey vs refused royal burial"
         }
       ],
       "workbook_stages": [
@@ -4781,12 +4832,66 @@
           "text": "Count William came from Normandy to Pevensey on Michaelmas Eve, and as soon as they were fit they built a castle at Hastings town. This was then told to King Harold, and he gathered a great force and came against him at the grey apple-tree; and William came against him unawares before his folk were fully marshalled... And the French held the place of slaughter, just as God granted them for the people’s sins.",
           "content": "Count William came from Normandy to Pevensey on Michaelmas Eve, and as soon as they were fit they built a castle at Hastings town. This was then told to King Harold, and he gathered a great force and came against him at the grey apple-tree; and William came against him unawares before his folk were fully marshalled... And the French held the place of slaughter, just as God granted them for the people’s sins.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sA.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…"
+          "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…",
+          "target_stage": 1,
+          "evidential_move": "Links English Defeat To Rushed Deployment",
+          "story_bridge": "The Anglo-Saxon Chronicle D-Text captures how Harold's hurried march from London allowed William to strike from Hastings before English levies were fully marshalled."
         },
         {
           "id": "asn_l4_source_b",
           "letter": "B",
-          "title": "Source B: Battle Abbey Gatehouse on the Ridge of Senlac Hill, Sussex",
+          "title": "Source B: Bayeux Tapestry Scene 57 — The Death of King Harold (c1070s)",
+          "type": "visual",
+          "provenance": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
+          "citation": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
+          "question_badge": "Source Ambiguity",
+          "question_type": "Source Ambiguity",
+          "question": "Why do historians debate which figure in Source B represents King Harold at the moment of his death?",
+          "model_answer": "Source B shows two figures beneath the words HAROLD REX INTERFECTUS EST—one gripping an arrow near his eye and another being struck on the thigh by a mounted knight’s sword—representing either two stages of Harold’s death or a bodyguard beside him.",
+          "context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
+          "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
+          "teacher_notes": {
+            "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio. **Class Discussion:** Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?",
+            "class_discussion": "Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?"
+          },
+          "image": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
+          "src": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
+          "image_alt": "Bayeux Tapestry Scene 57 showing a mail-clad warrior gripping an arrow shaft at his face beside a mounted Norman knight hacking down a falling axe-bearer beneath the words HIC HAROLD REX INTERFECTUS EST",
+          "caption": "Bayeux Tapestry Scene 57: ‘Here King Harold is slain’ (HIC HAROLD REX INTERFECTUS EST, Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Preserves Ambiguous Depiction Of Harold's Death",
+          "story_bridge": "Bayeux Scene 57 depicts the climax under Harold's dragon standard, sparking debate over whether the figure beneath the arrow or the falling swordsman represents the dying king."
+        },
+        {
+          "id": "asn_l4_source_c",
+          "letter": "C",
+          "title": "Source C: William of Poitiers on the Feigned Retreats at Hastings (c1071–77)",
+          "type": "text",
+          "provenance": "William of Poitiers, Gesta Guillelmi, written c1071–77 by Duke William’s chaplain questioning veteran Norman knights.",
+          "citation": "William of Poitiers, Gesta Guillelmi, written c1071–77 by Duke William’s chaplain questioning veteran Norman knights.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Notice how Duke William’s chaplain in Source C turns an earlier panic into ‘deliberately feigned flight’: what causal turning point at Hastings does his account identify, and why might a court chaplain overstate how neatly the manoeuvre was planned?",
+          "model_answer": "Poitiers’s veterans identify the critical turning point when English warriors broke their tight shield wall to chase retreating horsemen, letting Norman cavalry wheel round and encircle them. Yet because Poitiers wrote to glorify William’s generalship, historians treat his claim of cool, deliberate calculation cautiously, since chaotic retreats in battle could easily be remembered afterwards as clever traps.",
+          "context": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare.",
+          "source_context": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare.",
+          "teacher_notes": {
+            "source_context": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare. **Class Discussion:** Why could mounted knights execute a feigned retreat far more safely than foot soldiers?",
+            "class_discussion": "Why could mounted knights execute a feigned retreat far more safely than foot soldiers?"
+          },
+          "quote": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
+          "text": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
+          "content": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sC.mp3",
+          "studio_voice_label": "William of Poitiers on the Feign…",
+          "target_stage": 4,
+          "evidential_move": "Credits Feigned Retreats For Breaking Shield Wall",
+          "story_bridge": "William of Poitiers describes Norman horsemen turning feigned flights into deadly encirclements once English defenders broke their uphill shield wall in pursuit."
+        },
+        {
+          "id": "asn_l4_source_d",
+          "letter": "D",
+          "title": "Source D: Battle Abbey Gatehouse on the Ridge of Senlac Hill, Sussex",
           "type": "visual",
           "provenance": "Benedictine abbey of St Martin of Battle, vowed by William in 1066–70 as public penance for the Christian bloodshed of Hastings.",
           "citation": "Benedictine abbey of St Martin of Battle, vowed by William in 1066–70 as public penance for the Christian bloodshed of Hastings.",
@@ -4803,52 +4908,10 @@
           "image": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
           "src": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
           "image_alt": "Medieval stone abbey gatehouse of Battle Abbey standing at the crest of the town of Battle on Senlac Hill in East Sussex",
-          "caption": "Gatehouse of Battle Abbey in East Sussex, founded by King William on Senlac Hill with its high altar placed on the exact spot where King Harold fell (CC BY-SA 4.0)."
-        },
-        {
-          "id": "asn_l4_source_c",
-          "letter": "C",
-          "title": "Source C: Bayeux Tapestry Scene 57 — The Death of King Harold (c1070s)",
-          "type": "visual",
-          "provenance": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
-          "citation": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
-          "question_badge": "Source Ambiguity",
-          "question_type": "Source Ambiguity",
-          "question": "Why do historians debate which figure in Source C represents King Harold at the moment of his death?",
-          "model_answer": "Source C shows two figures beneath the words HAROLD REX INTERFECTUS EST—one gripping an arrow near his eye and another being struck on the thigh by a mounted knight’s sword—representing either two stages of Harold’s death or a bodyguard beside him.",
-          "context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
-          "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
-          "teacher_notes": {
-            "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio. **Class Discussion:** Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?",
-            "class_discussion": "Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?"
-          },
-          "image": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
-          "src": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
-          "image_alt": "Bayeux Tapestry Scene 57 showing a mail-clad warrior gripping an arrow shaft at his face beside a mounted Norman knight hacking down a falling axe-bearer beneath the words HIC HAROLD REX INTERFECTUS EST",
-          "caption": "Bayeux Tapestry Scene 57: ‘Here King Harold is slain’ (HIC HAROLD REX INTERFECTUS EST, Public Domain)."
-        },
-        {
-          "id": "asn_l4_source_d",
-          "letter": "D",
-          "title": "Source D: William of Poitiers on the Feigned Retreats at Hastings (c1071–77)",
-          "type": "text",
-          "provenance": "William of Poitiers, Gesta Guillelmi, written c1071–77 by Duke William’s chaplain questioning veteran Norman knights.",
-          "citation": "William of Poitiers, Gesta Guillelmi, written c1071–77 by Duke William’s chaplain questioning veteran Norman knights.",
-          "question_badge": "Cause & Consequence",
-          "question_type": "Cause & Consequence",
-          "question": "Notice how Duke William’s chaplain in Source D turns an earlier panic into ‘deliberately feigned flight’: what causal turning point at Hastings does his account identify, and why might a court chaplain overstate how neatly the manoeuvre was planned?",
-          "model_answer": "Poitiers’s veterans identify the critical turning point when English warriors broke their tight shield wall to chase retreating horsemen, letting Norman cavalry wheel round and encircle them. Yet because Poitiers wrote to glorify William’s generalship, historians treat his claim of cool, deliberate calculation cautiously, since chaotic retreats in battle could easily be remembered afterwards as clever traps.",
-          "context": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare.",
-          "source_context": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare.",
-          "teacher_notes": {
-            "source_context": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare. **Class Discussion:** Why could mounted knights execute a feigned retreat far more safely than foot soldiers?",
-            "class_discussion": "Why could mounted knights execute a feigned retreat far more safely than foot soldiers?"
-          },
-          "quote": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
-          "text": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
-          "content": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sD.mp3",
-          "studio_voice_label": "William of Poitiers on the Feign…"
+          "caption": "Gatehouse of Battle Abbey in East Sussex, founded by King William on Senlac Hill with its high altar placed on the exact spot where King Harold fell (CC BY-SA 4.0).",
+          "target_stage": 5,
+          "evidential_move": "Proclaims Conquest And Penance On Senlac",
+          "story_bridge": "Founded on the very ridge where Harold fell as William consolidated victory on his march to London, Battle Abbey turned Senlac Hill into an enduring monument of conquest."
         },
         {
           "id": "asn_l4_source_e",
@@ -4871,7 +4934,10 @@
           "text": "Harold’s mother Gytha, overwhelmed by grief after losing three sons in one day’s battle, sent messengers offering Duke William the weight of Harold’s body in pure gold if she might bury him. Yet William refused, declaring it wrong that a man whose greed had caused so many unburied deaths should receive royal burial.",
           "content": "Harold’s mother Gytha, overwhelmed by grief after losing three sons in one day’s battle, sent messengers offering Duke William the weight of Harold’s body in pure gold if she might bury him. Yet William refused, declaring it wrong that a man whose greed had caused so many unburied deaths should receive royal burial.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sE.mp3",
-          "studio_voice_label": "Gytha’s Grief"
+          "studio_voice_label": "Gytha’s Grief",
+          "target_stage": 5,
+          "evidential_move": "Reveals Why William Denied Harold Royal Burial",
+          "story_bridge": "William of Poitiers records William rejecting Gytha's offer of Harold's weight in gold, ensuring conquered London saw no English martyr's grave as the Duke claimed the crown."
         }
       ],
       "vocab": [
@@ -5710,9 +5776,9 @@
         "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
         "source_context": {
           "Source A": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio. Class Discussion: Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?",
-          "Source B": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare. Class Discussion: Why could mounted knights execute a feigned retreat far more safely than foot soldiers?",
-          "Source C": "Notice how the English chronicler calls William \"Count William\" rather than lawful heir, yet bows to God’s mysterious providence. Class Discussion: How does Source A support Gyrth’s warning that Harold rushed into Sussex too hastily?",
-          "Source D": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance. Class Discussion: Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?",
+          "Source D": "Although Poitiers flatters William’s genius, Bretons and Normans regularly practised feigned cavalry retreats in eleventh-century French warfare. Class Discussion: Why could mounted knights execute a feigned retreat far more safely than foot soldiers?",
+          "Source B": "Notice how the English chronicler calls William \"Count William\" rather than lawful heir, yet bows to God’s mysterious providence. Class Discussion: How does Source A support Gyrth’s warning that Harold rushed into Sussex too hastily?",
+          "Source C": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance. Class Discussion: Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?",
           "Source E": "Having lost Tostig at Stamford Bridge and Harold, Gyrth, and Leofwine at Hastings, Gytha retreated to Exeter where she led defiance in 1068. Class Discussion: How did refusing Gytha a proper burial harden Godwin resistance in south-west England?"
         }
       },
@@ -6082,7 +6148,8 @@
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l05_b3_chepstow_great_tower.jpg",
           "image_alt": "Early Norman stone Great Tower of Chepstow Castle perched above the River Wye on the southern Welsh March",
-          "caption": "The stone Great Tower at Chepstow Castle on the southern Welsh borderland, begun from 1067 by Marcher Earl William FitzOsbern (CC BY-SA 2.0)."
+          "caption": "The stone Great Tower at Chepstow Castle on the southern Welsh borderland, begun from 1067 by Marcher Earl William FitzOsbern (CC BY-SA 2.0).",
+          "pair_bridge": "Domesday legal privilege vs stone Marcher fortress"
         },
         {
           "stage": 4,
@@ -6307,37 +6374,14 @@
         {
           "id": "asn_l5_source_a",
           "letter": "A",
-          "title": "Source A: Orderic Vitalis on Why England Lacked Castles (c1120s)",
-          "type": "text",
-          "provenance": "Orderic Vitalis, Ecclesiastical History (c1120s), written by a Shropshire-born monk of mixed English and French parentage living at Saint-Évroul in Normandy.",
-          "citation": "Orderic Vitalis, Ecclesiastical History (c1120s), written by a Shropshire-born monk of mixed English and French parentage living at Saint-Évroul in Normandy.",
-          "question_badge": "Causal Analysis",
-          "question_type": "Causal Analysis",
-          "question": "Why did Anglo-Norman chronicler Orderic Vitalis believe the absence of castles crippled English resistance after 1066?",
-          "model_answer": "Orderic Vitalis recognised that without castles English rebels had nowhere secure to shelter supplies or hold out against Norman cavalry, whereas tiny Norman garrisons survived sieges until William arrived.",
-          "context": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight.",
-          "source_context": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight.",
-          "teacher_notes": {
-            "source_context": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight. **Class Discussion:** How does Orderic’s dual English-Norman background make him an unusually perceptive witness?",
-            "class_discussion": "How does Orderic’s dual English-Norman background make him an unusually perceptive witness?"
-          },
-          "quote": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
-          "text": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
-          "content": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sA.mp3",
-          "studio_voice_label": "Orderic Vitalis on Why England L…"
-        },
-        {
-          "id": "asn_l5_source_b",
-          "letter": "B",
-          "title": "Source B: Anglo-Saxon Chronicle (D-Text) on Berkhamsted & Oppressive Regents (1066–67)",
+          "title": "Source A: Anglo-Saxon Chronicle (D-Text) on Berkhamsted & Oppressive Regents (1066–67)",
           "type": "text",
           "provenance": "Translated from the Anglo-Saxon Chronicle (Worcester D-Manuscript, entries for late 1066 and 1067).",
           "citation": "Translated from the Anglo-Saxon Chronicle (Worcester D-Manuscript, entries for late 1066 and 1067).",
           "question_badge": "Subaltern Perspective",
           "question_type": "Subaltern Perspective",
           "question": "How did ordinary English chroniclers experience castle-building under Regents Odo and FitzOsbern in 1067?",
-          "model_answer": "Far from guaranteeing peace, Source B portrays castles built under Odo and FitzOsbern as instruments of tyranny that forced unpaid labour, protected abusive garrisons, and worsened peasant suffering.",
+          "model_answer": "Far from guaranteeing peace, Source A portrays castles built under Odo and FitzOsbern as instruments of tyranny that forced unpaid labour, protected abusive garrisons, and worsened peasant suffering.",
           "context": "While William toured Normandy in 1067, Odo in Kent and FitzOsbern in Wessex/Herefordshire ignored English complaints against plundering soldiers.",
           "source_context": "While William toured Normandy in 1067, Odo in Kent and FitzOsbern in Wessex/Herefordshire ignored English complaints against plundering soldiers.",
           "teacher_notes": {
@@ -6347,19 +6391,22 @@
           "quote": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse.",
           "text": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse.",
           "content": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse.",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sB.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…"
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sA.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…",
+          "target_stage": 2,
+          "evidential_move": "Records English Anger At 1067 Regents",
+          "story_bridge": "The Anglo-Saxon Chronicle D-Text links Berkhamsted's reluctant submission directly to 1067 resentment, when regents Odo and FitzOsbern raised castles and sheltered plundering soldiers while William toured Normandy."
         },
         {
-          "id": "asn_l5_source_c",
-          "letter": "C",
-          "title": "Source C: Domesday Customs of the Marcher Earldom of Chester (1086)",
+          "id": "asn_l5_source_b",
+          "letter": "B",
+          "title": "Source B: Domesday Customs of the Marcher Earldom of Chester (1086)",
           "type": "text",
           "provenance": "Translated from Great Domesday Book, folio 262v (Cheshire customs recorded in 1086 for Marcher Earl Hugh d’Avranches).",
           "citation": "Translated from Great Domesday Book, folio 262v (Cheshire customs recorded in 1086 for Marcher Earl Hugh d’Avranches).",
           "question_badge": "Constitutional Analysis",
           "question_type": "Constitutional Analysis",
-          "question": "How did Earl Hugh’s landholding in Cheshire in Source C differ from normal shires across Norman England?",
+          "question": "How did Earl Hugh’s landholding in Cheshire in Source B differ from normal shires across Norman England?",
           "model_answer": "Unlike ordinary shires where William scattered lands among many tenants-in-chief and kept royal estates under a royal sheriff, Earl Hugh held virtually the entire shire of Cheshire in a single compact block to fund border defence.",
           "context": "Hugh d’Avranches (‘Hugh the Wolf’), William FitzOsbern, and Roger de Montgomery held unique palatine-style frontier authority.",
           "source_context": "Hugh d’Avranches (‘Hugh the Wolf’), William FitzOsbern, and Roger de Montgomery held unique palatine-style frontier authority.",
@@ -6370,8 +6417,36 @@
           "quote": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain.",
           "text": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain.",
           "content": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain.",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sC.mp3",
-          "studio_voice_label": "Domesday Customs of the Marcher…"
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sB.mp3",
+          "studio_voice_label": "Domesday Customs of the Marcher…",
+          "target_stage": 3,
+          "evidential_move": "Documents Sweeping Frontier Authority In Cheshire",
+          "story_bridge": "This Domesday entry confirms Marcher Earl Hugh d'Avranches held almost all Cheshire directly, unlike normal shires, giving frontier lords compact power to police the Welsh border."
+        },
+        {
+          "id": "asn_l5_source_c",
+          "letter": "C",
+          "title": "Source C: Norman Curtain Walls and Keep Ruins at Ludlow on the Welsh March",
+          "type": "visual",
+          "provenance": "Ludlow Castle, Shropshire, begun by Marcher sub-tenant Walter de Lacy under the Earls of Hereford/Shrewsbury (Public Domain photograph).",
+          "citation": "Ludlow Castle, Shropshire, begun by Marcher sub-tenant Walter de Lacy under the Earls of Hereford/Shrewsbury (Public Domain photograph).",
+          "question_badge": "Historical Utility",
+          "question_type": "Historical Utility",
+          "question": "What does the rapid construction of stone fortifications like Source C in Shropshire reveal about the Marcher earldoms?",
+          "model_answer": "Source C shows that Marcher earls and their sub-tenants enjoyed both tax exemptions and freedom from royal castle-licensing, investing rapidly in permanent stone defences along vulnerable Welsh border valleys.",
+          "context": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles.",
+          "source_context": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles.",
+          "teacher_notes": {
+            "source_context": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles. **Class Discussion:** Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?",
+            "class_discussion": "Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?"
+          },
+          "image": "/images/anglo_saxon_norman/l05_src_b_ludlow_castle_norman.jpg",
+          "src": "/images/anglo_saxon_norman/l05_src_b_ludlow_castle_norman.jpg",
+          "image_alt": "Early Norman stone tower and curtain wall masonry ruins at Ludlow Castle in Shropshire overlooking the Welsh March",
+          "caption": "Early Norman stonework at Ludlow Castle in Shropshire, founded within the Marcher earldom belt from the 1070s–80s to command routes into Wales (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Illustrates Unlicensed Stone Fortification On Marches",
+          "story_bridge": "Rising above Shropshire's valleys, Ludlow Castle demonstrates how Marcher earls and their vassals rapidly studded the western borderlands with permanent fortresses without needing royal licence."
         },
         {
           "id": "asn_l5_source_d",
@@ -6393,29 +6468,36 @@
           "image": "/images/anglo_saxon_norman/l05_src_d_old_sarum_motte_bailey.jpg",
           "src": "/images/anglo_saxon_norman/l05_src_d_old_sarum_motte_bailey.jpg",
           "image_alt": "Aerial photograph of Old Sarum showing the raised circular Norman castle motte and deep ditch planted directly inside the centre of the vast outer Iron Age and Saxon ringwork beside cathedral foundations",
-          "caption": "Aerial view of Old Sarum in Wiltshire, where William planted a central royal motte-and-bailey castle directly inside the older Iron Age and Anglo-Saxon burh ramparts (CC BY-SA 4.0)."
+          "caption": "Aerial view of Old Sarum in Wiltshire, where William planted a central royal motte-and-bailey castle directly inside the older Iron Age and Anglo-Saxon burh ramparts (CC BY-SA 4.0).",
+          "target_stage": 4,
+          "evidential_move": "Visualises Motte Dominance Over Saxon Earthworks",
+          "story_bridge": "This aerial view of Old Sarum shows a raised Norman motte and inner ditch stamped right inside an older English ringwork, embodying motte-and-bailey engineering."
         },
         {
           "id": "asn_l5_source_e",
           "letter": "E",
-          "title": "Source E: Norman Curtain Walls and Keep Ruins at Ludlow on the Welsh March",
-          "type": "visual",
-          "provenance": "Ludlow Castle, Shropshire, begun by Marcher sub-tenant Walter de Lacy under the Earls of Hereford/Shrewsbury (Public Domain photograph).",
-          "citation": "Ludlow Castle, Shropshire, begun by Marcher sub-tenant Walter de Lacy under the Earls of Hereford/Shrewsbury (Public Domain photograph).",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "question": "What does the rapid construction of stone fortifications like Source E in Shropshire reveal about the Marcher earldoms?",
-          "model_answer": "Source E shows that Marcher earls and their sub-tenants enjoyed both tax exemptions and freedom from royal castle-licensing, investing rapidly in permanent stone defences along vulnerable Welsh border valleys.",
-          "context": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles.",
-          "source_context": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles.",
+          "title": "Source E: Orderic Vitalis on Why England Lacked Castles (c1120s)",
+          "type": "text",
+          "provenance": "Orderic Vitalis, Ecclesiastical History (c1120s), written by a Shropshire-born monk of mixed English and French parentage living at Saint-Évroul in Normandy.",
+          "citation": "Orderic Vitalis, Ecclesiastical History (c1120s), written by a Shropshire-born monk of mixed English and French parentage living at Saint-Évroul in Normandy.",
+          "question_badge": "Causal Analysis",
+          "question_type": "Causal Analysis",
+          "question": "Why did Anglo-Norman chronicler Orderic Vitalis believe the absence of castles crippled English resistance after 1066?",
+          "model_answer": "Orderic Vitalis recognised that without castles English rebels had nowhere secure to shelter supplies or hold out against Norman cavalry, whereas tiny Norman garrisons survived sieges until William arrived.",
+          "context": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight.",
+          "source_context": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight.",
           "teacher_notes": {
-            "source_context": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles. **Class Discussion:** Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?",
-            "class_discussion": "Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?"
+            "source_context": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight. **Class Discussion:** How does Orderic’s dual English-Norman background make him an unusually perceptive witness?",
+            "class_discussion": "How does Orderic’s dual English-Norman background make him an unusually perceptive witness?"
           },
-          "image": "/images/anglo_saxon_norman/l05_src_b_ludlow_castle_norman.jpg",
-          "src": "/images/anglo_saxon_norman/l05_src_b_ludlow_castle_norman.jpg",
-          "image_alt": "Early Norman stone tower and curtain wall masonry ruins at Ludlow Castle in Shropshire overlooking the Welsh March",
-          "caption": "Early Norman stonework at Ludlow Castle in Shropshire, founded within the Marcher earldom belt from the 1070s–80s to command routes into Wales (Public Domain)."
+          "quote": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
+          "text": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
+          "content": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sE.mp3",
+          "studio_voice_label": "Orderic Vitalis on Why England L…",
+          "target_stage": 5,
+          "evidential_move": "Explains Why Castles Neutralised English Rebellions",
+          "story_bridge": "Orderic Vitalis pinpoints the decisive military impact of Norman castles, arguing brave English rebels lacked fortified strongholds while tiny cavalry garrisons held out until relief arrived."
         }
       ],
       "vocab": [
@@ -7083,11 +7165,11 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
         "source_context": {
-          "Source A": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight. Class Discussion: How does Orderic’s dual English-Norman background make him an unusually perceptive witness?",
-          "Source B": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles. Class Discussion: Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?",
-          "Source C": "While William toured Normandy in 1067, Odo in Kent and FitzOsbern in Wessex/Herefordshire ignored English complaints against plundering soldiers. Class Discussion: Why did the harshness of Odo and FitzOsbern in 1067 help trigger rebellions when William returned?",
+          "Source E": "Born near Shrewsbury in 1075 to an English mother and French clerk, Orderic combined deep sympathy for the English with sharp military insight. Class Discussion: How does Orderic’s dual English-Norman background make him an unusually perceptive witness?",
+          "Source A": "Elsewhere in England barons needed royal permission to fortify, whereas Marcher earls actively encouraged vassals to stud the frontier with castles. Class Discussion: Why could giving Marcher earls private armies and castles eventually pose a danger to the Crown itself?",
+          "Source B": "While William toured Normandy in 1067, Odo in Kent and FitzOsbern in Wessex/Herefordshire ignored English complaints against plundering soldiers. Class Discussion: Why did the harshness of Odo and FitzOsbern in 1067 help trigger rebellions when William returned?",
           "Source D": "Old Sarum hosted William’s famous Oath of Salisbury in August 1086. Class Discussion: Notice the cathedral foundations inside the outer bank at Old Sarum—why did Normans pair castles and cathedrals side by side?",
-          "Source E": "Hugh d’Avranches (‘Hugh the Wolf’), William FitzOsbern, and Roger de Montgomery held unique palatine-style frontier authority. Class Discussion: Why did William trust Hugh d’Avranches, FitzOsbern, and Montgomery with compact shires when he broke up big earldoms elsewhere?"
+          "Source C": "Hugh d’Avranches (‘Hugh the Wolf’), William FitzOsbern, and Roger de Montgomery held unique palatine-style frontier authority. Class Discussion: Why did William trust Hugh d’Avranches, FitzOsbern, and Montgomery with compact shires when he broke up big earldoms elsewhere?"
         }
       },
       "pair_share": {
@@ -7439,7 +7521,8 @@
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l06_b2_cliffords_tower_york.jpg",
           "image_alt": "Steep grassy Norman royal castle motte at York surmounted by the stone keep of Clifford’s Tower",
-          "caption": "The steep Norman royal castle motte at York (later crowned in stone as Clifford’s Tower), raised by William during the 1068–69 northern uprisings (CC BY-SA 3.0)."
+          "caption": "The steep Norman royal castle motte at York (later crowned in stone as Clifford’s Tower), raised by William during the 1068–69 northern uprisings (CC BY-SA 3.0).",
+          "pair_bridge": "1069 encirclement map vs Jan 1069 Durham chronicle"
         },
         {
           "stage": 4,
@@ -7458,7 +7541,8 @@
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l06_b4_viking_sword_and_axe.jpg",
           "image_alt": "Close-up museum photograph of an eleventh-century Scandinavian sword pommel and crossguard richly inlaid with silver and copper beast ornament",
-          "caption": "Silver-and-copper inlaid eleventh-century Scandinavian sword hilt, illustrating the elite Anglo-Danish warrior gear brought into eastern England during Sweyn’s 1069–70 expeditions (CC BY-SA 3.0)."
+          "caption": "Silver-and-copper inlaid eleventh-century Scandinavian sword hilt, illustrating the elite Anglo-Danish warrior gear brought into eastern England during Sweyn’s 1069–70 expeditions (CC BY-SA 3.0).",
+          "pair_bridge": "Post-siege Norman tower vs sunken Aldreth causeway"
         },
         {
           "stage": 5,
@@ -7682,7 +7766,10 @@
           "text": "The citizens of Exeter, where Harold’s mother Gytha was staying, sent word to the King: \"We will swear no oath of fealty to the King, nor admit him within our walls; we will only pay him the tribute which we used to pay to former kings according to ancient custom.\" William replied: \"It is not my custom to accept subjects on such conditions!\"",
           "content": "The citizens of Exeter, where Harold’s mother Gytha was staying, sent word to the King: \"We will swear no oath of fealty to the King, nor admit him within our walls; we will only pay him the tribute which we used to pay to former kings according to ancient custom.\" William replied: \"It is not my custom to accept subjects on such conditions!\"",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_6_sA.mp3",
-          "studio_voice_label": "Orderic Vitalis on Exeter’s Defi…"
+          "studio_voice_label": "Orderic Vitalis on Exeter’s Defi…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Civic Tribute With Royal Submission",
+          "story_bridge": "Orderic Vitalis reveals how Exeter's citizens offered traditional tax without admitting Norman garrisons, clashing head-on with William's refusal to accept conditional loyalty."
         },
         {
           "id": "asn_l6_source_b",
@@ -7704,7 +7791,10 @@
           "image": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
           "src": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
           "image_alt": "Natural Earth GIS historical map showing Berkhamsted, the three Welsh Marcher earldoms, Exeter (1068), the Harrying of the North zone (1069–70), Danish fleet routes, Ely (1070–71), and Norwich (1075)",
-          "caption": "Reference Map: Berkhamsted (1066), Marcher Earldoms, Exeter (1068), Harrying of the North (1069–70), Ely (1070–71) & 1075 Revolt."
+          "caption": "Reference Map: Berkhamsted (1066), Marcher Earldoms, Exeter (1068), Harrying of the North (1069–70), Ely (1070–71) & 1075 Revolt.",
+          "target_stage": 3,
+          "evidential_move": "Maps Autumn 1069 Multi-Front Encirclement",
+          "story_bridge": "Comparing Exeter against 1069 on this reference map shows how Danish fleets in the Humber, Edgar Aethling at York, and border risings threatened simultaneous encirclement."
         },
         {
           "id": "asn_l6_source_c",
@@ -7727,7 +7817,10 @@
           "text": "Ignoring Bishop Aethelwine’s warning, Robert Cumin entered Durham with seven hundred soldiers who treated the city like a captured enemy town, killing several peasants of the church. At daybreak the Northumbrians burst through every gate, slew Cumin’s followers through the streets, and set fire to the house until Robert himself perished in the flames.",
           "content": "Ignoring Bishop Aethelwine’s warning, Robert Cumin entered Durham with seven hundred soldiers who treated the city like a captured enemy town, killing several peasants of the church. At daybreak the Northumbrians burst through every gate, slew Cumin’s followers through the streets, and set fire to the house until Robert himself perished in the flames.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_6_sC.mp3",
-          "studio_voice_label": "Simeon of Durham on the Slaughte…"
+          "studio_voice_label": "Simeon of Durham on the Slaughte…",
+          "target_stage": 3,
+          "evidential_move": "Traces Durham Uprising To Soldiers' Plunder",
+          "story_bridge": "Simeon of Durham explains why northern anger exploded in January 1069 after Robert Cumin ignored Bishop Aethelwine and let seven hundred troops pillage church villages."
         },
         {
           "id": "asn_l6_source_d",
@@ -7749,7 +7842,10 @@
           "image": "/images/anglo_saxon_norman/l06_src_c_ely_park_norman_towers.jpg",
           "src": "/images/anglo_saxon_norman/l06_src_c_ely_park_norman_towers.jpg",
           "image_alt": "Massive Romanesque stone west tower of Ely Cathedral rising above green Fenland parkland in Cambridgeshire",
-          "caption": "The monumental Norman west tower of Ely Abbey (Cathedral), begun under Norman Abbot Simeon in the 1080s to stamp royal and monastic authority over Hereward’s former rebel island (CC BY-SA 2.0)."
+          "caption": "The monumental Norman west tower of Ely Abbey (Cathedral), begun under Norman Abbot Simeon in the 1080s to stamp royal and monastic authority over Hereward’s former rebel island (CC BY-SA 2.0).",
+          "target_stage": 4,
+          "evidential_move": "Symbolises Post-Rebellion Dominance Over Fenland",
+          "story_bridge": "Towering high above Ely's flat marshes, this Romanesque abbey stone proclaims permanent Norman triumph after William crushed Hereward the Wake's last Fenland stronghold."
         },
         {
           "id": "asn_l6_source_e",
@@ -7772,7 +7868,10 @@
           "text": "King William surrounded the Isle by water and land and ordered a causeway of trees, stones, and inflated cowhides built across the deep marsh at Aldreth. Yet when heavily armoured soldiers crowded eagerly onto the bridge after treasure, Hereward’s men struck from the reeds and the overloaded causeway sank beneath the mire.",
           "content": "King William surrounded the Isle by water and land and ordered a causeway of trees, stones, and inflated cowhides built across the deep marsh at Aldreth. Yet when heavily armoured soldiers crowded eagerly onto the bridge after treasure, Hereward’s men struck from the reeds and the overloaded causeway sank beneath the mire.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_6_sE.mp3",
-          "studio_voice_label": "Liber Eliensis on William’s Sieg…"
+          "studio_voice_label": "Liber Eliensis on William’s Sieg…",
+          "target_stage": 4,
+          "evidential_move": "Shows Marsh Geography Blunting Heavy Cavalry",
+          "story_bridge": "The twelfth-century Liber Eliensis recounts how deep peat bogs sank William's overloaded timber causeway at Aldreth, exposing why heavy knights struggled against Fenland guerrilla raids."
         }
       ],
       "vocab": [
@@ -8788,7 +8887,8 @@
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l07_src_b_yorkshire_circuit_map.jpg",
           "image_alt": "Map of 1086 Domesday shires highlighting the Northern Circuit of Yorkshire, Derbyshire, Nottinghamshire, Lincolnshire, and Rutland",
-          "caption": "The Northern Domesday Circuit centred on Yorkshire (1086), where royal commissioners still recorded roughly sixty per cent of holdings as uncultivated waste sixteen years after 1070 (CC BY-SA 3.0)."
+          "caption": "The Northern Domesday Circuit centred on Yorkshire (1086), where royal commissioners still recorded roughly sixty per cent of holdings as uncultivated waste sixteen years after 1070 (CC BY-SA 3.0).",
+          "pair_bridge": "1070 Evesham refugee flight vs 1086 Domesday 'wasta'"
         },
         {
           "stage": 3,
@@ -9050,7 +9150,10 @@
           "text": "Nowhere else had William shown such cruelty. Shamefully he gave way to wrath and made no effort to restrain his fury, punishing the innocent along with the guilty. He ordered crops and herds, tools and food of every kind to be burned to ashes, so that more than 100,000 Christian folk of both sexes and all ages perished of famine. In my writings I have often praised William, yet for this barbarous act I dare not praise him.",
           "content": "Nowhere else had William shown such cruelty. Shamefully he gave way to wrath and made no effort to restrain his fury, punishing the innocent along with the guilty. He ordered crops and herds, tools and food of every kind to be burned to ashes, so that more than 100,000 Christian folk of both sexes and all ages perished of famine. In my writings I have often praised William, yet for this barbarous act I dare not praise him.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sA.mp3",
-          "studio_voice_label": "Orderic Vitalis Condemning the H…"
+          "studio_voice_label": "Orderic Vitalis Condemning the H…",
+          "target_stage": 1,
+          "evidential_move": "Condemns Deliberate Starvation Tactics In North",
+          "story_bridge": "Usually loyal to the Conqueror, Anglo-Norman monk Orderic Vitalis condemns William's systematic burning of northern crops, tools, and cattle as barbarous punishment of innocent families."
         },
         {
           "id": "asn_l7_source_b",
@@ -9073,7 +9176,10 @@
           "text": "Great numbers of old men, young folk, women, and little children fled in misery from the famine in Yorkshire and Staffordshire as far south as the town of Evesham. Abbot Aethelwig took pity upon all who reached him, feeding them daily as best he could, though many who had long gone starved died in the very act of eating.",
           "content": "Great numbers of old men, young folk, women, and little children fled in misery from the famine in Yorkshire and Staffordshire as far south as the town of Evesham. Abbot Aethelwig took pity upon all who reached him, feeding them daily as best he could, though many who had long gone starved died in the very act of eating.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sB.mp3",
-          "studio_voice_label": "Abbot Aethelwig & Starving North…"
+          "studio_voice_label": "Abbot Aethelwig & Starving North…",
+          "target_stage": 2,
+          "evidential_move": "Documents Immediate Famine And Refugee Flight",
+          "story_bridge": "Evesham's chronicle captures the immediate human collapse of 1070 as starving Yorkshire families walked over a hundred miles south and died while eating Abbot Aethelwig's bread."
         },
         {
           "id": "asn_l7_source_c",
@@ -9096,7 +9202,10 @@
           "text": "Earl Tostig held Preston before 1066, with sixty-one outlying villages attached to it... Sixteen of these villages are inhabited by a few people, though how many live there is unknown. All the rest are waste [wasta]. Roger the Poitevin had it.",
           "content": "Earl Tostig held Preston before 1066, with sixty-one outlying villages attached to it... Sixteen of these villages are inhabited by a few people, though how many live there is unknown. All the rest are waste [wasta]. Roger the Poitevin had it.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sC.mp3",
-          "studio_voice_label": "Yorkshire Domesday Entry for Pre…"
+          "studio_voice_label": "Yorkshire Domesday Entry for Pre…",
+          "target_stage": 2,
+          "evidential_move": "Quantifies Long-Term Wasteland In Domesday Survey",
+          "story_bridge": "Recorded sixteen years later in 1086, Preston's stark Domesday entry shows forty-five of sixty-one villages still lying waste after Earl Tostig's lands passed to Roger the Poitevin."
         },
         {
           "id": "asn_l7_source_d",
@@ -9119,7 +9228,10 @@
           "text": "This Picot was a hungry lion, a prowling wolf, a crafty fox, a filthy pig, a shameless dog... He robbed the church of St Etheldreda of many estates and seized the common pasture of the townsfolk of Cambridge to build three watermills of his own.",
           "content": "This Picot was a hungry lion, a prowling wolf, a crafty fox, a filthy pig, a shameless dog... He robbed the church of St Etheldreda of many estates and seized the common pasture of the townsfolk of Cambridge to build three watermills of his own.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sD.mp3",
-          "studio_voice_label": "Petition of English Monks & Peas…"
+          "studio_voice_label": "Petition of English Monks & Peas…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Everyday Extortion During Land Transfer",
+          "story_bridge": "Beyond formal royal confiscations, this bitter petition against Sheriff Picot reveals local Norman officials seizing shared Cambridge pasture and church estates for private profit."
         },
         {
           "id": "asn_l7_source_e",
@@ -9142,7 +9254,10 @@
           "text": "Also he was very dignified: three times every year he wore his royal crown, as often as he was in England. At Easter he wore it at Winchester, at Whitsuntide at Westminster, and at Christmas at Gloucester; and then there were with him all the powerful men over all England—archbishops and bishops, abbots and earls, thegns and knights.",
           "content": "Also he was very dignified: three times every year he wore his royal crown, as often as he was in England. At Easter he wore it at Winchester, at Whitsuntide at Westminster, and at Christmas at Gloucester; and then there were with him all the powerful men over all England—archbishops and bishops, abbots and earls, thegns and knights.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sE.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) o…"
+          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) o…",
+          "target_stage": 5,
+          "evidential_move": "Shows Ritual Crown-Wearings Sustaining Royal Authority",
+          "story_bridge": "The Anglo-Saxon Chronicle E-Text explains how William's three annual crown-wearings at Winchester, Westminster, and Gloucester projected sacred majesty while keeping great barons under royal watch."
         }
       ],
       "vocab": [
@@ -10147,7 +10262,8 @@
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/ki_bishop_odo_bayeux.jpg",
           "image_alt": "Bayeux Tapestry Scene 43 showing tonsured Bishop Odo of Bayeux seated at the centre of a curved banquet table blessing food and wine on English soil",
-          "caption": "Bayeux Tapestry Scene 43 depicting William’s half-brother Bishop Odo of Bayeux, who led royal forces alongside Bishop Geoffrey of Coutances to crush Ralph de Gael’s East Anglian rebels in 1075 (Public Domain)."
+          "caption": "Bayeux Tapestry Scene 43 depicting William’s half-brother Bishop Odo of Bayeux, who led royal forces alongside Bishop Geoffrey of Coutances to crush Ralph de Gael’s East Anglian rebels in 1075 (Public Domain).",
+          "pair_bridge": "Progress report to king vs warning to rebel earl"
         },
         {
           "stage": 3,
@@ -10166,7 +10282,8 @@
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l08_b2_crowland_abbey_waltheof.jpg",
           "image_alt": "Soaring medieval stone ruins and surviving north aisle tower of Crowland Abbey in the Lincolnshire Fens",
-          "caption": "Crowland Abbey in Lincolnshire, where executed Anglo-Saxon Earl Waltheof was reburied with honour and revered by local English people as a miracle-working martyr (CC BY-SA 4.0)."
+          "caption": "Crowland Abbey in Lincolnshire, where executed Anglo-Saxon Earl Waltheof was reburied with honour and revered by local English people as a miracle-working martyr (CC BY-SA 4.0).",
+          "pair_bridge": "Honourable castle surrender vs dawn execution at Winchester"
         },
         {
           "stage": 4,
@@ -10405,7 +10522,10 @@
           "text": "There was that bride-ale that was the ruin of many men: there Earl Roger gave his sister to Earl Ralph at Exning, and there was Earl Waltheof, and bishops and abbots, and they took counsel there how they might drive their lord the King out of his kingdom.",
           "content": "There was that bride-ale that was the ruin of many men: there Earl Roger gave his sister to Earl Ralph at Exning, and there was Earl Waltheof, and bishops and abbots, and they took counsel there how they might drive their lord the King out of his kingdom.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sA.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) o…"
+          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) o…",
+          "target_stage": 1,
+          "evidential_move": "Reveals English Distaste For Baronial Conspiracy",
+          "story_bridge": "The Anglo-Saxon Chronicle condemns the 1075 Exning wedding plot as ruinous folly, showing English monks no longer saw rebellious earls as champions of liberation."
         },
         {
           "id": "asn_l8_source_b",
@@ -10428,19 +10548,48 @@
           "text": "I would gladly see you, my lord, as an angel of God, yet do not trouble yourself to cross the sea at this moment for such traitors! Earl Ralph and his followers have fled, our army pursues them daily, and within a few days we trust with God’s mercy to report Norwich Castle surrendered into your hands. Glory be to God on high: your kingdom is being cleansed of the filth of Bretons!",
           "content": "I would gladly see you, my lord, as an angel of God, yet do not trouble yourself to cross the sea at this moment for such traitors! Earl Ralph and his followers have fled, our army pursues them daily, and within a few days we trust with God’s mercy to report Norwich Castle surrendered into your hands. Glory be to God on high: your kingdom is being cleansed of the filth of Bretons!",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sB.mp3",
-          "studio_voice_label": "Archbishop Lanfranc’s Letter to…"
+          "studio_voice_label": "Archbishop Lanfranc’s Letter to…",
+          "target_stage": 2,
+          "evidential_move": "Demonstrates Regency Efficiency During Royal Absence",
+          "story_bridge": "Written during the 1075 siege of Norwich, Archbishop Lanfranc's urgent letter reassures absent King William that loyal regents and English forces were crushing the rebellion."
         },
         {
           "id": "asn_l8_source_c",
           "letter": "C",
-          "title": "Source C: Female Agency Under Siege — Countess Emma Holding Norwich Castle (1075)",
+          "title": "Source C: Archbishop Lanfranc’s Warning Letter to Earl Roger de Breteuil (1075)",
+          "type": "text",
+          "provenance": "Translated from Archbishop Lanfranc’s Latin letters to Earl Roger of Hereford before excommunicating him in 1075.",
+          "citation": "Translated from Archbishop Lanfranc’s Latin letters to Earl Roger of Hereford before excommunicating him in 1075.",
+          "question_badge": "Church-State Power",
+          "question_type": "Church-State Power",
+          "question": "How did Lanfranc combine personal persuasion and spiritual power against Roger de Breteuil?",
+          "model_answer": "Source C shows Lanfranc appealing first to feudal honour and memory of Roger’s loyal father FitzOsbern to split the plotters peacefully—before wielding excommunication once Roger refused to back down.",
+          "context": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience.",
+          "source_context": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience.",
+          "teacher_notes": {
+            "source_context": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience. **Class Discussion:** Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?",
+            "class_discussion": "Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?"
+          },
+          "quote": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
+          "text": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
+          "content": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sC.mp3",
+          "studio_voice_label": "Archbishop Lanfranc’s Warning Le…",
+          "target_stage": 2,
+          "evidential_move": "Combines Feudal Appeal With Excommunication Threat",
+          "story_bridge": "Lanfranc's warning letter to Roger de Breteuil illustrates how the regent appealed to his late father FitzOsbern's honour before wielding excommunication to isolate the conspirators."
+        },
+        {
+          "id": "asn_l8_source_d",
+          "letter": "D",
+          "title": "Source D: Female Agency Under Siege — Countess Emma Holding Norwich Castle (1075)",
           "type": "text",
           "provenance": "Adapted from Orderic Vitalis and John of Worcester on the three-month siege of Norwich Castle in summer 1075.",
           "citation": "Adapted from Orderic Vitalis and John of Worcester on the three-month siege of Norwich Castle in summer 1075.",
           "question_badge": "Female Agency",
           "question_type": "Female Agency",
           "question": "What does Countess Emma’s three-month defence of Norwich Castle demonstrate about both noblewomen and castles?",
-          "model_answer": "Source C demonstrates that eleventh-century noblewomen exercised active military command during sieges and that a well-provisioned royal castle enabled defenders to hold out for months and negotiate honourable surrender terms.",
+          "model_answer": "Source D demonstrates that eleventh-century noblewomen exercised active military command during sieges and that a well-provisioned royal castle enabled defenders to hold out for months and negotiate honourable surrender terms.",
           "context": "Countess Emma rejoined Ralph in Brittany and later accompanied him on the First Crusade in 1096.",
           "source_context": "Countess Emma rejoined Ralph in Brittany and later accompanied him on the First Crusade in 1096.",
           "teacher_notes": {
@@ -10450,19 +10599,22 @@
           "quote": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers.",
           "text": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers.",
           "content": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers.",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sC.mp3",
-          "studio_voice_label": "Female Agency Under Siege (1075)"
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sD.mp3",
+          "studio_voice_label": "Female Agency Under Siege (1075)",
+          "target_stage": 3,
+          "evidential_move": "Highlights Noblewoman Command Inside Norwich Castle",
+          "story_bridge": "Holding Norwich Castle for three months after Earl Ralph fled, Countess Emma proved castles let determined garrisons negotiate safe passage even in defeat."
         },
         {
-          "id": "asn_l8_source_d",
-          "letter": "D",
-          "title": "Source D: Orderic Vitalis on the Execution of Earl Waltheof at Winchester (31 May 1076)",
+          "id": "asn_l8_source_e",
+          "letter": "E",
+          "title": "Source E: Orderic Vitalis on the Execution of Earl Waltheof at Winchester (31 May 1076)",
           "type": "text",
           "provenance": "Orderic Vitalis, Ecclesiastical History (Book IV, c1120s, written after visiting Crowland Abbey in Lincolnshire).",
           "citation": "Orderic Vitalis, Ecclesiastical History (Book IV, c1120s, written after visiting Crowland Abbey in Lincolnshire).",
           "question_badge": "Martyrdom & Provenance",
           "question_type": "Martyrdom & Provenance",
-          "question": "What do both the dawn timing and the miracle story in Source D reveal about English feelings toward Waltheof’s execution?",
+          "question": "What do both the dawn timing and the miracle story in Source E reveal about English feelings toward Waltheof’s execution?",
           "model_answer": "Executing Waltheof before dawn shows Normans still feared popular English sympathy in Winchester, while the miracle legend recorded via Crowland monks shows dispossessed Englishmen turning their last executed earl into a saintly martyr.",
           "context": "Lanfranc himself declared Waltheof died a penitent Christian innocent of active fighting, though Abbot Ingulf promoted miracles at Crowland.",
           "source_context": "Lanfranc himself declared Waltheof died a penitent Christian innocent of active fighting, though Abbot Ingulf promoted miracles at Crowland.",
@@ -10473,31 +10625,11 @@
           "quote": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
           "text": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
           "content": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sD.mp3",
-          "studio_voice_label": "Orderic Vitalis on the Execution…"
-        },
-        {
-          "id": "asn_l8_source_e",
-          "letter": "E",
-          "title": "Source E: Archbishop Lanfranc’s Warning Letter to Earl Roger de Breteuil (1075)",
-          "type": "text",
-          "provenance": "Translated from Archbishop Lanfranc’s Latin letters to Earl Roger of Hereford before excommunicating him in 1075.",
-          "citation": "Translated from Archbishop Lanfranc’s Latin letters to Earl Roger of Hereford before excommunicating him in 1075.",
-          "question_badge": "Church-State Power",
-          "question_type": "Church-State Power",
-          "question": "How did Lanfranc combine personal persuasion and spiritual power against Roger de Breteuil?",
-          "model_answer": "Source E shows Lanfranc appealing first to feudal honour and memory of Roger’s loyal father FitzOsbern to split the plotters peacefully—before wielding excommunication once Roger refused to back down.",
-          "context": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience.",
-          "source_context": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience.",
-          "teacher_notes": {
-            "source_context": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience. **Class Discussion:** Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?",
-            "class_discussion": "Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?"
-          },
-          "quote": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
-          "text": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
-          "content": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sE.mp3",
-          "studio_voice_label": "Archbishop Lanfranc’s Warning Le…"
+          "studio_voice_label": "Orderic Vitalis on the Execution…",
+          "target_stage": 3,
+          "evidential_move": "Captures Martyrdom Legend Around Waltheof's Execution",
+          "story_bridge": "Orderic Vitalis records how Normans executed Earl Waltheof before dawn to avoid Winchester protests while English followers soon honoured him as a wronged martyr."
         }
       ],
       "vocab": [
@@ -11286,9 +11418,9 @@
         "source_context": {
           "Source A": "Ordinary English shires dreaded another round of Danish plunder and royal scorched-earth retaliation. Class Discussion: Why had English attitudes shifted from backing Edgar Aethling in 1069 to opposing rebel earls in 1075?",
           "Source B": "Lanfranc’s letters survive in contemporary Canterbury collections, providing rare verbatim administrative evidence. Class Discussion: Why did Lanfranc single out \"Bretons\" in his letter when praising the cleansing of the kingdom?",
-          "Source C": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience. Class Discussion: Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?",
-          "Source D": "Lanfranc himself declared Waltheof died a penitent Christian innocent of active fighting, though Abbot Ingulf promoted miracles at Crowland. Class Discussion: Why did William spare Norman rebel Roger de Breteuil’s life yet execute Saxon Earl Waltheof who had confessed?",
-          "Source E": "Countess Emma rejoined Ralph in Brittany and later accompanied him on the First Crusade in 1096. Class Discussion: Compare Countess Gytha at Exeter (1068) and Countess Emma at Norwich (1075): how did noblewomen shape resistance across both eras?"
+          "Source D": "Excommunication barred a Christian lord from church sacraments and undermined his knights’ oaths of obedience. Class Discussion: Why was excommunicating Roger de Breteuil a powerful military weapon as well as a spiritual one?",
+          "Source E": "Lanfranc himself declared Waltheof died a penitent Christian innocent of active fighting, though Abbot Ingulf promoted miracles at Crowland. Class Discussion: Why did William spare Norman rebel Roger de Breteuil’s life yet execute Saxon Earl Waltheof who had confessed?",
+          "Source C": "Countess Emma rejoined Ralph in Brittany and later accompanied him on the First Crusade in 1096. Class Discussion: Compare Countess Gytha at Exeter (1068) and Countess Emma at Norwich (1075): how did noblewomen shape resistance across both eras?"
         }
       },
       "pair_share": {
@@ -11712,7 +11844,8 @@
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l09_b5_william_paxs_penny.jpg",
           "image_alt": "Obverse and reverse of a struck silver PAXS penny of King William I showing the crowned king facing forward with sceptre and the letters P A X S in the angles of a cross",
-          "caption": "Silver PAXS (‘Peace’) penny of King William I (c1083–86, Portable Antiquities Scheme, CC BY-SA 2.0), struck to uniform weight across tightly regulated royal mints."
+          "caption": "Silver PAXS (‘Peace’) penny of King William I (c1083–86, Portable Antiquities Scheme, CC BY-SA 2.0), struck to uniform weight across tightly regulated royal mints.",
+          "pair_bridge": "Punitive Norman murdrum fine vs retained English mints"
         }
       ],
       "workbook_stages": [
@@ -11890,7 +12023,10 @@
           "text": "William, King of the English, to Aethelwig, Abbot of Evesham, greeting. I command you to summon all those who are under your charge and jurisdiction so that they bring before me at Clarendon on the octave of Pentecost the five knights whom you owe me in respect of your abbey, ready and equipped.",
           "content": "William, King of the English, to Aethelwig, Abbot of Evesham, greeting. I command you to summon all those who are under your charge and jurisdiction so that they bring before me at Clarendon on the octave of Pentecost the five knights whom you owe me in respect of your abbey, ready and equipped.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sA.mp3",
-          "studio_voice_label": "Royal Writ of William I Summonin…"
+          "studio_voice_label": "Royal Writ of William I Summonin…",
+          "target_stage": 1,
+          "evidential_move": "Blends English Writ With Feudal Quota",
+          "story_bridge": "This c1072 writ to Abbot Aethelwig shows William adapting swift Anglo-Saxon command letters into Latin to enforce strict Norman feudal knight quotas on Church tenants-in-chief."
         },
         {
           "id": "asn_l9_source_b",
@@ -11913,7 +12049,10 @@
           "text": "Across the hundreds of Cambridgeshire, where nine hundred free sokemen and ceorls held land in the time of King Edward [1066] with power to sell or commend themselves to whichever lord they wished, now in 1086 barely two hundred and thirteen remain free; the rest perform week-work as villeins and bordars upon their lords’ manors.",
           "content": "Across the hundreds of Cambridgeshire, where nine hundred free sokemen and ceorls held land in the time of King Edward [1066] with power to sell or commend themselves to whichever lord they wished, now in 1086 barely two hundred and thirteen remain free; the rest perform week-work as villeins and bordars upon their lords’ manors.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sB.mp3",
-          "studio_voice_label": "Domesday Evidence of Falling Fre…"
+          "studio_voice_label": "Domesday Evidence of Falling Fre…",
+          "target_stage": 2,
+          "evidential_move": "Measures Sharp Decline In Free Ceorls",
+          "story_bridge": "Comparing 1066 and 1086 across Cambridgeshire, Domesday figures reveal over three-quarters of free ceorls losing independence and sinking into tied labour-service villeinage."
         },
         {
           "id": "asn_l9_source_c",
@@ -11936,7 +12075,10 @@
           "text": "Urse d’Abetot built the castle at Worcester right beside the monastery, so close that the castle moat cut straight across part of the monks’ burial ground. When Archbishop Ealdred heard of it, he confronted Urse to his face in rhyme: \"Hattest thou Urs [Bear]? Have thou God’s curse!\"",
           "content": "Urse d’Abetot built the castle at Worcester right beside the monastery, so close that the castle moat cut straight across part of the monks’ burial ground. When Archbishop Ealdred heard of it, he confronted Urse to his face in rhyme: \"Hattest thou Urs [Bear]? Have thou God’s curse!\"",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sC.mp3",
-          "studio_voice_label": "Worcester Cathedral Cartulary on…"
+          "studio_voice_label": "Worcester Cathedral Cartulary on…",
+          "target_stage": 4,
+          "evidential_move": "Illustrates Unchecked Assertiveness Of Norman Sheriffs",
+          "story_bridge": "Archbishop Ealdred's rhyming curse on Sheriff Urse d'Abetot captures local outrage when powerful Norman sheriffs dug castle ditches straight through monastic burial grounds."
         },
         {
           "id": "asn_l9_source_d",
@@ -11959,7 +12101,10 @@
           "text": "In the early days after the Conquest, those English who survived used to lie in ambush in lonely woods for the hated Normans and slay them secretly whenever chance offered. Therefore King William enacted that if the murderer of a slain Frenchman was not produced within five days, the whole hundred where the body lay must pay forty-six marks of silver.",
           "content": "In the early days after the Conquest, those English who survived used to lie in ambush in lonely woods for the hated Normans and slay them secretly whenever chance offered. Therefore King William enacted that if the murderer of a slain Frenchman was not produced within five days, the whole hundred where the body lay must pay forty-six marks of silver.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sD.mp3",
-          "studio_voice_label": "Dialogus de Scaccario / Leges He…"
+          "studio_voice_label": "Dialogus de Scaccario / Leges He…",
+          "target_stage": 5,
+          "evidential_move": "Adapts Collective Liability Into Murdrum Fine",
+          "story_bridge": "William's 46-mark murdrum fine twisted familiar Anglo-Saxon village responsibility into an anti-assassination shield protecting the small Norman ruling elite."
         },
         {
           "id": "asn_l9_source_e",
@@ -11981,7 +12126,10 @@
           "image": "/images/anglo_saxon_norman/l09_src_c_paxs_lincoln_penny.jpg",
           "src": "/images/anglo_saxon_norman/l09_src_c_paxs_lincoln_penny.jpg",
           "image_alt": "Obverse and reverse of a silver PAXS penny of William I struck at the Lincoln mint showing the letters P A X S inside four circles around a central cross",
-          "caption": "Silver PAXS penny of William I struck at Lincoln by Anglo-Saxon moneyer Wihtric, c1083–86 (Portable Antiquities Scheme / Derby Museums Trust, CC BY-SA 2.0)."
+          "caption": "Silver PAXS penny of William I struck at Lincoln by Anglo-Saxon moneyer Wihtric, c1083–86 (Portable Antiquities Scheme / Derby Museums Trust, CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Proves Continuity Of English Silver Moneyers",
+          "story_bridge": "Struck at Lincoln by English moneyer Wihtric, William's PAXS penny confirms Normans preserved skilled Anglo-Saxon mint administration beneath a French-speaking ruling class."
         }
       ],
       "vocab": [
@@ -13010,7 +13158,8 @@
             "title": "Church-State Relations Under William I",
             "placement": "stage",
             "prose_hash": "afb2bf420d23"
-          }
+          },
+          "pair_bridge": "Refusal of papal fealty vs separate Church-court decree"
         },
         {
           "stage": 4,
@@ -13255,7 +13404,10 @@
           "image": "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
           "src": "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
           "image_alt": "Bayeux Tapestry Scene 31 detail showing Archbishop Stigand standing in liturgical vestments without a mitre beneath the embroidered Latin caption STIGANT ARCHIEPS",
-          "caption": "Bayeux Tapestry Scene 31 detail: ‘Archbishop Stigand’ (STIGANT ARCHIEPISCOPUS), held up by Norman reformers as proof of pre-1070 English church corruption before his deposition (Public Domain)."
+          "caption": "Bayeux Tapestry Scene 31 detail: ‘Archbishop Stigand’ (STIGANT ARCHIEPISCOPUS), held up by Norman reformers as proof of pre-1070 English church corruption before his deposition (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Frames Pluralist Stigand As Reform Pretext",
+          "story_bridge": "Bayeux Scene 31 spotlights Stigand holding Canterbury and Winchester together, providing the moral justification Lanfranc used in 1070 to purge senior Anglo-Saxon clergy."
         },
         {
           "id": "asn_l10_source_b",
@@ -13277,7 +13429,10 @@
           "image": "/images/anglo_saxon_norman/l10_src_b_portchester_norman_priory.jpg",
           "src": "/images/anglo_saxon_norman/l10_src_b_portchester_norman_priory.jpg",
           "image_alt": "Wide view across a grassy churchyard with gravestones showing the grey stone west front of St Mary’s Priory Church at Portchester, featuring a recessed round-arched doorway, three upper round-headed arches, and ruined castle perimeter walls behind.",
-          "caption": "St Mary’s Norman Priory Church standing directly inside the Roman and Norman walls of Portchester Castle in Hampshire, illustrating the twin partnership of stone castle and Romanesque church (CC BY-SA 2.0)."
+          "caption": "St Mary’s Norman Priory Church standing directly inside the Roman and Norman walls of Portchester Castle in Hampshire, illustrating the twin partnership of stone castle and Romanesque church (CC BY-SA 2.0).",
+          "target_stage": 2,
+          "evidential_move": "Pairs Norman Castle With Romanesque Stone Church",
+          "story_bridge": "Standing inside Portchester's fortified walls, St Mary's round-arched Norman priory embodies how monumental stone church-building visually paired devotion with military conquest."
         },
         {
           "id": "asn_l10_source_c",
@@ -13300,7 +13455,10 @@
           "text": "Your legate Hubert, Holy Father, has admonished me on your behalf to do fealty to you and your successors, and to think better regarding the money which my predecessors were accustomed to send to the Roman Church. One claim I have admitted; the other I have not admitted. I refused to do fealty, nor will I do it, because neither have I promised it, nor do I find that my predecessors ever performed it to your predecessors.",
           "content": "Your legate Hubert, Holy Father, has admonished me on your behalf to do fealty to you and your successors, and to think better regarding the money which my predecessors were accustomed to send to the Roman Church. One claim I have admitted; the other I have not admitted. I refused to do fealty, nor will I do it, because neither have I promised it, nor do I find that my predecessors ever performed it to your predecessors.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_10_sC.mp3",
-          "studio_voice_label": "King William’s Letter Refusing F…"
+          "studio_voice_label": "King William’s Letter Refusing F…",
+          "target_stage": 3,
+          "evidential_move": "Uses Saxon Precedent To Refuse Papal Fealty",
+          "story_bridge": "William's crisp 1080 reply to Pope Gregory VII agreed to pay Peter's Pence while invoking Anglo-Saxon royal custom to reject papal overlordship flatly."
         },
         {
           "id": "asn_l10_source_d",
@@ -13323,7 +13481,10 @@
           "text": "Know that I have decided to amend the episcopal laws which up to my time in the kingdom of the English were not kept properly according to the precepts of the holy canons. Wherefore I command that no bishop or archdeacon shall henceforth hold pleas relating to episcopal laws inside the hundred court, nor bring a case which concerns the rule of souls to the judgement of secular men.",
           "content": "Know that I have decided to amend the episcopal laws which up to my time in the kingdom of the English were not kept properly according to the precepts of the holy canons. Wherefore I command that no bishop or archdeacon shall henceforth hold pleas relating to episcopal laws inside the hundred court, nor bring a case which concerns the rule of souls to the judgement of secular men.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_10_sD.mp3",
-          "studio_voice_label": "William I’s Royal Ordinance Crea…"
+          "studio_voice_label": "William I’s Royal Ordinance Crea…",
+          "target_stage": 3,
+          "evidential_move": "Separates Spiritual Pleas From Hundred Courts",
+          "story_bridge": "This royal ordinance carved out separate bishop's Church courts for moral and spiritual cases, redrawing the boundary between royal shire courts and Church law."
         },
         {
           "id": "asn_l10_source_e",
@@ -13345,7 +13506,10 @@
           "image": "/images/anglo_saxon_norman/l10_src_d_bayeux_feast_pevensey.jpg",
           "src": "/images/anglo_saxon_norman/l10_src_d_bayeux_feast_pevensey.jpg",
           "image_alt": "Bayeux Tapestry Scene 43 showing Norman barons with close-shaved napes seated at a semicircular table with horn-blowers and kneeling servers while Bishop Odo blesses food and drink",
-          "caption": "Bayeux Tapestry Scene 43 showing Norman aristocratic dining ritual, shaved-nape hairstyles, horn blasts, and Bishop Odo’s blessing after landing in Sussex (Public Domain)."
+          "caption": "Bayeux Tapestry Scene 43 showing Norman aristocratic dining ritual, shaved-nape hairstyles, horn blasts, and Bishop Odo’s blessing after landing in Sussex (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Depicts Shaved Hair And Aristocratic Feasting",
+          "story_bridge": "Led by Bishop Odo at Pevensey, Bayeux Scene 43 displays shaved-nape Norman hairstyles, kneeling servers, and hunting horns that set French elites apart from English subjects."
         }
       ],
       "vocab": [
@@ -14378,7 +14542,8 @@
             "title": "How Domesday Book Was Compiled",
             "placement": "stage",
             "prose_hash": "06e53b9d2d39"
-          }
+          },
+          "pair_bridge": "Official Ely questionnaire vs English monk's dismay"
         },
         {
           "stage": 4,
@@ -14397,7 +14562,8 @@
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l11_b4_domesday_chest_kew.jpg",
           "image_alt": "Nineteenth-century engraving of the heavy iron-bound medieval wooden treasury chest used to store Domesday Book",
-          "caption": "The iron-strapped triple-locked medieval treasury chest in which Domesday Book was safeguarded at Winchester and Westminster as the Crown’s ultimate legal and tax register (Public Domain)."
+          "caption": "The iron-strapped triple-locked medieval treasury chest in which Domesday Book was safeguarded at Winchester and Westminster as the Crown’s ultimate legal and tax register (Public Domain).",
+          "pair_bridge": "Surviving Domesday volumes vs territorial survey limits"
         },
         {
           "stage": 5,
@@ -14603,13 +14769,39 @@
         {
           "id": "asn_l11_source_a",
           "letter": "A",
-          "title": "Source A: Ely Inquest Questionnaire Preserving the Commissioners’ Exact Questions (1086)",
+          "title": "Source A: Anglo-Saxon Chronicle Poem on William’s Forest Laws (1087)",
+          "type": "text",
+          "provenance": "Translated from the Peterborough Anglo-Saxon Chronicle (rhyme inside the 1087 obituary of King William).",
+          "citation": "Translated from the Peterborough Anglo-Saxon Chronicle (rhyme inside the 1087 obituary of King William).",
+          "question_badge": "Perspective & Impact",
+          "question_type": "Perspective & Impact",
+          "question": "Why did the chronicler in Source A note that BOTH \"rich men bemoaned it\" AND \"poor men shuddered at it\"?",
+          "model_answer": "Source A captures how uniquely broad resentment of the Forest laws was: wealthy Norman barons resented losing hunting rights on their own estates, while poor English peasants feared starvation or blinding if caught taking game or firewood.",
+          "context": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects.",
+          "source_context": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects.",
+          "teacher_notes": {
+            "source_context": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects. **Class Discussion:** Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?",
+            "class_discussion": "Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?"
+          },
+          "quote": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
+          "text": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
+          "content": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sA.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle Poem on Wi…",
+          "target_stage": 2,
+          "evidential_move": "Captures Elite And Peasant Forest Hatred",
+          "story_bridge": "The Anglo-Saxon Chronicle's 1087 verse sums up why the Forest laws drew universal loathing, stripping hunting perks from barons while threatening starving peasants with blinding."
+        },
+        {
+          "id": "asn_l11_source_b",
+          "letter": "B",
+          "title": "Source B: Ely Inquest Questionnaire Preserving the Commissioners’ Exact Questions (1086)",
           "type": "text",
           "provenance": "Translated from the Inquisitio Eliensis (Cambridge/Ely copy of the official 1086 Domesday circuit instructions).",
           "citation": "Translated from the Inquisitio Eliensis (Cambridge/Ely copy of the official 1086 Domesday circuit instructions).",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "Source A orders every manor to be sworn in court by ‘the barons and their Frenchmen’ alongside the village ‘priest, the reeve, and six villeins’: why did royal commissioners force rival groups to testify together, and what pressures might still skew what villagers dared say?",
+          "question": "Source B orders every manor to be sworn in court by ‘the barons and their Frenchmen’ alongside the village ‘priest, the reeve, and six villeins’: why did royal commissioners force rival groups to testify together, and what pressures might still skew what villagers dared say?",
           "model_answer": "Cross-checking Norman barons against English priests, reeves, and six villagers under public oath in the hundred court made it far harder for landlords to conceal ploughs, land, or tax value. However, historians still note a clear limitation: unfree villeins testifying in front of their own armed French lords faced strong pressure not to contradict them, while the three-date survey focused strictly on taxable wealth.",
           "context": "Confronting Norman landlords and English villagers together inside the hundred court made hiding hides or ploughs nearly impossible.",
           "source_context": "Confronting Norman landlords and English villagers together inside the hundred court made hiding hides or ploughs nearly impossible.",
@@ -14620,31 +14812,11 @@
           "quote": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!",
           "text": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!",
           "content": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sA.mp3",
-          "studio_voice_label": "Ely Inquest Questionnaire Preser…"
-        },
-        {
-          "id": "asn_l11_source_b",
-          "letter": "B",
-          "title": "Source B: Anglo-Saxon Chronicle Poem on William’s Forest Laws (1087)",
-          "type": "text",
-          "provenance": "Translated from the Peterborough Anglo-Saxon Chronicle (rhyme inside the 1087 obituary of King William).",
-          "citation": "Translated from the Peterborough Anglo-Saxon Chronicle (rhyme inside the 1087 obituary of King William).",
-          "question_badge": "Perspective & Impact",
-          "question_type": "Perspective & Impact",
-          "question": "Why did the chronicler in Source B note that BOTH \"rich men bemoaned it\" AND \"poor men shuddered at it\"?",
-          "model_answer": "Source B captures how uniquely broad resentment of the Forest laws was: wealthy Norman barons resented losing hunting rights on their own estates, while poor English peasants feared starvation or blinding if caught taking game or firewood.",
-          "context": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects.",
-          "source_context": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects.",
-          "teacher_notes": {
-            "source_context": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects. **Class Discussion:** Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?",
-            "class_discussion": "Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?"
-          },
-          "quote": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
-          "text": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
-          "content": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sB.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle Poem on Wi…"
+          "studio_voice_label": "Ely Inquest Questionnaire Preser…",
+          "target_stage": 3,
+          "evidential_move": "Preserves Commissioners' Cross-Checked Survey Questions",
+          "story_bridge": "Recorded at Ely, this exact questionnaire reveals how Domesday commissioners pitted French barons against English villagers under oath to prevent hidden wealth across three dates."
         },
         {
           "id": "asn_l11_source_c",
@@ -14667,7 +14839,10 @@
           "text": "Then at midwinter the King was at Gloucester with his council... After this the King had great thought and very deep speech with his council about this land, how it was settled and with what sort of men. Then he sent his men over all England into every shire... So very narrowly did he have it investigated that there was not one single hide nor a yard of land—shameful though it is to tell, though he thought it no shame to do—not even one ox, nor one cow, nor one pig was left out that was not set down in his writing.",
           "content": "Then at midwinter the King was at Gloucester with his council... After this the King had great thought and very deep speech with his council about this land, how it was settled and with what sort of men. Then he sent his men over all England into every shire... So very narrowly did he have it investigated that there was not one single hide nor a yard of land—shameful though it is to tell, though he thought it no shame to do—not even one ox, nor one cow, nor one pig was left out that was not set down in his writing.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sC.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle on the Glo…"
+          "studio_voice_label": "Anglo-Saxon Chronicle on the Glo…",
+          "target_stage": 3,
+          "evidential_move": "Voices Shock At Intrusive Livestock Counting",
+          "story_bridge": "The Anglo-Saxon Chronicle conveys English amazement and resentment at Christmas 1085, noting William's scribes left not a single ox, cow, or pig uncounted."
         },
         {
           "id": "asn_l11_source_d",
@@ -14689,7 +14864,10 @@
           "image": "/images/anglo_saxon_norman/l11_src_c_domesday_volumes_binding.jpg",
           "src": "/images/anglo_saxon_norman/l11_src_c_domesday_volumes_binding.jpg",
           "image_alt": "Historical line illustration showing the large bound volume of Great Domesday Book alongside the smaller thicker volume of Little Domesday Book",
-          "caption": "Historical illustration of Great Domesday Book and Little Domesday Book (Essex, Norfolk, and Suffolk), compiled across 1086 (Public Domain)."
+          "caption": "Historical illustration of Great Domesday Book and Little Domesday Book (Essex, Norfolk, and Suffolk), compiled across 1086 (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Unabridged Draft With Master Summary",
+          "story_bridge": "Preserving both Great and Little Domesday side by side, these parchment volumes show clerks compressing local circuit audits into one final Latin tax and legal verdict."
         },
         {
           "id": "asn_l11_source_e",
@@ -14711,7 +14889,10 @@
           "image": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
           "src": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
           "image_alt": "Natural Earth GIS historical map of Norman England showing major royal castles, Lanfranc’s reformed cathedrals, the New Forest hunting reserve, un-surveyed lands north of the Tees, Gloucester, Salisbury, Rochester, and Caen",
-          "caption": "Reference Map: White Tower, Lanfranc’s Cathedrals, New Forest (1079), Domesday Survey (1085–86) & Odo’s 1088 Defeat."
+          "caption": "Reference Map: White Tower, Lanfranc’s Cathedrals, New Forest (1079), Domesday Survey (1085–86) & Odo’s 1088 Defeat.",
+          "target_stage": 4,
+          "evidential_move": "Maps Administrative Triangle And Northern Limits",
+          "story_bridge": "This reference map links Gloucester, Winchester, and Salisbury while explaining why Durham's church liberty and frontier Northumberland stayed outside the 1086 survey."
         }
       ],
       "vocab": [
@@ -15379,8 +15560,8 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether royal leadership, military/feudal structures, or local English responses mattered most in: Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
         "source_context": {
-          "Source A": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects. Class Discussion: Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?",
-          "Source B": "Local circuit drafts (like Little Domesday for East Anglia) recorded exact counts of cows, sheep, pigs, and even beehives! Class Discussion: Why were livestock counts kept in Little Domesday yet trimmed out when the master scribe compressed Great Domesday?",
+          "Source B": "\"As if he were their father\" bitterly contrasted William’s tenderness toward wild stags with his harshness toward human subjects. Class Discussion: Why was blinding a poacher shocking even by eleventh-century Anglo-Saxon legal standards?",
+          "Source A": "Local circuit drafts (like Little Domesday for East Anglia) recorded exact counts of cows, sheep, pigs, and even beehives! Class Discussion: Why were livestock counts kept in Little Domesday yet trimmed out when the master scribe compressed Great Domesday?",
           "Source C": "Written on roughly 900 sheepskins in abbreviated Latin with red ink headings, both volumes survive in The National Archives at Kew. Class Discussion: Why were London and Winchester left out of Domesday Book alongside Durham and Northumberland?",
           "Source D": "Confronting Norman landlords and English villagers together inside the hundred court made hiding hides or ploughs nearly impossible. Class Discussion: Notice the final question—\"if more can be had than is now had\": how does that prove Domesday’s financial motive?",
           "Source E": "Gloucester (Dec 1085), Salisbury (Aug 1086), and Winchester (Treasury) formed the southern administrative triangle of Domesday. Class Discussion: Looking at Reference Map Source E, how close together lay Winchester’s royal treasury, Salisbury, and William’s New Forest?"
@@ -15808,7 +15989,8 @@
             "title": "How William Rufus Defeated Robert and Odo (1088)",
             "placement": "stage",
             "prose_hash": "6e72ec8e6776"
-          }
+          },
+          "pair_bridge": "New Forest promise memorial vs Rochester fyrd chronicle"
         }
       ],
       "workbook_stages": [
@@ -15986,7 +16168,10 @@
           "text": "This King William of whom we speak was a very wise man, and very powerful and more dignified and stronger than any of his predecessors were. He was mild to the good men who loved God, and stark beyond all measure to those men who resisted his will... Amongst other things is not to be forgotten the good peace that he made in this land, so that a man of any substance could travel unmolested over his kingdom with his bosom full of gold. Yet truly in his time people had much distress and very many sorrows: castles he had built, and poor men hard oppressed; the King was so very stark, and took from his subjects many a mark of gold and many a hundred pounds of silver, some by right and much by great unright for little need. He had fallen into covetousness, and greediness he loved above all.",
           "content": "This King William of whom we speak was a very wise man, and very powerful and more dignified and stronger than any of his predecessors were. He was mild to the good men who loved God, and stark beyond all measure to those men who resisted his will... Amongst other things is not to be forgotten the good peace that he made in this land, so that a man of any substance could travel unmolested over his kingdom with his bosom full of gold. Yet truly in his time people had much distress and very many sorrows: castles he had built, and poor men hard oppressed; the King was so very stark, and took from his subjects many a mark of gold and many a hundred pounds of silver, some by right and much by great unright for little need. He had fallen into covetousness, and greediness he loved above all.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_12_sA.mp3",
-          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) O…"
+          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) O…",
+          "target_stage": 1,
+          "evidential_move": "Balances Royal Peace Against Stark Greed",
+          "story_bridge": "Written by an English court witness in 1087, this balanced obituary credits William's public safety and piety while condemning his castle oppression and greed."
         },
         {
           "id": "asn_l12_source_b",
@@ -16009,40 +16194,21 @@
           "text": "Robert demanded: \"Sir, my King, give me Normandy, as you promised long ago before all your barons!\" The King answered angrily: \"It is not my custom to strip off my clothes until I go to bed! So long as I live I will never hand over my native land, nor share the kingdom of England which I won with the sweat of my brow.\" And at Gerberoy, not recognising his father beneath his helmet, Robert pierced William’s arm with his lance and unhorsed him, before dismounting in horror on hearing his father’s voice.",
           "content": "Robert demanded: \"Sir, my King, give me Normandy, as you promised long ago before all your barons!\" The King answered angrily: \"It is not my custom to strip off my clothes until I go to bed! So long as I live I will never hand over my native land, nor share the kingdom of England which I won with the sweat of my brow.\" And at Gerberoy, not recognising his father beneath his helmet, Robert pierced William’s arm with his lance and unhorsed him, before dismounting in horror on hearing his father’s voice.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_12_sB.mp3",
-          "studio_voice_label": "Orderic Vitalis on the Quarrel B…"
+          "studio_voice_label": "Orderic Vitalis on the Quarrel B…",
+          "target_stage": 2,
+          "evidential_move": "Explains Father-Son Breakdown At Gerberoy",
+          "story_bridge": "Orderic Vitalis captures the bitter rift over unshared power in Normandy that climaxed when Robert Curthose unhorsed and wounded his father outside Gerberoy in 1079."
         },
         {
           "id": "asn_l12_source_c",
           "letter": "C",
-          "title": "Source C: The Rufus Stone Memorial in the New Forest, Hampshire",
-          "type": "visual",
-          "provenance": "Photograph by Philip Halling (Geograph 3949927, CC BY-SA 2.0) — memorialising the New Forest hunting legacy beyond 1088.",
-          "citation": "Photograph by Philip Halling (Geograph 3949927, CC BY-SA 2.0) — memorialising the New Forest hunting legacy beyond 1088.",
-          "question_badge": "Synoptic Echo",
-          "question_type": "Synoptic Echo",
-          "question": "Why did William Rufus’s 1088 promise to ease the Forest laws prove so popular with the English fyrd—even if broken later?",
-          "model_answer": "As Source C’s New Forest setting recalls, royal hunting reserves symbolised Norman royal harshness to both English villagers and barons, so promising fairer hunting and Forest rules instantly mobilised thousands of English infantry behind Rufus in 1088.",
-          "context": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Exam Boundary Note (1060–1088): Do not write about 1100 or Henry I in 1106 on Edexcel Option B1 essays—assessment stops at 1088 (AQA continues to c1100).",
-          "source_context": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Exam Boundary Note (1060–1088): Do not write about 1100 or Henry I in 1106 on Edexcel Option B1 essays—assessment stops at 1088 (AQA continues to c1100).",
-          "teacher_notes": {
-            "source_context": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Exam Boundary Note (1060–1088): Do not write about 1100 or Henry I in 1106 on Edexcel Option B1 essays—assessment stops at 1088 (AQA continues to c1100). **Class Discussion:** Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?",
-            "class_discussion": "Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?"
-          },
-          "image": "/images/anglo_saxon_norman/l12_src_d_rufus_stone_new_forest.jpg",
-          "src": "/images/anglo_saxon_norman/l12_src_d_rufus_stone_new_forest.jpg",
-          "image_alt": "Cast-iron encased Rufus Stone memorial standing in an ancient oak glade with a grazing New Forest pony in Hampshire",
-          "caption": "The Rufus Stone in an oak glade of Hampshire’s New Forest, marking the traditional spot where King William II Rufus was killed by a stray hunting arrow in 1100 (CC BY-SA 2.0)."
-        },
-        {
-          "id": "asn_l12_source_d",
-          "letter": "D",
-          "title": "Source D: Silver Penny of King William II (‘William Rufus’, c1089)",
+          "title": "Source C: Silver Penny of King William II (‘William Rufus’, c1089)",
           "type": "visual",
           "provenance": "Silver penny of William II (YORYM:2000.2062, Standard Catalogue 1259, York Museums Trust, CC BY-SA 4.0).",
           "citation": "Silver penny of William II (YORYM:2000.2062, Standard Catalogue 1259, York Museums Trust, CC BY-SA 4.0).",
           "question_badge": "Continuity of Monarchy",
           "question_type": "Continuity of Monarchy",
-          "question": "What does Source D indicate about how smoothly central royal administration passed from William I to William Rufus?",
+          "question": "What does Source C indicate about how smoothly central royal administration passed from William I to William Rufus?",
           "model_answer": "Controlling Winchester’s royal treasury, Domesday records, and England’s uniform royal silver mints immediately in September 1087 gave William Rufus unmatched cash resources to hire knights, equip ships, and outspend Duke Robert in 1088.",
           "context": "Once safe on the throne after 1088, Rufus famously forgot most of his promises to lower taxes or relax Forest laws!",
           "source_context": "Once safe on the throne after 1088, Rufus famously forgot most of his promises to lower taxes or relax Forest laws!",
@@ -16053,7 +16219,35 @@
           "image": "/images/anglo_saxon_norman/l12_src_b_william_rufus_silver_penny.jpg",
           "src": "/images/anglo_saxon_norman/l12_src_b_william_rufus_silver_penny.jpg",
           "image_alt": "High-resolution photograph of the obverse of a struck silver penny of King William II Rufus showing the crowned king facing forward holding a raised sword at his right shoulder",
-          "caption": "Silver penny of King William II (‘Rufus’), struck at York shortly after defeating the 1088 baronial rebellion (York Museums Trust, CC BY-SA 4.0)."
+          "caption": "Silver penny of King William II (‘Rufus’), struck at York shortly after defeating the 1088 baronial rebellion (York Museums Trust, CC BY-SA 4.0).",
+          "target_stage": 4,
+          "evidential_move": "Proves Smooth Financial Control Under Rufus",
+          "story_bridge": "Struck with Rufus's portrait across royal mints, this silver penny illustrates how seizing Winchester's treasury in September 1087 gave William II cash to outspend rebel barons."
+        },
+        {
+          "id": "asn_l12_source_d",
+          "letter": "D",
+          "title": "Source D: The Rufus Stone Memorial in the New Forest, Hampshire",
+          "type": "visual",
+          "provenance": "Photograph by Philip Halling (Geograph 3949927, CC BY-SA 2.0) — memorialising the New Forest hunting legacy beyond 1088.",
+          "citation": "Photograph by Philip Halling (Geograph 3949927, CC BY-SA 2.0) — memorialising the New Forest hunting legacy beyond 1088.",
+          "question_badge": "Synoptic Echo",
+          "question_type": "Synoptic Echo",
+          "question": "Why did William Rufus’s 1088 promise to ease the Forest laws prove so popular with the English fyrd—even if broken later?",
+          "model_answer": "As Source D’s New Forest setting recalls, royal hunting reserves symbolised Norman royal harshness to both English villagers and barons, so promising fairer hunting and Forest rules instantly mobilised thousands of English infantry behind Rufus in 1088.",
+          "context": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Exam Boundary Note (1060–1088): Do not write about 1100 or Henry I in 1106 on Edexcel Option B1 essays—assessment stops at 1088 (AQA continues to c1100).",
+          "source_context": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Exam Boundary Note (1060–1088): Do not write about 1100 or Henry I in 1106 on Edexcel Option B1 essays—assessment stops at 1088 (AQA continues to c1100).",
+          "teacher_notes": {
+            "source_context": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Exam Boundary Note (1060–1088): Do not write about 1100 or Henry I in 1106 on Edexcel Option B1 essays—assessment stops at 1088 (AQA continues to c1100). **Class Discussion:** Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?",
+            "class_discussion": "Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?"
+          },
+          "image": "/images/anglo_saxon_norman/l12_src_d_rufus_stone_new_forest.jpg",
+          "src": "/images/anglo_saxon_norman/l12_src_d_rufus_stone_new_forest.jpg",
+          "image_alt": "Cast-iron encased Rufus Stone memorial standing in an ancient oak glade with a grazing New Forest pony in Hampshire",
+          "caption": "The Rufus Stone in an oak glade of Hampshire’s New Forest, marking the traditional spot where King William II Rufus was killed by a stray hunting arrow in 1100 (CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Recalls Popular Power Of Forest Promises",
+          "story_bridge": "Standing in the hated royal New Forest, the Rufus Stone recalls why promising eased Forest rules and lower taxes rallied thirty thousand English fyrd soldiers in 1088."
         },
         {
           "id": "asn_l12_source_e",
@@ -16076,7 +16270,10 @@
           "text": "Thirty thousand Englishmen had assembled freely for King William Rufus, shouting to the King: \"Bring halters! Hang up this traitor Bishop and his accomplices upon the gallows! Why let him go unharmed when perjury and tyranny have cost so many lives?\" And when Odo marched forth downcast from Rochester Castle as royal trumpets sounded victory, the English roared insults until he departed England forever.",
           "content": "Thirty thousand Englishmen had assembled freely for King William Rufus, shouting to the King: \"Bring halters! Hang up this traitor Bishop and his accomplices upon the gallows! Why let him go unharmed when perjury and tyranny have cost so many lives?\" And when Odo marched forth downcast from Rochester Castle as royal trumpets sounded victory, the English roared insults until he departed England forever.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_12_sE.mp3",
-          "studio_voice_label": "Orderic Vitalis on English Fyrd…"
+          "studio_voice_label": "Orderic Vitalis on English Fyrd…",
+          "target_stage": 5,
+          "evidential_move": "Reveals English Allegiance To Crown Over Barons",
+          "story_bridge": "Orderic Vitalis shows English fyrd troops demanding Odo's hanging outside Rochester Castle in 1088, proving conquered subjects backed the anointed king against rebel Norman barons."
         }
       ],
       "vocab": [
@@ -16916,8 +17113,8 @@
         "source_context": {
           "Source A": "The author expressly tells readers he records \"both the good and the evil\" so people may follow the good and shun sin. Class Discussion: Does Source A suggest ordinary English people valued William’s \"good peace\" enough to outweigh his heavy taxes?",
           "Source B": "Once safe on the throne after 1088, Rufus famously forgot most of his promises to lower taxes or relax Forest laws! Class Discussion: Why was holding Winchester’s royal treasury in 1087–88 worth more than Robert’s seniority as eldest son?",
-          "Source C": "William distinguished inherited ancestral Normandy (bound to Robert by oath) from conquered England (which God could grant to loyal Rufus). Class Discussion: Who bore greater blame for the 1077–80 family war: impatient Robert or over-controlling William?",
-          "Source D": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Class Discussion: Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?",
+          "Source D": "William distinguished inherited ancestral Normandy (bound to Robert by oath) from conquered England (which God could grant to loyal Rufus). Class Discussion: Who bore greater blame for the 1077–80 family war: impatient Robert or over-controlling William?",
+          "Source C": "Twelve years after defeating Odo in 1088, Rufus died in the New Forest—allowing youngest brother Henry I to reunite England and Normandy in 1106. Class Discussion: Why was Rufus able to break his tax and Forest promises safely once Bishop Odo had been banished?",
           "Source E": "Notice Rufus’s Norman barons pleaded for mercy toward Odo (protecting their cousins inside the castle), whereas English soldiers wanted Odo hanged! Class Discussion: Compare Berkhamsted (1066) with Rochester (1088): how completely had the politics of England turned upside down inside one generation?"
         }
       },

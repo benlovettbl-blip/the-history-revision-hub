@@ -512,7 +512,8 @@
             "title": "Sacred Circle of Life vs Private Land Ownership",
             "placement": "stage",
             "prose_hash": "5ca5f7b323b2"
-          }
+          },
+          "pair_bridge": "Outsider ceremony painting vs Lakota insider kinship"
         },
         {
           "act": 5,
@@ -741,29 +742,7 @@
         {
           "id": "aw_l1_source_a",
           "letter": "A",
-          "title": "Source A: George Catlin’s Painting Inside a Mandan Medicine Lodge (1832)",
-          "image": "/images/american_west/l01_sA_catlin_mandan_medicine_lodge.jpg",
-          "src": "/images/american_west/l01_sA_catlin_mandan_medicine_lodge.jpg",
-          "source": "/images/american_west/l01_sA_catlin_mandan_medicine_lodge.jpg",
-          "image_alt": "George Catlin 1832 oil painting showing the circular interior of a Mandan medicine lodge ceremony on the Upper Missouri",
-          "caption": "George Catlin painting inside a Mandan medicine lodge during the O-kee-pa spiritual ceremony (1832, Smithsonian American Art Museum).",
-          "provenance": "Oil painting from life by American artist George Catlin on the Upper Missouri River, 1832 (Smithsonian American Art Museum, 1985.66.504).",
-          "citation": "Smithsonian American Art Museum, Washington, D.C.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What can you infer from Source A about the role of sacred circles and communal ceremony in Indigenous Plains society?",
-          "model_answer": "Source A shows participants gathered in a circular lodge around sacred buffalo symbols, reflecting the belief that spiritual power flowed through circles and united the whole community with nature and the buffalo.",
-          "context": "Painted from first-hand observation by George Catlin in 1832 before mass white overland migration.",
-          "source_context": "Painted from first-hand observation by George Catlin in 1832 before mass white overland migration.",
-          "teacher_notes": {
-            "source_context": "Painted from first-hand observation by George Catlin in 1832 before mass white overland migration. **Class Discussion:** Why must historians evaluate George Catlin’s outsider perspective carefully even though he painted Plains ceremonies from life in 1832?",
-            "hinge_question": "Why must historians evaluate George Catlin’s outsider perspective carefully even though he painted Plains ceremonies from life in 1832?"
-          }
-        },
-        {
-          "id": "aw_l1_source_b",
-          "letter": "B",
-          "title": "Source B: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
+          "title": "Source A: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
           "text": "No sooner were the horsemen in the midst of the herd than the scene changed to furious confusion... Each hunter selected his victim, rode close beside the flying bull, and drove the arrow to the feather behind the shoulder. Not a shot was wasted; when the dust cleared, scores of fat cows lay upon the plain, and already the women were coming up with horses and travois to dress the meat, dry strips in the sun, and save every hide and sinew for the winter lodges.",
           "content": "No sooner were the horsemen in the midst of the herd than the scene changed to furious confusion... Each hunter selected his victim, rode close beside the flying bull, and drove the arrow to the feather behind the shoulder. Not a shot was wasted; when the dust cleared, scores of fat cows lay upon the plain, and already the women were coming up with horses and travois to dress the meat, dry strips in the sun, and save every hide and sinew for the winter lodges.",
           "provenance": "Adapted from Francis Parkman, The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life (first published 1849, recording summer 1846).",
@@ -778,13 +757,16 @@
             "source_context": "Boston historian Francis Parkman lived for several weeks with an Oglala Lakota band near Fort Laramie in summer 1846. **Class Discussion:** Does Parkman’s admiration for Lakota hunting skill outweigh the cultural prejudices found elsewhere in 19th-century white travel writing?",
             "hinge_question": "Does Parkman’s admiration for Lakota hunting skill outweigh the cultural prejudices found elsewhere in 19th-century white travel writing?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_1_sB.mp3",
-          "studio_voice_label": "Francis Parkman Observing a Lako…"
+          "studio_audio": "/audio/sources/american_west/lesson_1_sA.mp3",
+          "studio_voice_label": "Francis Parkman Observing a Lako…",
+          "target_stage": 2,
+          "evidential_move": "Confirms Cooperative Buffalo Hunt Division",
+          "story_bridge": "Francis Parkman's 1846 eyewitness account confirms how mounted Lakota hunters and women with travois worked together so every buffalo hide, sinew, and cut of meat survived winter."
         },
         {
-          "id": "aw_l1_source_c",
-          "letter": "C",
-          "title": "Source C: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
+          "id": "aw_l1_source_b",
+          "letter": "B",
+          "title": "Source B: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
           "text": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
           "content": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
           "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek, Kansas, 20 October 1867 (US Senate Executive Documents).",
@@ -799,8 +781,36 @@
             "source_context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council. **Class Discussion:** What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?",
             "hinge_question": "What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_1_sC.mp3",
-          "studio_voice_label": "Chief Ten Bears (Comanche) at th…"
+          "studio_audio": "/audio/sources/american_west/lesson_1_sB.mp3",
+          "studio_voice_label": "Chief Ten Bears (Comanche) at th…",
+          "target_stage": 3,
+          "evidential_move": "Links Open Prairies To Nomadic Freedom",
+          "story_bridge": "Comanche chief Ten Bears explains why Plains families needed unfenced, mobile prairie camps rather than fixed walled houses so they could follow migrating buffalo herds."
+        },
+        {
+          "id": "aw_l1_source_c",
+          "letter": "C",
+          "title": "Source C: George Catlin’s Painting Inside a Mandan Medicine Lodge (1832)",
+          "image": "/images/american_west/l01_sA_catlin_mandan_medicine_lodge.jpg",
+          "src": "/images/american_west/l01_sA_catlin_mandan_medicine_lodge.jpg",
+          "source": "/images/american_west/l01_sA_catlin_mandan_medicine_lodge.jpg",
+          "image_alt": "George Catlin 1832 oil painting showing the circular interior of a Mandan medicine lodge ceremony on the Upper Missouri",
+          "caption": "George Catlin painting inside a Mandan medicine lodge during the O-kee-pa spiritual ceremony (1832, Smithsonian American Art Museum).",
+          "provenance": "Oil painting from life by American artist George Catlin on the Upper Missouri River, 1832 (Smithsonian American Art Museum, 1985.66.504).",
+          "citation": "Smithsonian American Art Museum, Washington, D.C.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What can you infer from Source C about the role of sacred circles and communal ceremony in Indigenous Plains society?",
+          "model_answer": "Source C shows participants gathered in a circular lodge around sacred buffalo symbols, reflecting the belief that spiritual power flowed through circles and united the whole community with nature and the buffalo.",
+          "context": "Painted from first-hand observation by George Catlin in 1832 before mass white overland migration.",
+          "source_context": "Painted from first-hand observation by George Catlin in 1832 before mass white overland migration.",
+          "teacher_notes": {
+            "source_context": "Painted from first-hand observation by George Catlin in 1832 before mass white overland migration. **Class Discussion:** Why must historians evaluate George Catlin’s outsider perspective carefully even though he painted Plains ceremonies from life in 1832?",
+            "hinge_question": "Why must historians evaluate George Catlin’s outsider perspective carefully even though he painted Plains ceremonies from life in 1832?"
+          },
+          "target_stage": 4,
+          "evidential_move": "Illustrates Sacred Circles In Lodge Ceremony",
+          "story_bridge": "George Catlin's 1832 Mandan painting captures the circular geometry and buffalo symbols through which Plains ceremonies renewed spiritual harmony with Wakan Tanka."
         },
         {
           "id": "aw_l1_source_d",
@@ -821,7 +831,10 @@
             "hinge_question": "Why is an Indigenous insider testimony like Standing Bear’s indispensable when white government records dismissed nomadic life as \"uncivilised\"?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_1_sD.mp3",
-          "studio_voice_label": "Luther Standing Bear (Oglala Lak…"
+          "studio_voice_label": "Luther Standing Bear (Oglala Lak…",
+          "target_stage": 4,
+          "evidential_move": "Articulates Lakota Kinship With Mother Earth",
+          "story_bridge": "Oglala writer Luther Standing Bear voices the sacred Lakota bond with soil and wildlife that made buying, fencing, or ploughing the prairie unthinkable."
         },
         {
           "id": "aw_l1_source_e",
@@ -843,7 +856,10 @@
           "teacher_notes": {
             "source_context": "Plains artists recorded real battlefield deeds first on buffalo robes and later in bound paper ledger books. **Class Discussion:** Why had every act of counting coup painted in ledger art or worn as an eagle feather first to be verified publicly before the band council?",
             "hinge_question": "Why had every act of counting coup painted in ledger art or worn as an eagle feather first to be verified publicly before the band council?"
-          }
+          },
+          "target_stage": 5,
+          "evidential_move": "Documents Mounted Bravery Over Territorial Conquest",
+          "story_bridge": "Drawn by Kiowa warriors themselves, this 1874 ledger picture shows how Plains combat prized daring close-range horsemanship and counting coup over seizing territory."
         }
       ],
       "vocab": [
@@ -1427,8 +1443,8 @@
                 "phase": "Phase 4: Class Discussion Source Check (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference Catlin’s Mandan Lodge (Source A) with Parkman’s 1846 hunt account (Source B).",
-                "instruction": "Cross-reference Catlin’s Mandan Lodge (Source A) with Parkman’s 1846 hunt account (Source B)."
+                "activity": "Cross-reference Catlin’s Mandan Lodge (Source C) with Parkman’s 1846 hunt account (Source A).",
+                "instruction": "Cross-reference Catlin’s Mandan Lodge (Source C) with Parkman’s 1846 hunt account (Source A)."
               }
             ]
           },
@@ -1447,8 +1463,8 @@
                 "phase": "Phase 2: Stages 4–5 & Indigenous Voices B, D & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Voices",
-                "activity": "Read Stages 4–5 and interrogate Luther Standing Bear (Source D), Kiowa Ledger Art (Source C), and Ten Bears (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate Luther Standing Bear (Source D), Kiowa Ledger Art (Source C), and Ten Bears (Source E)."
+                "activity": "Read Stages 4–5 and interrogate Luther Standing Bear (Source D), Kiowa Ledger Art (Source B), and Ten Bears (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate Luther Standing Bear (Source D), Kiowa Ledger Art (Source B), and Ten Bears (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -1483,9 +1499,9 @@
         "send_adaptation": "Use the Tatanka 4-tab dossier and Sacred Stewardship vs Private Property slider alongside the 6-card Visual Story Sheet. Pre-teach phonetic cards for Wakan Tanka, Pahá Sápa, and Travois before shared reading.",
         "stretch_challenge": "Evaluate why women held far greater day-to-day economic ownership inside a Lakota tipi camp than married white women under mid-19th-century Eastern US property law.",
         "source_context": {
-          "Source A": "Painted from life on the Upper Missouri in 1832 by George Catlin, this oil canvas records the circular geometry and sacred buffalo symbolism inside a Mandan medicine lodge prior to devastating 1837 smallpox epidemics and mass white migration. Class Discussion: Why must historians weigh Catlin’s genuine desire to document Plains nations against his romantic 19th-century outsider lens?",
-          "Source B": "Travelling west in summer 1846, Boston historian Francis Parkman lived alongside an Oglala Lakota band near Fort Laramie and witnessed the disciplined speed of mounted hunters and women’s immediate processing of hides, sinew, and sun-dried meat. Class Discussion: How does Source B refute settler stereotypes that nomadic Plains life was disorganised or wasteful?",
-          "Source C": "Speaking at Medicine Lodge Creek in October 1867, Comanche chief Ten Bears eloquently contrasted life in the open wind and sun with confinement inside reservation walls and sheep pens. Class Discussion: Why did US commissioners record speeches like Ten Bears’ accurately yet still press nations onto reservations?",
+          "Source C": "Painted from life on the Upper Missouri in 1832 by George Catlin, this oil canvas records the circular geometry and sacred buffalo symbolism inside a Mandan medicine lodge prior to devastating 1837 smallpox epidemics and mass white migration. Class Discussion: Why must historians weigh Catlin’s genuine desire to document Plains nations against his romantic 19th-century outsider lens?",
+          "Source A": "Travelling west in summer 1846, Boston historian Francis Parkman lived alongside an Oglala Lakota band near Fort Laramie and witnessed the disciplined speed of mounted hunters and women’s immediate processing of hides, sinew, and sun-dried meat. Class Discussion: How does Source A refute settler stereotypes that nomadic Plains life was disorganised or wasteful?",
+          "Source B": "Speaking at Medicine Lodge Creek in October 1867, Comanche chief Ten Bears eloquently contrasted life in the open wind and sun with confinement inside reservation walls and sheep pens. Class Discussion: Why did US commissioners record speeches like Ten Bears’ accurately yet still press nations onto reservations?",
           "Source D": "Born into an Oglala Lakota family around 1868 before being sent east to Carlisle School, Luther Standing Bear explains from within Lakota culture why sitting directly on Mother Earth expressed spiritual kinship across humans, birds, and animals. Class Discussion: How does Standing Bear’s explanation expose the cultural blind spot behind white claims that unfenced Plains land was \"unused\"?",
           "Source E": "Drawn in 1874 by a Kiowa warrior-artist using coloured pencils on lined paper, this ledger drawing preserves an Indigenous visual chronicle of mounted bravery and close-contact coup honours. Class Discussion: Why is Indigenous ledger art a crucial corrective to relying solely on US Army battle reports?"
         }
@@ -1778,7 +1794,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Early migration to c1850 demanded strict preparation across a 3,200-kilometre journey lasting five months. Families left **Independence, Missouri** in April so oxen found spring grass yet crossed the **Sierra Nevada** mountains before November blizzards, facing cholera, river drownings, and broken axles. The experiences of the Donner Party in 1846–47 exposed how fatal poor timing and untested shortcuts proved.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Leaving late with elderly relatives and heavy wagons, brothers George and Jacob Donner reached Fort Bridger behind schedule. There they left the established trail to follow Lansford Hastings’ unverified **Hastings Cutoff** south of the Great Salt Lake. Hacking trails across desert salt flats cost a month, trapping eighty-one migrants under deep Sierra Nevada snow at **Donner Pass**, where nearly half died and desperate survivors ate the dead.</p>",
           "image": "/images/american_west/l02_p2_donner_pass_sierra.jpg",
           "image_alt": "View of Donner Lake from high rocky Donner Pass in the Sierra Nevada mountains of California",
-          "caption": "Donner Lake viewed from Donner Pass in the Sierra Nevada mountains, where early October 1846 snowstorms trapped the delayed Donner Party."
+          "caption": "Donner Lake viewed from Donner Pass in the Sierra Nevada mountains, where early October 1846 snowstorms trapped the delayed Donner Party.",
+          "pair_bridge": "Donner shortcut warning vs daily Oregon Trail diary"
         },
         {
           "act": 3,
@@ -1830,7 +1847,8 @@
             "title": "Three Overland Journeys: Leadership, Organisation & Outcomes",
             "placement": "stage",
             "prose_hash": "07c0ebc1b8ff"
-          }
+          },
+          "pair_bridge": "Planned Utah settlement vs commercial Gold Rush sea card"
         },
         {
           "act": 5,
@@ -2102,7 +2120,10 @@
             "hinge_question": "Why did invoking \"liberty\" and \"Providence\" make white Americans blind to the dispossession of Indigenous nations?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_2_sA.mp3",
-          "studio_voice_label": "John L. O’Sullivan Coining \"Mani…"
+          "studio_voice_label": "John L. O’Sullivan Coining \"Mani…",
+          "target_stage": 1,
+          "evidential_move": "Frames Expansion As Sacred National Duty",
+          "story_bridge": "John O'Sullivan's July 1845 article coined Manifest Destiny, persuading white migrants that settling the Oregon Trail fulfilled a divine right across the continent."
         },
         {
           "id": "aw_l2_source_b",
@@ -2123,56 +2144,15 @@
             "hinge_question": "Why is a teenager’s private letter home to Illinois a powerful counterweight to promotional trail guidebooks like Lansford Hastings’?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_2_sB.mp3",
-          "studio_voice_label": "Thirteen-Year-Old Virginia Reed’…"
+          "studio_voice_label": "Thirteen-Year-Old Virginia Reed’…",
+          "target_stage": 2,
+          "evidential_move": "Warns Against Untested Trail Shortcuts",
+          "story_bridge": "Rescued from the snowbound Sierra Nevada at age thirteen, Virginia Reed urges future wagon families to keep moving fast and never trust unproven cutoffs."
         },
         {
           "id": "aw_l2_source_c",
           "letter": "C",
-          "title": "Source C: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
-          "image": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
-          "src": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
-          "source": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
-          "image_alt": "19th-century archival photograph of early Salt Lake City showing granite walls and wooden derricks raising the Mormon Temple",
-          "caption": "Early Salt Lake City with wooden cranes raising the granite Mormon Temple at the centre of Brigham Young’s planned grid city.",
-          "provenance": "19th-century archival photograph of Salt Lake Temple under construction, Utah Territory (Public Domain).",
-          "citation": "US National Archives / Library of Congress.",
-          "question_badge": "Historical Significance",
-          "question_type": "Historical Significance",
-          "question": "How does the planned cityscape in Source C reflect why Mormon settlement succeeded in arid Utah?",
-          "model_answer": "Unlike chaotic gold boomtowns, Salt Lake City was laid out around central church authority, cooperative labour, and shared mountain irrigation channels, turning an arid basin into a permanent self-sufficient hub.",
-          "context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
-          "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
-          "teacher_notes": {
-            "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches. **Class Discussion:** Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?",
-            "hinge_question": "Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?"
-          }
-        },
-        {
-          "id": "aw_l2_source_d",
-          "letter": "D",
-          "title": "Source D: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
-          "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
-          "src": "/images/american_west/l02_sB_california_forty_niners.jpg",
-          "source": "/images/american_west/l02_sB_california_forty_niners.jpg",
-          "image_alt": "Colour lithographed 1850s sailing card for the clipper ship California advertising fast passage from New York to San Francisco during the Gold Rush",
-          "caption": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain).",
-          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public Domain).",
-          "citation": "Bancroft Library, University of California, Berkeley.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did shipping merchants print colourful broadsides like Source D during the California Gold Rush?",
-          "model_answer": "Shipping firms used vivid illustrations of miners and promises of record speed around Cape Horn to persuade eager Forty-Niners to buy expensive sea tickets to San Francisco ahead of rival prospectors.",
-          "context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
-          "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
-          "teacher_notes": {
-            "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China. **Class Discussion:** How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?",
-            "hinge_question": "How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?"
-          }
-        },
-        {
-          "id": "aw_l2_source_e",
-          "letter": "E",
-          "title": "Source E: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
+          "title": "Source C: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
           "text": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
           "content": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
           "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa to Oregon (Transactions of the Oregon Pioneer Association, Public Domain).",
@@ -2187,8 +2167,61 @@
             "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory. **Class Discussion:** Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?",
             "hinge_question": "Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_2_sE.mp3",
-          "studio_voice_label": "Amelia Stewart Knight’s Oregon T…"
+          "studio_audio": "/audio/sources/american_west/lesson_2_sC.mp3",
+          "studio_voice_label": "Amelia Stewart Knight’s Oregon T…",
+          "target_stage": 2,
+          "evidential_move": "Captures Daily Cholera And Oxen Endurance",
+          "story_bridge": "Amelia Stewart Knight's 1853 diary lays bare the everyday toll of cholera graves, choking dust, childbirth, and burning buffalo chips along the Oregon Trail."
+        },
+        {
+          "id": "aw_l2_source_d",
+          "letter": "D",
+          "title": "Source D: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
+          "image": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
+          "src": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
+          "source": "/images/american_west/l02_sE_salt_lake_city_early.jpg",
+          "image_alt": "19th-century archival photograph of early Salt Lake City showing granite walls and wooden derricks raising the Mormon Temple",
+          "caption": "Early Salt Lake City with wooden cranes raising the granite Mormon Temple at the centre of Brigham Young’s planned grid city.",
+          "provenance": "19th-century archival photograph of Salt Lake Temple under construction, Utah Territory (Public Domain).",
+          "citation": "US National Archives / Library of Congress.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "How does the planned cityscape in Source D reflect why Mormon settlement succeeded in arid Utah?",
+          "model_answer": "Unlike chaotic gold boomtowns, Salt Lake City was laid out around central church authority, cooperative labour, and shared mountain irrigation channels, turning an arid basin into a permanent self-sufficient hub.",
+          "context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
+          "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches.",
+          "teacher_notes": {
+            "source_context": "Brigham Young laid out Salt Lake City immediately upon arriving in July 1847 around Temple Square and communal water ditches. **Class Discussion:** Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?",
+            "hinge_question": "Why did Mormon self-sufficiency and church courts simultaneously ensure survival in Utah yet arouse deep suspicion from Washington?"
+          },
+          "target_stage": 4,
+          "evidential_move": "Evidences Planned Cooperative Mormon Settlement",
+          "story_bridge": "Salt Lake City's wide avenues and communal water channels reflect how Brigham Young's disciplined church planning turned an arid basin into a lasting hub."
+        },
+        {
+          "id": "aw_l2_source_e",
+          "letter": "E",
+          "title": "Source E: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
+          "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
+          "src": "/images/american_west/l02_sB_california_forty_niners.jpg",
+          "source": "/images/american_west/l02_sB_california_forty_niners.jpg",
+          "image_alt": "Colour lithographed 1850s sailing card for the clipper ship California advertising fast passage from New York to San Francisco during the Gold Rush",
+          "caption": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain).",
+          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public Domain).",
+          "citation": "Bancroft Library, University of California, Berkeley.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did shipping merchants print colourful broadsides like Source E during the California Gold Rush?",
+          "model_answer": "Shipping firms used vivid illustrations of miners and promises of record speed around Cape Horn to persuade eager Forty-Niners to buy expensive sea tickets to San Francisco ahead of rival prospectors.",
+          "context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
+          "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
+          "teacher_notes": {
+            "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China. **Class Discussion:** How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?",
+            "hinge_question": "How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?"
+          },
+          "target_stage": 4,
+          "evidential_move": "Exposes Commercial Profits Behind Gold Rush",
+          "story_bridge": "Printed around 1850, this clipper ship broadside shows how merchants sold fast Cape Horn passages to cash in on the California Gold Rush boom."
         }
       ],
       "vocab": [
@@ -2781,8 +2814,8 @@
                 "phase": "Phase 4: Class Discussion on Primary Voices (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source B) and Amelia Knight’s diary (Source D).",
-                "instruction": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source B) and Amelia Knight’s diary (Source D)."
+                "activity": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source B) and Amelia Knight’s diary (Source E).",
+                "instruction": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source B) and Amelia Knight’s diary (Source E)."
               }
             ]
           },
@@ -2801,8 +2834,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources B & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the California Clipper card (Source E) and Salt Lake City (Source C).",
-                "instruction": "Read Stages 4–5 and interrogate the California Clipper card (Source E) and Salt Lake City (Source C)."
+                "activity": "Read Stages 4–5 and interrogate the California Clipper card (Source C) and Salt Lake City (Source D).",
+                "instruction": "Read Stages 4–5 and interrogate the California Clipper card (Source C) and Salt Lake City (Source D)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -2839,9 +2872,9 @@
         "source_context": {
           "Source A": "Writing in July 1845, Democratic journalist John L. O’Sullivan gave white expansionists a memorable slogan—\"Manifest Destiny\"—claiming Providence had chosen the United States to overspread the continent. Class Discussion: How did framing territorial expansion as God’s destiny shape white migrants’ attitudes toward Indigenous treaty boundaries?",
           "Source B": "Rescued from Donner Pass in early 1847, thirteen-year-old Virginia Reed wrote plainly to her Illinois cousin about eating raw hides and warned never to take unproven trail cutoffs. Class Discussion: Why did migrants in 1846 trust Lansford Hastings’ printed guidebook when Hastings himself had never taken wagons along that cutoff?",
-          "Source C": "Photographed during the decades-long construction of the granite Salt Lake Temple, early Salt Lake City displays wide planned streets and cooperative engineering. Class Discussion: How did centralized church authority give Mormon settlers an advantage over individualistic frontier towns?",
-          "Source D": "Printed in New York around 1850, this commercial clipper card promised Forty-Niners fast sea passage around South America to San Francisco’s goldfields. Class Discussion: Who profited most reliably from the 1849 Gold Rush—individual pan-miners or the merchants and shipping lines supplying them?",
-          "Source E": "Crossing to Oregon in 1853 while pregnant with her eighth child, Amelia Stewart Knight recorded fresh cholera graves, choking dust, and cooking over buffalo chips. Class Discussion: Why did families accept such lethal risks on the five-month Oregon Trail?"
+          "Source D": "Photographed during the decades-long construction of the granite Salt Lake Temple, early Salt Lake City displays wide planned streets and cooperative engineering. Class Discussion: How did centralized church authority give Mormon settlers an advantage over individualistic frontier towns?",
+          "Source E": "Printed in New York around 1850, this commercial clipper card promised Forty-Niners fast sea passage around South America to San Francisco’s goldfields. Class Discussion: Who profited most reliably from the 1849 Gold Rush—individual pan-miners or the merchants and shipping lines supplying them?",
+          "Source C": "Crossing to Oregon in 1853 while pregnant with her eighth child, Amelia Stewart Knight recorded fresh cholera graves, choking dust, and cooking over buffalo chips. Class Discussion: Why did families accept such lethal risks on the five-month Oregon Trail?"
         }
       },
       "pair_share": {
@@ -3170,7 +3203,8 @@
                 "hinge": "Why did mapping fixed boundaries on paper clash with nomadic buffalo hunting?"
               }
             ]
-          }
+          },
+          "pair_bridge": "El Dorado creek photograph vs Chinese protest letter"
         },
         {
           "act": 2,
@@ -3248,7 +3282,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In booming **San Francisco**, the population leapt from 1,000 in 1848 to 36,000 by 1852. Gangs such as the Australian ex-convict Sydney Ducks committed arson, murder, and dockside robbery while corrupt officials let suspects go free. In June 1851, two hundred wealthy merchants formed the first **San Francisco Vigilance Committee**. Vigilantes began arresting ~90 suspects, hanging four men publicly, and banishing twenty-eight.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When political violence and homicide surged again in **1856**, businessmen revived the Vigilance Committee with 6,000 armed volunteers headquartered behind sandbags at Fort Gunnybags. They ended up executing four more men and expelling corrupt politicians. The **vigilante** model rapidly spread to Montana and Rocky Mountain mining towns, curbing gang terror yet trampling constitutional rights to a fair trial.</p>",
           "image": "/images/american_west/l03_p2_san_francisco_vigilance.jpg",
           "image_alt": "1856 illustration of Fort Gunnybags, sandbagged headquarters of the San Francisco Vigilance Committee",
-          "caption": "Fort Gunnybags, fortified headquarters of the 1856 San Francisco Vigilance Committee, where 6,000 armed merchant vigilantes defied state authorities."
+          "caption": "Fort Gunnybags, fortified headquarters of the 1856 San Francisco Vigilance Committee, where 6,000 armed merchant vigilantes defied state authorities.",
+          "pair_bridge": "Vigilance founding constitution vs engraved membership certificate"
         },
         {
           "act": 5,
@@ -3521,33 +3556,15 @@
           "teacher_notes": {
             "source_context": "Captured in El Dorado County near Sutter’s Mill at the start of the California gold rush. **Class Discussion:** Why did disputes multiply once surface pan-gold ran out and miners needed expensive sluices and water ditches?",
             "hinge_question": "Why did disputes multiply once surface pan-gold ran out and miners needed expensive sluices and water ditches?"
-          }
+          },
+          "target_stage": 1,
+          "evidential_move": "Shows Unpoliced Creeks Inviting Claim Jumping",
+          "story_bridge": "This 1848 El Dorado photograph shows miners working narrow, unguarded creek sluices where weak land records left rich claims open to armed rivals."
         },
         {
           "id": "aw_l3_source_b",
           "letter": "B",
-          "title": "Source B: Louise Clappe (\"Dame Shirley\") on a Miners’ Court Trial at Rich Bar (1852)",
-          "text": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to thirty-nine lashes on the bare back and ordered out of the canyon before sundown on pain of hanging.",
-          "content": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to thirty-nine lashes on the bare back and ordered out of the canyon before sundown on pain of hanging.",
-          "provenance": "Adapted from Louise Amelia Knapp Smith Clappe (\"Dame Shirley\"), The Shirley Letters from California Mines in 1851–52 (published in The Pioneer magazine, 1854–55, Public Domain).",
-          "citation": "The Shirley Letters, Rich Bar, Feather River, California (1852).",
-          "question_badge": "Eyewitness Evaluation",
-          "question_type": "Eyewitness Evaluation",
-          "question": "What strengths and dangers of miners’ courts are revealed in Louise Clappe’s eyewitness letter?",
-          "model_answer": "Clappe shows that miners’ courts acted rapidly and democratically when no sheriff or jail existed, yet a two-hour hotel crowd trial carrying whipping or hanging left huge risk of mistaken or prejudiced verdicts.",
-          "context": "Educated New England physician’s wife Louise Clappe lived for over a year in the remote Feather River mining camp of Rich Bar.",
-          "source_context": "Educated New England physician’s wife Louise Clappe lived for over a year in the remote Feather River mining camp of Rich Bar.",
-          "teacher_notes": {
-            "source_context": "Educated New England physician’s wife Louise Clappe lived for over a year in the remote Feather River mining camp of Rich Bar. **Class Discussion:** Why did absence of a prison building push miners’ courts toward corporal punishment, banishment, or hanging?",
-            "hinge_question": "Why did absence of a prison building push miners’ courts toward corporal punishment, banishment, or hanging?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_3_sB.mp3",
-          "studio_voice_label": "Louise Clappe (\"Dame Shirley\") o…"
-        },
-        {
-          "id": "aw_l3_source_c",
-          "letter": "C",
-          "title": "Source C: Norman Asing’s Open Letter Protesting Anti-Chinese Persecution in California (1852)",
+          "title": "Source B: Norman Asing’s Open Letter Protesting Anti-Chinese Persecution in California (1852)",
           "text": "Sir: I am a Chinaman, a republican, and a lover of free institutions... When your people needed labourers and tradesmen in this new state, you welcomed us; now that gold grows harder to find, your Governor proposes taxes and laws to drive us from the mines and deny our oath in your courts, leaving wicked men free to rob and murder Chinese miners without punishment.",
           "content": "Sir: I am a Chinaman, a republican, and a lover of free institutions... When your people needed labourers and tradesmen in this new state, you welcomed us; now that gold grows harder to find, your Governor proposes taxes and laws to drive us from the mines and deny our oath in your courts, leaving wicked men free to rob and murder Chinese miners without punishment.",
           "provenance": "Verbatim extract from San Francisco Chinese community leader Norman Asing’s open letter to Governor John Bigler, Daily Alta California, 5 May 1852 (Public Domain).",
@@ -3562,8 +3579,35 @@
             "source_context": "Published in California’s leading newspaper in May 1852 after Governor Bigler demanded restrictions on Chinese miners. **Class Discussion:** Why is preserving Norman Asing’s published 1852 protest essential when traditional frontier stories focus only on white gunfighters?",
             "hinge_question": "Why is preserving Norman Asing’s published 1852 protest essential when traditional frontier stories focus only on white gunfighters?"
           },
+          "studio_audio": "/audio/sources/american_west/lesson_3_sB.mp3",
+          "studio_voice_label": "Norman Asing’s Open Letter Prote…",
+          "target_stage": 1,
+          "evidential_move": "Exposes Racist Laws Driving Mine Violence",
+          "story_bridge": "San Francisco merchant Norman Asing's 1852 open letter reveals how California's Foreign Miners' Tax and courtroom bans left Chinese prospectors defenceless against mob robbery."
+        },
+        {
+          "id": "aw_l3_source_c",
+          "letter": "C",
+          "title": "Source C: Louise Clappe (\"Dame Shirley\") on a Miners’ Court Trial at Rich Bar (1852)",
+          "text": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to thirty-nine lashes on the bare back and ordered out of the canyon before sundown on pain of hanging.",
+          "content": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to thirty-nine lashes on the bare back and ordered out of the canyon before sundown on pain of hanging.",
+          "provenance": "Adapted from Louise Amelia Knapp Smith Clappe (\"Dame Shirley\"), The Shirley Letters from California Mines in 1851–52 (published in The Pioneer magazine, 1854–55, Public Domain).",
+          "citation": "The Shirley Letters, Rich Bar, Feather River, California (1852).",
+          "question_badge": "Eyewitness Evaluation",
+          "question_type": "Eyewitness Evaluation",
+          "question": "What strengths and dangers of miners’ courts are revealed in Louise Clappe’s eyewitness letter?",
+          "model_answer": "Clappe shows that miners’ courts acted rapidly and democratically when no sheriff or jail existed, yet a two-hour hotel crowd trial carrying whipping or hanging left huge risk of mistaken or prejudiced verdicts.",
+          "context": "Educated New England physician’s wife Louise Clappe lived for over a year in the remote Feather River mining camp of Rich Bar.",
+          "source_context": "Educated New England physician’s wife Louise Clappe lived for over a year in the remote Feather River mining camp of Rich Bar.",
+          "teacher_notes": {
+            "source_context": "Educated New England physician’s wife Louise Clappe lived for over a year in the remote Feather River mining camp of Rich Bar. **Class Discussion:** Why did absence of a prison building push miners’ courts toward corporal punishment, banishment, or hanging?",
+            "hinge_question": "Why did absence of a prison building push miners’ courts toward corporal punishment, banishment, or hanging?"
+          },
           "studio_audio": "/audio/sources/american_west/lesson_3_sC.mp3",
-          "studio_voice_label": "Norman Asing’s Open Letter Prote…"
+          "studio_voice_label": "Louise Clappe (\"Dame Shirley\") o…",
+          "target_stage": 3,
+          "evidential_move": "Weighs Speed Against Prejudice In Miners' Courts",
+          "story_bridge": "Louise Clappe's 1852 Rich Bar letter captures how improvised miners' courts replaced distant sheriffs with two-hour hotel trials, floggings, and quick banishment."
         },
         {
           "id": "aw_l3_source_d",
@@ -3584,7 +3628,10 @@
             "hinge_question": "Why did California’s state governor condemn this constitution as open rebellion even though many San Francisco shopkeepers cheered it?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_3_sD.mp3",
-          "studio_voice_label": "Constitution of the San Francisc…"
+          "studio_voice_label": "Constitution of the San Francisc…",
+          "target_stage": 4,
+          "evidential_move": "Justifies Extralegal Vigilante Action In Print",
+          "story_bridge": "Adopted just before hanging John Jenkins, the June 1851 Vigilance Constitution claims San Francisco's merchants united solely because official courts failed to protect citizens."
         },
         {
           "id": "aw_l3_source_e",
@@ -3606,7 +3653,10 @@
           "teacher_notes": {
             "source_context": "Issued to the ~200 merchant members of the first San Francisco Vigilance Committee formed in June 1851. **Class Discussion:** Does giving an illegal vigilante organisation a formal badge and constitution make its hangings lawful?",
             "hinge_question": "Does giving an illegal vigilante organisation a formal badge and constitution make its hangings lawful?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Projects Civic Order Onto Vigilante Hangings",
+          "story_bridge": "Engraved with solemn civic emblems, this 1851 Vigilance Committee certificate helped wealthy merchants present extralegal executions as respectable public duty."
         }
       ],
       "vocab": [
@@ -4265,8 +4315,8 @@
                 "phase": "Phase 4: Primary Voices Check (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare Louise Clappe’s miners’ court letter (Source B) with Norman Asing’s 1852 protest (Source C).",
-                "instruction": "Compare Louise Clappe’s miners’ court letter (Source B) with Norman Asing’s 1852 protest (Source C)."
+                "activity": "Compare Louise Clappe’s miners’ court letter (Source C) with Norman Asing’s 1852 protest (Source B).",
+                "instruction": "Compare Louise Clappe’s miners’ court letter (Source C) with Norman Asing’s 1852 protest (Source B)."
               }
             ]
           },
@@ -4322,8 +4372,8 @@
         "stretch_challenge": "Why did the October 1861 transcontinental telegraph help catch fugitives between cities yet still fail to end lawlessness across rural territories?",
         "source_context": {
           "Source A": "Photographed in El Dorado County in 1848, prospectors shovel creek gravel through wooden sluice boxes along an unpoliced Sierra stream. Class Discussion: Why was a prospector’s claim far harder to protect legally than a fenced eastern farm?",
-          "Source B": "Writing from Rich Bar camp on the Feather River in 1852, Louise Clappe (\"Dame Shirley\") describes a two-hour hotel trial ending in thirty-nine lashes and banishment. Class Discussion: Would a newcomer or non-English-speaking miner stand any chance of an impartial verdict in such a crowd trial?",
-          "Source C": "In May 1852, literate San Francisco merchant Norman Asing challenged Governor Bigler publicly in the Daily Alta California over taxes and courtroom bans that left Chinese miners defenceless against white claim jumpers. Class Discussion: How does Source C prove that state law itself could manufacture frontier lawlessness?",
+          "Source C": "Writing from Rich Bar camp on the Feather River in 1852, Louise Clappe (\"Dame Shirley\") describes a two-hour hotel trial ending in thirty-nine lashes and banishment. Class Discussion: Would a newcomer or non-English-speaking miner stand any chance of an impartial verdict in such a crowd trial?",
+          "Source B": "In May 1852, literate San Francisco merchant Norman Asing challenged Governor Bigler publicly in the Daily Alta California over taxes and courtroom bans that left Chinese miners defenceless against white claim jumpers. Class Discussion: How does Source B prove that state law itself could manufacture frontier lawlessness?",
           "Source D": "Signed on 9 June 1851, the Vigilance Committee Constitution declared existing courts incapable of protecting life and property. Class Discussion: At what point does citizen self-defence cross the line into treason against elected government?",
           "Source E": "Engraved in June 1851 beneath an \"All-Seeing Eye\", this membership certificate legitimised the 200 businessmen of San Francisco’s first Vigilance Committee. Class Discussion: Why was visual respectability crucial to wealthy merchants hanging men in public squares?"
         }
@@ -4659,7 +4709,8 @@
             "placement": "post_stage_5",
             "continuity_anchor": "Throughout every policy shift, Washington expected Plains nations to surrender open land and assimilate into settled farmers.",
             "prose_hash": "aeb3ad53096a"
-          }
+          },
+          "pair_bridge": "Official reservation blueprint vs agency ration dependency"
         },
         {
           "act": 4,
@@ -4949,7 +5000,10 @@
             "hinge_question": "Why did white Americans treat a \"Permanent\" statutory border as temporary the moment fertile land or gold appeared beyond it?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_4_sA.mp3",
-          "studio_voice_label": "The Indian Trade and Intercourse…"
+          "studio_voice_label": "The Indian Trade and Intercourse…",
+          "target_stage": 1,
+          "evidential_move": "Establishes Legal Promise Broken By Expansion",
+          "story_bridge": "The 1834 Indian Trade and Intercourse Act pledged a permanent border closed to white settlers, a promise Washington abandoned once Oregon and California joined the Union."
         },
         {
           "id": "aw_l4_source_b",
@@ -4970,7 +5024,10 @@
             "hinge_question": "Why was \"adapted to agriculture\" so misleading when reservations were repeatedly placed on the poorest, driest land?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_4_sB.mp3",
-          "studio_voice_label": "Commissioner of Indian Affairs L…"
+          "studio_voice_label": "Commissioner of Indian Affairs L…",
+          "target_stage": 3,
+          "evidential_move": "Reveals Assimilation Goals Behind 1851 Reservations",
+          "story_bridge": "Commissioner Luke Lea's November 1850 report exposes why Congress funded reservations in February 1851 to confine nomadic nations onto small farming plots."
         },
         {
           "id": "aw_l4_source_c",
@@ -4992,7 +5049,10 @@
           "teacher_notes": {
             "source_context": "Under both the 1851 Appropriations Act and Fort Laramie treaties, promised annuities were distributed through federal Indian agencies. **Class Discussion:** What happened in Minnesota in summer 1862 when promised federal annuity payments and food rations arrived late?",
             "hinge_question": "What happened in Minnesota in summer 1862 when promised federal annuity payments and food rations arrived late?"
-          }
+          },
+          "target_stage": 3,
+          "evidential_move": "Illustrates Dependency Created By Agency Rations",
+          "story_bridge": "As shrinking hunting lands forced families onto reservations, scenes like this agency beef and flour distribution placed survival under federal officials' daily control."
         },
         {
           "id": "aw_l4_source_d",
@@ -5013,7 +5073,10 @@
             "hinge_question": "Why was Article 5—mapping fixed national territories—later used by Washington to buy or seize Plains land piece by piece?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_4_sD.mp3",
-          "studio_voice_label": "Articles 2"
+          "studio_voice_label": "Articles 2",
+          "target_stage": 4,
+          "evidential_move": "Records Treaty Tradeoffs And Senate Annuity Cuts",
+          "story_bridge": "Articles 2, 5, and 7 of the 1851 Fort Laramie Treaty paired army forts and fixed tribal borders with promised annuities that the US Senate later cut to ten years."
         },
         {
           "id": "aw_l4_source_e",
@@ -5034,7 +5097,10 @@
             "hinge_question": "How did Conquering Bear’s appointment directly contribute to tragedy during the 1854 Grattan dispute over a stray Mormon cow?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_4_sE.mp3",
-          "studio_voice_label": "Lakota Council Protest Over Appo…"
+          "studio_voice_label": "Lakota Council Protest Over Appo…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Cultural Mismatch In Single Head Chiefs",
+          "story_bridge": "Recorded at Horse Creek in 1851, this Lakota protest explains why drawing rigid borders and naming one head chief broke consensus band politics from day one."
         }
       ],
       "vocab": [
@@ -6500,7 +6566,10 @@
           "teacher_notes": {
             "source_context": "Signed during the American Civil War once Southern opposition to a northern transcontinental route left Congress. **Class Discussion:** How did railroad land grants simultaneously pay for track-laying AND populate the Great Plains?",
             "hinge_question": "How did railroad land grants simultaneously pay for track-laying AND populate the Great Plains?"
-          }
+          },
+          "target_stage": 1,
+          "evidential_move": "Proves Federal Funding Unlocked Transcontinental Rails",
+          "story_bridge": "Lincoln's signed 1862 Pacific Railroad Act granted the federal loans and vast land strips needed to drive two rail lines across the Rockies and Sierra Nevada."
         },
         {
           "id": "aw_l5_source_b",
@@ -6521,7 +6590,10 @@
             "hinge_question": "Why did over half of early claimants fail to earn their five-year certificate on arid western Plains plots?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_5_sB.mp3",
-          "studio_voice_label": "Sections 1 and 2 of the Homestea…"
+          "studio_voice_label": "Sections 1 and 2 of the Homestea…",
+          "target_stage": 2,
+          "evidential_move": "Details Homestead Eligibility And Hidden Barriers",
+          "story_bridge": "The May 1862 Homestead Act opened 160-acre claims for ten dollars to citizens and newcomers, though five tough years of dry-Plains farming defeated poorer settlers."
         },
         {
           "id": "aw_l5_source_c",
@@ -6542,7 +6614,10 @@
             "hinge_question": "Why was mutual help between neighbouring homestead families often the difference between \"proving up\" and abandoning a claim?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_5_sC.mp3",
-          "studio_voice_label": "Mattie V. Oblinger’s Letter From…"
+          "studio_voice_label": "Mattie V. Oblinger’s Letter From…",
+          "target_stage": 3,
+          "evidential_move": "Captures Sod House Living And Neighbour Help",
+          "story_bridge": "Mattie Oblinger's 1873 Nebraska letter brings alive cool turf walls, dripping mud roofs after rain, hay fires, and neighbours sharing heavy sod-busting ploughs."
         },
         {
           "id": "aw_l5_source_d",
@@ -6564,7 +6639,10 @@
           "teacher_notes": {
             "source_context": "Patented in DeKalb, Illinois in November 1874; factory production soared from 5 tons in 1874 to 40,000 tons by 1880. **Class Discussion:** Why could Joseph Glidden’s barbed wire never have transformed Kansas and Nebraska without the railroad network?",
             "hinge_question": "Why could Joseph Glidden’s barbed wire never have transformed Kansas and Nebraska without the railroad network?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Demonstrates Cheap Fencing Solution For Treeless Prairies",
+          "story_bridge": "Joseph Glidden's November 1874 patent drawing illustrates the twisted double-strand barbed wire that finally let timber-short homesteaders protect prairie crops from roaming cattle."
         },
         {
           "id": "aw_l5_source_e",
@@ -6585,7 +6663,10 @@
             "hinge_question": "How did exaggerated railroad land posters contribute to the high abandonment rate among unprepared homesteaders?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_5_sE.mp3",
-          "studio_voice_label": "Union Pacific Railroad Land Depa…"
+          "studio_voice_label": "Union Pacific Railroad Land Depa…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Railroad Booster Exaggerations To Migrants",
+          "story_bridge": "Translated to attract European buyers, this 1870 Union Pacific poster sold rail land as lush, mild gardens while hiding blizzards, drought, and grasshopper plagues."
         }
       ],
       "vocab": [
@@ -7562,7 +7643,8 @@
             "title": "Three Architects of the Beef Bonanza (1861–1870s)",
             "placement": "stage",
             "prose_hash": "4b1c422f8e68"
-          }
+          },
+          "pair_bridge": "Iliff water-monopoly tribute vs Montana ranch branding irons"
         },
         {
           "act": 4,
@@ -7577,7 +7659,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the heyday of the **long drive** from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Cowboys relied on tough saddle <strong>horses</strong> (<em>remudas</em>) to swim rivers and cut calves. Around a quarter of trail riders were **Black cowboys** like Nat Love working alongside skilled Mexican *vaqueros*. Riding eighteen hours a day through lightning stampedes, quicksand rivers, and rustlers for $25–$30 a month, cowboys blew summer wages in cow-town saloons before seasonal unemployment.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> As northern open-range ranches expanded, the changing role of the cowboy shifted from trail drover to year-round **ranch hand** living in Spartan bunkhouses where gambling and drinking were banned. Fewer winter hands rode lonely boundary **line-camps** freeing cattle from snowdrifts, rounded up calves for spring **branding**, harvested winter hay. Meanwhile, later mended miles of barbed wire.</p>",
           "image": "/images/american_west/l06_p2_chuckwagon_historic_camp.jpg",
           "image_alt": "Erwin E. Smith archival photograph of Texas cowboys eating a meal beside the open back of a wooden chuckwagon on the range",
-          "caption": "Texas cowboys eating beside a range chuckwagon (photographed by Erwin E. Smith, Library of Congress, LCCN 2005676953); Goodnight’s 1866 chuckwagon served as kitchen and camp hub."
+          "caption": "Texas cowboys eating beside a range chuckwagon (photographed by Erwin E. Smith, Library of Congress, LCCN 2005676953); Goodnight’s 1866 chuckwagon served as kitchen and camp hub.",
+          "pair_bridge": "Trail cowboy studio portrait vs midnight stampede memoir"
         },
         {
           "act": 5,
@@ -7833,36 +7916,14 @@
         {
           "id": "aw_l6_source_a",
           "letter": "A",
-          "title": "Source A: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
-          "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "src": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "source": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "image_alt": "Full-length archival studio portrait of African American cowboy Nat Love holding a Winchester rifle, coiled lariat rope, revolver belt, and leather chaps",
-          "caption": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain).",
-          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
-          "citation": "UC San Diego Special Collections (Public Domain).",
-          "question_badge": "Multi-Perspective Evidence",
-          "question_type": "Multi-Perspective Evidence",
-          "question": "How does Source A challenge later 20th-century Hollywood films about who worked as cowboys in the American West?",
-          "model_answer": "Source A provides authentic photographic proof that formerly enslaved African Americans like Nat Love—who made up roughly one in four trail cowboys alongside Mexican vaqueros—were skilled ropers and riders at the heart of the cattle industry.",
-          "context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
-          "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
-          "teacher_notes": {
-            "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota. **Class Discussion:** Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?",
-            "hinge_question": "Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?"
-          }
-        },
-        {
-          "id": "aw_l6_source_b",
-          "letter": "B",
-          "title": "Source B: Joseph G. McCoy on Transforming Abilene Into the First Cow Town (1874)",
+          "title": "Source A: Joseph G. McCoy on Transforming Abilene Into the First Cow Town (1874)",
           "text": "In 1867 Abilene was a very small, dead place, consisting of about one dozen log huts, low, small, rude affairs, four-fifths of which were covered with dirt for roofing... Yet it lay west of the settled counties, possessed abundant grass and water, and stood upon the Kansas Pacific track. Within sixty days lumber arrived from Missouri, stockyards for three thousand head rose beside the rails, and on the fifth of September the first train of twenty cars steamed east for Chicago.",
           "content": "In 1867 Abilene was a very small, dead place, consisting of about one dozen log huts, low, small, rude affairs, four-fifths of which were covered with dirt for roofing... Yet it lay west of the settled counties, possessed abundant grass and water, and stood upon the Kansas Pacific track. Within sixty days lumber arrived from Missouri, stockyards for three thousand head rose beside the rails, and on the fifth of September the first train of twenty cars steamed east for Chicago.",
           "provenance": "Joseph G. McCoy, Historic Sketches of the Cattle Trade of the West and Southwest (Kansas City, 1874, Public Domain).",
           "citation": "Joseph G. McCoy, Historic Sketches of the Cattle Trade (1874).",
           "question_badge": "Entrepreneurial Role",
           "question_type": "Entrepreneurial Role",
-          "question": "According to Source B, which geographic and transport advantages led Joseph McCoy to choose Abilene in 1867?",
+          "question": "According to Source A, which geographic and transport advantages led Joseph McCoy to choose Abilene in 1867?",
           "model_answer": "Abilene sat on the Kansas Pacific Railroad for direct rail shipment to Chicago, possessed ample water and grazing for waiting herds, and Crucially lay west of settled eastern Kansas farms so Texas Longhorns bypassed quarantine bans.",
           "context": "Written in 1874 by Joseph McCoy himself to chronicle the rise of the Kansas cattle trade.",
           "source_context": "Written in 1874 by Joseph McCoy himself to chronicle the rise of the Kansas cattle trade.",
@@ -7870,13 +7931,16 @@
             "source_context": "Written in 1874 by Joseph McCoy himself to chronicle the rise of the Kansas cattle trade. **Class Discussion:** Why should historians bear in mind McCoy’s pride in self-promotion when evaluating other factors—like railroads and Goodnight—in the cattle boom?",
             "hinge_question": "Why should historians bear in mind McCoy’s pride in self-promotion when evaluating other factors—like railroads and Goodnight—in the cattle boom?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sB.mp3",
-          "studio_voice_label": "Joseph G. McCoy on Transforming…"
+          "studio_audio": "/audio/sources/american_west/lesson_6_sA.mp3",
+          "studio_voice_label": "Joseph G. McCoy on Transforming…",
+          "target_stage": 2,
+          "evidential_move": "Explains Why Abilene Beat Quarantine Bans",
+          "story_bridge": "Joseph McCoy's 1874 account shows how placing Abilene's stockyards west of settled farms on the Kansas Pacific track turned Texas Longhorns into a Chicago rail trade."
         },
         {
-          "id": "aw_l6_source_c",
-          "letter": "C",
-          "title": "Source C: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
+          "id": "aw_l6_source_b",
+          "letter": "B",
+          "title": "Source B: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
           "text": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
           "content": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
           "provenance": "Adapted from Rocky Mountain News / Colorado livestock obituary report on John Wesley Iliff, February 1878 (Public Domain).",
@@ -7891,13 +7955,66 @@
             "source_context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune. **Class Discussion:** Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?",
             "hinge_question": "Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sC.mp3",
-          "studio_voice_label": "Colorado Newspaper Tribute to Jo…"
+          "studio_audio": "/audio/sources/american_west/lesson_6_sB.mp3",
+          "studio_voice_label": "Colorado Newspaper Tribute to Jo…",
+          "target_stage": 3,
+          "evidential_move": "Reveals Water Control Across Public Plains",
+          "story_bridge": "This 1878 Colorado tribute explains how John Iliff controlled over 600,000 acres of public open range simply by buying narrow strips along vital river banks."
+        },
+        {
+          "id": "aw_l6_source_c",
+          "letter": "C",
+          "title": "Source C: Iron Cattle Branding Irons From the Grant-Kohrs Open-Range Ranch, Montana",
+          "image": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
+          "src": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
+          "source": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
+          "image_alt": "Three historic wrought-iron cattle branding irons from the Grant-Kohrs Ranch National Historic Site in Montana",
+          "caption": "Historic wrought-iron ranch branding irons (\"Dutch K\", \"c\", and \"k\") used on the open range at Grant-Kohrs Ranch, Montana (US National Park Service / Public Domain).",
+          "provenance": "Grant-Kohrs Ranch National Historic Site Museum Collection, Montana (NPS / Public Domain).",
+          "citation": "US National Park Service Museum Collection.",
+          "question_badge": "Material Culture",
+          "question_type": "Material Culture",
+          "question": "Why were wrought-iron branding irons like those in Source C indispensable to open-range ranching?",
+          "model_answer": "Because tens of thousands of cattle from rival ranches grazed mixed together across unfenced public plains all winter, searing a registered brand onto every calf during spring roundup was the only legal proof of ownership—and deterrent against rustling.",
+          "context": "Preserved from Conrad Kohrs’ 19th-century Montana open-range cattle empire.",
+          "source_context": "Preserved from Conrad Kohrs’ 19th-century Montana open-range cattle empire.",
+          "teacher_notes": {
+            "source_context": "Preserved from Conrad Kohrs’ 19th-century Montana open-range cattle empire. **Class Discussion:** How could dishonest cowboys or smallholders use a \"running iron\" to alter brands on unbranded \"maverick\" calves?",
+            "hinge_question": "How could dishonest cowboys or smallholders use a \"running iron\" to alter brands on unbranded \"maverick\" calves?"
+          },
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Ownership Proof On Unfenced Range",
+          "story_bridge": "Preserved from Conrad Kohrs's Montana empire, these wrought-iron branding irons solved the open-range dilemma of proving cattle ownership where rival herds grazed unguarded."
         },
         {
           "id": "aw_l6_source_d",
           "letter": "D",
-          "title": "Source D: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
+          "title": "Source D: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
+          "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "src": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "source": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "image_alt": "Full-length archival studio portrait of African American cowboy Nat Love holding a Winchester rifle, coiled lariat rope, revolver belt, and leather chaps",
+          "caption": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain).",
+          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
+          "citation": "UC San Diego Special Collections (Public Domain).",
+          "question_badge": "Multi-Perspective Evidence",
+          "question_type": "Multi-Perspective Evidence",
+          "question": "How does Source D challenge later 20th-century Hollywood films about who worked as cowboys in the American West?",
+          "model_answer": "Source D provides authentic photographic proof that formerly enslaved African Americans like Nat Love—who made up roughly one in four trail cowboys alongside Mexican vaqueros—were skilled ropers and riders at the heart of the cattle industry.",
+          "context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
+          "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
+          "teacher_notes": {
+            "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota. **Class Discussion:** Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?",
+            "hinge_question": "Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?"
+          },
+          "target_stage": 4,
+          "evidential_move": "Overturns Hollywood Myths Of All-White Cowboys",
+          "story_bridge": "This photograph of formerly enslaved trail rider Nat Love proves Black cowboys worked right alongside white and Mexican vaqueros at the heart of the cattle era."
+        },
+        {
+          "id": "aw_l6_source_e",
+          "letter": "E",
+          "title": "Source E: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
           "text": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed beneath eight thousand hooves. Mounted on my fastest night-horse, we galloped at the lead flank firing revolvers in the rain until we turned the leaders into a mill.",
           "content": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed beneath eight thousand hooves. Mounted on my fastest night-horse, we galloped at the lead flank firing revolvers in the rain until we turned the leaders into a mill.",
           "provenance": "Adapted from Nat Love, The Life and Adventures of Nat Love, Better Known in the Cattle Country as \"Deadwood Dick\" (Los Angeles, 1907, Public Domain).",
@@ -7912,30 +8029,11 @@
             "source_context": "Published by Nat Love in 1907 after railroads finally ended the open-range trail era. **Class Discussion:** Why did cowboys earn higher comradeship and less day-to-day segregation on dangerous trail drives than in many eastern towns?",
             "hinge_question": "Why did cowboys earn higher comradeship and less day-to-day segregation on dangerous trail drives than in many eastern towns?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sD.mp3",
-          "studio_voice_label": "Nat Love’s Memoir of a Midnight…"
-        },
-        {
-          "id": "aw_l6_source_e",
-          "letter": "E",
-          "title": "Source E: Iron Cattle Branding Irons From the Grant-Kohrs Open-Range Ranch, Montana",
-          "image": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
-          "src": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
-          "source": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
-          "image_alt": "Three historic wrought-iron cattle branding irons from the Grant-Kohrs Ranch National Historic Site in Montana",
-          "caption": "Historic wrought-iron ranch branding irons (\"Dutch K\", \"c\", and \"k\") used on the open range at Grant-Kohrs Ranch, Montana (US National Park Service / Public Domain).",
-          "provenance": "Grant-Kohrs Ranch National Historic Site Museum Collection, Montana (NPS / Public Domain).",
-          "citation": "US National Park Service Museum Collection.",
-          "question_badge": "Material Culture",
-          "question_type": "Material Culture",
-          "question": "Why were wrought-iron branding irons like those in Source E indispensable to open-range ranching?",
-          "model_answer": "Because tens of thousands of cattle from rival ranches grazed mixed together across unfenced public plains all winter, searing a registered brand onto every calf during spring roundup was the only legal proof of ownership—and deterrent against rustling.",
-          "context": "Preserved from Conrad Kohrs’ 19th-century Montana open-range cattle empire.",
-          "source_context": "Preserved from Conrad Kohrs’ 19th-century Montana open-range cattle empire.",
-          "teacher_notes": {
-            "source_context": "Preserved from Conrad Kohrs’ 19th-century Montana open-range cattle empire. **Class Discussion:** How could dishonest cowboys or smallholders use a \"running iron\" to alter brands on unbranded \"maverick\" calves?",
-            "hinge_question": "How could dishonest cowboys or smallholders use a \"running iron\" to alter brands on unbranded \"maverick\" calves?"
-          }
+          "studio_audio": "/audio/sources/american_west/lesson_6_sE.mp3",
+          "studio_voice_label": "Nat Love’s Memoir of a Midnight…",
+          "target_stage": 4,
+          "evidential_move": "Captures Night Stampede Danger On Long Drives",
+          "story_bridge": "Nat Love's 1907 memoir conveys the exhausting reality of long-drive work, galloping through lightning storms to turn two thousand panicking Longhorns before dawn."
         }
       ],
       "vocab": [
@@ -8599,8 +8697,8 @@
                 "phase": "Phase 4: Source Check A & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference McCoy on Abilene (Source B) with Iliff’s South Platte monopoly (Source A).",
-                "instruction": "Cross-reference McCoy on Abilene (Source B) with Iliff’s South Platte monopoly (Source A)."
+                "activity": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source D).",
+                "instruction": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source D)."
               }
             ]
           },
@@ -8619,8 +8717,8 @@
                 "phase": "Phase 2: Stages 4–5 & Nat Love Sources B, C & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Voices",
-                "activity": "Read Stages 4–5 and interrogate Nat Love’s portrait/memoir (Sources B–C) and branding irons (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate Nat Love’s portrait/memoir (Sources B–C) and branding irons (Source E)."
+                "activity": "Read Stages 4–5 and interrogate Nat Love’s portrait/memoir (Sources B–C) and branding irons (Source C).",
+                "instruction": "Read Stages 4–5 and interrogate Nat Love’s portrait/memoir (Sources B–C) and branding irons (Source C)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -8655,11 +8753,11 @@
         "send_adaptation": "Use the 3-tab Cattle Pioneers Dossier so pupils anchor one distinct geographical achievement per individual before tackling the 8-mark narrative.",
         "stretch_challenge": "How was the rise of northern open-range cattle ranching directly tied to US government reservation contracts and the destruction of Indigenous buffalo herds?",
         "source_context": {
-          "Source A": "Photographed with his coiled lariat, chaps, and Winchester rifle, formerly enslaved Tennessee-born cowboy Nat Love worked twenty years on western trails. Class Discussion: Why did western cattle trails offer newly emancipated Black men opportunities rarely available under Southern sharecropping?",
-          "Source B": "Published in 1874 by Joseph G. McCoy, this account recalls transforming twelve mud-roofed huts at Abilene into a 3,000-head railhead within sixty days in summer 1867. Class Discussion: Why did Abilene’s boom as a cow town last only five years (1867–72) before shifting west to Ellsworth and Dodge City?",
-          "Source C": "This 1878 Colorado report explains how John Iliff legally bought ~15,000 acres along riverbanks to monopolise 600,000 acres of surrounding public domain. Class Discussion: Was Iliff breaking federal land law—or exploiting a loophole in how 160-acre plots worked on dry plains?",
-          "Source D": "In his 1907 memoir, Nat Love describes firing revolvers in blinding rain to turn 2,000 stampeding Longhorns into a circle before riders were trampled. Class Discussion: How does Source D contrast with romanticised dime-novel myths of glamorous, effortless cowboy life?",
-          "Source E": "Used on Montana’s Grant-Kohrs Ranch, wrought-iron brands marked calves during spring and autumn roundups across unfenced public grassland. Class Discussion: Why did disputes over unbranded \"maverick\" calves become so explosive between big cattle barons and small ranchers?"
+          "Source D": "Photographed with his coiled lariat, chaps, and Winchester rifle, formerly enslaved Tennessee-born cowboy Nat Love worked twenty years on western trails. Class Discussion: Why did western cattle trails offer newly emancipated Black men opportunities rarely available under Southern sharecropping?",
+          "Source A": "Published in 1874 by Joseph G. McCoy, this account recalls transforming twelve mud-roofed huts at Abilene into a 3,000-head railhead within sixty days in summer 1867. Class Discussion: Why did Abilene’s boom as a cow town last only five years (1867–72) before shifting west to Ellsworth and Dodge City?",
+          "Source B": "This 1878 Colorado report explains how John Iliff legally bought ~15,000 acres along riverbanks to monopolise 600,000 acres of surrounding public domain. Class Discussion: Was Iliff breaking federal land law—or exploiting a loophole in how 160-acre plots worked on dry plains?",
+          "Source E": "In his 1907 memoir, Nat Love describes firing revolvers in blinding rain to turn 2,000 stampeding Longhorns into a circle before riders were trampled. Class Discussion: How does Source E contrast with romanticised dime-novel myths of glamorous, effortless cowboy life?",
+          "Source C": "Used on Montana’s Grant-Kohrs Ranch, wrought-iron brands marked calves during spring and autumn roundups across unfenced public grassland. Class Discussion: Why did disputes over unbranded \"maverick\" calves become so explosive between big cattle barons and small ranchers?"
         }
       },
       "pair_share": {
@@ -9003,7 +9101,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Introducing law and order in settlements forced Abilene’s mayor Joseph McCoy to curb cowboy violence after anarchic seasons in 1867–69. Town leaders built a stone jail, passed **gun-control ordinances** banning firearms inside town limits. In 1870 hired former New York policeman **Thomas \"Bear River\" Smith** as town marshal. Patroling unarmed or using his fists rather than gunplay, Smith enforced the gun ban effectively until murdered serving a warrant in November 1870.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In April 1871 Abilene hired famous gunfighter James Butler **\"Wild Bill\" Hickok** at $150 a month plus a share of arrest fines. Feared for deadly pistol skill, Hickok spent much time gambling in the Alamo Saloon and accidentally shot dead his own deputy Mike Williams while killing Texas gambler Phil Coe. This ended up prompting townsfolk to dismiss Hickok and **ban Texas cattle drives** from Abilene in 1872.</p>",
           "image": "/images/american_west/l07_p1_wild_bill_hickok.png",
           "image_alt": "19th-century sepia portrait photograph of frontier scout and Abilene marshal James Butler Wild Bill Hickok with shoulder-length hair",
-          "caption": "James Butler \"Wild Bill\" Hickok, hired as Marshal of Abilene in 1871; his fatal saloon shootout led residents to sack him and close Abilene to Texas cattle drives."
+          "caption": "James Butler \"Wild Bill\" Hickok, hired as Marshal of Abilene in 1871; his fatal saloon shootout led residents to sack him and close Abilene to Texas cattle drives.",
+          "pair_bridge": "City gun-check ordinance vs newspaper dismissal of Hickok"
         },
         {
           "act": 3,
@@ -9066,7 +9165,8 @@
             "title": "Expanding Reach of Law Officers and Federal Power (1866–1875+)",
             "placement": "stage",
             "prose_hash": "cec25bde54dd"
-          }
+          },
+          "pair_bridge": "Deputy Marshal Reeves portrait vs Judge Parker court charge"
         },
         {
           "act": 5,
@@ -9334,7 +9434,10 @@
             "hinge_question": "Why did cowboys accept disarming for Thomas Smith in 1870 when earlier ordinances had been torn down and shot full of holes?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_7_sA.mp3",
-          "studio_voice_label": "Abilene Gun-Control Ordinance En…"
+          "studio_voice_label": "Abilene Gun-Control Ordinance En…",
+          "target_stage": 2,
+          "evidential_move": "Proves Cow Towns Enforced Strict Gun Bans",
+          "story_bridge": "Posted across Abilene in May 1870, this municipal ordinance proves Marshal Thomas Smith required incoming Texas cowboys to hand in revolvers at hotels and stables."
         },
         {
           "id": "aw_l7_source_b",
@@ -9355,7 +9458,10 @@
             "hinge_question": "What does Abilene’s 1872 cattle ban reveal about shifting political power between saloon owners and homesteader families?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_7_sB.mp3",
-          "studio_voice_label": "Abilene Chronicle Report on Dism…"
+          "studio_voice_label": "Abilene Chronicle Report on Dism…",
+          "target_stage": 2,
+          "evidential_move": "Links Hickok Dismissal To Voter Backlash",
+          "story_bridge": "After Wild Bill Hickok accidentally killed his own deputy, this December 1871 newspaper report captures local farmers forcing Abilene to dismiss him and ban Texas cattle."
         },
         {
           "id": "aw_l7_source_c",
@@ -9376,7 +9482,10 @@
             "hinge_question": "Why did Missouri farmers often shelter Jesse James from Pinkerton detectives despite James robbing trains and banks?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_7_sC.mp3",
-          "studio_voice_label": "Allan Pinkerton on Pursuing Rail…"
+          "studio_voice_label": "Allan Pinkerton on Pursuing Rail…",
+          "target_stage": 3,
+          "evidential_move": "Argues Rail Speed Outran Local County Sheriffs",
+          "story_bridge": "Promoting his national agency in 1874, Allan Pinkerton explains why train robbers riding hundreds of miles overnight forced railroads to use telegraph-linked private detectives."
         },
         {
           "id": "aw_l7_source_d",
@@ -9398,7 +9507,10 @@
           "teacher_notes": {
             "source_context": "Bass Reeves served thirty-two years as a federal peace officer from 1875 until Oklahoma statehood in 1907. **Class Discussion:** How does Bass Reeves’ record—3,000+ arrests while shooting only 14 men in self-defence—contrast with celebrity gunfighter marshals like Hickok?",
             "hinge_question": "How does Bass Reeves’ record—3,000+ arrests while shooting only 14 men in self-defence—contrast with celebrity gunfighter marshals like Hickok?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Highlights Black Federal Marshals In Indian Territory",
+          "story_bridge": "Formerly enslaved Deputy Marshal Bass Reeves epitomised growing federal reach under Judge Parker, speaking five Indigenous languages while arresting over three thousand outlaws."
         },
         {
           "id": "aw_l7_source_e",
@@ -9419,7 +9531,10 @@
             "hinge_question": "Did heavy reliance on hanging at Fort Smith (\"the Hanging Judge\") deter outlaws or expose how violent borderlands remained?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_7_sE.mp3",
-          "studio_voice_label": "Federal Judge Isaac C. Parker’s…"
+          "studio_voice_label": "Federal Judge Isaac C. Parker’s…",
+          "target_stage": 4,
+          "evidential_move": "Asserts Federal Court Authority Over Lynch Law",
+          "story_bridge": "Opening court at Fort Smith in May 1875, Judge Isaac Parker declared federal trials and two hundred deputy marshals would replace outlaw refuge and lynch mobs."
         }
       ],
       "vocab": [
@@ -10551,7 +10666,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In 1866 the US Army began building Forts Phil Kearny, C. F. Smith, and Reno along the **Bozeman Trail** even while negotiating peace. Oglala Lakota leader **Red Cloud** stormed out of talks and launched **Red Cloud’s War (1866–68)**. Red Cloud united 3,000 Lakota, Cheyenne, and Arapaho warriors across winter campaigns. On 21 December 1866, young decoy leader Crazy Horse lured Captain William Fetterman’s eighty-one soldiers into Fetterman’s Trap, wiping out the entire detachment.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Pinned inside besieged forts while completing an alternative railroad route to Montana, Washington sued for peace in the second Fort Laramie Treaty (1868). The US Army abandoned and burned the Bozeman Trail forts. Washington also created the **Great Sioux Reservation**, including sacred **Pahá Sápa** (the **Black Hills**), for exclusive Sioux use alongside unceded Powder River hunting grounds. Even so, Sitting Bull and Crazy Horse refused to sign.</p>",
           "image": "/images/american_west/l08_p3_spotted_tail_lakota.jpg",
           "image_alt": "1877 Smithsonian portrait photograph of Brulé Lakota chief Spotted Tail seated in dark coat and eagle feather",
-          "caption": "Brulé Lakota chief Sintégaleska (Spotted Tail, photographed by Henry Ulke, 1877, Library of Congress), a key signatory of the 1868 Second Fort Laramie Treaty."
+          "caption": "Brulé Lakota chief Sintégaleska (Spotted Tail, photographed by Henry Ulke, 1877, Library of Congress), a key signatory of the 1868 Second Fort Laramie Treaty.",
+          "pair_bridge": "Red Cloud's 1870 speech vs 1868 treaty borders map"
         },
         {
           "act": 5,
@@ -10802,56 +10918,38 @@
         {
           "id": "aw_l8_source_a",
           "letter": "A",
-          "title": "Source A: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
-          "text": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
-          "content": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
-          "provenance": "Verbatim report of Oglala Lakota chief Red Cloud’s public address at Cooper Union, New York, New York Times, 17 July 1870 (Public Domain).",
-          "citation": "The New York Times, 17 July 1870 (Cooper Union Transcript).",
-          "question_badge": "Indigenous Diplomacy",
-          "question_type": "Indigenous Diplomacy",
-          "question": "Why did Red Cloud travel to New York in July 1870 to address thousands of eastern citizens directly in Source A?",
-          "model_answer": "Discovering that written English clauses in the 1868 Fort Laramie Treaty restricted trading and Platte hunting in ways never explained orally, Red Cloud bypassed frontier generals and appealed directly to eastern public conscience to protect Lakota treaty rights and the Black Hills.",
-          "context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
-          "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
-          "teacher_notes": {
-            "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier. **Class Discussion:** What does Source A prove about continuity in US treaty-translation problems between 1851 and 1868?",
-            "hinge_question": "What does Source A prove about continuity in US treaty-translation problems between 1851 and 1868?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_8_sA.mp3",
-          "studio_voice_label": "Chief Red Cloud’s Speech at Coop…"
-        },
-        {
-          "id": "aw_l8_source_b",
-          "letter": "B",
-          "title": "Source B: Chief Little Crow (*Taoyateduta*)’s Speech on the Eve of the Dakota Uprising (18 August 1862)",
+          "title": "Source A: Chief Little Crow (*Taoyateduta*)’s Speech on the Eve of the Dakota Uprising (18 August 1862)",
           "text": "Taoyateduta is not a coward, and he is not a fool! Braves, you are like little children: you know not what you are doing. You are full of the white man’s devil-water; you see only the blue coats on the prairie and forget that the white men are like the locusts when they fly so thick that the whole sky is a snowstorm... Yes, they fight among themselves away south, yet against us they are one. Kill one, two, ten, and ten times ten will come to kill you. Yet you have spilled blood—and Taoyateduta will die with you.",
           "content": "Taoyateduta is not a coward, and he is not a fool! Braves, you are like little children: you know not what you are doing. You are full of the white man’s devil-water; you see only the blue coats on the prairie and forget that the white men are like the locusts when they fly so thick that the whole sky is a snowstorm... Yes, they fight among themselves away south, yet against us they are one. Kill one, two, ten, and ten times ten will come to kill you. Yet you have spilled blood—and Taoyateduta will die with you.",
           "provenance": "Recorded recollection of Chief Little Crow’s midnight speech at Lower Sioux Agency, Minnesota, 18 August 1862, preserved by his son Wowinapa (Minnesota Historical Society / Public Domain).",
           "citation": "Minnesota Historical Society Collections (Wowinapa Testimony).",
           "question_badge": "Indigenous Leadership Dilemma",
           "question_type": "Indigenous Leadership Dilemma",
-          "question": "What tragic dilemma facing Chief Little Crow is revealed in Source B?",
+          "question": "What tragic dilemma facing Chief Little Crow is revealed in Source A?",
           "model_answer": "Having visited Washington in 1858, Little Crow knew full well that America’s huge population and industrial power (\"like the locusts\") made military victory impossible even during the Civil War—yet once starving young hunters had killed settlers, honour bound him to stand and suffer alongside his people.",
           "context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid.",
           "source_context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid.",
           "teacher_notes": {
-            "source_context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid. **Class Discussion:** How does Source B overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?",
-            "hinge_question": "How does Source B overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?"
+            "source_context": "Spoken hours after four starving Dakota hunters killed five white settlers at Acton Township while annuities remained unpaid. **Class Discussion:** How does Source A overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?",
+            "hinge_question": "How does Source A overturn contemporary white newspaper claims that Little Crow eagerly plotted a premeditated war?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_8_sB.mp3",
-          "studio_voice_label": "Chief Little Crow (*Taoyateduta*…"
+          "studio_audio": "/audio/sources/american_west/lesson_8_sA.mp3",
+          "studio_voice_label": "Chief Little Crow (*Taoyateduta*…",
+          "target_stage": 2,
+          "evidential_move": "Captures Little Crow's Fatal War Dilemma",
+          "story_bridge": "Speaking hours before the 1862 Dakota uprising began, Chief Little Crow warned warriors that America's vast numbers made victory hopeless even as honour bound him to join."
         },
         {
-          "id": "aw_l8_source_c",
-          "letter": "C",
-          "title": "Source C: Captain Silas Soule’s Eyewitness Letter Condemning the Sand Creek Massacre (14 December 1864)",
+          "id": "aw_l8_source_b",
+          "letter": "B",
+          "title": "Source B: Captain Silas Soule’s Eyewitness Letter Condemning the Sand Creek Massacre (14 December 1864)",
           "text": "I refused to fire, and swore that none but a coward would, for by this time hundreds of women and children were coming towards us, and getting on their knees for mercy. I tell you Ned it was hard to see little children on their knees have their brains beat out by men professing to be civilized... White Antelope stood in front of his lodge with his arms folded singing his death song, and Black Kettle had a large American flag up on a lodge pole with a small white flag under it.",
           "content": "I refused to fire, and swore that none but a coward would, for by this time hundreds of women and children were coming towards us, and getting on their knees for mercy. I tell you Ned it was hard to see little children on their knees have their brains beat out by men professing to be civilized... White Antelope stood in front of his lodge with his arms folded singing his death song, and Black Kettle had a large American flag up on a lodge pole with a small white flag under it.",
           "provenance": "Verbatim letter from Captain Silas S. Soule (1st Colorado Cavalry) to Major Edward Wynkoop, Denver, 14 December 1864 (discovered in archival records / US National Archives, Public Domain).",
           "citation": "Captain Silas Soule Letter, 14 December 1864 (Colorado / NARA).",
           "question_badge": "Moral Witness & Provenance",
           "question_type": "Moral Witness & Provenance",
-          "question": "Why is Captain Silas Soule’s letter (Source C) devastating primary evidence against Colonel Chivington’s claim that Sand Creek was a \"battle\"?",
+          "question": "Why is Captain Silas Soule’s letter (Source B) devastating primary evidence against Colonel Chivington’s claim that Sand Creek was a \"battle\"?",
           "model_answer": "As a serving Colorado cavalry officer physically present on 29 November 1864 who refused Chivington’s illegal order to shoot, Soule testifies first-hand that Black Kettle flew American and white truce flags while kneeling women and children were murdered in cold blood.",
           "context": "Silas Soule testified formally against Chivington before a US military inquiry in February 1865 and was murdered in Denver streets two months later.",
           "source_context": "Silas Soule testified formally against Chivington before a US military inquiry in February 1865 and was murdered in Denver streets two months later.",
@@ -10859,8 +10957,35 @@
             "source_context": "Silas Soule testified formally against Chivington before a US military inquiry in February 1865 and was murdered in Denver streets two months later. **Class Discussion:** Why is teaching Captain Silas Soule’s moral courage alongside Black Kettle’s peace efforts historically important when studying atrocities?",
             "hinge_question": "Why is teaching Captain Silas Soule’s moral courage alongside Black Kettle’s peace efforts historically important when studying atrocities?"
           },
+          "studio_audio": "/audio/sources/american_west/lesson_8_sB.mp3",
+          "studio_voice_label": "Captain Silas Soule’s Eyewitness…",
+          "target_stage": 3,
+          "evidential_move": "Provides Insider Army Testimony Against Chivington",
+          "story_bridge": "Captain Silas Soule's December 1864 letter provides damning eyewitness proof that Colonel Chivington's militia massacred peaceful Cheyenne families beneath US and white truce flags."
+        },
+        {
+          "id": "aw_l8_source_c",
+          "letter": "C",
+          "title": "Source C: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
+          "text": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
+          "content": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts and give up our hunting grounds on the Platte, I never agreed to that! All I want is right and justice: the riches we have in this world—the Black Hills and our children’s land—we cannot take into the next, yet we wish to keep what was promised for our children.",
+          "provenance": "Verbatim report of Oglala Lakota chief Red Cloud’s public address at Cooper Union, New York, New York Times, 17 July 1870 (Public Domain).",
+          "citation": "The New York Times, 17 July 1870 (Cooper Union Transcript).",
+          "question_badge": "Indigenous Diplomacy",
+          "question_type": "Indigenous Diplomacy",
+          "question": "Why did Red Cloud travel to New York in July 1870 to address thousands of eastern citizens directly in Source C?",
+          "model_answer": "Discovering that written English clauses in the 1868 Fort Laramie Treaty restricted trading and Platte hunting in ways never explained orally, Red Cloud bypassed frontier generals and appealed directly to eastern public conscience to protect Lakota treaty rights and the Black Hills.",
+          "context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
+          "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier.",
+          "teacher_notes": {
+            "source_context": "Delivered before an overflowing audience at Cooper Union where Abraham Lincoln had spoken ten years earlier. **Class Discussion:** What does Source C prove about continuity in US treaty-translation problems between 1851 and 1868?",
+            "hinge_question": "What does Source C prove about continuity in US treaty-translation problems between 1851 and 1868?"
+          },
           "studio_audio": "/audio/sources/american_west/lesson_8_sC.mp3",
-          "studio_voice_label": "Captain Silas Soule’s Eyewitness…"
+          "studio_voice_label": "Chief Red Cloud’s Speech at Coop…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Hidden Clauses In 1868 Treaty",
+          "story_bridge": "Speaking in New York in 1870, Red Cloud revealed how written English terms in the 1868 Fort Laramie Treaty hid limits on trading and Platte hunting never explained aloud."
         },
         {
           "id": "aw_l8_source_d",
@@ -10882,7 +11007,10 @@
           "teacher_notes": {
             "source_context": "Article 12 stipulated that no future cession of Great Sioux Reservation land was valid without signatures of three-quarters of adult Lakota men. **Class Discussion:** Why did Washington violate its own three-quarters male-consent rule after 1876 to seize Pahá Sápa?",
             "hinge_question": "Why did Washington violate its own three-quarters male-consent rule after 1876 to seize Pahá Sápa?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Maps Red Cloud's 1868 Victory And Divisions",
+          "story_bridge": "This map of the 1868 Great Sioux Reservation shows the Black Hills and Unceded Territory won after Bozeman Trail forts burned, yet reveals why fixed borders divided Lakota bands."
         },
         {
           "id": "aw_l8_source_e",
@@ -10904,7 +11032,10 @@
           "teacher_notes": {
             "source_context": "Official expedition photographer William H. Illingworth recorded glass-plate views across Pahá Sápa in July–August 1874. **Class Discussion:** Why did Washington send Custer into the Black Hills during the 1873–74 national banking depression?",
             "hinge_question": "Why did Washington send Custer into the Black Hills during the 1873–74 national banking depression?"
-          }
+          },
+          "target_stage": 5,
+          "evidential_move": "Documents Custer's 1874 Treaty-Breaking Expedition",
+          "story_bridge": "William Illingworth's 1874 photograph records Custer's cavalry column rolling into sacred Pahá Sápa, shattering the 1868 treaty and sparking an unstoppable Black Hills gold rush."
         }
       ],
       "vocab": [
@@ -11749,8 +11880,8 @@
                 "phase": "Phase 4: Primary Testimony A & C (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Little Crow’s 1862 speech (Source B) and Captain Silas Soule’s 1864 letter (Source C).",
-                "instruction": "Examine Little Crow’s 1862 speech (Source B) and Captain Silas Soule’s 1864 letter (Source C)."
+                "activity": "Examine Little Crow’s 1862 speech (Source A) and Captain Silas Soule’s 1864 letter (Source B).",
+                "instruction": "Examine Little Crow’s 1862 speech (Source A) and Captain Silas Soule’s 1864 letter (Source B)."
               }
             ]
           },
@@ -11769,8 +11900,8 @@
                 "phase": "Phase 2: Stages 4–5 & Sources B, D & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the 1868 Map (Source D), Red Cloud in NY (Source A), and Custer 1874 (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate the 1868 Map (Source D), Red Cloud in NY (Source A), and Custer 1874 (Source E)."
+                "activity": "Read Stages 4–5 and interrogate the 1868 Map (Source D), Red Cloud in NY (Source C), and Custer 1874 (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate the 1868 Map (Source D), Red Cloud in NY (Source C), and Custer 1874 (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -11805,9 +11936,9 @@
         "send_adaptation": "Anchor the chronological trio visually: 1862 Minnesota (Little Crow) -> 1864 Colorado (Sand Creek) -> 1866–68 Wyoming/Montana (Red Cloud -> 1868 Treaty).",
         "stretch_challenge": "Did President Grant’s 1869 Peace Policy genuinely protect Indigenous peoples—or enforce cultural assimilation more systematically by pairing Quaker reservations with US Army \"hostile\" sweeps?",
         "source_context": {
-          "Source A": "Addressing New Yorkers at Cooper Union in July 1870, Red Cloud exposed how English clauses in the 1868 treaty differed from oral promises made at Fort Laramie. Class Discussion: Why did Red Cloud switch from battlefield general (1866–68) to public diplomat in Washington and New York after 1868?",
-          "Source B": "Preserved by his son Wowinapa, Chief Little Crow’s midnight speech on 18 August 1862 warned young Dakota hunters that white Americans outnumbered them \"like the locusts\" even while choosing to stand beside his starving people. Class Discussion: How does Little Crow’s speech illustrate the impossible position of reservation chiefs caught between agency starvation and angry young warriors?",
-          "Source C": "Writing to Major Edward Wynkoop two weeks after Sand Creek, Captain Silas Soule recorded ordering his cavalry company not to fire while Chivington’s militia murdered kneeling children beneath Black Kettle’s American and white flags. Class Discussion: Why did Soule’s written eyewitness letter carry decisive weight in Washington’s 1865 Congressional inquiry?",
+          "Source C": "Addressing New Yorkers at Cooper Union in July 1870, Red Cloud exposed how English clauses in the 1868 treaty differed from oral promises made at Fort Laramie. Class Discussion: Why did Red Cloud switch from battlefield general (1866–68) to public diplomat in Washington and New York after 1868?",
+          "Source A": "Preserved by his son Wowinapa, Chief Little Crow’s midnight speech on 18 August 1862 warned young Dakota hunters that white Americans outnumbered them \"like the locusts\" even while choosing to stand beside his starving people. Class Discussion: How does Little Crow’s speech illustrate the impossible position of reservation chiefs caught between agency starvation and angry young warriors?",
+          "Source B": "Writing to Major Edward Wynkoop two weeks after Sand Creek, Captain Silas Soule recorded ordering his cavalry company not to fire while Chivington’s militia murdered kneeling children beneath Black Kettle’s American and white flags. Class Discussion: Why did Soule’s written eyewitness letter carry decisive weight in Washington’s 1865 Congressional inquiry?",
           "Source D": "This treaty map displays the 1868 Great Sioux Reservation across western South Dakota alongside unceded Powder River hunting lands. Class Discussion: Why did Sitting Bull view moving onto even a large reservation as surrendering Lakota freedom?",
           "Source E": "Photographed by William H. Illingworth in summer 1874, Custer’s 110-wagon military column snakes across Dakota plains into sacred Pahá Sápa. Class Discussion: Why was sending a 1,000-man army column with newspaper reporters and geologists guaranteed to trigger an uncontrollable gold rush?"
         }
@@ -12153,7 +12284,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> **Continued settlement** on the Plains included a courageous Black mass migration: the Exoduster movement and Kansas (1879). After federal troops withdrew from the South in 1877 ending Reconstruction, formerly enslaved families faced Ku Klux Klan terror, rigged **sharecropping** debt, and racial segregation. Former Tennessee cabinetmaker Benjamin \"Pap\" Singleton promoted independent Black farming colonies in free-soil Kansas, founding Nicodemus in 1877.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Migrants drew hope from the biblical Exodus from Egypt alongside false rumours of free federal farms and mules. In 1879, over **40,000 Exodusters** steamed up the Mississippi toward **Kansas**. Arriving penniless on dry upland plots amid yellow fever scares (\"Kansas Fever\"), migrants relied on Governor John St. John’s Freedmen’s Relief Association. Although Southern whites discouraged further waves by 1880, permanent Black towns and farms endured.</p>",
           "image": "/images/american_west/l09_p3_exodusters_nicodemus_homestead.jpg",
           "image_alt": "Historic photograph of an African American Exoduster homestead family standing before their early house in Nicodemus, Graham County, Kansas",
-          "caption": "An African American Exoduster homestead family at Nicodemus, Graham County, Kansas (Historic American Buildings Survey, Library of Congress, ks0077)."
+          "caption": "An African American Exoduster homestead family at Nicodemus, Graham County, Kansas (Historic American Buildings Survey, Library of Congress, ks0077).",
+          "pair_bridge": "Senate migration testimony vs 1878 Kansas handbill"
         },
         {
           "act": 5,
@@ -12410,7 +12542,31 @@
         {
           "id": "aw_l9_source_a",
           "letter": "A",
-          "title": "Source A: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
+          "title": "Source A: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
+          "text": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood forty below zero, and gaunt steers drifted ghost-like into the coulees and against wire fences until spring thaw choked every creek with rotting carcasses.",
+          "content": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood forty below zero, and gaunt steers drifted ghost-like into the coulees and against wire fences until spring thaw choked every creek with rotting carcasses.",
+          "provenance": "Adapted from Granville Stuart, Forty Years on the Frontier (recording the Montana winter of 1886–87, Public Domain).",
+          "citation": "Granville Stuart, Forty Years on the Frontier (Montana Historical Archive).",
+          "question_badge": "Turning-Point Evidence",
+          "question_type": "Turning-Point Evidence",
+          "question": "How does Granville Stuart’s eyewitness reflection explain why ranching changed permanently after spring 1887?",
+          "model_answer": "Traumatised by watching thousands of unfed open-range cattle freeze against fences in -40° temperatures, Stuart resolved never again to keep livestock he could not fence, shelter, and feed with stored hay—capturing the exact shift to smaller closed ranches.",
+          "context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87.",
+          "source_context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87.",
+          "teacher_notes": {
+            "source_context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87. **Class Discussion:** Why would the 1886–87 blizzards have been less catastrophic had ranchers not already overstocked pastures between 1880 and 1885?",
+            "hinge_question": "Why would the 1886–87 blizzards have been less catastrophic had ranchers not already overstocked pastures between 1880 and 1885?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_9_sA.mp3",
+          "studio_voice_label": "Montana Rancher Granville Stuart…",
+          "target_stage": 2,
+          "evidential_move": "Explains Why 1886 Blizzards Ended Open Range",
+          "story_bridge": "Granville Stuart's stark eyewitness memoir explains why watching herds freeze against fences in minus forty temperatures convinced ranchers never again to keep cattle without winter feed."
+        },
+        {
+          "id": "aw_l9_source_b",
+          "letter": "B",
+          "title": "Source B: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
           "image": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
           "src": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
           "source": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
@@ -12427,28 +12583,10 @@
           "teacher_notes": {
             "source_context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze. **Class Discussion:** How did President Cleveland’s 1885 order tearing down illegal cattle-baron fences combine with 1886–87 snow to doom the open range?",
             "hinge_question": "How did President Cleveland’s 1885 order tearing down illegal cattle-baron fences combine with 1886–87 snow to doom the open range?"
-          }
-        },
-        {
-          "id": "aw_l9_source_b",
-          "letter": "B",
-          "title": "Source B: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
-          "text": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood forty below zero, and gaunt steers drifted ghost-like into the coulees and against wire fences until spring thaw choked every creek with rotting carcasses.",
-          "content": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood forty below zero, and gaunt steers drifted ghost-like into the coulees and against wire fences until spring thaw choked every creek with rotting carcasses.",
-          "provenance": "Adapted from Granville Stuart, Forty Years on the Frontier (recording the Montana winter of 1886–87, Public Domain).",
-          "citation": "Granville Stuart, Forty Years on the Frontier (Montana Historical Archive).",
-          "question_badge": "Turning-Point Evidence",
-          "question_type": "Turning-Point Evidence",
-          "question": "How does Granville Stuart’s eyewitness reflection explain why ranching changed permanently after spring 1887?",
-          "model_answer": "Traumatised by watching thousands of unfed open-range cattle freeze against fences in -40° temperatures, Stuart resolved never again to keep livestock he could not fence, shelter, and feed with stored hay—capturing the exact shift to smaller closed ranches.",
-          "context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87.",
-          "source_context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87.",
-          "teacher_notes": {
-            "source_context": "Granville Stuart managed Montana’s DHS Ranch, which lost roughly two-thirds of its herd in 1886–87. **Class Discussion:** Why would the 1886–87 blizzards have been less catastrophic had ranchers not already overstocked pastures between 1880 and 1885?",
-            "hinge_question": "Why would the 1886–87 blizzards have been less catastrophic had ranchers not already overstocked pastures between 1880 and 1885?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_9_sB.mp3",
-          "studio_voice_label": "Montana Rancher Granville Stuart…"
+          "target_stage": 3,
+          "evidential_move": "Shows Ranchers Adopting Wire For Closed Pastures",
+          "story_bridge": "Once hated by cattle barons, cheap double-strand barbed wire became essential after 1887 to fence hay meadows and protect expensive pedigree Herefords from scrub bulls."
         },
         {
           "id": "aw_l9_source_c",
@@ -12469,7 +12607,10 @@
             "hinge_question": "Why is Singleton’s 1880 Senate testimony vital evidence of Black agency rather than passive victimhood?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_9_sC.mp3",
-          "studio_voice_label": "Benjamin \"Pap\" Singleton’s Testi…"
+          "studio_voice_label": "Benjamin \"Pap\" Singleton’s Testi…",
+          "target_stage": 4,
+          "evidential_move": "Details Southern Terror And Kansas Land Pull",
+          "story_bridge": "Testifying before US senators in 1880, Benjamin Pap Singleton linked racist violence and sharecropping debt in the South directly to Black families seeking Kansas homesteads."
         },
         {
           "id": "aw_l9_source_d",
@@ -12491,7 +12632,10 @@
           "teacher_notes": {
             "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus. **Class Discussion:** Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source D?",
             "hinge_question": "Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source D?"
-          }
+          },
+          "target_stage": 4,
+          "evidential_move": "Evidences Organised Black Migration To Kansas",
+          "story_bridge": "Circulated across Southern churches and riverboats in 1878, Pap Singleton's printed handbill shows how Black organisers coordinated travel rates and Kansas land colonies."
         },
         {
           "id": "aw_l9_source_e",
@@ -12512,7 +12656,10 @@
             "hinge_question": "Why did the Census Bureau count Indigenous homelands as \"unsettled\" until white homesteaders arrived?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_9_sE.mp3",
-          "studio_voice_label": "US Superintendent of the Census…"
+          "studio_voice_label": "US Superintendent of the Census…",
+          "target_stage": 5,
+          "evidential_move": "Records Official Closure Of Western Frontier",
+          "story_bridge": "Issued in 1890 amid the Oklahoma Land Runs, this US Census notice confirmed that scattered settlements had ended any continuous frontier line across the West."
         }
       ],
       "vocab": [
@@ -13102,8 +13249,8 @@
                 "phase": "Phase 4: Source Check C & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Granville Stuart’s 1886–87 account (Source B) and barbed-wire adoption (Source D).",
-                "instruction": "Examine Granville Stuart’s 1886–87 account (Source B) and barbed-wire adoption (Source D)."
+                "activity": "Examine Granville Stuart’s 1886–87 account (Source A) and barbed-wire adoption (Source D).",
+                "instruction": "Examine Granville Stuart’s 1886–87 account (Source A) and barbed-wire adoption (Source D)."
               }
             ]
           },
@@ -13158,8 +13305,8 @@
         "send_adaptation": "Use the Before/After 1886–87 Slider and 3-tab Settlement Finale Deck to chunk farm tech, ranching shift, Exodusters, and Oklahoma cleanly.",
         "stretch_challenge": "Compare the experiences of Black Exodusters arriving in Kansas in 1879 with white racers in the 1893 Oklahoma Land Rush: how did starting capital shape who obtained watered prairie land?",
         "source_context": {
-          "Source A": "Double-strand twisted barbed wire became standard equipment on post-1887 cattle ranches as well as wheat farms. Class Discussion: Why did fencing private hay meadows calm some trail clashes yet spark a final war against small ranchers in Johnson County in 1892?",
-          "Source B": "Writing from bitter experience in Montana, rancher Granville Stuart vowed never again to own cattle he could not feed and shelter after spring 1887 creeks filled with frozen carcasses. Class Discussion: How did Stuart’s decision shrink opportunities for seasonal cowboys?",
+          "Source B": "Double-strand twisted barbed wire became standard equipment on post-1887 cattle ranches as well as wheat farms. Class Discussion: Why did fencing private hay meadows calm some trail clashes yet spark a final war against small ranchers in Johnson County in 1892?",
+          "Source A": "Writing from bitter experience in Montana, rancher Granville Stuart vowed never again to own cattle he could not feed and shelter after spring 1887 creeks filled with frozen carcasses. Class Discussion: How did Stuart’s decision shrink opportunities for seasonal cowboys?",
           "Source C": "Testifying proudly before US Senators in April 1880, seventy-year-old Pap Singleton explained how sharecropping debt and Klan terror drove families to seek independent land. Class Discussion: Why did Southern senators find it hard to believe Black migrants had organised the 1879 Exodus themselves?",
           "Source D": "Printed in spring 1878 by Benjamin \"Pap\" Singleton’s association, \"Ho for Kansas!\" recruited Southern Black families for organised Kansas settlements. Class Discussion: Why didKansas’s pre-Civil War reputation as John Brown’s anti-slavery stronghold pull Black Southerners specifically toward Kansas?",
           "Source E": "In 1890 Census Superintendent Robert Porter noted that continuous settlement had broken up any western frontier line. Class Discussion: Whose perspective defined \"unsettled\" in the 1890 US Census?"
@@ -13438,7 +13585,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In late-frontier territories, responses to law and order often broke down because **sheriffs and marshals** served powerful economic factions rather than impartial justice. In **Lincoln County**, New Mexico in 1878, Irish monopoly bosses Lawrence Murphy and James Dolan (\"the House\") controlled cattle contracts, stores. Meanwhile, corrupt Sheriff William Brady, ordering the murder of rival English rancher John Tunstall.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Orphaned teenage ranch hand Henry McCarty, famous as **Billy the Kid**, joined Tunstall’s armed Regulators to avenge his employer and ambushed Sheriff Brady. During the five-month feud, poor Mexican-American families sheltered Billy against the Anglo monopoly. Newly elected Sheriff **Pat Garrett** finally tracked down and shot Billy the Kid dead at Fort Sumner in July 1881.</p>",
           "image": "/images/american_west/l10_p1_billy_the_kid_tintype.jpg",
           "image_alt": "Authenticated c.1880 ferrotype tintype portrait of teenage New Mexico outlaw Billy the Kid holding a Winchester carbine",
-          "caption": "The only authenticated tintype photograph of Billy the Kid (Henry McCarty, c.1880, Fort Sumner, New Mexico / Public Domain)."
+          "caption": "The only authenticated tintype photograph of Billy the Kid (Henry McCarty, c.1880, Fort Sumner, New Mexico / Public Domain).",
+          "pair_bridge": "Monopoly store courthouse vs Billy's 1879 court letter"
         },
         {
           "act": 2,
@@ -13453,7 +13601,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Similar factional rivalry erupted in the booming Arizona **silver ore** town of **Tombstone**, founded in 1879. Wealthy Republican mine-owners and northern businessmen backed Town Marshal **Virgil Earp** and his brothers Wyatt Earp and Morgan Earp. By contrast, Democrat County Sheriff Johnny Behan sided with rural cattle-rustling ranchers led by the Clanton and McLaury families (\"the Cowboys\").</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stagecoach robberies and mutual threats soon escalated across town. On 26 October, Virgil, Wyatt, Morgan, and Doc Holliday marched to disarm the Clantons and McLaurys for breaking Tombstone’s gun ban near **the OK Corral (1881)**. Thirty bullets in thirty seconds killed Billy Clanton and both McLaurys. Instead of bringing peace, revenge ambushes maimed Virgil, murdered Morgan, and sent Wyatt Earp on an illegal **vendetta ride**.</p>",
           "image": "/images/american_west/l10_p2_pat_garrett_portrait.jpg",
           "image_alt": "19th-century studio portrait photograph of Lincoln County Sheriff Pat Garrett wearing a dark jacket and moustache",
-          "caption": "Lincoln County Sheriff Pat Garrett (Public Domain), elected by New Mexico ranchers in 1880 to hunt down former acquaintance Billy the Kid."
+          "caption": "Lincoln County Sheriff Pat Garrett (Public Domain), elected by New Mexico ranchers in 1880 to hunt down former acquaintance Billy the Kid.",
+          "pair_bridge": "Wyatt's courtroom testimony vs Virgil's dual-badge portrait"
         },
         {
           "act": 3,
@@ -13778,33 +13927,15 @@
           "teacher_notes": {
             "source_context": "Billy the Kid escaped from the upstairs floor on 28 April 1881, killing two guards, three months before Pat Garrett shot him. **Class Discussion:** How did remote mountain isolation help monopolies like \"the House\" dominate county politics?",
             "hinge_question": "How did remote mountain isolation help monopolies like \"the House\" dominate county politics?"
-          }
+          },
+          "target_stage": 1,
+          "evidential_move": "Symbolises Fused Economic And Legal Monopoly",
+          "story_bridge": "Once Murphy and Dolan's monopoly store before becoming Lincoln County's courthouse, this building reflects how New Mexico commercial bosses dominated local sheriffs and law."
         },
         {
           "id": "aw_l10_source_b",
           "letter": "B",
-          "title": "Source B: Wyatt Earp’s Sworn Testimony Defending the Shootout Near the OK Corral (November 1881)",
-          "text": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters inside town contrary to ordinance. Frank McLaury and Billy Clanton drew their pistols at once; had we not fired promptly, none of us would have walked out of Fremont Street alive.",
-          "content": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters inside town contrary to ordinance. Frank McLaury and Billy Clanton drew their pistols at once; had we not fired promptly, none of us would have walked out of Fremont Street alive.",
-          "provenance": "Adapted from Sworn Deposition of Wyatt S. Earp before Justice of the Peace Wells Spicer, Tombstone, Cochise County, Arizona Territory, 16 November 1881 (Arizona State Archives / Public Domain).",
-          "citation": "Spicer Hearing Transcript, Tombstone (November 1881).",
-          "question_badge": "Reliability & Motive",
-          "question_type": "Reliability & Motive",
-          "question": "Why must historians weigh Wyatt Earp’s account in Source B carefully alongside County Sheriff Johnny Behan’s rival testimony?",
-          "model_answer": "Testifying on trial for murder to avoid hanging, Wyatt Earp naturally stressed lawful gun-ordinance enforcement and self-defence—whereas rival witness Sheriff Behan claimed the McLaurys held empty hands up, reflecting Tombstone’s bitter partisan split.",
-          "context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty.",
-          "source_context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty.",
-          "teacher_notes": {
-            "source_context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty. **Class Discussion:** Why did Wyatt Earp lose that legal high ground four months later after Morgan Earp was assassinated?",
-            "hinge_question": "Why did Wyatt Earp lose that legal high ground four months later after Morgan Earp was assassinated?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_10_sB.mp3",
-          "studio_voice_label": "Wyatt Earp’s Sworn Testimony Def…"
-        },
-        {
-          "id": "aw_l10_source_c",
-          "letter": "C",
-          "title": "Source C: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
+          "title": "Source B: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
           "text": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr. Tunstall]. If it was so that I could appear at court without being murdered by my enemies on the Dolan side before I got there, I should be glad to testify; I have no wish to fight any more.",
           "content": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr. Tunstall]. If it was so that I could appear at court without being murdered by my enemies on the Dolan side before I got there, I should be glad to testify; I have no wish to fight any more.",
           "provenance": "Verbatim letter written by William H. Bonney (Billy the Kid) at Lincoln, New Mexico to Territorial Governor Lew Wallace, 13 March 1879 (Indiana Historical Society / Public Domain).",
@@ -13812,41 +13943,47 @@
           "question_badge": "Primary Correspondence",
           "question_type": "Primary Correspondence",
           "question": "How does Billy the Kid’s 1879 letter challenge dime-novel portrayals of him as a mindless killer?",
-          "model_answer": "Written calmly to Governor Wallace, Source C shows Bonney willing to lay down arms and testify in open court—provided federal authorities protected him from being assassinated inside jail by Dolan’s corrupt Lincoln County allies.",
+          "model_answer": "Written calmly to Governor Wallace, Source B shows Bonney willing to lay down arms and testify in open court—provided federal authorities protected him from being assassinated inside jail by Dolan’s corrupt Lincoln County allies.",
           "context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak.",
           "source_context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak.",
           "teacher_notes": {
             "source_context": "Governor Wallace met Billy secretly and promised a pardon in exchange for court testimony, then failed to deliver it—prompting Billy’s jailbreak. **Class Discussion:** Why did breaking Governor Wallace’s pardon promise convince Billy the Kid he could never trust territorial law?",
             "hinge_question": "Why did breaking Governor Wallace’s pardon promise convince Billy the Kid he could never trust territorial law?"
           },
+          "studio_audio": "/audio/sources/american_west/lesson_10_sB.mp3",
+          "studio_voice_label": "Billy the Kid’s Handwritten Lett…",
+          "target_stage": 1,
+          "evidential_move": "Challenges Outlaw Myths With Court Offer",
+          "story_bridge": "Written calmly in March 1879, Billy the Kid's letter to Governor Wallace reveals he offered to testify against Tunstall's killers if protected from Dolan's gunmen inside jail."
+        },
+        {
+          "id": "aw_l10_source_c",
+          "letter": "C",
+          "title": "Source C: Wyatt Earp’s Sworn Testimony Defending the Shootout Near the OK Corral (November 1881)",
+          "text": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters inside town contrary to ordinance. Frank McLaury and Billy Clanton drew their pistols at once; had we not fired promptly, none of us would have walked out of Fremont Street alive.",
+          "content": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters inside town contrary to ordinance. Frank McLaury and Billy Clanton drew their pistols at once; had we not fired promptly, none of us would have walked out of Fremont Street alive.",
+          "provenance": "Adapted from Sworn Deposition of Wyatt S. Earp before Justice of the Peace Wells Spicer, Tombstone, Cochise County, Arizona Territory, 16 November 1881 (Arizona State Archives / Public Domain).",
+          "citation": "Spicer Hearing Transcript, Tombstone (November 1881).",
+          "question_badge": "Reliability & Motive",
+          "question_type": "Reliability & Motive",
+          "question": "Why must historians weigh Wyatt Earp’s account in Source C carefully alongside County Sheriff Johnny Behan’s rival testimony?",
+          "model_answer": "Testifying on trial for murder to avoid hanging, Wyatt Earp naturally stressed lawful gun-ordinance enforcement and self-defence—whereas rival witness Sheriff Behan claimed the McLaurys held empty hands up, reflecting Tombstone’s bitter partisan split.",
+          "context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty.",
+          "source_context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty.",
+          "teacher_notes": {
+            "source_context": "Judge Spicer dismissed murder charges against the Earps, noting that enforcing a gun ban—though rashly handled—fell within Virgil’s legal duty. **Class Discussion:** Why did Wyatt Earp lose that legal high ground four months later after Morgan Earp was assassinated?",
+            "hinge_question": "Why did Wyatt Earp lose that legal high ground four months later after Morgan Earp was assassinated?"
+          },
           "studio_audio": "/audio/sources/american_west/lesson_10_sC.mp3",
-          "studio_voice_label": "Billy the Kid’s Handwritten Lett…"
+          "studio_voice_label": "Wyatt Earp’s Sworn Testimony Def…",
+          "target_stage": 2,
+          "evidential_move": "Reflects Partisan Self-Defence Claims In Tombstone",
+          "story_bridge": "Testifying at his murder hearing in November 1881, Wyatt Earp framed the OK Corral shootout as lawful gun-ban enforcement against rival ranching faction gunmen."
         },
         {
           "id": "aw_l10_source_d",
           "letter": "D",
-          "title": "Source D: Nate Champion’s Blood-Stained Pocket Diary Written Under Siege at KC Ranch (9 April 1892)",
-          "text": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they have just got through shelling the house like hail. I heard them splitting wood. I guess they are going to fire the house tonight. Goodbye, boys, if I never see you again.",
-          "content": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they have just got through shelling the house like hail. I heard them splitting wood. I guess they are going to fire the house tonight. Goodbye, boys, if I never see you again.",
-          "provenance": "Final entries found in small rancher Nathan D. Champion’s blood-stained pocket notebook beside his body outside KC Ranch, Johnson County, Wyoming, 9 April 1892 (published in Asa Shinn Mercer, The Banditti of the Plains, 1894, Public Domain).",
-          "citation": "Nate Champion Diary / Mercer’s Banditti of the Plains (1892–94).",
-          "question_badge": "Eyewitness Courage",
-          "question_type": "Eyewitness Courage",
-          "question": "Why did newspaper publication of Nate Champion’s diary in Source D turn public opinion decisively against the Wyoming cattle barons?",
-          "model_answer": "Written calmly while fifty WSGA Invaders and hired Texas gunmen shot and burned his cabin down, Champion’s dying words exposed the wealthy cattlemen not as \"law-and-order pioneers\" but as ruthless assassins murdering outnumbered small ranchers.",
-          "context": "Invaders pinned a card reading \"Cattle Thieves Beware\" to Champion’s chest—yet forgot to destroy the diary in his pocket, though they pulled out the bullet-struck entry naming a prominent baron.",
-          "source_context": "Invaders pinned a card reading \"Cattle Thieves Beware\" to Champion’s chest—yet forgot to destroy the diary in his pocket, though they pulled out the bullet-struck entry naming a prominent baron.",
-          "teacher_notes": {
-            "source_context": "Invaders pinned a card reading \"Cattle Thieves Beware\" to Champion’s chest—yet forgot to destroy the diary in his pocket, though they pulled out the bullet-struck entry naming a prominent baron. **Class Discussion:** Why did WSGA barons later buy up and burn copies of Asa Mercer’s 1894 book printing Source D?",
-            "hinge_question": "Why did WSGA barons later buy up and burn copies of Asa Mercer’s 1894 book printing Source D?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_10_sD.mp3",
-          "studio_voice_label": "Nate Champion’s Blood-Stained Po…"
-        },
-        {
-          "id": "aw_l10_source_e",
-          "letter": "E",
-          "title": "Source E: Portrait of Virgil Earp, Tombstone City Marshal & Deputy US Marshal (1881)",
+          "title": "Source D: Portrait of Virgil Earp, Tombstone City Marshal & Deputy US Marshal (1881)",
           "image": "/images/american_west/l10_sE_virgil_earp_tombstone_marshal.jpg",
           "src": "/images/american_west/l10_sE_virgil_earp_tombstone_marshal.jpg",
           "source": "/images/american_west/l10_sE_virgil_earp_tombstone_marshal.jpg",
@@ -13863,7 +14000,34 @@
           "teacher_notes": {
             "source_context": "Maimed for life in a December 1881 shotgun ambush in Tombstone, Virgil survived long after Morgan’s murder. **Class Discussion:** What structural lesson connects Sheriff Brady (Lincoln County), Sheriff Behan vs Marshal Earp (Tombstone), and WSGA politicians (Wyoming)?",
             "hinge_question": "What structural lesson connects Sheriff Brady (Lincoln County), Sheriff Behan vs Marshal Earp (Tombstone), and WSGA politicians (Wyoming)?"
-          }
+          },
+          "target_stage": 2,
+          "evidential_move": "Illustrates Blurred Civic And Private Loyalties",
+          "story_bridge": "Virgil Earp's dual role as Tombstone City Marshal and Deputy US Marshal shows how factional mine-owner ties split county residents over whose badge represented true law."
+        },
+        {
+          "id": "aw_l10_source_e",
+          "letter": "E",
+          "title": "Source E: Nate Champion’s Blood-Stained Pocket Diary Written Under Siege at KC Ranch (9 April 1892)",
+          "text": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they have just got through shelling the house like hail. I heard them splitting wood. I guess they are going to fire the house tonight. Goodbye, boys, if I never see you again.",
+          "content": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they have just got through shelling the house like hail. I heard them splitting wood. I guess they are going to fire the house tonight. Goodbye, boys, if I never see you again.",
+          "provenance": "Final entries found in small rancher Nathan D. Champion’s blood-stained pocket notebook beside his body outside KC Ranch, Johnson County, Wyoming, 9 April 1892 (published in Asa Shinn Mercer, The Banditti of the Plains, 1894, Public Domain).",
+          "citation": "Nate Champion Diary / Mercer’s Banditti of the Plains (1892–94).",
+          "question_badge": "Eyewitness Courage",
+          "question_type": "Eyewitness Courage",
+          "question": "Why did newspaper publication of Nate Champion’s diary in Source E turn public opinion decisively against the Wyoming cattle barons?",
+          "model_answer": "Written calmly while fifty WSGA Invaders and hired Texas gunmen shot and burned his cabin down, Champion’s dying words exposed the wealthy cattlemen not as \"law-and-order pioneers\" but as ruthless assassins murdering outnumbered small ranchers.",
+          "context": "Invaders pinned a card reading \"Cattle Thieves Beware\" to Champion’s chest—yet forgot to destroy the diary in his pocket, though they pulled out the bullet-struck entry naming a prominent baron.",
+          "source_context": "Invaders pinned a card reading \"Cattle Thieves Beware\" to Champion’s chest—yet forgot to destroy the diary in his pocket, though they pulled out the bullet-struck entry naming a prominent baron.",
+          "teacher_notes": {
+            "source_context": "Invaders pinned a card reading \"Cattle Thieves Beware\" to Champion’s chest—yet forgot to destroy the diary in his pocket, though they pulled out the bullet-struck entry naming a prominent baron. **Class Discussion:** Why did WSGA barons later buy up and burn copies of Asa Mercer’s 1894 book printing Source E?",
+            "hinge_question": "Why did WSGA barons later buy up and burn copies of Asa Mercer’s 1894 book printing Source E?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_10_sE.mp3",
+          "studio_voice_label": "Nate Champion’s Blood-Stained Po…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Hired Invaders Under Siege Fire",
+          "story_bridge": "Penned inside his burning KC Ranch cabin in April 1892, Nate Champion's blood-stained diary proved Wyoming's cattle barons sent hired assassins against outnumbered smallholders."
         }
       ],
       "vocab": [
@@ -14457,8 +14621,8 @@
                 "phase": "Phase 4: Source Check A–C & E (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Interrogate Billy the Kid’s 1879 letter (Source C) and Wyatt Earp’s 1881 testimony (Source B).",
-                "instruction": "Interrogate Billy the Kid’s 1879 letter (Source C) and Wyatt Earp’s 1881 testimony (Source B)."
+                "activity": "Interrogate Billy the Kid’s 1879 letter (Source B) and Wyatt Earp’s 1881 testimony (Source C).",
+                "instruction": "Interrogate Billy the Kid’s 1879 letter (Source B) and Wyatt Earp’s 1881 testimony (Source C)."
               }
             ]
           },
@@ -14474,11 +14638,11 @@
                 "instruction": "Recall Tunstall/Garrett, Earps/Clantons, WSGA, and Ella Watson (1889)."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Nate Champion’s Diary (Source D) (17 mins)",
+                "phase": "Phase 2: Stages 4–5 & Nate Champion’s Diary (Source E) (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and read Nate Champion’s final diary entry (Source D) aloud.",
-                "instruction": "Read Stages 4–5 and read Nate Champion’s final diary entry (Source D) aloud."
+                "activity": "Read Stages 4–5 and read Nate Champion’s final diary entry (Source E) aloud.",
+                "instruction": "Read Stages 4–5 and read Nate Champion’s final diary entry (Source E) aloud."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -14514,10 +14678,10 @@
         "stretch_challenge": "Why was a 300-man citizen posse able to mobilize within hours in Johnson County in 1892 whereas San Francisco citizens in 1851 had sided WITH wealthy vigilantes?",
         "source_context": {
           "Source A": "Built originally as Lawrence Murphy and James Dolan’s monopoly store (\"the House\"), this adobe building became Lincoln County’s courthouse after their bankruptcy. Class Discussion: Why was economic monopoly so corrosive to impartial county courts in isolated territories?",
-          "Source B": "Testifying before Judge Wells Spicer in November 1881, Wyatt Earp insisted Virgil sought only to disarm the Clantons and McLaurys under Tombstone’s firearm ordinance. Class Discussion: Why did half of Cochise County reject Judge Spicer’s exoneration of the Earps?",
-          "Source C": "Written from Lincoln on 13 March 1879 to Governor Lew Wallace, Billy the Kid offered courtroom witness testimony against Tunstall’s and lawyer Chapman’s murderers in exchange for safe custody and amnesty. Class Discussion: How does this letter complicate the image of Billy the Kid created by sensational eastern newspapers?",
-          "Source D": "Found in his blood-soaked pocket outside the burned KC Ranch cabin on 9 April 1892, Nate Champion’s diary recorded holding off fifty WSGA Invaders all day. Class Discussion: Why did Nate Champion’s calm, ordinary words shock American newspaper readers far more than legal speeches?",
-          "Source E": "Holding simultaneous commissions as Tombstone City Marshal and Deputy US Marshal in October 1881, Virgil Earp stood at the faultline between federal express companies and local ranchers. Class Discussion: Why was personal neutrality essential—yet so rare—among frontier marshals?"
+          "Source C": "Testifying before Judge Wells Spicer in November 1881, Wyatt Earp insisted Virgil sought only to disarm the Clantons and McLaurys under Tombstone’s firearm ordinance. Class Discussion: Why did half of Cochise County reject Judge Spicer’s exoneration of the Earps?",
+          "Source B": "Written from Lincoln on 13 March 1879 to Governor Lew Wallace, Billy the Kid offered courtroom witness testimony against Tunstall’s and lawyer Chapman’s murderers in exchange for safe custody and amnesty. Class Discussion: How does this letter complicate the image of Billy the Kid created by sensational eastern newspapers?",
+          "Source E": "Found in his blood-soaked pocket outside the burned KC Ranch cabin on 9 April 1892, Nate Champion’s diary recorded holding off fifty WSGA Invaders all day. Class Discussion: Why did Nate Champion’s calm, ordinary words shock American newspaper readers far more than legal speeches?",
+          "Source D": "Holding simultaneous commissions as Tombstone City Marshal and Deputy US Marshal in October 1881, Virgil Earp stood at the faultline between federal express companies and local ranchers. Class Discussion: Why was personal neutrality essential—yet so rare—among frontier marshals?"
         }
       },
       "pair_share": {
@@ -14861,7 +15025,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Along the Greasy Grass, conflict on the Plains reached its climax in **the Battle of the Little Bighorn (1876)**. Approaching the vast Lakota and Cheyenne camp, ambitious Lt-Col. **Custer** made fatal tactical blunders. Refusing heavy Gatling guns and four extra cavalry companies so his 7th Cavalry wouldn’t share glory, Custer marched exhausting night miles. He then attacked a day early on **25 June 1876** instead of waiting for Gibbon.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Ignoring Crow scouts’ warnings that 2,000 warriors camped below, Custer split his 600 troopers into three separated wings under Major Marcus Reno, Captain Frederick Benteen, and himself. Hunkpapa chief **Gall** drove Reno’s men back across the river while **Crazy Horse** led a devastating flanking charge with repeating Winchester rifles against single-shot carbines. Their attack wiped out Custer and all 210 men under his direct command.</p>",
           "image": "/images/american_west/l11_p1_comanche_7th_cavalry_horse.jpg",
           "image_alt": "John Grabill archival photograph of cavalry horse Comanche tended by a soldier as the 7th Cavalry equine survivor of the 1876 Battle of the Little Bighorn",
-          "caption": "Cavalry mount \"Comanche\" photographed by John Grabill (Library of Congress, ppmsc.02554), honoured by the 7th Cavalry as the regiment’s wounded survivor from Custer’s detachment in 1876."
+          "caption": "Cavalry mount \"Comanche\" photographed by John Grabill (Library of Congress, ppmsc.02554), honoured by the 7th Cavalry as the regiment’s wounded survivor from Custer’s detachment in 1876.",
+          "pair_bridge": "Woman warrior testimony vs Chief Red Horse ledger art"
         },
         {
           "act": 3,
@@ -14918,7 +15083,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1889–90, Washington split the Great Sioux Reservation into **six smaller reservations** and opened nine million acres to white ranchers. Officials then slashed beef rations just as summer drought ruined crops, plunging Lakota families into starvation. Amid this despair, Paiute prophet **Wovoka** preached a peaceful spiritual renewal called the **Ghost Dance**. It promised that prayer and sacred circular dancing would bring back dead ancestors and the buffalo while washing white settlers away.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Lakota dancers wore painted Ghost Shirts believed to turn away bullets, terrifying inexperienced reservation agents and settlers into demanding the **US Army**. Fearing **Sitting Bull** would lead dancers at Standing Rock, Agent James McLaughlin sent forty-three Indian agency police at dawn on 15 December 1890. When followers resisted, police shot Sitting Bull dead.</p>",
           "image": "/images/american_west/l11_p2_ghost_dance_arapaho.jpg",
           "image_alt": "1891 wood engraving depicting Lakota Sioux men and women dancing in a circle during the Ghost Dance spiritual movement",
-          "caption": "1891 newspaper wood engraving of the Sioux Ghost Dance (Library of Congress, LCCN 2006683523); sensationalised press reports turned Wovoka’s peaceful prayer dance into panic over an \"uprising\"."
+          "caption": "1891 newspaper wood engraving of the Sioux Ghost Dance (Library of Congress, LCCN 2006683523); sensationalised press reports turned Wovoka’s peaceful prayer dance into panic over an \"uprising\".",
+          "pair_bridge": "Sensational Chicago arrest print vs Wovoka's peaceful letter"
         },
         {
           "act": 5,
@@ -15147,29 +15313,7 @@
         {
           "id": "aw_l11_source_a",
           "letter": "A",
-          "title": "Source A: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
-          "image": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
-          "src": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
-          "source": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
-          "image_alt": "1890 Kurz & Allison lithograph showing armed scuffle outside Sitting Bull’s log cabin at Standing Rock Agency on December 15, 1890",
-          "caption": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain).",
-          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
-          "citation": "Library of Congress / Kurz & Allison (1890).",
-          "question_badge": "Media Sensationalism",
-          "question_type": "Media Sensationalism",
-          "question": "How did sensational eastern prints like Source A shape white public attitudes two weeks before Wounded Knee?",
-          "model_answer": "Printed in Chicago without eyewitness accuracy, dramatic battle-style prints portrayed Sitting Bull’s dawn arrest as an all-out \"Indian uprising\", whipping up public support for sending the 7th Cavalry against fleeing Ghost Dancers.",
-          "context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
-          "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
-          "teacher_notes": {
-            "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River. **Class Discussion:** How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?",
-            "hinge_question": "How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?"
-          }
-        },
-        {
-          "id": "aw_l11_source_b",
-          "letter": "B",
-          "title": "Source B: Moving Robe Woman (Tashenamani, Hunkpapa Lakota) Recalling Greasy Grass (25 June 1876)",
+          "title": "Source A: Moving Robe Woman (Tashenamani, Hunkpapa Lakota) Recalling Greasy Grass (25 June 1876)",
           "text": "I was chopping wild turnips with the women when dust rose by Reno’s creek and mothers cried, \"The soldiers are firing into our tipis!\" My brother One Hawk had just been killed; I painted my face crimson, braided my hair, mounted my black horse, and sang a mourning song as we rode straight through the river smoke. The soldiers were dismounted and confused, their horses bolting, and our warriors closed round them like a whirlwind defending our children.",
           "content": "I was chopping wild turnips with the women when dust rose by Reno’s creek and mothers cried, \"The soldiers are firing into our tipis!\" My brother One Hawk had just been killed; I painted my face crimson, braided my hair, mounted my black horse, and sang a mourning song as we rode straight through the river smoke. The soldiers were dismounted and confused, their horses bolting, and our warriors closed round them like a whirlwind defending our children.",
           "provenance": "Adapted from Hunkpapa Lakota combatant Moving Robe Woman’s (Mary Crawler’s) eyewitness interview recorded in Walter Mason Camp / Richard Hardorff Lakota survivor transcripts (Public Domain).",
@@ -15181,16 +15325,19 @@
           "context": "Aged twenty-two in June 1876, Moving Robe Woman rode into combat alongside Crazy Horse and Gall.",
           "source_context": "Aged twenty-two in June 1876, Moving Robe Woman rode into combat alongside Crazy Horse and Gall.",
           "teacher_notes": {
-            "source_context": "Aged twenty-two in June 1876, Moving Robe Woman rode into combat alongside Crazy Horse and Gall. **Class Discussion:** How does Source B correct textbook accounts that describe only male cavalrymen and chiefs?",
-            "hinge_question": "How does Source B correct textbook accounts that describe only male cavalrymen and chiefs?"
+            "source_context": "Aged twenty-two in June 1876, Moving Robe Woman rode into combat alongside Crazy Horse and Gall. **Class Discussion:** How does Source A correct textbook accounts that describe only male cavalrymen and chiefs?",
+            "hinge_question": "How does Source A correct textbook accounts that describe only male cavalrymen and chiefs?"
           },
-          "studio_audio": "/audio/sources/american_west/lesson_11_sB.mp3",
-          "studio_voice_label": "Moving Robe Woman (Tashenamani…"
+          "studio_audio": "/audio/sources/american_west/lesson_11_sA.mp3",
+          "studio_voice_label": "Moving Robe Woman (Tashenamani…",
+          "target_stage": 2,
+          "evidential_move": "Highlights Lakota Defence Of Family Camps",
+          "story_bridge": "Twenty-two-year-old fighter Moving Robe Woman testifies that Lakota warriors charged at Greasy Grass to defend fleeing mothers and children rather than spring an ambush."
         },
         {
-          "id": "aw_l11_source_c",
-          "letter": "C",
-          "title": "Source C: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
+          "id": "aw_l11_source_b",
+          "letter": "B",
+          "title": "Source B: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
           "image": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
           "src": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
           "source": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
@@ -15200,14 +15347,42 @@
           "citation": "Smithsonian National Anthropological Archives (MS 2367A, Plate 8900).",
           "question_badge": "Indigenous Eyewitness Art",
           "question_type": "Indigenous Eyewitness Art",
-          "question": "Why are Chief Red Horse’s 1881 ledger drawings (Source C) uniquely valuable for historians studying the Battle of the Little Bighorn?",
+          "question": "Why are Chief Red Horse’s 1881 ledger drawings (Source B) uniquely valuable for historians studying the Battle of the Little Bighorn?",
           "model_answer": "Because every soldier in Custer’s 210-man detachment died on 25 June 1876 leaving zero US Army eyewitnesses to the final ridge fight, Red Horse’s forty-one drawings preserve direct Lakota combatant testimony of how warriors overwhelmed the cavalry.",
           "context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative.",
           "source_context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative.",
           "teacher_notes": {
             "source_context": "Commissioned in 1881 by Army surgeon Charles McChesney at Cheyenne River Agency alongside Red Horse’s sign-language narrative. **Class Discussion:** Why did white myth-makers long prefer heroic \"Custer’s Last Stand\" paintings over Indigenous eyewitness accounts like Red Horse’s?",
             "hinge_question": "Why did white myth-makers long prefer heroic \"Custer’s Last Stand\" paintings over Indigenous eyewitness accounts like Red Horse’s?"
-          }
+          },
+          "target_stage": 2,
+          "evidential_move": "Preserves Indigenous Combatant Record Of Bighorn",
+          "story_bridge": "Because none of Custer's 210 troopers survived the ridge, Chief Red Horse's 1881 ledger drawings provide vital Lakota visual evidence of how cavalry lines collapsed."
+        },
+        {
+          "id": "aw_l11_source_c",
+          "letter": "C",
+          "title": "Source C: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
+          "image": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+          "src": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+          "source": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+          "image_alt": "1890 Kurz & Allison lithograph showing armed scuffle outside Sitting Bull’s log cabin at Standing Rock Agency on December 15, 1890",
+          "caption": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain).",
+          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
+          "citation": "Library of Congress / Kurz & Allison (1890).",
+          "question_badge": "Media Sensationalism",
+          "question_type": "Media Sensationalism",
+          "question": "How did sensational eastern prints like Source C shape white public attitudes two weeks before Wounded Knee?",
+          "model_answer": "Printed in Chicago without eyewitness accuracy, dramatic battle-style prints portrayed Sitting Bull’s dawn arrest as an all-out \"Indian uprising\", whipping up public support for sending the 7th Cavalry against fleeing Ghost Dancers.",
+          "context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
+          "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River.",
+          "teacher_notes": {
+            "source_context": "In reality, Agent McLaughlin used Indigenous reservation policemen at 5:30 a.m. outside Sitting Bull’s small log cabin on the Grand River. **Class Discussion:** How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?",
+            "hinge_question": "How did Sitting Bull’s killing directly set in motion Spotted Elk’s flight toward Pine Ridge and Wounded Knee?"
+          },
+          "target_stage": 4,
+          "evidential_move": "Exposes Eastern Panic Over Ghost Dance",
+          "story_bridge": "Published without eyewitness accuracy in Chicago, this 1890 battle print turned Sitting Bull's cabin arrest into an imaginary uprising, fuelling settler calls for military crackdown."
         },
         {
           "id": "aw_l11_source_d",
@@ -15228,7 +15403,10 @@
             "hinge_question": "Why did Lakota dancers on starving Dakota reservations add protective Ghost Shirts to Wovoka’s peaceful message?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_11_sD.mp3",
-          "studio_voice_label": "Paiute Prophet Wovoka’s \"Messiah…"
+          "studio_voice_label": "Paiute Prophet Wovoka’s \"Messiah…",
+          "target_stage": 4,
+          "evidential_move": "Refutes Claims Of Violent Ghost Dance Plot",
+          "story_bridge": "Paiute prophet Wovoka's 1890 message explicitly commanded followers never to fight or harm anyone, exposing how panicky agents misread a peaceful spiritual renewal."
         },
         {
           "id": "aw_l11_source_e",
@@ -15249,7 +15427,10 @@
             "hinge_question": "What does Washington’s decision to award twenty Medals of Honour to 7th Cavalry troopers at Wounded Knee reveal about official attitudes in 1891?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_11_sE.mp3",
-          "studio_voice_label": "Oglala Chief American Horse’s Te…"
+          "studio_voice_label": "Oglala Chief American Horse’s Te…",
+          "target_stage": 5,
+          "evidential_move": "Places Truce-Flag Massacre On Official Record",
+          "story_bridge": "Delivered in Washington six weeks after Wounded Knee, Chief American Horse's testimony ensured federal records documented the 7th Cavalry's killing of fleeing women and children."
         }
       ],
       "vocab": [
@@ -15836,8 +16017,8 @@
                 "phase": "Phase 4: Indigenous Combatant Voices A & B (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Red Horse’s 1881 pictograph (Source C) and Moving Robe Woman’s account (Source B).",
-                "instruction": "Examine Red Horse’s 1881 pictograph (Source C) and Moving Robe Woman’s account (Source B)."
+                "activity": "Examine Red Horse’s 1881 pictograph (Source B) and Moving Robe Woman’s account (Source A).",
+                "instruction": "Examine Red Horse’s 1881 pictograph (Source B) and Moving Robe Woman’s account (Source A)."
               }
             ]
           },
@@ -15892,9 +16073,9 @@
         "send_adaptation": "Separate \"Battle Events (25 June 1876)\" clearly from \"Impact on US Policy (1876–81)\" using the 3-tab Little Bighorn Deck so pupils never confuse Q2 Narrative with Q3 Policy Importance.",
         "stretch_challenge": "Compare Red Cloud’s victory in 1868 with Sitting Bull and Crazy Horse’s victory in June 1876: why did Washington concede in 1868 yet wage total war in 1876–77?",
         "source_context": {
-          "Source A": "Published in Chicago in December 1890, Kurz & Allison’s dramatic print framed Sitting Bull’s killing by agency police as a pitched frontier battle. Class Discussion: How did eastern print media fuel public support for deploying the 7th Cavalry to Pine Ridge?",
-          "Source B": "Twenty-two-year-old Hunkpapa woman Moving Robe Woman (Tashenamani) rode into battle at Greasy Grass after hearing her brother One Hawk had been killed defending their village. Class Discussion: How does Moving Robe Woman’s testimony change our picture of who defended Plains camps?",
-          "Source C": "Drawn in 1881 at Cheyenne River Agency by Miniconjou chief Red Horse, this Smithsonian ledger sheet records Lakota riders overwhelming Custer’s troopers at close range. Class Discussion: Why are Red Horse’s drawings corroborated so strongly by modern battlefield archaeology of cartridge cases at Little Bighorn?",
+          "Source C": "Published in Chicago in December 1890, Kurz & Allison’s dramatic print framed Sitting Bull’s killing by agency police as a pitched frontier battle. Class Discussion: How did eastern print media fuel public support for deploying the 7th Cavalry to Pine Ridge?",
+          "Source A": "Twenty-two-year-old Hunkpapa woman Moving Robe Woman (Tashenamani) rode into battle at Greasy Grass after hearing her brother One Hawk had been killed defending their village. Class Discussion: How does Moving Robe Woman’s testimony change our picture of who defended Plains camps?",
+          "Source B": "Drawn in 1881 at Cheyenne River Agency by Miniconjou chief Red Horse, this Smithsonian ledger sheet records Lakota riders overwhelming Custer’s troopers at close range. Class Discussion: Why are Red Horse’s drawings corroborated so strongly by modern battlefield archaeology of cartridge cases at Little Bighorn?",
           "Source D": "Recorded from Paiute prophet Wovoka’s instructions to Cheyenne and Arapaho visitors in 1890, the Messiah Letter commanded honesty, work, and non-violence while awaiting spiritual renewal. Class Discussion: Why did desperate Lakota families embrace Wovoka’s promise so fervently in 1890 specifically?",
           "Source E": "Speaking in Washington on 11 February 1891, Chief American Horse placed the murder of fleeing mothers and infants beneath Spotted Elk’s truce flag permanently into official Congressional records. Class Discussion: Why was recording survivor testimony in Washington a vital act of historical resistance?"
         }
@@ -16202,7 +16383,8 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Federal rules attacked the spiritual culture of Plains nations directly. Under the 1883 Code of Indian Offences, Washington banned the **Sun Dance**, vision quests, medicine men, and bride-gifts, threatening offenders with withheld rations or jail. Without buffalo skulls or communal summer gatherings, young people were cut off from sacred traditions connecting them to Wakan Tanka.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Most painfully, children were taken east to off-reservation **boarding schools** led by Captain Richard Henry Pratt’s **Carlisle Indian Industrial School** in Pennsylvania from 1879. Pratt followed the harsh slogan, *\"Kill the Indian in him, and save the man.\"* Teachers sheared off sacred long braids and dressed pupils in military uniforms. Staff also gave children English Christian names and beat anyone caught speaking Lakota, Cheyenne, or Navajo.</p>",
           "image": "/images/american_west/l12_p2_carlisle_indian_school.jpg",
           "image_alt": "19th-century photograph of hundreds of uniformed Indigenous boys and girls assembled in ranks outside Carlisle Indian Industrial School, Pennsylvania",
-          "caption": "Uniformed Indigenous pupils assembled at Carlisle Indian Industrial School, Pennsylvania (Public Domain), founded by Richard Henry Pratt in 1879 to enforce cultural assimilation."
+          "caption": "Uniformed Indigenous pupils assembled at Carlisle Indian Industrial School, Pennsylvania (Public Domain), founded by Richard Henry Pratt in 1879 to enforce cultural assimilation.",
+          "pair_bridge": "Carlisle propaganda portraits vs boarding-school trauma memoir"
         },
         {
           "act": 4,
@@ -16517,7 +16699,10 @@
           "teacher_notes": {
             "source_context": "Railroad companies advertised cheap excursion tickets encouraging tourists to shoot buffalo from carriage platforms. **Class Discussion:** Which killed far more buffalo between 1871 and 1883: train-window tourists in Source A or professional Sharps rifle hide-hunters?",
             "hinge_question": "Which killed far more buffalo between 1871 and 1883: train-window tourists in Source A or professional Sharps rifle hide-hunters?"
-          }
+          },
+          "target_stage": 1,
+          "evidential_move": "Captures Wasteful Commercial Slaughter From Trains",
+          "story_bridge": "This 1871 engraving of tourists shooting buffalo from Kansas-Pacific railcars illustrates the commercial waste that destroyed twenty-five million animals and Plains spiritual kinship."
         },
         {
           "id": "aw_l12_source_b",
@@ -16538,7 +16723,10 @@
             "hinge_question": "How did Senator Dawes misinterpret reservation poverty in Source B as proof that communal land should be broken up?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_12_sB.mp3",
-          "studio_voice_label": "Sitting Bull’s Testimony to a US…"
+          "studio_voice_label": "Sitting Bull’s Testimony to a US…",
+          "target_stage": 2,
+          "evidential_move": "Challenges Senators Over Broken Ration Promises",
+          "story_bridge": "Testifying at Standing Rock in August 1883, Sitting Bull confronted Senator Dawes over vanished buffalo, barren soil, ration cuts, and agency rules treating chiefs like prisoners."
         },
         {
           "id": "aw_l12_source_c",
@@ -16560,40 +16748,22 @@
           "teacher_notes": {
             "source_context": "Tom Torlino returned home to Navajo country in 1886 and resumed life within his community. **Class Discussion:** Why do Choate’s manipulated studio lighting choices warn historians never to treat photographs as neutral windows on the past?",
             "hinge_question": "Why do Choate’s manipulated studio lighting choices warn historians never to treat photographs as neutral windows on the past?"
-          }
+          },
+          "target_stage": 3,
+          "evidential_move": "Uncovers Staged Propaganda In School Photographs",
+          "story_bridge": "Paired by Captain Pratt to win Congressional funding, these 1882 and 1885 portraits of Tom Torlino used cropped hair, suits, and brighter lighting to stage forced assimilation."
         },
         {
           "id": "aw_l12_source_d",
           "letter": "D",
-          "title": "Source D: Sections 1 and 5 of the Dawes General Allotment Act (8 February 1887)",
-          "text": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to any Indian located thereon as follows: To each head of a family, one-quarter of a section [160 acres]... And the Secretary of the Interior may negotiate with such Indian tribe for the purchase and release of such portions of its reservation not allotted as \"surplus\" for white settlement.",
-          "content": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to any Indian located thereon as follows: To each head of a family, one-quarter of a section [160 acres]... And the Secretary of the Interior may negotiate with such Indian tribe for the purchase and release of such portions of its reservation not allotted as \"surplus\" for white settlement.",
-          "provenance": "United States Statutes at Large, An Act to Provide for the Allotment of Lands in Severalty to Indians (Dawes Act), 8 February 1887 (24 Stat. 388, Public Domain).",
-          "citation": "US National Archives, Dawes Act (1887).",
-          "question_badge": "Statutory Consequence",
-          "question_type": "Statutory Consequence",
-          "question": "Why did the two mechanisms combined in Source D prove devastating to Indigenous nations between 1887 and 1900?",
-          "model_answer": "First, replacing communal tribal land with dry 160-acre individual plots forced families without tools or water into failed solo farming; second, selling unallotted reservation land as \"surplus\" stripped Native nations of roughly half their remaining 138 million acres within thirteen years.",
-          "context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887.",
-          "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887.",
-          "teacher_notes": {
-            "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887. **Class Discussion:** Why did white land speculators enthusiastically support eastern Christian reformers in passing Source D?",
-            "hinge_question": "Why did white land speculators enthusiastically support eastern Christian reformers in passing Source D?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_12_sD.mp3",
-          "studio_voice_label": "Sections 1 and 5 of the Dawes Ge…"
-        },
-        {
-          "id": "aw_l12_source_e",
-          "letter": "E",
-          "title": "Source E: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
+          "title": "Source D: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
           "text": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities... Among our people, short hair was worn by mourners, and shingled hair by cowards! Now I was only one of many little animals driven by a herder.",
           "content": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities... Among our people, short hair was worn by mourners, and shingled hair by cowards! Now I was only one of many little animals driven by a herder.",
           "provenance": "Verbatim extract from Zitkála-Šá (Gertrude Simmons Bonnin), \"The School Days of an Indian Girl\", Atlantic Monthly, February 1900 (Public Domain).",
           "citation": "The Atlantic Monthly, Vol. 85 (February 1900 / Public Domain).",
           "question_badge": "Marginalised Memoir",
           "question_type": "Marginalised Memoir",
-          "question": "Why was cutting children’s braids in Source E such a traumatic act of forced assimilation inside boarding schools?",
+          "question": "Why was cutting children’s braids in Source D such a traumatic act of forced assimilation inside boarding schools?",
           "model_answer": "In Dakota and Lakota culture, cropped hair symbolised deep mourning or battlefield cowardice; strapping a crying child into a chair to shear off her braids deliberately stripped away family dignity, individuality, and tribal identity.",
           "context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist.",
           "source_context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist.",
@@ -16601,8 +16771,35 @@
             "source_context": "Sent at age eight to an Indiana Quaker boarding institute in 1884, Zitkála-Šá later became a celebrated writer, violinist, and Indigenous civil-rights activist. **Class Discussion:** How did Zitkála-Šá turn the very English literacy taught by boarding schools into a weapon exposing assimilation cruelty across America?",
             "hinge_question": "How did Zitkála-Šá turn the very English literacy taught by boarding schools into a weapon exposing assimilation cruelty across America?"
           },
+          "studio_audio": "/audio/sources/american_west/lesson_12_sD.mp3",
+          "studio_voice_label": "Zitkála-Šá (Yankton Dakota) Reme…",
+          "target_stage": 3,
+          "evidential_move": "Testifies To Trauma Of Cultural Erasure",
+          "story_bridge": "Remembering her braids being sheared in 1884, Yankton Dakota writer Zitkála-Šá reveals the deep humiliation and grief inflicted behind boarding-school walls."
+        },
+        {
+          "id": "aw_l12_source_e",
+          "letter": "E",
+          "title": "Source E: Sections 1 and 5 of the Dawes General Allotment Act (8 February 1887)",
+          "text": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to any Indian located thereon as follows: To each head of a family, one-quarter of a section [160 acres]... And the Secretary of the Interior may negotiate with such Indian tribe for the purchase and release of such portions of its reservation not allotted as \"surplus\" for white settlement.",
+          "content": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to any Indian located thereon as follows: To each head of a family, one-quarter of a section [160 acres]... And the Secretary of the Interior may negotiate with such Indian tribe for the purchase and release of such portions of its reservation not allotted as \"surplus\" for white settlement.",
+          "provenance": "United States Statutes at Large, An Act to Provide for the Allotment of Lands in Severalty to Indians (Dawes Act), 8 February 1887 (24 Stat. 388, Public Domain).",
+          "citation": "US National Archives, Dawes Act (1887).",
+          "question_badge": "Statutory Consequence",
+          "question_type": "Statutory Consequence",
+          "question": "Why did the two mechanisms combined in Source E prove devastating to Indigenous nations between 1887 and 1900?",
+          "model_answer": "First, replacing communal tribal land with dry 160-acre individual plots forced families without tools or water into failed solo farming; second, selling unallotted reservation land as \"surplus\" stripped Native nations of roughly half their remaining 138 million acres within thirteen years.",
+          "context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887.",
+          "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887.",
+          "teacher_notes": {
+            "source_context": "Named after Massachusetts Senator Henry L. Dawes and signed by President Grover Cleveland in February 1887. **Class Discussion:** Why did white land speculators enthusiastically support eastern Christian reformers in passing Source E?",
+            "hinge_question": "Why did white land speculators enthusiastically support eastern Christian reformers in passing Source E?"
+          },
           "studio_audio": "/audio/sources/american_west/lesson_12_sE.mp3",
-          "studio_voice_label": "Zitkála-Šá (Yankton Dakota) Reme…"
+          "studio_voice_label": "Sections 1 and 5 of the Dawes Ge…",
+          "target_stage": 4,
+          "evidential_move": "Connects Allotment Law To Mass Land Loss",
+          "story_bridge": "Sections 1 and 5 of the 1887 Dawes Act split communal reservations into 160-acre dry plots while opening unallotted surplus lands for white sale."
         }
       ],
       "vocab": [
@@ -17407,7 +17604,7 @@
           },
           {
             "objective": "Analyse how reservation rules, Indian Agency Police, Courts of Indian Offences, and Carlisle boarding schools assaulted tribal identity.",
-            "primer": "Foreground Zitkála-Šá’s 1900 hair-cutting memoir (Source E) alongside Choate’s manipulated Tom Torlino photos (Source C).",
+            "primer": "Foreground Zitkála-Šá’s 1900 hair-cutting memoir (Source D) alongside Choate’s manipulated Tom Torlino photos (Source C).",
             "question": "Why did Indian agents issue rations directly to individual families instead of handing them to band chiefs?"
           },
           {
@@ -17447,8 +17644,8 @@
                 "phase": "Phase 4: Primary Voices B, C & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source E) against Choate’s Carlisle photos (Source C).",
-                "instruction": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source E) against Choate’s Carlisle photos (Source C)."
+                "activity": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source D) against Choate’s Carlisle photos (Source C).",
+                "instruction": "Cross-reference Sitting Bull (Source B) and Zitkála-Šá (Source D) against Choate’s Carlisle photos (Source C)."
               }
             ]
           },
@@ -17464,11 +17661,11 @@
                 "instruction": "Recall 1875/1883 herds, Agency Police, 1883 Indian Courts, and Carlisle School."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Statutory Source D (17 mins)",
+                "phase": "Phase 2: Stages 4–5 & Statutory Source E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Statute",
-                "activity": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source D).",
-                "instruction": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source D)."
+                "activity": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate Sections 1 & 5 of the 1887 Dawes Act (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -17506,8 +17703,8 @@
           "Source A": "Published in Frank Leslie’s Illustrated Newspaper on 3 June 1871, this engraving shows passengers firing rifles into buffalo herds from moving Kansas-Pacific train windows. Class Discussion: Why did railroad executives encourage buffalo slaughter along their tracks?",
           "Source B": "In August 1883 at Standing Rock, Sitting Bull confronted Senator Henry Dawes over broken amnesty promises, vanished buffalo, and hungry children. Class Discussion: How did this 1883 clash shape Senator Dawes’s belief that reservations must be broken into private farms?",
           "Source C": "Photographed by John N. Choate in 1882 and 1885 at Carlisle School, Navajo student Tom Torlino was posed with altered studio lighting to exaggerate assimilation. Class Discussion: What details in Source C were deliberately staged by Pratt and Choate to persuade Congressional funders?",
-          "Source D": "Enacted on 8 February 1887, the Dawes General Allotment Act replaced communal reservation title with 160-acre individual plots and opened \"surplus\" tribal land to white purchase. Class Discussion: How did the Dawes Act directly enable the 1889 and 1893 Oklahoma Land Runs?",
-          "Source E": "Published in the Atlantic Monthly in February 1900, Yankton Dakota writer Zitkála-Šá recalled being tied into a chair at age eight while boarding-school staff cut off her braids. Class Discussion: Why did publishing Source E in a major national magazine shock eastern readers who had praised boarding schools?"
+          "Source E": "Enacted on 8 February 1887, the Dawes General Allotment Act replaced communal reservation title with 160-acre individual plots and opened \"surplus\" tribal land to white purchase. Class Discussion: How did the Dawes Act directly enable the 1889 and 1893 Oklahoma Land Runs?",
+          "Source D": "Published in the Atlantic Monthly in February 1900, Yankton Dakota writer Zitkála-Šá recalled being tied into a chair at age eight while boarding-school staff cut off her braids. Class Discussion: Why did publishing Source D in a major national magazine shock eastern readers who had praised boarding schools?"
         }
       },
       "pair_share": {

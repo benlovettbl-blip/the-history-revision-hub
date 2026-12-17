@@ -133,7 +133,7 @@
       "voiceKey": "female_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l2_source_d"
+        "aw_l2_source_e"
       ],
       "matchImageSubstrings": [
         "l02_sB_california_forty_niners"
@@ -510,7 +510,7 @@
       "voiceKey": "male_historian",
       "tone": "standard",
       "matchSourceIds": [
-        "aw_l6_source_a"
+        "aw_l6_source_d"
       ],
       "matchImageSubstrings": [
         "l06_sB_black_cowboys_west"
@@ -1054,7 +1054,7 @@
       "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "aw_l11_source_a"
+        "aw_l11_source_c"
       ],
       "matchImageSubstrings": [
         "l11_sD_death_of_sitting_bull_1890"

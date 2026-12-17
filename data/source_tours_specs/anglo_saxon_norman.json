@@ -128,7 +128,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "asn_l2_source_c"
+        "asn_l2_source_b"
       ],
       "matchImageSubstrings": [
         "l02_src_a_bayeux_harold_oath.jpg"
@@ -210,7 +210,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "asn_l3_source_b"
+        "asn_l3_source_a"
       ],
       "matchImageSubstrings": [
         "l03_src_b_bayeux_shipbuilding_scene35.jpg"
@@ -292,7 +292,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "asn_l4_source_c"
+        "asn_l4_source_b"
       ],
       "matchImageSubstrings": [
         "l04_src_a_bayeux_harold_death.jpg"
@@ -944,7 +944,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "asn_l12_source_d"
+        "asn_l12_source_c"
       ],
       "matchImageSubstrings": [
         "l12_src_b_william_rufus_silver_penny.jpg"
