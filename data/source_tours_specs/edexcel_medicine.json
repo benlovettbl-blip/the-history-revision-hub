@@ -86,7 +86,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "med_l1_source_a"
+        "med_l1_source_c"
       ],
       "matchImageSubstrings": [
         "zodiac_man.jpg"
@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "med_l2_source_b"
+        "med_l2_source_d"
       ],
       "matchImageSubstrings": [
         "medieval_urine_chart.jpg"
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "med_l4_source_a"
+        "med_l4_source_c"
       ],
       "matchImageSubstrings": [
         "med_l1_4_s2_roger_frugardi_chirurgia_wellcome.jpg"
@@ -574,7 +574,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "med_l5_source_a"
+        "med_l5_source_b"
       ],
       "matchImageSubstrings": [
         "plague_ketham_bed.jpg"
@@ -696,7 +696,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "med_l6_source_c"
+        "med_l6_source_e"
       ],
       "matchImageSubstrings": [
         "med_l2_1_s4_hooke_micrographia_flea_1665_wellcome.jpg"
@@ -818,7 +818,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "med_l7_source_c"
+        "med_l7_source_e"
       ],
       "matchImageSubstrings": [
         "med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg"
@@ -1062,7 +1062,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "med_l9_source_a"
+        "med_l9_source_c"
       ],
       "matchImageSubstrings": [
         "harvey_de_motu_cordis_valves.jpg"
@@ -2787,7 +2787,7 @@
       ],
       "title": "British Vickers Machine-Gun Crew in PH Anti-Gas Helmets, Somme (July 1916)",
       "eyebrow": "PAPER 1 SOURCE TOUR • OFFICIAL WAR OFFICE PHOTOGRAPH",
-      "image": "/images/british_ph_gas_helmet.jpg",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
       "credit": "Lieutenant Ernest Brooks, Vickers machine-gun crew near Ovillers, Battle of the Somme (July 1916) • Imperial War Museums (IWM Q 3995, Public Domain)",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
@@ -3038,7 +3038,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "med_l25_source_c"
+        "med_l25_source_d"
       ],
       "matchImageSubstrings": [
         "med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg"
@@ -3282,7 +3282,7 @@
       "ctaLabel": "Examiner's Provenance Note",
       "matchSourceIds": [
         "med_l23_wb_source_b",
-        "med_l23_source_b"
+        "med_l23_source_c"
       ],
       "title": "Examiner's Provenance Note: RAMC Medical Officer at Second Ypres (22 April 1915)",
       "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
@@ -3361,7 +3361,7 @@
       "ctaLabel": "Examiner's Provenance Note",
       "matchSourceIds": [
         "med_l25_wb_source_b",
-        "med_l25_source_b"
+        "med_l25_source_c"
       ],
       "title": "Examiner's Provenance Note: Sir Robert Jones on the Thomas Splint (1917)",
       "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",

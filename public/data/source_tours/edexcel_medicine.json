@@ -97,7 +97,7 @@
         "question": "Why would an educated barber-surgeon or physician trust planetary tables rather than testing what actually healed a cut?"
       },
       "matchSourceIds": [
-        "med_l1_source_a"
+        "med_l1_source_c"
       ],
       "matchImageSubstrings": [
         "zodiac_man.jpg"
@@ -233,7 +233,7 @@
         "question": "What does this Venetian print reveal about why university doctors valued ancient texts over hands-on patient examination?"
       },
       "matchSourceIds": [
-        "med_l2_source_b"
+        "med_l2_source_d"
       ],
       "matchImageSubstrings": [
         "medieval_urine_chart.jpg"
@@ -505,7 +505,7 @@
         "question": "Why did medieval scribes frame practical skull surgery beneath biblical scenes rather than presenting medicine on its own?"
       },
       "matchSourceIds": [
-        "med_l4_source_a"
+        "med_l4_source_c"
       ],
       "matchImageSubstrings": [
         "med_l1_4_s2_roger_frugardi_chirurgia_wellcome.jpg"
@@ -641,7 +641,7 @@
         "question": "What does the contrast between taking a pulse and shielding his nose reveal about doctors’ fears during plague outbreaks?"
       },
       "matchSourceIds": [
-        "med_l5_source_a"
+        "med_l5_source_b"
       ],
       "matchImageSubstrings": [
         "plague_ketham_bed.jpg"
@@ -777,7 +777,7 @@
         "question": "Why did Hooke’s stunning engraving excite Royal Society gentleman-scholars long before it changed how ordinary apothecaries treated disease?"
       },
       "matchSourceIds": [
-        "med_l6_source_c"
+        "med_l6_source_e"
       ],
       "matchImageSubstrings": [
         "med_l2_1_s4_hooke_micrographia_flea_1665_wellcome.jpg"
@@ -913,7 +913,7 @@
         "question": "In this satirical painting, who is Steen mocking more harshly, and how should historians weigh that artistic bias?"
       },
       "matchSourceIds": [
-        "med_l7_source_c"
+        "med_l7_source_e"
       ],
       "matchImageSubstrings": [
         "med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg"
@@ -1185,7 +1185,7 @@
         "question": "Why could any reader test Harvey’s diagram on their own arm, yet many doctors still rejected his circulation theory?"
       },
       "matchSourceIds": [
-        "med_l9_source_a"
+        "med_l9_source_c"
       ],
       "matchImageSubstrings": [
         "harvey_de_motu_cordis_valves.jpg"
@@ -3104,7 +3104,7 @@
       ],
       "title": "British Vickers Machine-Gun Crew in PH Anti-Gas Helmets, Somme (July 1916)",
       "eyebrow": "PAPER 1 SOURCE TOUR • OFFICIAL WAR OFFICE PHOTOGRAPH",
-      "image": "/images/british_ph_gas_helmet.jpg",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
       "audio": "/audio/source_tours/med_l5_3_src.mp3",
       "credit": "Lieutenant Ernest Brooks, Vickers machine-gun crew near Ovillers, Battle of the Somme (July 1916) • Imperial War Museums (IWM Q 3995, Public Domain)",
       "durationSec": 39.1,
@@ -3373,7 +3373,7 @@
         "question": "Why could mobile X-ray vans transform individual operations at quiet sectors yet still leave thousands waiting during major battles?"
       },
       "matchSourceIds": [
-        "med_l25_source_c"
+        "med_l25_source_d"
       ],
       "matchImageSubstrings": [
         "med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg"
@@ -3644,7 +3644,7 @@
       },
       "matchSourceIds": [
         "med_l23_wb_source_b",
-        "med_l23_source_b"
+        "med_l23_source_c"
       ],
       "title": "Examiner's Provenance Note: RAMC Medical Officer at Second Ypres (22 April 1915)",
       "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
@@ -3727,7 +3727,7 @@
       },
       "matchSourceIds": [
         "med_l25_wb_source_b",
-        "med_l25_source_b"
+        "med_l25_source_c"
       ],
       "title": "Examiner's Provenance Note: Sir Robert Jones on the Thomas Splint (1917)",
       "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",

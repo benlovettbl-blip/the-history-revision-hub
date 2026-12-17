@@ -162,27 +162,6 @@
       "badge": "Henry Oldenburg",
       "updatedAt": "2026-11-23T23:04:31.583Z"
     },
-    "lesson_2_2_sB": {
-      "hash": "c064a5eedf5ecb58",
-      "bytes": 149420,
-      "voiceKey": "male_historian",
-      "badge": "Thomas Sydenham on Treating Mala…",
-      "updatedAt": "2026-11-30T07:48:21.616Z"
-    },
-    "lesson_2_2_sC": {
-      "hash": "a35c410b53db1a9f",
-      "bytes": 155756,
-      "voiceKey": "male_historian",
-      "badge": "Thomas Sydenham on the \"Cool Reg…",
-      "updatedAt": "2026-11-30T07:48:22.137Z"
-    },
-    "lesson_2_2_sD": {
-      "hash": "4214ac2061cf326e",
-      "bytes": 168044,
-      "voiceKey": "male_historian",
-      "badge": "Thomas Sydenham (1676)",
-      "updatedAt": "2026-11-30T07:48:22.685Z"
-    },
     "lesson_2_3_sB": {
       "hash": "89cd595da1a91cb5",
       "bytes": 165068,
@@ -707,6 +686,27 @@
       "voiceKey": "female_historian",
       "badge": "From a Memoir of a FANY Ambulanc…",
       "updatedAt": "2026-12-12T22:16:17.782Z"
+    },
+    "lesson_2_2_sA": {
+      "hash": "c064a5eedf5ecb58",
+      "bytes": 149420,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Sydenham on Treating Mala…",
+      "updatedAt": "2026-11-30T07:48:21.616Z"
+    },
+    "lesson_2_2_sB": {
+      "hash": "a35c410b53db1a9f",
+      "bytes": 155756,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Sydenham on the \"Cool Reg…",
+      "updatedAt": "2026-11-30T07:48:22.137Z"
+    },
+    "lesson_2_2_sD": {
+      "hash": "4214ac2061cf326e",
+      "bytes": 168044,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Sydenham (1676)",
+      "updatedAt": "2026-11-30T07:48:22.685Z"
     }
   }
 }
