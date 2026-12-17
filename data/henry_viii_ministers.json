@@ -521,7 +521,8 @@
           "isReversed": true,
           "image": "/images/henry_viii_ministers/l01_b3_henry_viii_walker_full_length.jpg",
           "image_alt": "Full-length sixteenth-century Tudor oil portrait after Hans Holbein showing King Henry VIII standing legs astride in jewelled cloth of gold and white fur",
-          "caption": "Full-length Tudor portrait of King Henry VIII after Hans Holbein, projecting towering physical majesty and courtly magnificence (Walker Art Gallery, Public Domain)."
+          "caption": "Full-length Tudor portrait of King Henry VIII after Hans Holbein, projecting towering physical majesty and courtly magnificence (Walker Art Gallery, Public Domain).",
+          "pair_bridge": "Venetian envoy's eye-witness report vs Holbein's humanist scholar"
         },
         {
           "stage": 5,
@@ -718,7 +719,10 @@
           "text": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto him the said room and wages of sixteen pence the day.",
           "content": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto him the said room and wages of sixteen pence the day.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_1_sA.mp3",
-          "studio_voice_label": "Signed Wage Petition of Black Ro…"
+          "studio_voice_label": "Signed Wage Petition of Black Ro…",
+          "target_stage": 1,
+          "evidential_move": "Documents Outsider Access To Royal Patronage",
+          "story_bridge": "Trumpeter John Blanke's signed 1509 petition confirms how skilled Black musicians operated inside the Tudor household and sought direct royal favour."
         },
         {
           "id": "h8m_l1_source_b",
@@ -741,7 +745,10 @@
           "text": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours.",
           "content": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_1_sB.mp3",
-          "studio_voice_label": "Shire Quarter Sessions Complaint…"
+          "studio_voice_label": "Shire Quarter Sessions Complaint…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Local Bias Among Gentry JPs",
+          "story_bridge": "Because the Crown relied on unpaid landowners as Justices of the Peace, villagers struggled for fair justice when landlords fenced commons."
         },
         {
           "id": "h8m_l1_source_c",
@@ -763,7 +770,10 @@
           "image": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
           "src": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
           "image_alt": "Sixteenth-century English woodcut from Stephen Hawes showing Henry VIII and Catherine of Aragon crowned beneath heraldic Tudor rose and Spanish pomegranate badges",
-          "caption": "Sixteenth-century coronation woodcut of Henry VIII and Catherine of Aragon uniting the Tudor rose and Spanish pomegranate (Stephen Hawes, 1509, Public Domain)."
+          "caption": "Sixteenth-century coronation woodcut of Henry VIII and Catherine of Aragon uniting the Tudor rose and Spanish pomegranate (Stephen Hawes, 1509, Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Projects Dynastic Union Through Royal Imagery",
+          "story_bridge": "Celebrating Henry's June 1509 marriage and coronation, this Tudor woodcut paired the English rose with Catherine's Spanish pomegranate to promise harmony."
         },
         {
           "id": "h8m_l1_source_d",
@@ -786,7 +796,10 @@
           "text": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord, and jousts marvellously.",
           "content": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord, and jousts marvellously.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_1_sD.mp3",
-          "studio_voice_label": "Venetian Ambassador Piero Pasqua…"
+          "studio_voice_label": "Venetian Ambassador Piero Pasqua…",
+          "target_stage": 4,
+          "evidential_move": "Corroborates Renaissance Vigour Through Foreign Eyes",
+          "story_bridge": "Reporting privately to Venice in 1515, Pasqualigo confirms young Henry's genuine athletic energy, musical talent, and fluent courtly learning."
         },
         {
           "id": "h8m_l1_source_e",
@@ -808,7 +821,10 @@
           "image": "/images/henry_viii_ministers/l01_src_c_erasmus_holbein_1523.jpg",
           "src": "/images/henry_viii_ministers/l01_src_c_erasmus_holbein_1523.jpg",
           "image_alt": "Oil portrait by Hans Holbein the Younger showing Dutch Renaissance humanist scholar Desiderius Erasmus writing in Latin at a desk beside a classical pilaster",
-          "caption": "Hans Holbein the Younger, Portrait of Desiderius Erasmus of Rotterdam (1523), whose friend Lord Mountjoy hailed Henry’s 1509 accession as a golden age (Public Domain)."
+          "caption": "Hans Holbein the Younger, Portrait of Desiderius Erasmus of Rotterdam (1523), whose friend Lord Mountjoy hailed Henry’s 1509 accession as a golden age (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Illustrates Humanist Hopes For New Reign",
+          "story_bridge": "Holbein's portrait of Erasmus reflects the international Renaissance scholarship that Tudor humanists hoped young Henry VIII would champion in England."
         }
       ],
       "vocab": [
@@ -1800,7 +1816,8 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
           "image_alt": "Nineteenth-century architectural watercolour by E. J. Woods showing the panelled Tudor ceiling and mullioned windows of the Court of Star Chamber at Westminster",
-          "caption": "Interior of the historic Court of Star Chamber at the Palace of Westminster, expanded under Lord Chancellor Wolsey to hear twelve times more cases per year (Yale Center for British Art, CC0)."
+          "caption": "Interior of the historic Court of Star Chamber at the Palace of Westminster, expanded under Lord Chancellor Wolsey to hear twelve times more cases per year (Yale Center for British Art, CC0).",
+          "pair_bridge": "Aristocratic verse satire vs village widow's petition"
         },
         {
           "stage": 4,
@@ -1865,7 +1882,8 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/l02_b5_lavenham_little_hall_suffolk.jpg",
           "image_alt": "Fifteenth-century timber-framed Tudor wool clothier’s hall (Little Hall) facing the historic market place at Lavenham in Suffolk",
-          "caption": "Fifteenth-century timber-framed clothier’s hall (Little Hall) in Lavenham Market Place, Suffolk, epicentre of the May 1525 resistance against the Amicable Grant (CC BY-SA 2.0)."
+          "caption": "Fifteenth-century timber-framed clothier’s hall (Little Hall) in Lavenham Market Place, Suffolk, epicentre of the May 1525 resistance against the Amicable Grant (CC BY-SA 2.0).",
+          "pair_bridge": "European battle map vs Lavenham weavers' protest"
         }
       ],
       "workbook_stages": [
@@ -2025,24 +2043,27 @@
         {
           "id": "h8m_l2_source_a",
           "letter": "A",
-          "title": "Source A: Reference Map — England, the 1525 Amicable Grant & Wolsey’s Europe",
+          "title": "Source A: Cardinal Wolsey’s Terracotta Coat of Arms at Hampton Court Palace",
           "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How does Source A illustrate the direct link between European events at Pavia and domestic unrest in Suffolk in 1525?",
-          "model_answer": "Source A shows how Charles V’s victory at Pavia in northern Italy (Pin 3) tempted Henry to invade France immediately, forcing Wolsey to demand the unparliamentary Amicable Grant that triggered resistance in cloth-making Suffolk (Pin 1).",
-          "context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign.",
-          "source_context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign.",
+          "provenance": "Glazed Renaissance terracotta heraldic roundel commissioned by Cardinal Wolsey for Hampton Court Palace (c1515–25).",
+          "citation": "Glazed Renaissance terracotta heraldic roundel commissioned by Cardinal Wolsey for Hampton Court Palace (c1515–25).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What can you infer from Source A about why English nobles resented Cardinal Wolsey?",
+          "model_answer": "Source A shows Wolsey displaying his personal coat of arms and scarlet cardinal’s hat like a royal prince across Hampton Court, provoking hereditary dukes who despised a butcher’s son outshining ancient noble houses.",
+          "context": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy.",
+          "source_context": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy.",
           "teacher_notes": {
-            "source_context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign. **Class Discussion:** Could Wolsey’s domestic reforms have succeeded brilliantly if Henry had not demanded constant war in France?",
-            "class_discussion": "Could Wolsey’s domestic reforms have succeeded brilliantly if Henry had not demanded constant war in France?"
+            "source_context": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy. **Class Discussion:** Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?",
+            "class_discussion": "Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?"
           },
-          "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
-          "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
-          "image_alt": "Natural Earth d3-geo historical map showing England, Lavenham in Suffolk (1525 Amicable Grant), Calais and the Field of the Cloth of Gold (1520), Pavia (1525), and Rome (1527)",
-          "caption": "Reference Map: England, Suffolk’s 1525 Amicable Grant resistance, and the European battlegrounds that drove Wolsey’s tax demands (Hub Cartographic IP / Natural Earth)."
+          "image": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
+          "src": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
+          "image_alt": "Restored sixteenth-century glazed terracotta plaque at Hampton Court Palace displaying Cardinal Thomas Wolsey’s coat of arms surmounted by a wide-tasselled scarlet cardinal’s hat and Latin motto DOMINVS MICHI ADIVTOR",
+          "caption": "Cardinal Wolsey’s terracotta coat of arms and scarlet cardinal’s hat mounted at Hampton Court Palace with his motto Dominus Mihi Adiutor (‘The Lord is my helper’, CC BY-SA 2.0).",
+          "target_stage": 1,
+          "evidential_move": "Displays Princely Ambition Fueling Noble Envy",
+          "story_bridge": "Mounting his personal coat of arms across Hampton Court shows how Wolsey's colossal wealth provoked resentment among ancient noble houses."
         },
         {
           "id": "h8m_l2_source_b",
@@ -2065,7 +2086,10 @@
           "text": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and with pride!",
           "content": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and with pride!",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_2_sB.mp3",
-          "studio_voice_label": "Poet John Skelton’s Satire Why C…"
+          "studio_voice_label": "Poet John Skelton’s Satire Why C…",
+          "target_stage": 3,
+          "evidential_move": "Satirises Arrogant Authority In Star Chamber",
+          "story_bridge": "Backed by Wolsey's aristocratic rivals, Skelton's biting 1522 verse captures noble anger at a butcher's son humbling elites in Star Chamber."
         },
         {
           "id": "h8m_l2_source_c",
@@ -2088,29 +2112,35 @@
           "text": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their cattle-grazing and beg their bread.",
           "content": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their cattle-grazing and beg their bread.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_2_sC.mp3",
-          "studio_voice_label": "Village Widow’s Star Chamber Pet…"
+          "studio_voice_label": "Village Widow’s Star Chamber Pet…",
+          "target_stage": 3,
+          "evidential_move": "Reveals Village Reliance On Equity Justice",
+          "story_bridge": "Widow Joan Warde's petition shows why poorer villagers turned eagerly to Wolsey's Star Chamber and enclosure commissioners against greedy gentry landlords."
         },
         {
           "id": "h8m_l2_source_d",
           "letter": "D",
-          "title": "Source D: Cardinal Wolsey’s Terracotta Coat of Arms at Hampton Court Palace",
+          "title": "Source D: Reference Map — England, the 1525 Amicable Grant & Wolsey’s Europe",
           "type": "visual",
-          "provenance": "Glazed Renaissance terracotta heraldic roundel commissioned by Cardinal Wolsey for Hampton Court Palace (c1515–25).",
-          "citation": "Glazed Renaissance terracotta heraldic roundel commissioned by Cardinal Wolsey for Hampton Court Palace (c1515–25).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What can you infer from Source D about why English nobles resented Cardinal Wolsey?",
-          "model_answer": "Source D shows Wolsey displaying his personal coat of arms and scarlet cardinal’s hat like a royal prince across Hampton Court, provoking hereditary dukes who despised a butcher’s son outshining ancient noble houses.",
-          "context": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy.",
-          "source_context": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy.",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+          "citation": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does Source D illustrate the direct link between European events at Pavia and domestic unrest in Suffolk in 1525?",
+          "model_answer": "Source D shows how Charles V’s victory at Pavia in northern Italy (Pin 3) tempted Henry to invade France immediately, forcing Wolsey to demand the unparliamentary Amicable Grant that triggered resistance in cloth-making Suffolk (Pin 1).",
+          "context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign.",
+          "source_context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign.",
           "teacher_notes": {
-            "source_context": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy. **Class Discussion:** Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?",
-            "class_discussion": "Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?"
+            "source_context": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign. **Class Discussion:** Could Wolsey’s domestic reforms have succeeded brilliantly if Henry had not demanded constant war in France?",
+            "class_discussion": "Could Wolsey’s domestic reforms have succeeded brilliantly if Henry had not demanded constant war in France?"
           },
-          "image": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
-          "src": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
-          "image_alt": "Restored sixteenth-century glazed terracotta plaque at Hampton Court Palace displaying Cardinal Thomas Wolsey’s coat of arms surmounted by a wide-tasselled scarlet cardinal’s hat and Latin motto DOMINVS MICHI ADIVTOR",
-          "caption": "Cardinal Wolsey’s terracotta coat of arms and scarlet cardinal’s hat mounted at Hampton Court Palace with his motto Dominus Mihi Adiutor (‘The Lord is my helper’, CC BY-SA 2.0)."
+          "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+          "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
+          "image_alt": "Natural Earth d3-geo historical map showing England, Lavenham in Suffolk (1525 Amicable Grant), Calais and the Field of the Cloth of Gold (1520), Pavia (1525), and Rome (1527)",
+          "caption": "Reference Map: England, Suffolk’s 1525 Amicable Grant resistance, and the European battlegrounds that drove Wolsey’s tax demands (Hub Cartographic IP / Natural Earth).",
+          "target_stage": 5,
+          "evidential_move": "Links Italian Victory To Suffolk Tax Revolt",
+          "story_bridge": "Tracing Pavia in Italy to Lavenham in Suffolk shows how Henry's urge to invade France triggered the 1525 Amicable Grant crisis."
         },
         {
           "id": "h8m_l2_source_e",
@@ -2133,7 +2163,10 @@
           "text": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name is Poverty; for he and his cousin Necessity have brought us to this doing!’",
           "content": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name is Poverty; for he and his cousin Necessity have brought us to this doing!’",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_2_sE.mp3",
-          "studio_voice_label": "Voices of Lavenham Clothworkers…"
+          "studio_voice_label": "Voices of Lavenham Clothworkers…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Economic Desperation Behind Weavers' Protest",
+          "story_bridge": "Aged weaver John Grene's reply to Norfolk proves the Lavenham gathering stemmed from unemployment and poverty rather than disloyalty to Henry."
         }
       ],
       "vocab": [
@@ -2804,10 +2837,10 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
         "source_context": {
-          "Source A": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy. Class Discussion: Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?",
+          "Source D": "After 1525, Wolsey prudently gifted Hampton Court Palace to Henry VIII in an unsuccessful bid to soothe growing royal envy. Class Discussion: Was Wolsey’s palatial wealth mere personal vanity, or did Henry VIII expect his Chief Minister to dazzle foreign ambassadors?",
           "Source B": "Skelton wrote under the patronage of the Howard family (Dukes of Norfolk), Wolsey’s fiercest aristocratic rivals on the Council. Class Discussion: How does knowing Skelton’s Howard family links affect how we judge his attack on Star Chamber?",
           "Source C": "Moved by their plight, the Dukes of Norfolk and Suffolk pleaded for mercy on the clothworkers’ behalf, and Henry pardoned the ring-leaders in Star Chamber. Class Discussion: Why did calling ‘Poverty’ their captain make it politically impossible for Henry VIII to crush the Suffolk crowd by force?",
-          "Source D": "Under the 1517 commission, Wolsey ordered landlords who had enclosed arable land since 1488 without licence to pull down their hedges within forty days. Class Discussion: Why did helping widows like Joan Warde ultimately weaken Wolsey politically when he later needed gentry support in 1529?",
+          "Source A": "Under the 1517 commission, Wolsey ordered landlords who had enclosed arable land since 1488 without licence to pull down their hedges within forty days. Class Discussion: Why did helping widows like Joan Warde ultimately weaken Wolsey politically when he later needed gentry support in 1529?",
           "Source E": "Foreign war was the single biggest driver of domestic taxation throughout Henry VIII’s early reign. Class Discussion: Could Wolsey’s domestic reforms have succeeded brilliantly if Henry had not demanded constant war in France?"
         }
       },
@@ -3157,7 +3190,8 @@
           "isReversed": true,
           "image": "/images/henry_viii_ministers/l03_b4_emperor_charles_v_titian.jpg",
           "image_alt": "Full-length Renaissance portrait by Titian showing Hapsburg Emperor Charles V standing in silver-embroidered doublet with his hunting hound",
-          "caption": "Titian’s portrait of Habsburg Emperor Charles V (1533), nephew of Catherine of Aragon and master of Spain, the Netherlands, and the Holy Roman Empire (Museo del Prado, Public Domain)."
+          "caption": "Titian’s portrait of Habsburg Emperor Charles V (1533), nephew of Catherine of Aragon and master of Spain, the Netherlands, and the Holy Roman Empire (Museo del Prado, Public Domain).",
+          "pair_bridge": "Mutinous Somme infantry vs Charles V's Pavia triumph"
         },
         {
           "stage": 5,
@@ -3383,7 +3417,10 @@
           "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
           "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg",
           "image_alt": "Natural Earth d3-geo historical map of Western Europe showing Tudor England, Valois France, Habsburg Spain and the Holy Roman Empire, Field of the Cloth of Gold, Pavia, and Rome",
-          "caption": "Reference Map: Tudor England’s strategic dilemma between Valois France and Emperor Charles V’s Habsburg territories (Hub Cartographic IP / Natural Earth)."
+          "caption": "Reference Map: Tudor England’s strategic dilemma between Valois France and Emperor Charles V’s Habsburg territories (Hub Cartographic IP / Natural Earth).",
+          "target_stage": 1,
+          "evidential_move": "Maps England's Strategic Disadvantage Against Rivals",
+          "story_bridge": "Looking at Charles V's vast lands encircling France clarifies why England lacked the population and wealth to dominate Europe alone."
         },
         {
           "id": "h8m_l3_source_b",
@@ -3406,7 +3443,10 @@
           "text": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league concluded in his capital.",
           "content": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league concluded in his capital.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_3_sB.mp3",
-          "studio_voice_label": "Venetian Ambassador Sebastian Gi…"
+          "studio_voice_label": "Venetian Ambassador Sebastian Gi…",
+          "target_stage": 2,
+          "evidential_move": "Distinguishes Ministerial Labour From Royal Glory",
+          "story_bridge": "Venetian envoy Giustinian captures how Wolsey shouldered every gruelling negotiation of the 1518 Treaty of London while reserving European prestige for Henry."
         },
         {
           "id": "h8m_l3_source_c",
@@ -3429,7 +3469,10 @@
           "text": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France.",
           "content": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_3_sC.mp3",
-          "studio_voice_label": "Freezing English Foot-Soldiers R…"
+          "studio_voice_label": "Freezing English Foot-Soldiers R…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Harsh Limits Of Continental Campaigns",
+          "story_bridge": "Accounts of freezing, unpaid foot-soldiers mutinying on the Somme in 1523 reveal why Suffolk's costly Habsburg-allied invasions achieved little."
         },
         {
           "id": "h8m_l3_source_d",
@@ -3451,7 +3494,10 @@
           "image": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
           "src": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
           "image_alt": "Sixteenth-century oil panel in the Royal Armouries Leeds depicting Imperial pike squares and arquebusiers routing French knights outside walled Pavia in February 1525",
-          "caption": "Contemporary painting of The Battle of Pavia, 24 February 1525, where Charles V’s Imperial army captured King Francis I (Royal Armouries, Leeds, Public Domain)."
+          "caption": "Contemporary painting of The Battle of Pavia, 24 February 1525, where Charles V’s Imperial army captured King Francis I (Royal Armouries, Leeds, Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Marks Collapse Of English Bargaining Leverage",
+          "story_bridge": "Charles V's stunning 1525 victory at Pavia without English help left Henry unrewarded and shattered Wolsey's plan to exploit Habsburg alliance."
         },
         {
           "id": "h8m_l3_source_e",
@@ -3474,7 +3520,10 @@
           "text": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen.",
           "content": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_3_sE.mp3",
-          "studio_voice_label": "Cloth-Spinners’ Distress During…"
+          "studio_voice_label": "Cloth-Spinners’ Distress During…",
+          "target_stage": 5,
+          "evidential_move": "Demonstrates Economic Vulnerability To Trade Embargo",
+          "story_bridge": "Reports of weeping southern spinners prove why shutting Antwerp's cloth markets forced Wolsey into an embarrassing 1528 truce with Charles V."
         }
       ],
       "vocab": [
@@ -4543,7 +4592,8 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
           "image_alt": "Sixteenth-century English oil portrait of Cardinal Thomas Wolsey in profile wearing scarlet cardinal’s robes and cap",
-          "caption": "Sixteenth-century portrait of Cardinal Thomas Wolsey (National Trust, Blickling Hall, Public Domain), stripped of Lord Chancellorship in October 1529 and dying on his way south at Leicester Abbey in November 1530."
+          "caption": "Sixteenth-century portrait of Cardinal Thomas Wolsey (National Trust, Blickling Hall, Public Domain), stripped of Lord Chancellorship in October 1529 and dying on his way south at Leicester Abbey in November 1530.",
+          "pair_bridge": "Boleyn family seat vs Wolsey's final reckoning"
         }
       ],
       "workbook_stages": [
@@ -4701,8 +4751,8 @@
       },
       "sources": [
         {
-          "id": "h8m_l4_source_d",
-          "letter": "D",
+          "id": "h8m_l4_source_a",
+          "letter": "A",
           "title": "Source A: Anglo-Flemish Portrait of Queen Catherine of Aragon (c1525)",
           "type": "visual",
           "provenance": "Unknown Anglo-Flemish court painter, Queen Catherine of Aragon, oil on panel, c1525 (National Portrait Gallery, London, NPG 163).",
@@ -4720,34 +4770,15 @@
           "image": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
           "src": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
           "image_alt": "Circa 1525 oil panel portrait of Queen Catherine of Aragon wearing an English gable hood, pearl cross necklace, and gold-trimmed gown",
-          "caption": "Portrait of Queen Catherine of Aragon (c1525, National Portrait Gallery NPG 163, Public Domain), painted around age forty as Henry began doubting the succession."
+          "caption": "Portrait of Queen Catherine of Aragon (c1525, National Portrait Gallery NPG 163, Public Domain), painted around age forty as Henry began doubting the succession.",
+          "target_stage": 1,
+          "evidential_move": "Anchors Habsburg Royal Pride In Crisis",
+          "story_bridge": "Painted around age forty as Tudor succession worries deepened, Catherine's portrait reflects the Spanish royal lineage backing her resolute stand."
         },
         {
           "id": "h8m_l4_source_b",
           "letter": "B",
-          "title": "Source B: Moated Tudor Residence of the Boleyns at Hever Castle, Kent",
-          "type": "visual",
-          "provenance": "Thirteenth- and fifteenth-century moated manor house of the Boleyn family at Hever, Kent.",
-          "citation": "Thirteenth- and fifteenth-century moated manor house of the Boleyn family at Hever, Kent.",
-          "question_badge": "Source Context",
-          "question_type": "Source Context",
-          "question": "How did the Boleyn family network based at Hever (Source B) accelerate Cardinal Wolsey’s downfall in 1529?",
-          "model_answer": "Allied through marriage to Anne’s powerful uncle Thomas Howard, 3rd Duke of Norfolk, the Boleyns kept Henry away from Wolsey during the autumn 1529 Grafton progress and convinced Henry that only removing the Cardinal would unlock the marriage.",
-          "context": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence.",
-          "source_context": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence.",
-          "teacher_notes": {
-            "source_context": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence. **Class Discussion:** Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?",
-            "class_discussion": "Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?"
-          },
-          "image": "/images/henry_viii_ministers/l04_src_b_hever_castle_kent.jpg",
-          "src": "/images/henry_viii_ministers/l04_src_b_hever_castle_kent.jpg",
-          "image_alt": "Moated stone gatehouse and Tudor battlements of Hever Castle in Kent, childhood family seat of Anne Boleyn and Thomas Boleyn",
-          "caption": "Hever Castle in Kent, family seat of Sir Thomas Boleyn and Anne Boleyn, where Henry VIII rode to court Anne during the late 1520s (CC BY-SA 2.0)."
-        },
-        {
-          "id": "h8m_l4_source_c",
-          "letter": "C",
-          "title": "Source C: Ordinary London Women Cheer Queen Catherine & Jeer Anne Boleyn (1529–30)",
+          "title": "Source B: Ordinary London Women Cheer Queen Catherine & Jeer Anne Boleyn (1529–30)",
           "type": "text",
           "provenance": "Adapted from dispatches of Imperial Ambassador Eustace Chapuys to Emperor Charles V reporting popular mood in London (autumn 1529–30).",
           "citation": "Adapted from dispatches of Imperial Ambassador Eustace Chapuys to Emperor Charles V reporting popular mood in London (autumn 1529–30).",
@@ -4764,20 +4795,23 @@
           "quote": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary.",
           "text": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary.",
           "content": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sC.mp3",
-          "studio_voice_label": "Ordinary London Women Cheer Quee…"
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sB.mp3",
+          "studio_voice_label": "Ordinary London Women Cheer Quee…",
+          "target_stage": 3,
+          "evidential_move": "Captures Popular Female Sympathy For Catherine",
+          "story_bridge": "Street cries praising Queen Catherine while mocking Anne Boleyn show how fiercely ordinary London women opposed the King's Great Matter."
         },
         {
-          "id": "h8m_l4_source_a",
-          "letter": "A",
-          "title": "Source D: Queen Catherine of Aragon’s Speech Kneeling Before Henry at Blackfriars (21 June 1529)",
+          "id": "h8m_l4_source_c",
+          "letter": "C",
+          "title": "Source C: Queen Catherine of Aragon’s Speech Kneeling Before Henry at Blackfriars (21 June 1529)",
           "type": "text",
           "provenance": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey (describing 21 June 1529 at Blackfriars).",
           "citation": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey (describing 21 June 1529 at Blackfriars).",
           "question_badge": "Female Royal Testimony",
           "question_type": "Female Royal Testimony",
-          "question": "Why was Catherine of Aragon’s courtroom speech in Source A so damaging to Henry’s annulment case?",
-          "model_answer": "Source A shows Catherine demolishing Henry’s Leviticus claim publicly by swearing before God—and reminding Henry personally—that she had been a virgin when they married, winning deep public sympathy while appealing the case legally to Rome.",
+          "question": "Why was Catherine of Aragon’s courtroom speech in Source C so damaging to Henry’s annulment case?",
+          "model_answer": "Source C shows Catherine demolishing Henry’s Leviticus claim publicly by swearing before God—and reminding Henry personally—that she had been a virgin when they married, winning deep public sympathy while appealing the case legally to Rome.",
           "context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled.",
           "source_context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled.",
           "teacher_notes": {
@@ -4787,8 +4821,36 @@
           "quote": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
           "text": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
           "content": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sA.mp3",
-          "studio_voice_label": "Queen Catherine of Aragon’s Spee…"
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sC.mp3",
+          "studio_voice_label": "Queen Catherine of Aragon’s Spee…",
+          "target_stage": 4,
+          "evidential_move": "Demonstrates Tactical Brilliance At Blackfriars Court",
+          "story_bridge": "Kneeling publicly before Henry in June 1529, Catherine shredded his legal case on moral grounds before appealing directly to Rome."
+        },
+        {
+          "id": "h8m_l4_source_d",
+          "letter": "D",
+          "title": "Source D: Moated Tudor Residence of the Boleyns at Hever Castle, Kent",
+          "type": "visual",
+          "provenance": "Thirteenth- and fifteenth-century moated manor house of the Boleyn family at Hever, Kent.",
+          "citation": "Thirteenth- and fifteenth-century moated manor house of the Boleyn family at Hever, Kent.",
+          "question_badge": "Source Context",
+          "question_type": "Source Context",
+          "question": "How did the Boleyn family network based at Hever (Source D) accelerate Cardinal Wolsey’s downfall in 1529?",
+          "model_answer": "Allied through marriage to Anne’s powerful uncle Thomas Howard, 3rd Duke of Norfolk, the Boleyns kept Henry away from Wolsey during the autumn 1529 Grafton progress and convinced Henry that only removing the Cardinal would unlock the marriage.",
+          "context": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence.",
+          "source_context": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence.",
+          "teacher_notes": {
+            "source_context": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence. **Class Discussion:** Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?",
+            "class_discussion": "Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?"
+          },
+          "image": "/images/henry_viii_ministers/l04_src_b_hever_castle_kent.jpg",
+          "src": "/images/henry_viii_ministers/l04_src_b_hever_castle_kent.jpg",
+          "image_alt": "Moated stone gatehouse and Tudor battlements of Hever Castle in Kent, childhood family seat of Anne Boleyn and Thomas Boleyn",
+          "caption": "Hever Castle in Kent, family seat of Sir Thomas Boleyn and Anne Boleyn, where Henry VIII rode to court Anne during the late 1520s (CC BY-SA 2.0).",
+          "target_stage": 5,
+          "evidential_move": "Locates Boleyn Faction Driving Wolsey's Ruin",
+          "story_bridge": "Hever Castle stood at the heart of the Boleyn and Howard alliance that locked Wolsey out of Henry's presence in autumn 1529."
         },
         {
           "id": "h8m_l4_source_e",
@@ -4811,7 +4873,10 @@
           "text": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any part of his will or appetite, he will put the loss of one half of his realm in danger.",
           "content": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any part of his will or appetite, he will put the loss of one half of his realm in danger.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sE.mp3",
-          "studio_voice_label": "Dying Cardinal Wolsey’s Final Wo…"
+          "studio_voice_label": "Dying Cardinal Wolsey’s Final Wo…",
+          "target_stage": 5,
+          "evidential_move": "Reveals Absolute Vulnerability Beneath Ministerial Power",
+          "story_bridge": "Dying at Leicester Abbey in November 1530, broken Cardinal Wolsey summed up how fifteen years of service vanished once royal will turned."
         }
       ],
       "vocab": [
@@ -5651,9 +5716,9 @@
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
         "source_context": {
           "Source A": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled. Class Discussion: Why did Catherine refuse Wolsey’s quiet plea to enter a comfortable nunnery even though it would have spared her years of isolation?",
-          "Source B": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence. Class Discussion: Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?",
-          "Source C": "Even while checking Chapuys’s pro-Catherine bias, English chronicler Edward Hall independently recorded widespread female sympathy for Catherine. Class Discussion: Why should historians treat Chapuys’s dispatches carefully for bias while cross-referencing them against English chronicles?",
-          "Source D": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm. Class Discussion: Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?",
+          "Source D": "When Wolsey rode to Grafton in September 1529 for his final meeting with Henry, Anne Boleyn dined privately with the King to ensure Wolsey never regained influence. Class Discussion: Could the Boleyn and Norfolk faction have toppled Wolsey in 1529 if Blackfriars had succeeded instead of failing?",
+          "Source B": "Even while checking Chapuys’s pro-Catherine bias, English chronicler Edward Hall independently recorded widespread female sympathy for Catherine. Class Discussion: Why should historians treat Chapuys’s dispatches carefully for bias while cross-referencing them against English chronicles?",
+          "Source C": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm. Class Discussion: Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?",
           "Source E": "Dying naturally at Leicester Abbey on 29 November 1530 spared Wolsey almost certain trial and execution in London. Class Discussion: How far did Wolsey’s warning to Master Kingston accurately predict what would happen across the 1530s under Cromwell?"
         }
       },
@@ -6014,7 +6079,8 @@
             "title": "How Cromwell Solved the Annulment (1532–33)",
             "placement": "stage",
             "prose_hash": "f9bfcde230a1"
-          }
+          },
+          "pair_bridge": "Dunstable annulment map vs Cheapside coronation silence"
         },
         {
           "stage": 4,
@@ -6212,36 +6278,13 @@
         {
           "id": "h8m_l5_source_a",
           "letter": "A",
-          "title": "Source A: Londoners’ Frosty Silence at Queen Anne Boleyn’s Coronation Procession (June 1533)",
-          "type": "text",
-          "provenance": "Synthesised from eyewitness coronation descriptions by chronicler Edward Hall and Imperial envoy Eustace Chapuys (1 June 1533).",
-          "citation": "Synthesised from eyewitness coronation descriptions by chronicler Edward Hall and Imperial envoy Eustace Chapuys (1 June 1533).",
-          "question_badge": "Popular Perspective",
-          "question_type": "Popular Perspective",
-          "question": "What challenge facing Henry and Cromwell in summer 1533 does Source A highlight?",
-          "model_answer": "Source A shows that while Cromwell’s statutes could legalise Anne Boleyn’s marriage in Westminster, they could not automatically win popular affection on London’s streets, meaning the regime soon needed oaths and treason laws to enforce loyalty.",
-          "context": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth.",
-          "source_context": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth.",
-          "teacher_notes": {
-            "source_context": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth. **Class Discussion:** How did the birth of a girl (Princess Elizabeth) in September 1533 immediately raise the stakes for both Anne Boleyn and Cromwell?",
-            "class_discussion": "How did the birth of a girl (Princess Elizabeth) in September 1533 immediately raise the stakes for both Anne Boleyn and Cromwell?"
-          },
-          "quote": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
-          "text": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
-          "content": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sA.mp3",
-          "studio_voice_label": "Londoners’ Frosty Silence at Que…"
-        },
-        {
-          "id": "h8m_l5_source_b",
-          "letter": "B",
-          "title": "Source B: Portrait of Charles Brandon, 1st Duke of Suffolk (c1530)",
+          "title": "Source A: Portrait of Charles Brandon, 1st Duke of Suffolk (c1530)",
           "type": "visual",
           "provenance": "Master of the Brandon Portrait, Charles Brandon, 1st Duke of Suffolk, oil on panel, c1530.",
           "citation": "Master of the Brandon Portrait, Charles Brandon, 1st Duke of Suffolk, oil on panel, c1530.",
           "question_badge": "Source Utility",
           "question_type": "Source Utility",
-          "question": "Why is remembering peers like the Dukes of Suffolk (Source B) and Norfolk essential when evaluating Cromwell’s rise?",
+          "question": "Why is remembering peers like the Dukes of Suffolk (Source A) and Norfolk essential when evaluating Cromwell’s rise?",
           "model_answer": "Peers like Suffolk and Norfolk expected to dominate the Royal Council after toppling Wolsey in 1529, yet lacked the legal and parliamentary skill to win the annulment—explaining both why Henry promoted Cromwell and why ancient nobles hated him.",
           "context": "Norfolk told associates privately that while Cromwell was useful for pushing bills through Parliament, a blacksmith’s son remained a mere tool for noblemen.",
           "source_context": "Norfolk told associates privately that while Cromwell was useful for pushing bills through Parliament, a blacksmith’s son remained a mere tool for noblemen.",
@@ -6252,7 +6295,36 @@
           "image": "/images/henry_viii_ministers/l05_src_c_charles_brandon_suffolk.jpg",
           "src": "/images/henry_viii_ministers/l05_src_c_charles_brandon_suffolk.jpg",
           "image_alt": "Circa 1530 Tudor panel portrait of bearded Charles Brandon, 1st Duke of Suffolk wearing the golden collar of the Order of the Garter",
-          "caption": "Portrait of Henry’s jousting companion and brother-in-law Charles Brandon, 1st Duke of Suffolk (c1530, Public Domain), who shared aristocratic disdain for low-born ministers."
+          "caption": "Portrait of Henry’s jousting companion and brother-in-law Charles Brandon, 1st Duke of Suffolk (c1530, Public Domain), who shared aristocratic disdain for low-born ministers.",
+          "target_stage": 2,
+          "evidential_move": "Illustrates Noble Contempt For Low-Born Counsel",
+          "story_bridge": "Peers like Suffolk expected to dominate council after Wolsey's fall, resenting a blacksmith's son whose legal skill eclipsed their own."
+        },
+        {
+          "id": "h8m_l5_source_b",
+          "letter": "B",
+          "title": "Source B: Londoners’ Frosty Silence at Queen Anne Boleyn’s Coronation Procession (June 1533)",
+          "type": "text",
+          "provenance": "Synthesised from eyewitness coronation descriptions by chronicler Edward Hall and Imperial envoy Eustace Chapuys (1 June 1533).",
+          "citation": "Synthesised from eyewitness coronation descriptions by chronicler Edward Hall and Imperial envoy Eustace Chapuys (1 June 1533).",
+          "question_badge": "Popular Perspective",
+          "question_type": "Popular Perspective",
+          "question": "What challenge facing Henry and Cromwell in summer 1533 does Source B highlight?",
+          "model_answer": "Source B shows that while Cromwell’s statutes could legalise Anne Boleyn’s marriage in Westminster, they could not automatically win popular affection on London’s streets, meaning the regime soon needed oaths and treason laws to enforce loyalty.",
+          "context": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth.",
+          "source_context": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth.",
+          "teacher_notes": {
+            "source_context": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth. **Class Discussion:** How did the birth of a girl (Princess Elizabeth) in September 1533 immediately raise the stakes for both Anne Boleyn and Cromwell?",
+            "class_discussion": "How did the birth of a girl (Princess Elizabeth) in September 1533 immediately raise the stakes for both Anne Boleyn and Cromwell?"
+          },
+          "quote": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
+          "text": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
+          "content": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sB.mp3",
+          "studio_voice_label": "Londoners’ Frosty Silence at Que…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Cold Public Reception For Anne",
+          "story_bridge": "Londoners' chilly silence along Cheapside in June 1533 shows that statutory annulment could not instantly manufacture popular affection for Queen Anne."
         },
         {
           "id": "h8m_l5_source_c",
@@ -6274,7 +6346,10 @@
           "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
           "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
           "image_alt": "Natural Earth d3-geo historical map of south-eastern England, Calais, and Cleves highlighting Westminster, Blackfriars, Tower of London, Rochester, and Canterbury",
-          "caption": "Reference Map: Key power centres of Cromwell’s Reformation Parliament at Westminster, Cranmer’s Canterbury see, and state trials at the Tower (Hub Cartographic IP / Natural Earth)."
+          "caption": "Reference Map: Key power centres of Cromwell’s Reformation Parliament at Westminster, Cranmer’s Canterbury see, and state trials at the Tower (Hub Cartographic IP / Natural Earth).",
+          "target_stage": 3,
+          "evidential_move": "Maps Safe Venues For Royal Annulment",
+          "story_bridge": "Locating Dunstable Priory away from London crowds explains how Archbishop Cranmer declared Catherine's marriage void in May 1533 without street unrest."
         },
         {
           "id": "h8m_l5_source_d",
@@ -6297,7 +6372,10 @@
           "text": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate of the imperial crown of the same, unto whom a body politic compact of all sorts and degrees of people... be bounden to bear next to God a natural and humble obedience.",
           "content": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate of the imperial crown of the same, unto whom a body politic compact of all sorts and degrees of people... be bounden to bear next to God a natural and humble obedience.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sD.mp3",
-          "studio_voice_label": "Preamble to Cromwell’s Act in Re…"
+          "studio_voice_label": "Preamble to Cromwell’s Act in Re…",
+          "target_stage": 4,
+          "evidential_move": "Asserts National Sovereignty Against Papal Appeals",
+          "story_bridge": "Cromwell's ringing phrase declaring England an empire gave Henry ancient legal proof to sever papal appeals and crown his supreme authority."
         },
         {
           "id": "h8m_l5_source_e",
@@ -6320,7 +6398,10 @@
           "text": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in an hour than all the rest of the Council in a week.",
           "content": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in an hour than all the rest of the Council in a week.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sE.mp3",
-          "studio_voice_label": "Imperial Ambassador Eustace Chap…"
+          "studio_voice_label": "Imperial Ambassador Eustace Chap…",
+          "target_stage": 5,
+          "evidential_move": "Confirms Administrative Genius Through Hostile Eyes",
+          "story_bridge": "Because Imperial envoy Chapuys hated Cromwell's Reformation, his grudging praise in 1535 confirms how tirelessly Cromwell ran Tudor government."
         }
       ],
       "vocab": [
@@ -6990,8 +7071,8 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
         "source_context": {
-          "Source A": "Draft copies survive in the British Library showing Cromwell and Henry polishing every phrase of this preamble together. Class Discussion: Why did Cromwell claim he was merely ‘restoring’ ancient English imperial rights rather than inventing a brand-new revolution?",
-          "Source B": "Five days after annulling Catherine’s marriage on 23 May 1533, Cranmer declared Henry’s secret marriage to Anne Boleyn valid. Class Discussion: What does moving the court from Blackfriars (1529) to Dunstable (1533) tell us about Cromwell’s practical stage-management?",
+          "Source B": "Draft copies survive in the British Library showing Cromwell and Henry polishing every phrase of this preamble together. Class Discussion: Why did Cromwell claim he was merely ‘restoring’ ancient English imperial rights rather than inventing a brand-new revolution?",
+          "Source A": "Five days after annulling Catherine’s marriage on 23 May 1533, Cranmer declared Henry’s secret marriage to Anne Boleyn valid. Class Discussion: What does moving the court from Blackfriars (1529) to Dunstable (1533) tell us about Cromwell’s practical stage-management?",
           "Source C": "Norfolk told associates privately that while Cromwell was useful for pushing bills through Parliament, a blacksmith’s son remained a mere tool for noblemen. Class Discussion: Why did Henry VIII repeatedly choose self-made outsiders like Wolsey and Cromwell as Chief Ministers instead of dukes like Norfolk or Suffolk?",
           "Source D": "Four months after her chilly June 1533 coronation, Anne gave birth on 7 September 1533 at Greenwich—not to the promised prince, but to Princess Elizabeth. Class Discussion: How did the birth of a girl (Princess Elizabeth) in September 1533 immediately raise the stakes for both Anne Boleyn and Cromwell?",
           "Source E": "Despite deep ideological rivalry, Cromwell and Chapuys frequently dined and strolled in Cromwell’s garden exchanging diplomatic sparring. Class Discussion: In what ways did Cromwell’s approachable, witty personal style contrast sharply with Cardinal Wolsey’s pomp?"
@@ -7332,7 +7413,8 @@
             "title": "Cromwell’s Takedown of Anne Boleyn (Spring 1536)",
             "placement": "stage",
             "prose_hash": "655b2cc74bb6"
-          }
+          },
+          "pair_bridge": "Tower constable's report vs surviving copied portrait"
         },
         {
           "stage": 3,
@@ -7567,7 +7649,10 @@
           "text": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’, putting her hands about it and laughing heartily.",
           "content": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’, putting her hands about it and laughing heartily.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sA.mp3",
-          "studio_voice_label": "Tower Constable Sir William King…"
+          "studio_voice_label": "Tower Constable Sir William King…",
+          "target_stage": 2,
+          "evidential_move": "Captures Tower Surveillance And Scaffold Composure",
+          "story_bridge": "Constable Kingston's daily reports reveal Cromwell watching Anne closely inside the Tower while capturing her dark wit before execution."
         },
         {
           "id": "h8m_l6_source_b",
@@ -7589,7 +7674,10 @@
           "image": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg",
           "src": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg",
           "image_alt": "Sixteenth-century oil portrait of Queen Anne Boleyn wearing a black French hood edged with pearls and a gold initial B pendant with three hanging pearls",
-          "caption": "Portrait of Queen Anne Boleyn wearing her French hood and ‘B’ pearl necklace (National Portrait Gallery, London, NPG 668, Public Domain)."
+          "caption": "Portrait of Queen Anne Boleyn wearing her French hood and ‘B’ pearl necklace (National Portrait Gallery, London, NPG 668, Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Traces Palace Erasure After Royal Execution",
+          "story_bridge": "Because Henry ordered Anne's emblems chiselled out after May 1536, later copies like this portrait reflect how thoroughly palaces erased her."
         },
         {
           "id": "h8m_l6_source_c",
@@ -7612,7 +7700,10 @@
           "text": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore had between His Majesty and my mother, the late Princess Dowager, was by God’s law incestuous and unlawful.",
           "content": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore had between His Majesty and my mother, the late Princess Dowager, was by God’s law incestuous and unlawful.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sC.mp3",
-          "studio_voice_label": "Lady Mary’s Forced Submission Le…"
+          "studio_voice_label": "Lady Mary’s Forced Submission Le…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Coercion Beneath Conciliatory Court Return",
+          "story_bridge": "Though Jane Seymour helped welcome Lady Mary back, this forced June 1536 submission proves Mary only survived by branding her mother's marriage unlawful."
         },
         {
           "id": "h8m_l6_source_d",
@@ -7635,7 +7726,10 @@
           "text": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we have thought good to certify you of the same.",
           "content": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we have thought good to certify you of the same.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sD.mp3",
-          "studio_voice_label": "Queen Jane Seymour’s Official Le…"
+          "studio_voice_label": "Queen Jane Seymour’s Official Le…",
+          "target_stage": 4,
+          "evidential_move": "Emphasises Unquestioned Legitimacy Of Male Heir",
+          "story_bridge": "Jane's birth announcement stressed lawful matrimony to guarantee neither Rome nor English critics could challenge baby Prince Edward's bloodline."
         },
         {
           "id": "h8m_l6_source_e",
@@ -7658,7 +7752,10 @@
           "text": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the Blessed Sacrament of Extreme Unction.",
           "content": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the Blessed Sacrament of Extreme Unction.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sE.mp3",
-          "studio_voice_label": "Royal Physicians’ Bulletin on Qu…"
+          "studio_voice_label": "Royal Physicians’ Bulletin on Qu…",
+          "target_stage": 5,
+          "evidential_move": "Refutes Rumours Through Medical Daily Record",
+          "story_bridge": "Physicians reporting Jane's fatal decline twelve days after delivery confirm puerperal infection killed her and disprove later Caesarean myths."
         }
       ],
       "vocab": [
@@ -8702,7 +8799,8 @@
             "placement": "stage",
             "continuity_anchor": "Every central board and regional council still answered to the King’s will and relied on local gentry JPs.",
             "prose_hash": "59173866a1ec"
-          }
+          },
+          "pair_bridge": "Welsh border testimony vs York royal coinage"
         },
         {
           "stage": 4,
@@ -8721,7 +8819,8 @@
           "isReversed": true,
           "image": "/images/henry_viii_ministers/l07_b3_parliament_of_henry_viii_1523.jpg",
           "image_alt": "Sixteenth-century illuminated manuscript from the 1523 Wriothesley Garter Book showing King Henry VIII enthroned beneath a cloth of estate surrounded by spiritual Lords, temporal peers, judges, and Commons Speaker",
-          "caption": "Contemporary illumination from the Wriothesley Garter Book showing Henry VIII presiding in full Majesty over Lords and Commons in Parliament (Royal Collection, Public Domain)."
+          "caption": "Contemporary illumination from the Wriothesley Garter Book showing Henry VIII presiding in full Majesty over Lords and Commons in Parliament (Royal Collection, Public Domain).",
+          "pair_bridge": "Cromwell's pocket notebook vs enacted Wales statute"
         },
         {
           "stage": 5,
@@ -8927,36 +9026,13 @@
         {
           "id": "h8m_l7_source_a",
           "letter": "A",
-          "title": "Source A: Border Tenants Welcome Royal Courts Over Corrupt Marcher Stewards (c1537)",
-          "type": "text",
-          "provenance": "Adapted from reports sent by Bishop Rowland Lee, President of the Council in the Marches of Wales, to Thomas Cromwell (c1536–37).",
-          "citation": "Adapted from reports sent by Bishop Rowland Lee, President of the Council in the Marches of Wales, to Thomas Cromwell (c1536–37).",
-          "question_badge": "Regional Perspective",
-          "question_type": "Regional Perspective",
-          "question": "Why did many ordinary border families welcome Cromwell’s 1536 abolition of Marcher lordships (Source A)?",
-          "model_answer": "Source A shows that fragmented feudal liberties had allowed violent criminals and cattle-rustlers to escape punishment simply by crossing into a neighbouring lord’s jurisdiction, whereas unified royal shires enforced consistent justice.",
-          "context": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches.",
-          "source_context": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches.",
-          "teacher_notes": {
-            "source_context": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches. **Class Discussion:** Did Cromwell centralise Wales and the North out of abstract tidiness, or out of fear of foreign Catholic invasion through lawless borders?",
-            "class_discussion": "Did Cromwell centralise Wales and the North out of abstract tidiness, or out of fear of foreign Catholic invasion through lawless borders?"
-          },
-          "quote": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
-          "text": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
-          "content": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sA.mp3",
-          "studio_voice_label": "Border Tenants Welcome Royal Cou…"
-        },
-        {
-          "id": "h8m_l7_source_b",
-          "letter": "B",
-          "title": "Source B: Statute Establishing the Court of Augmentations (April 1536)",
+          "title": "Source A: Statute Establishing the Court of Augmentations (April 1536)",
           "type": "text",
           "provenance": "Statute 27 Henry VIII, c. 27 establishing the Court of Augmentations (April 1536).",
           "citation": "Statute 27 Henry VIII, c. 27 establishing the Court of Augmentations (April 1536).",
           "question_badge": "Institutional Analysis",
           "question_type": "Institutional Analysis",
-          "question": "What words in Source B demonstrate that Cromwell was building a permanent state department rather than a temporary personal office?",
+          "question": "What words in Source A demonstrate that Cromwell was building a permanent state department rather than a temporary personal office?",
           "model_answer": "Calling Augmentations ‘one continual court of record’ with its own salaried Chancellor, Treasurer, ten Auditors, and seventeen regional Receivers proves Cromwell designed an institutional bureaucracy independent of the King’s private household.",
           "context": "Between 1536 and 1540 the Court of Augmentations funnelled huge monastic rents and early land sales into Crown coffers (later totals up to 1547 sit outside the 1509–40 exam cut-off).",
           "source_context": "Between 1536 and 1540 the Court of Augmentations funnelled huge monastic rents and early land sales into Crown coffers (later totals up to 1547 sit outside the 1509–40 exam cut-off).",
@@ -8967,8 +9043,37 @@
           "quote": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers.",
           "text": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers.",
           "content": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sA.mp3",
+          "studio_voice_label": "Statute Establishing the Court o…",
+          "target_stage": 2,
+          "evidential_move": "Establishes Permanent Salaried Revenue Bureaucracy",
+          "story_bridge": "Setting up salaried auditors and regional receivers inside the 1536 Court of Augmentations replaced informal household accounting with lasting state machinery."
+        },
+        {
+          "id": "h8m_l7_source_b",
+          "letter": "B",
+          "title": "Source B: Border Tenants Welcome Royal Courts Over Corrupt Marcher Stewards (c1537)",
+          "type": "text",
+          "provenance": "Adapted from reports sent by Bishop Rowland Lee, President of the Council in the Marches of Wales, to Thomas Cromwell (c1536–37).",
+          "citation": "Adapted from reports sent by Bishop Rowland Lee, President of the Council in the Marches of Wales, to Thomas Cromwell (c1536–37).",
+          "question_badge": "Regional Perspective",
+          "question_type": "Regional Perspective",
+          "question": "Why did many ordinary border families welcome Cromwell’s 1536 abolition of Marcher lordships (Source B)?",
+          "model_answer": "Source B shows that fragmented feudal liberties had allowed violent criminals and cattle-rustlers to escape punishment simply by crossing into a neighbouring lord’s jurisdiction, whereas unified royal shires enforced consistent justice.",
+          "context": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches.",
+          "source_context": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches.",
+          "teacher_notes": {
+            "source_context": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches. **Class Discussion:** Did Cromwell centralise Wales and the North out of abstract tidiness, or out of fear of foreign Catholic invasion through lawless borders?",
+            "class_discussion": "Did Cromwell centralise Wales and the North out of abstract tidiness, or out of fear of foreign Catholic invasion through lawless borders?"
+          },
+          "quote": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
+          "text": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
+          "content": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sB.mp3",
-          "studio_voice_label": "Statute Establishing the Court o…"
+          "studio_voice_label": "Border Tenants Welcome Royal Cou…",
+          "target_stage": 3,
+          "evidential_move": "Illustrates Border Relief From Feudal Franchises",
+          "story_bridge": "Border tenants' complaints against runaway criminals show why abolishing Marcher lordships brought welcome uniform Crown justice across western shires."
         },
         {
           "id": "h8m_l7_source_c",
@@ -8990,7 +9095,10 @@
           "image": "/images/henry_viii_ministers/l07_src_b_tudor_silver_groat_henry_viii.jpg",
           "src": "/images/henry_viii_ministers/l07_src_b_tudor_silver_groat_henry_viii.jpg",
           "image_alt": "Reverse of a hammered Tudor silver groat coin of Henry VIII struck at the York mint displaying the quartered royal arms over a long cross",
-          "caption": "Hammered Tudor silver groat of Henry VIII struck at York bearing the royal arms over a long cross (Portable Antiquities Scheme, FindID 590161, CC BY-SA 4.0)."
+          "caption": "Hammered Tudor silver groat of Henry VIII struck at York bearing the royal arms over a long cross (Portable Antiquities Scheme, FindID 590161, CC BY-SA 4.0).",
+          "target_stage": 3,
+          "evidential_move": "Symbolises Royal Writ Over Northern Liberties",
+          "story_bridge": "York's royal silver coin underlines how Cromwell's 1536 Act Resuming Liberties forced semi-independent northern palatinates beneath uniform Crown law."
         },
         {
           "id": "h8m_l7_source_d",
@@ -9013,7 +9121,10 @@
           "text": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching Clipping of the King’s coin... Item, what the King will have done with the Lady Mary.",
           "content": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching Clipping of the King’s coin... Item, what the King will have done with the Lady Mary.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sD.mp3",
-          "studio_voice_label": "Thomas Cromwell’s Private ‘Remem…"
+          "studio_voice_label": "Thomas Cromwell’s Private ‘Remem…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Hands-On Parliamentary Management Alongside King",
+          "story_bridge": "Cromwell's pocket notebook shows him summoning the Commons Speaker over bills while still carefully securing Henry's personal sign-off."
         },
         {
           "id": "h8m_l7_source_e",
@@ -9036,7 +9147,10 @@
           "text": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all and singular freedoms, liberties, laws, and privileges of this realm, and send knights and burgesses to every Parliament at Westminster.",
           "content": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all and singular freedoms, liberties, laws, and privileges of this realm, and send knights and burgesses to every Parliament at Westminster.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sE.mp3",
-          "studio_voice_label": "Opening Clauses of the Laws in W…"
+          "studio_voice_label": "Opening Clauses of the Laws in W…",
+          "target_stage": 4,
+          "evidential_move": "Combines Centralising Statute With Parliamentary Inclusion",
+          "story_bridge": "Steered through Parliament in 1536, the Laws in Wales Act merged Welsh shires into English law while granting Welsh MPs seats."
         }
       ],
       "vocab": [
@@ -9706,8 +9820,8 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
         "source_context": {
-          "Source A": "Dozens of Cromwell’s pocket ‘Remembrances’ survive in the National Archives and British Library, documenting his daily 5 a.m. workload. Class Discussion: Does Source D support the ‘bureaucratic revolution’ view or the ‘personal monarchy’ view more strongly?",
-          "Source B": "Before 1536, royal sheriffs could not even enter the Palatinate of Durham without the Bishop of Durham’s consent. Class Discussion: Why did northern nobles resent losing ancient feudal liberties so fiercely later in October 1536?",
+          "Source B": "Dozens of Cromwell’s pocket ‘Remembrances’ survive in the National Archives and British Library, documenting his daily 5 a.m. workload. Class Discussion: Does Source D support the ‘bureaucratic revolution’ view or the ‘personal monarchy’ view more strongly?",
+          "Source A": "Before 1536, royal sheriffs could not even enter the Palatinate of Durham without the Bishop of Durham’s consent. Class Discussion: Why did northern nobles resent losing ancient feudal liberties so fiercely later in October 1536?",
           "Source C": "Because the Tudor dynasty boasted Welsh ancestry through Owen Tudor, Welsh gentry largely cooperated with shire government. Class Discussion: How did making English the mandatory language of law courts affect ordinary monolingual Welsh-speaking villagers?",
           "Source D": "Bishop Rowland Lee worked closely with Cromwell between 1534 and 1540 to stamp out border lawlessness across the Welsh Marches. Class Discussion: Did Cromwell centralise Wales and the North out of abstract tidiness, or out of fear of foreign Catholic invasion through lawless borders?",
           "Source E": "Between 1536 and 1547 the Court of Augmentations handled roughly £1.3 million in monastic rents and land sales. Class Discussion: Why did selling off monastic estates for quick war cash in the 1540s weaken the long-term financial benefit of Cromwell’s Court of Augmentations?"
@@ -10059,7 +10173,8 @@
           "isReversed": true,
           "image": "/images/henry_viii_ministers/ki_duke_of_norfolk_holbein.jpg",
           "image_alt": "Oil portrait by Hans Holbein the Younger (1539) showing stern sixty-six-year-old Thomas Howard, 3rd Duke of Norfolk holding the gold Earl Marshal baton and white Lord Treasurer staff",
-          "caption": "Hans Holbein the Younger, Thomas Howard, 3rd Duke of Norfolk (1539, Royal Collection, Public Domain), hereditary premier peer who spearheaded the conservative faction against both Wolsey and Cromwell."
+          "caption": "Hans Holbein the Younger, Thomas Howard, 3rd Duke of Norfolk (1539, Royal Collection, Public Domain), hereditary premier peer who spearheaded the conservative faction against both Wolsey and Cromwell.",
+          "pair_bridge": "Anne's shrewd consent vs Cromwell's desperate plea"
         },
         {
           "stage": 5,
@@ -10105,7 +10220,8 @@
               }
             ],
             "prose_hash": "8d7964821567"
-          }
+          },
+          "pair_bridge": "French envoy's report vs Tower Hill scaffold view"
         }
       ],
       "workbook_stages": [
@@ -10266,13 +10382,38 @@
         {
           "id": "h8m_l8_source_a",
           "letter": "A",
-          "title": "Source A: Anne of Cleves’s Letter to Her Brother Duke William Accepting Annulment (July 1540)",
+          "title": "Source A: Reference Map — The Duchy of Cleves, Calais, Rochester & Westminster (1539–40)",
+          "type": "visual",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "citation": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "question_badge": "Strategic Analysis",
+          "question_type": "Strategic Analysis",
+          "question": "Using Source A, explain why both Cleves (Pin 4) and English Calais mattered in Cromwell’s 1540 downfall.",
+          "model_answer": "Source A shows Cleves sat directly behind Charles V’s Netherlands—making sense during the 1538–39 invasion scare—yet once Charles and Francis quarrelled again in 1540, Norfolk used reports of radical Protestants sheltered in English Calais to brand Cromwell a heretic.",
+          "context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés.",
+          "source_context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés.",
+          "teacher_notes": {
+            "source_context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés. **Class Discussion:** Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?",
+            "class_discussion": "Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?"
+          },
+          "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+          "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
+          "image_alt": "Natural Earth d3-geo historical map showing the Duchy of Cleves on the Rhine, Anne of Cleves’s journey via Antwerp and Calais to Rochester, and Westminster and the Tower",
+          "caption": "Reference Map: Following the Break with Rome, Cromwell’s 1539–40 Duchy of Cleves alliance across the North Sea, English Calais, Rochester, and Tower Hill (Hub Cartographic IP / Natural Earth).",
+          "target_stage": 3,
+          "evidential_move": "Maps Strategic Corridors Turning Against Cromwell",
+          "story_bridge": "Tracing Rochester, Cleves, and English Calais together shows how the failed Cleves match left Cromwell exposed across diplomatic and religious fronts."
+        },
+        {
+          "id": "h8m_l8_source_b",
+          "letter": "B",
+          "title": "Source B: Anne of Cleves’s Letter to Her Brother Duke William Accepting Annulment (July 1540)",
           "type": "text",
           "provenance": "Diplomatic letter drafted under royal supervision and signed by Anne of Cleves (‘Anna, Daughter of Cleves’) to Duke William of Jülich-Cleves-Berg (July 1540).",
           "citation": "Diplomatic letter drafted under royal supervision and signed by Anne of Cleves (‘Anna, Daughter of Cleves’) to Duke William of Jülich-Cleves-Berg (July 1540).",
           "question_badge": "Female Political Agency",
           "question_type": "Female Political Agency",
-          "question": "Why do historians praise twenty-four-year-old Anne of Cleves’s handling of July 1540 (Source A) as remarkably shrewd?",
+          "question": "Why do historians praise twenty-four-year-old Anne of Cleves’s handling of July 1540 (Source B) as remarkably shrewd?",
           "model_answer": "Having arrived just four years after Anne Boleyn’s beheading, Anne of Cleves instantly recognised fighting Henry’s annulment risked ruin—whereas prompt cooperation won her £4,000 a year, Hever Castle, Lewes, independence from parents, and lifelong honour at court.",
           "context": "Alone among Henry’s wives, independent Anne outlived Henry VIII and every other Tudor queen, living comfortably in England until 1557.",
           "source_context": "Alone among Henry’s wives, independent Anne outlived Henry VIII and every other Tudor queen, living comfortably in England until 1557.",
@@ -10283,13 +10424,16 @@
           "quote": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England.",
           "text": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England.",
           "content": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sA.mp3",
-          "studio_voice_label": "Anne of Cleves’s Letter to Her B…"
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sB.mp3",
+          "studio_voice_label": "Anne of Cleves’s Letter to Her B…",
+          "target_stage": 4,
+          "evidential_move": "Demonstrates Shrewd Survival Amid Court Fall",
+          "story_bridge": "Swiftly consenting to annulment in July 1540 freed Henry to wed Catherine Howard while winning Anne of Cleves rich estates and lifelong safety."
         },
         {
-          "id": "h8m_l8_source_b",
-          "letter": "B",
-          "title": "Source B: Imprisoned Thomas Cromwell’s Desperate Plea to Henry VIII (June 1540)",
+          "id": "h8m_l8_source_c",
+          "letter": "C",
+          "title": "Source C: Imprisoned Thomas Cromwell’s Desperate Plea to Henry VIII (June 1540)",
           "type": "text",
           "provenance": "Closing lines of Thomas Cromwell’s letter from the Tower of London to Henry VIII after furnishing written evidence for the Cleves annulment (30 June 1540).",
           "citation": "Closing lines of Thomas Cromwell’s letter from the Tower of London to Henry VIII after furnishing written evidence for the Cleves annulment (30 June 1540).",
@@ -10306,20 +10450,23 @@
           "quote": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!",
           "text": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!",
           "content": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sB.mp3",
-          "studio_voice_label": "Imprisoned Thomas Cromwell’s Des…"
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sC.mp3",
+          "studio_voice_label": "Imprisoned Thomas Cromwell’s Des…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Total Dependence On Royal Mercy",
+          "story_bridge": "Arrested by Norfolk's faction in June 1540, Cromwell's abject plea from the Tower proves institutional reforms never shielded a fallen minister."
         },
         {
-          "id": "h8m_l8_source_c",
-          "letter": "C",
-          "title": "Source C: French Ambassador Charles de Marillac on Henry’s Regret Over Executing Cromwell (Late 1540)",
+          "id": "h8m_l8_source_d",
+          "letter": "D",
+          "title": "Source D: French Ambassador Charles de Marillac on Henry’s Regret Over Executing Cromwell (Late 1540)",
           "type": "text",
           "provenance": "Diplomatic dispatch from French Ambassador Charles de Marillac in London to King Francis I reporting Henry VIII’s mood months after Cromwell’s execution.",
           "citation": "Diplomatic dispatch from French Ambassador Charles de Marillac in London to King Francis I reporting Henry VIII’s mood months after Cromwell’s execution.",
           "question_badge": "Historical Verdict",
           "question_type": "Historical Verdict",
-          "question": "What light does Source C shed on Henry VIII’s character and his relationship with court factions by 1540?",
-          "model_answer": "Source C exposes Henry’s classic refusal ever to accept personal blame: having willingly signed Cromwell’s death warrant while infatuated with Catherine Howard, Henry blamed Norfolk and Gardiner as soon as he missed Cromwell’s unmatched administrative efficiency.",
+          "question": "What light does Source D shed on Henry VIII’s character and his relationship with court factions by 1540?",
+          "model_answer": "Source D exposes Henry’s classic refusal ever to accept personal blame: having willingly signed Cromwell’s death warrant while infatuated with Catherine Howard, Henry blamed Norfolk and Gardiner as soon as he missed Cromwell’s unmatched administrative efficiency.",
           "context": "Neither Norfolk nor Gardiner ever inherited Cromwell’s single-handed Chief Minister powers; instead, rival factions balanced each other inside the Privy Council.",
           "source_context": "Neither Norfolk nor Gardiner ever inherited Cromwell’s single-handed Chief Minister powers; instead, rival factions balanced each other inside the Privy Council.",
           "teacher_notes": {
@@ -10329,30 +10476,11 @@
           "quote": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had.",
           "text": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had.",
           "content": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sC.mp3",
-          "studio_voice_label": "French Ambassador Charles de Mar…"
-        },
-        {
-          "id": "h8m_l8_source_d",
-          "letter": "D",
-          "title": "Source D: Reference Map — The Duchy of Cleves, Calais, Rochester & Westminster (1539–40)",
-          "type": "visual",
-          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
-          "citation": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
-          "question_badge": "Strategic Analysis",
-          "question_type": "Strategic Analysis",
-          "question": "Using Source D, explain why both Cleves (Pin 4) and English Calais mattered in Cromwell’s 1540 downfall.",
-          "model_answer": "Source D shows Cleves sat directly behind Charles V’s Netherlands—making sense during the 1538–39 invasion scare—yet once Charles and Francis quarrelled again in 1540, Norfolk used reports of radical Protestants sheltered in English Calais to brand Cromwell a heretic.",
-          "context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés.",
-          "source_context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés.",
-          "teacher_notes": {
-            "source_context": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés. **Class Discussion:** Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?",
-            "class_discussion": "Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?"
-          },
-          "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
-          "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg",
-          "image_alt": "Natural Earth d3-geo historical map showing the Duchy of Cleves on the Rhine, Anne of Cleves’s journey via Antwerp and Calais to Rochester, and Westminster and the Tower",
-          "caption": "Reference Map: Following the Break with Rome, Cromwell’s 1539–40 Duchy of Cleves alliance across the North Sea, English Calais, Rochester, and Tower Hill (Hub Cartographic IP / Natural Earth)."
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sD.mp3",
+          "studio_voice_label": "French Ambassador Charles de Mar…",
+          "target_stage": 5,
+          "evidential_move": "Captures Royal Blame-Shifting After Execution",
+          "story_bridge": "Marillac's late 1540 dispatch reveals Henry characteristically blaming rival councillors once he realised no faction filled Cromwell's administrative shoes."
         },
         {
           "id": "h8m_l8_source_e",
@@ -10374,7 +10502,10 @@
           "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
           "src": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
           "image_alt": "Detailed seventeenth-century copperplate etching by Wenceslaus Hollar titled Castrum Royale Londinense vulgo the TOWER showing the moated Tower of London, Thames shipping, and open ground of Tower Hill",
-          "caption": "Wenceslaus Hollar’s panoramic etching of the Tower of London and adjacent Tower Hill (Cleveland Museum of Art, CC0), public execution site of Thomas Cromwell on 28 July 1540."
+          "caption": "Wenceslaus Hollar’s panoramic etching of the Tower of London and adjacent Tower Hill (Cleveland Museum of Art, CC0), public execution site of Thomas Cromwell on 28 July 1540.",
+          "target_stage": 5,
+          "evidential_move": "Locates Public Execution Protecting Family Estates",
+          "story_bridge": "Led onto Tower Hill on 28 July 1540, Cromwell died professing traditional faith so Henry spared his son Gregory's barony and lands."
         }
       ],
       "vocab": [
@@ -11213,10 +11344,10 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
         "source_context": {
-          "Source A": "True to that implicit bargain, Henry allowed Cromwell’s son Gregory to keep his new Barony of Cromwell and family estates. Class Discussion: Why did Henry execute three Protestant preachers by burning and three Catholic priests by hanging two days after Cromwell died?",
-          "Source B": "Chronicles report Henry ordered Cromwell’s moving letter read aloud to him three times, yet still signed the death warrant once Cleves was annulled. Class Discussion: Compare Wolsey’s final words in 1530 with Cromwell’s letter in 1540: which minister understood Henry VIII better?",
-          "Source C": "Alone among Henry’s wives, independent Anne outlived Henry VIII and every other Tudor queen, living comfortably in England until 1557. Class Discussion: Why was Anne of Cleves free to accept an annulment honourably in 1540 whereas Catherine of Aragon could never accept one in 1529?",
-          "Source D": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés. Class Discussion: Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?",
+          "Source B": "True to that implicit bargain, Henry allowed Cromwell’s son Gregory to keep his new Barony of Cromwell and family estates. Class Discussion: Why did Henry execute three Protestant preachers by burning and three Catholic priests by hanging two days after Cromwell died?",
+          "Source C": "Chronicles report Henry ordered Cromwell’s moving letter read aloud to him three times, yet still signed the death warrant once Cleves was annulled. Class Discussion: Compare Wolsey’s final words in 1530 with Cromwell’s letter in 1540: which minister understood Henry VIII better?",
+          "Source D": "Alone among Henry’s wives, independent Anne outlived Henry VIII and every other Tudor queen, living comfortably in England until 1557. Class Discussion: Why was Anne of Cleves free to accept an annulment honourably in 1540 whereas Catherine of Aragon could never accept one in 1529?",
+          "Source A": "Calais elected two MPs to Westminster and was governed by Henry’s uncle Arthur Plantagenet, Lord Lisle, whose conservative household clashed fiercely with Cromwell’s evangelical protégés. Class Discussion: Was Cromwell’s Cleves alliance actually sound strategic diplomacy ruined solely by Henry’s foolish disguise at Rochester?",
           "Source E": "Neither Norfolk nor Gardiner ever inherited Cromwell’s single-handed Chief Minister powers; instead, rival factions balanced each other inside the Privy Council. Class Discussion: Compare Wolsey’s fall (1529) and Cromwell’s fall (1540): how similar were the causes of both Chief Ministers’ destruction?"
         }
       },
@@ -11629,7 +11760,8 @@
             "title": "How Cromwell Enforced the Break With Rome (1534)",
             "placement": "stage",
             "prose_hash": "65e4d8c02f4c"
-          }
+          },
+          "pair_bridge": "Westminster treason statute vs Chelmsford alehouse deposition"
         },
         {
           "stage": 5,
@@ -11825,7 +11957,10 @@
           "image": "/images/henry_viii_ministers/l09_src_c_martin_luther_cranach_1529.jpg",
           "src": "/images/henry_viii_ministers/l09_src_c_martin_luther_cranach_1529.jpg",
           "image_alt": "Workshop of Lucas Cranach the Elder panel portrait (1529) showing Martin Luther wearing a black academic cap and robe",
-          "caption": "Lucas Cranach the Elder Workshop, Portrait of Martin Luther (1529, Uffizi Gallery, Public Domain), whose Protestant theology Henry VIII attacked in 1521 and continued to distrust."
+          "caption": "Lucas Cranach the Elder Workshop, Portrait of Martin Luther (1529, Uffizi Gallery, Public Domain), whose Protestant theology Henry VIII attacked in 1521 and continued to distrust.",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Protestant Theology With Henrician Schism",
+          "story_bridge": "Cranach's portrait of Martin Luther recalls the radical Protestant teachings Henry vigorously attacked in 1521 and refused to adopt even after 1534."
         },
         {
           "id": "h8m_l9_source_b",
@@ -11847,7 +11982,10 @@
           "image": "/images/henry_viii_ministers/l09_src_a_pope_leo_x_raphael.jpg",
           "src": "/images/henry_viii_ministers/l09_src_a_pope_leo_x_raphael.jpg",
           "image_alt": "Renaissance oil masterpiece by Raphael (1518) in the Uffizi showing Pope Leo X in crimson velvet cape examining an illuminated manuscript beside his cousin Cardinal Giulio de’ Medici (future Pope Clement VII)",
-          "caption": "Raphael, Portrait of Pope Leo X with Cardinals Giulio de’ Medici (later Pope Clement VII) and Luigi de’ Rossi (1518, Uffizi Gallery, Public Domain)."
+          "caption": "Raphael, Portrait of Pope Leo X with Cardinals Giulio de’ Medici (later Pope Clement VII) and Luigi de’ Rossi (1518, Uffizi Gallery, Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Juxtaposes Medici Popes Across Turning Point",
+          "story_bridge": "Showing Leo X who honoured Henry alongside cousin Giulio who refused the annulment captures how Medici politics blocked Rome's agreement."
         },
         {
           "id": "h8m_l9_source_c",
@@ -11870,7 +12008,10 @@
           "text": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted by authority of this present Parliament that the King our Sovereign Lord, his heirs and successors kings of this realm, shall be taken, accepted, and reputed the only Supreme Head in earth of the Church of England called Anglicana Ecclesia.",
           "content": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted by authority of this present Parliament that the King our Sovereign Lord, his heirs and successors kings of this realm, shall be taken, accepted, and reputed the only Supreme Head in earth of the Church of England called Anglicana Ecclesia.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_9_sC.mp3",
-          "studio_voice_label": "Verbatim Text of the Act of Supr…"
+          "studio_voice_label": "Verbatim Text of the Act of Supr…",
+          "target_stage": 3,
+          "evidential_move": "Frames Supremacy As Recognised Divine Right",
+          "story_bridge": "Passed in November 1534, this careful statutory wording confirmed Henry already held God-given supremacy rather than receiving power from Parliament."
         },
         {
           "id": "h8m_l9_source_d",
@@ -11893,7 +12034,10 @@
           "text": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the Queen’s, or their heirs apparent, or to deprive them of the dignity, title, or name of their royal estates, or slanderously and maliciously publish and pronounce, by express writing or words, that the King our Sovereign Lord should be heretic, schismatic, tyrant, infidel, or usurper of the crown... every such person shall be adjudged high traitors.",
           "content": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the Queen’s, or their heirs apparent, or to deprive them of the dignity, title, or name of their royal estates, or slanderously and maliciously publish and pronounce, by express writing or words, that the King our Sovereign Lord should be heretic, schismatic, tyrant, infidel, or usurper of the crown... every such person shall be adjudged high traitors.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_9_sD.mp3",
-          "studio_voice_label": "Verbatim Text of Cromwell’s Trea…"
+          "studio_voice_label": "Verbatim Text of Cromwell’s Trea…",
+          "target_stage": 4,
+          "evidential_move": "Criminalises Spoken Dissent Under Statutory Treason",
+          "story_bridge": "Stretching treason from violent plots to spoken words gave Cromwell's commissioners a fearsome weapon to police the 1534 Oath."
         },
         {
           "id": "h8m_l9_source_e",
@@ -11916,7 +12060,10 @@
           "text": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife; whereupon the constable brought her before Sir Thomas Darcy, Justice of the Peace.",
           "content": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife; whereupon the constable brought her before Sir Thomas Darcy, Justice of the Peace.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_9_sE.mp3",
-          "studio_voice_label": "Tavern Informer’s Deposition Aga…"
+          "studio_voice_label": "Tavern Informer’s Deposition Aga…",
+          "target_stage": 4,
+          "evidential_move": "Traces Parish Enforcement Without National Police",
+          "story_bridge": "Informers reporting an Essex brewer's wife over Sunday ale prove how local neighbours and JPs enforced treason speech laws nationwide."
         }
       ],
       "vocab": [
@@ -12930,7 +13077,8 @@
           "isReversed": true,
           "image": "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
           "image_alt": "Sixteenth-century group portrait by Rowland Lockey after Hans Holbein showing Sir Thomas More seated in his Chancellor’s gold SS collar surrounded by his learned daughters including Margaret Roper holding a Latin book",
-          "caption": "Rowland Lockey after Hans Holbein, Sir Thomas More and His Family (National Trust, Nostell Priory, Public Domain), featuring More’s scholarly daughter Margaret Roper seated in the foreground."
+          "caption": "Rowland Lockey after Hans Holbein, Sir Thomas More and His Family (National Trust, Nostell Priory, Public Domain), featuring More’s scholarly daughter Margaret Roper seated in the foreground.",
+          "pair_bridge": "More's charcoal letter vs daughter's Holbein miniature"
         },
         {
           "stage": 3,
@@ -13193,7 +13341,10 @@
           "text": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this realm by the space of one month, and in the reputation of Almighty God should not be a King one day nor one hour, but should die a villain’s death.",
           "content": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this realm by the space of one month, and in the reputation of Almighty God should not be a King one day nor one hour, but should die a villain’s death.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_10_sA.mp3",
-          "studio_voice_label": "Prophecy of Elizabeth Barton (1534)"
+          "studio_voice_label": "Prophecy of Elizabeth Barton (1534)",
+          "target_stage": 1,
+          "evidential_move": "Reveals Why Popular Prophecy Alarmed Crown",
+          "story_bridge": "Elizabeth Barton's attainder shows why Cromwell feared an ordinary servant's English prophecies rallying Catholic resistance across Kent and beyond."
         },
         {
           "id": "h8m_l10_source_b",
@@ -13216,7 +13367,10 @@
           "text": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell, my dear child, and pray for me, and I shall for you and all your friends, that we may merrily meet in heaven.",
           "content": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell, my dear child, and pray for me, and I shall for you and all your friends, that we may merrily meet in heaven.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_10_sB.mp3",
-          "studio_voice_label": "Sir Thomas More’s Final Charcoal…"
+          "studio_voice_label": "Sir Thomas More’s Final Charcoal…",
+          "target_stage": 2,
+          "evidential_move": "Captures Quiet Conscience Facing Scaffold Execution",
+          "story_bridge": "Written in charcoal on the eve of execution, More's loving farewell to Margaret Roper highlights the moral stature that shook Europe."
         },
         {
           "id": "h8m_l10_source_c",
@@ -13238,7 +13392,10 @@
           "image": "/images/henry_viii_ministers/ki_margaret_roper_holbein.jpg",
           "src": "/images/henry_viii_ministers/ki_margaret_roper_holbein.jpg",
           "image_alt": "Circular vellum portrait miniature painted in watercolour and gold by Hans Holbein the Younger (c1535–36) showing Margaret Roper in a gable hood holding an open book",
-          "caption": "Hans Holbein the Younger, Margaret Roper (c1535–36, Metropolitan Museum of Art, Public Domain), acclaimed humanist translator and eldest daughter of Sir Thomas More."
+          "caption": "Hans Holbein the Younger, Margaret Roper (c1535–36, Metropolitan Museum of Art, Public Domain), acclaimed humanist translator and eldest daughter of Sir Thomas More.",
+          "target_stage": 2,
+          "evidential_move": "Highlights Female Scholarship Preserving Martyr Legacy",
+          "story_bridge": "Holbein's miniature honours Margaret Roper, whose humanist learning and quiet courage preserved her father's Tower writings and memory."
         },
         {
           "id": "h8m_l10_source_d",
@@ -13261,7 +13418,10 @@
           "text": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to the same and read it... Item, that ye shall suffer from henceforth no candles, tapers, or images of wax to be set afore any image or picture, save only the light before the Sacrament of the Altar.",
           "content": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to the same and read it... Item, that ye shall suffer from henceforth no candles, tapers, or images of wax to be set afore any image or picture, save only the light before the Sacrament of the Altar.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_10_sD.mp3",
-          "studio_voice_label": "Thomas Cromwell’s Second Royal I…"
+          "studio_voice_label": "Thomas Cromwell’s Second Royal I…",
+          "target_stage": 4,
+          "evidential_move": "Enforces English Scripture Across Every Parish",
+          "story_bridge": "Cromwell's September 1538 Injunctions brought an English Great Bible into every church nave while extinguishing candles before saints' statues."
         },
         {
           "id": "h8m_l10_source_e",
@@ -13283,7 +13443,10 @@
           "image": "/images/henry_viii_ministers/l10_src_d_william_tyndale_portrait_engraving.jpg",
           "src": "/images/henry_viii_ministers/l10_src_d_william_tyndale_portrait_engraving.jpg",
           "image_alt": "Engraved portrait frontispiece of Protestant Bible translator William Tyndale from a reprinted edition of his 1526 English New Testament",
-          "caption": "Portrait frontispiece of English Bible translator William Tyndale (1836 edition of his 1526 New Testament, Public Domain), strangled and burned in Flanders in 1536 yet supplying the prose backbone of Henry’s 1539 Great Bible."
+          "caption": "Portrait frontispiece of English Bible translator William Tyndale (1836 edition of his 1526 New Testament, Public Domain), strangled and burned in Flanders in 1536 yet supplying the prose backbone of Henry’s 1539 Great Bible.",
+          "target_stage": 5,
+          "evidential_move": "Reveals Irony Behind Official Great Bible",
+          "story_bridge": "Strangled as a heretic in 1536, William Tyndale still supplied over eighty per cent of the prose inside Henry's official 1539 Great Bible."
         }
       ],
       "vocab": [
@@ -14332,7 +14495,8 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/l11_b3_fountains_abbey_ruins_yorkshire.jpg",
           "image_alt": "Wide view of the roofless stone tower and nave walls of Fountains Abbey set in the Skell valley of North Yorkshire",
-          "caption": "Ruins of Cistercian Fountains Abbey in North Yorkshire (CC BY-SA 3.0), England’s richest northern Cistercian house, forced to surrender in November 1539 and stripped of its lead roof."
+          "caption": "Ruins of Cistercian Fountains Abbey in North Yorkshire (CC BY-SA 3.0), England’s richest northern Cistercian house, forced to surrender in November 1539 and stripped of its lead roof.",
+          "pair_bridge": "Roche Abbey ruins vs Lacock gentry defence"
         },
         {
           "stage": 4,
@@ -14562,36 +14726,13 @@
         {
           "id": "h8m_l11_source_a",
           "letter": "A",
-          "title": "Source A: Eyewitness Account of the Stripping of Roche Abbey (Recalled by Michael Sherbrook)",
-          "type": "text",
-          "provenance": "Yorkshire clergyman Michael Sherbrook, The Fall of Religious Houses (recording his father’s eyewitness memories of June 1538 at Roche Abbey).",
-          "citation": "Yorkshire clergyman Michael Sherbrook, The Fall of Religious Houses (recording his father’s eyewitness memories of June 1538 at Roche Abbey).",
-          "question_badge": "Popular Complexity",
-          "question_type": "Popular Complexity",
-          "question": "What crucial insight does Sherbrook’s father in Source A give into how ordinary English families reacted once dissolutions became unstoppable?",
-          "model_answer": "Source A explains why rebellion did not flare up again in 1538–39: even traditional Catholic villagers who respected the monks felt powerless after 1537 and reluctantly bought cheap abbey timber rather than let outside profiteers take everything.",
-          "context": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed.",
-          "source_context": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed.",
-          "teacher_notes": {
-            "source_context": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed. **Class Discussion:** How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?",
-            "class_discussion": "How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?"
-          },
-          "quote": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
-          "text": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
-          "content": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sA.mp3",
-          "studio_voice_label": "Eyewitness Account of the Stripp…"
-        },
-        {
-          "id": "h8m_l11_source_b",
-          "letter": "B",
-          "title": "Source B: Royal Visitor Dr Richard Layton’s Scandal-Hunting Letter to Cromwell (Jan 1536)",
+          "title": "Source A: Royal Visitor Dr Richard Layton’s Scandal-Hunting Letter to Cromwell (Jan 1536)",
           "type": "text",
           "provenance": "Visitation report letter from royal commissioner Dr Richard Layton in Yorkshire to Vicegerent Thomas Cromwell (January 1536).",
           "citation": "Visitation report letter from royal commissioner Dr Richard Layton in Yorkshire to Vicegerent Thomas Cromwell (January 1536).",
           "question_badge": "Source Provenance",
           "question_type": "Source Provenance",
-          "question": "Why do historians treat Dr Richard Layton’s visitation findings in Source B with sharp critical caution?",
+          "question": "Why do historians treat Dr Richard Layton’s visitation findings in Source A with sharp critical caution?",
           "model_answer": "Ambitious lawyer Layton knew Cromwell wanted scandalous ammunition to persuade MPs to pass the March 1536 Dissolution Bill—inspecting houses in just a day or two using leading questions and local gossip rather than conducting a neutral inquiry.",
           "context": "Strikingly, when local county gentry commissioners inspected many of those exact lesser houses later in spring 1536, they praised several nunneries and priories—such as Lacock and Polesworth—for spotless morals and good schooling!",
           "source_context": "Strikingly, when local county gentry commissioners inspected many of those exact lesser houses later in spring 1536, they praised several nunneries and priories—such as Lacock and Polesworth—for spotless morals and good schooling!",
@@ -14602,19 +14743,22 @@
           "quote": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived.",
           "text": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived.",
           "content": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sB.mp3",
-          "studio_voice_label": "Royal Visitor Dr Richard Layton’…"
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sA.mp3",
+          "studio_voice_label": "Royal Visitor Dr Richard Layton’…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Biased Speed In Scandal Inquiries",
+          "story_bridge": "Layton's gleeful 1536 dispatch reveals how Cromwell's rapid visitors hunted sensational scandal to persuade MPs to pass the Dissolution Bill."
         },
         {
-          "id": "h8m_l11_source_c",
-          "letter": "C",
-          "title": "Source C: Ruined Cistercian Choir Walls of Roche Abbey, South Yorkshire",
+          "id": "h8m_l11_source_b",
+          "letter": "B",
+          "title": "Source B: Ruined Cistercian Choir Walls of Roche Abbey, South Yorkshire",
           "type": "visual",
           "provenance": "Twelfth-century Cistercian monastery of Roche Abbey near Maltby, South Yorkshire (surrendered 23 June 1538).",
           "citation": "Twelfth-century Cistercian monastery of Roche Abbey near Maltby, South Yorkshire (surrendered 23 June 1538).",
           "question_badge": "Visual Evidence",
           "question_type": "Visual Evidence",
-          "question": "Why did royal commissioners immediately strip the lead roofs off surrendered churches like Roche Abbey (Source C)?",
+          "question": "Why did royal commissioners immediately strip the lead roofs off surrendered churches like Roche Abbey (Source B)?",
           "model_answer": "Roof lead was one of an abbey’s most valuable instant cash assets—melted into stamped royal pigs of lead over fires fuelled by carved wooden choir stalls—while unroofing the nave deliberately ensured monks could never return to reoccupy the church.",
           "context": "Even devout local villagers often joined the scramble to buy cheap timber, iron hinges, and stone before outsiders took everything.",
           "source_context": "Even devout local villagers often joined the scramble to buy cheap timber, iron hinges, and stone before outsiders took everything.",
@@ -14625,19 +14769,22 @@
           "image": "/images/henry_viii_ministers/l11_src_c_roche_abbey_yorkshire.jpg",
           "src": "/images/henry_viii_ministers/l11_src_c_roche_abbey_yorkshire.jpg",
           "image_alt": "Tall medieval limestone transept walls and pointed Gothic window arches of Cistercian Roche Abbey standing beside wooded cliffs in South Yorkshire",
-          "caption": "Limestone transept ruins of Cistercian Roche Abbey in South Yorkshire (CC BY-SA 2.0), surrendered in June 1538 and stripped immediately by royal officers and local neighbours."
+          "caption": "Limestone transept ruins of Cistercian Roche Abbey in South Yorkshire (CC BY-SA 2.0), surrendered in June 1538 and stripped immediately by royal officers and local neighbours.",
+          "target_stage": 3,
+          "evidential_move": "Evidences Deliberate Unroofing Preventing Monastic Return",
+          "story_bridge": "Roche Abbey's stripped limestone walls preserve how royal teams melted roof lead and dismantled choirs after the 1538 surrenders."
         },
         {
-          "id": "h8m_l11_source_d",
-          "letter": "D",
-          "title": "Source D: County Gentry Commissioners Plead for Respectable Nunneries Like Lacock (Summer 1536)",
+          "id": "h8m_l11_source_c",
+          "letter": "C",
+          "title": "Source C: County Gentry Commissioners Plead for Respectable Nunneries Like Lacock (Summer 1536)",
           "type": "text",
           "provenance": "Adapted from county gentry suppression commission certificates sent to the Court of Augmentations concerning Wiltshire and Warwickshire nunneries (summer 1536).",
           "citation": "Adapted from county gentry suppression commission certificates sent to the Court of Augmentations concerning Wiltshire and Warwickshire nunneries (summer 1536).",
           "question_badge": "Female Monastic Voice",
           "question_type": "Female Monastic Voice",
-          "question": "How does Source D directly contradict Layton and Legh’s 1535 Compendium Compertorum—and what happened to Lacock anyway?",
-          "model_answer": "Source D proves many convents were well-run centres of female community, charity, and girls’ education free of scandal; Lacock paid a heavy £300 fine to survive 1536, only to be forced to surrender anyway in January 1539 once Crown greed targeted every house regardless of virtue.",
+          "question": "How does Source C directly contradict Layton and Legh’s 1535 Compendium Compertorum—and what happened to Lacock anyway?",
+          "model_answer": "Source C proves many convents were well-run centres of female community, charity, and girls’ education free of scandal; Lacock paid a heavy £300 fine to survive 1536, only to be forced to surrender anyway in January 1539 once Crown greed targeted every house regardless of virtue.",
           "context": "Abbess Joan Temmes received a relatively generous £40 pension at Lacock’s 1539 surrender, yet her seventeen sisters received tiny allowances and never lived in a female scholarly community again.",
           "source_context": "Abbess Joan Temmes received a relatively generous £40 pension at Lacock’s 1539 surrender, yet her seventeen sisters received tiny allowances and never lived in a female scholarly community again.",
           "teacher_notes": {
@@ -14647,8 +14794,37 @@
           "quote": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework.",
           "text": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework.",
           "content": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sC.mp3",
+          "studio_voice_label": "County Gentry Commissioners Plea…",
+          "target_stage": 3,
+          "evidential_move": "Contradicts Scandal Reports With Gentry Praise",
+          "story_bridge": "County commissioners' glowing 1536 praise for Lacock nunnery exposes Layton's bias even though the Crown still shut every great house by 1539."
+        },
+        {
+          "id": "h8m_l11_source_d",
+          "letter": "D",
+          "title": "Source D: Eyewitness Account of the Stripping of Roche Abbey (Recalled by Michael Sherbrook)",
+          "type": "text",
+          "provenance": "Yorkshire clergyman Michael Sherbrook, The Fall of Religious Houses (recording his father’s eyewitness memories of June 1538 at Roche Abbey).",
+          "citation": "Yorkshire clergyman Michael Sherbrook, The Fall of Religious Houses (recording his father’s eyewitness memories of June 1538 at Roche Abbey).",
+          "question_badge": "Popular Complexity",
+          "question_type": "Popular Complexity",
+          "question": "What crucial insight does Sherbrook’s father in Source D give into how ordinary English families reacted once dissolutions became unstoppable?",
+          "model_answer": "Source D explains why rebellion did not flare up again in 1538–39: even traditional Catholic villagers who respected the monks felt powerless after 1537 and reluctantly bought cheap abbey timber rather than let outside profiteers take everything.",
+          "context": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed.",
+          "source_context": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed.",
+          "teacher_notes": {
+            "source_context": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed. **Class Discussion:** How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?",
+            "class_discussion": "How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?"
+          },
+          "quote": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
+          "text": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
+          "content": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sD.mp3",
-          "studio_voice_label": "County Gentry Commissioners Plea…"
+          "studio_voice_label": "Eyewitness Account of the Stripp…",
+          "target_stage": 4,
+          "evidential_move": "Explains Local Participation In Abbey Spoils",
+          "story_bridge": "Sherbrook's memory of his devout father buying cheap Roche Abbey timber shows why local buyers accepted irreversible monastic land transfers."
         },
         {
           "id": "h8m_l11_source_e",
@@ -14671,7 +14847,10 @@
           "text": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein hundreds of poor diseased folk had warm beds and meat.",
           "content": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein hundreds of poor diseased folk had warm beds and meat.",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sE.mp3",
-          "studio_voice_label": "Mayor and Citizens of London Pet…"
+          "studio_voice_label": "Mayor and Citizens of London Pet…",
+          "target_stage": 5,
+          "evidential_move": "Proves Immediate Collapse Of Urban Poor Care",
+          "story_bridge": "London's 1538 civic petition reveals the human toll once closing monastic hospitals left sick and blind paupers stranded in city streets."
         }
       ],
       "vocab": [
@@ -15341,10 +15520,10 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
         "source_context": {
-          "Source A": "Strikingly, when local county gentry commissioners inspected many of those exact lesser houses later in spring 1536, they praised several nunneries and priories—such as Lacock and Polesworth—for spotless morals and good schooling! Class Discussion: Why did gentry MPs in 1536 vote to dissolve lesser monasteries if many personally knew local nuns lived respectably?",
-          "Source B": "Abbess Joan Temmes received a relatively generous £40 pension at Lacock’s 1539 surrender, yet her seventeen sisters received tiny allowances and never lived in a female scholarly community again. Class Discussion: Why did the Dissolution of the Monasteries narrow educational and leadership opportunities for English women for centuries?",
-          "Source C": "Even devout local villagers often joined the scramble to buy cheap timber, iron hinges, and stone before outsiders took everything. Class Discussion: Does villagers buying cheap abbey timber prove they hated monks—or simply that once the King doomed an abbey, neighbours grabbed bargains?",
-          "Source D": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed. Class Discussion: How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?",
+          "Source D": "Strikingly, when local county gentry commissioners inspected many of those exact lesser houses later in spring 1536, they praised several nunneries and priories—such as Lacock and Polesworth—for spotless morals and good schooling! Class Discussion: Why did gentry MPs in 1536 vote to dissolve lesser monasteries if many personally knew local nuns lived respectably?",
+          "Source A": "Abbess Joan Temmes received a relatively generous £40 pension at Lacock’s 1539 surrender, yet her seventeen sisters received tiny allowances and never lived in a female scholarly community again. Class Discussion: Why did the Dissolution of the Monasteries narrow educational and leadership opportunities for English women for centuries?",
+          "Source B": "Even devout local villagers often joined the scramble to buy cheap timber, iron hinges, and stone before outsiders took everything. Class Discussion: Does villagers buying cheap abbey timber prove they hated monks—or simply that once the King doomed an abbey, neighbours grabbed bargains?",
+          "Source C": "Sherbrook lamented later in life how sharply poverty and higher rents had grown across Yorkshire since the monks departed. Class Discussion: How did giving thousands of gentry and yeomen a share of abbey bargains tie local communities permanently to the Reformation?",
           "Source E": "Pressed by London’s civic leaders, Henry eventually handed back St Bartholomew’s late in his reign, though most rural infirmaries vanished permanently. Class Discussion: Remember Anne Boleyn’s 1536 argument with Cromwell over using abbey wealth for charity and schools: how far did Source E prove Anne right?"
         }
       },
@@ -15656,7 +15835,8 @@
           "isReversed": true,
           "image": "/images/henry_viii_ministers/l12_b2_beverley_minster_yorkshire.jpg",
           "image_alt": "Twin Gothic limestone west towers and nave of Beverley Minster in the East Riding of Yorkshire",
-          "caption": "Twin Gothic towers of Beverley Minster in the East Riding of Yorkshire (CC BY-SA 2.0), first major Yorkshire town rallied by lawyer Robert Aske in October 1536."
+          "caption": "Twin Gothic towers of Beverley Minster in the East Riding of Yorkshire (CC BY-SA 2.0), first major Yorkshire town rallied by lawyer Robert Aske in October 1536.",
+          "pair_bridge": "Aske's Yorkshire oath vs Henry's Lincolnshire fury"
         },
         {
           "stage": 3,
@@ -15675,7 +15855,8 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
           "image_alt": "Early seventeenth-century Flemish landscape painting by Alexander Keirincx showing the multi-towered medieval fortress of Pontefract Castle crowning a rocky hill in Yorkshire",
-          "caption": "Alexander Keirincx, Pontefract Castle (c1640, Public Domain), the ‘Key to the North’ yielded to Robert Aske by Lord Darcy in October 1536 and venue of December’s Twenty-Four Pontefract Articles."
+          "caption": "Alexander Keirincx, Pontefract Castle (c1640, Public Domain), the ‘Key to the North’ yielded to Robert Aske by Lord Darcy in October 1536 and venue of December’s Twenty-Four Pontefract Articles.",
+          "pair_bridge": "Pontefract political demands vs Doncaster parley map"
         },
         {
           "stage": 4,
@@ -15900,36 +16081,13 @@
         {
           "id": "h8m_l12_source_a",
           "letter": "A",
-          "title": "Source A: Extracts from the Twenty-Four Pontefract Articles (2–4 December 1536)",
-          "type": "text",
-          "provenance": "Selected clauses from the Twenty-Four Articles agreed by the Pilgrim Council and clergy Convocation at Pontefract Castle (December 1536).",
-          "citation": "Selected clauses from the Twenty-Four Articles agreed by the Pilgrim Council and clergy Convocation at Pontefract Castle (December 1536).",
-          "question_badge": "Multi-Causal Evidence",
-          "question_type": "Multi-Causal Evidence",
-          "question": "How does Source A prove that the Pilgrimage of Grace combined religious, dynastic, political, and peasant economic grievances?",
-          "model_answer": "Articles 1, 2, and 4 prove fierce Catholic defence of Rome and dissolved abbeys; Article 3 defends Lady Mary’s dynastic right; Article 8 attacks Cromwell and Rich politically; and Article 13 demands pulling down gentry sheep enclosures hurting northern peasant farmers!",
-          "context": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham.",
-          "source_context": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham.",
-          "teacher_notes": {
-            "source_context": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham. **Class Discussion:** Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?",
-            "class_discussion": "Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?"
-          },
-          "quote": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
-          "text": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
-          "content": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sA.mp3",
-          "studio_voice_label": "Extracts from the Twenty-Four Po…"
-        },
-        {
-          "id": "h8m_l12_source_b",
-          "letter": "B",
-          "title": "Source B: The Pilgrims’ Oath Drafted by Robert Aske at York (October 1536)",
+          "title": "Source A: The Pilgrims’ Oath Drafted by Robert Aske at York (October 1536)",
           "type": "text",
           "provenance": "Sworn Pilgrim Oath composed by Captain Robert Aske and administered across Yorkshire musters (October 1536, State Papers of Henry VIII).",
           "citation": "Sworn Pilgrim Oath composed by Captain Robert Aske and administered across Yorkshire musters (October 1536, State Papers of Henry VIII).",
           "question_badge": "Rebel Ideology",
           "question_type": "Rebel Ideology",
-          "question": "How did the wording of Robert Aske’s Pilgrim Oath in Source B both unite northern society and fatally handicap the rebellion?",
+          "question": "How did the wording of Robert Aske’s Pilgrim Oath in Source A both unite northern society and fatally handicap the rebellion?",
           "model_answer": "Framing the march as a peaceful religious ‘Pilgrimage’ loyal to Henry’s person that blamed only ‘villain blood’ (low-born Cromwell) persuaded cautious nobles like Lord Darcy to join—yet refusing on principle to fight or depose Henry meant Aske had to trust the King’s false December promises!",
           "context": "Pilgrims stitched cloth badges showing the Five Wounds of Christ (hands, feet, and pierced heart around a chalice) onto their sleeves.",
           "source_context": "Pilgrims stitched cloth badges showing the Five Wounds of Christ (hands, feet, and pierced heart around a chalice) onto their sleeves.",
@@ -15940,42 +16098,100 @@
           "quote": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy.",
           "text": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy.",
           "content": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sA.mp3",
+          "studio_voice_label": "The Pilgrims’ Oath Drafted by Ro…",
+          "target_stage": 2,
+          "evidential_move": "Shows Loyal Oath Uniting Northern Ranks",
+          "story_bridge": "Across the Humber in Yorkshire, Aske's Pilgrim Oath bound nobles and commons together as peaceful defenders of faith and King."
+        },
+        {
+          "id": "h8m_l12_source_b",
+          "letter": "B",
+          "title": "Source B: King Henry VIII’s Furious Printed Reply to the Lincolnshire Rebels (October 1536)",
+          "type": "text",
+          "provenance": "Royal proclamation drafted under Henry VIII’s supervision in answer to the Lincolnshire articles (19 October 1536).",
+          "citation": "Royal proclamation drafted under Henry VIII’s supervision in answer to the Lincolnshire articles (19 October 1536).",
+          "question_badge": "Royal Attitude",
+          "question_type": "Royal Attitude",
+          "question": "What does Henry’s tone in Source B reveal about his views on divine-right sovereignty and popular protest?",
+          "model_answer": "Calling Lincolnshire subjects ‘brute and beastly’ proves Henry viewed any lower-class attempt to question his choice of ministers (like Cromwell) or Church policy as monstrous blasphemy against the God-ordained Great Chain of Being.",
+          "context": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home.",
+          "source_context": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home.",
+          "teacher_notes": {
+            "source_context": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home. **Class Discussion:** Knowing Henry wrote Source B in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?",
+            "class_discussion": "Knowing Henry wrote Source B in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?"
+          },
+          "quote": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
+          "text": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
+          "content": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sB.mp3",
-          "studio_voice_label": "The Pilgrims’ Oath Drafted by Ro…"
+          "studio_voice_label": "King Henry VIII’s Furious Printe…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Royal Fury At Popular Defiance",
+          "story_bridge": "Confronting Lincolnshire's October 1536 rising, Henry's blistering reply reveals his outrage that ordinary commons dared question royal councillors."
         },
         {
           "id": "h8m_l12_source_c",
           "letter": "C",
-          "title": "Source C: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings",
+          "title": "Source C: Extracts from the Twenty-Four Pontefract Articles (2–4 December 1536)",
+          "type": "text",
+          "provenance": "Selected clauses from the Twenty-Four Articles agreed by the Pilgrim Council and clergy Convocation at Pontefract Castle (December 1536).",
+          "citation": "Selected clauses from the Twenty-Four Articles agreed by the Pilgrim Council and clergy Convocation at Pontefract Castle (December 1536).",
+          "question_badge": "Multi-Causal Evidence",
+          "question_type": "Multi-Causal Evidence",
+          "question": "How does Source C prove that the Pilgrimage of Grace combined religious, dynastic, political, and peasant economic grievances?",
+          "model_answer": "Articles 1, 2, and 4 prove fierce Catholic defence of Rome and dissolved abbeys; Article 3 defends Lady Mary’s dynastic right; Article 8 attacks Cromwell and Rich politically; and Article 13 demands pulling down gentry sheep enclosures hurting northern peasant farmers!",
+          "context": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham.",
+          "source_context": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham.",
+          "teacher_notes": {
+            "source_context": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham. **Class Discussion:** Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?",
+            "class_discussion": "Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?"
+          },
+          "quote": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
+          "text": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
+          "content": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sC.mp3",
+          "studio_voice_label": "Extracts from the Twenty-Four Po…",
+          "target_stage": 3,
+          "evidential_move": "Details Coalition Demands At Doncaster Parley",
+          "story_bridge": "Drafted before meeting Norfolk at Doncaster, the Twenty-Four Pontefract Articles combined religious restoration, Mary's legitimacy, and agrarian relief."
+        },
+        {
+          "id": "h8m_l12_source_d",
+          "letter": "D",
+          "title": "Source D: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings",
           "type": "visual",
           "provenance": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
           "citation": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
           "question_badge": "Strategic Geography",
           "question_type": "Strategic Geography",
-          "question": "Using Source C, explain why Robert Aske halting at Doncaster on the River Don (Pin 3) rather than marching south toward London was a fatal strategic mistake.",
-          "model_answer": "Source C shows that at Doncaster in late October 1536 Aske’s 30,000+ northern host held an open road toward the Midlands while Norfolk had barely 8,000 men; halting at the River Don to negotiate gave Henry and Norfolk crucial winter weeks to divide and disarm the Pilgrims.",
-          "context": "Notice also on Source C that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North.",
-          "source_context": "Notice also on Source C that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North.",
+          "question": "Using Source D, explain why Robert Aske halting at Doncaster on the River Don (Pin 3) rather than marching south toward London was a fatal strategic mistake.",
+          "model_answer": "Source D shows that at Doncaster in late October 1536 Aske’s 30,000+ northern host held an open road toward the Midlands while Norfolk had barely 8,000 men; halting at the River Don to negotiate gave Henry and Norfolk crucial winter weeks to divide and disarm the Pilgrims.",
+          "context": "Notice also on Source D that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North.",
+          "source_context": "Notice also on Source D that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North.",
           "teacher_notes": {
-            "source_context": "Notice also on Source C that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North. **Class Discussion:** Why did wealthy southern shires like Kent, Essex, and Wiltshire refuse to join the 1536 Pilgrimage of Grace?",
+            "source_context": "Notice also on Source D that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North. **Class Discussion:** Why did wealthy southern shires like Kent, Essex, and Wiltshire refuse to join the 1536 Pilgrimage of Grace?",
             "class_discussion": "Why did wealthy southern shires like Kent, Essex, and Wiltshire refuse to join the 1536 Pilgrimage of Grace?"
           },
           "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
           "src": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
           "image_alt": "Natural Earth d3-geo historical map of England and Wales showing the northern Pilgrimage of Grace zone, Louth to Lincoln, York to Pontefract and Doncaster, Norfolk’s advance, and major dissolved abbeys",
-          "caption": "Reference Map: Geographic spread of the October–December 1536 Lincolnshire and Yorkshire uprisings, Doncaster parley line, and major dissolved monasteries (Hub Cartographic IP / Natural Earth)."
+          "caption": "Reference Map: Geographic spread of the October–December 1536 Lincolnshire and Yorkshire uprisings, Doncaster parley line, and major dissolved monasteries (Hub Cartographic IP / Natural Earth).",
+          "target_stage": 3,
+          "evidential_move": "Maps Fatal Pause At Doncaster Crossing",
+          "story_bridge": "Comparing northern rebel territory with Doncaster's river crossing clarifies how trusting Norfolk's truce cost Aske his decisive numerical advantage."
         },
         {
-          "id": "h8m_l12_source_d",
-          "letter": "D",
-          "title": "Source D: Northern Women Lead Nighttime Restoration of Monks & Cut Down Rebel Bodies (1536–37)",
+          "id": "h8m_l12_source_e",
+          "letter": "E",
+          "title": "Source E: Northern Women Lead Nighttime Restoration of Monks & Cut Down Rebel Bodies (1536–37)",
           "type": "text",
           "provenance": "Synthesised from Duke of Norfolk dispatches from Carlisle/York to Cromwell and State Paper examinations (spring 1537).",
           "citation": "Synthesised from Duke of Norfolk dispatches from Carlisle/York to Cromwell and State Paper examinations (spring 1537).",
           "question_badge": "Female Rebel Agency",
           "question_type": "Female Rebel Agency",
-          "question": "What light does Source D shed on northern women’s active role during and after the Pilgrimage of Grace?",
-          "model_answer": "Source D shows ordinary northern wives and widows were not passive bystanders: they physically defended local monasteries during the rising and risked Norfolk’s martial law in spring 1537 by cutting down hanged husbands and sons at night to ensure Catholic churchyard burial.",
+          "question": "What light does Source E shed on northern women’s active role during and after the Pilgrimage of Grace?",
+          "model_answer": "Source E shows ordinary northern wives and widows were not passive bystanders: they physically defended local monasteries during the rising and risked Norfolk’s martial law in spring 1537 by cutting down hanged husbands and sons at night to ensure Catholic churchyard burial.",
           "context": "Furious that Westmorland women defied martial law by burying executed rebels, Henry wrote ordering Norfolk to punish any priest or woman caught doing so.",
           "source_context": "Furious that Westmorland women defied martial law by burying executed rebels, Henry wrote ordering Norfolk to punish any priest or woman caught doing so.",
           "teacher_notes": {
@@ -15985,31 +16201,11 @@
           "quote": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards.",
           "text": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards.",
           "content": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sD.mp3",
-          "studio_voice_label": "Northern Women Lead Nighttime Re…"
-        },
-        {
-          "id": "h8m_l12_source_e",
-          "letter": "E",
-          "title": "Source E: King Henry VIII’s Furious Printed Reply to the Lincolnshire Rebels (October 1536)",
-          "type": "text",
-          "provenance": "Royal proclamation drafted under Henry VIII’s supervision in answer to the Lincolnshire articles (19 October 1536).",
-          "citation": "Royal proclamation drafted under Henry VIII’s supervision in answer to the Lincolnshire articles (19 October 1536).",
-          "question_badge": "Royal Attitude",
-          "question_type": "Royal Attitude",
-          "question": "What does Henry’s tone in Source E reveal about his views on divine-right sovereignty and popular protest?",
-          "model_answer": "Calling Lincolnshire subjects ‘brute and beastly’ proves Henry viewed any lower-class attempt to question his choice of ministers (like Cromwell) or Church policy as monstrous blasphemy against the God-ordained Great Chain of Being.",
-          "context": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home.",
-          "source_context": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home.",
-          "teacher_notes": {
-            "source_context": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home. **Class Discussion:** Knowing Henry wrote Source E in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?",
-            "class_discussion": "Knowing Henry wrote Source E in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?"
-          },
-          "quote": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
-          "text": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
-          "content": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
           "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sE.mp3",
-          "studio_voice_label": "King Henry VIII’s Furious Printe…"
+          "studio_voice_label": "Northern Women Lead Nighttime Re…",
+          "target_stage": 4,
+          "evidential_move": "Records Female Resistance Under Martial Law",
+          "story_bridge": "Accounts of northern wives defending abbey gates and burying hanged kinsmen capture stubborn local defiance beneath Norfolk's brutal 1537 reprisals."
         }
       ],
       "vocab": [
@@ -16848,11 +17044,11 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Henry VIII’s royal personality, ministerial strategy, or wider political/religious pressures mattered most in: Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
         "source_context": {
-          "Source A": "Notice also on Source C that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North. Class Discussion: Why did wealthy southern shires like Kent, Essex, and Wiltshire refuse to join the 1536 Pilgrimage of Grace?",
-          "Source B": "Pilgrims stitched cloth badges showing the Five Wounds of Christ (hands, feet, and pierced heart around a chalice) onto their sleeves. Class Discussion: Why was blaming ‘evil councillors’ rather than the King himself standard practice in almost every medieval and Tudor rebellion?",
-          "Source C": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham. Class Discussion: Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?",
-          "Source D": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home. Class Discussion: Knowing Henry wrote Source E in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?",
-          "Source E": "Furious that Westmorland women defied martial law by burying executed rebels, Henry wrote ordering Norfolk to punish any priest or woman caught doing so. Class Discussion: Why did denying Christian churchyard burial to executed rebels strike such terror into devout sixteenth-century families?"
+          "Source C": "Notice also on Source D that every county south of the Trent and Wash stayed loyal to the Crown—confining rebellion strictly to Lincolnshire and the North. Class Discussion: Why did wealthy southern shires like Kent, Essex, and Wiltshire refuse to join the 1536 Pilgrimage of Grace?",
+          "Source A": "Pilgrims stitched cloth badges showing the Five Wounds of Christ (hands, feet, and pierced heart around a chalice) onto their sleeves. Class Discussion: Why was blaming ‘evil councillors’ rather than the King himself standard practice in almost every medieval and Tudor rebellion?",
+          "Source D": "Other Pontefract articles also demanded fixing tenant entry fines (gressums), repealing the 1534 Treason by Words Act, and holding the next Parliament at York or Nottingham. Class Discussion: Looking at Article 13 (pulling down enclosures), what hidden tension existed inside the Pilgrim camp between peasant commons and gentry leaders?",
+          "Source E": "When Norfolk faced 30,000 armed Yorkshiremen weeks later, Henry reluctantly hid this fury behind polite smiles until Aske’s army went home. Class Discussion: Knowing Henry wrote Source B in October, should Robert Aske have realised in December that Henry would never forgive being dictated to?",
+          "Source B": "Furious that Westmorland women defied martial law by burying executed rebels, Henry wrote ordering Norfolk to punish any priest or woman caught doing so. Class Discussion: Why did denying Christian churchyard burial to executed rebels strike such terror into devout sixteenth-century families?"
         }
       },
       "pair_share": {

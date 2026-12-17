@@ -442,7 +442,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "gcse_cw_l1_source_e"
+        "gcse_cw_l1_source_c"
       ],
       "matchImageSubstrings": [
         "berlin_ruins_brandenburg_gate_1945.jpg"
@@ -582,7 +582,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "gcse_cw_l2_source_c"
+        "gcse_cw_l2_source_d"
       ],
       "matchImageSubstrings": [
         "moedlareuth_iron_curtain_border_1949.jpg"
@@ -1002,7 +1002,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "gcse_cw_l5_source_c"
+        "gcse_cw_l5_source_d"
       ],
       "matchImageSubstrings": [
         "checkpoint_charlie_tanks_1961.jpg"
@@ -1142,7 +1142,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "gcse_cw_l6_source_b"
+        "gcse_cw_l6_source_c"
       ],
       "matchImageSubstrings": [
         "u2_cuba_missile_site_1962.jpg"
@@ -1282,7 +1282,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "gcse_cw_l7_source_d"
+        "gcse_cw_l7_source_b"
       ],
       "matchImageSubstrings": [
         "cw_l7_srcd_prague_spring_rip_may_1968.jpg"
@@ -1842,7 +1842,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "gcse_cw_l11_source_c"
+        "gcse_cw_l11_source_b"
       ],
       "matchImageSubstrings": [
         "reagan_brandenburg_gate_1987.jpg"

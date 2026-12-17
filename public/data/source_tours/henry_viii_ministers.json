@@ -500,7 +500,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l2_source_d"
+        "h8m_l2_source_a"
       ],
       "matchImageSubstrings": [
         "l02_src_a_wolsey_arms_terracotta.jpg"
@@ -690,7 +690,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l4_source_d"
+        "h8m_l4_source_a"
       ],
       "matchImageSubstrings": [
         "ki_catherine_of_aragon_portrait.jpg"
@@ -785,7 +785,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l5_source_b"
+        "h8m_l5_source_a"
       ],
       "matchImageSubstrings": [
         "l05_src_c_charles_brandon_suffolk.jpg"
@@ -1355,7 +1355,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "h8m_l11_source_c"
+        "h8m_l11_source_b"
       ],
       "matchImageSubstrings": [
         "l11_src_c_roche_abbey_yorkshire.jpg"
@@ -1450,7 +1450,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "h8m_l12_source_c"
+        "h8m_l12_source_d"
       ],
       "matchImageSubstrings": [
         "h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg"
@@ -1778,12 +1778,12 @@
       "image": "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg",
       "audio": "/audio/source_tours/h8_l7_cameo.mp3",
       "credit": "Wenceslaus Hollar Monochrome Circular Etching after Hans Holbein (traditionally titled Anne Boleyn) • Wikimedia Commons (Public Domain)",
-      "durationSec": 46.0,
+      "durationSec": 46,
       "beats": [
         {
           "id": "b1",
           "label": "1. Tudor Gabled Hood Portrait",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.95,
           "originX": 48,
           "originY": 40,
@@ -2008,7 +2008,7 @@
         {
           "id": "b1",
           "label": "1. Heart-Shaped Bronze Relief",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 27,
           "originY": 54,

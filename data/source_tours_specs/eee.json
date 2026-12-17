@@ -208,7 +208,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "eee_l2_source_d"
+        "eee_l2_source_a"
       ],
       "matchImageSubstrings": [
         "elizabeth_i_in_parliament_engraving.jpg"
@@ -452,7 +452,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "eee_l4_source_b"
+        "eee_l4_source_d"
       ],
       "matchImageSubstrings": [
         "l01_banner_hampton_court.jpg"
@@ -696,7 +696,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "eee_l6_source_d"
+        "eee_l6_source_b"
       ],
       "matchImageSubstrings": [
         "hondius_drake_circumnavigation_map_1595.jpg"
@@ -818,7 +818,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "eee_l7_source_a"
+        "eee_l7_source_d"
       ],
       "matchImageSubstrings": [
         "drake_cadiz_1587.jpg"
@@ -940,7 +940,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "eee_l8_source_b"
+        "eee_l8_source_d"
       ],
       "matchImageSubstrings": [
         "elizabeth_i_armada_portrait_woburn_hires.jpg"
@@ -1428,7 +1428,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "eee_l12_source_b"
+        "eee_l12_source_c"
       ],
       "matchImageSubstrings": [
         "john_white_roanoke_map_1585_authentic.jpg"
